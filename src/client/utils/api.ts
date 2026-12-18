@@ -1,0 +1,90 @@
+import type {
+  CefrLevel,
+  DifficultyTier,
+  MissedItemInput,
+  ModuleType,
+  ProgressRecord,
+  SubmitOutcome,
+  UserProgressSnapshot,
+} from "../../shared/types.ts";
+
+async function apiJson<T>(url: string, init?: RequestInit): Promise<T> {
+  const res = await fetch(url, {
+    credentials: "include",
+    ...init,
+    headers: {
+      "Content-Type": "application/json",
+      ...(init?.headers ?? {}),
+    },
+  });
+  const data = (await res.json()) as T & { error?: string };
+  if (!res.ok) {
+    throw new Error(data.error || `Request failed (${res.status})`);
+  }
+  return data;
+}
+
+export async function fetchSession(): Promise<{
+  authenticated: boolean;
+  snapshot: UserProgressSnapshot | null;
+}> {
+  return apiJson("/api/me", { method: "GET" });
+}
+
+export async function registerUser(payload: {
+  email: string;
+  password: string;
+  displayName: string;
+  guestProgress?: ProgressRecord[];
+}): Promise<{ authenticated: boolean; snapshot: UserProgressSnapshot }> {
+  return apiJson("/api/auth/register", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function loginUser(payload: {
+  email: string;
+  password: string;
+}): Promise<{ authenticated: boolean; snapshot: UserProgressSnapshot }> {
+  return apiJson("/api/auth/login", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function logoutUser(): Promise<void> {
+  await apiJson("/api/auth/logout", { method: "POST" });
+}
+
+export async function submitModuleScore(payload: {
+  level: CefrLevel;
+  topicId: string;
+  moduleType: ModuleType;
+  tier: DifficultyTier;
+  score: number;
+  missedItems: MissedItemInput[];
+}): Promise<SubmitOutcome> {
+  return apiJson("/api/progress/submit", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function resolveWeakItemApi(
+  itemKey: string
+): Promise<{ snapshot: UserProgressSnapshot }> {
+  return apiJson("/api/weak-items/resolve", {
+    method: "POST",
+    body: JSON.stringify({ itemKey }),
+  });
+}
+
+export async function updateDailyGoalApi(
+  dailyGoalXp: number
+): Promise<{ snapshot: UserProgressSnapshot }> {
+  return apiJson("/api/profile/goal", {
+    method: "POST",
+    body: JSON.stringify({ dailyGoalXp }),
+  });
+}
