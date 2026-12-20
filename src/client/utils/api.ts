@@ -18,7 +18,15 @@ async function apiJson<T>(url: string, init?: RequestInit): Promise<T> {
       ...(init?.headers ?? {}),
     },
   });
-  const data = (await res.json()) as T & { error?: string };
+  const rawText = await res.text();
+  let data = {} as T & { error?: string };
+  if (rawText) {
+    try {
+      data = JSON.parse(rawText) as T & { error?: string };
+    } catch {
+      throw new Error(`Request failed (${res.status}): unexpected non-JSON response.`);
+    }
+  }
   if (!res.ok) {
     throw new Error(data.error || `Request failed (${res.status})`);
   }

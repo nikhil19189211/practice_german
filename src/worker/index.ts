@@ -73,7 +73,15 @@ app.onError((err, c) => {
 
 app.get("/api/health", async (c) => {
   await c.env.DB.prepare("SELECT 1 AS ok").first();
-  return c.json({ status: "ok", d1: "connected" });
+  const usersRow = await c.env.DB.prepare(
+    "SELECT name FROM sqlite_master WHERE type='table' AND name='users'"
+  ).first<{ name: string }>();
+  return c.json({
+    status: "ok",
+    d1: "connected",
+    usersTable: Boolean(usersRow),
+    jwtConfigured: Boolean(getJwtSecret(c.env)),
+  });
 });
 
 app.get("/api/me", async (c) => {
