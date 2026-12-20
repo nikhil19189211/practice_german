@@ -23,6 +23,7 @@ import type {
 } from "../shared/types.ts";
 import { AuthModal } from "./components/AuthModal.tsx";
 import { CefrPathMap } from "./components/CefrPathMap.tsx";
+import { LeaderboardView } from "./components/LeaderboardView.tsx";
 import { ListeningRunner } from "./components/ListeningRunner.tsx";
 import { MistakesVault } from "./components/MistakesVault.tsx";
 import { ReadingRunner } from "./components/ReadingRunner.tsx";
@@ -54,6 +55,7 @@ import {
 type ViewState =
   | { kind: "path" }
   | { kind: "vault" }
+  | { kind: "leaderboard" }
   | { kind: "topic"; level: CefrLevel; topicId: string }
   | {
       kind: "runner";
@@ -69,6 +71,8 @@ function viewToHash(view: ViewState, level: CefrLevel): string {
       return `#/${level}`;
     case "vault":
       return "#/vault";
+    case "leaderboard":
+      return "#/leaderboard";
     case "topic":
       return `#/${view.level}/${view.topicId}`;
     case "runner":
@@ -471,12 +475,13 @@ export function App() {
       : undefined;
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <div className="min-h-screen bg-canvas text-foreground">
       <TopNav
         user={snapshot.user}
         weakCount={snapshot.weakItems.length}
         darkMode={darkMode}
         onToggleDark={() => setDarkMode((d) => !d)}
+        onOpenLeaderboard={() => navigate({ kind: "leaderboard" })}
         onOpenVault={() => navigate({ kind: "vault" })}
         onOpenAuth={() => {
           setAuthReason(null);
@@ -489,10 +494,10 @@ export function App() {
         }}
       />
 
-      <main className="px-4 py-6 sm:px-6 sm:py-8">
+      <main className="px-3 py-4 sm:px-5 sm:py-5">
         {loadingSession || loadingTopic ? (
-          <div className="mx-auto max-w-4xl rounded-2xl border border-slate-200 bg-white p-10 text-center text-sm font-semibold text-slate-500 dark:border-slate-800 dark:bg-slate-900">
-            Loading GoetheMeister curriculum...
+          <div className="mx-auto max-w-6xl rounded-lg border border-border bg-card p-6 text-center text-xs font-medium text-muted-foreground">
+            Loading Sprachwerk curriculum...
           </div>
         ) : view.kind === "path" ? (
           <CefrPathMap
@@ -515,6 +520,15 @@ export function App() {
             weakItems={snapshot.weakItems}
             onResolve={handleResolveWeakItem}
             onBack={() => navigate({ kind: "path" })}
+          />
+        ) : view.kind === "leaderboard" ? (
+          <LeaderboardView
+            user={snapshot.user}
+            onBack={() => navigate({ kind: "path" })}
+            onOpenAuth={(reason) => {
+              setAuthReason(reason);
+              setAuthModalOpen(true);
+            }}
           />
         ) : view.kind === "topic" && loadedTopic ? (
           <TopicHub

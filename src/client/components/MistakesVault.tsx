@@ -40,118 +40,158 @@ export function MistakesVault({ weakItems, onResolve, onBack }: MistakesVaultPro
   };
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
-      <div className="flex items-center justify-between gap-4">
+    <div className="mx-auto max-w-5xl space-y-3.5">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+          className="inline-flex min-h-10 items-center gap-1.5 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
         >
-          <ArrowLeft className="h-4 w-4" />
-          <span>Back to Learning Path</span>
+          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>Back to Path</span>
         </button>
-        <div className="text-sm font-semibold text-slate-500 dark:text-slate-400">
-          {weakItems.length} item{weakItems.length === 1 ? "" : "s"} to reinforce
+        <div className="rounded-md border border-border bg-muted px-2.5 py-1 font-mono text-[11px] font-medium text-muted-foreground">
+          {weakItems.length} item{weakItems.length === 1 ? "" : "s"}
         </div>
       </div>
 
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h1 className="text-2xl font-bold text-slate-900 dark:text-white">
-          Fehler-Tresor (Mistakes Vault)
+      <div className="rounded-lg border border-border bg-card p-3.5 sm:p-4">
+        <h1 className="font-heading text-base font-semibold text-foreground sm:text-lg">
+          Mistakes Vault (Fehler-Tresor)
         </h1>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-          Drill vocabulary and translations you previously missed. Reviewing here reinforces your weak spots without bypassing forward progression locks.
+        <p className="mt-0.5 text-xs text-muted-foreground">
+          Drill missed vocabulary and translations without bypassing forward progression locks.
         </p>
 
         {weakItems.length === 0 ? (
-          <div className="mt-6 flex flex-col items-center justify-center rounded-2xl border border-dashed border-emerald-300 bg-emerald-50/50 p-10 text-center dark:border-emerald-900 dark:bg-emerald-950/20">
-            <CheckCircle2 className="h-10 w-10 text-emerald-600 dark:text-emerald-400" />
-            <h2 className="mt-3 text-lg font-bold text-slate-900 dark:text-white">
+          <div className="mt-4 flex flex-col items-center justify-center rounded-lg border border-dashed border-accent/40 bg-accent-soft/50 p-6 text-center">
+            <CheckCircle2 className="h-7 w-7 text-accent-bar" aria-hidden="true" />
+            <h2 className="mt-2 font-heading text-sm font-semibold text-foreground">
               Alles klar! No unresolved mistakes.
             </h2>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-              Keep climbing the Goethe path—any missed vocabulary or translations will appear here automatically.
+            <p className="mt-0.5 max-w-md text-xs text-muted-foreground">
+              Missed vocabulary or translations appear here automatically.
             </p>
           </div>
         ) : (
-          <div className="mt-6 space-y-4">
-            {activeItem && (
-              <div className="rounded-xl border border-indigo-200 bg-indigo-50/40 p-3 dark:border-indigo-900/50 dark:bg-indigo-950/20">
-                <GermanKeypad
-                  inputRef={inputRef}
-                  value={answers[activeItem.itemKey] ?? ""}
-                  onChange={(val) =>
-                    setAnswers((prev) => ({ ...prev, [activeItem.itemKey]: val }))
-                  }
-                />
+          <div className="mt-4 grid gap-3.5 lg:grid-cols-12">
+            <aside className="min-w-0 space-y-1.5 lg:col-span-4">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                Queue ({weakItems.length})
               </div>
-            )}
-
-            {weakItems.map((item) => {
-              const fb = feedback[item.itemKey];
-              const isSelected = activeItem?.itemKey === item.itemKey;
-              return (
-                <div
-                  key={item.itemKey}
-                  className={`rounded-2xl border p-4 transition ${
-                    isSelected
-                      ? "border-indigo-400 bg-white dark:border-indigo-600 dark:bg-slate-950"
-                      : "border-slate-200 bg-slate-50/60 dark:border-slate-800 dark:bg-slate-950/60"
-                  }`}
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="rounded-md bg-slate-200 px-2 py-0.5 font-mono text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
-                      {item.level} • {item.moduleType} • Missed {item.missCount}×
-                    </span>
+              <div className="flex flex-nowrap gap-1.5 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible">
+                {weakItems.map((item) => {
+                  const isSelected = activeItem?.itemKey === item.itemKey;
+                  return (
                     <button
+                      key={item.itemKey}
                       type="button"
-                      onClick={() => void speakGermanText(item.expectedAnswer)}
-                      className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
-                    >
-                      <Volume2 className="h-3.5 w-3.5" />
-                      <span>Hear Expected</span>
-                    </button>
-                  </div>
-
-                  <p className="mt-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
-                    {item.promptText}
-                  </p>
-
-                  <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-                    <input
-                      ref={isSelected ? inputRef : undefined}
-                      type="text"
-                      onFocus={() => setActiveKey(item.itemKey)}
-                      value={answers[item.itemKey] ?? ""}
-                      onChange={(e) =>
-                        setAnswers((prev) => ({ ...prev, [item.itemKey]: e.target.value }))
-                      }
-                      placeholder="Type exact German answer..."
-                      className="flex-1 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-900 dark:text-white"
-                    />
-                    <button
-                      type="button"
-                      onClick={() => void handleCheck(item)}
-                      className="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700"
-                    >
-                      Check & Resolve
-                    </button>
-                  </div>
-
-                  {fb && (
-                    <p
-                      className={`mt-2 text-xs font-medium ${
-                        fb.ok
-                          ? "text-emerald-700 dark:text-emerald-400"
-                          : "text-rose-700 dark:text-rose-400"
+                      onClick={() => setActiveKey(item.itemKey)}
+                      className={`min-h-10 shrink-0 rounded-md border px-2.5 py-1.5 text-left text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:min-h-0 lg:w-full ${
+                        isSelected
+                          ? "border-accent-bar bg-accent-soft font-medium text-on-accent-soft"
+                          : "border-border bg-muted/40 text-foreground hover:bg-muted"
                       }`}
                     >
-                      {fb.text}
-                    </p>
-                  )}
+                      <div className="font-mono text-[10px] opacity-80">
+                        {item.level} • {item.moduleType} • {item.missCount}×
+                      </div>
+                      <div className="mt-0.5 line-clamp-1">{item.promptText}</div>
+                    </button>
+                  );
+                })}
+              </div>
+            </aside>
+
+            <div className="min-w-0 space-y-2.5 lg:col-span-8">
+              {activeItem && (
+                <div className="rounded-md border border-border bg-muted/50 p-2.5">
+                  <GermanKeypad
+                    inputRef={inputRef}
+                    value={answers[activeItem.itemKey] ?? ""}
+                    onChange={(val) =>
+                      setAnswers((prev) => ({ ...prev, [activeItem.itemKey]: val }))
+                    }
+                  />
                 </div>
-              );
-            })}
+              )}
+
+              {weakItems.map((item) => {
+                const fb = feedback[item.itemKey];
+                const isSelected = activeItem?.itemKey === item.itemKey;
+                const inputId = `vault-input-${item.itemKey.replace(/[^a-zA-Z0-9_-]/g, "_")}`;
+                return (
+                  <div
+                    key={item.itemKey}
+                    className={`rounded-lg border p-3 transition ${
+                      isSelected
+                        ? "border-accent-bar bg-card"
+                        : "border-border bg-muted/30"
+                    }`}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="rounded bg-muted px-1.5 py-0.5 font-mono text-[10px] font-medium text-muted-foreground">
+                        {item.level} • {item.moduleType} • Missed {item.missCount}×
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => void speakGermanText(item.expectedAnswer)}
+                        className="inline-flex min-h-9 items-center gap-1 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
+                      >
+                        <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                        <span>Hear</span>
+                      </button>
+                    </div>
+
+                    <label
+                      htmlFor={inputId}
+                      className="mt-2 block text-xs font-semibold text-foreground sm:text-sm"
+                    >
+                      {item.promptText}
+                    </label>
+
+                    <div className="mt-2 flex flex-col gap-2 sm:flex-row">
+                      <input
+                        id={inputId}
+                        ref={isSelected ? inputRef : undefined}
+                        type="text"
+                        onFocus={() => setActiveKey(item.itemKey)}
+                        value={answers[item.itemKey] ?? ""}
+                        onChange={(e) =>
+                          setAnswers((prev) => ({ ...prev, [item.itemKey]: e.target.value }))
+                        }
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter") {
+                            e.preventDefault();
+                            void handleCheck(item);
+                          }
+                        }}
+                        placeholder="Type exact German answer..."
+                        className="min-h-10 flex-1 rounded-md border border-border bg-card px-3 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => void handleCheck(item)}
+                        className="min-h-10 rounded-md bg-primary px-3.5 text-xs font-medium text-on-primary transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0"
+                      >
+                        Check & Resolve
+                      </button>
+                    </div>
+
+                    {fb && (
+                      <p
+                        aria-live="polite"
+                        className={`mt-1.5 text-xs font-medium ${
+                          fb.ok ? "text-on-accent-soft" : "text-on-destructive-soft"
+                        }`}
+                      >
+                        {fb.text}
+                      </p>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
           </div>
         )}
       </div>

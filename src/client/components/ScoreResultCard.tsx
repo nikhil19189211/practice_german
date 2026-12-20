@@ -35,113 +35,114 @@ export function ScoreResultCard({
     const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     if (reduced) return;
     confetti({
-      particleCount: 70,
-      spread: 65,
+      particleCount: 55,
+      spread: 60,
       origin: { y: 0.65 },
     });
   }, [passed]);
 
   return (
     <div
-      className={`rounded-2xl border p-6 shadow-sm transition ${
+      aria-live="polite"
+      className={`rounded-lg border p-4 transition ${
         passed
-          ? "border-emerald-200 bg-emerald-50/70 dark:border-emerald-900/60 dark:bg-emerald-950/30"
-          : "border-amber-200 bg-amber-50/70 dark:border-amber-900/60 dark:bg-amber-950/30"
+          ? "border-accent/40 bg-accent-soft"
+          : "border-amber-400/50 bg-warning-soft"
       }`}
     >
-      <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-        <div className="flex items-start gap-4">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex items-start gap-3">
           <div
-            className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl ${
-              passed
-                ? "bg-emerald-600 text-white"
-                : "bg-amber-500 text-white"
+            className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-md ${
+              passed ? "bg-accent text-on-accent" : "bg-amber-600 text-white"
             }`}
           >
-            {passed ? <CheckCircle2 className="h-8 w-8" /> : <XCircle className="h-8 w-8" />}
+            {passed ? (
+              <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
+            ) : (
+              <XCircle className="h-5 w-5" aria-hidden="true" />
+            )}
           </div>
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <h3 className="text-xl font-bold text-slate-900 dark:text-slate-100">{title}</h3>
+              <h3 className="font-heading text-base font-semibold text-foreground">{title}</h3>
               <span
-                className={`rounded-full px-2.5 py-0.5 font-mono text-xs font-semibold ${
-                  passed
-                    ? "bg-emerald-600/15 text-emerald-800 dark:text-emerald-300"
-                    : "bg-amber-600/15 text-amber-800 dark:text-amber-300"
+                className={`rounded px-2 py-0.5 font-mono text-[11px] font-medium ${
+                  passed ? "bg-card text-on-accent-soft" : "bg-card text-on-warning-soft"
                 }`}
               >
                 {score}% / {PASS_THRESHOLD}% min
               </span>
             </div>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+            <p className="mt-0.5 text-xs text-foreground/85">
               {subtitle ??
                 (passed
-                  ? "Geschafft! You cleared the 85% Goethe mastery gate and unlocked the next step."
-                  : `You scored ${score}%. Reach at least ${PASS_THRESHOLD}% to unlock the next stage.`)}
+                  ? "Geschafft! 85% mastery gate cleared."
+                  : `Scored ${score}%. No XP for failed attempts — reach ${PASS_THRESHOLD}% to earn XP and unlock next stage.`)}
             </p>
           </div>
         </div>
 
-        <div className="flex items-center gap-2 rounded-xl border border-indigo-200 bg-white px-4 py-2.5 shadow-xs dark:border-indigo-900/60 dark:bg-slate-900">
-          <Sparkles className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />
-          <div>
-            <div className="text-xs text-slate-500 dark:text-slate-400">XP Earned</div>
-            <div className="font-mono text-base font-bold text-indigo-600 dark:text-indigo-400">
-              +{xpEarned} XP
-            </div>
-          </div>
+        <div className="flex items-center gap-2 self-start rounded-md border border-border bg-card px-3 py-1.5 sm:self-auto">
+          <Sparkles className="h-4 w-4 text-accent-bar" aria-hidden="true" />
+          <span className="font-mono text-xs font-semibold text-foreground">
+            +{xpEarned} XP
+          </span>
         </div>
       </div>
 
       {submitError && (
-        <div className="mt-4 rounded-xl border border-rose-300 bg-rose-50 px-4 py-2.5 text-sm text-rose-800 dark:border-rose-900 dark:bg-rose-950/40 dark:text-rose-200">
+        <div
+          role="alert"
+          className="mt-3 rounded-md border border-destructive/30 bg-destructive-soft px-3 py-2 text-xs text-on-destructive-soft"
+        >
           {submitError}
         </div>
       )}
 
       {newlyEarnedBadges.length > 0 && (
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5">
           {newlyEarnedBadges.map((badge) => (
             <div
               key={badge.id}
-              className="flex items-center gap-2 rounded-xl border border-amber-300 bg-amber-100/80 px-3 py-1.5 text-xs font-semibold text-amber-900 dark:border-amber-800 dark:bg-amber-900/40 dark:text-amber-200"
+              className="flex items-center gap-1.5 rounded-md border border-amber-400/50 bg-card px-2.5 py-1 text-[11px] font-medium text-on-warning-soft"
             >
-              <Award className="h-4 w-4 text-amber-600 dark:text-amber-400" />
-              <span>Badge Unlocked: {badge.title}</span>
+              <Award className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+              <span>Badge: {badge.title}</span>
             </div>
           ))}
         </div>
       )}
 
-      <div className="mt-5 flex flex-wrap gap-3">
+      <div className="mt-3.5 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
         {passed && canContinueNext && (
           <button
             type="button"
             onClick={onContinueNext}
-            className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700"
+            className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-accent px-3.5 text-xs font-medium text-on-accent transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto"
           >
-            <span>Continue to Next Step</span>
-            <ArrowRight className="h-4 w-4" />
+            <span>Continue Next</span>
+            <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </button>
         )}
         <button
           type="button"
           onClick={onRetry}
-          className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition ${
+          className={`inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md px-3.5 text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto ${
             passed
-              ? "border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
-              : "bg-indigo-600 text-white hover:bg-indigo-700"
+              ? "border border-border bg-card text-foreground hover:bg-muted"
+              : "bg-primary text-on-primary hover:opacity-90"
           }`}
         >
-          <RotateCcw className="h-4 w-4" />
-          <span>{passed ? "Practice Again" : "Retry to Pass (≥85%)"}</span>
+          <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>{passed ? "Practice Again" : "Retry (≥85%)"}</span>
         </button>
         <button
           type="button"
           onClick={onBackToTopic}
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+          className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md border border-border bg-card px-3.5 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto"
         >
-          Back to Topic Overview
+          Back to Topic
         </button>
       </div>
     </div>

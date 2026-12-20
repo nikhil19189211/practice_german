@@ -9,6 +9,7 @@ import {
 import {
   buildProgressMap,
   computeLevelReadiness,
+  computeStageCompletionXp,
   getNextRecommendedStep,
   getStagesForModule,
   getUnlockBlockerMessage,
@@ -263,5 +264,116 @@ describe("German Grading & Rubric Engine", () => {
     const good = evaluateSpeaking(task.modelTranscriptDe, task);
     expect(good.score).toBeGreaterThanOrEqual(PASS_THRESHOLD);
     expect(good.passed).toBe(true);
+  });
+
+  it("computes tiered XP, 100% first-pass bonus, scaled repeat pass, and 0 XP on failure", () => {
+    // Failed attempts earn 0 XP
+    expect(
+      computeStageCompletionXp({
+        moduleType: "reading",
+        tier: "hard",
+        score: 84,
+        passed: false,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(0);
+
+    // First-time tier clears (easy=10, intermediate=20, hard=50)
+    expect(
+      computeStageCompletionXp({
+        moduleType: "reading",
+        tier: "easy",
+        score: 90,
+        passed: true,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(10);
+    expect(
+      computeStageCompletionXp({
+        moduleType: "listening",
+        tier: "intermediate",
+        score: 90,
+        passed: true,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(20);
+    expect(
+      computeStageCompletionXp({
+        moduleType: "writing",
+        tier: "hard",
+        score: 90,
+        passed: true,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(50);
+
+    // 100% first-time pass adds +20 XP bonus (30 / 40 / 70 total)
+    expect(
+      computeStageCompletionXp({
+        moduleType: "reading",
+        tier: "easy",
+        score: 100,
+        passed: true,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(30);
+    expect(
+      computeStageCompletionXp({
+        moduleType: "speaking",
+        tier: "hard",
+        score: 100,
+        passed: true,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(70);
+
+    // Repeat passes pay scaled XP (5 / 10 / 15) without 100% bonus
+    expect(
+      computeStageCompletionXp({
+        moduleType: "reading",
+        tier: "easy",
+        score: 100,
+        passed: true,
+        wasAlreadyPassed: true,
+      })
+    ).toBe(5);
+    expect(
+      computeStageCompletionXp({
+        moduleType: "reading",
+        tier: "intermediate",
+        score: 100,
+        passed: true,
+        wasAlreadyPassed: true,
+      })
+    ).toBe(10);
+    expect(
+      computeStageCompletionXp({
+        moduleType: "reading",
+        tier: "hard",
+        score: 100,
+        passed: true,
+        wasAlreadyPassed: true,
+      })
+    ).toBe(15);
+
+    // Vocab completion gives +20 only on 100% first-time accuracy (1 XP/word credited per word)
+    expect(
+      computeStageCompletionXp({
+        moduleType: "vocab",
+        tier: "passive",
+        score: 90,
+        passed: true,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(0);
+    expect(
+      computeStageCompletionXp({
+        moduleType: "vocab",
+        tier: "active",
+        score: 100,
+        passed: true,
+        wasAlreadyPassed: false,
+      })
+    ).toBe(20);
   });
 });

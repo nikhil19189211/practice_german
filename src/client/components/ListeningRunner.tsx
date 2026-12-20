@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
-  ArrowLeft,
   CheckCircle2,
   FileText,
   Headphones,
@@ -22,6 +21,7 @@ import {
   type DialoguePlaybackController,
 } from "../utils/speech.ts";
 import { ExplanationToggle } from "./ExplanationToggle.tsx";
+import { RunnerShell, TaskSwitcher } from "./RunnerShell.tsx";
 
 interface ListeningRunnerProps {
   topic: TopicContent;
@@ -193,147 +193,128 @@ export function ListeningRunner({
 
   if (!task) {
     return (
-      <div className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+      <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-6">
         <button type="button" onClick={onBack} className="text-sm font-semibold underline">
           Back to Topic
         </button>
-        <p className="mt-4 text-sm text-slate-500">No listening tasks found for this tier.</p>
+        <p className="mt-4 text-sm text-muted-foreground">No listening tasks found for this tier.</p>
       </div>
     );
   }
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <button
-          type="button"
-          onClick={() => {
-            controllerRef.current?.stop();
-            onBack();
-          }}
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          <span>Back to Topic</span>
-        </button>
-
-        <span className="rounded-xl bg-slate-200 px-3 py-1.5 font-mono text-xs font-bold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
-          Hören (Listening) • {tier.toUpperCase()} • {tasks.length} Clips • ≥ {PASS_THRESHOLD}%
-        </span>
-      </div>
-
-      {/* Clip Switcher */}
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
-          {tasks.map((t, idx) => {
-            const answered = t.questions.every((q) => typeof selected[q.id] === "number");
-            const isCurrent = idx === activeIdx;
-            return (
-              <button
-                key={t.id}
-                type="button"
-                onClick={() => switchClip(idx)}
-                className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
-                  isCurrent
-                    ? "border-indigo-600 bg-indigo-600 text-white"
-                    : answered
-                      ? "border-emerald-300 bg-emerald-50 text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300"
-                      : "border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
-                }`}
-              >
-                <span>Clip {idx + 1} of {tasks.length}</span>
-                {answered && <CheckCircle2 className="h-3.5 w-3.5" />}
-              </button>
-            );
-          })}
-        </div>
-        <span className="text-[11px] text-slate-500 dark:text-slate-400">
-          Shortcuts: L Play/Stop • 1–4 Answer • ←/→ Switch Clip • Enter Next/Submit
-        </span>
-      </div>
+    <RunnerShell
+      maxWidth="4xl"
+      onBack={() => {
+        controllerRef.current?.stop();
+        onBack();
+      }}
+      badgeText={`Hören (Listening) • ${tier.toUpperCase()} • ${tasks.length} Clips • ≥ ${PASS_THRESHOLD}%`}
+    >
+      <TaskSwitcher
+        items={tasks.map((t, idx) => ({
+          id: t.id,
+          label: `Clip ${idx + 1} of ${tasks.length}`,
+          done: t.questions.every((q) => typeof selected[q.id] === "number"),
+        }))}
+        activeIdx={activeIdx}
+        onSelect={switchClip}
+        shortcutHint="Shortcuts: L Play/Stop • 1–4 Answer • ←/→ Switch Clip • Enter Next/Submit"
+      />
 
       {/* Audio Studio Card */}
-      <div className="rounded-3xl border border-indigo-200 bg-gradient-to-br from-slate-900 to-indigo-950 p-6 text-white shadow-md dark:border-indigo-900">
-        <div className="flex flex-wrap items-start justify-between gap-4">
+      <div className="rounded-lg border border-border bg-card p-3.5 sm:p-4">
+        <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-indigo-200">
-              <Headphones className="h-3.5 w-3.5" />
+            <div className="inline-flex items-center gap-1.5 rounded bg-muted px-2 py-0.5 text-[11px] font-medium text-foreground">
+              <Headphones className="h-3 w-3 text-accent-bar" aria-hidden="true" />
               <span>{task.formatLabel}</span>
             </div>
-            <h1 className="mt-2.5 text-xl font-bold">{task.title}</h1>
-            <p className="mt-1 text-xs text-indigo-200/90 sm:text-sm">{task.contextEn}</p>
+            <h1 className="mt-1.5 font-heading text-base font-semibold text-foreground sm:text-lg">
+              {task.title}
+            </h1>
+            <p className="mt-0.5 text-xs text-muted-foreground">{task.contextEn}</p>
           </div>
 
-          <label className="inline-flex items-center gap-2 rounded-xl bg-white/10 px-3 py-2 text-xs font-semibold">
+          <label className="inline-flex min-h-9 cursor-pointer items-center gap-2 rounded-md border border-border bg-muted/50 px-2.5 text-xs font-medium text-foreground sm:h-8 sm:min-h-0">
             <input
               type="checkbox"
               checked={examMode}
               onChange={(e) => setExamMode(e.target.checked)}
-              className="rounded accent-emerald-500"
+              className="rounded accent-accent-bar"
             />
-            <span>Goethe Replay Cap ({task.maxReplays}×)</span>
+            <span>Replay Cap ({task.maxReplays}×)</span>
           </label>
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center gap-3">
+        <div className="mt-3.5 flex flex-wrap items-center gap-2">
           <button
             type="button"
             disabled={playBlocked}
             onClick={handleTogglePlay}
-            className="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-sm font-bold text-slate-950 shadow-sm transition hover:bg-emerald-400 disabled:cursor-not-allowed disabled:opacity-50"
+            className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-accent px-3.5 text-xs font-medium text-on-accent transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:h-9 sm:min-h-0 sm:w-auto"
           >
-            {isPlaying ? <Square className="h-4 w-4 fill-current" /> : <Play className="h-4 w-4 fill-current" />}
+            {isPlaying ? (
+              <Square className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+            ) : (
+              <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
+            )}
             <span>
               {isPlaying
-                ? "Stop Audio"
+                ? "Stop"
                 : playBlocked
-                  ? "Replay Limit Reached"
+                  ? "Limit Reached"
                   : playsUsed > 0
-                    ? "Replay Audio"
-                    : "Play German Audio"}
+                    ? "Replay"
+                    : "Play Audio"}
             </span>
-            <kbd className="rounded bg-slate-950/15 px-1.5 py-0.5 font-mono text-[10px]">L</kbd>
+            <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
+              L
+            </kbd>
           </button>
 
-          <div className="flex rounded-xl bg-white/10 p-1 text-xs font-semibold">
+          <div className="flex rounded-md border border-border bg-muted p-0.5 text-xs font-medium">
             <button
               type="button"
               onClick={() => setRate(0.8)}
-              className={`rounded-lg px-2.5 py-1.5 ${
-                rate === 0.8 ? "bg-white text-slate-900" : "text-indigo-200"
+              className={`min-h-8 rounded px-2 text-[11px] transition sm:h-7 sm:min-h-0 ${
+                rate === 0.8 ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
               }`}
             >
-              0.8× Slow
+              0.8×
             </button>
             <button
               type="button"
               onClick={() => setRate(1.0)}
-              className={`rounded-lg px-2.5 py-1.5 ${
-                rate === 1.0 ? "bg-white text-slate-900" : "text-indigo-200"
+              className={`min-h-8 rounded px-2 text-[11px] transition sm:h-7 sm:min-h-0 ${
+                rate === 1.0 ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
               }`}
             >
-              1.0× Exam
+              1.0×
             </button>
           </div>
 
-          <span className="font-mono text-xs text-indigo-200">
+          <span className="font-mono text-[11px] text-muted-foreground">
             Plays: {playsUsed}
-            {examMode ? ` / ${task.maxReplays}` : ""}
+            {examMode ? `/${task.maxReplays}` : ""}
           </span>
 
           <button
             type="button"
             onClick={() => setShowTranscript((s) => !s)}
-            className="ml-auto inline-flex items-center gap-1.5 rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-xs font-semibold text-white hover:bg-white/20"
+            className="inline-flex min-h-9 items-center gap-1.5 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:ml-auto sm:h-8 sm:min-h-0"
           >
-            <FileText className="h-3.5 w-3.5" />
-            <span>{showTranscript ? "Hide Transcript" : "Show Transcript"}</span>
+            <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>{showTranscript ? "Hide Transcript" : "Transcript"}</span>
           </button>
         </div>
 
         {isPlaying && activeLineIdx >= 0 && (
-          <div className="mt-4 flex items-center gap-2 rounded-xl bg-white/10 px-3.5 py-2 text-xs font-medium text-emerald-300">
-            <Volume2 className="h-4 w-4 animate-pulse" />
+          <div
+            aria-live="polite"
+            className="mt-3 flex items-center gap-2 rounded-md border border-accent/30 bg-accent-soft px-3 py-1.5 text-xs font-medium text-on-accent-soft"
+          >
+            <Volume2 className="h-3.5 w-3.5 animate-pulse" aria-hidden="true" />
             <span>
               Speaking ({activeLineIdx + 1}/{task.dialogue.length}):{" "}
               <strong>{task.dialogue[activeLineIdx]?.speaker}</strong>
@@ -343,30 +324,24 @@ export function ListeningRunner({
       </div>
 
       {showTranscript && (
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-          <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500">
-            Audio Transcript (DE / EN)
+        <div className="rounded-lg border border-border bg-card p-3.5">
+          <h2 className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+            Transcript (DE / EN)
           </h2>
-          <div className="mt-3 space-y-3">
+          <div className="mt-2 space-y-2">
             {task.dialogue.map((line, idx) => (
               <div
                 key={idx}
-                className={`rounded-xl border p-3 text-sm transition ${
+                className={`rounded-md border p-2.5 text-xs transition ${
                   activeLineIdx === idx
-                    ? "border-indigo-400 bg-indigo-50/70 dark:border-indigo-500 dark:bg-indigo-950/40"
-                    : "border-slate-100 bg-slate-50/70 dark:border-slate-800 dark:bg-slate-950/50"
+                    ? "border-accent-bar bg-accent-soft/50"
+                    : "border-border bg-muted/30"
                 }`}
               >
-                <div className="text-xs font-bold text-indigo-700 dark:text-indigo-400">
-                  {line.speaker}
-                </div>
-                <div className="mt-0.5 font-medium text-slate-900 dark:text-white">
-                  {line.lineDe}
-                </div>
+                <div className="font-semibold text-on-accent-soft">{line.speaker}</div>
+                <div className="mt-0.5 text-foreground">{line.lineDe}</div>
                 {submitted && (
-                  <div className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
-                    {line.lineEn}
-                  </div>
+                  <div className="mt-0.5 text-[11px] text-muted-foreground">{line.lineEn}</div>
                 )}
               </div>
             ))}
@@ -375,67 +350,66 @@ export function ListeningRunner({
       )}
 
       {/* Listening Questions */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+      <div className="rounded-lg border border-border bg-card p-3.5 sm:p-4">
+        <h2 className="font-heading text-sm font-semibold text-foreground">
           Clip {activeIdx + 1} Comprehension
         </h2>
 
-        <div className="mt-4 space-y-5">
+        <div className="mt-3 space-y-3">
           {task.questions.map((q, qIdx) => {
             const userChoice = selected[q.id];
             const isCorrect = submitted && userChoice === q.correctIndex;
             const isFocused = !submitted && qIdx === focusedQIdx;
 
             return (
-              <div
+              <fieldset
                 key={q.id}
-                onClick={() => setFocusedQIdx(qIdx)}
-                className={`rounded-2xl border p-4 transition ${
+                onFocusCapture={() => setFocusedQIdx(qIdx)}
+                className={`rounded-md border p-3 transition ${
                   isFocused
-                    ? "border-indigo-400 bg-indigo-50/30 dark:border-indigo-600 dark:bg-indigo-950/20"
-                    : "border-slate-200 bg-slate-50/60 dark:border-slate-800 dark:bg-slate-950/50"
+                    ? "border-accent-bar bg-muted/30"
+                    : "border-border bg-muted/20"
                 }`}
               >
-                <div className="flex items-center justify-between text-[11px] font-semibold text-slate-500">
-                  <span>Item {qIdx + 1}</span>
+                <legend className="sr-only">{q.prompt}</legend>
+                <div className="flex items-center justify-between text-[10px] font-medium text-muted-foreground">
+                  <span className="font-mono">Item {qIdx + 1}</span>
                   {isFocused && (
-                    <span className="text-indigo-600 dark:text-indigo-400">
-                      Active (Keys 1–4)
-                    </span>
+                    <span className="hidden text-on-accent-soft md:inline">Keys 1–4</span>
                   )}
                 </div>
-                <p className="mt-1 text-sm font-bold text-slate-900 dark:text-white">{q.prompt}</p>
-                <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                <p className="mt-1 text-xs font-semibold text-foreground sm:text-sm">{q.prompt}</p>
+                <div className="mt-2 grid gap-1.5 sm:grid-cols-2">
                   {q.options.map((opt, optIdx) => {
                     const chosen = userChoice === optIdx;
                     const correct = optIdx === q.correctIndex;
 
                     let style =
-                      "border-slate-200 bg-white text-slate-800 hover:border-indigo-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200";
+                      "border-border bg-card text-foreground hover:border-foreground/30";
                     if (!submitted && chosen) {
                       style =
-                        "border-indigo-600 bg-indigo-50 text-indigo-900 ring-2 ring-indigo-500/20 dark:border-indigo-500 dark:bg-indigo-950/60 dark:text-indigo-100";
+                        "border-accent-bar bg-accent-soft/60 text-foreground ring-1 ring-accent-bar";
                     } else if (submitted && correct) {
-                      style =
-                        "border-emerald-500 bg-emerald-50 text-emerald-900 dark:bg-emerald-950/50 dark:text-emerald-200";
+                      style = "border-accent bg-accent-soft text-on-accent-soft";
                     } else if (submitted && chosen && !correct) {
                       style =
-                        "border-rose-500 bg-rose-50 text-rose-900 dark:bg-rose-950/50 dark:text-rose-200";
+                        "border-destructive bg-destructive-soft text-on-destructive-soft";
                     }
 
                     return (
                       <button
                         key={optIdx}
                         type="button"
+                        aria-pressed={chosen}
                         disabled={submitted}
                         onClick={() => {
                           setFocusedQIdx(qIdx);
                           setSelected((prev) => ({ ...prev, [q.id]: optIdx }));
                         }}
-                        className={`flex items-center gap-2 rounded-xl border px-3.5 py-2.5 text-left text-xs font-semibold transition sm:text-sm ${style}`}
+                        className={`flex min-h-10 items-center gap-2 rounded-md border px-2.5 py-1.5 text-left text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-9 ${style}`}
                       >
                         {isFocused && (
-                          <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-300">
+                          <kbd className="hidden rounded bg-muted px-1 py-0.2 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
                             {optIdx + 1}
                           </kbd>
                         )}
@@ -447,36 +421,37 @@ export function ListeningRunner({
 
                 {submitted && (
                   <div
-                    className={`mt-3 rounded-xl p-2.5 text-xs ${
+                    aria-live="polite"
+                    className={`mt-2.5 rounded-md p-2 text-xs ${
                       isCorrect
-                        ? "bg-emerald-50 text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200"
-                        : "bg-rose-50 text-rose-900 dark:bg-rose-950/40 dark:text-rose-200"
+                        ? "bg-accent-soft text-on-accent-soft"
+                        : "bg-destructive-soft text-on-destructive-soft"
                     }`}
                   >
-                    <div className="flex items-center gap-1.5 font-bold">
+                    <div className="flex items-center gap-1 font-semibold">
                       {isCorrect ? (
-                        <CheckCircle2 className="h-4 w-4 shrink-0" />
+                        <CheckCircle2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       ) : (
-                        <XCircle className="h-4 w-4 shrink-0" />
+                        <XCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                       )}
                       <span>{isCorrect ? "Richtig!" : "Falsch"}</span>
                     </div>
-                    <ExplanationToggle enableShortcutKey={false} className="mt-2.5">
+                    <ExplanationToggle enableShortcutKey={false} className="mt-2">
                       <p>{q.explanation}</p>
                     </ExplanationToggle>
                   </div>
                 )}
-              </div>
+              </fieldset>
             );
           })}
         </div>
 
-        <div className="mt-6 flex items-center justify-between gap-3">
+        <div className="mt-3.5 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           {activeIdx < tasks.length - 1 && (
             <button
               type="button"
               onClick={() => switchClip(Math.min(tasks.length - 1, activeIdx + 1))}
-              className="rounded-xl border border-slate-200 bg-slate-100 px-4 py-2.5 text-xs font-bold text-slate-800 hover:bg-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+              className="min-h-10 w-full rounded-md border border-border bg-muted px-3 text-xs font-medium text-foreground hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto"
             >
               Next Clip ({activeIdx + 2}/{tasks.length}) →
             </button>
@@ -487,13 +462,13 @@ export function ListeningRunner({
               type="button"
               disabled={!allAnswered}
               onClick={() => void handleSubmit()}
-              className="ml-auto rounded-xl bg-indigo-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
+              className="min-h-10 w-full rounded-md bg-primary px-4 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
             >
               Submit All {tasks.length} Clips
             </button>
           )}
         </div>
       </div>
-    </div>
+    </RunnerShell>
   );
 }

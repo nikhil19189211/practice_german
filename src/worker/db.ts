@@ -1,15 +1,22 @@
 import { ACHIEVEMENT_CATALOG } from "../shared/curriculumManifest.ts";
 import {
   buildProgressMap,
+  computeStageCompletionXp,
   computeUnlockedBadgeIds,
   getUnlockBlockerMessage,
   isFirstConceptOfAnyLevel,
   isMasteryQueueModule,
+  XP_PER_TRANSLATION,
+  XP_PER_VOCAB,
 } from "../shared/progression.ts";
 import {
   PASS_THRESHOLD,
   type AchievementBadge,
   type CefrLevel,
+  type LeaderboardEntry,
+  type LeaderboardPeriod,
+  type LeaderboardResponse,
+  type LeaderboardScope,
   type LearnedVocabRecord,
   type MissedItemInput,
   type ModuleStage,
@@ -27,6 +34,7 @@ interface UserRow {
   id: string;
   email: string;
   display_name: string;
+  username: string | null;
   password_hash: string;
   salt: string;
   xp: number;
@@ -101,6 +109,7 @@ function mapUserRow(row: UserRow): UserProfile {
     id: row.id,
     email: row.email,
     displayName: row.display_name,
+    username: row.username ?? null,
     xp: row.xp,
     streakCount: row.streak_count,
     longestStreak: row.longest_streak,
@@ -110,13 +119,58 @@ function mapUserRow(row: UserRow): UserProfile {
   };
 }
 
+function randomDigits(length: number): string {
+  const buf = new Uint32Array(1);
+  crypto.getRandomValues(buf);
+  const min = 10 ** (length - 1);
+  const span = 9 * min;
+  return String(min + (buf[0] % span));
+}
+
+export function generateCandidateUsername(displayName: string, digits = 4): string {
+  const base = displayName
+    .trim()
+    .replace(/#/g, "")
+    .replace(/\s+/g, "")
+    .slice(0, 20);
+  const cleanName = base.length > 0 ? base : "Learner";
+  return `${cleanName}#${randomDigits(digits)}`;
+}
+
+async function ensureUserHasUsername(db: D1Database, user: UserRow): Promise<string> {
+  if (user.username && user.username.trim().length > 0) {
+    return user.username;
+  }
+  for (let attempt = 0; attempt < 8; attempt++) {
+    const digits = attempt >= 4 ? 5 : 4;
+    const candidate = generateCandidateUsername(user.display_name, digits);
+    try {
+      await db
+        .prepare(`UPDATE users SET username = ? WHERE id = ? AND username IS NULL`)
+        .bind(candidate, user.id)
+        .run();
+      const refreshed = await db
+        .prepare(`SELECT username FROM users WHERE id = ?`)
+        .bind(user.id)
+        .first<{ username: string | null }>();
+      if (refreshed?.username) {
+        user.username = refreshed.username;
+        return refreshed.username;
+      }
+    } catch {
+      // Retry on UNIQUE username collision
+    }
+  }
+  throw new Error("Could not assign unique username.");
+}
+
 export async function findUserByEmail(
   db: D1Database,
   email: string
 ): Promise<UserRow | null> {
   return db
     .prepare(
-      `SELECT id, email, display_name, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
+      `SELECT id, email, display_name, username, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
        FROM users WHERE email = ?`
     )
     .bind(email.toLowerCase().trim())
@@ -126,20 +180,35 @@ export async function findUserByEmail(
 export async function createUser(
   db: D1Database,
   params: { id: string; email: string; displayName: string; passwordHash: string; salt: string }
-): Promise<void> {
-  await db
-    .prepare(
-      `INSERT INTO users (id, email, display_name, password_hash, salt)
-       VALUES (?, ?, ?, ?, ?)`
-    )
-    .bind(
-      params.id,
-      params.email.toLowerCase().trim(),
-      params.displayName.trim(),
-      params.passwordHash,
-      params.salt
-    )
-    .run();
+): Promise<string> {
+  for (let attempt = 0; attempt < 8; attempt++) {
+    const digits = attempt >= 4 ? 5 : 4;
+    const username = generateCandidateUsername(params.displayName, digits);
+    try {
+      await db
+        .prepare(
+          `INSERT INTO users (id, email, display_name, username, password_hash, salt)
+           VALUES (?, ?, ?, ?, ?, ?)`
+        )
+        .bind(
+          params.id,
+          params.email.toLowerCase().trim(),
+          params.displayName.trim(),
+          username,
+          params.passwordHash,
+          params.salt
+        )
+        .run();
+      return username;
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      if (msg.toLowerCase().includes("username") || msg.toLowerCase().includes("unique")) {
+        continue;
+      }
+      throw err;
+    }
+  }
+  throw new Error("Could not allocate a unique username.");
 }
 
 export async function getUserSnapshot(
@@ -148,13 +217,16 @@ export async function getUserSnapshot(
 ): Promise<UserProgressSnapshot | null> {
   const userRow = await db
     .prepare(
-      `SELECT id, email, display_name, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
+      `SELECT id, email, display_name, username, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
        FROM users WHERE id = ?`
     )
     .bind(userId)
     .first<UserRow>();
 
   if (!userRow) return null;
+  if (!userRow.username) {
+    await ensureUserHasUsername(db, userRow);
+  }
 
   const [progressRes, weakRes, badgeRes, learnedRes, queueRes] = await Promise.all([
     db
@@ -260,6 +332,82 @@ export async function getUserSnapshot(
   };
 }
 
+async function awardUserXp(
+  db: D1Database,
+  userId: string,
+  xpEarned: number
+): Promise<void> {
+  if (xpEarned <= 0) return;
+
+  const userRow = await db
+    .prepare(
+      `SELECT streak_count, longest_streak, daily_xp_earned, last_active_date
+       FROM users WHERE id = ?`
+    )
+    .bind(userId)
+    .first<{
+      streak_count: number;
+      longest_streak: number;
+      daily_xp_earned: number;
+      last_active_date: string | null;
+    }>();
+  if (!userRow) return;
+
+  const today = getUtcDateString();
+  const yesterday = getPreviousUtcDateString();
+  const prevDate = userRow.last_active_date;
+
+  let nextStreak = userRow.streak_count;
+  if (prevDate === today) {
+    nextStreak = Math.max(1, nextStreak);
+  } else if (prevDate === yesterday) {
+    nextStreak = nextStreak + 1;
+  } else {
+    nextStreak = 1;
+  }
+  const nextLongest = Math.max(userRow.longest_streak, nextStreak);
+  const nextDailyXp = (prevDate === today ? userRow.daily_xp_earned : 0) + xpEarned;
+
+  await db.batch([
+    db
+      .prepare(
+        `UPDATE users
+         SET xp = xp + ?,
+             streak_count = ?,
+             longest_streak = ?,
+             daily_xp_earned = ?,
+             last_active_date = ?
+         WHERE id = ?`
+      )
+      .bind(xpEarned, nextStreak, nextLongest, nextDailyXp, today, userId),
+    db
+      .prepare(`INSERT INTO xp_events (user_id, xp) VALUES (?, ?)`)
+      .bind(userId, xpEarned),
+  ]);
+}
+
+async function getExistingIdSet(
+  db: D1Database,
+  sqlPrefix: string,
+  userId: string,
+  ids: string[]
+): Promise<Set<string>> {
+  const existing = new Set<string>();
+  const chunkSize = 80;
+  for (let i = 0; i < ids.length; i += chunkSize) {
+    const chunk = ids.slice(i, i + chunkSize);
+    const placeholders = chunk.map(() => "?").join(", ");
+    const res = await db
+      .prepare(`${sqlPrefix} (${placeholders})`)
+      .bind(userId, ...chunk)
+      .all<{ id_val: string }>();
+    for (const row of res.results) {
+      existing.add(row.id_val);
+    }
+  }
+  return existing;
+}
+
 export async function recordVocabWordMastery(
   db: D1Database,
   params: {
@@ -269,12 +417,22 @@ export async function recordVocabWordMastery(
     level: CefrLevel;
     mode: VocabMode;
   }
-): Promise<void> {
-  if (params.vocabIds.length === 0) return;
+): Promise<number> {
+  const uniqueIds = Array.from(new Set(params.vocabIds)).slice(0, 200);
+  if (uniqueIds.length === 0) return 0;
+
+  const existingSet = await getExistingIdSet(
+    db,
+    `SELECT vocab_id AS id_val FROM learned_vocab WHERE user_id = ? AND vocab_id IN`,
+    params.userId,
+    uniqueIds
+  );
+  const newCount = uniqueIds.filter((id) => !existingSet.has(id)).length;
+
   const isPassive = params.mode === "passive" ? 1 : 0;
   const isActive = params.mode === "active" ? 1 : 0;
 
-  const stmts = params.vocabIds.slice(0, 200).map((vocabId) =>
+  const stmts = uniqueIds.map((vocabId) =>
     db
       .prepare(
         `INSERT INTO learned_vocab (user_id, vocab_id, unit_id, level, passive_learned, active_learned, updated_at)
@@ -288,6 +446,49 @@ export async function recordVocabWordMastery(
   );
 
   await db.batch(stmts);
+
+  const xpAwarded = newCount * XP_PER_VOCAB;
+  if (xpAwarded > 0) {
+    await awardUserXp(db, params.userId, xpAwarded);
+  }
+  return xpAwarded;
+}
+
+export async function recordTranslationMastery(
+  db: D1Database,
+  params: {
+    userId: string;
+    sentenceIds: string[];
+    unitId: string;
+    tier: ModuleStage;
+  }
+): Promise<number> {
+  const uniqueIds = Array.from(new Set(params.sentenceIds)).slice(0, 250);
+  if (uniqueIds.length === 0) return 0;
+
+  const existingSet = await getExistingIdSet(
+    db,
+    `SELECT sentence_id AS id_val FROM mastered_translations WHERE user_id = ? AND sentence_id IN`,
+    params.userId,
+    uniqueIds
+  );
+  const newIds = uniqueIds.filter((id) => !existingSet.has(id));
+  if (newIds.length === 0) return 0;
+
+  await db.batch(
+    newIds.map((sentenceId) =>
+      db
+        .prepare(
+          `INSERT OR IGNORE INTO mastered_translations (user_id, sentence_id, unit_id, tier)
+           VALUES (?, ?, ?, ?)`
+        )
+        .bind(params.userId, sentenceId, params.unitId, params.tier)
+    )
+  );
+
+  const xpAwarded = newIds.length * XP_PER_TRANSLATION;
+  await awardUserXp(db, params.userId, xpAwarded);
+  return xpAwarded;
 }
 
 export async function saveUnitQueueState(
@@ -325,6 +526,15 @@ export async function saveUnitQueueState(
       params.attemptsCount
     )
     .run();
+
+  if (params.moduleType === "translation" && params.masteredIds.length > 0) {
+    await recordTranslationMastery(db, {
+      userId: params.userId,
+      sentenceIds: params.masteredIds,
+      unitId: params.unitId,
+      tier: params.stage,
+    });
+  }
 }
 
 export async function recordModuleSubmission(
@@ -368,25 +578,13 @@ export async function recordModuleSubmission(
   );
   const wasAlreadyPassed = Boolean(existingRec?.passed);
 
-  let xpEarned = passed ? (wasAlreadyPassed ? 15 : 50) : 10;
-  if (passed && clampedScore === 100 && !wasAlreadyPassed) {
-    xpEarned += 20;
-  }
-
-  const today = getUtcDateString();
-  const yesterday = getPreviousUtcDateString();
-  const prevDate = existing.user.lastActiveDate;
-
-  let nextStreak = existing.user.streakCount;
-  if (prevDate === today) {
-    nextStreak = Math.max(1, nextStreak);
-  } else if (prevDate === yesterday) {
-    nextStreak = nextStreak + 1;
-  } else {
-    nextStreak = 1;
-  }
-  const nextLongest = Math.max(existing.user.longestStreak, nextStreak);
-  const nextDailyXp = (prevDate === today ? existing.user.dailyXpEarned : 0) + xpEarned;
+  let xpEarned = computeStageCompletionXp({
+    moduleType: params.moduleType,
+    tier: params.tier,
+    score: clampedScore,
+    passed,
+    wasAlreadyPassed,
+  });
 
   const statements: D1PreparedStatement[] = [
     db
@@ -408,17 +606,6 @@ export async function recordModuleSubmission(
         clampedScore,
         passed ? 1 : 0
       ),
-    db
-      .prepare(
-        `UPDATE users
-         SET xp = xp + ?,
-             streak_count = ?,
-             longest_streak = ?,
-             daily_xp_earned = ?,
-             last_active_date = ?
-         WHERE id = ?`
-      )
-      .bind(xpEarned, nextStreak, nextLongest, nextDailyXp, today, params.userId),
   ];
 
   for (const item of params.missedItems.slice(0, 40)) {
@@ -448,19 +635,24 @@ export async function recordModuleSubmission(
 
   await db.batch(statements);
 
+  if (xpEarned > 0) {
+    await awardUserXp(db, params.userId, xpEarned);
+  }
+
   if (
     params.moduleType === "vocab" &&
     (params.tier === "passive" || params.tier === "active") &&
     Array.isArray(params.masteredVocabIds) &&
     params.masteredVocabIds.length > 0
   ) {
-    await recordVocabWordMastery(db, {
+    const vocabXp = await recordVocabWordMastery(db, {
       userId: params.userId,
       vocabIds: params.masteredVocabIds,
       unitId: params.topicId,
       level: params.level,
       mode: params.tier,
     });
+    xpEarned += vocabXp;
   }
 
   const updated = await getUserSnapshot(db, params.userId);
@@ -541,4 +733,235 @@ export async function importGuestTopicOneProgress(
       missedItems: [],
     });
   }
+}
+
+export function getPeriodStartIso(period: LeaderboardPeriod, now = new Date()): string {
+  const year = now.getUTCFullYear();
+  const month = now.getUTCMonth();
+  const date = now.getUTCDate();
+
+  if (period === "daily") {
+    return new Date(Date.UTC(year, month, date, 0, 0, 0, 0)).toISOString();
+  }
+  if (period === "weekly") {
+    // ISO week starts on Monday
+    const dayOfWeek = (now.getUTCDay() + 6) % 7;
+    return new Date(Date.UTC(year, month, date - dayOfWeek, 0, 0, 0, 0)).toISOString();
+  }
+  return new Date(Date.UTC(year, month, 1, 0, 0, 0, 0)).toISOString();
+}
+
+interface LeaderboardSqlRow {
+  rank: number;
+  user_id: string;
+  display_name: string;
+  username: string;
+  period_xp: number;
+  total_xp: number;
+  streak_count: number;
+  is_friend: number;
+}
+
+function mapLeaderboardRow(row: LeaderboardSqlRow, viewerUserId: string | null): LeaderboardEntry {
+  return {
+    rank: row.rank,
+    userId: row.user_id,
+    displayName: row.display_name,
+    username: row.username,
+    periodXp: row.period_xp,
+    totalXp: row.total_xp,
+    streakCount: row.streak_count,
+    isCurrentUser: viewerUserId !== null && row.user_id === viewerUserId,
+    isFriend: row.is_friend === 1,
+  };
+}
+
+export async function getLeaderboard(
+  db: D1Database,
+  params: {
+    scope: LeaderboardScope;
+    period: LeaderboardPeriod;
+    viewerUserId: string | null;
+    limit?: number;
+  }
+): Promise<LeaderboardResponse> {
+  const periodStartIso = getPeriodStartIso(params.period);
+  const limit = Math.max(1, Math.min(100, params.limit ?? 50));
+
+  if (params.scope === "friends" && !params.viewerUserId) {
+    return {
+      scope: params.scope,
+      period: params.period,
+      periodStartIso,
+      entries: [],
+      myEntry: null,
+    };
+  }
+
+  // Ensure any legacy users who signed up before username migration have usernames assigned
+  const missingUsernames = await db
+    .prepare(
+      `SELECT id, email, display_name, username, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
+       FROM users WHERE username IS NULL LIMIT 25`
+    )
+    .all<UserRow>();
+  for (const row of missingUsernames.results) {
+    await ensureUserHasUsername(db, row);
+  }
+
+  const viewerId = params.viewerUserId ?? "";
+
+  if (params.scope === "friends") {
+    const friendsRes = await db
+      .prepare(
+        `WITH scoped AS (
+           SELECT
+             u.id AS user_id,
+             u.display_name,
+             u.username,
+             COALESCE(SUM(xe.xp), 0) AS period_xp,
+             u.xp AS total_xp,
+             u.streak_count,
+             u.created_at,
+             CASE WHEN u.id = ? THEN 0 ELSE 1 END AS is_friend
+           FROM users u
+           LEFT JOIN xp_events xe
+             ON xe.user_id = u.id AND xe.created_at >= ?
+           WHERE u.username IS NOT NULL
+             AND (
+               u.id = ?
+               OR EXISTS (
+                 SELECT 1 FROM friendships f
+                 WHERE f.user_id = ? AND f.friend_id = u.id
+               )
+             )
+           GROUP BY u.id
+         )
+         SELECT
+           ROW_NUMBER() OVER (ORDER BY period_xp DESC, total_xp DESC, streak_count DESC, created_at ASC) AS rank,
+           user_id,
+           display_name,
+           username,
+           period_xp,
+           total_xp,
+           streak_count,
+           is_friend
+         FROM scoped
+         ORDER BY rank ASC
+         LIMIT ?`
+      )
+      .bind(viewerId, periodStartIso, viewerId, viewerId, limit)
+      .all<LeaderboardSqlRow>();
+
+    const entries = friendsRes.results.map((r) => mapLeaderboardRow(r, params.viewerUserId));
+    const myEntry = entries.find((e) => e.isCurrentUser) ?? null;
+    return {
+      scope: params.scope,
+      period: params.period,
+      periodStartIso,
+      entries,
+      myEntry,
+    };
+  }
+
+  const globalRes = await db
+    .prepare(
+      `WITH ranked AS (
+         SELECT
+           ROW_NUMBER() OVER (
+             ORDER BY COALESCE(SUM(xe.xp), 0) DESC, u.xp DESC, u.streak_count DESC, u.created_at ASC
+           ) AS rank,
+           u.id AS user_id,
+           u.display_name,
+           u.username,
+           COALESCE(SUM(xe.xp), 0) AS period_xp,
+           u.xp AS total_xp,
+           u.streak_count,
+           CASE WHEN f.friend_id IS NOT NULL THEN 1 ELSE 0 END AS is_friend
+         FROM users u
+         LEFT JOIN xp_events xe
+           ON xe.user_id = u.id AND xe.created_at >= ?
+         LEFT JOIN friendships f
+           ON f.user_id = ? AND f.friend_id = u.id
+         WHERE u.username IS NOT NULL
+         GROUP BY u.id
+       )
+       SELECT rank, user_id, display_name, username, period_xp, total_xp, streak_count, is_friend
+       FROM ranked
+       WHERE rank <= ? OR user_id = ?
+       ORDER BY rank ASC`
+    )
+    .bind(periodStartIso, viewerId, limit, viewerId)
+    .all<LeaderboardSqlRow>();
+
+  const mapped = globalRes.results.map((r) => mapLeaderboardRow(r, params.viewerUserId));
+  const entries = mapped.filter((e) => e.rank <= limit);
+  const myEntry = mapped.find((e) => e.isCurrentUser) ?? null;
+
+  return {
+    scope: params.scope,
+    period: params.period,
+    periodStartIso,
+    entries,
+    myEntry,
+  };
+}
+
+export async function addFriendByUsername(
+  db: D1Database,
+  userId: string,
+  rawUsername: string
+): Promise<
+  | { ok: true; friend: { userId: string; displayName: string; username: string } }
+  | { ok: false; status: number; error: string }
+> {
+  const cleaned = rawUsername.trim();
+  if (!cleaned || !cleaned.includes("#")) {
+    return {
+      ok: false,
+      status: 400,
+      error: "Enter a full username with tag (e.g. Anna#4829).",
+    };
+  }
+
+  const target = await db
+    .prepare(
+      `SELECT id, display_name, username
+       FROM users
+       WHERE LOWER(username) = LOWER(?)`
+    )
+    .bind(cleaned)
+    .first<{ id: string; display_name: string; username: string }>();
+
+  if (!target) {
+    return { ok: false, status: 404, error: `User "${cleaned}" not found.` };
+  }
+  if (target.id === userId) {
+    return { ok: false, status: 400, error: "You cannot add yourself as a friend." };
+  }
+
+  await db
+    .prepare(`INSERT OR IGNORE INTO friendships (user_id, friend_id) VALUES (?, ?)`)
+    .bind(userId, target.id)
+    .run();
+
+  return {
+    ok: true,
+    friend: {
+      userId: target.id,
+      displayName: target.display_name,
+      username: target.username,
+    },
+  };
+}
+
+export async function removeFriend(
+  db: D1Database,
+  userId: string,
+  friendUserId: string
+): Promise<void> {
+  await db
+    .prepare(`DELETE FROM friendships WHERE user_id = ? AND friend_id = ?`)
+    .bind(userId, friendUserId)
+    .run();
 }

@@ -22,6 +22,36 @@ export function getStagesForModule(moduleType: ModuleType): readonly ModuleStage
   return moduleType === "vocab" ? VOCAB_MODES : TIER_ORDER;
 }
 
+export const XP_PER_VOCAB = 1;
+export const XP_PER_TRANSLATION = 2;
+export const XP_PERFECT_BONUS = 20;
+
+export function computeStageCompletionXp(params: {
+  moduleType: ModuleType;
+  tier: ModuleStage;
+  score: number;
+  passed: boolean;
+  wasAlreadyPassed: boolean;
+}): number {
+  if (!params.passed) return 0;
+
+  if (params.moduleType === "vocab") {
+    if (params.wasAlreadyPassed) return 5;
+    return params.score === 100 ? XP_PERFECT_BONUS : 0;
+  }
+
+  const firstClearXp =
+    params.tier === "hard" ? 50 : params.tier === "intermediate" ? 20 : 10;
+  const repeatClearXp =
+    params.tier === "hard" ? 15 : params.tier === "intermediate" ? 10 : 5;
+
+  if (params.wasAlreadyPassed) {
+    return repeatClearXp;
+  }
+
+  return firstClearXp + (params.score === 100 ? XP_PERFECT_BONUS : 0);
+}
+
 export function isMasteryQueueModule(moduleType: ModuleType): boolean {
   return moduleType === "vocab" || moduleType === "translation";
 }

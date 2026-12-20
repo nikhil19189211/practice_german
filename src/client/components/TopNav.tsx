@@ -1,5 +1,4 @@
-import { BookMarked, Flame, GraduationCap, LogIn, LogOut, Moon, Sun, Target, Trophy } from "lucide-react";
-import { getRankTitle } from "../../shared/progression.ts";
+import { BookMarked, Flame, LogIn, LogOut, Medal, Moon, Sun, Target, Trophy } from "lucide-react";
 import type { UserProfile } from "../../shared/types.ts";
 
 interface TopNavProps {
@@ -7,10 +6,21 @@ interface TopNavProps {
   weakCount: number;
   darkMode: boolean;
   onToggleDark: () => void;
+  onOpenLeaderboard: () => void;
   onOpenVault: () => void;
   onOpenAuth: () => void;
   onLogout: () => void;
   onGoHome: () => void;
+}
+
+function SprachwerkMark() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" className="h-4 w-4">
+      <rect x="3" y="14" width="4.5" height="7" rx="1" fill="currentColor" opacity="0.55" />
+      <rect x="9.75" y="9" width="4.5" height="12" rx="1" fill="currentColor" opacity="0.8" />
+      <rect x="16.5" y="3" width="4.5" height="18" rx="1" fill="currentColor" />
+    </svg>
+  );
 }
 
 export function TopNav({
@@ -18,70 +28,81 @@ export function TopNav({
   weakCount,
   darkMode,
   onToggleDark,
+  onOpenLeaderboard,
   onOpenVault,
   onOpenAuth,
   onLogout,
   onGoHome,
 }: TopNavProps) {
   const goalPct = Math.min(100, Math.round((user.dailyXpEarned / Math.max(1, user.dailyGoalXp)) * 100));
-  const rank = getRankTitle(user.xp);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur-md dark:border-slate-800 dark:bg-slate-950/90">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+    <header className="sticky top-0 z-30 border-b border-border bg-card">
+      <div className="mx-auto flex h-12 max-w-6xl items-center justify-between gap-1.5 px-2.5 sm:gap-2 sm:px-5">
         <button
           type="button"
           onClick={onGoHome}
-          className="flex items-center gap-2.5 text-left"
+          className="flex min-h-9 shrink-0 items-center gap-1.5 rounded-md pr-1 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-0 sm:gap-2"
         >
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-xs">
-            <GraduationCap className="h-5 w-5" />
+          <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-primary text-on-primary">
+            <SprachwerkMark />
           </div>
-          <div>
-            <div className="font-heading text-base font-bold tracking-tight text-slate-900 dark:text-white sm:text-lg">
-              GoetheMeister
-            </div>
-            <div className="hidden text-xs text-slate-500 dark:text-slate-400 sm:block">
-              A1–C2 Step-by-Step Exam Studio
-            </div>
+          <div className="flex items-baseline gap-2">
+            <span className="font-heading text-xs font-bold text-foreground sm:text-sm">
+              Sprachwerk
+            </span>
+            <span className="hidden text-[11px] font-medium text-muted-foreground sm:inline">
+              A1–C2 Exam Studio
+            </span>
           </div>
         </button>
 
-        <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
           <div
-            className="flex items-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-2.5 py-1.5 text-xs font-semibold text-amber-800 dark:border-amber-900/60 dark:bg-amber-950/40 dark:text-amber-300"
-            title={`Longest streak: ${user.longestStreak} days`}
+            className="hidden h-7 shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-border bg-muted px-2 font-mono text-[11px] font-medium text-foreground sm:flex"
+            title={`Streak: ${user.streakCount}d (Longest: ${user.longestStreak}d)`}
           >
-            <Flame className="h-4 w-4 text-amber-500" />
-            <span className="font-mono">{user.streakCount}d</span>
+            <Flame className="h-3 w-3 shrink-0 text-amber-600 dark:text-amber-400 sm:h-3.5 sm:w-3.5" aria-hidden="true" />
+            <span>{user.streakCount}d</span>
           </div>
 
           <div
-            className="hidden items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-2.5 py-1.5 text-xs font-semibold text-emerald-800 dark:border-emerald-900/60 dark:bg-emerald-950/40 dark:text-emerald-300 md:flex"
+            className="hidden h-7 shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-border bg-muted px-2 font-mono text-[11px] font-medium text-foreground md:flex"
             title="Daily XP goal progress"
           >
-            <Target className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
-            <span className="font-mono">
-              {user.dailyXpEarned}/{user.dailyGoalXp} XP ({goalPct}%)
+            <Target className="h-3.5 w-3.5 shrink-0 text-accent-bar" aria-hidden="true" />
+            <span>
+              {user.dailyXpEarned}/{user.dailyGoalXp} ({goalPct}%)
             </span>
           </div>
 
-          <div className="flex items-center gap-1.5 rounded-xl border border-indigo-200 bg-indigo-50 px-2.5 py-1.5 text-xs font-semibold text-indigo-800 dark:border-indigo-900/60 dark:bg-indigo-950/40 dark:text-indigo-300">
-            <Trophy className="h-4 w-4 text-indigo-600 dark:text-indigo-400" />
-            <span className="font-mono">{user.xp} XP</span>
-            <span className="hidden text-indigo-500 sm:inline">• {rank}</span>
+          <div className="flex h-7 shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-border bg-muted px-1.5 font-mono text-[11px] font-medium text-foreground sm:px-2">
+            <Trophy className="h-3 w-3 shrink-0 text-muted-foreground sm:h-3.5 sm:w-3.5" aria-hidden="true" />
+            <span>{user.xp} XP</span>
           </div>
 
           <button
             type="button"
+            onClick={onOpenLeaderboard}
+            aria-label="Leaderboard"
+            title="Global & Friends Leaderboard"
+            className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-2.5"
+          >
+            <Medal className="h-3.5 w-3.5 shrink-0 text-accent-bar" aria-hidden="true" />
+            <span className="hidden sm:inline">Ranks</span>
+          </button>
+
+          <button
+            type="button"
             onClick={onOpenVault}
-            className="relative inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+            aria-label={`Mistakes Vault${weakCount > 0 ? `, ${weakCount} items` : ""}`}
+            className="relative inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-2.5"
             title="Practice missed vocabulary & translations"
           >
-            <BookMarked className="h-4 w-4 text-rose-500" />
+            <BookMarked className="h-3.5 w-3.5 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
             <span className="hidden sm:inline">Mistakes</span>
             {weakCount > 0 && (
-              <span className="rounded-full bg-rose-600 px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">
+              <span className="rounded bg-destructive px-1 py-0.2 font-mono text-[10px] font-semibold text-on-destructive">
                 {weakCount}
               </span>
             )}
@@ -91,33 +112,41 @@ export function TopNav({
             type="button"
             onClick={onToggleDark}
             aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
-            className="rounded-xl border border-slate-200 bg-white p-2 text-slate-600 transition hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+            className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-8 sm:min-w-0"
           >
-            {darkMode ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            {darkMode ? <Sun className="h-3.5 w-3.5" aria-hidden="true" /> : <Moon className="h-3.5 w-3.5" aria-hidden="true" />}
           </button>
 
           {user.isGuest ? (
             <button
               type="button"
               onClick={onOpenAuth}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-1.5 text-xs font-semibold text-white shadow-xs transition hover:bg-indigo-700"
+              aria-label="Sign In"
+              className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md bg-primary px-2 text-xs font-medium text-on-primary transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-3"
             >
-              <LogIn className="h-4 w-4" />
-              <span>Sign In / Sync</span>
+              <LogIn className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span className="hidden sm:inline">Sign In</span>
             </button>
           ) : (
-            <div className="flex items-center gap-2">
-              <span className="hidden text-xs font-semibold text-slate-700 dark:text-slate-300 lg:inline">
-                {user.displayName}
-              </span>
+            <div className="flex shrink-0 items-center gap-1.5">
+              <div className="hidden flex-col text-right leading-tight sm:flex">
+                <span className="text-xs font-semibold text-foreground">
+                  {user.displayName}
+                </span>
+                {user.username && (
+                  <span className="font-mono text-[10px] text-muted-foreground">
+                    {user.username}
+                  </span>
+                )}
+              </div>
               <button
                 type="button"
                 onClick={onLogout}
                 aria-label="Sign out"
                 title="Sign out"
-                className="rounded-xl border border-slate-200 bg-white p-2 text-slate-600 transition hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+                className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-8 sm:min-w-0"
               >
-                <LogOut className="h-4 w-4" />
+                <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
             </div>
           )}

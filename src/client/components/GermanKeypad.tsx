@@ -53,13 +53,13 @@ export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeyp
 
   return (
     <div
-      className="flex flex-wrap items-center justify-between gap-2"
+      className="flex flex-wrap items-center justify-between gap-1.5"
       role="group"
       aria-label="German special characters"
     >
-      <div className="flex flex-wrap items-center gap-1.5">
-        <span className="mr-1 text-xs font-medium text-slate-500 dark:text-slate-400">
-          Sonderzeichen:
+      <div className="flex flex-wrap items-center gap-1">
+        <span className="mr-1 hidden text-[11px] font-medium text-muted-foreground sm:inline">
+          Umlaute:
         </span>
         {GERMAN_CHARS.map((char, idx) => (
           <button
@@ -69,11 +69,11 @@ export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeyp
             title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
             onMouseDown={(e) => e.preventDefault()}
             onClick={() => handleInsert(char)}
-            className="inline-flex min-w-9 items-center justify-center gap-1 rounded-lg border border-slate-200 bg-white px-2 py-1 font-mono text-sm font-semibold text-slate-800 shadow-xs transition hover:border-indigo-400 hover:bg-indigo-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-indigo-500 dark:hover:bg-slate-700"
+            className="inline-flex min-h-10 min-w-9 items-center justify-center gap-1 rounded-md border border-border bg-card px-2 font-mono text-xs font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-8"
           >
             <span>{char}</span>
             {numberShortcuts && (
-              <kbd className="rounded bg-slate-100 px-1 text-[10px] font-bold text-slate-500 dark:bg-slate-700 dark:text-slate-300">
+              <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
                 {idx + 1}
               </kbd>
             )}
@@ -83,18 +83,19 @@ export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeyp
 
       <button
         type="button"
+        aria-pressed={numberShortcuts}
         disabled={disabled}
         onMouseDown={(e) => e.preventDefault()}
         onClick={() => setNumberShortcuts((v) => !v)}
-        className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition ${
+        className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
           numberShortcuts
-            ? "border-indigo-300 bg-indigo-100/70 text-indigo-800 dark:border-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-300"
-            : "border-slate-200 bg-white text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400"
+            ? "border-accent/40 bg-accent-soft text-on-accent-soft"
+            : "border-border bg-card text-muted-foreground"
         }`}
         title="Toggle 1-7 number keys inserting ä, ö, ü, ß, Ä, Ö, Ü while typing"
       >
-        <Keyboard className="h-3 w-3" />
-        <span>1–7 Keys: {numberShortcuts ? "ON" : "OFF"}</span>
+        <Keyboard className="h-3 w-3" aria-hidden="true" />
+        <span>1–7: {numberShortcuts ? "ON" : "OFF"}</span>
       </button>
     </div>
   );

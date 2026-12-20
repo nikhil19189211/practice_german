@@ -1,10 +1,13 @@
 import { ACHIEVEMENT_CATALOG } from "../../shared/curriculumManifest.ts";
 import {
   buildProgressMap,
+  computeStageCompletionXp,
   computeUnlockedBadgeIds,
   getUnlockBlockerMessage,
   isFirstConceptOfAnyLevel,
   isMasteryQueueModule,
+  XP_PER_TRANSLATION,
+  XP_PER_VOCAB,
 } from "../../shared/progression.ts";
 import {
   PASS_THRESHOLD,
@@ -30,6 +33,7 @@ function createDefaultGuestSnapshot(): UserProgressSnapshot {
       id: "guest",
       email: "guest@local",
       displayName: "Gast-Lerner (A1 Concept 1 Preview)",
+      username: null,
       xp: 0,
       streakCount: 0,
       longestStreak: 0,
@@ -43,6 +47,7 @@ function createDefaultGuestSnapshot(): UserProgressSnapshot {
     achievements: ACHIEVEMENT_CATALOG.map((b) => ({ ...b })),
     learnedVocab: [],
     queueStates: [],
+    masteredTranslationIds: [],
   };
 }
 
@@ -60,10 +65,30 @@ export function loadGuestSnapshot(): UserProgressSnapshot {
       ...parsed,
       learnedVocab: Array.isArray(parsed.learnedVocab) ? parsed.learnedVocab : [],
       queueStates: Array.isArray(parsed.queueStates) ? parsed.queueStates : [],
+      masteredTranslationIds: Array.isArray(parsed.masteredTranslationIds)
+        ? parsed.masteredTranslationIds
+        : [],
     };
   } catch {
     return createDefaultGuestSnapshot();
   }
+}
+
+function applyGuestXp(user: UserProgressSnapshot["user"], xpEarned: number, today: string) {
+  if (xpEarned <= 0) return user;
+  const prevDate = user.lastActiveDate;
+  const streakCount = prevDate === today ? Math.max(1, user.streakCount) : 1;
+  const longestStreak = Math.max(user.longestStreak, streakCount);
+  const dailyXpEarned =
+    (prevDate === today ? user.dailyXpEarned : 0) + xpEarned;
+  return {
+    ...user,
+    xp: user.xp + xpEarned,
+    streakCount,
+    longestStreak,
+    dailyXpEarned,
+    lastActiveDate: today,
+  };
 }
 
 export function saveGuestSnapshot(snapshot: UserProgressSnapshot): void {
@@ -84,11 +109,16 @@ export function saveGuestVocabMastery(params: {
 }): UserProgressSnapshot {
   const snapshot = loadGuestSnapshot();
   const now = new Date().toISOString();
+  const today = now.slice(0, 10);
   const map = new Map<string, LearnedVocabRecord>(
     snapshot.learnedVocab.map((v) => [v.vocabId, v])
   );
+  let newlyLearnedCount = 0;
   for (const vocabId of params.vocabIds) {
     const prev = map.get(vocabId);
+    if (!prev?.passiveLearned && !prev?.activeLearned) {
+      newlyLearnedCount += 1;
+    }
     map.set(vocabId, {
       vocabId,
       unitId: params.unitId,
@@ -98,7 +128,12 @@ export function saveGuestVocabMastery(params: {
       updatedAt: now,
     });
   }
-  const next = { ...snapshot, learnedVocab: Array.from(map.values()) };
+  const xpAwarded = newlyLearnedCount * XP_PER_VOCAB;
+  const next = {
+    ...snapshot,
+    user: applyGuestXp(snapshot.user, xpAwarded, today),
+    learnedVocab: Array.from(map.values()),
+  };
   saveGuestSnapshot(next);
   return next;
 }
@@ -114,6 +149,7 @@ export function saveGuestQueueState(params: {
 }): UserProgressSnapshot {
   const snapshot = loadGuestSnapshot();
   const now = new Date().toISOString();
+  const today = now.slice(0, 10);
   const nextEntry: UnitQueueState = {
     ...params,
     updatedAt: now,
@@ -127,7 +163,24 @@ export function saveGuestQueueState(params: {
       )
   );
   nextQueues.push(nextEntry);
-  const next = { ...snapshot, queueStates: nextQueues };
+
+  let nextUser = snapshot.user;
+  let nextMasteredTranslations = snapshot.masteredTranslationIds ?? [];
+  if (params.moduleType === "translation" && params.masteredIds.length > 0) {
+    const existingSet = new Set(nextMasteredTranslations);
+    const newlyMastered = params.masteredIds.filter((id) => !existingSet.has(id));
+    if (newlyMastered.length > 0) {
+      nextMasteredTranslations = [...nextMasteredTranslations, ...newlyMastered];
+      nextUser = applyGuestXp(nextUser, newlyMastered.length * XP_PER_TRANSLATION, today);
+    }
+  }
+
+  const next = {
+    ...snapshot,
+    user: nextUser,
+    queueStates: nextQueues,
+    masteredTranslationIds: nextMasteredTranslations,
+  };
   saveGuestSnapshot(next);
   return next;
 }
@@ -189,8 +242,13 @@ export function submitGuestModuleScore(params: {
   );
 
   const wasPassed = existingIdx >= 0 && snapshot.progress[existingIdx].passed;
-  let xpEarned = passed ? (wasPassed ? 15 : 50) : 10;
-  if (passed && clamped === 100 && !wasPassed) xpEarned += 20;
+  const xpEarned = computeStageCompletionXp({
+    moduleType: params.moduleType,
+    tier: params.tier,
+    score: clamped,
+    passed,
+    wasAlreadyPassed: wasPassed,
+  });
 
   const updatedRec: ProgressRecord =
     existingIdx >= 0
@@ -234,20 +292,7 @@ export function submitGuestModuleScore(params: {
     });
   }
 
-  const prevDate = snapshot.user.lastActiveDate;
-  const streakCount = prevDate === today ? Math.max(1, snapshot.user.streakCount) : 1;
-  const longestStreak = Math.max(snapshot.user.longestStreak, streakCount);
-  const dailyXpEarned =
-    (prevDate === today ? snapshot.user.dailyXpEarned : 0) + xpEarned;
-
-  const nextUser = {
-    ...snapshot.user,
-    xp: snapshot.user.xp + xpEarned,
-    streakCount,
-    longestStreak,
-    dailyXpEarned,
-    lastActiveDate: today,
-  };
+  const nextUser = applyGuestXp(snapshot.user, xpEarned, today);
 
   const earnedIds = new Set(computeUnlockedBadgeIds(nextUser, nextProgress));
   const achievements: AchievementBadge[] = snapshot.achievements.map((b) => ({

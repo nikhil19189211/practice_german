@@ -9,12 +9,15 @@ import {
   verifySessionJwt,
 } from "./auth.ts";
 import {
+  addFriendByUsername,
   createUser,
   findUserByEmail,
+  getLeaderboard,
   getUserSnapshot,
   importGuestTopicOneProgress,
   recordModuleSubmission,
   recordVocabWordMastery,
+  removeFriend,
   resolveWeakItem,
   saveUnitQueueState,
   updateDailyGoal,
@@ -24,6 +27,8 @@ import {
   CEFR_LEVELS,
   MODULE_ORDER,
   type CefrLevel,
+  type LeaderboardPeriod,
+  type LeaderboardScope,
   type MissedItemInput,
   type ModuleStage,
   type ModuleType,
@@ -331,6 +336,54 @@ app.get("/api/export", async (c) => {
 
   const snapshot = await getUserSnapshot(c.env.DB, userId);
   return c.json({ exportedAt: new Date().toISOString(), snapshot });
+});
+
+app.get("/api/leaderboard", async (c) => {
+  const rawScope = c.req.query("scope") ?? "global";
+  const rawPeriod = c.req.query("period") ?? "weekly";
+
+  const scope: LeaderboardScope =
+    rawScope === "friends" ? "friends" : "global";
+  const period: LeaderboardPeriod =
+    rawPeriod === "daily" || rawPeriod === "monthly" ? rawPeriod : "weekly";
+
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (scope === "friends" && !userId) {
+    return c.json({ error: "Sign in to view your Friends leaderboard." }, 401);
+  }
+
+  const data = await getLeaderboard(c.env.DB, {
+    scope,
+    period,
+    viewerUserId: userId,
+    limit: 50,
+  });
+  return c.json(data);
+});
+
+app.post("/api/friends/add", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Sign in to add friends." }, 401);
+
+  const body = await c.req.json<{ username?: string }>();
+  const res = await addFriendByUsername(c.env.DB, userId, body.username ?? "");
+  if (!res.ok) {
+    return c.json({ error: res.error }, res.status as 400 | 404);
+  }
+  return c.json(res);
+});
+
+app.post("/api/friends/remove", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Sign in to manage friends." }, 401);
+
+  const body = await c.req.json<{ friendUserId?: string }>();
+  if (!body.friendUserId) {
+    return c.json({ error: "Missing friendUserId." }, 400);
+  }
+
+  await removeFriend(c.env.DB, userId, body.friendUserId);
+  return c.json({ ok: true });
 });
 
 app.all("*", (c) => {

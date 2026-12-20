@@ -2,19 +2,99 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme inline {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-canvas: var(--bg-canvas);
+  --color-card: var(--bg-card);
+  --color-foreground: var(--fg-primary);
+  --color-muted: var(--bg-muted);
+  --color-muted-foreground: var(--fg-muted);
+  --color-primary: var(--bg-primary);
+  --color-on-primary: var(--fg-on-primary);
+  --color-primary-soft: var(--bg-primary-soft);
+  --color-on-primary-soft: var(--fg-primary-soft);
+  --color-accent: var(--bg-accent);
+  --color-on-accent: var(--fg-on-accent);
+  --color-accent-bar: var(--bg-accent-bar);
+  --color-accent-soft: var(--bg-accent-soft);
+  --color-on-accent-soft: var(--fg-accent-soft);
+  --color-warning-soft: var(--bg-warning-soft);
+  --color-on-warning-soft: var(--fg-warning-soft);
+  --color-destructive: var(--bg-destructive);
+  --color-on-destructive: var(--fg-on-destructive);
+  --color-destructive-soft: var(--bg-destructive-soft);
+  --color-on-destructive-soft: var(--fg-destructive-soft);
+  --color-border: var(--border-default);
+  --color-ring: var(--ring-focus);
+}
+
 @layer base {
   :root {
-    --font-sans: "Open Sans", system-ui, -apple-system, sans-serif;
-    --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
-    --font-mono: "Fira Code", ui-monospace, monospace;
+    --bg-canvas: #f8fafc;
+    --bg-card: #ffffff;
+    --fg-primary: #0f172a;
+    --bg-muted: #f1f5f9;
+    --fg-muted: #475569;
+    --bg-primary: #1e293b;
+    --fg-on-primary: #ffffff;
+    --bg-primary-soft: #e2e8f0;
+    --fg-primary-soft: #0f172a;
+    --bg-accent: #047857;
+    --fg-on-accent: #ffffff;
+    --bg-accent-bar: #059669;
+    --bg-accent-soft: #ecfdf5;
+    --fg-accent-soft: #065f46;
+    --bg-warning-soft: #fffbeb;
+    --fg-warning-soft: #92400e;
+    --bg-destructive: #dc2626;
+    --fg-on-destructive: #ffffff;
+    --bg-destructive-soft: #fef2f2;
+    --fg-destructive-soft: #991b1b;
+    --border-default: #e2e8f0;
+    --ring-focus: #059669;
+  }
+
+  .dark {
+    --bg-canvas: #0b0f17;
+    --bg-card: #111827;
+    --fg-primary: #f8fafc;
+    --bg-muted: #1e293b;
+    --fg-muted: #94a3b8;
+    --bg-primary: #f1f5f9;
+    --fg-on-primary: #0f172a;
+    --bg-primary-soft: #1e293b;
+    --fg-primary-soft: #e2e8f0;
+    --bg-accent: #047857;
+    --fg-on-accent: #ffffff;
+    --bg-accent-bar: #10b981;
+    --bg-accent-soft: #064e3b;
+    --fg-accent-soft: #a7f3d0;
+    --bg-warning-soft: #451a03;
+    --fg-warning-soft: #fde68a;
+    --bg-destructive: #dc2626;
+    --fg-on-destructive: #ffffff;
+    --bg-destructive-soft: #450a0a;
+    --fg-destructive-soft: #fca5a5;
+    --border-default: #1e293b;
+    --ring-focus: #10b981;
+  }
+
+  html {
+    scroll-padding-top: 3.5rem;
   }
 
   body {
     font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--fg-primary);
   }
 
   h1, h2, h3, h4, .font-heading {
     font-family: var(--font-heading);
+    letter-spacing: -0.015em;
   }
 
   code, pre, .font-mono {

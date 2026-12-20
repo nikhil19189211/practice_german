@@ -279,18 +279,18 @@ export function GermanLetterSlots({
   const isEvaluated = checkedCorrect !== null;
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-3">
       {/* Letter Boxes / Dash Slots */}
       <div
-        className={`flex flex-wrap items-center gap-y-3 ${
-          isDash ? "gap-x-4" : "gap-x-5"
+        className={`flex max-w-full flex-wrap items-center gap-y-2 ${
+          isDash ? "gap-x-2.5 sm:gap-x-3" : "gap-x-3 sm:gap-x-4"
         }`}
       >
         {groups.map((group, gIdx) => (
           <div
             key={gIdx}
-            className={`inline-flex flex-wrap items-center ${
-              isDash ? "gap-1" : "gap-1.5"
+            className={`inline-flex max-w-full flex-wrap items-center ${
+              isDash ? "gap-0.5" : "gap-1"
             }`}
           >
             {group.items.map((item, iIdx) => {
@@ -298,7 +298,7 @@ export function GermanLetterSlots({
                 return (
                   <span
                     key={`st-${gIdx}-${iIdx}`}
-                    className="px-0.5 font-mono text-lg font-bold text-slate-400 select-none dark:text-slate-500"
+                    className="px-0.5 font-mono text-sm font-semibold text-muted-foreground select-none sm:text-base"
                   >
                     {item.text}
                   </span>
@@ -310,25 +310,25 @@ export function GermanLetterSlots({
               const isFocused = !disabled && activeSlot === slotIndex;
 
               let colorCls = isDash
-                ? "border-b-2 border-t-0 border-x-0 rounded-none bg-transparent text-slate-900 border-slate-400 focus:border-indigo-600 dark:text-white dark:border-slate-600 dark:focus:border-indigo-400"
-                : "rounded-xl border-2 bg-white text-slate-900 border-slate-300 shadow-2xs focus:border-indigo-600 focus:ring-2 focus:ring-indigo-500/20 dark:bg-slate-950 dark:text-white dark:border-slate-700 dark:focus:border-indigo-400";
+                ? "border-b-2 border-t-0 border-x-0 rounded-none bg-transparent text-foreground border-border focus:border-accent-bar"
+                : "rounded-md border bg-card text-foreground border-border focus:border-accent-bar focus:ring-1 focus:ring-ring";
 
               if (isEvaluated) {
                 if (checkedCorrect || val === expected) {
                   colorCls = isDash
-                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-emerald-50/70 text-emerald-800 border-emerald-500 dark:bg-emerald-950/30 dark:text-emerald-300"
-                    : "rounded-xl border-2 bg-emerald-50 text-emerald-900 border-emerald-500 dark:bg-emerald-950/40 dark:text-emerald-200";
+                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-accent-soft text-on-accent-soft border-accent"
+                    : "rounded-md border bg-accent-soft text-on-accent-soft border-accent";
                 } else if (val && val.toLowerCase() === expected.toLowerCase()) {
                   colorCls = isDash
-                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-amber-50/80 text-amber-800 border-amber-500 dark:bg-amber-950/30 dark:text-amber-300"
-                    : "rounded-xl border-2 bg-amber-50 text-amber-900 border-amber-500 dark:bg-amber-950/40 dark:text-amber-200";
+                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-warning-soft text-on-warning-soft border-amber-500"
+                    : "rounded-md border bg-warning-soft text-on-warning-soft border-amber-500";
                 } else {
                   colorCls = isDash
-                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-rose-50/80 text-rose-800 border-rose-500 dark:bg-rose-950/30 dark:text-rose-300"
-                    : "rounded-xl border-2 bg-rose-50 text-rose-900 border-rose-500 dark:bg-rose-950/40 dark:text-rose-200";
+                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-destructive-soft text-on-destructive-soft border-destructive"
+                    : "rounded-md border bg-destructive-soft text-on-destructive-soft border-destructive";
                 }
               } else if (isFocused && isDash) {
-                colorCls += " bg-indigo-50/60 dark:bg-indigo-950/30";
+                colorCls += " bg-muted/60";
               }
 
               return (
@@ -354,8 +354,8 @@ export function GermanLetterSlots({
                   }}
                   onKeyDown={(e) => handleKeyDown(slotIndex, e)}
                   className={`${
-                    isDash ? "h-10 w-7 sm:w-8 text-lg" : "h-12 w-10 sm:w-11 text-xl"
-                  } text-center font-mono font-bold outline-none transition ${colorCls}`}
+                    isDash ? "h-9 w-6 sm:h-8 sm:w-6 text-sm" : "h-10 w-8 sm:h-9 sm:w-8 text-base"
+                  } text-center font-mono font-semibold outline-none transition ${colorCls}`}
                 />
               );
             })}
@@ -365,31 +365,31 @@ export function GermanLetterSlots({
 
       {/* Tipp (Reveal Letter) Helper */}
       {!disabled && (
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2.5">
           <button
             type="button"
             onMouseDown={(e) => e.preventDefault()}
             onClick={handleRevealLetter}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-amber-300/80 bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-900 transition hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200 dark:hover:bg-amber-950/70"
+            className="inline-flex min-h-9 items-center gap-1 rounded-md border border-amber-400/50 bg-warning-soft px-2.5 text-xs font-medium text-on-warning-soft transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
           >
-            <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
-            <span>Tipp: Reveal Letter{revealedCount > 0 ? ` (${revealedCount})` : ""}</span>
+            <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+            <span>Reveal Letter{revealedCount > 0 ? ` (${revealedCount})` : ""}</span>
           </button>
-          <span className="text-[11px] text-slate-400 dark:text-slate-500">
+          <span className="font-mono text-[11px] text-muted-foreground">
             {expectedChars.length} letters
           </span>
         </div>
       )}
 
-      {/* Docked Umlaut Keypad & 1-7 Toggle (positioned BELOW answer area) */}
+      {/* Docked Umlaut Keypad & 1-7 Toggle */}
       <div
-        className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50/90 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-950/70"
+        className="flex flex-wrap items-center justify-between gap-1.5 rounded-md border border-border bg-muted/50 px-2.5 py-2"
         role="group"
         aria-label="German special characters"
       >
-        <div className="flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 text-xs font-medium text-slate-500 dark:text-slate-400">
-            Sonderzeichen:
+        <div className="flex flex-wrap items-center gap-1">
+          <span className="mr-1 hidden text-[11px] font-medium text-muted-foreground sm:inline">
+            Umlaute:
           </span>
           {GERMAN_CHARS.map((char, idx) => (
             <button
@@ -399,11 +399,11 @@ export function GermanLetterSlots({
               title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
               onMouseDown={(e) => e.preventDefault()}
               onClick={() => insertCharAt(activeSlot, char)}
-              className="inline-flex min-w-9 items-center justify-center gap-1 rounded-lg border border-slate-200 bg-white px-2 py-1 font-mono text-sm font-semibold text-slate-800 shadow-2xs transition hover:border-indigo-400 hover:bg-indigo-50 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:border-indigo-500 dark:hover:bg-slate-700"
+              className="inline-flex min-h-10 min-w-9 items-center justify-center gap-1 rounded-md border border-border bg-card px-2 font-mono text-xs font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-8"
             >
               <span>{char}</span>
               {numberShortcuts && (
-                <kbd className="rounded bg-slate-100 px-1 text-[10px] font-bold text-slate-500 dark:bg-slate-700 dark:text-slate-300">
+                <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
                   {idx + 1}
                 </kbd>
               )}
@@ -413,18 +413,19 @@ export function GermanLetterSlots({
 
         <button
           type="button"
+          aria-pressed={numberShortcuts}
           disabled={disabled}
           onMouseDown={(e) => e.preventDefault()}
           onClick={() => setNumberShortcuts((v) => !v)}
-          className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-semibold transition ${
+          className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
             numberShortcuts
-              ? "border-indigo-300 bg-indigo-100/80 text-indigo-800 dark:border-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-300"
-              : "border-slate-200 bg-white text-slate-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400"
+              ? "border-accent/40 bg-accent-soft text-on-accent-soft"
+              : "border-border bg-card text-muted-foreground"
           }`}
           title="Toggle 1-7 number keys inserting ä, ö, ü, ß, Ä, Ö, Ü while typing"
         >
-          <Keyboard className="h-3 w-3" />
-          <span>1–7 Keys: {numberShortcuts ? "ON" : "OFF"}</span>
+          <Keyboard className="h-3 w-3" aria-hidden="true" />
+          <span>1–7: {numberShortcuts ? "ON" : "OFF"}</span>
         </button>
       </div>
     </div>

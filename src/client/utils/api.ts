@@ -1,5 +1,8 @@
 import type {
   CefrLevel,
+  LeaderboardPeriod,
+  LeaderboardResponse,
+  LeaderboardScope,
   MissedItemInput,
   ModuleStage,
   ModuleType,
@@ -123,5 +126,30 @@ export async function updateDailyGoalApi(
   return apiJson("/api/profile/goal", {
     method: "POST",
     body: JSON.stringify({ dailyGoalXp }),
+  });
+}
+
+export async function fetchLeaderboardApi(
+  scope: LeaderboardScope,
+  period: LeaderboardPeriod
+): Promise<LeaderboardResponse> {
+  const params = new URLSearchParams({ scope, period });
+  return apiJson(`/api/leaderboard?${params.toString()}`, { method: "GET" });
+}
+
+export async function addFriendApi(username: string): Promise<{
+  ok: true;
+  friend: { userId: string; displayName: string; username: string };
+}> {
+  return apiJson("/api/friends/add", {
+    method: "POST",
+    body: JSON.stringify({ username }),
+  });
+}
+
+export async function removeFriendApi(friendUserId: string): Promise<{ ok: true }> {
+  return apiJson("/api/friends/remove", {
+    method: "POST",
+    body: JSON.stringify({ friendUserId }),
   });
 }

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { ArrowLeft, BookOpen, CheckCircle2, XCircle } from "lucide-react";
+import { BookOpen, CheckCircle2, XCircle } from "lucide-react";
 import {
   PASS_THRESHOLD,
   type DifficultyTier,
@@ -7,6 +7,7 @@ import {
   type TopicContent,
 } from "../../shared/types.ts";
 import { ExplanationToggle } from "./ExplanationToggle.tsx";
+import { RunnerShell, TaskSwitcher } from "./RunnerShell.tsx";
 
 interface ReadingRunnerProps {
   topic: TopicContent;
@@ -19,6 +20,7 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
   const tasks = topic.reading?.[tier] ?? [];
   const [activeIdx, setActiveIdx] = useState(0);
   const [focusedQIdx, setFocusedQIdx] = useState(0);
+  const [mobilePane, setMobilePane] = useState<"passage" | "questions">("passage");
   const [selected, setSelected] = useState<Record<string, number>>({});
   const [submitted, setSubmitted] = useState(false);
 
@@ -101,146 +103,156 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
 
   if (!activeTask) {
     return (
-      <div className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+      <div className="mx-auto max-w-3xl rounded-2xl border border-border bg-card p-6">
         <button type="button" onClick={onBack} className="text-sm font-semibold underline">
           Back to Topic
         </button>
-        <p className="mt-4 text-sm text-slate-500">No reading tasks found for this tier.</p>
+        <p className="mt-4 text-sm text-muted-foreground">No reading tasks found for this tier.</p>
       </div>
     );
   }
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+    <RunnerShell
+      maxWidth="6xl"
+      onBack={onBack}
+      badgeText={`Lesen (Reading) • ${tier.toUpperCase()} • ${tasks.length} Tasks • ≥ ${PASS_THRESHOLD}%`}
+    >
+      <TaskSwitcher
+        items={tasks.map((t, idx) => ({
+          id: t.id,
+          label: `Question ${idx + 1} of ${tasks.length}`,
+          done: t.questions.every((q) => typeof selected[q.id] === "number"),
+        }))}
+        activeIdx={activeIdx}
+        onSelect={setActiveIdx}
+        shortcutHint="Shortcuts: 1–4 Answer • ←/→ Switch Task • Enter Next/Submit"
+      />
+
+      {/* Mobile <1024px Passage/Questions Toggle */}
+      <div className="grid grid-cols-2 gap-1 rounded-md border border-border bg-muted p-0.5 lg:hidden">
         <button
           type="button"
-          onClick={onBack}
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+          onClick={() => setMobilePane("passage")}
+          className={`min-h-9 rounded text-xs font-medium transition ${
+            mobilePane === "passage" ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
+          }`}
         >
-          <ArrowLeft className="h-4 w-4" />
-          <span>Back to Topic</span>
+          1. Passage
         </button>
-
-        <span className="rounded-xl bg-slate-200 px-3 py-1.5 font-mono text-xs font-bold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
-          Lesen (Reading) • {tier.toUpperCase()} • {tasks.length} Tasks • ≥ {PASS_THRESHOLD}%
-        </span>
+        <button
+          type="button"
+          onClick={() => setMobilePane("questions")}
+          className={`min-h-9 rounded text-xs font-medium transition ${
+            mobilePane === "questions" ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
+          }`}
+        >
+          2. Questions ({activeTask.questions.length})
+        </button>
       </div>
 
-      {/* Task Switcher */}
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
-          {tasks.map((t, idx) => {
-            const answered = t.questions.every((q) => typeof selected[q.id] === "number");
-            const isCurrent = idx === activeIdx;
-            return (
-              <button
-                key={t.id}
-                type="button"
-                onClick={() => setActiveIdx(idx)}
-                className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
-                  isCurrent
-                    ? "border-indigo-600 bg-indigo-600 text-white"
-                    : answered
-                      ? "border-emerald-300 bg-emerald-50 text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300"
-                      : "border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
-                }`}
-              >
-                <span>Question {idx + 1} of {tasks.length}</span>
-                {answered && <CheckCircle2 className="h-3.5 w-3.5" />}
-              </button>
-            );
-          })}
-        </div>
-        <span className="text-[11px] text-slate-500 dark:text-slate-400">
-          Shortcuts: 1–4 Answer • ←/→ Switch Task • Enter Next/Submit
-        </span>
-      </div>
-
-      <div className="grid gap-6 lg:grid-cols-12">
+      <div className="grid gap-4 lg:grid-cols-12">
         {/* Reading Passage */}
-        <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-7 dark:border-slate-800 dark:bg-slate-900">
-          <div className="inline-flex items-center gap-2 rounded-lg bg-indigo-50 px-3 py-1 text-xs font-bold text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">
-            <BookOpen className="h-3.5 w-3.5" />
+        <article
+          className={`min-w-0 rounded-lg border border-border bg-card p-3.5 sm:p-4 lg:col-span-7 lg:block ${
+            mobilePane === "passage" ? "block" : "hidden"
+          }`}
+        >
+          <div className="inline-flex items-center gap-1.5 rounded bg-muted px-2 py-0.5 text-[11px] font-medium text-foreground">
+            <BookOpen className="h-3 w-3 text-accent-bar" aria-hidden="true" />
             <span>{activeTask.formatLabel}</span>
           </div>
-          <h1 className="mt-3 text-2xl font-bold text-slate-900 dark:text-white">
+          <h1 className="mt-2 font-heading text-base font-semibold text-foreground sm:text-lg">
             {activeTask.title}
           </h1>
-          <div className="mt-4 space-y-4 whitespace-pre-line text-base leading-relaxed text-slate-800 dark:text-slate-200">
+          <div className="mt-2.5 max-w-[62ch] space-y-3 whitespace-pre-line text-[13px] leading-relaxed text-foreground sm:text-sm">
             {activeTask.passage}
           </div>
+
+          <button
+            type="button"
+            onClick={() => setMobilePane("questions")}
+            className="mt-4 inline-flex min-h-10 w-full items-center justify-center rounded-md bg-primary px-3 text-xs font-medium text-on-primary lg:hidden"
+          >
+            Answer Questions →
+          </button>
         </article>
 
         {/* Questions */}
-        <div className="space-y-4 lg:col-span-5">
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-            <h2 className="text-base font-bold text-slate-900 dark:text-white">
+        <div
+          className={`min-w-0 space-y-3 lg:col-span-5 lg:block ${
+            mobilePane === "questions" ? "block" : "hidden"
+          }`}
+        >
+          <div className="rounded-lg border border-border bg-card p-3.5 sm:p-4">
+            <h2 className="font-heading text-sm font-semibold text-foreground">
               Task {activeIdx + 1} Comprehension
             </h2>
-            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-              Complete all {tasks.length} reading tasks in this tier, then submit.
+            <p className="mt-0.5 text-[11px] text-muted-foreground">
+              Complete all {tasks.length} tasks, then submit.
             </p>
 
-            <div className="mt-4 space-y-5">
+            <div className="mt-3 space-y-3">
               {activeTask.questions.map((q, qIdx) => {
                 const userChoice = selected[q.id];
                 const isCorrect = submitted && userChoice === q.correctIndex;
                 const isFocused = !submitted && qIdx === focusedQIdx;
 
                 return (
-                  <div
+                  <fieldset
                     key={q.id}
-                    onClick={() => setFocusedQIdx(qIdx)}
-                    className={`rounded-2xl border p-4 transition ${
+                    onFocusCapture={() => setFocusedQIdx(qIdx)}
+                    className={`rounded-md border p-3 transition ${
                       isFocused
-                        ? "border-indigo-400 bg-indigo-50/30 dark:border-indigo-600 dark:bg-indigo-950/20"
-                        : "border-slate-200 bg-slate-50/70 dark:border-slate-800 dark:bg-slate-950/50"
+                        ? "border-accent-bar bg-muted/30"
+                        : "border-border bg-muted/20"
                     }`}
                   >
-                    <div className="flex items-center justify-between text-[11px] font-semibold text-slate-500">
-                      <span>Item {qIdx + 1}</span>
+                    <legend className="sr-only">{q.prompt}</legend>
+                    <div className="flex items-center justify-between text-[10px] font-medium text-muted-foreground">
+                      <span className="font-mono">Item {qIdx + 1}</span>
                       {isFocused && (
-                        <span className="text-indigo-600 dark:text-indigo-400">
-                          Active (Keys 1–4)
+                        <span className="hidden text-on-accent-soft md:inline">
+                          Keys 1–4
                         </span>
                       )}
                     </div>
-                    <p className="mt-1 text-sm font-bold text-slate-900 dark:text-white">
+                    <p className="mt-1 text-xs font-semibold text-foreground sm:text-sm">
                       {q.prompt}
                     </p>
 
-                    <div className="mt-3 space-y-2">
+                    <div className="mt-2 space-y-1.5">
                       {q.options.map((opt, optIdx) => {
                         const chosen = userChoice === optIdx;
                         const correct = optIdx === q.correctIndex;
 
                         let style =
-                          "border-slate-200 bg-white text-slate-800 hover:border-indigo-400 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200";
+                          "border-border bg-card text-foreground hover:border-foreground/30";
                         if (!submitted && chosen) {
                           style =
-                            "border-indigo-600 bg-indigo-50 text-indigo-900 ring-2 ring-indigo-500/20 dark:border-indigo-500 dark:bg-indigo-950/60 dark:text-indigo-100";
+                            "border-accent-bar bg-accent-soft/60 text-foreground ring-1 ring-accent-bar";
                         } else if (submitted && correct) {
                           style =
-                            "border-emerald-500 bg-emerald-50 text-emerald-900 dark:bg-emerald-950/50 dark:text-emerald-200";
+                            "border-accent bg-accent-soft text-on-accent-soft";
                         } else if (submitted && chosen && !correct) {
                           style =
-                            "border-rose-500 bg-rose-50 text-rose-900 dark:bg-rose-950/50 dark:text-rose-200";
+                            "border-destructive bg-destructive-soft text-on-destructive-soft";
                         }
 
                         return (
                           <button
                             key={optIdx}
                             type="button"
+                            aria-pressed={chosen}
                             disabled={submitted}
                             onClick={() => {
                               setFocusedQIdx(qIdx);
                               setSelected((prev) => ({ ...prev, [q.id]: optIdx }));
                             }}
-                            className={`flex w-full items-center gap-2 rounded-xl border px-3.5 py-2.5 text-left text-xs font-semibold transition sm:text-sm ${style}`}
+                            className={`flex min-h-10 w-full items-center gap-2 rounded-md border px-2.5 py-1.5 text-left text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-9 ${style}`}
                           >
                             {isFocused && (
-                              <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-300">
+                              <kbd className="hidden rounded bg-muted px-1 py-0.2 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
                                 {optIdx + 1}
                               </kbd>
                             )}
@@ -252,43 +264,44 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
 
                     {submitted && (
                       <div
-                        className={`mt-3 rounded-xl p-2.5 text-xs ${
+                        aria-live="polite"
+                        className={`mt-2.5 rounded-md p-2 text-xs ${
                           isCorrect
-                            ? "bg-emerald-50 text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200"
-                            : "bg-rose-50 text-rose-900 dark:bg-rose-950/40 dark:text-rose-200"
+                            ? "bg-accent-soft text-on-accent-soft"
+                            : "bg-destructive-soft text-on-destructive-soft"
                         }`}
                       >
-                        <div className="flex items-center gap-1.5 font-bold">
+                        <div className="flex items-center gap-1 font-semibold">
                           {isCorrect ? (
-                            <CheckCircle2 className="h-4 w-4" />
+                            <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
                           ) : (
-                            <XCircle className="h-4 w-4" />
+                            <XCircle className="h-3.5 w-3.5" aria-hidden="true" />
                           )}
                           <span>{isCorrect ? "Richtig!" : "Falsch"}</span>
                         </div>
-                        <ExplanationToggle enableShortcutKey={false} className="mt-2.5">
+                        <ExplanationToggle enableShortcutKey={false} className="mt-2">
                           <p>{q.explanation}</p>
                           {q.evidenceQuote && (
-                            <p className="mt-1.5 italic opacity-85">
+                            <p className="mt-1 italic opacity-85">
                               Text evidence: "{q.evidenceQuote}"
                             </p>
                           )}
                         </ExplanationToggle>
                       </div>
                     )}
-                  </div>
+                  </fieldset>
                 );
               })}
             </div>
 
-            <div className="mt-5 flex items-center justify-between gap-2">
+            <div className="mt-3.5 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
               {activeIdx < tasks.length - 1 && (
                 <button
                   type="button"
                   onClick={() => setActiveIdx((i) => Math.min(tasks.length - 1, i + 1))}
-                  className="rounded-xl border border-slate-200 bg-slate-100 px-4 py-2.5 text-xs font-bold text-slate-800 hover:bg-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                  className="min-h-10 w-full rounded-md border border-border bg-muted px-3 text-xs font-medium text-foreground hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto"
                 >
-                  Next Question ({activeIdx + 2}/{tasks.length}) →
+                  Next ({activeIdx + 2}/{tasks.length}) →
                 </button>
               )}
 
@@ -297,15 +310,15 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
                   type="button"
                   disabled={!allAnswered}
                   onClick={() => void handleSubmit()}
-                  className="ml-auto rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
+                  className="min-h-10 w-full rounded-md bg-primary px-4 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
                 >
-                  Submit All {tasks.length} Questions
+                  Submit All {tasks.length} Tasks
                 </button>
               )}
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </RunnerShell>
   );
 }

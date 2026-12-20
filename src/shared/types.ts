@@ -230,6 +230,7 @@ export interface UserProfile {
   id: string;
   email: string;
   displayName: string;
+  username: string | null;
   xp: number;
   streakCount: number;
   longestStreak: number;
@@ -237,6 +238,29 @@ export interface UserProfile {
   dailyXpEarned: number;
   lastActiveDate: string | null;
   isGuest?: boolean;
+}
+
+export type LeaderboardScope = "global" | "friends";
+export type LeaderboardPeriod = "daily" | "weekly" | "monthly";
+
+export interface LeaderboardEntry {
+  rank: number;
+  userId: string;
+  displayName: string;
+  username: string;
+  periodXp: number;
+  totalXp: number;
+  streakCount: number;
+  isCurrentUser: boolean;
+  isFriend: boolean;
+}
+
+export interface LeaderboardResponse {
+  scope: LeaderboardScope;
+  period: LeaderboardPeriod;
+  periodStartIso: string;
+  entries: LeaderboardEntry[];
+  myEntry: LeaderboardEntry | null;
 }
 
 export interface AchievementBadge {
@@ -253,6 +277,7 @@ export interface UserProgressSnapshot {
   achievements: AchievementBadge[];
   learnedVocab: LearnedVocabRecord[];
   queueStates: UnitQueueState[];
+  masteredTranslationIds?: string[];
 }
 
 export interface MissedItemInput {

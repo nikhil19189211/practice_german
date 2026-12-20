@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
-  ArrowLeft,
   CheckCircle2,
   Lightbulb,
   ShieldCheck,
@@ -17,6 +16,7 @@ import type {
 import { speakGermanText } from "../utils/speech.ts";
 import { ExplanationToggle } from "./ExplanationToggle.tsx";
 import { GermanLetterSlots } from "./GermanLetterSlots.tsx";
+import { RunnerShell } from "./RunnerShell.tsx";
 
 interface TranslationRunnerProps {
   topic: TopicContent;
@@ -262,104 +262,100 @@ export function TranslationRunner({
   );
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <button
-          type="button"
-          onClick={handleSaveAndBack}
-          disabled={savingExit}
-          className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          <span>{savingExit ? "Saving..." : "Save & Back"}</span>
-        </button>
-
-        <span className="rounded-xl bg-slate-200 px-3 py-1.5 font-mono text-xs font-bold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
-          Sentence Translation (EN → DE) • {tier.toUpperCase()}
-        </span>
-      </div>
-
+    <RunnerShell
+      maxWidth="4xl"
+      onBack={handleSaveAndBack}
+      backLabel={savingExit ? "Saving..." : "Save & Back"}
+      backDisabled={savingExit}
+      badgeText={`Translation (EN → DE) • ${tier.toUpperCase()}`}
+    >
       {/* Learned-Vocab Notice when opening Translation before finishing Vocab */}
       {unlockedItems.length === 0 && tierItems.length > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-300 bg-amber-50 p-4 text-xs text-amber-950 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+        <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-lg border border-amber-400/50 bg-warning-soft p-3 text-xs text-on-warning-soft">
           <div>
-            <strong>Vocab Not Learned Yet:</strong> Sentences in this section use words from{" "}
-            <strong>{topic.titleDe}</strong> that are not in your Learned Vocab list yet. You can
-            complete Vocab first or preview all {tierItems.length} sentences now.
+            <strong>Vocab Not Learned Yet:</strong> Sentences use words from{" "}
+            <strong>{topic.titleDe}</strong> not in your Learned Vocab list yet.
           </div>
           {onGoToVocab && (
             <button
               type="button"
               onClick={onGoToVocab}
-              className="rounded-xl bg-amber-600 px-3 py-1.5 font-bold text-white hover:bg-amber-700"
+              className="min-h-9 rounded-md bg-amber-600 px-3 text-xs font-medium text-white hover:bg-amber-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
             >
-              Go to Vocab First
+              Go to Vocab
             </button>
           )}
         </div>
       )}
 
       {/* Mastery Queue Progress */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-slate-600 dark:text-slate-300">
+      <div className="rounded-lg border border-border bg-card p-3">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
           <span>
-            Mastered: <strong className="text-emerald-600 dark:text-emerald-400">{masteredIds.length}</strong> / {activeItems.length} sentences
+            Mastered: <strong className="font-mono text-on-accent-soft">{masteredIds.length}</strong> / {activeItems.length}
           </span>
           <span>
-            Remaining in queue: <strong className="text-amber-600 dark:text-amber-400">{queue.length}</strong>
+            Queue: <strong className="font-mono text-foreground">{queue.length}</strong>
           </span>
         </div>
-        <div className="mt-2 h-2.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+        <div
+          role="progressbar"
+          aria-label="Translation mastery progress"
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={progressPct}
+          className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-muted"
+        >
           <div
-            className="h-full rounded-full bg-indigo-600 transition-all"
+            className="h-full rounded-full bg-accent-bar transition-all"
             style={{ width: `${progressPct}%` }}
           />
         </div>
-        <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-slate-400">
-          <span className="inline-flex items-center gap-1 text-emerald-700 dark:text-emerald-400">
-            <ShieldCheck className="h-3.5 w-3.5" />
+        <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-foreground">
+          <span className="inline-flex items-center gap-1 text-on-accent-soft">
+            <ShieldCheck className="h-3.5 w-3.5 text-accent-bar" aria-hidden="true" />
             {unlockedItems.length > 0 && !allowUnlearnedPractice
-              ? "Using your learned vocabulary & cumulative grammar concepts"
-              : "Practicing full sentence pool"}
+              ? "Learned vocabulary & cumulative grammar"
+              : "Full sentence pool"}
           </span>
           {gatedCount > 0 && unlockedItems.length > 0 && (
             <button
               type="button"
               onClick={() => setAllowUnlearnedPractice((v) => !v)}
-              className="font-semibold text-amber-700 underline dark:text-amber-400"
+              className="font-medium text-on-warning-soft underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               {allowUnlearnedPractice
-                ? `Filter to learned vocab only (${unlockedItems.length})`
-                : `${gatedCount} more available after Vocab — Unlock all anyway`}
+                ? `Filter to learned vocab (${unlockedItems.length})`
+                : `Unlock ${gatedCount} more`}
             </button>
           )}
         </div>
       </div>
 
       {currentItem && (
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+        <div className="rounded-lg border border-border bg-card p-3.5 sm:p-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-md bg-indigo-100 px-2.5 py-0.5 text-xs font-semibold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
+            <span className="rounded bg-muted px-2 py-0.5 font-mono text-[11px] font-medium text-foreground">
               {currentItem.keyGrammarPoint}
             </span>
             <button
               type="button"
               onClick={() => setHintShown((v) => !v)}
-              className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 hover:underline dark:text-amber-400"
+              className="inline-flex min-h-9 items-center gap-1 rounded-md px-2 text-xs font-medium text-on-warning-soft hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
             >
-              <Lightbulb className="h-3.5 w-3.5" />
-              <span>{hintShown ? "Hide Grammar Hint" : "Grammar Hint"}</span>
-              <kbd className="rounded bg-amber-100 px-1 text-[10px] font-bold text-amber-800 dark:bg-amber-950 dark:text-amber-300">
+              <Lightbulb className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{hintShown ? "Hide Hint" : "Hint"}</span>
+              <kbd className="hidden rounded bg-warning-soft px-1 text-[10px] font-semibold text-on-warning-soft md:inline-block">
                 Alt+H
               </kbd>
             </button>
           </div>
 
-          <h2 className="mt-3 text-xl font-bold text-slate-900 dark:text-white">
+          <h2 className="mt-2.5 font-heading text-sm font-semibold text-foreground sm:text-base">
             {currentItem.english}
           </h2>
 
-          <div className="mt-5">
+          <div className="mt-3.5">
             <GermanLetterSlots
               key={`${currentItem.id}-${roundIdx}`}
               variant="dash"
@@ -378,33 +374,34 @@ export function TranslationRunner({
           </div>
 
           {hintShown && (
-            <p className="mt-3 rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-900 dark:bg-amber-950/40 dark:text-amber-200">
-              <strong>Grammar Hint:</strong> {currentItem.grammarHint}
+            <p className="mt-2.5 rounded-md border border-amber-400/40 bg-warning-soft px-2.5 py-1.5 text-xs text-on-warning-soft">
+              <strong>Hint:</strong> {currentItem.grammarHint}
             </p>
           )}
 
           {evaluation && (
             <div
-              className={`mt-5 rounded-2xl border p-4 ${
+              aria-live="polite"
+              className={`mt-3.5 rounded-md border p-3 ${
                 evaluation.isCorrect
-                  ? "border-emerald-300 bg-emerald-50 text-emerald-950 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200"
-                  : "border-rose-300 bg-rose-50 text-rose-950 dark:border-rose-800 dark:bg-rose-950/40 dark:text-rose-200"
+                  ? "border-accent/40 bg-accent-soft text-on-accent-soft"
+                  : "border-destructive/40 bg-destructive-soft text-on-destructive-soft"
               }`}
             >
-              <div className="flex items-start justify-between gap-3">
-                <div className="flex items-start gap-2.5">
+              <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start sm:justify-between">
+                <div className="flex items-start gap-2">
                   {evaluation.isCorrect ? (
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-bar" aria-hidden="true" />
                   ) : (
-                    <XCircle className="mt-0.5 h-5 w-5 shrink-0 text-rose-600" />
+                    <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
                   )}
                   <div>
-                    <p className="text-sm font-bold">
+                    <p className="text-xs font-semibold sm:text-sm">
                       {evaluation.isCorrect ? "Right!" : "Wrong"} — {evaluation.matchedAnswer}
                     </p>
                     <ExplanationToggle
                       key={`${currentItem.id}-${attemptsCount}`}
-                      className="mt-2.5"
+                      className="mt-2"
                     >
                       <p>
                         {evaluation.isCorrect
@@ -418,11 +415,11 @@ export function TranslationRunner({
                 <button
                   type="button"
                   onClick={() => speakGermanText(evaluation.matchedAnswer)}
-                  className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-white/80 px-2.5 py-1 text-xs font-semibold text-slate-800 dark:bg-slate-900 dark:text-slate-200"
+                  className="inline-flex min-h-9 shrink-0 items-center gap-1 self-start rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
                 >
-                  <Volume2 className="h-3.5 w-3.5" />
+                  <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Hear</span>
-                  <kbd className="rounded bg-slate-100 px-1 text-[10px] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-400">
+                  <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
                     L
                   </kbd>
                 </button>
@@ -430,8 +427,8 @@ export function TranslationRunner({
             </div>
           )}
 
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-            <span className="text-[11px] text-slate-500 dark:text-slate-400">
+          <div className="mt-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+            <span className="hidden text-[11px] text-muted-foreground md:inline">
               Shortcuts: 1–7 ä/ö/ü/ß/Ä/Ö/Ü • Enter Check/Next • Alt+H Hint • E Explanation
             </span>
 
@@ -440,10 +437,10 @@ export function TranslationRunner({
                 type="button"
                 disabled={!input.trim()}
                 onClick={handleCheck}
-                className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-6 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-50"
+                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-primary px-4 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
               >
                 <span>Check Translation</span>
-                <kbd className="rounded bg-indigo-500 px-1.5 py-0.5 font-mono text-[10px] text-indigo-100">
+                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
                   ↵
                 </kbd>
               </button>
@@ -451,14 +448,14 @@ export function TranslationRunner({
               <button
                 type="button"
                 onClick={() => void handleNext()}
-                className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-6 py-2.5 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-500"
+                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-accent px-4 text-xs font-medium text-on-accent transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
               >
                 <span>
                   {queue.length === 1 && evaluation.isCorrect
                     ? "Finish Translation Tier"
                     : "Next Sentence →"}
                 </span>
-                <kbd className="rounded bg-emerald-500 px-1.5 py-0.5 font-mono text-[10px] text-emerald-50">
+                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
                   ↵
                 </kbd>
               </button>
@@ -466,6 +463,6 @@ export function TranslationRunner({
           </div>
         </div>
       )}
-    </div>
+    </RunnerShell>
   );
 }

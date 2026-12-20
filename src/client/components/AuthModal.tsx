@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import { ShieldCheck, X } from "lucide-react";
 import { loginUser, registerUser } from "../utils/api.ts";
 import { clearGuestSnapshot } from "../utils/guestStore.ts";
@@ -25,6 +25,57 @@ export function AuthModal({
   const [displayName, setDisplayName] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
+
+  const dialogRef = useRef<HTMLDivElement | null>(null);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    if (!isOpen) {
+      setPassword("");
+      setError(null);
+      return;
+    }
+    previousFocusRef.current = document.activeElement as HTMLElement | null;
+
+    const focusFirst = () => {
+      const firstInput = dialogRef.current?.querySelector<HTMLElement>(
+        'input:not([disabled]), button:not([disabled]), [tabindex]:not([tabindex="-1"])'
+      );
+      firstInput?.focus();
+    };
+    requestAnimationFrame(focusFirst);
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        onClose();
+        return;
+      }
+      if (e.key === "Tab" && dialogRef.current) {
+        const focusables = Array.from(
+          dialogRef.current.querySelectorAll<HTMLElement>(
+            'button:not([disabled]), input:not([disabled]), [href], [tabindex]:not([tabindex="-1"])'
+          )
+        );
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      previousFocusRef.current?.focus();
+    };
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
@@ -56,23 +107,26 @@ export function AuthModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-3"
       role="dialog"
       aria-modal="true"
       aria-labelledby="auth-modal-title"
     >
-      <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-xl dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-start justify-between gap-4">
-          <div className="flex items-center gap-2.5">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600/10 text-indigo-600 dark:text-indigo-400">
-              <ShieldCheck className="h-5 w-5" />
+      <div
+        ref={dialogRef}
+        className="w-full max-w-sm rounded-lg border border-border bg-card p-4 shadow-sm"
+      >
+        <div className="flex items-start justify-between gap-3">
+          <div className="flex items-center gap-2">
+            <div className="flex h-8 w-8 items-center justify-center rounded-md bg-muted text-foreground">
+              <ShieldCheck className="h-4 w-4 text-accent-bar" aria-hidden="true" />
             </div>
             <div>
-              <h2 id="auth-modal-title" className="text-lg font-bold text-slate-900 dark:text-white">
-                {mode === "register" ? "Create Free GoetheMeister Account" : "Welcome Back"}
+              <h2 id="auth-modal-title" className="font-heading text-sm font-semibold text-foreground">
+                {mode === "register" ? "Create Sprachwerk Account" : "Sign In"}
               </h2>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                Synced securely to Cloudflare D1 across A1–C2
+              <p className="text-[11px] text-muted-foreground">
+                Synced to Cloudflare D1 (A1–C2)
               </p>
             </div>
           </div>
@@ -80,35 +134,35 @@ export function AuthModal({
             type="button"
             onClick={onClose}
             aria-label="Close modal"
-            className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 dark:hover:bg-slate-800"
+            className="inline-flex min-h-10 min-w-10 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 sm:w-7 sm:min-w-0"
           >
-            <X className="h-5 w-5" />
+            <X className="h-4 w-4" aria-hidden="true" />
           </button>
         </div>
 
         {initialReason && (
-          <div className="mt-4 rounded-xl border border-indigo-200 bg-indigo-50 px-3.5 py-2.5 text-xs font-medium text-indigo-900 dark:border-indigo-900/60 dark:bg-indigo-950/40 dark:text-indigo-200">
+          <div className="mt-3 rounded-md border border-border bg-muted px-3 py-2 text-xs text-foreground">
             {initialReason}
           </div>
         )}
 
         {mode === "register" && guestProgress.length > 0 && (
-          <div className="mt-3 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-2 text-xs text-emerald-800 dark:border-emerald-900/60 dark:bg-emerald-950/40 dark:text-emerald-300">
-            Your A1 Topic 1 guest progress ({guestProgress.length} completed step entries) will automatically transfer into your new account.
+          <div className="mt-2.5 rounded-md border border-accent/30 bg-accent-soft px-3 py-2 text-xs text-on-accent-soft">
+            Guest progress ({guestProgress.length} completed entries) transfers automatically.
           </div>
         )}
 
-        <div className="mt-4 grid grid-cols-2 gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
+        <div className="mt-3 grid grid-cols-2 gap-1 rounded-md border border-border bg-muted p-0.5">
           <button
             type="button"
             onClick={() => {
               setMode("register");
               setError(null);
             }}
-            className={`rounded-lg py-1.5 text-xs font-semibold transition ${
+            className={`min-h-9 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
               mode === "register"
-                ? "bg-white text-slate-900 shadow-xs dark:bg-slate-900 dark:text-white"
-                : "text-slate-600 dark:text-slate-400"
+                ? "bg-card text-foreground shadow-2xs"
+                : "text-muted-foreground hover:text-foreground"
             }`}
           >
             Create Account
@@ -119,23 +173,24 @@ export function AuthModal({
               setMode("login");
               setError(null);
             }}
-            className={`rounded-lg py-1.5 text-xs font-semibold transition ${
+            className={`min-h-9 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
               mode === "login"
-                ? "bg-white text-slate-900 shadow-xs dark:bg-slate-900 dark:text-white"
-                : "text-slate-600 dark:text-slate-400"
+                ? "bg-card text-foreground shadow-2xs"
+                : "text-muted-foreground hover:text-foreground"
             }`}
           >
             Sign In
           </button>
         </div>
 
-        <form onSubmit={handleSubmit} className="mt-4 space-y-3.5">
+        <form onSubmit={handleSubmit} className="mt-3 space-y-2.5">
           {mode === "register" && (
             <div>
-              <label className="mb-1 block text-xs font-semibold text-slate-700 dark:text-slate-300">
+              <label htmlFor="auth-display-name" className="mb-1 block text-[11px] font-medium text-foreground">
                 Learner Name
               </label>
               <input
+                id="auth-display-name"
                 type="text"
                 required
                 minLength={2}
@@ -143,42 +198,47 @@ export function AuthModal({
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
                 placeholder="e.g. Nikhil"
-                className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
               />
             </div>
           )}
 
           <div>
-            <label className="mb-1 block text-xs font-semibold text-slate-700 dark:text-slate-300">
+            <label htmlFor="auth-email" className="mb-1 block text-[11px] font-medium text-foreground">
               Email Address
             </label>
             <input
+              id="auth-email"
               type="email"
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+              className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
             />
           </div>
 
           <div>
-            <label className="mb-1 block text-xs font-semibold text-slate-700 dark:text-slate-300">
+            <label htmlFor="auth-password" className="mb-1 block text-[11px] font-medium text-foreground">
               Password (min. 8 characters)
             </label>
             <input
+              id="auth-password"
               type="password"
               required
               minLength={8}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"
-              className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+              className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
             />
           </div>
 
           {error && (
-            <div className="rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs font-medium text-rose-700 dark:border-rose-900 dark:bg-rose-950/40 dark:text-rose-300">
+            <div
+              role="alert"
+              className="rounded-md border border-destructive/30 bg-destructive-soft px-2.5 py-1.5 text-xs font-medium text-on-destructive-soft"
+            >
               {error}
             </div>
           )}
@@ -186,12 +246,12 @@ export function AuthModal({
           <button
             type="submit"
             disabled={submitting}
-            className="w-full rounded-xl bg-indigo-600 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 disabled:opacity-60"
+            className="min-h-10 w-full rounded-md bg-primary px-3 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:h-9 sm:min-h-0"
           >
             {submitting
               ? "Saving..."
               : mode === "register"
-                ? "Create Account & Unlock Full Path"
+                ? "Create Account & Unlock Path"
                 : "Sign In & Restore Progress"}
           </button>
         </form>
