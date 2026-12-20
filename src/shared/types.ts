@@ -263,6 +263,35 @@ export interface LeaderboardResponse {
   myEntry: LeaderboardEntry | null;
 }
 
+export type FriendRelationStatus =
+  | "none"
+  | "pending_sent"
+  | "pending_received"
+  | "friends";
+
+export interface FriendSearchResult {
+  userId: string;
+  displayName: string;
+  username: string;
+  streakCount: number;
+  totalXp: number;
+  relation: FriendRelationStatus;
+}
+
+export interface FriendRequestItem {
+  userId: string;
+  displayName: string;
+  username: string;
+  streakCount: number;
+  totalXp: number;
+  createdAt: string;
+}
+
+export interface FriendRequestsResponse {
+  incoming: FriendRequestItem[];
+  outgoing: FriendRequestItem[];
+}
+
 export interface AchievementBadge {
   id: string;
   title: string;
@@ -278,6 +307,7 @@ export interface UserProgressSnapshot {
   learnedVocab: LearnedVocabRecord[];
   queueStates: UnitQueueState[];
   masteredTranslationIds?: string[];
+  pendingFriendRequests?: number;
 }
 
 export interface MissedItemInput {

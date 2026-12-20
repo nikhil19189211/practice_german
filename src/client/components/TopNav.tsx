@@ -4,6 +4,7 @@ import type { UserProfile } from "../../shared/types.ts";
 interface TopNavProps {
   user: UserProfile;
   weakCount: number;
+  pendingFriendRequests?: number;
   darkMode: boolean;
   onToggleDark: () => void;
   onOpenLeaderboard: () => void;
@@ -26,6 +27,7 @@ function SprachwerkMark() {
 export function TopNav({
   user,
   weakCount,
+  pendingFriendRequests = 0,
   darkMode,
   onToggleDark,
   onOpenLeaderboard,
@@ -84,12 +86,17 @@ export function TopNav({
           <button
             type="button"
             onClick={onOpenLeaderboard}
-            aria-label="Leaderboard"
+            aria-label={`Leaderboard${pendingFriendRequests > 0 ? `, ${pendingFriendRequests} friend requests` : ""}`}
             title="Global & Friends Leaderboard"
-            className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-2.5"
+            className="relative inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-2.5"
           >
             <Medal className="h-3.5 w-3.5 shrink-0 text-accent-bar" aria-hidden="true" />
             <span className="hidden sm:inline">Ranks</span>
+            {pendingFriendRequests > 0 && (
+              <span className="rounded bg-accent px-1 py-0.2 font-mono text-[10px] font-semibold text-on-accent">
+                {pendingFriendRequests}
+              </span>
+            )}
           </button>
 
           <button

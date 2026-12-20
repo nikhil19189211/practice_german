@@ -1,5 +1,7 @@
 import type {
   CefrLevel,
+  FriendRequestsResponse,
+  FriendSearchResult,
   LeaderboardPeriod,
   LeaderboardResponse,
   LeaderboardScope,
@@ -137,13 +139,44 @@ export async function fetchLeaderboardApi(
   return apiJson(`/api/leaderboard?${params.toString()}`, { method: "GET" });
 }
 
-export async function addFriendApi(username: string): Promise<{
+export async function searchFriendsApi(
+  query: string
+): Promise<{ results: FriendSearchResult[] }> {
+  const params = new URLSearchParams({ q: query });
+  return apiJson(`/api/friends/search?${params.toString()}`, { method: "GET" });
+}
+
+export async function fetchFriendRequestsApi(): Promise<FriendRequestsResponse> {
+  return apiJson("/api/friends/requests", { method: "GET" });
+}
+
+export async function sendFriendRequestApi(username: string): Promise<{
   ok: true;
+  status: "pending" | "accepted";
   friend: { userId: string; displayName: string; username: string };
 }> {
-  return apiJson("/api/friends/add", {
+  return apiJson("/api/friends/request", {
     method: "POST",
     body: JSON.stringify({ username }),
+  });
+}
+
+export async function respondFriendRequestApi(
+  requesterUserId: string,
+  action: "accept" | "decline"
+): Promise<{ ok: true }> {
+  return apiJson("/api/friends/respond", {
+    method: "POST",
+    body: JSON.stringify({ requesterUserId, action }),
+  });
+}
+
+export async function cancelFriendRequestApi(
+  targetUserId: string
+): Promise<{ ok: true }> {
+  return apiJson("/api/friends/cancel", {
+    method: "POST",
+    body: JSON.stringify({ targetUserId }),
   });
 }
 

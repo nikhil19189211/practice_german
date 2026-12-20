@@ -479,6 +479,7 @@ export function App() {
       <TopNav
         user={snapshot.user}
         weakCount={snapshot.weakItems.length}
+        pendingFriendRequests={snapshot.pendingFriendRequests ?? 0}
         darkMode={darkMode}
         onToggleDark={() => setDarkMode((d) => !d)}
         onOpenLeaderboard={() => navigate({ kind: "leaderboard" })}
@@ -528,6 +529,13 @@ export function App() {
             onOpenAuth={(reason) => {
               setAuthReason(reason);
               setAuthModalOpen(true);
+            }}
+            onSyncSnapshot={() => {
+              void fetchSession().then((res) => {
+                if (res.authenticated && res.snapshot) {
+                  setSnapshot(res.snapshot);
+                }
+              });
             }}
           />
         ) : view.kind === "topic" && loadedTopic ? (

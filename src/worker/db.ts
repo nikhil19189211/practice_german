@@ -13,6 +13,10 @@ import {
   PASS_THRESHOLD,
   type AchievementBadge,
   type CefrLevel,
+  type FriendRelationStatus,
+  type FriendRequestItem,
+  type FriendRequestsResponse,
+  type FriendSearchResult,
   type LeaderboardEntry,
   type LeaderboardPeriod,
   type LeaderboardResponse,
@@ -228,7 +232,7 @@ export async function getUserSnapshot(
     await ensureUserHasUsername(db, userRow);
   }
 
-  const [progressRes, weakRes, badgeRes, learnedRes, queueRes] = await Promise.all([
+  const [progressRes, weakRes, badgeRes, learnedRes, queueRes, pendingReqRes] = await Promise.all([
     db
       .prepare(
         `SELECT level, topic_id, module_type, tier, best_score, passed, attempts, updated_at
@@ -262,6 +266,12 @@ export async function getUserSnapshot(
       )
       .bind(userId)
       .all<QueueStateRow>(),
+    db
+      .prepare(
+        `SELECT COUNT(*) AS cnt FROM friendships WHERE friend_id = ? AND status = 'pending'`
+      )
+      .bind(userId)
+      .first<{ cnt: number }>(),
   ]);
 
   const progress: ProgressRecord[] = progressRes.results.map((r) => ({
@@ -329,6 +339,7 @@ export async function getUserSnapshot(
     achievements,
     learnedVocab,
     queueStates,
+    pendingFriendRequests: pendingReqRes?.cnt ?? 0,
   };
 }
 
@@ -832,7 +843,11 @@ export async function getLeaderboard(
                u.id = ?
                OR EXISTS (
                  SELECT 1 FROM friendships f
-                 WHERE f.user_id = ? AND f.friend_id = u.id
+                 WHERE f.status = 'accepted'
+                   AND (
+                     (f.user_id = ? AND f.friend_id = u.id)
+                     OR (f.friend_id = ? AND f.user_id = u.id)
+                   )
                )
              )
            GROUP BY u.id
@@ -850,7 +865,7 @@ export async function getLeaderboard(
          ORDER BY rank ASC
          LIMIT ?`
       )
-      .bind(viewerId, periodStartIso, viewerId, viewerId, limit)
+      .bind(viewerId, periodStartIso, viewerId, viewerId, viewerId, limit)
       .all<LeaderboardSqlRow>();
 
     const entries = friendsRes.results.map((r) => mapLeaderboardRow(r, params.viewerUserId));
@@ -877,12 +892,16 @@ export async function getLeaderboard(
            COALESCE(SUM(xe.xp), 0) AS period_xp,
            u.xp AS total_xp,
            u.streak_count,
-           CASE WHEN f.friend_id IS NOT NULL THEN 1 ELSE 0 END AS is_friend
+           CASE
+             WHEN EXISTS (
+               SELECT 1 FROM friendships f
+               WHERE f.status = 'accepted'
+                 AND ((f.user_id = ? AND f.friend_id = u.id) OR (f.friend_id = ? AND f.user_id = u.id))
+             ) THEN 1 ELSE 0
+           END AS is_friend
          FROM users u
          LEFT JOIN xp_events xe
            ON xe.user_id = u.id AND xe.created_at >= ?
-         LEFT JOIN friendships f
-           ON f.user_id = ? AND f.friend_id = u.id
          WHERE u.username IS NOT NULL
          GROUP BY u.id
        )
@@ -891,7 +910,7 @@ export async function getLeaderboard(
        WHERE rank <= ? OR user_id = ?
        ORDER BY rank ASC`
     )
-    .bind(periodStartIso, viewerId, limit, viewerId)
+    .bind(viewerId, viewerId, periodStartIso, limit, viewerId)
     .all<LeaderboardSqlRow>();
 
   const mapped = globalRes.results.map((r) => mapLeaderboardRow(r, params.viewerUserId));
@@ -907,12 +926,138 @@ export async function getLeaderboard(
   };
 }
 
-export async function addFriendByUsername(
+export async function searchUsersByUsername(
   db: D1Database,
-  userId: string,
+  viewerId: string,
+  rawQuery: string
+): Promise<FriendSearchResult[]> {
+  const cleaned = rawQuery.trim();
+  if (cleaned.length < 2) return [];
+
+  const escaped = cleaned.replace(/[\\%_]/g, "\\$&");
+  const pattern = `%${escaped}%`;
+
+  const res = await db
+    .prepare(
+      `SELECT
+         u.id AS user_id,
+         u.display_name,
+         u.username,
+         u.streak_count,
+         u.xp AS total_xp,
+         (
+           SELECT
+             CASE
+               WHEN f.status = 'accepted' THEN 'friends'
+               WHEN f.user_id = ? AND f.status = 'pending' THEN 'pending_sent'
+               WHEN f.friend_id = ? AND f.status = 'pending' THEN 'pending_received'
+               ELSE 'none'
+             END
+           FROM friendships f
+           WHERE (f.user_id = ? AND f.friend_id = u.id)
+              OR (f.friend_id = ? AND f.user_id = u.id)
+           LIMIT 1
+         ) AS relation
+       FROM users u
+       WHERE u.id != ?
+         AND u.username IS NOT NULL
+         AND LOWER(u.username) LIKE LOWER(?) ESCAPE '\\'
+       ORDER BY (LOWER(u.username) = LOWER(?)) DESC, u.xp DESC, u.created_at ASC
+       LIMIT 8`
+    )
+    .bind(viewerId, viewerId, viewerId, viewerId, viewerId, pattern, cleaned)
+    .all<{
+      user_id: string;
+      display_name: string;
+      username: string;
+      streak_count: number;
+      total_xp: number;
+      relation: FriendRelationStatus | null;
+    }>();
+
+  return res.results.map((r) => ({
+    userId: r.user_id,
+    displayName: r.display_name,
+    username: r.username,
+    streakCount: r.streak_count,
+    totalXp: r.total_xp,
+    relation: r.relation ?? "none",
+  }));
+}
+
+export async function getFriendRequests(
+  db: D1Database,
+  userId: string
+): Promise<FriendRequestsResponse> {
+  const [incomingRes, outgoingRes] = await Promise.all([
+    db
+      .prepare(
+        `SELECT u.id AS user_id, u.display_name, u.username, u.streak_count, u.xp AS total_xp, f.created_at
+         FROM friendships f
+         JOIN users u ON u.id = f.user_id
+         WHERE f.friend_id = ? AND f.status = 'pending'
+         ORDER BY f.created_at DESC`
+      )
+      .bind(userId)
+      .all<{
+        user_id: string;
+        display_name: string;
+        username: string;
+        streak_count: number;
+        total_xp: number;
+        created_at: string;
+      }>(),
+    db
+      .prepare(
+        `SELECT u.id AS user_id, u.display_name, u.username, u.streak_count, u.xp AS total_xp, f.created_at
+         FROM friendships f
+         JOIN users u ON u.id = f.friend_id
+         WHERE f.user_id = ? AND f.status = 'pending'
+         ORDER BY f.created_at DESC`
+      )
+      .bind(userId)
+      .all<{
+        user_id: string;
+        display_name: string;
+        username: string;
+        streak_count: number;
+        total_xp: number;
+        created_at: string;
+      }>(),
+  ]);
+
+  const mapItem = (r: {
+    user_id: string;
+    display_name: string;
+    username: string;
+    streak_count: number;
+    total_xp: number;
+    created_at: string;
+  }): FriendRequestItem => ({
+    userId: r.user_id,
+    displayName: r.display_name,
+    username: r.username,
+    streakCount: r.streak_count,
+    totalXp: r.total_xp,
+    createdAt: r.created_at,
+  });
+
+  return {
+    incoming: incomingRes.results.map(mapItem),
+    outgoing: outgoingRes.results.map(mapItem),
+  };
+}
+
+export async function sendFriendRequestByUsername(
+  db: D1Database,
+  senderId: string,
   rawUsername: string
 ): Promise<
-  | { ok: true; friend: { userId: string; displayName: string; username: string } }
+  | {
+      ok: true;
+      status: "pending" | "accepted";
+      friend: { userId: string; displayName: string; username: string };
+    }
   | { ok: false; status: number; error: string }
 > {
   const cleaned = rawUsername.trim();
@@ -936,17 +1081,56 @@ export async function addFriendByUsername(
   if (!target) {
     return { ok: false, status: 404, error: `User "${cleaned}" not found.` };
   }
-  if (target.id === userId) {
-    return { ok: false, status: 400, error: "You cannot add yourself as a friend." };
+  if (target.id === senderId) {
+    return { ok: false, status: 400, error: "You cannot send a friend request to yourself." };
+  }
+
+  const existing = await db
+    .prepare(
+      `SELECT user_id, friend_id, status
+       FROM friendships
+       WHERE (user_id = ? AND friend_id = ?)
+          OR (user_id = ? AND friend_id = ?)
+       LIMIT 1`
+    )
+    .bind(senderId, target.id, target.id, senderId)
+    .first<{ user_id: string; friend_id: string; status: string }>();
+
+  if (existing) {
+    if (existing.status === "accepted") {
+      return { ok: false, status: 409, error: `You are already friends with ${target.username}.` };
+    }
+    if (existing.user_id === senderId) {
+      return { ok: false, status: 409, error: `Friend request already sent to ${target.username}.` };
+    }
+    // Reverse pending request exists (target -> sender): auto-accept mutually!
+    await db
+      .prepare(
+        `UPDATE friendships SET status = 'accepted'
+         WHERE user_id = ? AND friend_id = ? AND status = 'pending'`
+      )
+      .bind(target.id, senderId)
+      .run();
+
+    return {
+      ok: true,
+      status: "accepted",
+      friend: {
+        userId: target.id,
+        displayName: target.display_name,
+        username: target.username,
+      },
+    };
   }
 
   await db
-    .prepare(`INSERT OR IGNORE INTO friendships (user_id, friend_id) VALUES (?, ?)`)
-    .bind(userId, target.id)
+    .prepare(`INSERT INTO friendships (user_id, friend_id, status) VALUES (?, ?, 'pending')`)
+    .bind(senderId, target.id)
     .run();
 
   return {
     ok: true,
+    status: "pending",
     friend: {
       userId: target.id,
       displayName: target.display_name,
@@ -955,13 +1139,68 @@ export async function addFriendByUsername(
   };
 }
 
+export async function respondToFriendRequest(
+  db: D1Database,
+  receiverId: string,
+  requesterUserId: string,
+  action: "accept" | "decline"
+): Promise<{ ok: boolean; error?: string }> {
+  const existing = await db
+    .prepare(
+      `SELECT user_id FROM friendships WHERE user_id = ? AND friend_id = ? AND status = 'pending'`
+    )
+    .bind(requesterUserId, receiverId)
+    .first<{ user_id: string }>();
+
+  if (!existing) {
+    return { ok: false, error: "Friend request not found or already handled." };
+  }
+
+  if (action === "accept") {
+    await db
+      .prepare(
+        `UPDATE friendships SET status = 'accepted'
+         WHERE user_id = ? AND friend_id = ? AND status = 'pending'`
+      )
+      .bind(requesterUserId, receiverId)
+      .run();
+  } else {
+    await db
+      .prepare(
+        `DELETE FROM friendships
+         WHERE user_id = ? AND friend_id = ? AND status = 'pending'`
+      )
+      .bind(requesterUserId, receiverId)
+      .run();
+  }
+
+  return { ok: true };
+}
+
+export async function cancelFriendRequest(
+  db: D1Database,
+  senderId: string,
+  targetUserId: string
+): Promise<void> {
+  await db
+    .prepare(
+      `DELETE FROM friendships WHERE user_id = ? AND friend_id = ? AND status = 'pending'`
+    )
+    .bind(senderId, targetUserId)
+    .run();
+}
+
 export async function removeFriend(
   db: D1Database,
   userId: string,
   friendUserId: string
 ): Promise<void> {
   await db
-    .prepare(`DELETE FROM friendships WHERE user_id = ? AND friend_id = ?`)
-    .bind(userId, friendUserId)
+    .prepare(
+      `DELETE FROM friendships
+       WHERE status = 'accepted'
+         AND ((user_id = ? AND friend_id = ?) OR (user_id = ? AND friend_id = ?))`
+    )
+    .bind(userId, friendUserId, friendUserId, userId)
     .run();
 }

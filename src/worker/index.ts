@@ -9,9 +9,10 @@ import {
   verifySessionJwt,
 } from "./auth.ts";
 import {
-  addFriendByUsername,
+  cancelFriendRequest,
   createUser,
   findUserByEmail,
+  getFriendRequests,
   getLeaderboard,
   getUserSnapshot,
   importGuestTopicOneProgress,
@@ -19,7 +20,10 @@ import {
   recordVocabWordMastery,
   removeFriend,
   resolveWeakItem,
+  respondToFriendRequest,
   saveUnitQueueState,
+  searchUsersByUsername,
+  sendFriendRequestByUsername,
   updateDailyGoal,
 } from "./db.ts";
 import { getStagesForModule } from "../shared/progression.ts";
@@ -361,16 +365,70 @@ app.get("/api/leaderboard", async (c) => {
   return c.json(data);
 });
 
-app.post("/api/friends/add", async (c) => {
+app.get("/api/friends/search", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
-  if (!userId) return c.json({ error: "Sign in to add friends." }, 401);
+  if (!userId) return c.json({ error: "Sign in to search users." }, 401);
+
+  const q = c.req.query("q") ?? "";
+  const results = await searchUsersByUsername(c.env.DB, userId, q);
+  return c.json({ results });
+});
+
+app.get("/api/friends/requests", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Sign in to view friend requests." }, 401);
+
+  const data = await getFriendRequests(c.env.DB, userId);
+  return c.json(data);
+});
+
+app.post("/api/friends/request", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Sign in to send friend requests." }, 401);
 
   const body = await c.req.json<{ username?: string }>();
-  const res = await addFriendByUsername(c.env.DB, userId, body.username ?? "");
+  const res = await sendFriendRequestByUsername(c.env.DB, userId, body.username ?? "");
   if (!res.ok) {
-    return c.json({ error: res.error }, res.status as 400 | 404);
+    return c.json({ error: res.error }, res.status as 400 | 404 | 409);
   }
   return c.json(res);
+});
+
+app.post("/api/friends/respond", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Sign in to respond to friend requests." }, 401);
+
+  const body = await c.req.json<{ requesterUserId?: string; action?: string }>();
+  if (
+    !body.requesterUserId ||
+    (body.action !== "accept" && body.action !== "decline")
+  ) {
+    return c.json({ error: "Invalid friend request response payload." }, 400);
+  }
+
+  const res = await respondToFriendRequest(
+    c.env.DB,
+    userId,
+    body.requesterUserId,
+    body.action
+  );
+  if (!res.ok) {
+    return c.json({ error: res.error ?? "Request not found." }, 404);
+  }
+  return c.json({ ok: true });
+});
+
+app.post("/api/friends/cancel", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Sign in to cancel friend requests." }, 401);
+
+  const body = await c.req.json<{ targetUserId?: string }>();
+  if (!body.targetUserId) {
+    return c.json({ error: "Missing targetUserId." }, 400);
+  }
+
+  await cancelFriendRequest(c.env.DB, userId, body.targetUserId);
+  return c.json({ ok: true });
 });
 
 app.post("/api/friends/remove", async (c) => {

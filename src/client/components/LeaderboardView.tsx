@@ -6,22 +6,34 @@ import {
   Flame,
   Globe,
   Medal,
+  Search,
   UserPlus,
   Users,
   X,
 } from "lucide-react";
 import type {
+  FriendRequestsResponse,
+  FriendSearchResult,
   LeaderboardPeriod,
   LeaderboardResponse,
   LeaderboardScope,
   UserProfile,
 } from "../../shared/types.ts";
-import { addFriendApi, fetchLeaderboardApi, removeFriendApi } from "../utils/api.ts";
+import {
+  cancelFriendRequestApi,
+  fetchFriendRequestsApi,
+  fetchLeaderboardApi,
+  removeFriendApi,
+  respondFriendRequestApi,
+  searchFriendsApi,
+  sendFriendRequestApi,
+} from "../utils/api.ts";
 
 interface LeaderboardViewProps {
   user: UserProfile;
   onBack: () => void;
   onOpenAuth: (reason: string) => void;
+  onSyncSnapshot?: () => void;
 }
 
 const PERIOD_LABELS: Record<LeaderboardPeriod, string> = {
@@ -30,14 +42,26 @@ const PERIOD_LABELS: Record<LeaderboardPeriod, string> = {
   monthly: "Monthly",
 };
 
-export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewProps) {
+export function LeaderboardView({
+  user,
+  onBack,
+  onOpenAuth,
+  onSyncSnapshot,
+}: LeaderboardViewProps) {
   const [scope, setScope] = useState<LeaderboardScope>("global");
   const [period, setPeriod] = useState<LeaderboardPeriod>("weekly");
   const [data, setData] = useState<LeaderboardResponse | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
 
-  const [friendUsername, setFriendUsername] = useState("");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [searchResults, setSearchResults] = useState<FriendSearchResult[] | null>(null);
+  const [searching, setSearching] = useState(false);
+
+  const [requests, setRequests] = useState<FriendRequestsResponse>({
+    incoming: [],
+    outgoing: [],
+  });
   const [friendBusy, setFriendBusy] = useState(false);
   const [friendMsg, setFriendMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [copied, setCopied] = useState(false);
@@ -61,9 +85,73 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
     }
   }, [period, scope, user.isGuest]);
 
+  const loadRequests = useCallback(async () => {
+    if (user.isGuest) {
+      setRequests({ incoming: [], outgoing: [] });
+      return;
+    }
+    try {
+      const res = await fetchFriendRequestsApi();
+      setRequests(res);
+    } catch {
+      // Non-blocking
+    }
+  }, [user.isGuest]);
+
   useEffect(() => {
     void loadBoard();
   }, [loadBoard]);
+
+  useEffect(() => {
+    void loadRequests();
+  }, [loadRequests]);
+
+  const runSearch = useCallback(
+    async (query: string) => {
+      if (user.isGuest) return;
+      const trimmed = query.trim();
+      if (trimmed.length < 2) {
+        setSearchResults(null);
+        return;
+      }
+      setSearching(true);
+      try {
+        const res = await searchFriendsApi(trimmed);
+        setSearchResults(res.results);
+      } catch (err) {
+        setFriendMsg({
+          ok: false,
+          text: err instanceof Error ? err.message : "Search failed.",
+        });
+      } finally {
+        setSearching(false);
+      }
+    },
+    [user.isGuest]
+  );
+
+  // Debounced live search as user types >= 2 chars
+  useEffect(() => {
+    if (user.isGuest) return;
+    const trimmed = searchQuery.trim();
+    if (trimmed.length < 2) {
+      setSearchResults(null);
+      return;
+    }
+    const timer = setTimeout(() => {
+      void runSearch(trimmed);
+    }, 250);
+    return () => clearTimeout(timer);
+  }, [runSearch, searchQuery, user.isGuest]);
+
+  const refreshAll = async () => {
+    await Promise.all([
+      loadBoard(),
+      loadRequests(),
+      searchQuery.trim().length >= 2 ? runSearch(searchQuery) : Promise.resolve(),
+    ]);
+    onSyncSnapshot?.();
+  };
 
   const handleCopyUsername = async () => {
     if (!user.username) return;
@@ -76,29 +164,76 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
     }
   };
 
-  const handleAddFriend = async (e: FormEvent) => {
+  const handleSearchSubmit = async (e: FormEvent) => {
     e.preventDefault();
     if (user.isGuest) {
-      onOpenAuth("Sign in or create a free account to add friends by username.");
+      onOpenAuth("Sign in or create a free account to search users and send friend requests.");
       return;
     }
-    const trimmed = friendUsername.trim();
-    if (!trimmed) return;
+    await runSearch(searchQuery);
+  };
 
+  const handleSendRequest = async (username: string) => {
     setFriendBusy(true);
     setFriendMsg(null);
     try {
-      const res = await addFriendApi(trimmed);
+      const res = await sendFriendRequestApi(username);
       setFriendMsg({
         ok: true,
-        text: `Added ${res.friend.displayName} (${res.friend.username}) to your Friends list.`,
+        text:
+          res.status === "accepted"
+            ? `Mutual request accepted! ${res.friend.displayName} (${res.friend.username}) is now your friend.`
+            : `Friend request sent to ${res.friend.displayName} (${res.friend.username}).`,
       });
-      setFriendUsername("");
-      await loadBoard();
+      await refreshAll();
     } catch (err) {
       setFriendMsg({
         ok: false,
-        text: err instanceof Error ? err.message : "Could not add friend.",
+        text: err instanceof Error ? err.message : "Could not send friend request.",
+      });
+    } finally {
+      setFriendBusy(false);
+    }
+  };
+
+  const handleRespond = async (
+    requesterUserId: string,
+    name: string,
+    action: "accept" | "decline"
+  ) => {
+    setFriendBusy(true);
+    setFriendMsg(null);
+    try {
+      await respondFriendRequestApi(requesterUserId, action);
+      setFriendMsg({
+        ok: true,
+        text:
+          action === "accept"
+            ? `Accepted ${name}. You now appear on each other's Friends leaderboard.`
+            : `Declined request from ${name}.`,
+      });
+      await refreshAll();
+    } catch (err) {
+      setFriendMsg({
+        ok: false,
+        text: err instanceof Error ? err.message : "Could not update request.",
+      });
+    } finally {
+      setFriendBusy(false);
+    }
+  };
+
+  const handleCancelRequest = async (targetUserId: string, name: string) => {
+    setFriendBusy(true);
+    setFriendMsg(null);
+    try {
+      await cancelFriendRequestApi(targetUserId);
+      setFriendMsg({ ok: true, text: `Cancelled request to ${name}.` });
+      await refreshAll();
+    } catch (err) {
+      setFriendMsg({
+        ok: false,
+        text: err instanceof Error ? err.message : "Could not cancel request.",
       });
     } finally {
       setFriendBusy(false);
@@ -110,8 +245,8 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
     setFriendMsg(null);
     try {
       await removeFriendApi(friendUserId);
-      setFriendMsg({ ok: true, text: `Removed ${name} from Friends.` });
-      await loadBoard();
+      setFriendMsg({ ok: true, text: `Removed ${name} from both Friends lists.` });
+      await refreshAll();
     } catch (err) {
       setFriendMsg({
         ok: false,
@@ -181,7 +316,7 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
             <p className="mt-0.5 text-xs text-muted-foreground">
               {scope === "global"
                 ? `Top learners by ${PERIOD_LABELS[period].toLowerCase()} XP (UTC)`
-                : `Your Friends circle • ${PERIOD_LABELS[period]} XP (UTC)`}
+                : `Mutual Friends • ${PERIOD_LABELS[period]} XP (UTC)`}
             </p>
           </div>
 
@@ -217,6 +352,11 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
               >
                 <Users className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Friends</span>
+                {requests.incoming.length > 0 && (
+                  <span className="rounded bg-accent px-1 py-0.2 font-mono text-[10px] font-semibold text-on-accent">
+                    {requests.incoming.length}
+                  </span>
+                )}
               </button>
             </div>
 
@@ -245,29 +385,218 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
           </div>
         </div>
 
-        {/* Add Friend by Username */}
+        {/* Search Users & Send Friend Request */}
         {!user.isGuest && (
-          <form onSubmit={handleAddFriend} className="mt-3 flex flex-col gap-2 sm:flex-row">
-            <label htmlFor="add-friend-username" className="sr-only">
-              Add friend by username
-            </label>
-            <input
-              id="add-friend-username"
-              type="text"
-              value={friendUsername}
-              onChange={(e) => setFriendUsername(e.target.value)}
-              placeholder="Add friend by username (e.g. Anna#4829)"
-              className="min-h-10 flex-1 rounded-md border border-border bg-card px-3 font-mono text-xs text-foreground placeholder:font-sans placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0"
-            />
-            <button
-              type="submit"
-              disabled={friendBusy || !friendUsername.trim()}
-              className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md bg-primary px-3.5 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0"
-            >
-              <UserPlus className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{friendBusy ? "Adding..." : "Add Friend"}</span>
-            </button>
-          </form>
+          <div className="mt-3 space-y-2.5">
+            <form onSubmit={handleSearchSubmit} className="flex flex-col gap-2 sm:flex-row">
+              <label htmlFor="search-friend-username" className="sr-only">
+                Search username to send friend request
+              </label>
+              <div className="relative flex-1">
+                <Search
+                  className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-muted-foreground"
+                  aria-hidden="true"
+                />
+                <input
+                  id="search-friend-username"
+                  type="text"
+                  value={searchQuery}
+                  onChange={(e) => setSearchQuery(e.target.value)}
+                  placeholder="Search username (e.g. Anna or Anna#4829)"
+                  className="min-h-10 w-full rounded-md border border-border bg-card pr-3 pl-8 font-mono text-xs text-foreground placeholder:font-sans placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0"
+                />
+              </div>
+              <button
+                type="submit"
+                disabled={searching || searchQuery.trim().length < 2}
+                className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md bg-primary px-3.5 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0"
+              >
+                <Search className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{searching ? "Searching..." : "Search"}</span>
+              </button>
+            </form>
+
+            {/* Search Results */}
+            {searchResults !== null && (
+              <div className="rounded-md border border-border bg-muted/35 p-2">
+                <div className="mb-1.5 flex items-center justify-between text-[11px] font-semibold text-muted-foreground">
+                  <span>Search Results ({searchResults.length})</span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSearchQuery("");
+                      setSearchResults(null);
+                    }}
+                    className="text-[11px] underline hover:text-foreground"
+                  >
+                    Clear
+                  </button>
+                </div>
+                {searchResults.length === 0 ? (
+                  <p className="py-1.5 text-xs text-muted-foreground">
+                    No users found matching "{searchQuery.trim()}".
+                  </p>
+                ) : (
+                  <div className="divide-y divide-border overflow-hidden rounded border border-border bg-card">
+                    {searchResults.map((r) => (
+                      <div
+                        key={r.userId}
+                        className="flex flex-wrap items-center justify-between gap-2 px-2.5 py-2 text-xs"
+                      >
+                        <div className="min-w-0 leading-tight">
+                          <div className="font-semibold text-foreground">{r.displayName}</div>
+                          <div className="font-mono text-[10px] text-muted-foreground">
+                            {r.username} • {r.totalXp.toLocaleString()} XP
+                          </div>
+                        </div>
+
+                        <div className="flex shrink-0 items-center gap-1.5">
+                          {r.relation === "none" && (
+                            <button
+                              type="button"
+                              disabled={friendBusy}
+                              onClick={() => void handleSendRequest(r.username)}
+                              className="inline-flex h-7 items-center gap-1 rounded bg-primary px-2.5 text-[11px] font-medium text-on-primary transition hover:opacity-90 disabled:opacity-50"
+                            >
+                              <UserPlus className="h-3 w-3" aria-hidden="true" />
+                              <span>Send Request</span>
+                            </button>
+                          )}
+                          {r.relation === "pending_sent" && (
+                            <>
+                              <span className="rounded bg-muted px-2 py-0.5 font-mono text-[10px] font-medium text-muted-foreground">
+                                Requested
+                              </span>
+                              <button
+                                type="button"
+                                disabled={friendBusy}
+                                onClick={() => void handleCancelRequest(r.userId, r.displayName)}
+                                className="h-7 rounded border border-border bg-card px-2 text-[11px] font-medium text-foreground hover:bg-muted"
+                              >
+                                Cancel
+                              </button>
+                            </>
+                          )}
+                          {r.relation === "pending_received" && (
+                            <>
+                              <button
+                                type="button"
+                                disabled={friendBusy}
+                                onClick={() =>
+                                  void handleRespond(r.userId, r.displayName, "accept")
+                                }
+                                className="h-7 rounded bg-accent px-2.5 text-[11px] font-medium text-on-accent hover:opacity-90"
+                              >
+                                Accept
+                              </button>
+                              <button
+                                type="button"
+                                disabled={friendBusy}
+                                onClick={() =>
+                                  void handleRespond(r.userId, r.displayName, "decline")
+                                }
+                                className="h-7 rounded border border-border bg-card px-2 text-[11px] font-medium text-foreground hover:bg-muted"
+                              >
+                                Decline
+                              </button>
+                            </>
+                          )}
+                          {r.relation === "friends" && (
+                            <span className="rounded bg-accent-soft px-2 py-0.5 font-mono text-[10px] font-semibold text-on-accent-soft">
+                              Friends
+                            </span>
+                          )}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
+
+            {/* Incoming & Outgoing Pending Requests */}
+            {(requests.incoming.length > 0 || requests.outgoing.length > 0) && (
+              <div className="space-y-2 rounded-md border border-border bg-muted/35 p-2.5">
+                {requests.incoming.length > 0 && (
+                  <div>
+                    <div className="mb-1.5 text-[11px] font-semibold uppercase tracking-wider text-on-accent-soft">
+                      Incoming Friend Requests ({requests.incoming.length})
+                    </div>
+                    <div className="divide-y divide-border overflow-hidden rounded border border-border bg-card">
+                      {requests.incoming.map((req) => (
+                        <div
+                          key={req.userId}
+                          className="flex flex-wrap items-center justify-between gap-2 px-2.5 py-2 text-xs"
+                        >
+                          <div className="min-w-0 leading-tight">
+                            <div className="font-semibold text-foreground">{req.displayName}</div>
+                            <div className="font-mono text-[10px] text-muted-foreground">
+                              {req.username} • {req.totalXp.toLocaleString()} XP
+                            </div>
+                          </div>
+                          <div className="flex shrink-0 items-center gap-1.5">
+                            <button
+                              type="button"
+                              disabled={friendBusy}
+                              onClick={() =>
+                                void handleRespond(req.userId, req.displayName, "accept")
+                              }
+                              className="inline-flex h-7 items-center gap-1 rounded bg-accent px-2.5 text-[11px] font-medium text-on-accent hover:opacity-90 disabled:opacity-50"
+                            >
+                              <Check className="h-3 w-3" aria-hidden="true" />
+                              <span>Accept</span>
+                            </button>
+                            <button
+                              type="button"
+                              disabled={friendBusy}
+                              onClick={() =>
+                                void handleRespond(req.userId, req.displayName, "decline")
+                              }
+                              className="inline-flex h-7 items-center gap-1 rounded border border-border bg-card px-2 text-[11px] font-medium text-foreground hover:bg-muted disabled:opacity-50"
+                            >
+                              <X className="h-3 w-3" aria-hidden="true" />
+                              <span>Decline</span>
+                            </button>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {requests.outgoing.length > 0 && (
+                  <div>
+                    <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                      Sent Requests ({requests.outgoing.length})
+                    </div>
+                    <div className="divide-y divide-border overflow-hidden rounded border border-border bg-card">
+                      {requests.outgoing.map((req) => (
+                        <div
+                          key={req.userId}
+                          className="flex flex-wrap items-center justify-between gap-2 px-2.5 py-1.5 text-xs"
+                        >
+                          <div className="min-w-0 leading-tight">
+                            <span className="font-medium text-foreground">{req.displayName}</span>{" "}
+                            <span className="font-mono text-[10px] text-muted-foreground">
+                              ({req.username})
+                            </span>
+                          </div>
+                          <button
+                            type="button"
+                            disabled={friendBusy}
+                            onClick={() => void handleCancelRequest(req.userId, req.displayName)}
+                            className="h-6 rounded border border-border bg-card px-2 text-[11px] text-muted-foreground hover:text-foreground"
+                          >
+                            Cancel
+                          </button>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
         )}
 
         {friendMsg && (
@@ -289,7 +618,7 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
               Sign in to add friends
             </h2>
             <p className="mt-0.5 max-w-sm text-xs text-muted-foreground">
-              Registered accounts get a unique <span className="font-mono">Name#1234</span> username to compete on Friends leaderboards.
+              Registered accounts get a unique <span className="font-mono">Name#1234</span> username to send and accept friend requests.
             </p>
             <button
               type="button"
@@ -314,7 +643,6 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
           </div>
         ) : (
           <div className="mt-3 space-y-2">
-            {/* My Rank Summary if signed in */}
             {myEntry && (
               <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-accent/35 bg-accent-soft/60 px-3 py-2 text-xs">
                 <div className="flex items-center gap-2">
@@ -442,7 +770,7 @@ export function LeaderboardView({ user, onBack, onOpenAuth }: LeaderboardViewPro
 
             {scope === "friends" && entries.length <= 1 && !user.isGuest && (
               <p className="pt-1 text-center text-[11px] text-muted-foreground">
-                Share your username (<span className="font-mono font-medium text-foreground">{user.username}</span>) or enter a friend&apos;s username above to compare rankings.
+                Search a friend&apos;s username above to send a request. Once accepted, you both appear here.
               </p>
             )}
           </div>
