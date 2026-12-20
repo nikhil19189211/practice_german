@@ -382,7 +382,11 @@ app.get("/api/friends/requests", async (c) => {
   return c.json(data);
 });
 
-app.post("/api/friends/request", async (c) => {
+const handleFriendRequest = async (c: {
+  req: { raw: Request; json: <T>() => Promise<T> };
+  env: Env;
+  json: (data: unknown, status?: 200 | 400 | 401 | 404 | 409) => Response;
+}) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Sign in to send friend requests." }, 401);
 
@@ -392,7 +396,10 @@ app.post("/api/friends/request", async (c) => {
     return c.json({ error: res.error }, res.status as 400 | 404 | 409);
   }
   return c.json(res);
-});
+};
+
+app.post("/api/friends/request", handleFriendRequest);
+app.post("/api/friends/add", handleFriendRequest);
 
 app.post("/api/friends/respond", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
@@ -442,6 +449,13 @@ app.post("/api/friends/remove", async (c) => {
 
   await removeFriend(c.env.DB, userId, body.friendUserId);
   return c.json({ ok: true });
+});
+
+app.all("/api/*", (c) => {
+  return c.json(
+    { error: `API endpoint not found: ${c.req.method} ${c.req.path}` },
+    404
+  );
 });
 
 app.all("*", (c) => {
