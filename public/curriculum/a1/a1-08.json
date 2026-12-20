@@ -1,0 +1,2989 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "kind": "topic",
+  "order": 16,
+  "titleDe": "Gesundheit & Körper",
+  "titleEn": "Health, Body Parts & Doctor",
+  "description": "Describing symptoms, making appointments, and pharmacy visits.",
+  "goetheFocus": "Possessive articles (mein/dein), 'sollen' & body vocabulary",
+  "vocab": [
+    {
+      "id": "v-a1-08-001",
+      "article": "",
+      "word": "krank",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "sick / ill",
+      "exampleDe": "Das ist sehr krank.",
+      "exampleEn": "That is very sick / ill.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "krank"
+    },
+    {
+      "id": "v-a1-08-002",
+      "article": "der",
+      "word": "Arzt",
+      "plural": "die Ärzte",
+      "partOfSpeech": "Nomen",
+      "english": "doctor",
+      "exampleDe": "Der Arzt hilft mir heute.",
+      "exampleEn": "The doctor is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Arzt"
+    },
+    {
+      "id": "v-a1-08-003",
+      "article": "der",
+      "word": "Doktor",
+      "plural": "die Doktoren",
+      "partOfSpeech": "Nomen",
+      "english": "doctor (Dr.)",
+      "exampleDe": "Wir besuchen den Doktor.",
+      "exampleEn": "We are visiting the doctor (Dr.).",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Doktor"
+    },
+    {
+      "id": "v-a1-08-004",
+      "article": "die",
+      "word": "Praxis",
+      "plural": "die Praxen",
+      "partOfSpeech": "Nomen",
+      "english": "doctor's practice / clinic",
+      "exampleDe": "Ich habe eine Praxis.",
+      "exampleEn": "I have doctor's practice / clinic.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Praxis"
+    },
+    {
+      "id": "v-a1-08-005",
+      "article": "das",
+      "word": "Fieber",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "fever",
+      "exampleDe": "Das Fieber ist sehr wichtig.",
+      "exampleEn": "The fever is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Fieber"
+    },
+    {
+      "id": "v-a1-08-006",
+      "article": "",
+      "word": "weh tun",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to hurt",
+      "exampleDe": "Mein Bein tut weh.",
+      "exampleEn": "My leg hurts.",
+      "clozeDe": "Mein Bein ___ weh.",
+      "clozeAnswer": "tut"
+    },
+    {
+      "id": "v-a1-08-007",
+      "article": "",
+      "word": "fehlen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to be missing / ail",
+      "exampleDe": "Wir fehlen heute.",
+      "exampleEn": "We be missing / ail today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "fehlen"
+    },
+    {
+      "id": "v-a1-08-008",
+      "article": "der",
+      "word": "Kopf",
+      "plural": "die Köpfe",
+      "partOfSpeech": "Nomen",
+      "english": "head",
+      "exampleDe": "Ich habe einen Kopf.",
+      "exampleEn": "I have head.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Kopf"
+    },
+    {
+      "id": "v-a1-08-009",
+      "article": "das",
+      "word": "Auge",
+      "plural": "die Augen",
+      "partOfSpeech": "Nomen",
+      "english": "eye",
+      "exampleDe": "Das Auge ist sehr wichtig.",
+      "exampleEn": "The eye is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Auge"
+    },
+    {
+      "id": "v-a1-08-010",
+      "article": "der",
+      "word": "Mund",
+      "plural": "die Münder",
+      "partOfSpeech": "Nomen",
+      "english": "mouth",
+      "exampleDe": "Wir sprechen über den Mund.",
+      "exampleEn": "We are talking about the mouth.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Mund"
+    },
+    {
+      "id": "v-a1-08-011",
+      "article": "das",
+      "word": "Haar",
+      "plural": "die Haare",
+      "partOfSpeech": "Nomen",
+      "english": "hair",
+      "exampleDe": "Paul findet das Haar gut.",
+      "exampleEn": "Paul thinks the hair is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Haar"
+    },
+    {
+      "id": "v-a1-08-012",
+      "article": "der",
+      "word": "Arm",
+      "plural": "die Arme",
+      "partOfSpeech": "Nomen",
+      "english": "arm",
+      "exampleDe": "Ich habe einen Arm.",
+      "exampleEn": "I have arm.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Arm"
+    },
+    {
+      "id": "v-a1-08-013",
+      "article": "die",
+      "word": "Hand",
+      "plural": "die Hände",
+      "partOfSpeech": "Nomen",
+      "english": "hand",
+      "exampleDe": "Die Hand ist sehr wichtig.",
+      "exampleEn": "The hand is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Hand"
+    },
+    {
+      "id": "v-a1-08-014",
+      "article": "der",
+      "word": "Bauch",
+      "plural": "die Bäuche",
+      "partOfSpeech": "Nomen",
+      "english": "stomach / belly",
+      "exampleDe": "Wir sprechen über den Bauch.",
+      "exampleEn": "We are talking about the stomach / belly.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Bauch"
+    },
+    {
+      "id": "v-a1-08-015",
+      "article": "das",
+      "word": "Bein",
+      "plural": "die Beine",
+      "partOfSpeech": "Nomen",
+      "english": "leg",
+      "exampleDe": "Paul findet das Bein gut.",
+      "exampleEn": "Paul thinks the leg is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Bein"
+    },
+    {
+      "id": "v-a1-08-016",
+      "article": "der",
+      "word": "Fuß",
+      "plural": "die Füße",
+      "partOfSpeech": "Nomen",
+      "english": "foot",
+      "exampleDe": "Ich habe einen Fuß.",
+      "exampleEn": "I have foot.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Fuß"
+    },
+    {
+      "id": "v-a1-08-017",
+      "article": "",
+      "word": "müde",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "tired",
+      "exampleDe": "Mein Freund ist müde.",
+      "exampleEn": "My friend is tired.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "müde"
+    },
+    {
+      "id": "v-a1-08-018",
+      "article": "",
+      "word": "besser",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "better",
+      "exampleDe": "Mein Freund ist besser.",
+      "exampleEn": "My friend is better.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "besser"
+    },
+    {
+      "id": "v-a1-08-019",
+      "article": "",
+      "word": "am besten",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "best (best-)",
+      "exampleDe": "Wir arbeiten am besten in Berlin.",
+      "exampleEn": "We work (best (best-)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "am besten"
+    },
+    {
+      "id": "v-a1-08-020",
+      "article": "die",
+      "word": "Hilfe",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "help",
+      "exampleDe": "Die Hilfe ist hier.",
+      "exampleEn": "The help is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Hilfe"
+    },
+    {
+      "id": "v-a1-08-021",
+      "article": "",
+      "word": "sich kümmern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to take care of",
+      "exampleDe": "Ich kümmere mich oft.",
+      "exampleEn": "I often take care of.",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "kümmere"
+    },
+    {
+      "id": "v-a1-08-022",
+      "article": "",
+      "word": "baden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to bathe",
+      "exampleDe": "Wir baden heute.",
+      "exampleEn": "We bathe today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "baden"
+    },
+    {
+      "id": "v-a1-08-023",
+      "article": "",
+      "word": "sich duschen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to take a shower",
+      "exampleDe": "Ich dusche mich oft.",
+      "exampleEn": "I often take a shower.",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "dusche"
+    },
+    {
+      "id": "v-a1-08-024",
+      "article": "",
+      "word": "sich waschen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to wash (oneself)",
+      "exampleDe": "Ich wasche mich oft.",
+      "exampleEn": "I often wash (oneself).",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "wasche"
+    },
+    {
+      "id": "v-a1-08-025",
+      "article": "",
+      "word": "rauchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to smoke",
+      "exampleDe": "Wir rauchen heute.",
+      "exampleEn": "We smoke today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "rauchen"
+    },
+    {
+      "id": "v-a1-08-026",
+      "article": "das",
+      "word": "Leben",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "life",
+      "exampleDe": "Wir sprechen über das Leben.",
+      "exampleEn": "We are talking about the life.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Leben"
+    },
+    {
+      "id": "v-a1-08-027",
+      "article": "die",
+      "word": "Großeltern",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "grandparents",
+      "exampleDe": "Unsere Großeltern wohnen in Köln.",
+      "exampleEn": "Our grandparents live in Cologne.",
+      "clozeDe": "Unsere ___ wohnen in Köln.",
+      "clozeAnswer": "Großeltern"
+    },
+    {
+      "id": "v-a1-08-028",
+      "article": "die",
+      "word": "Großmutter",
+      "plural": "die Großmütter",
+      "partOfSpeech": "Nomen",
+      "english": "grandmother",
+      "exampleDe": "Ich habe eine Großmutter.",
+      "exampleEn": "I have grandmother.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Großmutter"
+    },
+    {
+      "id": "v-a1-08-029",
+      "article": "der",
+      "word": "Großvater",
+      "plural": "die Großväter",
+      "partOfSpeech": "Nomen",
+      "english": "grandfather",
+      "exampleDe": "Der Großvater ist sehr wichtig.",
+      "exampleEn": "The grandfather is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Großvater"
+    },
+    {
+      "id": "v-a1-08-030",
+      "article": "die",
+      "word": "Oma",
+      "plural": "die Omas",
+      "partOfSpeech": "Nomen",
+      "english": "grandma",
+      "exampleDe": "Wir besuchen die Oma.",
+      "exampleEn": "We are visiting the grandma.",
+      "clozeDe": "Wir besuchen die ___.",
+      "clozeAnswer": "Oma"
+    },
+    {
+      "id": "v-a1-08-031",
+      "article": "der",
+      "word": "Opa",
+      "plural": "die Opas",
+      "partOfSpeech": "Nomen",
+      "english": "grandpa",
+      "exampleDe": "Der Opa wohnt in Berlin.",
+      "exampleEn": "The grandpa lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Opa"
+    },
+    {
+      "id": "v-a1-08-032",
+      "article": "die",
+      "word": "Ehefrau",
+      "plural": "die Ehefrauen",
+      "partOfSpeech": "Nomen",
+      "english": "wife",
+      "exampleDe": "Die Ehefrau hilft mir heute.",
+      "exampleEn": "The wife is helping me today.",
+      "clozeDe": "Die ___ hilft mir heute.",
+      "clozeAnswer": "Ehefrau"
+    },
+    {
+      "id": "v-a1-08-033",
+      "article": "der",
+      "word": "Ehemann",
+      "plural": "die Ehemänner",
+      "partOfSpeech": "Nomen",
+      "english": "husband",
+      "exampleDe": "Wir besuchen den Ehemann.",
+      "exampleEn": "We are visiting the husband.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Ehemann"
+    },
+    {
+      "id": "v-a1-08-034",
+      "article": "der",
+      "word": "Verwandte",
+      "plural": "die Verwandten",
+      "partOfSpeech": "Nomen",
+      "english": "relative",
+      "exampleDe": "Der Verwandte wohnt in Berlin.",
+      "exampleEn": "The relative lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Verwandte"
+    },
+    {
+      "id": "v-a1-08-035",
+      "article": "das",
+      "word": "Baby",
+      "plural": "die Babys",
+      "partOfSpeech": "Nomen",
+      "english": "baby",
+      "exampleDe": "Das Baby hilft mir heute.",
+      "exampleEn": "The baby is helping me today.",
+      "clozeDe": "Das ___ hilft mir heute.",
+      "clozeAnswer": "Baby"
+    },
+    {
+      "id": "v-a1-08-036",
+      "article": "",
+      "word": "Deutschland",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "Germany",
+      "exampleDe": "Deutschland ist hier.",
+      "exampleEn": "Germany is here.",
+      "clozeDe": "___ ist hier.",
+      "clozeAnswer": "Deutschland"
+    },
+    {
+      "id": "v-a1-08-037",
+      "article": "",
+      "word": "deutsch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "German",
+      "exampleDe": "Mein Freund ist deutsch.",
+      "exampleEn": "My friend is German.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "deutsch"
+    },
+    {
+      "id": "v-a1-08-038",
+      "article": "der",
+      "word": "Deutsche",
+      "plural": "die Deutschen",
+      "partOfSpeech": "Nomen",
+      "english": "German (person)",
+      "exampleDe": "Wir sprechen über den Deutsche.",
+      "exampleEn": "We are talking about the German (person).",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Deutsche"
+    },
+    {
+      "id": "v-a1-08-039",
+      "article": "",
+      "word": "Europa",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "Europe",
+      "exampleDe": "Deutschland liegt in Europa.",
+      "exampleEn": "Germany lies in Europe.",
+      "clozeDe": "Deutschland liegt in ___.",
+      "clozeAnswer": "Europa"
+    },
+    {
+      "id": "v-a1-08-040",
+      "article": "der",
+      "word": "Europäer",
+      "plural": "die Europäer",
+      "partOfSpeech": "Nomen",
+      "english": "European (person)",
+      "exampleDe": "Ich habe einen Europäer.",
+      "exampleEn": "I have European (person).",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Europäer"
+    },
+    {
+      "id": "v-a1-08-041",
+      "article": "",
+      "word": "europäisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "European",
+      "exampleDe": "Das ist sehr europäisch.",
+      "exampleEn": "That is very European.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "europäisch"
+    },
+    {
+      "id": "v-a1-08-042",
+      "article": "die",
+      "word": "Heimat",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "homeland",
+      "exampleDe": "Wir sprechen über die Heimat.",
+      "exampleEn": "We are talking about the homeland.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Heimat"
+    },
+    {
+      "id": "v-a1-08-043",
+      "article": "das",
+      "word": "Land",
+      "plural": "die Länder",
+      "partOfSpeech": "Nomen",
+      "english": "country / countryside",
+      "exampleDe": "Paul findet das Land gut.",
+      "exampleEn": "Paul thinks the country / countryside is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Land"
+    },
+    {
+      "id": "v-a1-08-044",
+      "article": "das",
+      "word": "Ausland",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "abroad / foreign countries",
+      "exampleDe": "Das Ausland ist hier.",
+      "exampleEn": "The abroad / foreign countries is here.",
+      "clozeDe": "Das ___ ist hier.",
+      "clozeAnswer": "Ausland"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-08-t1",
+      "tier": "easy",
+      "english": "I am ill today.",
+      "acceptedAnswers": [
+        "Ich bin heute krank."
+      ],
+      "grammarHint": "Predicate adjective 'krank'.",
+      "keyGrammarPoint": "Vocab: krank",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c7-017",
+        "v-a1-08-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t2",
+      "tier": "easy",
+      "english": "My head hurts.",
+      "acceptedAnswers": [
+        "Mein Kopf tut weh."
+      ],
+      "grammarHint": "'weh tun' splits: tut ... weh.",
+      "keyGrammarPoint": "Separable: weh tun",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-08-008",
+        "v-a1-08-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t3",
+      "tier": "easy",
+      "english": "Tom has a fever.",
+      "acceptedAnswers": [
+        "Tom hat Fieber."
+      ],
+      "grammarHint": "No article with 'Fieber haben'.",
+      "keyGrammarPoint": "Fieber haben",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-08-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t4",
+      "tier": "easy",
+      "english": "We go to the doctor.",
+      "acceptedAnswers": [
+        "Wir gehen zum Arzt.",
+        "Wir gehen zum Doktor."
+      ],
+      "grammarHint": "'zum' = zu dem Arzt.",
+      "keyGrammarPoint": "zum Arzt",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-041",
+        "v-a1-c5-036",
+        "v-a1-08-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t5",
+      "tier": "easy",
+      "english": "Where is the doctor's practice?",
+      "acceptedAnswers": [
+        "Wo ist die Praxis?"
+      ],
+      "grammarHint": "'die Praxis'.",
+      "keyGrammarPoint": "Vocab: Praxis",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-08-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t6",
+      "tier": "easy",
+      "english": "I am very tired.",
+      "acceptedAnswers": [
+        "Ich bin sehr müde."
+      ],
+      "grammarHint": "Predicate adjective 'müde'.",
+      "keyGrammarPoint": "Vocab: müde",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c1-030",
+        "v-a1-08-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t7",
+      "tier": "easy",
+      "english": "He washes his hands.",
+      "acceptedAnswers": [
+        "Er wäscht sich die Hände.",
+        "Er wäscht die Hände."
+      ],
+      "grammarHint": "Stem change a -> ä: wäscht.",
+      "keyGrammarPoint": "waschen + sich",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-08-024",
+        "v-a1-c5-001",
+        "v-a1-08-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t8",
+      "tier": "easy",
+      "english": "She takes a shower in the morning.",
+      "acceptedAnswers": [
+        "Sie duscht sich am Morgen."
+      ],
+      "grammarHint": "'sich duschen' = to shower.",
+      "keyGrammarPoint": "Reflexive: sich duschen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-08-023",
+        "v-a1-08-024",
+        "v-a1-08-019",
+        "v-a1-c7-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t9",
+      "tier": "easy",
+      "english": "Grandma and Grandpa live in Germany.",
+      "acceptedAnswers": [
+        "Oma und Opa wohnen in Deutschland."
+      ],
+      "grammarHint": "No article before 'Deutschland'.",
+      "keyGrammarPoint": "in + Deutschland",
+      "requiredVocabIds": [
+        "v-a1-08-030",
+        "v-a1-c7-001",
+        "v-a1-08-031",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t10",
+      "tier": "easy",
+      "english": "Do you speak German?",
+      "acceptedAnswers": [
+        "Sprechen Sie Deutsch?",
+        "Sprichst du Deutsch?"
+      ],
+      "grammarHint": "Language noun.",
+      "keyGrammarPoint": "Deutsch sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-003",
+        "v-a1-08-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t11",
+      "tier": "easy",
+      "english": "Help, please!",
+      "acceptedAnswers": [
+        "Hilfe, bitte!"
+      ],
+      "grammarHint": "'die Hilfe'.",
+      "keyGrammarPoint": "Vocab: Hilfe",
+      "requiredVocabIds": [
+        "v-a1-08-020",
+        "v-a1-c1-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t12",
+      "tier": "easy",
+      "english": "Do not smoke here! (formal)",
+      "acceptedAnswers": [
+        "Rauchen Sie hier nicht!"
+      ],
+      "grammarHint": "Formal imperative + negation.",
+      "keyGrammarPoint": "Imperative + rauchen",
+      "requiredVocabIds": [
+        "v-a1-08-025",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t13",
+      "tier": "intermediate",
+      "english": "What is wrong with you, Max? (sg. inf.)",
+      "acceptedAnswers": [
+        "Was fehlt dir, Max?"
+      ],
+      "grammarHint": "'fehlen' with dative person = what's wrong.",
+      "keyGrammarPoint": "Dative verb: fehlen",
+      "requiredVocabIds": [
+        "v-a1-c7-008",
+        "v-a1-08-007",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t14",
+      "tier": "intermediate",
+      "english": "Her eyes and her mouth are small.",
+      "acceptedAnswers": [
+        "Ihre Augen und ihr Mund sind klein."
+      ],
+      "grammarHint": "Plural 'Augen', singular 'Mund'.",
+      "keyGrammarPoint": "Body parts",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-08-009",
+        "v-a1-c7-001",
+        "v-a1-08-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t15",
+      "tier": "intermediate",
+      "english": "My arm and my leg hurt after football.",
+      "acceptedAnswers": [
+        "Mein Arm und mein Bein tun nach dem Fußball weh."
+      ],
+      "grammarHint": "Plural subjects use 'tun ... weh'.",
+      "keyGrammarPoint": "Plural: tun weh",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-08-012",
+        "v-a1-c7-001",
+        "v-a1-08-015",
+        "v-a1-08-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t16",
+      "tier": "intermediate",
+      "english": "My grandmother and my grandfather are visiting the baby.",
+      "acceptedAnswers": [
+        "Meine Großmutter und mein Großvater besuchen das Baby."
+      ],
+      "grammarHint": "'das Baby'.",
+      "keyGrammarPoint": "Grandparents + Baby",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-08-028",
+        "v-a1-c7-001",
+        "v-a1-08-029",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t17",
+      "tier": "intermediate",
+      "english": "In the morning she bathes, and then she washes her hair.",
+      "acceptedAnswers": [
+        "Am Morgen badet sie, und dann wäscht sie sich die Haare."
+      ],
+      "grammarHint": "'sich die Haare waschen'.",
+      "keyGrammarPoint": "baden + Haare",
+      "requiredVocabIds": [
+        "v-a1-08-019",
+        "v-a1-c7-018",
+        "v-a1-08-022",
+        "v-a1-c1-003",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t18",
+      "tier": "intermediate",
+      "english": "Today it is already better for me!",
+      "acceptedAnswers": [
+        "Heute geht es mir schon besser!"
+      ],
+      "grammarHint": "'besser' = better.",
+      "keyGrammarPoint": "besser",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-041",
+        "v-a1-c1-004",
+        "v-a1-c1-001",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t19",
+      "tier": "intermediate",
+      "english": "In Europe my relatives take care of the house.",
+      "acceptedAnswers": [
+        "In Europa kümmern sich meine Verwandten um das Haus."
+      ],
+      "grammarHint": "'sich kümmern um' + Akk.",
+      "keyGrammarPoint": "sich kümmern um",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-08-039",
+        "v-a1-08-021",
+        "v-a1-08-024",
+        "v-a1-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t20",
+      "tier": "intermediate",
+      "english": "His wife comes from abroad, and her husband is German.",
+      "acceptedAnswers": [
+        "Seine Ehefrau kommt aus dem Ausland, und ihr Ehemann ist Deutscher."
+      ],
+      "grammarHint": "'aus dem Ausland' (neuter dative).",
+      "keyGrammarPoint": "Ausland + Ehefrau",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-08-032",
+        "v-a1-c1-040",
+        "v-a1-c4-012",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t21",
+      "tier": "intermediate",
+      "english": "How do you like life in our homeland? (formal)",
+      "acceptedAnswers": [
+        "Wie gefällt Ihnen das Leben in der Heimat?"
+      ],
+      "grammarHint": "'das Leben' = life.",
+      "keyGrammarPoint": "Heimat + Leben",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-06-040",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-08-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t22",
+      "tier": "intermediate",
+      "english": "Many Europeans live abroad.",
+      "acceptedAnswers": [
+        "Viele Europäer leben im Ausland."
+      ],
+      "grammarHint": "'im Ausland' = abroad.",
+      "keyGrammarPoint": "Europäer + Ausland",
+      "requiredVocabIds": [
+        "v-a1-c8-028",
+        "v-a1-08-040",
+        "v-a1-08-026",
+        "v-a1-c6-001",
+        "v-a1-08-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t23",
+      "tier": "intermediate",
+      "english": "Best of all you go to the doctor right away! (formal)",
+      "acceptedAnswers": [
+        "Am besten gehen Sie sofort zum Doktor!"
+      ],
+      "grammarHint": "'am besten' + V2 inversion.",
+      "keyGrammarPoint": "am besten",
+      "requiredVocabIds": [
+        "v-a1-08-019",
+        "v-a1-c1-041",
+        "v-a1-c1-003",
+        "v-a1-c7-020",
+        "v-a1-c5-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t24",
+      "tier": "intermediate",
+      "english": "Where do your grandparents live?",
+      "acceptedAnswers": [
+        "Wo wohnen deine Großeltern?"
+      ],
+      "grammarHint": "Plural 'Großeltern'.",
+      "keyGrammarPoint": "W-Frage + Großeltern",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c2-017",
+        "v-a1-c5-008",
+        "v-a1-08-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t25",
+      "tier": "hard",
+      "english": "Yesterday my belly hurt and I had a fever, so I stayed in bed.",
+      "acceptedAnswers": [
+        "Gestern hat mein Bauch wehgetan und ich hatte Fieber, also bin ich im Bett geblieben."
+      ],
+      "grammarHint": "Perfekt of 'weh tun' = wehgetan.",
+      "keyGrammarPoint": "Perfekt: wehgetan",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c5-007",
+        "v-a1-08-014",
+        "v-a1-08-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t26",
+      "tier": "hard",
+      "english": "My foot hurts today, so I cannot play football or hike today.",
+      "acceptedAnswers": [
+        "Mein Fuß tut heute weh, also kann ich heute nicht Fußball spielen und nicht wandern."
+      ],
+      "grammarHint": "'also' + modal verb bracket.",
+      "keyGrammarPoint": "weh tun + also",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-08-016",
+        "v-a1-08-006",
+        "v-a1-c7-017",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t27",
+      "tier": "hard",
+      "english": "The doctor says I must not smoke and should sleep eight hours.",
+      "acceptedAnswers": [
+        "Der Arzt sagt, ich darf nicht rauchen und soll acht Stunden schlafen."
+      ],
+      "grammarHint": "Modal negation 'darf nicht' vs 'soll'.",
+      "keyGrammarPoint": "Modal: dürfen/sollen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-08-002",
+        "v-a1-c2-003",
+        "v-a1-c1-001",
+        "v-a1-c3-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t28",
+      "tier": "hard",
+      "english": "After sports I wash my hands and shower quickly because we are going to dinner.",
+      "acceptedAnswers": [
+        "Nach dem Sport wasche ich meine Hände und dusche mich schnell, denn wir gehen zum Essen."
+      ],
+      "grammarHint": "Reflexive 'mich' + 'denn'.",
+      "keyGrammarPoint": "Sport + sich duschen",
+      "requiredVocabIds": [
+        "v-a1-c6-007",
+        "v-a1-c5-001",
+        "v-a1-06-003",
+        "v-a1-08-024",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t29",
+      "tier": "hard",
+      "english": "My grandparents live in a village in Germany, and my relatives visit them often.",
+      "acceptedAnswers": [
+        "Meine Großeltern wohnen in einem Dorf in Deutschland, und meine Verwandten besuchen sie oft."
+      ],
+      "grammarHint": "Check accusative 'sie' (them).",
+      "keyGrammarPoint": "Großeltern + Verwandte",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-08-027",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t30",
+      "tier": "hard",
+      "english": "Are you tired? Best of all you go home and drink tea! (formal)",
+      "acceptedAnswers": [
+        "Sind Sie müde? Am besten gehen Sie nach Hause und trinken einen Tee!"
+      ],
+      "grammarHint": "Question + 'am besten' command.",
+      "keyGrammarPoint": "müde + am besten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-08-017",
+        "v-a1-08-019",
+        "v-a1-c1-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t31",
+      "tier": "hard",
+      "english": "Who takes care of the baby, because the husband works until five o'clock?",
+      "acceptedAnswers": [
+        "Wer kümmert sich um das Baby, denn der Ehemann arbeitet bis siebzehn Uhr?"
+      ],
+      "grammarHint": "'sich kümmern um' in W-question.",
+      "keyGrammarPoint": "sich kümmern",
+      "requiredVocabIds": [
+        "v-a1-c7-007",
+        "v-a1-08-021",
+        "v-a1-08-024",
+        "v-a1-c4-028",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t32",
+      "tier": "hard",
+      "english": "Yesterday his hand hurt, so he did not write at school.",
+      "acceptedAnswers": [
+        "Gestern hat seine Hand wehgetan, also hat er in der Schule nicht geschrieben."
+      ],
+      "grammarHint": "Perfekt 'wehgetan' + 'geschrieben'.",
+      "keyGrammarPoint": "Hand + Perfekt",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-037",
+        "v-a1-08-013",
+        "v-a1-08-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t33",
+      "tier": "hard",
+      "english": "In our country many people live well, and they love their homeland.",
+      "acceptedAnswers": [
+        "In unserem Land leben viele Leute gut, und sie lieben ihre Heimat."
+      ],
+      "grammarHint": "'viele Leute' plural.",
+      "keyGrammarPoint": "Land + Heimat",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-009",
+        "v-a1-08-043",
+        "v-a1-08-026",
+        "v-a1-c8-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t34",
+      "tier": "hard",
+      "english": "Did the doctor help you in the practice, or do you also have a fever today? (formal)",
+      "acceptedAnswers": [
+        "Hat Ihnen der Doktor in der Praxis geholfen, oder haben Sie heute auch Fieber?"
+      ],
+      "grammarHint": "Perfekt of 'helfen' = geholfen.",
+      "keyGrammarPoint": "Doktor + Praxis",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-08-003",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t35",
+      "tier": "hard",
+      "english": "My wife and I like Europe, and we often travel to Germany.",
+      "acceptedAnswers": [
+        "Meine Ehefrau und ich mögen Europa, und wir reisen oft nach Deutschland."
+      ],
+      "grammarHint": "Präsens plural 'mögen'.",
+      "keyGrammarPoint": "Deutschland + Europa",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-08-032",
+        "v-a1-c7-001",
+        "v-a1-c1-001",
+        "v-a1-c3-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-08-t36",
+      "tier": "hard",
+      "english": "Do not wash the clothes by hand, because we have a machine in the bathroom! (sg. inf.)",
+      "acceptedAnswers": [
+        "Wasch die Kleidung nicht mit der Hand, denn im Bad haben wir eine Maschine!"
+      ],
+      "grammarHint": "Informal imperative 'wasch' + 'denn'.",
+      "keyGrammarPoint": "Hand + Bad",
+      "requiredVocabIds": [
+        "v-a1-08-024",
+        "v-a1-c5-001",
+        "v-a1-03-017",
+        "v-a1-c5-004",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-08-r-e1",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Praxis Doktor Peter",
+        "passage": "Praxis Doktor Peter: Wir sind von Montag bis Freitag von acht Uhr bis siebzehn Uhr für Sie da. Am Mittwoch am Nachmittag ist die Praxis geschlossen. Bei Fieber kommen Sie bitte schon um acht Uhr!",
+        "questions": [
+          {
+            "id": "a1-08-r-e1-q1",
+            "prompt": "Wann ist die Praxis am Mittwoch am Nachmittag?",
+            "options": [
+              "Geöffnet bis siebzehn Uhr",
+              "Geschlossen",
+              "Nur für Kinder",
+              "Bis zwölf Uhr"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Am Mittwoch am Nachmittag ist die Praxis geschlossen.",
+            "explanation": "Closed Wednesday afternoon."
+          },
+          {
+            "id": "a1-08-r-e1-q2",
+            "prompt": "Wann soll man bei Fieber kommen?",
+            "options": [
+              "Um zwölf Uhr",
+              "Um fünfzehn Uhr",
+              "Schon um acht Uhr",
+              "Am Samstag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Bei Fieber kommen Sie bitte schon um acht Uhr!",
+            "explanation": "At 8:00."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-r-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Hilfe für Oma!",
+        "passage": "Liebe Mutter! Oma ist heute krank und hat Fieber. Ihr Kopf und ihr Bauch tun weh, und sie ist sehr müde. Ich bleibe heute zu Hause und kümmere mich um sie. Um zehn Uhr kommt der Arzt! Dein Sohn Max",
+        "questions": [
+          {
+            "id": "a1-08-r-e2-q1",
+            "prompt": "Wer ist heute krank?",
+            "options": [
+              "Max",
+              "Die Mutter",
+              "Oma",
+              "Der Arzt"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Oma ist heute krank",
+            "explanation": "Grandma is ill."
+          },
+          {
+            "id": "a1-08-r-e2-q2",
+            "prompt": "Wann kommt der Arzt?",
+            "options": [
+              "Um acht Uhr",
+              "Um neun Uhr",
+              "Um zehn Uhr",
+              "Um elf Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Um zehn Uhr kommt der Arzt!",
+            "explanation": "At 10:00."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Besuch aus Deutschland",
+        "passage": "Hallo Anna! Nächste Woche kommen meine Großeltern aus Deutschland zu uns! Mein Großvater und meine Großmutter bringen viele Geschenke für unser Baby mit. Wir freuen uns sehr! Viele Grüße, Maria",
+        "questions": [
+          {
+            "id": "a1-08-r-e3-q1",
+            "prompt": "Woher kommen die Großeltern?",
+            "options": [
+              "Aus Wien",
+              "Aus Deutschland",
+              "Aus Basel",
+              "Aus Europa"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "aus Deutschland",
+            "explanation": "From Germany."
+          },
+          {
+            "id": "a1-08-r-e3-q2",
+            "prompt": "Für wen bringen sie Geschenke mit?",
+            "options": [
+              "Für Anna",
+              "Für Maria",
+              "Für das Baby",
+              "Für den Opa"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für unser Baby mit.",
+            "explanation": "For the baby."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-08-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "title": "Nach dem Sport",
+        "passage": "Lukas spielt jeden Dienstag zwei Stunden Fußball. Gestern war das Spiel sehr schwer. Heute Morgen tut ihm ein Bein weh, und auch ein Fuß tut weh. Er geht nicht zur Arbeit und geht um neun Uhr in die Praxis zum Arzt. Der Arzt sagt: Sie müssen heute viel schlafen und keinen Sport machen!",
+        "questions": [
+          {
+            "id": "a1-08-r-m1-q1",
+            "prompt": "Was tut Lukas heute Morgen weh?",
+            "options": [
+              "Der Kopf und der Arm",
+              "Ein Bein und ein Fuß",
+              "Die Hand und das Auge",
+              "Der Bauch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "tut ihm ein Bein weh, und auch ein Fuß tut weh.",
+            "explanation": "Leg and foot."
+          },
+          {
+            "id": "a1-08-r-m1-q2",
+            "prompt": "Was sagt der Arzt zu Lukas?",
+            "options": [
+              "Viel arbeiten",
+              "Rad fahren",
+              "Viel schlafen und keinen Sport machen",
+              "Nach Deutschland fahren"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "viel schlafen und keinen Sport machen!",
+            "explanation": "Sleep and no sport."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "title": "Leben im Ausland",
+        "passage": "Liebe Freunde! Seit zwei Jahren lebe ich mit meiner Ehefrau und unserem Baby im Ausland. Das Leben hier ist sehr gut, und die Leute sind sehr lieb. Wir sprechen schon ein bisschen Deutsch im Laden und in der Firma. Aber am Wochenende besuchen wir gern unsere Verwandten in der Heimat!",
+        "questions": [
+          {
+            "id": "a1-08-r-m2-q1",
+            "prompt": "Mit wem lebt der Mann im Ausland?",
+            "options": [
+              "Allein",
+              "Mit seinen Großeltern",
+              "Mit Ehefrau und Baby",
+              "Mit Freunden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "mit meiner Ehefrau und unserem Baby",
+            "explanation": "Wife and baby."
+          },
+          {
+            "id": "a1-08-r-m2-q2",
+            "prompt": "Wen besuchen sie am Wochenende gern?",
+            "options": [
+              "Den Chef",
+              "Die Verwandten",
+              "Die Kollegen",
+              "Die Schüler"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "unsere Verwandten",
+            "explanation": "Relatives."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Schild",
+        "title": "Vom Doktor!",
+        "passage": "Bitte lesen Sie die Hilfe vom Doktor für ein gutes Leben: Schlafen Sie acht Stunden in der Nacht! Waschen Sie oft Ihre Hände mit Wasser! Duschen Sie sich nach dem Sport und essen Sie viel Obst und Gemüse! Und sehr wichtig: Rauchen Sie nicht!",
+        "questions": [
+          {
+            "id": "a1-08-r-m3-q1",
+            "prompt": "Wie viele Stunden soll man schlafen?",
+            "options": [
+              "Sechs",
+              "Sieben",
+              "Acht",
+              "Zehn"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Schlafen Sie acht Stunden",
+            "explanation": "8 hours."
+          },
+          {
+            "id": "a1-08-r-m3-q2",
+            "prompt": "Was soll man nach dem Sport machen?",
+            "options": [
+              "Rauchen",
+              "Kuchen essen",
+              "Sich duschen",
+              "Arbeiten"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Duschen Sie sich nach dem Sport",
+            "explanation": "Shower."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-08-r-h1",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "title": "Entschuldigung beim Chef",
+        "passage": "Lieber Herr Paul, leider kann ich heute nicht zur Arbeit kommen. Seit gestern Abend habe ich Fieber, und mein Kopf tut sehr weh. Um neun Uhr dreißig gehe ich in die Praxis zu meinem Arzt. Morgen gebe ich Ihnen sofort Antwort, wann ich in der Firma bin. Danke für Ihre Hilfe! Viele Grüße, Tim",
+        "questions": [
+          {
+            "id": "a1-08-r-h1-q1",
+            "prompt": "Warum kann Tim heute nicht zur Arbeit kommen?",
+            "options": [
+              "Er hat Urlaub",
+              "Er hat Fieber und sein Kopf tut weh",
+              "Er besucht seine Oma",
+              "Sein Auto ist kaputt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "habe ich Fieber, und mein Kopf tut sehr weh.",
+            "explanation": "Fever and headache."
+          },
+          {
+            "id": "a1-08-r-h1-q2",
+            "prompt": "Wann geht Tim zum Arzt?",
+            "options": [
+              "Um acht Uhr",
+              "Um neun Uhr",
+              "Um neun Uhr dreißig",
+              "Am Nachmittag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Um neun Uhr dreißig",
+            "explanation": "At 9:30."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-r-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Eine große Familie in Europa",
+        "passage": "Unsere Familie lebt in vielen Orten in Europa. Meine Großeltern wohnen in Berlin in Deutschland, meine Schwester wohnt mit ihrem Ehemann in Wien, und mein Bruder arbeitet im Ausland. Aber einmal im Jahr treffen sich alle Verwandten bei Oma und Opa zum großen Essen. Am besten gefällt den Kindern der kleine Garten. Alle sprechen Deutsch und freuen sich sehr über das Treffen!",
+        "questions": [
+          {
+            "id": "a1-08-r-h2-q1",
+            "prompt": "Wo wohnen die Großeltern?",
+            "options": [
+              "In Wien",
+              "Im Ausland",
+              "In Berlin in Deutschland",
+              "In Salzburg"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "in Berlin in Deutschland",
+            "explanation": "Berlin, Germany."
+          },
+          {
+            "id": "a1-08-r-h2-q2",
+            "prompt": "Was gefällt den Kindern am besten?",
+            "options": [
+              "Das Essen",
+              "Die Arbeit",
+              "Der kleine Garten",
+              "Die Schule"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Am besten gefällt den Kindern der kleine Garten.",
+            "explanation": "The small garden."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-r-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Hilfe im Haus",
+        "passage": "Meine Großmutter ist achtzig Jahre alt und lebt jetzt bei uns. Oft tut ihr ein Arm oder eine Hand weh, und am Abend ist sie schnell müde. Meine Eltern und ich kümmern uns also zusammen um sie! Am Morgen helfe ich ihr beim Baden, und am Nachmittag bringt meine Mutter ihr Tee und Obst ans Bett. Oma lacht viel und ist sehr glücklich bei uns!",
+        "questions": [
+          {
+            "id": "a1-08-r-h3-q1",
+            "prompt": "Wie alt ist die Großmutter?",
+            "options": [
+              "Siebzig",
+              "Achtzig",
+              "Neunzig",
+              "Sechzig"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "achtzig Jahre alt",
+            "explanation": "80 years old."
+          },
+          {
+            "id": "a1-08-r-h3-q2",
+            "prompt": "Was bringt die Mutter der Oma ans Bett?",
+            "options": [
+              "Kaffee und Kuchen",
+              "Tee und Obst",
+              "Bier und Brot",
+              "Milch und Salat"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Tee und Obst ans Bett.",
+            "explanation": "Tea and fruit."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-08-l-e1",
+        "tier": "easy",
+        "formatLabel": "In der Praxis",
+        "title": "Beim Arzt",
+        "contextEn": "A patient describes symptoms.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Arzt",
+            "gender": "male",
+            "lineDe": "Guten Tag! Was fehlt Ihnen heute?",
+            "lineEn": "Hello! What is wrong today?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Hallo Herr Doktor! Ich habe Fieber und bin sehr müde. Mein Kopf tut auch weh.",
+            "lineEn": "Fever, tired, headache."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-e1-q1",
+            "prompt": "Was hat die Frau?",
+            "options": [
+              "Nur Arbeit",
+              "Fieber und ihr Kopf tut weh",
+              "Keine Zeit",
+              "Eine Prüfung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Fieber und bin sehr müde. Mein Kopf tut auch weh.",
+            "explanation": "Fever and headache."
+          },
+          {
+            "id": "a1-08-l-e1-q2",
+            "prompt": "Mit wem spricht die Frau?",
+            "options": [
+              "Mit dem Lehrer",
+              "Mit dem Arzt",
+              "Mit dem Fahrer",
+              "Mit dem Verkäufer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Hallo Herr Doktor!",
+            "explanation": "The doctor."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-l-e2",
+        "tier": "easy",
+        "formatLabel": "Familie",
+        "title": "Opa und das Baby",
+        "contextEn": "Talking about grandparents visiting.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Lisa! Oma und Opa kommen morgen zu uns!",
+            "lineEn": "Grandma and Grandpa are coming!"
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Wie schön! Opa spielt immer so lustig mit unserem Baby, und Oma hilft mir in der Küche.",
+            "lineEn": "Grandpa plays with baby, Grandma helps."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-e2-q1",
+            "prompt": "Wer kommt morgen zu Tom und Lisa?",
+            "options": [
+              "Der Chef",
+              "Oma und Opa",
+              "Die Kollegen",
+              "Der Arzt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Oma und Opa kommen morgen",
+            "explanation": "Grandma and Grandpa."
+          },
+          {
+            "id": "a1-08-l-e2-q2",
+            "prompt": "Wo hilft Oma?",
+            "options": [
+              "In der Firma",
+              "Im Garten",
+              "In der Küche",
+              "Im Laden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "hilft mir in der Küche.",
+            "explanation": "In the kitchen."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-l-e3",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Nach dem Spiel",
+        "contextEn": "A child needs to wash up.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Mutter",
+            "gender": "female",
+            "lineDe": "Max, deine Hände und deine Arme sind sehr braun! Geh bitte ins Bad und wasch dich!",
+            "lineEn": "Your hands and arms are dirty, wash up!"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Ja, Mutter! Ich dusche mich gleich, und dann esse ich mein Brötchen.",
+            "lineEn": "I'll shower now."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-e3-q1",
+            "prompt": "Was soll Max im Bad machen?",
+            "options": [
+              "Schlafen",
+              "Sich waschen",
+              "Lernen",
+              "Lesen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wasch dich!",
+            "explanation": "Wash up."
+          },
+          {
+            "id": "a1-08-l-e3-q2",
+            "prompt": "Was will Max dann essen?",
+            "options": [
+              "Kuchen",
+              "Fisch",
+              "Sein Brötchen",
+              "Einen Apfel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "esse ich mein Brötchen.",
+            "explanation": "His roll."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-08-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Verwandte im Ausland",
+        "contextEn": "Chatting about family abroad.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Wohnen alle deine Verwandten in Deutschland, Paul?",
+            "lineEn": "All relatives in Germany?"
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Nein, mein Bruder lebt im Ausland in Basel, und seine Ehefrau ist nicht Deutsche, sie kommt aus Bremen. Aber alle sprechen sehr gut Deutsch!",
+            "lineEn": "Brother lives in Basel, wife from Bremen."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-m1-q1",
+            "prompt": "Wo lebt der Bruder von Paul?",
+            "options": [
+              "In Berlin",
+              "In Basel",
+              "In Wien",
+              "In Hamburg"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in Basel",
+            "explanation": "Basel."
+          },
+          {
+            "id": "a1-08-l-m1-q2",
+            "prompt": "Was sprechen alle gut?",
+            "options": [
+              "Alt",
+              "Deutsch",
+              "Viel",
+              "Schnell"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sprechen sehr gut Deutsch!",
+            "explanation": "German."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "In der Praxis",
+        "title": "Am Auge",
+        "contextEn": "At the doctor's office.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Entschuldigung, mein Auge ist sehr rot und tut weh!",
+            "lineEn": "My eye is red and hurts!"
+          },
+          {
+            "speaker": "Doktor",
+            "gender": "female",
+            "lineDe": "Kein Problem! Am besten sitzen Sie hier. Bitte waschen Sie das Auge heute nicht viel und lesen Sie heute auch nicht!",
+            "lineEn": "Sit down, don't read today."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-m2-q1",
+            "prompt": "Was tut dem Mann weh?",
+            "options": [
+              "Der Bauch",
+              "Das Bein",
+              "Das Auge",
+              "Der Mund"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "mein Auge ist sehr rot und tut weh!",
+            "explanation": "Eye."
+          },
+          {
+            "id": "a1-08-l-m2-q2",
+            "prompt": "Was soll der Mann heute nicht machen?",
+            "options": [
+              "Essen",
+              "Schlafen",
+              "Lesen",
+              "Gehen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "lesen Sie heute auch nicht!",
+            "explanation": "Reading."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Nicht rauchen!",
+        "contextEn": "A polite request in front of the house.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Entschuldigung, dürfen Sie hier vor dem Haus rauchen? Hier spielt gerade unser Baby!",
+            "lineEn": "May you smoke here? Our baby is playing!"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Entschuldigung! Das habe ich nicht gesehen. Ich gehe sofort auf die Straße, denn rauchen ist für Kinder nicht gut.",
+            "lineEn": "Sorry, going onto street."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-m3-q1",
+            "prompt": "Wer spielt vor dem Haus?",
+            "options": [
+              "Ein Mädchen",
+              "Ein Baby",
+              "Zwei Schüler",
+              "Die Gäste"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "spielt gerade unser Baby!",
+            "explanation": "Baby."
+          },
+          {
+            "id": "a1-08-l-m3-q2",
+            "prompt": "Wohin geht der Mann?",
+            "options": [
+              "Ins Haus",
+              "Auf die Straße",
+              "In die Firma",
+              "In den Laden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "gehe sofort auf die Straße",
+            "explanation": "Onto the street."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-08-l-h1",
+        "tier": "hard",
+        "formatLabel": "Ansage",
+        "title": "Hilfe für die Firma",
+        "contextEn": "Company doctor message.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Doktor",
+            "gender": "male",
+            "lineDe": "Liebe Kollegen! Viele Leute sitzen acht Stunden am Tisch und sind am Abend müde. Oft tut der Kopf weh.",
+            "lineEn": "Doctor advice at work."
+          },
+          {
+            "speaker": "Doktor",
+            "gender": "male",
+            "lineDe": "Am besten stehen Sie jede Stunde auf, gehen fünf Minuten durch den Raum und trinken viel Wasser. Und bitte rauchen Sie nicht in den Pausen! So bleibt das Leben gut.",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-h1-q1",
+            "prompt": "Was tut vielen Leuten am Abend oft weh?",
+            "options": [
+              "Der Bauch",
+              "Der Kopf",
+              "Das Bein",
+              "Der Fuß"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "tut der Kopf weh.",
+            "explanation": "Head."
+          },
+          {
+            "id": "a1-08-l-h1-q2",
+            "prompt": "Was sollen die Kollegen jede Stunde machen?",
+            "options": [
+              "Kaffee trinken",
+              "Aufstehen und fünf Minuten gehen",
+              "Schlafen",
+              "Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "stehen Sie jede Stunde auf, gehen fünf Minuten",
+            "explanation": "Stand up and walk 5 min."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Heimat und Europa",
+        "contextEn": "Two coworkers discuss living in Europe.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Du kommst aus Wien, Maria! Bist du oft in deiner Heimat?",
+            "lineEn": "Are you often in your homeland?"
+          },
+          {
+            "speaker": "Maria",
+            "gender": "female",
+            "lineDe": "Ja, oft! Aber Europa ist heute wie eine große Heimat. Mein Ehemann ist Deutscher, und hier kümmern sich meine Freunde sehr gut um mich. Nächste Woche fliegen wir zusammen zu meinen Großeltern.",
+            "lineEn": "Husband is German, flying to grandparents next week."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-h2-q1",
+            "prompt": "Wer ist Deutscher?",
+            "options": [
+              "Der Bruder",
+              "Lukas",
+              "Der Ehemann",
+              "Der Opa"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Mein Ehemann ist Deutscher",
+            "explanation": "Maria's husband."
+          },
+          {
+            "id": "a1-08-l-h2-q2",
+            "prompt": "Wen besuchen sie nächste Woche?",
+            "options": [
+              "Ihre Eltern",
+              "Ihre Großeltern",
+              "Ihre Schwester",
+              "Ihre Kollegen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zu meinen Großeltern.",
+            "explanation": "Grandparents."
+          }
+        ]
+      },
+      {
+        "id": "a1-08-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Hilfe im Haus",
+        "contextEn": "Arranging care for an ill relative.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Anna, kannst du dich heute Nachmittag um meine kleine Tochter kümmern? Sie hat Fieber, und ich muss noch zwei Stunden arbeiten.",
+            "lineEn": "Can you look after my daughter?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Ja, klar! Ich komme um vierzehn Uhr zu euch. Soll sie im Bett bleiben und Tee trinken?",
+            "lineEn": "Yes, should she stay in bed and drink tea?"
+          },
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Ja, und um sechzehn Uhr kommt schon meine Ehefrau nach Hause. Vielen Dank für deine Hilfe!",
+            "lineEn": "Yes, my wife comes at 16:00."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-08-l-h3-q1",
+            "prompt": "Warum kann Peter nicht bei seiner Tochter bleiben?",
+            "options": [
+              "Er hat keine Zeit",
+              "Er muss arbeiten",
+              "Er ist im Ausland",
+              "Er ist müde"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "muss noch zwei Stunden arbeiten.",
+            "explanation": "Must work."
+          },
+          {
+            "id": "a1-08-l-h3-q2",
+            "prompt": "Wann kommt die Ehefrau von Peter nach Hause?",
+            "options": [
+              "Um vierzehn Uhr",
+              "Um fünfzehn Uhr",
+              "Um sechzehn Uhr",
+              "Um siebzehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "um sechzehn Uhr kommt schon meine Ehefrau",
+            "explanation": "At 16:00."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-08-w-e1",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell your friend you are ill today.",
+        "promptDe": "Sie sind heute krank. Schreiben Sie an Max: Was tut weh? Was machen Sie heute? Wann sehen Sie Max?",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-e1-p1",
+            "labelEn": "Say what hurts / fever",
+            "keywordsDe": [
+              "krank",
+              "fieber",
+              "weh",
+              "kopf",
+              "bauch"
+            ]
+          },
+          {
+            "id": "a1-08-w-e1-p2",
+            "labelEn": "Say what you do",
+            "keywordsDe": [
+              "bett",
+              "arzt",
+              "schlafen",
+              "tee"
+            ]
+          },
+          {
+            "id": "a1-08-w-e1-p3",
+            "labelEn": "Mention next meeting",
+            "keywordsDe": [
+              "morgen",
+              "montag",
+              "woche",
+              "sehen"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "heute"
+        ],
+        "modelAnswerDe": "Hallo Max! Ich bin heute leider krank und habe Fieber. Mein Kopf tut sehr weh, aber ich gehe jetzt zum Arzt. Heute bleibe ich im Bett und trinke Tee. Morgen sehen wir uns! Dein Paul."
+      },
+      {
+        "id": "a1-08-w-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Write a note for your grandparents visiting you.",
+        "promptDe": "Oma und Opa kommen zu Besuch. Schreiben Sie einen kurzen Text: Wo sind die Schlüssel? Wann kommen Sie nach Hause?",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-e2-p1",
+            "labelEn": "Address grandparents",
+            "keywordsDe": [
+              "oma",
+              "opa",
+              "großeltern"
+            ]
+          },
+          {
+            "id": "a1-08-w-e2-p2",
+            "labelEn": "Mention house/time",
+            "keywordsDe": [
+              "uhr",
+              "hause",
+              "schlüssel",
+              "kaffee",
+              "kuchen"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 32,
+        "targetConnectors": [
+          "und",
+          "um"
+        ],
+        "modelAnswerDe": "Liebe Oma, lieber Opa! Willkommen bei uns! Die Schlüssel liegen auf dem Tisch in der Küche, und dort gibt es auch Kaffee und Kuchen. Ich komme um siebzehn Uhr nach Hause! Viele Grüße, Anna."
+      },
+      {
+        "id": "a1-08-w-e3",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "scenarioEn": "Write a short sign for a doctor's waiting room.",
+        "promptDe": "Schreiben Sie ein kleines Schild für eine Praxis: Wann ist Pause? Bitte nicht rauchen.",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-e3-p1",
+            "labelEn": "Mention practice/hours",
+            "keywordsDe": [
+              "praxis",
+              "uhr",
+              "pause"
+            ]
+          },
+          {
+            "id": "a1-08-w-e3-p2",
+            "labelEn": "Ask not to smoke",
+            "keywordsDe": [
+              "rauchen",
+              "bitte",
+              "nicht"
+            ]
+          }
+        ],
+        "minWords": 15,
+        "maxWords": 30,
+        "targetConnectors": [
+          "und",
+          "bis"
+        ],
+        "modelAnswerDe": "Liebe Gäste unserer Praxis! Unsere Pause ist heute von zwölf Uhr bis dreizehn Uhr. Bitte warten Sie ruhig im Zimmer und rauchen Sie hier nicht. Vielen Dank für Ihre Hilfe!"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-08-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "scenarioEn": "Ask a German friend about life in Germany.",
+        "promptDe": "Ihr Freund Lukas wohnt in Deutschland. Schreiben Sie ihm: Wie ist das Leben dort? Besuchen Sie ihn bald? Wie sprechen Sie Deutsch?",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-m1-p1",
+            "labelEn": "Mention Germany / life",
+            "keywordsDe": [
+              "deutschland",
+              "leben",
+              "land",
+              "stadt"
+            ]
+          },
+          {
+            "id": "a1-08-w-m1-p2",
+            "labelEn": "Mention German language / visit",
+            "keywordsDe": [
+              "deutsch",
+              "besuchen",
+              "kommen",
+              "fliegen"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn"
+        ],
+        "modelAnswerDe": "Lieber Lukas! Wie geht es dir in Deutschland, und wie ist das Leben in Berlin? Ich lerne jetzt jeden Tag Deutsch im Kurs, aber das Sprechen ist sehr schwer. Im Urlaub möchte ich dich mit meiner Ehefrau besuchen! Wann hast du Zeit für uns? Viele Grüße, Tim."
+      },
+      {
+        "id": "a1-08-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Write to your doctor's practice for help.",
+        "promptDe": "Ihr Bauch tut weh und Sie sind müde. Schreiben Sie an die Praxis: Was fehlt Ihnen? Wann können Sie kommen?",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-m2-p1",
+            "labelEn": "Describe symptoms",
+            "keywordsDe": [
+              "fehlt",
+              "bauch",
+              "kopf",
+              "fieber",
+              "müde",
+              "weh"
+            ]
+          },
+          {
+            "id": "a1-08-w-m2-p2",
+            "labelEn": "Ask for visit time",
+            "keywordsDe": [
+              "praxis",
+              "arzt",
+              "doktor",
+              "uhr",
+              "morgen",
+              "heute"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "oder"
+        ],
+        "modelAnswerDe": "Guten Tag! Mir geht es heute nicht gut und ich bin sehr müde. Seit gestern Abend tut mein Bauch sehr weh, und ich habe Fieber. Haben Sie heute um elf Uhr oder morgen am Morgen um neun Uhr Zeit für mich in der Praxis? Vielen Dank für Ihre Hilfe! Maria Peter."
+      },
+      {
+        "id": "a1-08-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Leave instructions for someone looking after your baby.",
+        "promptDe": "Ihre Schwester kümmert sich heute um Ihr Baby. Schreiben Sie ihr: Wann schläft das Baby? Was isst es?",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-m3-p1",
+            "labelEn": "Mention baby care",
+            "keywordsDe": [
+              "baby",
+              "kümmern",
+              "schläft",
+              "schlafen"
+            ]
+          },
+          {
+            "id": "a1-08-w-m3-p2",
+            "labelEn": "Mention food/location",
+            "keywordsDe": [
+              "milch",
+              "obst",
+              "bett",
+              "uhr"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "dann",
+          "aber"
+        ],
+        "modelAnswerDe": "Liebe Lena, vielen Dank für deine Hilfe mit dem Baby! Um zwölf Uhr trinkt es Milch und schläft dann zwei Stunden in seinem Bett. Am Nachmittag mag es gern ein bisschen Obst. Ist es müde, bleibt es ruhig im Bett! Bis um siebzehn Uhr!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-08-w-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Explain to your teacher why you missed class for two days.",
+        "promptDe": "Sie waren zwei Tage krank. Schreiben Sie an Ihren Lehrer: Was hatten Sie? Was hat der Arzt gesagt? Fragen Sie nach den Hausaufgaben.",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-h1-p1",
+            "labelEn": "Say you were ill",
+            "keywordsDe": [
+              "krank",
+              "fieber",
+              "weh",
+              "arzt",
+              "doktor"
+            ]
+          },
+          {
+            "id": "a1-08-w-h1-p2",
+            "labelEn": "Say what doctor advised",
+            "keywordsDe": [
+              "gesagt",
+              "bett",
+              "schlafen",
+              "bleiben"
+            ]
+          },
+          {
+            "id": "a1-08-w-h1-p3",
+            "labelEn": "Ask about homework",
+            "keywordsDe": [
+              "hausaufgabe",
+              "hausaufgaben",
+              "aufgabe",
+              "unterricht"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Lieber Herr Lukas! Entschuldigung, aber ich konnte am Montag und Dienstag nicht zum Unterricht kommen. Ich war krank, hatte Fieber, und mein Bein hat sehr wehgetan. Der Arzt hat gesagt, ich soll im Bett bleiben und viel schlafen. Was waren unsere Hausaufgaben im Kurs? Am Donnerstag komme ich gern zum Unterricht! Viele Grüße, Anna."
+      },
+      {
+        "id": "a1-08-w-h2",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about your family across Europe.",
+        "promptDe": "Wo leben Ihre Verwandten? Schreiben Sie einen Text: Wer wohnt in der Heimat, wer im Ausland? Wie helfen Sie sich?",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-h2-p1",
+            "labelEn": "Mention relatives/homeland/abroad",
+            "keywordsDe": [
+              "verwandten",
+              "heimat",
+              "ausland",
+              "europa",
+              "deutschland"
+            ]
+          },
+          {
+            "id": "a1-08-w-h2-p2",
+            "labelEn": "Mention language or help",
+            "keywordsDe": [
+              "deutsch",
+              "hilfe",
+              "kümmern",
+              "besuchen"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn",
+          "also"
+        ],
+        "modelAnswerDe": "Meine Verwandten leben nicht alle an einem Ort, denn viele wohnen in Europa oder im Ausland. Meine Großeltern leben noch in unserer Heimat auf dem Land, und meine Eltern kümmern sich am Wochenende oft um sie. Alle in der Familie sprechen ein bisschen Deutsch, also verstehen wir uns bei jedem Treffen sehr gut!"
+      },
+      {
+        "id": "a1-08-w-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Write daily health tips.",
+        "promptDe": "Schreiben Sie Hilfe für ein gutes Leben: Was macht man am Morgen und am Abend? Was essen und trinken wir am besten?",
+        "requiredPoints": [
+          {
+            "id": "a1-08-w-h3-p1",
+            "labelEn": "Morning/evening hygiene",
+            "keywordsDe": [
+              "waschen",
+              "duschen",
+              "baden",
+              "hände",
+              "haare"
+            ]
+          },
+          {
+            "id": "a1-08-w-h3-p2",
+            "labelEn": "Healthy habits",
+            "keywordsDe": [
+              "schlafen",
+              "obst",
+              "gemüse",
+              "sport",
+              "rauchen"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "dann",
+          "aber",
+          "also"
+        ],
+        "modelAnswerDe": "Für ein gutes Leben brauchen wir am Tag einfache Hilfe! Am Morgen duschen wir uns, waschen die Hände und die Haare und essen ein Frühstück mit Obst. Am Nachmittag machen wir gern Sport und gehen dann bald ins Bett. Am besten trinken Sie jeden Tag viel Wasser und rauchen nie!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-08-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about going to the doctor.",
+        "promptDe": "Sprechen Sie über das Thema 'Beim Arzt'.",
+        "cueCards": [
+          "Arzt",
+          "Praxis",
+          "Fieber",
+          "krank"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "State feeling ill",
+            "patternsDe": [
+              "krank",
+              "fieber",
+              "weh",
+              "arzt"
+            ]
+          },
+          {
+            "labelEn": "Say what you do",
+            "patternsDe": [
+              "praxis",
+              "doktor",
+              "bett",
+              "tee"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich bin heute krank und habe Fieber, und ich gehe sofort in die Praxis zum Arzt und bleibe im Bett.",
+        "partnerQuestionDe": "Wann gehen Sie zum Arzt?"
+      },
+      {
+        "id": "a1-08-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about your grandparents.",
+        "promptDe": "Sprechen Sie über 'Oma und Opa'.",
+        "cueCards": [
+          "Großeltern",
+          "Oma",
+          "Opa",
+          "Heimat"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention grandparents",
+            "patternsDe": [
+              "großeltern",
+              "oma",
+              "opa"
+            ]
+          },
+          {
+            "labelEn": "Mention place/visit",
+            "patternsDe": [
+              "deutschland",
+              "heimat",
+              "besuchen",
+              "wohnen"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Meine Oma und mein Opa wohnen auf dem Land in Deutschland, und ich besuche meine Großeltern oft am Sonntag.",
+        "partnerQuestionDe": "Wo wohnen Ihre Großeltern?"
+      },
+      {
+        "id": "a1-08-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a friend for help when you are ill.",
+        "promptDe": "Sie sind krank. Bitten Sie Ihren Partner um Hilfe.",
+        "cueCards": [
+          "Hilfe",
+          "Kopf",
+          "Wasser",
+          "Arzt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explain problem",
+            "patternsDe": [
+              "kopf",
+              "weh",
+              "krank",
+              "müde",
+              "hilfe"
+            ]
+          },
+          {
+            "labelEn": "Make request",
+            "patternsDe": [
+              "kannst du",
+              "bitte",
+              "wasser",
+              "arzt"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Mein Kopf tut heute sehr weh, und ich bin müde. Kannst du mir bitte helfen und ein Glas Wasser bringen?",
+        "partnerQuestionDe": "Brauchen Sie auch einen Tee oder Hilfe?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-08-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Describe your morning routine in the bathroom.",
+        "promptDe": "Was machen Sie am Morgen im Bad?",
+        "cueCards": [
+          "Bad",
+          "duschen",
+          "waschen",
+          "Haare"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention hygiene verbs",
+            "patternsDe": [
+              "dusche",
+              "wasche",
+              "bade",
+              "duschen",
+              "waschen",
+              "baden"
+            ]
+          },
+          {
+            "labelEn": "Mention time/body",
+            "patternsDe": [
+              "morgen",
+              "hände",
+              "haare",
+              "bad"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Am Morgen gehe ich um sieben Uhr ins Bad, und ich dusche mich schnell. Dann wasche ich meine Hände und Haare und gehe sofort zum Frühstück!",
+        "partnerQuestionDe": "Baden Sie lieber am Abend oder duschen Sie am Morgen?"
+      },
+      {
+        "id": "a1-08-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Talk with a doctor's assistant about symptoms.",
+        "promptDe": "Sie rufen in der Praxis an. Sagen Sie, was Ihnen fehlt.",
+        "cueCards": [
+          "Praxis",
+          "fehlen",
+          "Bauch",
+          "Fieber"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Describe problem",
+            "patternsDe": [
+              "fehlt",
+              "bauch",
+              "kopf",
+              "fieber",
+              "weh"
+            ]
+          },
+          {
+            "labelEn": "Ask for appointment/time",
+            "patternsDe": [
+              "praxis",
+              "doktor",
+              "arzt",
+              "uhr",
+              "heute"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Guten Tag! Ich möchte heute gern zum Doktor kommen, denn mein Bauch tut weh und ich habe auch ein bisschen Fieber. Wann darf ich in die Praxis kommen?",
+        "partnerQuestionDe": "Wie hoch ist Ihr Fieber heute?"
+      },
+      {
+        "id": "a1-08-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Learning German and living in Europe.",
+        "promptDe": "Warum lernen viele Leute in Europa Deutsch?",
+        "cueCards": [
+          "Europa",
+          "Deutsch",
+          "Deutschland",
+          "Arbeit"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention German & Europe",
+            "patternsDe": [
+              "deutsch",
+              "europa",
+              "deutschland"
+            ]
+          },
+          {
+            "labelEn": "Give reason",
+            "patternsDe": [
+              "arbeit",
+              "studium",
+              "reisen",
+              "leute"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "In Europa reisen viele Leute oft nach Deutschland oder Wien, und sie suchen dort eine gute Arbeit. Ich möchte also auch gut Deutsch sprechen!",
+        "partnerQuestionDe": "Sprechen Ihre Verwandten auch Deutsch?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-08-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a time you were ill.",
+        "promptDe": "Erzählen Sie: Wann waren Sie krank? Was hat wehgetan? Wer hat sich um Sie gekümmert?",
+        "cueCards": [
+          "krank",
+          "Arzt",
+          "kümmern",
+          "besser"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past illness in Perfekt",
+            "patternsDe": [
+              "gewesen",
+              "wehgetan",
+              "gegangen",
+              "gekümmert"
+            ]
+          },
+          {
+            "labelEn": "Recovery",
+            "patternsDe": [
+              "besser",
+              "am besten",
+              "bett",
+              "tee"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Vor einer Woche war ich drei Tage krank, und mein Kopf und mein Bauch haben wehgetan. Meine Ehefrau hat sich sehr gut um mich gekümmert und mir Tee gebracht. Am besten war viel Schlaf, und bald war alles besser!",
+        "partnerQuestionDe": "Wie lange mussten Sie im Bett bleiben?"
+      },
+      {
+        "id": "a1-08-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Arrange care for Grandma with a relative.",
+        "promptDe": "Ihre Oma braucht diese Woche Hilfe. Planen Sie mit Ihrer Schwester: Wer kauft ein? Wer geht mit Oma zum Arzt?",
+        "cueCards": [
+          "Oma",
+          "Hilfe",
+          "Arzt",
+          "Essen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Organize doctor visit",
+            "patternsDe": [
+              "arzt",
+              "praxis",
+              "oma"
+            ]
+          },
+          {
+            "labelEn": "Divide tasks",
+            "patternsDe": [
+              "kaufen",
+              "essen",
+              "kümmern",
+              "montag",
+              "mittwoch"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Unsere Oma kann diese Woche nicht allein bleiben, aber wir helfen ihr zusammen! Am Montag kaufe ich die Lebensmittel ein, und am Mittwoch gehst du mit ihr in die Praxis zum Arzt. So geht es ihr bald besser!",
+        "partnerQuestionDe": "Wann hat der Arzt am Mittwoch Zeit für Oma?"
+      },
+      {
+        "id": "a1-08-s-h3",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Discuss smoking and healthy habits.",
+        "promptDe": "Warum sollen Leute nicht rauchen? Was ist gut für das Leben?",
+        "cueCards": [
+          "rauchen",
+          "Leben",
+          "Sport",
+          "müde"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "State view on smoking",
+            "patternsDe": [
+              "rauchen",
+              "nicht gut",
+              "krank"
+            ]
+          },
+          {
+            "labelEn": "Mention healthy habits",
+            "patternsDe": [
+              "sport",
+              "schlafen",
+              "leben",
+              "obst",
+              "wasser"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Ich glaube, rauchen ist für das Leben nicht gut, denn man wird oft krank und müde. Am besten macht man jeden Tag ein bisschen Sport, trinkt viel Wasser und isst viel Obst und Gemüse!",
+        "partnerQuestionDe": "Was machen Sie für ein gutes Leben?"
+      }
+    ]
+  }
+}

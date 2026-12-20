@@ -1,26 +1,35 @@
 import { ACHIEVEMENT_CATALOG } from "../../shared/curriculumManifest.ts";
-import { buildProgressMap, computeUnlockedBadgeIds, getUnlockBlockerMessage } from "../../shared/progression.ts";
+import {
+  buildProgressMap,
+  computeUnlockedBadgeIds,
+  getUnlockBlockerMessage,
+  isFirstConceptOfAnyLevel,
+  isMasteryQueueModule,
+} from "../../shared/progression.ts";
 import {
   PASS_THRESHOLD,
   type AchievementBadge,
   type CefrLevel,
-  type DifficultyTier,
+  type LearnedVocabRecord,
   type MissedItemInput,
+  type ModuleStage,
   type ModuleType,
   type ProgressRecord,
   type SubmitOutcome,
+  type UnitQueueState,
   type UserProgressSnapshot,
+  type VocabMode,
   type WeakItemRecord,
 } from "../../shared/types.ts";
 
-const GUEST_STORAGE_KEY = "goethemeister_guest_snapshot_v1";
+const GUEST_STORAGE_KEY = "goethemeister_guest_snapshot_v2";
 
 function createDefaultGuestSnapshot(): UserProgressSnapshot {
   return {
     user: {
       id: "guest",
       email: "guest@local",
-      displayName: "Gast-Lerner (A1 Topic 1 Preview)",
+      displayName: "Gast-Lerner (A1 Concept 1 Preview)",
       xp: 0,
       streakCount: 0,
       longestStreak: 0,
@@ -32,6 +41,8 @@ function createDefaultGuestSnapshot(): UserProgressSnapshot {
     progress: [],
     weakItems: [],
     achievements: ACHIEVEMENT_CATALOG.map((b) => ({ ...b })),
+    learnedVocab: [],
+    queueStates: [],
   };
 }
 
@@ -44,7 +55,12 @@ export function loadGuestSnapshot(): UserProgressSnapshot {
     if (!parsed || !parsed.user || !Array.isArray(parsed.progress)) {
       return createDefaultGuestSnapshot();
     }
-    return parsed;
+    return {
+      ...createDefaultGuestSnapshot(),
+      ...parsed,
+      learnedVocab: Array.isArray(parsed.learnedVocab) ? parsed.learnedVocab : [],
+      queueStates: Array.isArray(parsed.queueStates) ? parsed.queueStates : [],
+    };
   } catch {
     return createDefaultGuestSnapshot();
   }
@@ -60,19 +76,76 @@ export function clearGuestSnapshot(): void {
   window.localStorage.removeItem(GUEST_STORAGE_KEY);
 }
 
+export function saveGuestVocabMastery(params: {
+  vocabIds: string[];
+  unitId: string;
+  level: CefrLevel;
+  mode: VocabMode;
+}): UserProgressSnapshot {
+  const snapshot = loadGuestSnapshot();
+  const now = new Date().toISOString();
+  const map = new Map<string, LearnedVocabRecord>(
+    snapshot.learnedVocab.map((v) => [v.vocabId, v])
+  );
+  for (const vocabId of params.vocabIds) {
+    const prev = map.get(vocabId);
+    map.set(vocabId, {
+      vocabId,
+      unitId: params.unitId,
+      level: params.level,
+      passiveLearned: (prev?.passiveLearned ?? false) || params.mode === "passive",
+      activeLearned: (prev?.activeLearned ?? false) || params.mode === "active",
+      updatedAt: now,
+    });
+  }
+  const next = { ...snapshot, learnedVocab: Array.from(map.values()) };
+  saveGuestSnapshot(next);
+  return next;
+}
+
+export function saveGuestQueueState(params: {
+  unitId: string;
+  moduleType: ModuleType;
+  stage: ModuleStage;
+  masteredIds: string[];
+  totalCount: number;
+  firstTryCorrectCount: number;
+  attemptsCount: number;
+}): UserProgressSnapshot {
+  const snapshot = loadGuestSnapshot();
+  const now = new Date().toISOString();
+  const nextEntry: UnitQueueState = {
+    ...params,
+    updatedAt: now,
+  };
+  const nextQueues = snapshot.queueStates.filter(
+    (q) =>
+      !(
+        q.unitId === params.unitId &&
+        q.moduleType === params.moduleType &&
+        q.stage === params.stage
+      )
+  );
+  nextQueues.push(nextEntry);
+  const next = { ...snapshot, queueStates: nextQueues };
+  saveGuestSnapshot(next);
+  return next;
+}
+
 export function submitGuestModuleScore(params: {
   level: CefrLevel;
   topicId: string;
   moduleType: ModuleType;
-  tier: DifficultyTier;
+  tier: ModuleStage;
   score: number;
   missedItems: MissedItemInput[];
+  masteredVocabIds?: string[];
 }): { ok: true; data: SubmitOutcome } | { ok: false; error: string } {
-  const snapshot = loadGuestSnapshot();
-  if (params.level !== "A1" || params.topicId !== "a1-01") {
+  let snapshot = loadGuestSnapshot();
+  if (!isFirstConceptOfAnyLevel(params.topicId)) {
     return {
       ok: false,
-      error: "Create a free account to unlock and save progress beyond A1 Topic 1.",
+      error: "Create a free account to unlock and save progress beyond A1 Concept 1.",
     };
   }
 
@@ -88,8 +161,22 @@ export function submitGuestModuleScore(params: {
     return { ok: false, error: blocker };
   }
 
+  if (
+    params.moduleType === "vocab" &&
+    (params.tier === "passive" || params.tier === "active") &&
+    Array.isArray(params.masteredVocabIds) &&
+    params.masteredVocabIds.length > 0
+  ) {
+    snapshot = saveGuestVocabMastery({
+      vocabIds: params.masteredVocabIds,
+      unitId: params.topicId,
+      level: params.level,
+      mode: params.tier,
+    });
+  }
+
   const clamped = Math.max(0, Math.min(100, Math.round(params.score)));
-  const passed = clamped >= PASS_THRESHOLD;
+  const passed = isMasteryQueueModule(params.moduleType) ? true : clamped >= PASS_THRESHOLD;
   const now = new Date().toISOString();
   const today = now.slice(0, 10);
 
@@ -162,27 +249,22 @@ export function submitGuestModuleScore(params: {
     lastActiveDate: today,
   };
 
-  const alreadyBadges = new Set(
-    snapshot.achievements.filter((a) => a.unlockedAt).map((a) => a.id)
+  const earnedIds = new Set(computeUnlockedBadgeIds(nextUser, nextProgress));
+  const achievements: AchievementBadge[] = snapshot.achievements.map((b) => ({
+    ...b,
+    unlockedAt: b.unlockedAt ?? (earnedIds.has(b.id) ? now : undefined),
+  }));
+  const newlyEarnedBadges = achievements.filter(
+    (b) => b.unlockedAt === now && !snapshot.achievements.find((old) => old.id === b.id)?.unlockedAt
   );
-  const unlockedIds = computeUnlockedBadgeIds(nextUser, nextProgress);
-  const newlyEarnedBadges: AchievementBadge[] = [];
-  const nextAchievements = ACHIEVEMENT_CATALOG.map((badge) => {
-    const existing = snapshot.achievements.find((a) => a.id === badge.id);
-    if (existing?.unlockedAt) return existing;
-    if (unlockedIds.includes(badge.id)) {
-      const earned = { ...badge, unlockedAt: now };
-      if (!alreadyBadges.has(badge.id)) newlyEarnedBadges.push(earned);
-      return earned;
-    }
-    return { ...badge };
-  });
 
   const nextSnapshot: UserProgressSnapshot = {
     user: nextUser,
     progress: nextProgress,
-    weakItems: Array.from(weakMap.values()).filter((w) => !w.resolved),
-    achievements: nextAchievements,
+    weakItems: Array.from(weakMap.values()),
+    achievements,
+    learnedVocab: snapshot.learnedVocab,
+    queueStates: snapshot.queueStates,
   };
 
   saveGuestSnapshot(nextSnapshot);

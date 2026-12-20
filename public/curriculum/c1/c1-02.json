@@ -1,0 +1,2122 @@
+{
+  "id": "c1-02",
+  "level": "C1",
+  "kind": "topic",
+  "order": 7,
+  "titleDe": "Philosophie, Ethik & Künstliche Intelligenz",
+  "titleEn": "Philosophy, Ethics & AI Governance",
+  "description": "Algorithmic accountability, autonomy, and moral responsibility.",
+  "goetheFocus": "Modal particles, complex Konjunktiv I/II & epistemic modals",
+  "vocab": [
+    {
+      "id": "c1-02-v1",
+      "article": "der",
+      "word": "Algorithmus",
+      "plural": "die Algorithmen",
+      "partOfSpeech": "Nomen",
+      "english": "algorithm",
+      "exampleDe": "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.",
+      "exampleEn": "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+      "clozeDe": "Ohne unabhängige Prüfung bleibt unklar, nach welchen versteckten Gewichten der ___ Bewerbungen vorsortiert.",
+      "clozeAnswer": "Algorithmus"
+    },
+    {
+      "id": "c1-02-v2",
+      "article": "die",
+      "word": "Prämisse",
+      "plural": "die Prämissen",
+      "partOfSpeech": "Nomen",
+      "english": "premise",
+      "exampleDe": "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+      "exampleEn": "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+      "clozeDe": "Wird diese grundlegende ___ infrage gestellt, bricht die gesamte Argumentationskette zusammen.",
+      "clozeAnswer": "Prämisse"
+    },
+    {
+      "id": "c1-02-v3",
+      "article": "das",
+      "word": "Dilemma",
+      "plural": "die Dilemmata",
+      "partOfSpeech": "Nomen",
+      "english": "dilemma",
+      "exampleDe": "In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen.",
+      "exampleEn": "In acute emergency situations, a moral dilemma cannot be resolved through mere statistics.",
+      "clozeDe": "Zwischen Datenschutz und medizinischer Präzision entsteht für Kliniken häufig ein klassisches ___.",
+      "clozeAnswer": "Dilemma"
+    },
+    {
+      "id": "c1-02-v4",
+      "article": "das",
+      "word": "Kriterium",
+      "plural": "die Kriterien",
+      "partOfSpeech": "Nomen",
+      "english": "criterion",
+      "exampleDe": "Transparenz gilt als zentrales Kriterium für den Einsatz automatisierter Systeme in der Verwaltung.",
+      "exampleEn": "Transparency counts as a central criterion for deploying automated systems in public administration.",
+      "clozeDe": "Welches ethische ___ bei gleicher Dringlichkeit den Ausschlag gibt, muss demokratisch festgelegt werden.",
+      "clozeAnswer": "Kriterium"
+    },
+    {
+      "id": "c1-02-v5",
+      "article": "",
+      "word": "abwägen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to weigh up, deliberate",
+      "exampleDe": "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.",
+      "exampleEn": "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+      "clozeDe": "Vor der Freigabe sensibler Diagnosesoftware gilt es, Nutzen und Risiken nüchtern zu ___.",
+      "clozeAnswer": "abwägen"
+    },
+    {
+      "id": "c1-02-v6",
+      "article": "",
+      "word": "delegieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to delegate",
+      "exampleDe": "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.",
+      "exampleEn": "Moral judgment cannot simply be delegated to self-learning software.",
+      "clozeDe": "Verwaltungen dürfen rechtsverbindliche Ermessensentscheidungen nicht vollständig an Maschinen ___.",
+      "clozeAnswer": "delegieren"
+    },
+    {
+      "id": "c1-02-v7",
+      "article": "",
+      "word": "autonom",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "autonomous",
+      "exampleDe": "Je autonom agierender ein technisches System erscheint, desto präziser müssen Haftungsfragen geklärt werden.",
+      "exampleEn": "The more autonomously a technical system appears to act, the more precisely liability questions must be clarified.",
+      "clozeDe": "Kein rein datenbasiertes Programm handelt im philosophischen Sinne wahrhaft ___ und selbstbestimmt.",
+      "clozeAnswer": "autonom"
+    },
+    {
+      "id": "c1-02-v8",
+      "article": "",
+      "word": "Rechenschaft ablegen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to give an account, be held accountable",
+      "exampleDe": "Für automatisierte Ablehnungsbescheide müssen Behörden gegenüber den Betroffenen klar Rechenschaft ablegen.",
+      "exampleEn": "Public authorities must give a clear account to those affected for automated rejection notices.",
+      "clozeDe": "Entwickler risikobehafteter Modelle sollten vor einer unabhängigen Aufsicht regelmäßig ___.",
+      "clozeAnswer": "Rechenschaft ablegen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c1-02-tr-e1",
+      "tier": "easy",
+      "english": "A purely statistical system is likely to reproduce historical prejudices from its training data.",
+      "acceptedAnswers": [
+        "Ein rein statistisches System dürfte historische Vorurteile aus seinen Trainingsdaten reproduzieren.",
+        "Ein rein statistisches System dürfte historische Vorurteile aus den Trainingsdaten reproduzieren."
+      ],
+      "grammarHint": "Use epistemic 'dürfte + Infinitiv' to express plausible academic supposition.",
+      "keyGrammarPoint": "Epistemic modal ('dürfte')"
+    },
+    {
+      "id": "c1-02-tr-e2",
+      "tier": "easy",
+      "english": "After all, moral responsibility presupposes freedom of decision, doesn't it?",
+      "acceptedAnswers": [
+        "Moralische Verantwortung setzt schließlich Entscheidungsfreiheit voraus, oder?",
+        "Moralische Verantwortung setzt doch Entscheidungsfreiheit voraus."
+      ],
+      "grammarHint": "Use a modal particle such as 'schließlich' or 'doch' to signal shared philosophical reasoning.",
+      "keyGrammarPoint": "Modal particles ('schließlich', 'doch')"
+    },
+    {
+      "id": "c1-02-tr-e3",
+      "tier": "easy",
+      "english": "The ethics committee stated that algorithmic transparency was an indispensable criterion.",
+      "acceptedAnswers": [
+        "Die Ethikkommission erklärte, algorithmische Transparenz sei ein unverzichtbares Kriterium.",
+        "Die Ethikkommission erklärte, dass algorithmische Transparenz ein unverzichtbares Kriterium sei."
+      ],
+      "grammarHint": "Report the committee's statement using Konjunktiv I ('sei').",
+      "keyGrammarPoint": "Konjunktiv I in reported speech"
+    },
+    {
+      "id": "c1-02-tr-i1",
+      "tier": "intermediate",
+      "english": "The developer claims to have checked the model for bias before publication.",
+      "acceptedAnswers": [
+        "Der Entwickler will das Modell vor der Veröffentlichung auf Verzerrungen geprüft haben.",
+        "Der Entwickler behauptet, das Modell vor der Veröffentlichung auf Verzerrungen überprüft zu haben."
+      ],
+      "grammarHint": "Use subjective 'will + Partizip II + haben' to express an unverified self-claim by the subject.",
+      "keyGrammarPoint": "Epistemic 'wollen' (subjective claim)"
+    },
+    {
+      "id": "c1-02-tr-i2",
+      "tier": "intermediate",
+      "english": "Critics warned that companies might shift liability onto opaque software.",
+      "acceptedAnswers": [
+        "Kritiker warnten, Unternehmen könnten die Haftung auf intransparente Software abwälzen.",
+        "Kritiker warnten, dass Unternehmen die Haftung auf undurchsichtige Software abwälzen könnten."
+      ],
+      "grammarHint": "Since Konjunktiv I plural ('können') matches the indicative, switch to Konjunktiv II ('könnten').",
+      "keyGrammarPoint": "Konjunktiv II fallback in indirect speech"
+    },
+    {
+      "id": "c1-02-tr-i3",
+      "tier": "intermediate",
+      "english": "Machines can after all optimize probabilities, yet they still cannot weigh human dignity.",
+      "acceptedAnswers": [
+        "Maschinen können immerhin Wahrscheinlichkeiten optimieren, aber sie können eben nicht Menschenwürde abwägen.",
+        "Maschinen mögen zwar Wahrscheinlichkeiten optimieren, die Menschenwürde können sie jedoch kaum abwägen."
+      ],
+      "grammarHint": "Combine modal particles ('immerhin', 'eben') or concessive 'mögen' to mark nuanced limitation.",
+      "keyGrammarPoint": "Modal particles ('immerhin', 'eben') & concessive contrast"
+    },
+    {
+      "id": "c1-02-tr-h1",
+      "tier": "hard",
+      "english": "According to reports, the algorithm is said to have disadvantaged older applicants systematically.",
+      "acceptedAnswers": [
+        "Berichten zufolge soll der Algorithmus ältere Bewerberinnen und Bewerber systematisch benachteiligt haben.",
+        "Berichten zufolge soll der Algorithmus ältere Bewerber systematisch benachteiligt haben."
+      ],
+      "grammarHint": "Express third-party hearsay in the past using 'soll + Partizip II + haben'.",
+      "keyGrammarPoint": "Epistemic 'sollen' (reported past allegation)"
+    },
+    {
+      "id": "c1-02-tr-h2",
+      "tier": "hard",
+      "english": "Had the authority disclosed the decision criteria earlier, the constitutional complaint would scarcely have succeeded.",
+      "acceptedAnswers": [
+        "Hätte die Behörde die Entscheidungskriterien früher offengelegt, hätte die Verfassungsbeschwerde kaum Erfolg gehabt.",
+        "Hätte die Behörde die Entscheidungskriterien eher offengelegt, wäre die Verfassungsbeschwerde kaum erfolgreich gewesen."
+      ],
+      "grammarHint": "Construct a V1 counterfactual past conditional without 'wenn' using Konjunktiv II Plusquamperfekt.",
+      "keyGrammarPoint": "Counterfactual Konjunktiv II past conditional"
+    },
+    {
+      "id": "c1-02-tr-h3",
+      "tier": "hard",
+      "english": "The philosopher argued that without explainable reasons, citizens would merely be treated as objects of calculation.",
+      "acceptedAnswers": [
+        "Die Philosophin argumentierte, ohne nachvollziehbare Gründe würden Bürgerinnen und Bürger lediglich als Rechenobjekte behandelt.",
+        "Der Philosoph legte dar, dass Bürger ohne nachvollziehbare Gründe bloß als Berechnungsobjekte behandelt würden."
+      ],
+      "grammarHint": "Use Konjunktiv II passive ('würden ... behandelt') in reported speech where Konjunktiv I ('werden') equals indicative.",
+      "keyGrammarPoint": "Konjunktiv I/II passive in philosophical discourse"
+    },
+    {
+      "id": "c1-02-tr-10",
+      "tier": "easy",
+      "english": "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+      "acceptedAnswers": [
+        "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen."
+      ],
+      "grammarHint": "Use \"der Algorithmus\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v1"
+      ]
+    },
+    {
+      "id": "c1-02-tr-11",
+      "tier": "intermediate",
+      "english": "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+      "acceptedAnswers": [
+        "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert."
+      ],
+      "grammarHint": "Use \"die Prämisse\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v2"
+      ]
+    },
+    {
+      "id": "c1-02-tr-12",
+      "tier": "hard",
+      "english": "In acute emergency situations, a moral dilemma cannot be resolved through mere statistics.",
+      "acceptedAnswers": [
+        "In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen."
+      ],
+      "grammarHint": "Use \"das Dilemma\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v3"
+      ]
+    },
+    {
+      "id": "c1-02-tr-13",
+      "tier": "easy",
+      "english": "Transparency counts as a central criterion for deploying automated systems in public administration.",
+      "acceptedAnswers": [
+        "Transparenz gilt als zentrales Kriterium für den Einsatz automatisierter Systeme in der Verwaltung."
+      ],
+      "grammarHint": "Use \"das Kriterium\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v4"
+      ]
+    },
+    {
+      "id": "c1-02-tr-14",
+      "tier": "intermediate",
+      "english": "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+      "acceptedAnswers": [
+        "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen."
+      ],
+      "grammarHint": "Use \"abwägen\" (Verb).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v5"
+      ]
+    },
+    {
+      "id": "c1-02-tr-15",
+      "tier": "hard",
+      "english": "Moral judgment cannot simply be delegated to self-learning software.",
+      "acceptedAnswers": [
+        "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren."
+      ],
+      "grammarHint": "Use \"delegieren\" (Verb).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v6"
+      ]
+    },
+    {
+      "id": "c1-02-tr-16",
+      "tier": "easy",
+      "english": "The more autonomously a technical system appears to act, the more precisely liability questions must be clarified.",
+      "acceptedAnswers": [
+        "Je autonom agierender ein technisches System erscheint, desto präziser müssen Haftungsfragen geklärt werden."
+      ],
+      "grammarHint": "Use \"autonom\" (Adjektiv).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v7"
+      ]
+    },
+    {
+      "id": "c1-02-tr-17",
+      "tier": "intermediate",
+      "english": "Public authorities must give a clear account to those affected for automated rejection notices.",
+      "acceptedAnswers": [
+        "Für automatisierte Ablehnungsbescheide müssen Behörden gegenüber den Betroffenen klar Rechenschaft ablegen."
+      ],
+      "grammarHint": "Use \"Rechenschaft ablegen\" (Ausdruck).",
+      "keyGrammarPoint": "Philosophy, Ethics & AI Governance",
+      "requiredVocabIds": [
+        "c1-02-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Ethik-Essay",
+        "title": "Verantwortungslücken: Wenn Software folgenreiche Urteile fällt",
+        "passage": "In Personalabteilungen, Kreditinstituten und Gerichten kommen zunehmend lernende Systeme zum Einsatz, die riesige Datenmengen in Sekundenschnelle auswerten. Befürworter preisen diese Automatisierung als Gewinn an Objektivität, da Programme vermeintlich frei von menschlicher Müdigkeit oder spontanen Sympathien urteilen. Bei genauerem Hinsehen entsteht jedoch oft eine gefährliche Verantwortungslücke. Scheitert etwa ein Bewerber an einer automatischen Vorauswahl, berufen sich Personalverantwortliche gern auf die scheinbare Neutralität des Modells, während Softwareanbieter auf unzureichende Betriebsdaten des Kunden verweisen. Rechtlich wie ethisch lässt sich moralische Rechenschaft jedoch nicht an einen Code delegieren. Ein Algorithmus besitzt weder Bewusstsein noch eigene Absichten; er rechnet lediglich statistische Muster aus vergangenen Entscheidungen hoch. Deshalb müssen klare Haftungsregeln festlegen, wer bei fehlerhaften Prognosen Rechenschaft ablegt – andernfalls verschwindet menschliche Verantwortung hinter mathematischer Komplexität.",
+        "questions": [
+          {
+            "id": "c1-02-rd-e1",
+            "prompt": "Why do proponents praise automated evaluation systems?",
+            "options": [
+              "They supposedly operate free from fatigue and personal sympathy.",
+              "They eliminate the need for employee training entirely.",
+              "They always disclose their source code to every applicant.",
+              "They replace statutory labor law with flexible guidelines."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Befürworter preisen diese Automatisierung als Gewinn an Objektivität, da Programme vermeintlich frei von menschlicher Müdigkeit oder spontanen Sympathien urteilen.",
+            "explanation": "Supporters assume algorithms avoid human tiredness and bias."
+          },
+          {
+            "id": "c1-02-rd-e2",
+            "prompt": "How does the 'responsibility gap' arise in practice?",
+            "options": [
+              "Applicants forget to check their spam folders.",
+              "HR departments blame the model's neutrality while vendors blame client data.",
+              "Courts prohibit companies from keeping historical records.",
+              "Software developers refuse to write error logs."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Scheitert etwa ein Bewerber an einer automatischen Vorauswahl, berufen sich Personalverantwortliche gern auf die scheinbare Neutralität des Modells, während Softwareanbieter auf unzureichende Betriebsdaten des Kunden verweisen.",
+            "explanation": "Both employers and software providers shift blame onto the other side or onto the model."
+          },
+          {
+            "id": "c1-02-rd-e3",
+            "prompt": "Why can an algorithm not bear moral accountability according to the author?",
+            "options": [
+              "Because mathematics cannot process natural languages",
+              "Because servers consume too much electricity",
+              "Because it lacks consciousness and intentions, merely extrapolating past statistical patterns",
+              "Because software licenses expire after twelve months"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ein Algorithmus besitzt weder Bewusstsein noch eigene Absichten; er rechnet lediglich statistische Muster aus vergangenen Entscheidungen hoch.",
+            "explanation": "Lacking consciousness and agency, algorithms merely project historical patterns."
+          },
+          {
+            "id": "c1-02-rd-e4",
+            "prompt": "What safeguard does the essay demand at the end?",
+            "options": [
+              "Banning all statistical software in banks",
+              "Making applicants sign waivers before interviews",
+              "Keeping model architectures confidential",
+              "Establishing clear liability rules defining who is held accountable"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Deshalb müssen klare Haftungsregeln festlegen, wer bei fehlerhaften Prognosen Rechenschaft ablegt",
+            "explanation": "Explicit liability rules are needed so human accountability does not vanish behind technical complexity."
+          }
+        ],
+        "id": "c1-02-read-easy-1"
+      },
+      {
+        "id": "c1-02-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Ethik-Essay — Teil 2 (Kurznachricht)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Philosophie, Ethik & Künstliche Intelligenz\" üben wir heute wichtige Wörter: der Algorithmus, die Prämisse, das Dilemma, das Kriterium. Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen. Außerdem sagt man oft: Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+        "questions": [
+          {
+            "id": "c1-02-read-easy-2-q1",
+            "prompt": "Which statement matches \"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\"?",
+            "options": [
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.",
+            "explanation": "\"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\" means \"As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.\"."
+          },
+          {
+            "id": "c1-02-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+            "explanation": "The second sentence states: \"Every ethical debate about machines presupposes the premise that moral action requires freedom.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-02-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Ethik-Essay — Teil 3 (Aushang / Hinweis)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Wichtige Information",
+        "passage": "Hinweis zu \"Philosophie, Ethik & Künstliche Intelligenz\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen. Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren. Wichtige Begriffe hierfür sind abwägen und delegieren und autonom und Rechenschaft ablegen.",
+        "questions": [
+          {
+            "id": "c1-02-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "All appointments are canceled.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.",
+            "explanation": "\"Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.\" translates to \"Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.\"."
+          },
+          {
+            "id": "c1-02-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.",
+            "explanation": "\"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\" means \"Moral judgment cannot simply be delegated to self-learning software.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Medizinethische Analyse",
+        "title": "Diagnose per Blackbox: Patientenautonomie im Zeitalter klinischer KI",
+        "passage": "Künstliche Intelligenz erreicht in der Radiologie und Onkologie mitunter höhere Trefferquoten als erfahrene Fachärzte. Dennoch wirft die Nutzung tiefer neuronaler Netze in der Medizin ein heikles philosophisches Dilemma auf. Während klassische Entscheidungsregeln für Ärztinnen nachvollziehbar bleiben, liefern hochkomplexe Modelle häufig Ergebnisse, deren Zustandekommen selbst ihre Konstrukteure kaum lückenlos erklären können. Für die ärztliche Aufklärungspflicht hat dies weitreichende Folgen: Eine informierte Einwilligung setzt schließlich voraus, dass Patientinnen wesentliche Gründe und Risiken einer Therapieempfehlung verstehen und gegen Alternativen abwägen können. Beruht ein Eingriff jedoch auf einer undurchsichtigen Wahrscheinlichkeitsberechnung, droht die Selbstbestimmung zu einer bloßen Formalie zu verkommen. Manche Kliniken plädieren daher dafür, in sicherheitskritischen Bereichen ausschließlich erklärbare Systeme zuzulassen – selbst wenn deren statistische Vorhersagekraft geringfügig niedriger liegt. Andere Ethiker halten dagegen, man dürfe Patientinnen eine lebensrettende Prognose nicht vorenthalten, solange ihre Wirksamkeit in klinischen Studien sauber validiert wurde.",
+        "questions": [
+          {
+            "id": "c1-02-rd-i1",
+            "prompt": "What dilemma arises from using deep neural networks in medicine?",
+            "options": [
+              "Their accuracy may exceed human specialists, yet their reasoning remains largely opaque.",
+              "They require more hospital beds than traditional diagnostics.",
+              "Radiologists refuse to undergo digital training.",
+              "Clinical trials take only two weeks to complete."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Während klassische Entscheidungsregeln für Ärztinnen nachvollziehbar bleiben, liefern hochkomplexe Modelle häufig Ergebnisse, deren Zustandekommen selbst ihre Konstrukteure kaum lückenlos erklären können.",
+            "explanation": "Even designers often cannot trace how deep models arrive at specific clinical outputs."
+          },
+          {
+            "id": "c1-02-rd-i2",
+            "prompt": "How could opaque AI predictions threaten patient autonomy?",
+            "options": [
+              "Patients are forced to pay higher insurance premiums.",
+              "Informed consent weakens if patients cannot grasp and weigh the grounds for a recommendation.",
+              "Hospitals automatically schedule surgery without signatures.",
+              "Doctors lose access to laboratory blood values."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Eine informierte Einwilligung setzt schließlich voraus, dass Patientinnen wesentliche Gründe und Risiken einer Therapieempfehlung verstehen und gegen Alternativen abwägen können.",
+            "explanation": "Informed consent relies on comprehensible reasons; opacity reduces it to a formality."
+          },
+          {
+            "id": "c1-02-rd-i3",
+            "prompt": "What trade-off are some clinics willing to accept in safety-critical care?",
+            "options": [
+              "Eliminating clinical trials for rare diseases",
+              "Allowing patients to edit software code directly",
+              "Accepting slightly lower predictive accuracy in exchange for explainable systems",
+              "Replacing oncology boards with automated apps"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Manche Kliniken plädieren daher dafür, in sicherheitskritischen Bereichen ausschließlich erklärbare Systeme zuzulassen – selbst wenn deren statistische Vorhersagekraft geringfügig niedriger liegt.",
+            "explanation": "Certain clinics prioritize interpretability over marginal statistical gains."
+          },
+          {
+            "id": "c1-02-rd-i4",
+            "prompt": "On what ground do opposing ethicists defend using black-box models?",
+            "options": [
+              "Because human doctors are legally exempt from explaining diagnoses",
+              "Because patients rarely ask questions before operations",
+              "Because neural networks never misclassify edge cases",
+              "Because patients shouldn't be denied effective life-saving forecasts validated in trials"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Andere Ethiker halten dagegen, man dürfe Patientinnen eine lebensrettende Prognose nicht vorenthalten, solange ihre Wirksamkeit in klinischen Studien sauber validiert wurde.",
+            "explanation": "They argue that rigorous clinical validation justifies using high-performing models even without full internal transparency."
+          }
+        ],
+        "id": "c1-02-read-intermediate-1"
+      },
+      {
+        "id": "c1-02-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Medizinethische Analyse — Teil 2 (Kurznachricht)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Philosophie, Ethik & Künstliche Intelligenz\" üben wir heute wichtige Wörter: der Algorithmus, die Prämisse, das Dilemma, das Kriterium. Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen. Außerdem sagt man oft: Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+        "questions": [
+          {
+            "id": "c1-02-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\"?",
+            "options": [
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.",
+            "explanation": "\"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\" means \"As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.\"."
+          },
+          {
+            "id": "c1-02-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+            "explanation": "The second sentence states: \"Every ethical debate about machines presupposes the premise that moral action requires freedom.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-02-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Medizinethische Analyse — Teil 3 (Aushang / Hinweis)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Wichtige Information",
+        "passage": "Hinweis zu \"Philosophie, Ethik & Künstliche Intelligenz\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen. Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren. Wichtige Begriffe hierfür sind abwägen und delegieren und autonom und Rechenschaft ablegen.",
+        "questions": [
+          {
+            "id": "c1-02-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "All appointments are canceled.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.",
+            "explanation": "\"Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.\" translates to \"Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.\"."
+          },
+          {
+            "id": "c1-02-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.",
+            "explanation": "\"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\" means \"Moral judgment cannot simply be delegated to self-learning software.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Technikphilosophischer Fachbeitrag",
+        "title": "Epistemische Autorität und der Verlust des Begründungszwangs",
+        "passage": "Aus Sicht der Kantischen Moralphilosophie gründet die Würde des Menschen wesentlich in seiner Fähigkeit, sich selbst vernünftige Gesetze zu geben und Handlungen gegenüber anderen mit Gründen zu rechtfertigen. Genau dieses Gefüge droht ins Wanken zu geraten, wenn staatliche wie private Institutionen fortlaufend Urteile an probabilistische Systeme abtreten. Bedenklich ist daran nicht etwa nur das Risiko technischer Fehldiagnosen, sondern eine schleichende Verschiebung unserer epistemischen Kultur: Wo mathematische Mustererkennung den Anspruch auf höhere Neutralität erhebt, verliert das öffentliche Geben und Verlangen von Gründen an Wert. Wer eine Behördenentscheidung anficht, stößt dann nicht mehr auf ein verantwortliches Gegenüber, das Rede und Antwort stehen müsste, sondern auf Verweise auf proprietäre Trainingskorpora. Eine demokratische Gesellschaft dürfte es sich jedoch schwerlich leisten, Rechtfertigungspflichten gegen Effizienzgewinne einzutauschen. Denn sobald Bürgerinnen und Bürger normative Eingriffe nicht mehr gedanklich prüfen können, schwindet eben jene Autonomie, auf der legitime Ordnung beruht.",
+        "questions": [
+          {
+            "id": "c1-02-rd-h1",
+            "prompt": "According to the Kantian perspective cited, what grounds human dignity?",
+            "options": [
+              "Self-legislation through reason and the capacity to justify actions with reasons to others",
+              "Maximizing economic efficiency through technical automation",
+              "Absolute obedience to probabilistic expert systems",
+              "Freedom from having to explain decisions publicly"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Aus Sicht der Kantischen Moralphilosophie gründet die Würde des Menschen wesentlich in seiner Fähigkeit, sich selbst vernünftige Gesetze zu geben und Handlungen gegenüber anderen mit Gründen zu rechtfertigen.",
+            "explanation": "Dignity is tied to rational self-governance and mutual justification."
+          },
+          {
+            "id": "c1-02-rd-h2",
+            "prompt": "Beyond technical error, what deeper cultural shift worries the author?",
+            "options": [
+              "Decreased funding for university philosophy departments",
+              "Devaluation of public reason-giving when statistical pattern matching claims superior neutrality",
+              "Growing skepticism toward classical mathematics in schools",
+              "Overreliance on handwritten archives in public offices"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Bedenklich ist daran nicht etwa nur das Risiko technischer Fehldiagnosen, sondern eine schleichende Verschiebung unserer epistemischen Kultur: Wo mathematische Mustererkennung den Anspruch auf höhere Neutralität erhebt, verliert das öffentliche Geben und Verlangen von Gründen an Wert.",
+            "explanation": "The epistemic shift erodes the norm of demanding and giving public reasons."
+          },
+          {
+            "id": "c1-02-rd-h3",
+            "prompt": "What happens when a citizen challenges an automated administrative ruling?",
+            "options": [
+              "They automatically receive financial compensation.",
+              "A parliamentary committee interviews the programmer.",
+              "Instead of an accountable official, they encounter references to proprietary training corpora.",
+              "The ruling is reviewed exclusively by an international court."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Wer eine Behördenentscheidung anficht, stößt dann nicht mehr auf ein verantwortliches Gegenüber, das Rede und Antwort stehen müsste, sondern auf Verweise auf proprietäre Trainingskorpora.",
+            "explanation": "Accountable officials are replaced by appeals to proprietary training data."
+          },
+          {
+            "id": "c1-02-rd-h4",
+            "prompt": "Why does the author reject trading justification duties for efficiency gains?",
+            "options": [
+              "Because algorithmic software is always slower than human clerks",
+              "Because state budgets cannot afford cloud infrastructure",
+              "Because Kant rejected all forms of natural science",
+              "Because losing the ability to scrutinize normative rulings undermines the autonomy underlying legitimate order"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Denn sobald Bürgerinnen und Bürger normative Eingriffe nicht mehr gedanklich prüfen können, schwindet eben jene Autonomie, auf der legitime Ordnung beruht.",
+            "explanation": "Legitimate democratic order depends on citizens' ability to critically examine decisions affecting them."
+          }
+        ],
+        "id": "c1-02-read-hard-1"
+      },
+      {
+        "id": "c1-02-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Technikphilosophischer Fachbeitrag — Teil 2 (Kurznachricht)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Philosophie, Ethik & Künstliche Intelligenz\" üben wir heute wichtige Wörter: der Algorithmus, die Prämisse, das Dilemma, das Kriterium. Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen. Außerdem sagt man oft: Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+        "questions": [
+          {
+            "id": "c1-02-read-hard-2-q1",
+            "prompt": "Which statement matches \"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\"?",
+            "options": [
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.",
+            "explanation": "\"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\" means \"As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.\"."
+          },
+          {
+            "id": "c1-02-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+            "explanation": "The second sentence states: \"Every ethical debate about machines presupposes the premise that moral action requires freedom.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-02-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Technikphilosophischer Fachbeitrag — Teil 3 (Aushang / Hinweis)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Wichtige Information",
+        "passage": "Hinweis zu \"Philosophie, Ethik & Künstliche Intelligenz\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen. Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren. Wichtige Begriffe hierfür sind abwägen und delegieren und autonom und Rechenschaft ablegen.",
+        "questions": [
+          {
+            "id": "c1-02-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "All appointments are canceled.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.",
+            "explanation": "\"Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.\" translates to \"Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.\"."
+          },
+          {
+            "id": "c1-02-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.",
+            "explanation": "\"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\" means \"Moral judgment cannot simply be delegated to self-learning software.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Universitätsvorlesung",
+        "title": "Moralische Verantwortung beim Einsatz autonomer Systeme",
+        "contextEn": "Prof. Dr. Henrik Lindner answers student Nora Baumann's question after an introductory lecture on AI ethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Prof. Dr. Henrik Lindner",
+            "gender": "male",
+            "lineDe": "Fassen wir die heutige Sitzung zusammen: Ein technisches System kann Regeln optimieren, aber moralische Verantwortung bleibt zwingend an menschliche Akteure gebunden.",
+            "lineEn": "Let us summarize today's session: a technical system can optimize rules, yet moral responsibility remains necessarily tied to human actors."
+          },
+          {
+            "speaker": "Nora Baumann",
+            "gender": "female",
+            "lineDe": "Aber Herr Professor, wenn ein selbstlernendes Programm eine Fehlentscheidung trifft, kann der Entwickler doch unmöglich jede einzelne Situation vorausgesehen haben?",
+            "lineEn": "But Professor, if a self-learning program makes a wrong decision, surely the developer couldn't possibly have foreseen every single situation?"
+          },
+          {
+            "speaker": "Prof. Dr. Henrik Lindner",
+            "gender": "male",
+            "lineDe": "Da haben Sie völlig recht, Frau Baumann. Dennoch entfällt die Verantwortung damit keineswegs – sie verlagert sich vielmehr auf die Prüfpflichten vor dem Einsatz.",
+            "lineEn": "You are quite right, Ms. Baumann. Nevertheless, responsibility does not disappear at all—rather, it shifts to testing obligations prior to deployment."
+          },
+          {
+            "speaker": "Nora Baumann",
+            "gender": "female",
+            "lineDe": "Das heißt, Hersteller und Betreiber müssten Einsatzgrenzen klar definieren und regelmäßig kontrollieren?",
+            "lineEn": "That means manufacturers and operators would have to clearly define deployment boundaries and monitor them regularly?"
+          },
+          {
+            "speaker": "Prof. Dr. Henrik Lindner",
+            "gender": "male",
+            "lineDe": "Exakt. Wo ein Risiko nicht beherrschbar erscheint, dürfte das System schlicht nicht freigegeben werden.",
+            "lineEn": "Exactly. Wherever a risk appears unmanageable, the system simply ought not to be released."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-ls-e1",
+            "prompt": "What core thesis does Prof. Lindner state at the outset?",
+            "options": [
+              "Moral responsibility remains bound to human agents, not software.",
+              "Self-learning programs become moral persons once certified.",
+              "Rules cannot be encoded into software.",
+              "Only judges should write industrial code."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ein technisches System kann Regeln optimieren, aber moralische Verantwortung bleibt zwingend an menschliche Akteure gebunden.",
+            "explanation": "He states that optimization is technical while moral accountability stays human."
+          },
+          {
+            "id": "c1-02-ls-e2",
+            "prompt": "What objection does Nora Baumann raise?",
+            "options": [
+              "Developers intentionally program errors into autonomous systems.",
+              "Developers cannot foresee every individual scenario a self-learning program encounters.",
+              "Users never read software manuals.",
+              "Testing tools are too expensive for universities."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wenn ein selbstlernendes Programm eine Fehlentscheidung trifft, kann der Entwickler doch unmöglich jede einzelne Situation vorausgesehen haben?",
+            "explanation": "She points to the unpredictability of self-learning behavior in unforeseen cases."
+          },
+          {
+            "id": "c1-02-ls-e3",
+            "prompt": "How does Prof. Lindner answer her objection?",
+            "options": [
+              "Liability shifts exclusively to the end user.",
+              "Developers are exempt whenever machine learning is used.",
+              "Accountability shifts to rigorous pre-deployment testing obligations.",
+              "Courts should abolish software liability altogether."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Dennoch entfällt die Verantwortung damit keineswegs – sie verlagert sich vielmehr auf die Prüfpflichten vor dem Einsatz.",
+            "explanation": "Unforeseen outputs do not erase responsibility; they increase pre-release testing duties."
+          },
+          {
+            "id": "c1-02-ls-e4",
+            "prompt": "What consequence follows if a system's risk cannot be controlled?",
+            "options": [
+              "It should only be tested on public roads.",
+              "Its source code should be sold cheaply.",
+              "The developer pays a symbolic fine after release.",
+              "The system simply should not be approved for deployment."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Wo ein Risiko nicht beherrschbar erscheint, dürfte das System schlicht nicht freigegeben werden.",
+            "explanation": "Unmanageable risk precludes releasing the system."
+          }
+        ],
+        "id": "c1-02-listen-easy-1"
+      },
+      {
+        "id": "c1-02-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Universitätsvorlesung — Teil 2 (Gespräch)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Philosophy, Ethics & AI Governance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.",
+            "lineEn": "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+            "lineEn": "Every ethical debate about machines presupposes the premise that moral action requires freedom."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\"."
+          },
+          {
+            "id": "c1-02-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-02-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Universitätsvorlesung — Teil 3 (Ansage / Nachricht)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy, Ethics & AI Governance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.",
+            "lineEn": "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.",
+            "lineEn": "Moral judgment cannot simply be delegated to self-learning software."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "The museum opens at midnight.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.\"."
+          },
+          {
+            "id": "c1-02-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "No food is allowed.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Anhörung der Ethikkommission",
+        "title": "Algorithmische Kreditvergabe und das Recht auf Begründung",
+        "contextEn": "Committee chair Dr. Kurt Weber questions consumer ethicist Dr. Miriam Falk and fintech engineer Jonas Becker on automated credit scoring.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Dr. Kurt Weber",
+            "gender": "male",
+            "lineDe": "Herr Becker, Ihr Institut behauptet, durch künstliche Intelligenz faire Kreditzinsen zu berechnen. Kritiker monieren allerdings fehlende Nachvollziehbarkeit.",
+            "lineEn": "Mr. Becker, your institution claims to calculate fair loan interest rates through artificial intelligence. Critics, however, complain about a lack of traceability."
+          },
+          {
+            "speaker": "Jonas Becker",
+            "gender": "male",
+            "lineDe": "Unsere Tests zeigen immerhin eine deutlich geringere Ausfallquote. Würden wir sämtliche Gewichtungsfaktoren veröffentlichen, ließe sich das Verfahren leicht manipulieren.",
+            "lineEn": "Our tests at least show a significantly lower default rate. Were we to publish all weighting factors, the procedure could easily be gamed."
+          },
+          {
+            "speaker": "Dr. Miriam Falk",
+            "gender": "female",
+            "lineDe": "Niemand verlangt die Offenlegung Ihres Geschäftsgeheimnisses im Detail. Doch abgelehnte Antragsteller müssen zumindest erfahren, welche konkreten Kriterien ausschlaggebend waren.",
+            "lineEn": "Nobody demands disclosing your trade secrets in full detail. Yet rejected applicants must at least learn which concrete criteria were decisive."
+          },
+          {
+            "speaker": "Jonas Becker",
+            "gender": "male",
+            "lineDe": "Einverstanden – genau dafür entwickeln wir sogenannte Gegenfakt-Erklärungen, die zeigen, welche Änderung ein positives Votum ermöglicht hätte.",
+            "lineEn": "Agreed—for that exact purpose we are developing counterfactual explanations showing what change would have enabled a positive decision."
+          },
+          {
+            "speaker": "Dr. Kurt Weber",
+            "gender": "male",
+            "lineDe": "Frau Dr. Falk, genügt eine solche Erklärung, um versteckte Diskriminierung etwa nach Wohnort auszuschließen?",
+            "lineEn": "Dr. Falk, is such an explanation enough to rule out hidden discrimination, for example by residential area?"
+          },
+          {
+            "speaker": "Dr. Miriam Falk",
+            "gender": "female",
+            "lineDe": "Nein, für Betroffene hilft sie zwar beim Verständnis, aber gegen mittelbare Benachteiligung brauchen wir zusätzlich verpflichtende Audits durch externe Prüfstellen.",
+            "lineEn": "No, while it helps affected individuals understand, against indirect bias we additionally need mandatory audits by external inspection bodies."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-ls-i1",
+            "prompt": "Why does Jonas Becker oppose publishing all algorithmic weights?",
+            "options": [
+              "He fears applicants could manipulate the scoring system.",
+              "He admits the company lost its technical documentation.",
+              "Banking laws forbid explaining interest rates.",
+              "Default rates increase whenever code is documented."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Würden wir sämtliche Gewichtungsfaktoren veröffentlichen, ließe sich das Verfahren leicht manipulieren.",
+            "explanation": "He argues full disclosure of model weights would enable gaming the system."
+          },
+          {
+            "id": "c1-02-ls-i2",
+            "prompt": "What compromise does Dr. Falk demand on behalf of rejected applicants?",
+            "options": [
+              "Free credit approval upon appeal",
+              "Information on which specific criteria proved decisive, without revealing trade secrets",
+              "Complete prohibition of software in loan departments",
+              "Public release of every customer's financial history"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Niemand verlangt die Offenlegung Ihres Geschäftsgeheimnisses im Detail. Doch abgelehnte Antragsteller müssen zumindest erfahren, welche konkreten Kriterien ausschlaggebend waren.",
+            "explanation": "She separates proprietary code from individualized explanation of decisive factors."
+          },
+          {
+            "id": "c1-02-ls-i3",
+            "prompt": "How do counterfactual explanations function according to Becker?",
+            "options": [
+              "They automatically grant small emergency loans.",
+              "They hide geographic variables from auditors.",
+              "They indicate what change would have produced an approval.",
+              "They replace credit bureaus with social media data."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "sogenannte Gegenfakt-Erklärungen, die zeigen, welche Änderung ein positives Votum ermöglicht hätte.",
+            "explanation": "Counterfactuals show applicants what actionable change would alter the outcome."
+          },
+          {
+            "id": "c1-02-ls-i4",
+            "prompt": "Why does Dr. Falk still consider external audits indispensable?",
+            "options": [
+              "Because counterfactuals increase interest rates",
+              "Because applicants refuse to read written letters",
+              "Because external auditors write faster software",
+              "Because individual explanations alone cannot detect structural indirect discrimination"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "gegen mittelbare Benachteiligung brauchen wir zusätzlich verpflichtende Audits durch externe Prüfstellen.",
+            "explanation": "Detecting systemic proxy bias requires independent external inspection beyond user-facing explanations."
+          }
+        ],
+        "id": "c1-02-listen-intermediate-1"
+      },
+      {
+        "id": "c1-02-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Anhörung der Ethikkommission — Teil 2 (Gespräch)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Philosophy, Ethics & AI Governance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.",
+            "lineEn": "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+            "lineEn": "Every ethical debate about machines presupposes the premise that moral action requires freedom."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\"."
+          },
+          {
+            "id": "c1-02-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-02-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Anhörung der Ethikkommission — Teil 3 (Ansage / Nachricht)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy, Ethics & AI Governance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.",
+            "lineEn": "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.",
+            "lineEn": "Moral judgment cannot simply be delegated to self-learning software."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "The museum opens at midnight.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.\"."
+          },
+          {
+            "id": "c1-02-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "No food is allowed.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Philosophisches Nachtgespräch",
+        "title": "Kann eine Maschine moralisch urteilen?",
+        "contextEn": "Radio host Lea Hoffmann interviews moral philosopher Prof. Dr. Clemens Vogt on whether artificial systems can ever exercise genuine moral judgment.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lea Hoffmann",
+            "gender": "female",
+            "lineDe": "Herr Professor Vogt, große Sprachmodelle formulieren heute erstaunlich differenzierte ethische Abwägungen. Beginnen Maschinen also, moralisch zu urteilen?",
+            "lineEn": "Professor Vogt, large language models today formulate remarkably nuanced ethical deliberations. Are machines thus beginning to judge morally?"
+          },
+          {
+            "speaker": "Prof. Dr. Clemens Vogt",
+            "gender": "male",
+            "lineDe": "Sie simulieren die sprachliche Oberfläche moralischer Begründungen – mehr aber eben nicht. Urteilen setzt voraus, dass man die eigene Prämisse als verletzliches Wesen ernst nimmt.",
+            "lineEn": "They simulate the linguistic surface of moral justifications—nothing more. Judging presupposes taking one's own premise seriously as a vulnerable being."
+          },
+          {
+            "speaker": "Lea Hoffmann",
+            "gender": "female",
+            "lineDe": "Manche Kognitionsforscher halten dagegen, auch menschliche Moral sei letztlich nur erlernte Mustererkennung im sozialen Umfeld.",
+            "lineEn": "Some cognitive scientists counter that even human morality is ultimately just learned pattern recognition in a social environment."
+          },
+          {
+            "speaker": "Prof. Dr. Clemens Vogt",
+            "gender": "male",
+            "lineDe": "Selbst wenn Sozialisation eine Rolle spielt: Menschen können an ihren eigenen Überzeugungen zweifeln, Schuld empfinden und Regeln aus Einsicht brechen. Ein Modell optimiert bloß Wahrscheinlichkeiten.",
+            "lineEn": "Even if socialization plays a role: humans can doubt their own convictions, feel guilt, and break rules out of insight. A model merely optimizes probabilities."
+          },
+          {
+            "speaker": "Lea Hoffmann",
+            "gender": "female",
+            "lineDe": "Worin liegt dann die eigentliche Gefahr, wenn Nutzer solche Texte für echte moralische Autorität halten?",
+            "lineEn": "Where, then, lies the real danger when users mistake such texts for genuine moral authority?"
+          },
+          {
+            "speaker": "Prof. Dr. Clemens Vogt",
+            "gender": "male",
+            "lineDe": "Hätten wir es nur mit einem Werkzeug zu tun, wäre das unproblematisch; doch wer die Bequemlichkeit vorgefertigter Urteile sucht, verlernt das mühsame eigene Abwägen.",
+            "lineEn": "Were we dealing merely with a tool, that would be unproblematic; yet whoever seeks the convenience of prefabricated judgments unlearns the arduous work of weighing things oneself."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-ls-h1",
+            "prompt": "How does Prof. Vogt distinguish language-model outputs from true moral judgment?",
+            "options": [
+              "Models replicate linguistic surfaces without experiencing vulnerability or genuine commitment to premises.",
+              "Models rely on handwritten philosophy rather than digital databases.",
+              "Models refuse to answer hypothetical ethical dilemmas.",
+              "Models lack access to legal statutes."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Sie simulieren die sprachliche Oberfläche moralischer Begründungen – mehr aber eben nicht. Urteilen setzt voraus, dass man die eigene Prämisse als verletzliches Wesen ernst nimmt.",
+            "explanation": "Vogt contrasts linguistic simulation with embodied moral commitment."
+          },
+          {
+            "id": "c1-02-ls-h2",
+            "prompt": "What counter-argument from cognitive science does Lea Hoffmann introduce?",
+            "options": [
+              "That computers possess higher emotional intelligence than philosophers",
+              "That human morality itself might just be socially learned pattern recognition",
+              "That language models should replace ethics courses",
+              "That guilt plays no role in legal systems"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "auch menschliche Moral sei letztlich nur erlernte Mustererkennung im sozialen Umfeld.",
+            "explanation": "She cites the reductionist claim that human ethics equals social pattern matching."
+          },
+          {
+            "id": "c1-02-ls-h3",
+            "prompt": "Which capacities separate human moral agents from statistical models in Vogt's reply?",
+            "options": [
+              "Faster processing of large corpora",
+              "Memorizing all international treaties",
+              "Self-doubt, feeling guilt, and breaking rules from moral insight",
+              "Avoiding emotional attachment in dilemmas"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Menschen können an ihren eigenen Überzeugungen zweifeln, Schuld empfinden und Regeln aus Einsicht brechen.",
+            "explanation": "Humans experience moral doubt, guilt, and principled rule-breaking."
+          },
+          {
+            "id": "c1-02-ls-h4",
+            "prompt": "What cultural danger does Vogt see in treating AI as a moral authority?",
+            "options": [
+              "Increased energy prices for philosophy institutes",
+              "Declining sales of printed encyclopedias",
+              "Faster court verdicts in civil law",
+              "People unlearning the demanding practice of deliberating for themselves"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "wer die Bequemlichkeit vorgefertigter Urteile sucht, verlernt das mühsame eigene Abwägen.",
+            "explanation": "Convenience encourages outsourcing personal moral reflection."
+          }
+        ],
+        "id": "c1-02-listen-hard-1"
+      },
+      {
+        "id": "c1-02-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Philosophisches Nachtgespräch — Teil 2 (Gespräch)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Philosophy, Ethics & AI Governance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.",
+            "lineEn": "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+            "lineEn": "Every ethical debate about machines presupposes the premise that moral action requires freedom."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Sobald ein Algorithmus über Kreditwürdigkeit entscheidet, stellt sich die Frage nach überprüfbaren Begründungen.\"."
+          },
+          {
+            "id": "c1-02-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Every ethical debate about machines presupposes the premise that moral action requires freedom.",
+              "As soon as an algorithm decides on creditworthiness, the question of verifiable justifications arises.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-02-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Philosophisches Nachtgespräch — Teil 3 (Ansage / Nachricht)",
+        "title": "Philosophie, Ethik & Künstliche Intelligenz: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy, Ethics & AI Governance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.",
+            "lineEn": "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.",
+            "lineEn": "Moral judgment cannot simply be delegated to self-learning software."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-02-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "The museum opens at midnight.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Gerichte müssen widerstreitende Grundrechte im Einzelfall sorgfältig gegeneinander abwägen.\"."
+          },
+          {
+            "id": "c1-02-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Courts must carefully weigh conflicting fundamental rights against one another on a case-by-case basis.",
+              "No food is allowed.",
+              "Moral judgment cannot simply be delegated to self-learning software.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Moralische Urteilskraft lässt sich nicht ohne Weiteres an lernende Software delegieren.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Kritische Stellungnahme",
+        "scenarioEn": "Write a C1 commentary on algorithmic pre-selection in human resources and explain why human oversight remains essential.",
+        "promptDe": "Immer mehr Konzerne nutzen KI-Software zur Vorsortierung von Bewerbungen. Diskutieren Sie potenzielle Vorteile und ethische Risiken und legen Sie dar, wie menschliche Kontrolle gesichert werden kann.",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-e-p1",
+            "labelEn": "Mention efficiency benefits of algorithmic screening",
+            "keywordsDe": [
+              "algorithmus",
+              "vorsortierung",
+              "effizienz",
+              "bewerbungen"
+            ]
+          },
+          {
+            "id": "c1-02-wr-e-p2",
+            "labelEn": "Warn of historical bias and responsibility gaps",
+            "keywordsDe": [
+              "vorurteile",
+              "verzerrung",
+              "verantwortung",
+              "intransparent"
+            ]
+          },
+          {
+            "id": "c1-02-wr-e-p3",
+            "labelEn": "Require human final review and clear criteria",
+            "keywordsDe": [
+              "menschliche kontrolle",
+              "kriterien",
+              "rechenschaft",
+              "überprüfung"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "maxWords": 195,
+        "targetConnectors": [
+          "einerseits",
+          "allerdings",
+          "schließlich",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Der Einsatz automatisierter Software bei der Vorauswahl von Bewerbungen wird in großen Unternehmen zunehmend zur betrieblichen Routine. Einerseits verspricht ein Algorithmus enorme Zeitersparnis und höhere Effizienz, wenn Tausende eingehende Unterlagen in kurzer Zeit nach formalen Qualifikationen sortiert werden müssen. Allerdings reproduzieren lernende Modelle häufig historische Vorurteile und versteckte Verzerrungen aus früheren Einstellungsdaten, während es für abgelehnte Kandidaten nahezu unmöglich wird, eine intransparente Entscheidung anzufechten. Schließlich lässt sich moralische Verantwortung nicht an ein statistisches Programm delegieren, weil Software weder Gerechtigkeitsempfinden besitzt noch individuelle Lebensläufe im Gesamtkontext abwägen kann. Deshalb sollte künstliche Intelligenz allenfalls als unterstützendes Hilfswerkzeug dienen, niemals jedoch als letzte Entscheidungsinstanz. Unternehmen müssen verbindlich garantieren, dass qualifizierte Personalverantwortliche kritische Vorauswahlen menschlich kontrollieren, nachvollziehbare Kriterien offenlegen und gegenüber Bewerberinnen und Bewerbern klar Rechenschaft ablegen.",
+        "id": "c1-02-write-easy-1"
+      },
+      {
+        "id": "c1-02-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Kritische Stellungnahme — Aufgabe 2",
+        "scenarioEn": "Write a C1 commentary on algorithmic pre-selection in human resources and explain why human oversight remains essential. (Variation 2: include \"premise\")",
+        "promptDe": "Immer mehr Konzerne nutzen KI-Software zur Vorsortierung von Bewerbungen. Diskutieren Sie potenzielle Vorteile und ethische Risiken und legen Sie dar, wie menschliche Kontrolle gesichert werden kann.\nZusatzpunkt: Verwenden Sie das Wort \"Prämisse\" (premise).",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-e-p1",
+            "labelEn": "Mention efficiency benefits of algorithmic screening",
+            "keywordsDe": [
+              "algorithmus",
+              "vorsortierung",
+              "effizienz",
+              "bewerbungen"
+            ]
+          },
+          {
+            "id": "c1-02-wr-e-p2",
+            "labelEn": "Warn of historical bias and responsibility gaps",
+            "keywordsDe": [
+              "vorurteile",
+              "verzerrung",
+              "verantwortung",
+              "intransparent"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Prämisse\" (premise) in context",
+            "keywordsDe": [
+              "prämisse",
+              "algorithmus",
+              "vorsortierung",
+              "effizienz",
+              "bewerbungen"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "einerseits",
+          "allerdings",
+          "schließlich",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Der Einsatz automatisierter Software bei der Vorauswahl von Bewerbungen wird in großen Unternehmen zunehmend zur betrieblichen Routine. Einerseits verspricht ein Algorithmus enorme Zeitersparnis und höhere Effizienz, wenn Tausende eingehende Unterlagen in kurzer Zeit nach formalen Qualifikationen sortiert werden müssen. Allerdings reproduzieren lernende Modelle häufig historische Vorurteile und versteckte Verzerrungen aus früheren Einstellungsdaten, während es für abgelehnte Kandidaten nahezu unmöglich wird, eine intransparente Entscheidung anzufechten. Schließlich lässt sich moralische Verantwortung nicht an ein statistisches Programm delegieren, weil Software weder Gerechtigkeitsempfinden besitzt noch individuelle Lebensläufe im Gesamtkontext abwägen kann. Deshalb sollte künstliche Intelligenz allenfalls als unterstützendes Hilfswerkzeug dienen, niemals jedoch als letzte Entscheidungsinstanz. Unternehmen müssen verbindlich garantieren, dass qualifizierte Personalverantwortliche kritische Vorauswahlen menschlich kontrollieren, nachvollziehbare Kriterien offenlegen und gegenüber Bewerberinnen und Bewerbern klar Rechenschaft ablegen. Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert."
+      },
+      {
+        "id": "c1-02-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Kritische Stellungnahme — Aufgabe 3",
+        "scenarioEn": "Write a C1 commentary on algorithmic pre-selection in human resources and explain why human oversight remains essential. (Variation 3: include \"dilemma\")",
+        "promptDe": "Immer mehr Konzerne nutzen KI-Software zur Vorsortierung von Bewerbungen. Diskutieren Sie potenzielle Vorteile und ethische Risiken und legen Sie dar, wie menschliche Kontrolle gesichert werden kann.\nZusatzpunkt: Verwenden Sie das Wort \"Dilemma\" (dilemma).",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-e-p1",
+            "labelEn": "Mention efficiency benefits of algorithmic screening",
+            "keywordsDe": [
+              "algorithmus",
+              "vorsortierung",
+              "effizienz",
+              "bewerbungen"
+            ]
+          },
+          {
+            "id": "c1-02-wr-e-p2",
+            "labelEn": "Warn of historical bias and responsibility gaps",
+            "keywordsDe": [
+              "vorurteile",
+              "verzerrung",
+              "verantwortung",
+              "intransparent"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Dilemma\" (dilemma) in context",
+            "keywordsDe": [
+              "dilemma",
+              "algorithmus",
+              "vorsortierung",
+              "effizienz",
+              "bewerbungen"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "einerseits",
+          "allerdings",
+          "schließlich",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Der Einsatz automatisierter Software bei der Vorauswahl von Bewerbungen wird in großen Unternehmen zunehmend zur betrieblichen Routine. Einerseits verspricht ein Algorithmus enorme Zeitersparnis und höhere Effizienz, wenn Tausende eingehende Unterlagen in kurzer Zeit nach formalen Qualifikationen sortiert werden müssen. Allerdings reproduzieren lernende Modelle häufig historische Vorurteile und versteckte Verzerrungen aus früheren Einstellungsdaten, während es für abgelehnte Kandidaten nahezu unmöglich wird, eine intransparente Entscheidung anzufechten. Schließlich lässt sich moralische Verantwortung nicht an ein statistisches Programm delegieren, weil Software weder Gerechtigkeitsempfinden besitzt noch individuelle Lebensläufe im Gesamtkontext abwägen kann. Deshalb sollte künstliche Intelligenz allenfalls als unterstützendes Hilfswerkzeug dienen, niemals jedoch als letzte Entscheidungsinstanz. Unternehmen müssen verbindlich garantieren, dass qualifizierte Personalverantwortliche kritische Vorauswahlen menschlich kontrollieren, nachvollziehbare Kriterien offenlegen und gegenüber Bewerberinnen und Bewerbern klar Rechenschaft ablegen. In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Quellensynthese (Teil 1)",
+        "scenarioEn": "Synthesize two medical-ethics positions on clinical black-box AI and propose a regulatory middle ground.",
+        "promptDe": "Position A fordert in der Medizin ausschließlich erklärbare KI-Systeme zum Schutz der Patientenautonomie. Position B hält auch intransparente Modelle für vertretbar, sofern klinische Studien ihre Treffsicherheit belegen. Fassen Sie beide Positionen sachlich zusammen und beziehen Sie Stellung.",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-i-p1",
+            "labelEn": "Present Position A (explainability & patient autonomy)",
+            "keywordsDe": [
+              "erklärbar",
+              "patientenautonomie",
+              "aufklärung",
+              "nachvollziehbar"
+            ]
+          },
+          {
+            "id": "c1-02-wr-i-p2",
+            "labelEn": "Present Position B (validated clinical accuracy)",
+            "keywordsDe": [
+              "studien",
+              "treffsicherheit",
+              "validiert",
+              "prognose"
+            ]
+          },
+          {
+            "id": "c1-02-wr-i-p3",
+            "labelEn": "Formulate differentiated synthesis for clinical governance",
+            "keywordsDe": [
+              "abwägen",
+              "kriterium",
+              "ärztlich",
+              "aufsicht",
+              "haftung"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 225,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "gleichwohl",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der Medizinethik wird gegenwärtig intensiv darüber gestritten, wie viel Transparenz klinische Diagnosesoftware aufweisen muss, bevor sie am Krankenbett eingesetzt wird. Während Befürworter erklärbarer Systeme argumentieren, dass eine informierte Einwilligung und echte Patientenautonomie nur dann gewahrt bleiben, wenn behandelnde Ärztinnen wesentliche Gründe und Risiken einer Empfehlung nachvollziehbar erklären können, verweisen andere Fachleute auf beeindruckende empirische Erfolge moderner Netze. Demgegenüber betont diese zweite Position, man dürfe Erkrankten keine potenziell lebensrettende Prognose vorenthalten, sofern deren Treffsicherheit und klinischer Nutzen in kontrollierten Studien eindeutig validiert wurden. Beide Argumente berühren ein echtes Dilemma zwischen medizinischem Fortschritt und menschlicher Selbstbestimmung. Gleichwohl dürfte die tragfähige Lösung nicht in einem starren Entweder-oder liegen. Insofern empfiehlt sich ein abgestuftes Kriterium: Wo folgenreiche Eingriffe vorgeschlagen werden, sollten Ärztinnen jede Empfehlung anhand medizinischer Befunde kritisch abwägen und relevante Einflussfaktoren offen benennen. Ergänzt durch strenge unabhängige Zulassungsprüfungen und eindeutige ärztliche Letztverantwortung lässt sich hohe diagnostische Präzision nutzen, ohne Patientinnen auf bloße Datenobjekte zu reduzieren.",
+        "id": "c1-02-write-intermediate-1"
+      },
+      {
+        "id": "c1-02-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Quellensynthese (Teil 1) — Aufgabe 2",
+        "scenarioEn": "Synthesize two medical-ethics positions on clinical black-box AI and propose a regulatory middle ground. (Variation 2: include \"premise\")",
+        "promptDe": "Position A fordert in der Medizin ausschließlich erklärbare KI-Systeme zum Schutz der Patientenautonomie. Position B hält auch intransparente Modelle für vertretbar, sofern klinische Studien ihre Treffsicherheit belegen. Fassen Sie beide Positionen sachlich zusammen und beziehen Sie Stellung.\nZusatzpunkt: Verwenden Sie das Wort \"Prämisse\" (premise).",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-i-p1",
+            "labelEn": "Present Position A (explainability & patient autonomy)",
+            "keywordsDe": [
+              "erklärbar",
+              "patientenautonomie",
+              "aufklärung",
+              "nachvollziehbar"
+            ]
+          },
+          {
+            "id": "c1-02-wr-i-p2",
+            "labelEn": "Present Position B (validated clinical accuracy)",
+            "keywordsDe": [
+              "studien",
+              "treffsicherheit",
+              "validiert",
+              "prognose"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Prämisse\" (premise) in context",
+            "keywordsDe": [
+              "prämisse",
+              "erklärbar",
+              "patientenautonomie",
+              "aufklärung",
+              "nachvollziehbar"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "gleichwohl",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der Medizinethik wird gegenwärtig intensiv darüber gestritten, wie viel Transparenz klinische Diagnosesoftware aufweisen muss, bevor sie am Krankenbett eingesetzt wird. Während Befürworter erklärbarer Systeme argumentieren, dass eine informierte Einwilligung und echte Patientenautonomie nur dann gewahrt bleiben, wenn behandelnde Ärztinnen wesentliche Gründe und Risiken einer Empfehlung nachvollziehbar erklären können, verweisen andere Fachleute auf beeindruckende empirische Erfolge moderner Netze. Demgegenüber betont diese zweite Position, man dürfe Erkrankten keine potenziell lebensrettende Prognose vorenthalten, sofern deren Treffsicherheit und klinischer Nutzen in kontrollierten Studien eindeutig validiert wurden. Beide Argumente berühren ein echtes Dilemma zwischen medizinischem Fortschritt und menschlicher Selbstbestimmung. Gleichwohl dürfte die tragfähige Lösung nicht in einem starren Entweder-oder liegen. Insofern empfiehlt sich ein abgestuftes Kriterium: Wo folgenreiche Eingriffe vorgeschlagen werden, sollten Ärztinnen jede Empfehlung anhand medizinischer Befunde kritisch abwägen und relevante Einflussfaktoren offen benennen. Ergänzt durch strenge unabhängige Zulassungsprüfungen und eindeutige ärztliche Letztverantwortung lässt sich hohe diagnostische Präzision nutzen, ohne Patientinnen auf bloße Datenobjekte zu reduzieren. Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert."
+      },
+      {
+        "id": "c1-02-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Quellensynthese (Teil 1) — Aufgabe 3",
+        "scenarioEn": "Synthesize two medical-ethics positions on clinical black-box AI and propose a regulatory middle ground. (Variation 3: include \"dilemma\")",
+        "promptDe": "Position A fordert in der Medizin ausschließlich erklärbare KI-Systeme zum Schutz der Patientenautonomie. Position B hält auch intransparente Modelle für vertretbar, sofern klinische Studien ihre Treffsicherheit belegen. Fassen Sie beide Positionen sachlich zusammen und beziehen Sie Stellung.\nZusatzpunkt: Verwenden Sie das Wort \"Dilemma\" (dilemma).",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-i-p1",
+            "labelEn": "Present Position A (explainability & patient autonomy)",
+            "keywordsDe": [
+              "erklärbar",
+              "patientenautonomie",
+              "aufklärung",
+              "nachvollziehbar"
+            ]
+          },
+          {
+            "id": "c1-02-wr-i-p2",
+            "labelEn": "Present Position B (validated clinical accuracy)",
+            "keywordsDe": [
+              "studien",
+              "treffsicherheit",
+              "validiert",
+              "prognose"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Dilemma\" (dilemma) in context",
+            "keywordsDe": [
+              "dilemma",
+              "erklärbar",
+              "patientenautonomie",
+              "aufklärung",
+              "nachvollziehbar"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "gleichwohl",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der Medizinethik wird gegenwärtig intensiv darüber gestritten, wie viel Transparenz klinische Diagnosesoftware aufweisen muss, bevor sie am Krankenbett eingesetzt wird. Während Befürworter erklärbarer Systeme argumentieren, dass eine informierte Einwilligung und echte Patientenautonomie nur dann gewahrt bleiben, wenn behandelnde Ärztinnen wesentliche Gründe und Risiken einer Empfehlung nachvollziehbar erklären können, verweisen andere Fachleute auf beeindruckende empirische Erfolge moderner Netze. Demgegenüber betont diese zweite Position, man dürfe Erkrankten keine potenziell lebensrettende Prognose vorenthalten, sofern deren Treffsicherheit und klinischer Nutzen in kontrollierten Studien eindeutig validiert wurden. Beide Argumente berühren ein echtes Dilemma zwischen medizinischem Fortschritt und menschlicher Selbstbestimmung. Gleichwohl dürfte die tragfähige Lösung nicht in einem starren Entweder-oder liegen. Insofern empfiehlt sich ein abgestuftes Kriterium: Wo folgenreiche Eingriffe vorgeschlagen werden, sollten Ärztinnen jede Empfehlung anhand medizinischer Befunde kritisch abwägen und relevante Einflussfaktoren offen benennen. Ergänzt durch strenge unabhängige Zulassungsprüfungen und eindeutige ärztliche Letztverantwortung lässt sich hohe diagnostische Präzision nutzen, ohne Patientinnen auf bloße Datenobjekte zu reduzieren. In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Philosophische Erörterung (Teil 2)",
+        "scenarioEn": "Write a high-register philosophical commentary on delegating normative or legal decisions to autonomous algorithms.",
+        "promptDe": "Können und sollten demokratische Gesellschaften normative Bewertungen an lernende Algorithmen delegieren? Erörtern Sie das Verhältnis von Effizienz, Begründungszwang und menschlicher Autonomie.",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-h-p1",
+            "labelEn": "Define limits of algorithmic autonomy vs human agency",
+            "keywordsDe": [
+              "autonom",
+              "delegieren",
+              "wahrscheinlichkeit",
+              "prämisse"
+            ]
+          },
+          {
+            "id": "c1-02-wr-h-p2",
+            "labelEn": "Analyze erosion of public justification culture",
+            "keywordsDe": [
+              "begründung",
+              "rechtfertigung",
+              "effizienz",
+              "rechenschaft"
+            ]
+          },
+          {
+            "id": "c1-02-wr-h-p3",
+            "labelEn": "Defend institutional boundaries for moral judgment",
+            "keywordsDe": [
+              "menschenwürde",
+              "abwägen",
+              "demokratisch",
+              "grenze"
+            ]
+          }
+        ],
+        "minWords": 170,
+        "maxWords": 255,
+        "targetConnectors": [
+          "wenngleich",
+          "schließlich",
+          "nichtsdestoweniger",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Die Verlockung, komplexe gesellschaftliche Konflikte an scheinbar neutrale Rechensysteme zu delegieren, wächst mit der beeindruckenden Leistungsfähigkeit moderner Sprach- und Entscheidungsmodelle. Wenngleich automatisierte Verfahren langwierige Verwaltungsabläufe spürbar beschleunigen, wiederkehrende Routineprüfungen verschlanken und knappe personelle Ressourcen entlasten können, beruht ihre gesamte Funktionsweise auf der Prämisse, dass empirische Vergangenheit sich statistisch in normative Zukunft übersetzen lässt. Rechtsstaatliche und moralische Urteile verlangen jedoch wesentlich mehr als bloße Wahrscheinlichkeitsrechnung: Schließlich setzt legitime Rechtsanwendung in der Kantischen Tradition die Fähigkeit voraus, konkurrierende Grundwerte wie individuelle Freiheit, öffentliche Sicherheit und soziale Teilhabe im Licht der unantastbaren Menschenwürde behutsam gegeneinander abzuwägen. Würde eine demokratische Gesellschaft diesen öffentlichen Begründungszwang zugunsten schneller Effizienzgewinne schrittweise preisgeben, drohte eine tiefgreifende Entmündigung der Bürgerinnen und Bürger, die vor Gerichten oder Behörden kaum noch ein ansprechbares Gegenüber fänden. Nichtsdestoweniger muss technologische Unterstützung nicht pauschal verworfen werden, solange ihr Geltungsbereich verfassungsrechtlich und institutionell strikt begrenzt bleibt. Demzufolge darf lernende Software lediglich vorbereitende Analysen und Hinweise liefern, während jede verbindliche Abwägung zwingend demokratisch legitimierten Menschen vorbehalten bleiben muss, die gegenüber Betroffenen persönlich Rechenschaft ablegen.",
+        "id": "c1-02-write-hard-1"
+      },
+      {
+        "id": "c1-02-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Philosophische Erörterung (Teil 2) — Aufgabe 2",
+        "scenarioEn": "Write a high-register philosophical commentary on delegating normative or legal decisions to autonomous algorithms. (Variation 2: include \"premise\")",
+        "promptDe": "Können und sollten demokratische Gesellschaften normative Bewertungen an lernende Algorithmen delegieren? Erörtern Sie das Verhältnis von Effizienz, Begründungszwang und menschlicher Autonomie.\nZusatzpunkt: Verwenden Sie das Wort \"Prämisse\" (premise).",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-h-p1",
+            "labelEn": "Define limits of algorithmic autonomy vs human agency",
+            "keywordsDe": [
+              "autonom",
+              "delegieren",
+              "wahrscheinlichkeit",
+              "prämisse"
+            ]
+          },
+          {
+            "id": "c1-02-wr-h-p2",
+            "labelEn": "Analyze erosion of public justification culture",
+            "keywordsDe": [
+              "begründung",
+              "rechtfertigung",
+              "effizienz",
+              "rechenschaft"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Prämisse\" (premise) in context",
+            "keywordsDe": [
+              "prämisse",
+              "autonom",
+              "delegieren",
+              "wahrscheinlichkeit",
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "wenngleich",
+          "schließlich",
+          "nichtsdestoweniger",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Die Verlockung, komplexe gesellschaftliche Konflikte an scheinbar neutrale Rechensysteme zu delegieren, wächst mit der beeindruckenden Leistungsfähigkeit moderner Sprach- und Entscheidungsmodelle. Wenngleich automatisierte Verfahren langwierige Verwaltungsabläufe spürbar beschleunigen, wiederkehrende Routineprüfungen verschlanken und knappe personelle Ressourcen entlasten können, beruht ihre gesamte Funktionsweise auf der Prämisse, dass empirische Vergangenheit sich statistisch in normative Zukunft übersetzen lässt. Rechtsstaatliche und moralische Urteile verlangen jedoch wesentlich mehr als bloße Wahrscheinlichkeitsrechnung: Schließlich setzt legitime Rechtsanwendung in der Kantischen Tradition die Fähigkeit voraus, konkurrierende Grundwerte wie individuelle Freiheit, öffentliche Sicherheit und soziale Teilhabe im Licht der unantastbaren Menschenwürde behutsam gegeneinander abzuwägen. Würde eine demokratische Gesellschaft diesen öffentlichen Begründungszwang zugunsten schneller Effizienzgewinne schrittweise preisgeben, drohte eine tiefgreifende Entmündigung der Bürgerinnen und Bürger, die vor Gerichten oder Behörden kaum noch ein ansprechbares Gegenüber fänden. Nichtsdestoweniger muss technologische Unterstützung nicht pauschal verworfen werden, solange ihr Geltungsbereich verfassungsrechtlich und institutionell strikt begrenzt bleibt. Demzufolge darf lernende Software lediglich vorbereitende Analysen und Hinweise liefern, während jede verbindliche Abwägung zwingend demokratisch legitimierten Menschen vorbehalten bleiben muss, die gegenüber Betroffenen persönlich Rechenschaft ablegen. Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert."
+      },
+      {
+        "id": "c1-02-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Philosophische Erörterung (Teil 2) — Aufgabe 3",
+        "scenarioEn": "Write a high-register philosophical commentary on delegating normative or legal decisions to autonomous algorithms. (Variation 3: include \"dilemma\")",
+        "promptDe": "Können und sollten demokratische Gesellschaften normative Bewertungen an lernende Algorithmen delegieren? Erörtern Sie das Verhältnis von Effizienz, Begründungszwang und menschlicher Autonomie.\nZusatzpunkt: Verwenden Sie das Wort \"Dilemma\" (dilemma).",
+        "requiredPoints": [
+          {
+            "id": "c1-02-wr-h-p1",
+            "labelEn": "Define limits of algorithmic autonomy vs human agency",
+            "keywordsDe": [
+              "autonom",
+              "delegieren",
+              "wahrscheinlichkeit",
+              "prämisse"
+            ]
+          },
+          {
+            "id": "c1-02-wr-h-p2",
+            "labelEn": "Analyze erosion of public justification culture",
+            "keywordsDe": [
+              "begründung",
+              "rechtfertigung",
+              "effizienz",
+              "rechenschaft"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Dilemma\" (dilemma) in context",
+            "keywordsDe": [
+              "dilemma",
+              "autonom",
+              "delegieren",
+              "wahrscheinlichkeit",
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "wenngleich",
+          "schließlich",
+          "nichtsdestoweniger",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Die Verlockung, komplexe gesellschaftliche Konflikte an scheinbar neutrale Rechensysteme zu delegieren, wächst mit der beeindruckenden Leistungsfähigkeit moderner Sprach- und Entscheidungsmodelle. Wenngleich automatisierte Verfahren langwierige Verwaltungsabläufe spürbar beschleunigen, wiederkehrende Routineprüfungen verschlanken und knappe personelle Ressourcen entlasten können, beruht ihre gesamte Funktionsweise auf der Prämisse, dass empirische Vergangenheit sich statistisch in normative Zukunft übersetzen lässt. Rechtsstaatliche und moralische Urteile verlangen jedoch wesentlich mehr als bloße Wahrscheinlichkeitsrechnung: Schließlich setzt legitime Rechtsanwendung in der Kantischen Tradition die Fähigkeit voraus, konkurrierende Grundwerte wie individuelle Freiheit, öffentliche Sicherheit und soziale Teilhabe im Licht der unantastbaren Menschenwürde behutsam gegeneinander abzuwägen. Würde eine demokratische Gesellschaft diesen öffentlichen Begründungszwang zugunsten schneller Effizienzgewinne schrittweise preisgeben, drohte eine tiefgreifende Entmündigung der Bürgerinnen und Bürger, die vor Gerichten oder Behörden kaum noch ein ansprechbares Gegenüber fänden. Nichtsdestoweniger muss technologische Unterstützung nicht pauschal verworfen werden, solange ihr Geltungsbereich verfassungsrechtlich und institutionell strikt begrenzt bleibt. Demzufolge darf lernende Software lediglich vorbereitende Analysen und Hinweise liefern, während jede verbindliche Abwägung zwingend demokratisch legitimierten Menschen vorbehalten bleiben muss, die gegenüber Betroffenen persönlich Rechenschaft ablegen. In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Strukturierter Kurzvortrag",
+        "scenarioEn": "Deliver a C1 presentation evaluating the benefits and risks of AI decision support in hospitals.",
+        "promptDe": "Stellen Sie dar, welche Chancen und Risiken der Einsatz von KI in der medizinischen Diagnostik birgt, und betonen Sie die Rolle der Ärztinnen und Ärzte.",
+        "cueCards": [
+          "Diagnostische Vorteile moderner Mustererkennung benennen",
+          "Probleme der Intransparenz und Haftung ansprechen",
+          "Klare Bedingungen für ärztliche Letztverantwortung formulieren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Frame the opportunity",
+            "patternsDe": [
+              "ein wesentlicher vorteil liegt darin",
+              "zunächst lässt sich feststellen",
+              "auf den ersten blick überzeugt"
+            ]
+          },
+          {
+            "labelEn": "Raise the ethical caveat",
+            "patternsDe": [
+              "problematisch wird es jedoch",
+              "allerdings birgt dies",
+              "dem steht entgegen"
+            ]
+          },
+          {
+            "labelEn": "Assert human accountability",
+            "patternsDe": [
+              "deshalb muss die letztentscheidung",
+              "unabdingbar bleibt daher",
+              "aus diesem grund darf"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Ich möchte heute über den Einsatz künstlicher Intelligenz in der medizinischen Diagnostik sprechen. Ein wesentlicher Vorteil liegt darin, dass Programme riesige Bilddaten rasch auswerten und Ärztinnen auf versteckte Hinweise aufmerksam machen können. Problematisch wird es jedoch, wenn selbst Fachleute nicht mehr nachvollziehen können, wie eine Empfehlung zustande kam. Außerdem entsteht schnell ein rechtliches Dilemma bei Fehldiagnosen. Deshalb muss die Letztentscheidung meiner Meinung nach immer bei qualifizierten Menschen bleiben, weil nur sie Befunde mit der persönlichen Lebenssituation abwägen können. Zuerst brauchen Kliniken nachvollziehbare Erklärungen für Patienten, und zusätzlich sind regelmäßige Prüfungen nötig. So stärkt Technik die Medizin, ohne Vertrauen zu gefährden.",
+        "partnerQuestionDe": "Wie sollte ein Arzt reagieren, wenn seine eigene klinische Erfahrung einer statistisch hoch bewerteten KI-Prognose widerspricht?",
+        "id": "c1-02-speak-easy-1"
+      },
+      {
+        "id": "c1-02-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Strukturierter Kurzvortrag — Teil 2",
+        "scenarioEn": "Deliver a C1 presentation evaluating the benefits and risks of AI decision support in hospitals. (Part 2)",
+        "promptDe": "Stellen Sie dar, welche Chancen und Risiken der Einsatz von KI in der medizinischen Diagnostik birgt, und betonen Sie die Rolle der Ärztinnen und Ärzte. Beziehen Sie auch \"Prämisse\" (premise) ein.",
+        "cueCards": [
+          "Diagnostische Vorteile moderner Mustererkennung benennen",
+          "Probleme der Intransparenz und Haftung ansprechen",
+          "Klare Bedingungen für ärztliche Letztverantwortung formulieren",
+          "Prämisse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Frame the opportunity",
+            "patternsDe": [
+              "ein wesentlicher vorteil liegt darin",
+              "zunächst lässt sich feststellen",
+              "auf den ersten blick überzeugt"
+            ]
+          },
+          {
+            "labelEn": "Raise the ethical caveat",
+            "patternsDe": [
+              "problematisch wird es jedoch",
+              "allerdings birgt dies",
+              "dem steht entgegen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Prämisse\" (premise)",
+            "patternsDe": [
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Ich möchte heute über den Einsatz künstlicher Intelligenz in der medizinischen Diagnostik sprechen. Ein wesentlicher Vorteil liegt darin, dass Programme riesige Bilddaten rasch auswerten und Ärztinnen auf versteckte Hinweise aufmerksam machen können. Problematisch wird es jedoch, wenn selbst Fachleute nicht mehr nachvollziehen können, wie eine Empfehlung zustande kam. Außerdem entsteht schnell ein rechtliches Dilemma bei Fehldiagnosen. Deshalb muss die Letztentscheidung meiner Meinung nach immer bei qualifizierten Menschen bleiben, weil nur sie Befunde mit der persönlichen Lebenssituation abwägen können. Zuerst brauchen Kliniken nachvollziehbare Erklärungen für Patienten, und zusätzlich sind regelmäßige Prüfungen nötig. So stärkt Technik die Medizin, ohne Vertrauen zu gefährden. Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+        "partnerQuestionDe": "Wie sollte ein Arzt reagieren, wenn seine eigene klinische Erfahrung einer statistisch hoch bewerteten KI-Prognose widerspricht?"
+      },
+      {
+        "id": "c1-02-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Strukturierter Kurzvortrag — Teil 3",
+        "scenarioEn": "Deliver a C1 presentation evaluating the benefits and risks of AI decision support in hospitals. (Part 3)",
+        "promptDe": "Stellen Sie dar, welche Chancen und Risiken der Einsatz von KI in der medizinischen Diagnostik birgt, und betonen Sie die Rolle der Ärztinnen und Ärzte. Beziehen Sie auch \"Dilemma\" (dilemma) ein.",
+        "cueCards": [
+          "Diagnostische Vorteile moderner Mustererkennung benennen",
+          "Probleme der Intransparenz und Haftung ansprechen",
+          "Klare Bedingungen für ärztliche Letztverantwortung formulieren",
+          "Dilemma"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Frame the opportunity",
+            "patternsDe": [
+              "ein wesentlicher vorteil liegt darin",
+              "zunächst lässt sich feststellen",
+              "auf den ersten blick überzeugt"
+            ]
+          },
+          {
+            "labelEn": "Raise the ethical caveat",
+            "patternsDe": [
+              "problematisch wird es jedoch",
+              "allerdings birgt dies",
+              "dem steht entgegen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Dilemma\" (dilemma)",
+            "patternsDe": [
+              "dilemma"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Ich möchte heute über den Einsatz künstlicher Intelligenz in der medizinischen Diagnostik sprechen. Ein wesentlicher Vorteil liegt darin, dass Programme riesige Bilddaten rasch auswerten und Ärztinnen auf versteckte Hinweise aufmerksam machen können. Problematisch wird es jedoch, wenn selbst Fachleute nicht mehr nachvollziehen können, wie eine Empfehlung zustande kam. Außerdem entsteht schnell ein rechtliches Dilemma bei Fehldiagnosen. Deshalb muss die Letztentscheidung meiner Meinung nach immer bei qualifizierten Menschen bleiben, weil nur sie Befunde mit der persönlichen Lebenssituation abwägen können. Zuerst brauchen Kliniken nachvollziehbare Erklärungen für Patienten, und zusätzlich sind regelmäßige Prüfungen nötig. So stärkt Technik die Medizin, ohne Vertrauen zu gefährden. In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen.",
+        "partnerQuestionDe": "Wie sollte ein Arzt reagieren, wenn seine eigene klinische Erfahrung einer statistisch hoch bewerteten KI-Prognose widerspricht?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Akademische Positionierung",
+        "scenarioEn": "Argue in a structured C1 discussion why legal liability cannot be shifted onto autonomous software.",
+        "promptDe": "Begründen Sie, warum Betreiber und Hersteller für Fehler autonomer Systeme rechtlich einstehen müssen, statt Verantwortung an Software abzutreten.",
+        "cueCards": [
+          "Mythos der vollständig autonomen Maschine widerlegen",
+          "Verantwortungslücken für Betroffene aufzeigen",
+          "Konkrete Prüf- und Transparenzpflichten skizzieren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Deconstruct machine autonomy",
+            "patternsDe": [
+              "genau genommen handelt eine maschine",
+              "vielfach wird übersehen",
+              "bei genauerer prüfung"
+            ]
+          },
+          {
+            "labelEn": "Highlight accountability risk",
+            "patternsDe": [
+              "andernfalls entstünde",
+              "die folge wäre",
+              "für betroffene hätte dies"
+            ]
+          },
+          {
+            "labelEn": "Specify governance measures",
+            "patternsDe": [
+              "erforderlich sind vielmehr",
+              "entscheidend wäre",
+              "deshalb bedarf es"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "In dieser Debatte möchte ich deutlich machen, warum juristische Haftung niemals bei einer Software liegen kann. Bei genauerer Prüfung handelt auch ein lernendes System nicht moralisch autonom, sondern führt schlicht komplexe Berechnungen auf Basis menschlicher Vorgaben aus. Andernfalls entstünde für geschädigte Bürger eine gefährliche Lücke, weil niemand mehr für folgenreiche Fehlurteile geradestehen müsste. Zwar argumentieren manche Unternehmen, dass nicht jedes Verhalten im Alltag vorhersehbar sei, aber genau deshalb sind sorgfältige Tests vor der Freigabe unverzichtbar. Erforderlich sind vielmehr klare Haftungsketten, regelmäßige externe Prüfstellen und verständliche Gegenfakt-Erklärungen für Betroffene. Außerdem möchte ich betonen, dass Transparenz kein Innovationshemmnis darstellt, sondern gesellschaftliche Akzeptanz überhaupt erst ermöglicht und dauerhaftes Vertrauen schafft.",
+        "partnerQuestionDe": "Könnte eine strenge Herstellerhaftung dazu führen, dass kleine europäische Start-ups aus Angst vor Klagen keine KI-Produkte mehr entwickeln?",
+        "id": "c1-02-speak-intermediate-1"
+      },
+      {
+        "id": "c1-02-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Akademische Positionierung — Teil 2",
+        "scenarioEn": "Argue in a structured C1 discussion why legal liability cannot be shifted onto autonomous software. (Part 2)",
+        "promptDe": "Begründen Sie, warum Betreiber und Hersteller für Fehler autonomer Systeme rechtlich einstehen müssen, statt Verantwortung an Software abzutreten. Beziehen Sie auch \"Prämisse\" (premise) ein.",
+        "cueCards": [
+          "Mythos der vollständig autonomen Maschine widerlegen",
+          "Verantwortungslücken für Betroffene aufzeigen",
+          "Konkrete Prüf- und Transparenzpflichten skizzieren",
+          "Prämisse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Deconstruct machine autonomy",
+            "patternsDe": [
+              "genau genommen handelt eine maschine",
+              "vielfach wird übersehen",
+              "bei genauerer prüfung"
+            ]
+          },
+          {
+            "labelEn": "Highlight accountability risk",
+            "patternsDe": [
+              "andernfalls entstünde",
+              "die folge wäre",
+              "für betroffene hätte dies"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Prämisse\" (premise)",
+            "patternsDe": [
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "In dieser Debatte möchte ich deutlich machen, warum juristische Haftung niemals bei einer Software liegen kann. Bei genauerer Prüfung handelt auch ein lernendes System nicht moralisch autonom, sondern führt schlicht komplexe Berechnungen auf Basis menschlicher Vorgaben aus. Andernfalls entstünde für geschädigte Bürger eine gefährliche Lücke, weil niemand mehr für folgenreiche Fehlurteile geradestehen müsste. Zwar argumentieren manche Unternehmen, dass nicht jedes Verhalten im Alltag vorhersehbar sei, aber genau deshalb sind sorgfältige Tests vor der Freigabe unverzichtbar. Erforderlich sind vielmehr klare Haftungsketten, regelmäßige externe Prüfstellen und verständliche Gegenfakt-Erklärungen für Betroffene. Außerdem möchte ich betonen, dass Transparenz kein Innovationshemmnis darstellt, sondern gesellschaftliche Akzeptanz überhaupt erst ermöglicht und dauerhaftes Vertrauen schafft. Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+        "partnerQuestionDe": "Könnte eine strenge Herstellerhaftung dazu führen, dass kleine europäische Start-ups aus Angst vor Klagen keine KI-Produkte mehr entwickeln?"
+      },
+      {
+        "id": "c1-02-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Akademische Positionierung — Teil 3",
+        "scenarioEn": "Argue in a structured C1 discussion why legal liability cannot be shifted onto autonomous software. (Part 3)",
+        "promptDe": "Begründen Sie, warum Betreiber und Hersteller für Fehler autonomer Systeme rechtlich einstehen müssen, statt Verantwortung an Software abzutreten. Beziehen Sie auch \"Dilemma\" (dilemma) ein.",
+        "cueCards": [
+          "Mythos der vollständig autonomen Maschine widerlegen",
+          "Verantwortungslücken für Betroffene aufzeigen",
+          "Konkrete Prüf- und Transparenzpflichten skizzieren",
+          "Dilemma"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Deconstruct machine autonomy",
+            "patternsDe": [
+              "genau genommen handelt eine maschine",
+              "vielfach wird übersehen",
+              "bei genauerer prüfung"
+            ]
+          },
+          {
+            "labelEn": "Highlight accountability risk",
+            "patternsDe": [
+              "andernfalls entstünde",
+              "die folge wäre",
+              "für betroffene hätte dies"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Dilemma\" (dilemma)",
+            "patternsDe": [
+              "dilemma"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "In dieser Debatte möchte ich deutlich machen, warum juristische Haftung niemals bei einer Software liegen kann. Bei genauerer Prüfung handelt auch ein lernendes System nicht moralisch autonom, sondern führt schlicht komplexe Berechnungen auf Basis menschlicher Vorgaben aus. Andernfalls entstünde für geschädigte Bürger eine gefährliche Lücke, weil niemand mehr für folgenreiche Fehlurteile geradestehen müsste. Zwar argumentieren manche Unternehmen, dass nicht jedes Verhalten im Alltag vorhersehbar sei, aber genau deshalb sind sorgfältige Tests vor der Freigabe unverzichtbar. Erforderlich sind vielmehr klare Haftungsketten, regelmäßige externe Prüfstellen und verständliche Gegenfakt-Erklärungen für Betroffene. Außerdem möchte ich betonen, dass Transparenz kein Innovationshemmnis darstellt, sondern gesellschaftliche Akzeptanz überhaupt erst ermöglicht und dauerhaftes Vertrauen schafft. In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen.",
+        "partnerQuestionDe": "Könnte eine strenge Herstellerhaftung dazu führen, dass kleine europäische Start-ups aus Angst vor Klagen keine KI-Produkte mehr entwickeln?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Kritische Diskussionsverteidigung",
+        "scenarioEn": "Defend a subtle C1 philosophical argument balancing algorithmic transparency with proprietary innovation rights.",
+        "promptDe": "Verteidigen Sie einen Ausgleich zwischen dem öffentlichen Anspruch auf algorithmische Erklärbarkeit und dem legitimen Schutz unternehmerischer Geschäftsgeheimnisse.",
+        "cueCards": [
+          "Spannungsfeld zwischen Transparenz und Urheberrecht umreißen",
+          "Zwischen Quellcode-Offenlegung und Entscheidungsbegründung unterscheiden",
+          "Unabhängige Zertifizierung als Lösung verteidigen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Define the conceptual distinction",
+            "patternsDe": [
+              "man sollte hierbei präzise unterscheiden",
+              "entscheidend ist die trennung zwischen",
+              "es geht weniger darum"
+            ]
+          },
+          {
+            "labelEn": "Address the industry objection",
+            "patternsDe": [
+              "zwar leuchtet der einwand ein",
+              "berechtigt ist durchaus die sorge",
+              "einerseits hat die wirtschaft recht"
+            ]
+          },
+          {
+            "labelEn": "Propose institutional synthesis",
+            "patternsDe": [
+              "als tragfähiger mittelweg bietet sich an",
+              "diesen konflikt löst man am ehesten",
+              "eine ausgewogene lösung besteht darin"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "modelTranscriptDe": "Ich vertrete die Auffassung, dass sich demokratische Transparenz und Innovationsschutz keineswegs ausschließen. Man sollte hierbei präzise unterscheiden zwischen dem offenen Quellcode eines Konzerns und der verständlichen Begründung gegenüber betroffenen Bürgern. Berechtigt ist durchaus die Sorge von Entwicklern, dass eine totale Veröffentlichung aller internen Parameter Manipulationen erleichtern und jahrelang erarbeitete Wettbewerbsvorteile zerstören könnte. Trotzdem darf ein Geschäftsgeheimnis niemals verfassungsmäßige Grundrechte aushebeln, weil jeder Mensch bei folgenreichen Entscheidungen erfahren muss, welche konkreten Kriterien ausschlaggebend waren. Eine ausgewogene Lösung besteht darin, individuelle Gegenfakt-Erklärungen gesetzlich vorzuschreiben und gleichzeitig vertrauliche Prüfungen durch staatlich akkreditierte Gutachter einzuführen. Außerdem könnten solche unabhängigen Audits versteckte Diskriminierung frühzeitig aufdecken, und deshalb blieben sowohl demokratische Rechenschaftspflicht als auch wirtschaftliche Planbarkeit meiner Meinung nach verlässlich gewahrt.",
+        "partnerQuestionDe": "Wer kontrolliert wiederum die akkreditierten Prüfstellen, damit dort keine Interessenkonflikte gegenüber der Technologiebranche entstehen?",
+        "id": "c1-02-speak-hard-1"
+      },
+      {
+        "id": "c1-02-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Kritische Diskussionsverteidigung — Teil 2",
+        "scenarioEn": "Defend a subtle C1 philosophical argument balancing algorithmic transparency with proprietary innovation rights. (Part 2)",
+        "promptDe": "Verteidigen Sie einen Ausgleich zwischen dem öffentlichen Anspruch auf algorithmische Erklärbarkeit und dem legitimen Schutz unternehmerischer Geschäftsgeheimnisse. Beziehen Sie auch \"Prämisse\" (premise) ein.",
+        "cueCards": [
+          "Spannungsfeld zwischen Transparenz und Urheberrecht umreißen",
+          "Zwischen Quellcode-Offenlegung und Entscheidungsbegründung unterscheiden",
+          "Unabhängige Zertifizierung als Lösung verteidigen",
+          "Prämisse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Define the conceptual distinction",
+            "patternsDe": [
+              "man sollte hierbei präzise unterscheiden",
+              "entscheidend ist die trennung zwischen",
+              "es geht weniger darum"
+            ]
+          },
+          {
+            "labelEn": "Address the industry objection",
+            "patternsDe": [
+              "zwar leuchtet der einwand ein",
+              "berechtigt ist durchaus die sorge",
+              "einerseits hat die wirtschaft recht"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Prämisse\" (premise)",
+            "patternsDe": [
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "Ich vertrete die Auffassung, dass sich demokratische Transparenz und Innovationsschutz keineswegs ausschließen. Man sollte hierbei präzise unterscheiden zwischen dem offenen Quellcode eines Konzerns und der verständlichen Begründung gegenüber betroffenen Bürgern. Berechtigt ist durchaus die Sorge von Entwicklern, dass eine totale Veröffentlichung aller internen Parameter Manipulationen erleichtern und jahrelang erarbeitete Wettbewerbsvorteile zerstören könnte. Trotzdem darf ein Geschäftsgeheimnis niemals verfassungsmäßige Grundrechte aushebeln, weil jeder Mensch bei folgenreichen Entscheidungen erfahren muss, welche konkreten Kriterien ausschlaggebend waren. Eine ausgewogene Lösung besteht darin, individuelle Gegenfakt-Erklärungen gesetzlich vorzuschreiben und gleichzeitig vertrauliche Prüfungen durch staatlich akkreditierte Gutachter einzuführen. Außerdem könnten solche unabhängigen Audits versteckte Diskriminierung frühzeitig aufdecken, und deshalb blieben sowohl demokratische Rechenschaftspflicht als auch wirtschaftliche Planbarkeit meiner Meinung nach verlässlich gewahrt. Jede ethische Debatte über Maschinen setzt die Prämisse voraus, dass moralisches Handeln Freiheit erfordert.",
+        "partnerQuestionDe": "Wer kontrolliert wiederum die akkreditierten Prüfstellen, damit dort keine Interessenkonflikte gegenüber der Technologiebranche entstehen?"
+      },
+      {
+        "id": "c1-02-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Kritische Diskussionsverteidigung — Teil 3",
+        "scenarioEn": "Defend a subtle C1 philosophical argument balancing algorithmic transparency with proprietary innovation rights. (Part 3)",
+        "promptDe": "Verteidigen Sie einen Ausgleich zwischen dem öffentlichen Anspruch auf algorithmische Erklärbarkeit und dem legitimen Schutz unternehmerischer Geschäftsgeheimnisse. Beziehen Sie auch \"Dilemma\" (dilemma) ein.",
+        "cueCards": [
+          "Spannungsfeld zwischen Transparenz und Urheberrecht umreißen",
+          "Zwischen Quellcode-Offenlegung und Entscheidungsbegründung unterscheiden",
+          "Unabhängige Zertifizierung als Lösung verteidigen",
+          "Dilemma"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Define the conceptual distinction",
+            "patternsDe": [
+              "man sollte hierbei präzise unterscheiden",
+              "entscheidend ist die trennung zwischen",
+              "es geht weniger darum"
+            ]
+          },
+          {
+            "labelEn": "Address the industry objection",
+            "patternsDe": [
+              "zwar leuchtet der einwand ein",
+              "berechtigt ist durchaus die sorge",
+              "einerseits hat die wirtschaft recht"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Dilemma\" (dilemma)",
+            "patternsDe": [
+              "dilemma"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "Ich vertrete die Auffassung, dass sich demokratische Transparenz und Innovationsschutz keineswegs ausschließen. Man sollte hierbei präzise unterscheiden zwischen dem offenen Quellcode eines Konzerns und der verständlichen Begründung gegenüber betroffenen Bürgern. Berechtigt ist durchaus die Sorge von Entwicklern, dass eine totale Veröffentlichung aller internen Parameter Manipulationen erleichtern und jahrelang erarbeitete Wettbewerbsvorteile zerstören könnte. Trotzdem darf ein Geschäftsgeheimnis niemals verfassungsmäßige Grundrechte aushebeln, weil jeder Mensch bei folgenreichen Entscheidungen erfahren muss, welche konkreten Kriterien ausschlaggebend waren. Eine ausgewogene Lösung besteht darin, individuelle Gegenfakt-Erklärungen gesetzlich vorzuschreiben und gleichzeitig vertrauliche Prüfungen durch staatlich akkreditierte Gutachter einzuführen. Außerdem könnten solche unabhängigen Audits versteckte Diskriminierung frühzeitig aufdecken, und deshalb blieben sowohl demokratische Rechenschaftspflicht als auch wirtschaftliche Planbarkeit meiner Meinung nach verlässlich gewahrt. In akuten Gefahrensituationen lässt sich ein moralisches Dilemma nicht durch bloße Statistik auflösen.",
+        "partnerQuestionDe": "Wer kontrolliert wiederum die akkreditierten Prüfstellen, damit dort keine Interessenkonflikte gegenüber der Technologiebranche entstehen?"
+      }
+    ]
+  }
+}

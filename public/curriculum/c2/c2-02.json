@@ -1,0 +1,2133 @@
+{
+  "id": "c2-02",
+  "level": "C2",
+  "kind": "topic",
+  "order": 6,
+  "titleDe": "Philosophie, Erkenntnistheorie & Rhetorik",
+  "titleEn": "Philosophy, Epistemology & Rhetoric",
+  "description": "Critique of knowledge, dialectic reasoning, and persuasive discourse.",
+  "goetheFocus": "Philosophical terminology, antithesis & subtle modal shading",
+  "vocab": [
+    {
+      "id": "c2-02-v1",
+      "article": "die",
+      "word": "Aporie",
+      "plural": "die Aporien",
+      "partOfSpeech": "Nomen",
+      "english": "aporia / insoluble logical impasse",
+      "exampleDe": "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.",
+      "exampleEn": "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+      "clozeDe": "Sobald zwei Grundprinzipien unversöhnlich aufeinanderprallen, mündet die Argumentation in eine ___.",
+      "clozeAnswer": "Aporie"
+    },
+    {
+      "id": "c2-02-v2",
+      "article": "der",
+      "word": "Trugschluss",
+      "plural": "die Trugschlüsse",
+      "partOfSpeech": "Nomen",
+      "english": "fallacy / erroneous inference",
+      "exampleDe": "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+      "exampleEn": "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+      "clozeDe": "Die scheinbar zwingende Beweiskette beruht bei näherem Hinsehen auf einem naturalistischen ___.",
+      "clozeAnswer": "Trugschluss"
+    },
+    {
+      "id": "c2-02-v3",
+      "article": "die",
+      "word": "Prämisse",
+      "plural": "die Prämissen",
+      "partOfSpeech": "Nomen",
+      "english": "premise / foundational assumption",
+      "exampleDe": "Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung.",
+      "exampleEn": "Anyone who fails to disclose their unspoken premises denies the interlocutor a fair examination.",
+      "clozeDe": "Die gesamte Schlussfolgerung steht und fällt mit dieser einzigen stillschweigenden ___.",
+      "clozeAnswer": "Prämisse"
+    },
+    {
+      "id": "c2-02-v4",
+      "article": "die",
+      "word": "Dichotomie",
+      "plural": "die Dichotomien",
+      "partOfSpeech": "Nomen",
+      "english": "dichotomy / rigid binary opposition",
+      "exampleDe": "Die starre Dichotomie zwischen Vernunft und Gefühl verkennt deren wechselseitige Durchdringung.",
+      "exampleEn": "The rigid dichotomy between reason and emotion overlooks their mutual interpenetration.",
+      "clozeDe": "Eine differenzierte Ethik sollte über die schlichte ___ von Eigennutz und Altruismus hinausgehen.",
+      "clozeAnswer": "Dichotomie"
+    },
+    {
+      "id": "c2-02-v5",
+      "article": "der",
+      "word": "Diskurs",
+      "plural": "die Diskurse",
+      "partOfSpeech": "Nomen",
+      "english": "discourse / structured public inquiry",
+      "exampleDe": "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.",
+      "exampleEn": "In domination-free discourse, only the unforced force of the better argument counts.",
+      "clozeDe": "Ohne wechselseitige Achtung verkümmert der philosophische ___ zu bloßer Rechthaberei.",
+      "clozeAnswer": "Diskurs"
+    },
+    {
+      "id": "c2-02-v6",
+      "article": "",
+      "word": "postulieren",
+      "plural": "-",
+      "partOfSpeech": "Verb",
+      "english": "to postulate / posit as foundational",
+      "exampleDe": "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.",
+      "exampleEn": "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+      "clozeDe": "Um moralische Zurechenbarkeit überhaupt denken zu können, muss man ein gewisses Maß an Autonomie ___.",
+      "clozeAnswer": "postulieren"
+    },
+    {
+      "id": "c2-02-v7",
+      "article": "",
+      "word": "unabdingbar",
+      "plural": "-",
+      "partOfSpeech": "Adjektiv",
+      "english": "indispensable / non-negotiable",
+      "exampleDe": "Begriffliche Klarheit bleibt für jede redliche Erkenntniskritik eine unabdingbare Voraussetzung.",
+      "exampleEn": "Conceptual clarity remains an indispensable prerequisite for any honest critique of knowledge.",
+      "clozeDe": "Für eine belastbare Debatte ist die Unterscheidung zwischen Faktum und Werturteil schlicht ___.",
+      "clozeAnswer": "unabdingbar"
+    },
+    {
+      "id": "c2-02-v8",
+      "article": "",
+      "word": "ad absurdum",
+      "plural": "-",
+      "partOfSpeech": "Ausdruck",
+      "english": "to the point of absurdity",
+      "exampleDe": "Durch ein zugespitztes Gegenbeispiel führte die Philosophin die These ihres Kontrahenten ad absurdum.",
+      "exampleEn": "Through a pointed counterexample, the philosopher reduced her opponent's thesis to absurdity.",
+      "clozeDe": "Wird der Gedanke konsequent bis zum Ende verfolgt, führt er sich selbst ___.",
+      "clozeAnswer": "ad absurdum"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c2-02-t1",
+      "tier": "easy",
+      "english": "Every observation is already theory-laden; consequently, there is no purely neutral standpoint.",
+      "acceptedAnswers": [
+        "Jede Beobachtung ist bereits theoriegeladen; mithin gibt es keinen rein neutralen Standpunkt.",
+        "Jede Beobachtung ist bereits durch Theorie geprägt; mithin existiert kein rein neutraler Standpunkt."
+      ],
+      "grammarHint": "Use the deductive philosophical connector 'mithin' (consequently / thus) followed by V2 inversion.",
+      "keyGrammarPoint": "Philosophical deductive connector ('mithin')"
+    },
+    {
+      "id": "c2-02-t2",
+      "tier": "easy",
+      "english": "The argument proves persuasive insofar as it makes its own presuppositions transparent.",
+      "acceptedAnswers": [
+        "Das Argument erweist sich insofern als überzeugend, als es seine eigenen Voraussetzungen transparent macht.",
+        "Die Argumentation überzeugt insofern, als sie ihre eigenen Prämissen offenlegt."
+      ],
+      "grammarHint": "Correlate 'insofern' in the main clause with 'als' in the subordinate clause.",
+      "keyGrammarPoint": "Correlative 'insofern ..., als'"
+    },
+    {
+      "id": "c2-02-t3",
+      "tier": "easy",
+      "english": "Rhetoric is by no means mere ornamentation, but rather an indispensable tool of practical judgment.",
+      "acceptedAnswers": [
+        "Rhetorik ist keineswegs bloßes Beiwerk, sondern vielmehr ein unabdingbares Werkzeug praktischer Urteilskraft.",
+        "Die Rhetorik ist keinesfalls nur Zierrat, sondern vielmehr ein unverzichtbares Instrument der Urteilskraft."
+      ],
+      "grammarHint": "Contrast with 'keineswegs ..., sondern vielmehr ...' for pointed philosophical antithesis.",
+      "keyGrammarPoint": "Antithesis ('keineswegs ..., sondern vielmehr ...')"
+    },
+    {
+      "id": "c2-02-t4",
+      "tier": "intermediate",
+      "english": "Skeptics contend that absolute certainty is unattainable, since every justification presupposes another premise.",
+      "acceptedAnswers": [
+        "Skeptiker wenden ein, absolute Gewissheit sei unerreichbar, da jede Begründung eine weitere Prämisse voraussetze.",
+        "Skeptiker behaupten, dass absolute Gewissheit nicht zu erlangen sei, weil jede Rechtfertigung eine weitere Prämisse voraussetze."
+      ],
+      "grammarHint": "Maintain Konjunktiv I across both clauses ('sei', 'voraussetze') in philosophical reporting.",
+      "keyGrammarPoint": "Sustained Konjunktiv I in multi-clause attribution"
+    },
+    {
+      "id": "c2-02-t5",
+      "tier": "intermediate",
+      "english": "Reason cannot, after all, simply step outside language in order to inspect itself from above.",
+      "acceptedAnswers": [
+        "Die Vernunft kann ja doch nicht einfach aus der Sprache heraustreten, um sich selbst von oben zu betrachten.",
+        "Die Vernunft vermag eben nicht schlicht aus der Sprache herauszutreten, um sich von außen zu besehen."
+      ],
+      "grammarHint": "Use modal particles ('ja doch' / 'eben') to convey self-evident dialectical limitation.",
+      "keyGrammarPoint": "Epistemic modal particles ('ja doch', 'eben')"
+    },
+    {
+      "id": "c2-02-t6",
+      "tier": "intermediate",
+      "english": "Regardless of how compelling an antithesis may sound, it must still withstand empirical scrutiny.",
+      "acceptedAnswers": [
+        "Ungeachtet dessen, wie bestechend eine Antithese klingen mag, muss sie gleichwohl empirischer Prüfung standhalten.",
+        "Gleichviel wie überzeugend eine Antithese klingen mag, muss sie doch der empirischen Prüfung standhalten."
+      ],
+      "grammarHint": "Use 'Ungeachtet dessen, wie ... mag' or 'Gleichviel wie ...' + 'standhalten' (Dative).",
+      "keyGrammarPoint": "Concessive 'ungeachtet dessen, wie ... mag' + Dative verb"
+    },
+    {
+      "id": "c2-02-t7",
+      "tier": "hard",
+      "english": "No philosophical thesis merits assent unless it survives rigorous critique by its sharpest opponents.",
+      "acceptedAnswers": [
+        "Keine philosophische These verdient Zustimmung, es sei denn, sie besteht vor der strengen Kritik ihrer schärfsten Gegner.",
+        "Keine philosophische These verdient Beifall, es sei denn, dass sie der scharfen Kritik ihrer Widersacher standhält."
+      ],
+      "grammarHint": "Use the formal exception clause 'es sei denn, ...' (with V2 word order when 'dass' is omitted).",
+      "keyGrammarPoint": "Restrictive exception syntax ('es sei denn')"
+    },
+    {
+      "id": "c2-02-t8",
+      "tier": "hard",
+      "english": "Were one to equate persuasion with manipulation, democratic deliberation would forfeit its very foundation.",
+      "acceptedAnswers": [
+        "Setzte man Überzeugung mit Manipulation gleich, so verlöre demokratische Beratung ihre eigentliche Grundlage.",
+        "Würde man Überzeugungsarbeit mit Manipulation gleichsetzen, büßte demokratische Beratung ihr Fundament ein."
+      ],
+      "grammarHint": "Use synthetic Konjunktiv II ('Setzte man ... gleich, so verlöre ...') in a V1 conditional.",
+      "keyGrammarPoint": "Synthetic Konjunktiv II V1 conditional"
+    },
+    {
+      "id": "c2-02-t9",
+      "tier": "hard",
+      "english": "Even the most acute critique of ideological blindness runs the risk of succumbing to a new dogmatism of certainty.",
+      "acceptedAnswers": [
+        "Selbst die scharfsinnigste Kritik ideologischer Verblendung läuft Gefahr, einem neuen Dogmatismus der Gewissheit zu erliegen.",
+        "Auch die schärfste Kritik weltanschaulicher Verblendung läuft Gefahr, der Gewissheit eines neuen Dogmas zu verfallen."
+      ],
+      "grammarHint": "Combine genitive chain + 'Gefahr laufen, ... zu erliegen' (with Dative).",
+      "keyGrammarPoint": "Genitive chain & 'Gefahr laufen' + Dative infinitive"
+    },
+    {
+      "id": "c2-02-tr-10",
+      "tier": "easy",
+      "english": "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+      "acceptedAnswers": [
+        "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln."
+      ],
+      "grammarHint": "Use \"die Aporie\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v1"
+      ]
+    },
+    {
+      "id": "c2-02-tr-11",
+      "tier": "intermediate",
+      "english": "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+      "acceptedAnswers": [
+        "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss."
+      ],
+      "grammarHint": "Use \"der Trugschluss\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v2"
+      ]
+    },
+    {
+      "id": "c2-02-tr-12",
+      "tier": "hard",
+      "english": "Anyone who fails to disclose their unspoken premises denies the interlocutor a fair examination.",
+      "acceptedAnswers": [
+        "Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung."
+      ],
+      "grammarHint": "Use \"die Prämisse\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v3"
+      ]
+    },
+    {
+      "id": "c2-02-tr-13",
+      "tier": "easy",
+      "english": "The rigid dichotomy between reason and emotion overlooks their mutual interpenetration.",
+      "acceptedAnswers": [
+        "Die starre Dichotomie zwischen Vernunft und Gefühl verkennt deren wechselseitige Durchdringung."
+      ],
+      "grammarHint": "Use \"die Dichotomie\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v4"
+      ]
+    },
+    {
+      "id": "c2-02-tr-14",
+      "tier": "intermediate",
+      "english": "In domination-free discourse, only the unforced force of the better argument counts.",
+      "acceptedAnswers": [
+        "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments."
+      ],
+      "grammarHint": "Use \"der Diskurs\" (Nomen).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v5"
+      ]
+    },
+    {
+      "id": "c2-02-tr-15",
+      "tier": "hard",
+      "english": "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+      "acceptedAnswers": [
+        "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren."
+      ],
+      "grammarHint": "Use \"postulieren\" (Verb).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v6"
+      ]
+    },
+    {
+      "id": "c2-02-tr-16",
+      "tier": "easy",
+      "english": "Conceptual clarity remains an indispensable prerequisite for any honest critique of knowledge.",
+      "acceptedAnswers": [
+        "Begriffliche Klarheit bleibt für jede redliche Erkenntniskritik eine unabdingbare Voraussetzung."
+      ],
+      "grammarHint": "Use \"unabdingbar\" (Adjektiv).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v7"
+      ]
+    },
+    {
+      "id": "c2-02-tr-17",
+      "tier": "intermediate",
+      "english": "Through a pointed counterexample, the philosopher reduced her opponent's thesis to absurdity.",
+      "acceptedAnswers": [
+        "Durch ein zugespitztes Gegenbeispiel führte die Philosophin die These ihres Kontrahenten ad absurdum."
+      ],
+      "grammarHint": "Use \"ad absurdum\" (Ausdruck).",
+      "keyGrammarPoint": "Philosophy, Epistemology & Rhetoric",
+      "requiredVocabIds": [
+        "c2-02-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Philosophischer Kommentar",
+        "title": "Die Kunst des produktiven Zweifels",
+        "passage": "In erhitzten Debatten gilt Zweifel häufig als Zeichen von Entschlusslosigkeit: Wer zögert, scheint nicht zu wissen, wofür er steht. Die klassische Erkenntnistheorie kehrt diese Einschätzung genau um. Schon bei Sokrates dient das Eingeständnis des Nichtwissens keineswegs einer bequemen Kapitulation vor der Wahrheit, sondern der Entlarvung ungeprüfter Schein-Gewissheiten. Denn kaum etwas verengt das Denken nachhaltiger als jener voreilige Schluss, bei dem ein vertrautes Schlagwort die Mühe eigener Begriffsklärung ersetzt. Produktiver Zweifel unterscheidet sich indes scharf von einem wohlfeilen Relativismus, der jede Aussage für gleich gültig erklärt. Während der Relativist das Gespräch im Grunde abbricht, bevor es begonnen hat, zwingt der methodische Zweifler sich und sein Gegenüber dazu, verborgene Prämissen ans Licht zu holen. Erst wo Begründungen unter dem Druck begründeter Einwände nachgebessert oder verworfen werden müssen, wandelt sich bloße Meinung in verantwortbares Wissen.",
+        "questions": [
+          {
+            "id": "c2-02-r-easy-q1",
+            "prompt": "Worin weicht die philosophische Tradition von der alltagssprachlichen Bewertung des Zweifels ab?",
+            "options": [
+              "Sie betrachtet Zögern als Beleg mangelnder rhetorischer Bildung.",
+              "Sie sieht im Zweifel ein Mittel, ungeprüfte Gewissheiten aufzudecken.",
+              "Sie empfiehlt, öffentliche Streitfragen grundsätzlich unentschieden zu lassen.",
+              "Sie setzt Zweifel mit völliger Handlungsunfähigkeit gleich."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dient das Eingeständnis des Nichtwissens keineswegs einer bequemen Kapitulation vor der Wahrheit, sondern der Entlarvung ungeprüfter Schein-Gewissheiten.",
+            "explanation": "Unlike everyday debate that equates doubt with weakness, philosophical tradition uses Socratic doubt to expose unexamined pseudo-certainties."
+          },
+          {
+            "id": "c2-02-r-easy-q2",
+            "prompt": "Was grenzt laut Text den methodischen Zweifel vom bloßen Relativismus ab?",
+            "options": [
+              "Der methodische Zweifel vermeidet grundsätzlich das Gespräch mit Andersdenkenden.",
+              "Der Relativist fordert stets eine lückenlose empirische Beweisführung.",
+              "Der methodische Zweifel drängt auf Offenlegung und Prüfung von Voraussetzungen.",
+              "Der Relativismus stützt sich ausschließlich auf antike Dialoge."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "zwingt der methodische Zweifler sich und sein Gegenüber dazu, verborgene Prämissen ans Licht zu holen.",
+            "explanation": "Whereas relativism shuts down inquiry by treating all claims as equally valid, methodical doubt insists on exposing and testing hidden premises."
+          },
+          {
+            "id": "c2-02-r-easy-q3",
+            "prompt": "Wann hemmt laut Essay ein bekanntes Schlagwort das eigene Denken?",
+            "options": [
+              "Wenn es als Ersatz für sorgfältige begriffliche Arbeit herhalten muss",
+              "Wenn es in philosophischen Seminaren historisch eingeordnet wird",
+              "Wenn es in einer Debatte mehrfach wiederholt wird",
+              "Wenn es aus einer fremden Sprache übersetzt wurde"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "bei dem ein vertrautes Schlagwort die Mühe eigener Begriffsklärung ersetzt.",
+            "explanation": "Familiar slogans narrow thought when they substitute for genuine conceptual clarification."
+          },
+          {
+            "id": "c2-02-r-easy-q4",
+            "prompt": "Unter welcher Bedingung wird eine Ansicht laut Schlusssatz zu verlässlicher Erkenntnis?",
+            "options": [
+              "Wenn eine breite Mehrheit ihr widerspruchslos zustimmt",
+              "Wenn sie sich im Feuer stichhaltiger Gegenargumente bewähren oder wandeln muss",
+              "Wenn sie auf persönlichen Erfahrungen beruht",
+              "Wenn sie besonders einprägsam formuliert ist"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Erst wo Begründungen unter dem Druck begründeter Einwände nachgebessert oder verworfen werden müssen, wandelt sich bloße Meinung in verantwortbares Wissen.",
+            "explanation": "Opinion becomes accountable knowledge only when justifications face and withstand—or adapt under—well-founded objections."
+          }
+        ],
+        "id": "c2-02-read-easy-1"
+      },
+      {
+        "id": "c2-02-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Philosophischer Kommentar — Teil 2 (Kurznachricht)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Philosophie, Erkenntnistheorie & Rhetorik\" üben wir heute wichtige Wörter: die Aporie, der Trugschluss, die Prämisse, die Dichotomie. Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln. Außerdem sagt man oft: Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+        "questions": [
+          {
+            "id": "c2-02-read-easy-2-q1",
+            "prompt": "Which statement matches \"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\"?",
+            "options": [
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.",
+            "explanation": "\"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\" means \"The dialogue deliberately ends in aporia to jolt listeners out of false certainty.\"."
+          },
+          {
+            "id": "c2-02-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+            "explanation": "The second sentence states: \"Deriving causation from mere temporal sequence is considered a classic fallacy in logic.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-02-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Philosophischer Kommentar — Teil 3 (Aushang / Hinweis)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Wichtige Information",
+        "passage": "Hinweis zu \"Philosophie, Erkenntnistheorie & Rhetorik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments. Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren. Wichtige Begriffe hierfür sind der Diskurs und postulieren und unabdingbar und ad absurdum.",
+        "questions": [
+          {
+            "id": "c2-02-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "All appointments are canceled.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.",
+            "explanation": "\"In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.\" translates to \"In domination-free discourse, only the unforced force of the better argument counts.\"."
+          },
+          {
+            "id": "c2-02-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.",
+            "explanation": "\"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\" means \"Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Erkenntnistheoretischer Aufsatz",
+        "title": "Wissen unter Vorbehalt",
+        "passage": "Seit dem Scheitern des klassischen Fundamentalismus, der menschliche Erkenntnis auf ein unerschütterliches Fundament selbstevident gegebener Sinnesdaten gründen wollte, hat sich die Position des Fallibilismus weitgehend durchgesetzt. Ihr zufolge bleibt jede empirische wie theoretische Annahme prinzipiell irrtumsanfällig — und zwar nicht aus psychologischer Unzulänglichkeit des Subjekts, sondern aus strukturellen Gründen unserer Rechtfertigungspraktiken. Gleichwohl wäre es ein folgenschwerer Trugschluss, Irrtumsoffenheit mit Beliebigkeit zu verwechseln. Dass sich ein Befund künftig als korrekturbedürftig erweisen kann, besagt keineswegs, dass heute alle Erklärungsmodelle gleich plausibel wären. Gerade die Fähigkeit einer These, präzise Voraussagen zu riskieren und an möglichen Gegenbeobachtungen zu scheitern, zeichnet sie gegenüber immunisierten Weltanschauungen aus. Wissenschaftliche wie gesellschaftliche Rationalität gründet mithin nicht auf Unfehlbarkeit, sondern auf der institutionellen Bereitschaft, Fehler rascher zu entdecken als Dogmen zu verteidigen.",
+        "questions": [
+          {
+            "id": "c2-02-r-intermediate-q1",
+            "prompt": "Warum scheiterte laut Text der klassische erkenntnistheoretische Fundamentalismus?",
+            "options": [
+              "Weil ihm die mathematischen Methoden moderner Statistik fehlten",
+              "Weil sich Erkenntnis nicht auf vollkommen unbezweifelbare Sinnesdaten stützen ließ",
+              "Weil religiöse Autoritäten seine Verbreitung untersagten",
+              "Weil er empirische Beobachtungen grundsätzlich ablehnte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "der menschliche Erkenntnis auf ein unerschütterliches Fundament selbstevident gegebener Sinnesdaten gründen wollte",
+            "explanation": "Foundationalism failed in its ambition to build all knowledge upon an unshakeable bedrock of self-evident sense data."
+          },
+          {
+            "id": "c2-02-r-intermediate-q2",
+            "prompt": "Worauf beruht laut Fallibilismus die grundsätzliche Irrtumsanfälligkeit unseres Wissens?",
+            "options": [
+              "Ausschließlich auf mangelnder Konzentration einzelner Forschender",
+              "Auf der strukturellen Verfasstheit menschlicher Begründungsverfahren",
+              "Auf der Unzuverlässigkeit technischer Messinstrumente",
+              "Auf unbewussten Sprachfehlern in der Alltagskommunikation"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "und zwar nicht aus psychologischer Unzulänglichkeit des Subjekts, sondern aus strukturellen Gründen unserer Rechtfertigungspraktiken.",
+            "explanation": "Fallibility stems from structural features of justification practices, not merely personal psychological flaws."
+          },
+          {
+            "id": "c2-02-r-intermediate-q3",
+            "prompt": "Welches Merkmal hebt eine rationale Hypothese von einer dogmatischen Weltanschauung ab?",
+            "options": [
+              "Ihre Unwiderlegbarkeit angesichts widersprechender Erfahrungen",
+              "Ihre Bereitschaft, überprüfbare Prognosen zu wagen und scheitern zu können",
+              "Ihre vollständige Übereinstimmung mit dem gesunden Menschenverstand",
+              "Ihre lange Tradition in klassischen Lehrbüchern"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Gerade die Fähigkeit einer These, präzise Voraussagen zu riskieren und an möglichen Gegenbeobachtungen zu scheitern, zeichnet sie gegenüber immunisierten Weltanschauungen aus.",
+            "explanation": "Risking precise predictions that can clash with counter-observations distinguishes rational hypotheses from immunized ideologies."
+          },
+          {
+            "id": "c2-02-r-intermediate-q4",
+            "prompt": "Worin besteht gemäß dem Schlusssatz der Kern gesellschaftlicher Rationalität?",
+            "options": [
+              "Im lückenlosen Schutz etablierter Lehrmeinungen vor öffentlicher Kritik",
+              "In Verfahren, die Fehler schneller aufdecken als Lehrsätze zementieren",
+              "In der endgültigen Verbannung hypothetischer Aussagen aus der Politik",
+              "In der strikten Gleichsetzung aller konkurrierenden Erklärungsmodelle"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "auf der institutionellen Bereitschaft, Fehler rascher zu entdecken als Dogmen zu verteidigen.",
+            "explanation": "Rationality rests on institutional self-correction rather than infallibility or dogma defense."
+          }
+        ],
+        "id": "c2-02-read-intermediate-1"
+      },
+      {
+        "id": "c2-02-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Erkenntnistheoretischer Aufsatz — Teil 2 (Kurznachricht)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Philosophie, Erkenntnistheorie & Rhetorik\" üben wir heute wichtige Wörter: die Aporie, der Trugschluss, die Prämisse, die Dichotomie. Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln. Außerdem sagt man oft: Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+        "questions": [
+          {
+            "id": "c2-02-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\"?",
+            "options": [
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.",
+            "explanation": "\"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\" means \"The dialogue deliberately ends in aporia to jolt listeners out of false certainty.\"."
+          },
+          {
+            "id": "c2-02-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+            "explanation": "The second sentence states: \"Deriving causation from mere temporal sequence is considered a classic fallacy in logic.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-02-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Erkenntnistheoretischer Aufsatz — Teil 3 (Aushang / Hinweis)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Wichtige Information",
+        "passage": "Hinweis zu \"Philosophie, Erkenntnistheorie & Rhetorik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments. Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren. Wichtige Begriffe hierfür sind der Diskurs und postulieren und unabdingbar und ad absurdum.",
+        "questions": [
+          {
+            "id": "c2-02-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "All appointments are canceled.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.",
+            "explanation": "\"In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.\" translates to \"In domination-free discourse, only the unforced force of the better argument counts.\"."
+          },
+          {
+            "id": "c2-02-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.",
+            "explanation": "\"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\" means \"Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Philosophisches Traktat",
+        "title": "Jenseits der Unmittelbarkeit",
+        "passage": "Die Verlockung des Unmittelbaren durchzieht die abendländische Philosophie wie ein hartnäckiger Phantomschmerz: Immer wieder nährt sie die Hoffnung, unterhalb begrifflicher Vermittlung lasse sich ein reiner Kern reinen Erlebens freilegen, der weder von sprachlicher Konvention noch von geschichtlicher Prägung getrübt sei. Indes zeigt bereits eine nüchterne Phänomenologie der Wahrnehmung, dass selbst das vermeintlich schiere „Hier und Jetzt“ immer schon in ein Netz von Erwartungen, Abgrenzungen und stillschweigenden Kategorien eingespannt bleibt. Wer vorgibt, ohne jeden Vorbegriff auf die Dinge selbst zuzugreifen, verleugnet lediglich seine eigene Standortgebundenheit — und erhebt damit die unbefragte Perspektive zur scheinbar objektiven Naturtatsache. Nicht in der illusionären Befreiung von Vermittlung liegt demnach philosophische Redlichkeit, sondern in jener rastlosen Selbstreflexion, die ihre eigenen Kategorien unaufhörlich an dem misst, was sich ihnen sperrt.",
+        "questions": [
+          {
+            "id": "c2-02-r-hard-q1",
+            "prompt": "Welchen Vergleich nutzt der Text einleitend für das philosophische Streben nach dem Unmittelbaren?",
+            "options": [
+              "Den eines zuverlässigen Kompasses durch das Dickicht der Begriffe",
+              "Den eines hartnäckigen Phantomschmerzes",
+              "Den eines unbeschriebenen Blattes vor der Erfahrung",
+              "Den einer reinigenden Flamme der Aufklärung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die Verlockung des Unmittelbaren durchzieht die abendländische Philosophie wie ein hartnäckiger Phantomschmerz",
+            "explanation": "The opening metaphor characterizes the lure of unmediated experience as a persistent phantom pain."
+          },
+          {
+            "id": "c2-02-r-hard-q2",
+            "prompt": "Warum hält der Autor eine völlig unvoreingenommene Wahrnehmung des ‚Hier und Jetzt‘ für unmöglich?",
+            "options": [
+              "Weil menschliche Sinnesorgane biologisch fehlerhaft arbeiten",
+              "Weil jedes Erleben stets schon in ein Geflecht aus Begriffen und Erwartungen eingebettet ist",
+              "Weil sprachliche Konventionen erst nach dem reinen Erlebnis entstehen",
+              "Weil geschichtliche Epochen sich gegenseitig vollkommen unverständlich bleiben"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass selbst das vermeintlich schiere „Hier und Jetzt“ immer schon in ein Netz von Erwartungen, Abgrenzungen und stillschweigenden Kategorien eingespannt bleibt.",
+            "explanation": "Even seemingly raw present perception is always already mediated by expectations, distinctions, and tacit categories."
+          },
+          {
+            "id": "c2-02-r-hard-q3",
+            "prompt": "Welche Täuschung wirft der Verfasser jenen vor, die angeblich ganz ohne Vorbegriffe urteilen?",
+            "options": [
+              "Sie machten ihre ungeprüfte Eigenperspektive fälschlich zu einem objektiven Faktum.",
+              "Sie verwechselten Naturwissenschaften mit mathematischer Logik.",
+              "Sie unterschätzten die Bedeutung alltäglicher Gefühlswelten.",
+              "Sie übernähmen ungeprüft Zitate antiker Denker."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "verleugnet lediglich seine eigene Standortgebundenheit — und erhebt damit die unbefragte Perspektive zur scheinbar objektiven Naturtatsache.",
+            "explanation": "Denying mediation disguises a contingent standpoint as neutral objective fact."
+          },
+          {
+            "id": "c2-02-r-hard-q4",
+            "prompt": "Worin besteht laut dem letzten Satz intellektuelle Redlichkeit in der Philosophie?",
+            "options": [
+              "Im Verzicht auf jede theoretische Kategorisierung",
+              "In der stetigen Konfrontation eigener Denkrahmen mit dem Widerständigen",
+              "In der Übernahme allgemein anerkannter Konventionen",
+              "In der Rückkehr zu rein intuitivem Erleben"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in jener rastlosen Selbstreflexion, die ihre eigenen Kategorien unaufhörlich an dem misst, was sich ihnen sperrt.",
+            "explanation": "Integrity lies in ceaselessly testing one's own concepts against whatever resists them."
+          }
+        ],
+        "id": "c2-02-read-hard-1"
+      },
+      {
+        "id": "c2-02-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Philosophisches Traktat — Teil 2 (Kurznachricht)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Philosophie, Erkenntnistheorie & Rhetorik\" üben wir heute wichtige Wörter: die Aporie, der Trugschluss, die Prämisse, die Dichotomie. Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln. Außerdem sagt man oft: Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+        "questions": [
+          {
+            "id": "c2-02-read-hard-2-q1",
+            "prompt": "Which statement matches \"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\"?",
+            "options": [
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.",
+            "explanation": "\"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\" means \"The dialogue deliberately ends in aporia to jolt listeners out of false certainty.\"."
+          },
+          {
+            "id": "c2-02-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+            "explanation": "The second sentence states: \"Deriving causation from mere temporal sequence is considered a classic fallacy in logic.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-02-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Philosophisches Traktat — Teil 3 (Aushang / Hinweis)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Wichtige Information",
+        "passage": "Hinweis zu \"Philosophie, Erkenntnistheorie & Rhetorik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments. Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren. Wichtige Begriffe hierfür sind der Diskurs und postulieren und unabdingbar und ad absurdum.",
+        "questions": [
+          {
+            "id": "c2-02-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "All appointments are canceled.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.",
+            "explanation": "\"In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.\" translates to \"In domination-free discourse, only the unforced force of the better argument counts.\"."
+          },
+          {
+            "id": "c2-02-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.",
+            "explanation": "\"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\" means \"Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Seminar-Mitschnitt — Rhetorik",
+        "title": "Überzeugen oder Überwältigen? Die Moral der Redekunst",
+        "contextEn": "During a university philosophy seminar, a lecturer and a student examine the boundary between legitimate persuasion and sophistic manipulation.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Dozentin (Prof. Miriam Groß)",
+            "gender": "female",
+            "lineDe": "Herr Kern, sobald in einer Talkshow jemand geschliffen formuliert, fällt rasch das Reizwort ‚Rhetorik‘ — meist im abwertenden Sinn bloßer Blendwerkerei. Zu Recht?",
+            "lineEn": "Mr. Kern, as soon as someone speaks eloquently on a talk show, the trigger word 'rhetoric' quickly drops—usually in the derogatory sense of mere dazzling trickery. Rightly so?"
+          },
+          {
+            "speaker": "Student (Jonas Kern)",
+            "gender": "male",
+            "lineDe": "Zumindest dann, wenn Sprache benutzt wird, um fehlende Sachgründe durch moralisches Pathos oder falsche Alternativen zu überdecken. Das hat Platon schon den Sophisten vorgehalten.",
+            "lineEn": "At least when language is used to mask missing substantive reasons with moral pathos or false dilemmas. Plato already reproached the Sophists for that."
+          },
+          {
+            "speaker": "Dozentin (Prof. Miriam Groß)",
+            "gender": "female",
+            "lineDe": "Einverstanden — nur übersieht die pauschale Rhetorik-Schelte leicht, dass auch die klügste Argumentation auf Anschaulichkeit angewiesen bleibt, wenn sie Menschen praktisch bewegen soll.",
+            "lineEn": "Agreed—yet sweeping denunciations of rhetoric easily overlook that even the sharpest argument remains reliant on vividness if it is to move people in practice."
+          },
+          {
+            "speaker": "Student (Jonas Kern)",
+            "gender": "male",
+            "lineDe": "Dann läge das Kriterium nicht im Schmuck der Rede, sondern in der Offenheit für Widerrede: Manipulation schneidet Gegenfragen ab, Überzeugung fordert sie geradezu heraus.",
+            "lineEn": "Then the criterion wouldn't lie in speech's ornament, but in openness to rebuttal: manipulation cuts off counterquestions, whereas persuasion positively invites them."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-l-easy-q1",
+            "prompt": "In welchem Sinn wird das Wort ‚Rhetorik‘ laut Prof. Groß im Alltag meist gebraucht?",
+            "options": [
+              "Als Auszeichnung für sachlich besonders präzise Analysen",
+              "Als abwertendes Etikett für täuschende Schönrednerei",
+              "Als historischer Fachbegriff ohne Bezug zur Gegenwart",
+              "Als Hinweis auf unverständliche Fachsprache"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "fällt rasch das Reizwort ‚Rhetorik‘ — meist im abwertenden Sinn bloßer Blendwerkerei.",
+            "explanation": "Prof. Groß notes that in public chatter 'rhetoric' is commonly invoked pejoratively to mean deceptive dazzle."
+          },
+          {
+            "id": "c2-02-l-easy-q2",
+            "prompt": "Wann hält Jonas Kern den Manipulationsvorwurf für berechtigt?",
+            "options": [
+              "Sobald Redende komplexe Satzkonstruktionen verwenden",
+              "Wenn sprachlicher Glanz mangelnde Argumente oder Scheinalternativen kaschiert",
+              "Wenn antike Philosophen in politischen Sendungen zitiert werden",
+              "Wenn ein Gespräch länger als vereinbart dauert"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wenn Sprache benutzt wird, um fehlende Sachgründe durch moralisches Pathos oder falsche Alternativen zu überdecken.",
+            "explanation": "Kern faults rhetoric when pathos and false dichotomies cover up a lack of substantive evidence."
+          },
+          {
+            "id": "c2-02-l-easy-q3",
+            "prompt": "Weshalb verteidigt Prof. Groß dennoch eine legitime Form von Redekunst?",
+            "options": [
+              "Weil trockene Logik ohne anschauliche Kraft kaum handlungswirksam wird",
+              "Weil Talkshows sonst keine Einschaltquoten erzielen könnten",
+              "Weil rhetorische Fragen logische Beweise vollständig ersetzen",
+              "Weil das Publikum grundsätzlich keine Sachargumente wünscht"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "dass auch die klügste Argumentation auf Anschaulichkeit angewiesen bleibt, wenn sie Menschen praktisch bewegen soll.",
+            "explanation": "Even sound arguments require vivid presentation to motivate real-world action."
+          },
+          {
+            "id": "c2-02-l-easy-q4",
+            "prompt": "Welches Unterscheidungsmerkmal schlägt Kern abschließend zwischen Überzeugung und Manipulation vor?",
+            "options": [
+              "Die Länge der jeweiligen Redezeit",
+              "Die Bereitschaft, Einwände und Gegenfragen zuzulassen",
+              "Der Verzicht auf sämtliche Sprachbilder",
+              "Die formale Herkunft der Sprechenden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Manipulation schneidet Gegenfragen ab, Überzeugung fordert sie geradezu heraus.",
+            "explanation": "Genuine persuasion welcomes scrutiny and counterquestions, whereas manipulation shuts them down."
+          }
+        ],
+        "id": "c2-02-listen-easy-1"
+      },
+      {
+        "id": "c2-02-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Seminar-Mitschnitt — Rhetorik — Teil 2 (Gespräch)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Philosophy, Epistemology & Rhetoric.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.",
+            "lineEn": "The dialogue deliberately ends in aporia to jolt listeners out of false certainty."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+            "lineEn": "Deriving causation from mere temporal sequence is considered a classic fallacy in logic."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\"."
+          },
+          {
+            "id": "c2-02-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-02-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Seminar-Mitschnitt — Rhetorik — Teil 3 (Ansage / Nachricht)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy, Epistemology & Rhetoric.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.",
+            "lineEn": "In domination-free discourse, only the unforced force of the better argument counts."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.",
+            "lineEn": "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "The museum opens at midnight.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.\"."
+          },
+          {
+            "id": "c2-02-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "No food is allowed.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Streitgespräch im Deutschlandfunk",
+        "title": "Moralische Tatsachen oder soziale Konstruktion?",
+        "contextEn": "A moral realist and a constructivist philosopher debate whether moral values exist objectively or emerge through reasoned social agreement.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Philosophin (Dr. Hannah Beck)",
+            "gender": "female",
+            "lineDe": "Wenn wir Folter für verwerflich halten, dann meinen wir doch nicht bloß: ‚In unserer Kultur missfällt uns das zufällig‘, sondern wir erheben einen zeitübergreifenden Geltungsanspruch.",
+            "lineEn": "When we deem torture reprehensible, we surely don't merely mean 'in our culture we happen to dislike it'; rather, we raise a claim to validity across time."
+          },
+          {
+            "speaker": "Konstruktivist (Prof. Tobias Nagel)",
+            "gender": "male",
+            "lineDe": "Unbestritten, Frau Beck — aber aus der Dringlichkeit dieses Anspruchs folgt noch lange nicht, dass moralische Normen wie Naturkonstanten im Weltall schweben.",
+            "lineEn": "Undisputed, Ms. Beck—yet from the urgency of that claim it by no means follows that moral norms float in the universe like constants of nature."
+          },
+          {
+            "speaker": "Philosophin (Dr. Hannah Beck)",
+            "gender": "female",
+            "lineDe": "Das unterstellt mir eine Karikatur des Realismus! Moralische Tatsachen sind keine physischen Steine, wohl aber rationale Gründe, die wir entdecken, statt sie willkürlich zu erfinden.",
+            "lineEn": "That attributes to me a caricature of realism! Moral facts aren't physical stones, yet they are rational reasons we discover rather than arbitrarily invent."
+          },
+          {
+            "speaker": "Konstruktivist (Prof. Tobias Nagel)",
+            "gender": "male",
+            "lineDe": "Und genau dort trennen sich unsere Wege: Was als guter Grund zählt, bildet sich erst in Verfahren gegenseitiger Rechtfertigung heraus — außerhalb menschlicher Praxis bleibt der Begriff leer.",
+            "lineEn": "And precisely there our paths diverge: what counts as a good reason only takes shape within practices of mutual justification—outside human practice, the notion remains empty."
+          },
+          {
+            "speaker": "Philosophin (Dr. Hannah Beck)",
+            "gender": "female",
+            "lineDe": "Solange Ihr Konstruktivismus aber anerkennt, dass nicht jede beliebige Übereinkunft schon legitim ist, schmuggeln Sie am Ende doch wieder ein objektives Prüfkriterium durch die Hintertür hinein.",
+            "lineEn": "Yet as long as your constructivism acknowledges that not just any arbitrary agreement is legitimate, you end up smuggling an objective test criterion back in through the back door."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-l-intermediate-q1",
+            "prompt": "Welches Beispiel nutzt Dr. Beck, um einen überkulturellen Geltungsanspruch der Moral zu verteidigen?",
+            "options": [
+              "Unterschiedliche Eigentumsregelungen in Verfassungen",
+              "Die grundsätzliche Ächtung der Folter",
+              "Historische Steuergesetze der Antike",
+              "Wechselnde Höflichkeitskonventionen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Wenn wir Folter für verwerflich halten, dann meinen wir doch nicht bloß: ‚In unserer Kultur missfällt uns das zufällig‘",
+            "explanation": "She uses the condemnation of torture to illustrate that moral judgments claim validity beyond local cultural preference."
+          },
+          {
+            "id": "c2-02-l-intermediate-q2",
+            "prompt": "Wie wehrt Dr. Beck Prof. Nagels Einwand gegen moralische Tatsachen ab?",
+            "options": [
+              "Sie räumt ein, dass Moral letztlich doch nur Gefühlssache sei.",
+              "Sie unterscheidet moralische Vernunftgründe von materiellen Naturdingen.",
+              "Sie verweist auf religiöse Gebote als höchste Instanz.",
+              "Sie bestreitet die Bedeutung menschlicher Sprachpraxis vollständig."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Moralische Tatsachen sind keine physischen Steine, wohl aber rationale Gründe, die wir entdecken, statt sie willkürlich zu erfinden.",
+            "explanation": "She rejects the physicalist caricature, defining moral facts as discovered rational reasons."
+          },
+          {
+            "id": "c2-02-l-intermediate-q3",
+            "prompt": "Worin gründet laut Prof. Nagel die Geltung moralischer Gründe?",
+            "options": [
+              "In unveränderlichen biologischen Instinkten",
+              "In gesellschaftlichen Praktiken wechselseitiger Begründung",
+              "In einsamen Gewissensentscheidungen Einzelner",
+              "In empirischen Experimenten der Physik"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Was als guter Grund zählt, bildet sich erst in Verfahren gegenseitiger Rechtfertigung heraus",
+            "explanation": "Nagel argues moral reasons are constituted inside shared procedures of mutual justification."
+          },
+          {
+            "id": "c2-02-l-intermediate-q4",
+            "prompt": "Welchen inneren Widerspruch wirft Dr. Beck ihrem Gesprächspartner abschließend vor?",
+            "options": [
+              "Er stütze sich insgeheim doch auf ein nicht bloß vereinbartes Richtigkeitsmaß.",
+              "Er verwechsle Rechtsnormen mit naturwissenschaftlichen Gesetzen.",
+              "Er schließe jede Reform historischer Verfassungen aus.",
+              "Er definiere Kultur ausschließlich über Sprache."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "schmuggeln Sie am Ende doch wieder ein objektives Prüfkriterium durch die Hintertür hinein.",
+            "explanation": "She argues that distinguishing legitimate from illegitimate consensus implicitly relies on an objective criterion."
+          }
+        ],
+        "id": "c2-02-listen-intermediate-1"
+      },
+      {
+        "id": "c2-02-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Streitgespräch im Deutschlandfunk — Teil 2 (Gespräch)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Philosophy, Epistemology & Rhetoric.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.",
+            "lineEn": "The dialogue deliberately ends in aporia to jolt listeners out of false certainty."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+            "lineEn": "Deriving causation from mere temporal sequence is considered a classic fallacy in logic."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\"."
+          },
+          {
+            "id": "c2-02-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-02-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Streitgespräch im Deutschlandfunk — Teil 3 (Ansage / Nachricht)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy, Epistemology & Rhetoric.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.",
+            "lineEn": "In domination-free discourse, only the unforced force of the better argument counts."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.",
+            "lineEn": "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "The museum opens at midnight.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.\"."
+          },
+          {
+            "id": "c2-02-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "No food is allowed.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Satirischer Kultur-Essay (Dialog)",
+        "title": "Die Konjunktur des Pseudotiefsinns",
+        "contextEn": "Two wry essayists dissect the allure of opaque jargon and faux-profundity in contemporary public intellectual discourse.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Essayistin (Dr. Nora Kleist)",
+            "gender": "female",
+            "lineDe": "Es ist schon bemerkenswert, wie zuverlässig ein Satz an akademischer Ehrfurcht gewinnt, sobald man nur drei banale Alltagswörter durch griechische Substantive ersetzt und das Prädikat ‚problematisieren‘ hinten anhängt.",
+            "lineEn": "It is quite remarkable how reliably a sentence gains academic reverence the moment you replace three banal everyday words with Greek nouns and tack the verb 'problematize' onto the end."
+          },
+          {
+            "speaker": "Kolumnist (Stefan Lind)",
+            "gender": "male",
+            "lineDe": "Nennen Sie es ruhig das Prinzip der strategischen Dunkelheit: Wer gar nicht erst verstanden wird, läuft immerhin nicht Gefahr, widerlegt zu werden.",
+            "lineEn": "Feel free to call it the principle of strategic obscurity: anyone who isn't understood in the first place at least runs no risk of being refuted."
+          },
+          {
+            "speaker": "Essayistin (Dr. Nora Kleist)",
+            "gender": "female",
+            "lineDe": "Wobei man vorsichtig sein muss! Nicht jede schwierige Formulierung ist automatisch Scharlatanerie — ein komplexer Sachverhalt lässt sich eben bisweilen nicht auf Stammtischniveau eindampfen.",
+            "lineEn": "Though one must be careful! Not every difficult formulation is automatically charlatanry—a complex state of affairs simply cannot always be boiled down to pub-table simplicity."
+          },
+          {
+            "speaker": "Kolumnist (Stefan Lind)",
+            "gender": "male",
+            "lineDe": "Gewiss, nur erkennt man echte gedankliche Tiefe meist daran, dass der Verfasser auf Nachfrage auch ein schlichtes Beispiel zu geben vermag, statt sich hinter immer neuen Metaebenen zu verschanzen.",
+            "lineEn": "Certainly, only one usually recognizes genuine intellectual depth by whether the author can provide a plain example when pressed, instead of barricading themselves behind ever-new meta-levels."
+          },
+          {
+            "speaker": "Essayistin (Dr. Nora Kleist)",
+            "gender": "female",
+            "lineDe": "Ein heilsamer Lackmustest — vorausgesetzt, man verwechselt Verständlichkeit nicht mit jener gefälligen Simplifizierung, die Widersprüche einfach weglächelt.",
+            "lineEn": "A salutary litmus test—provided one does not confuse intelligibility with that glib simplification that merely smiles away contradictions."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-l-hard-q1",
+            "prompt": "Welche satirische Beobachtung formuliert Dr. Kleist zu Beginn über akademischen Jargon?",
+            "options": [
+              "Griechische Fachwörter hätten die deutsche Alltagssprache völlig verdrängt.",
+              "Komplizierte Fremdwörter verleihen oft banalen Gedanken den Anschein von Tiefe.",
+              "Das Verb ‚problematisieren‘ werde im Feuilleton zu selten verwendet.",
+              "Fehlende Fachbegriffe minderten die Glaubwürdigkeit moderner Wissenschaft."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wie zuverlässig ein Satz an akademischer Ehrfurcht gewinnt, sobald man nur drei banale Alltagswörter durch griechische Substantive ersetzt",
+            "explanation": "She satirizes how swapping ordinary words for Greek nouns manufactures undeserved intellectual prestige."
+          },
+          {
+            "id": "c2-02-l-hard-q2",
+            "prompt": "Welchen praktischen Vorteil erkennt Stefan Lind ironisch in ‚strategischer Dunkelheit‘?",
+            "options": [
+              "Unverständlichkeit schützt die eigene These vor sachlicher Widerlegung.",
+              "Lange Sätze werden von Suchmaschinen bevorzugt indexiert.",
+              "Dunkle Formulierungen sparen wertvolle Redezeit in Debatten.",
+              "Das Publikum beteiligt sich lebhafter an offenen Diskussionen."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Wer gar nicht erst verstanden wird, läuft immerhin nicht Gefahr, widerlegt zu werden.",
+            "explanation": "Obscurity serves as a shield against refutation because critics cannot pin down an unclear claim."
+          },
+          {
+            "id": "c2-02-l-hard-q3",
+            "prompt": "Welchen Prüfstein für echten Tiefsinn nennt Lind im vierten Redebeitrag?",
+            "options": [
+              "Die Häufigkeit historischer Querverweise in Fußnoten",
+              "Die Fähigkeit, komplexe Gedanken auf Nachfrage konkret zu veranschaulichen",
+              "Die vollständige Vermeidung abstrakter Substantive",
+              "Die zustimmende Reaktion eines akademischen Fachpublikums"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass der Verfasser auf Nachfrage auch ein schlichtes Beispiel zu geben vermag",
+            "explanation": "Lind proposes giving a plain example upon request as the litmus test distinguishing genuine depth from jargon."
+          },
+          {
+            "id": "c2-02-l-hard-q4",
+            "prompt": "Welche Warnung fügt Dr. Kleist diesem Lackmustest abschließend hinzu?",
+            "options": [
+              "Beispiele seien in der Philosophie grundsätzlich irreführend.",
+              "Verständlichkeit dürfe nicht zur Ausblendung realer Widersprüche verkommen.",
+              "Metaebenen müssten in politischen Kommentaren vollständig verboten werden.",
+              "Publizistische Essays sollten ausschließlich Fachkreisen vorbehalten bleiben."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "vorausgesetzt, man verwechselt Verständlichkeit nicht mit jener gefälligen Simplifizierung, die Widersprüche einfach weglächelt.",
+            "explanation": "She cautions against mistaking genuine clarity for superficial oversimplification that erases real complexity."
+          }
+        ],
+        "id": "c2-02-listen-hard-1"
+      },
+      {
+        "id": "c2-02-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Satirischer Kultur-Essay (Dialog) — Teil 2 (Gespräch)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Philosophy, Epistemology & Rhetoric.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.",
+            "lineEn": "The dialogue deliberately ends in aporia to jolt listeners out of false certainty."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+            "lineEn": "Deriving causation from mere temporal sequence is considered a classic fallacy in logic."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Der Dialog endet bewusst in einer Aporie, um die Zuhörer aus falscher Gewissheit aufzurütteln.\"."
+          },
+          {
+            "id": "c2-02-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Deriving causation from mere temporal sequence is considered a classic fallacy in logic.",
+              "The dialogue deliberately ends in aporia to jolt listeners out of false certainty.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-02-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Satirischer Kultur-Essay (Dialog) — Teil 3 (Ansage / Nachricht)",
+        "title": "Philosophie, Erkenntnistheorie & Rhetorik: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy, Epistemology & Rhetoric.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.",
+            "lineEn": "In domination-free discourse, only the unforced force of the better argument counts."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.",
+            "lineEn": "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-02-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "The museum opens at midnight.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"In einem herrschaftsfreien Diskurs zählt einzig der zwanglose Zwang des besseren Arguments.\"."
+          },
+          {
+            "id": "c2-02-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "In domination-free discourse, only the unforced force of the better argument counts.",
+              "No food is allowed.",
+              "Kant saw himself compelled to postulate freedom of the will as a regulative idea of practical reason.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Kant sah sich genötigt, die Willensfreiheit als regulative Idee der praktischen Vernunft zu postulieren.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Erkenntnistheoretischer Kommentar",
+        "scenarioEn": "Write a C2 philosophical commentary distinguishing honest persuasion from sophistic manipulation in public debate.",
+        "promptDe": "Erörtern Sie in einem kompakten Essay den Unterschied zwischen redlicher Überzeugungsarbeit und rhetorischer Manipulation. Gehen Sie auf offengelegte Prämissen, den Umgang mit Gegenargumenten sowie auf Gefahren von Scheinalternativen ein.",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-easy-p1",
+            "labelEn": "Explain transparent premises & logical grounding",
+            "keywordsDe": [
+              "prämisse",
+              "voraussetzung",
+              "begründung",
+              "offenleg",
+              "redlich"
+            ]
+          },
+          {
+            "id": "c2-02-w-easy-p2",
+            "labelEn": "Critique false dichotomies / fallacies",
+            "keywordsDe": [
+              "dichotomie",
+              "trugschluss",
+              "scheinalternative",
+              "verkürz",
+              "manipul"
+            ]
+          },
+          {
+            "id": "c2-02-w-easy-p3",
+            "labelEn": "Emphasize openness to rebuttal in discourse",
+            "keywordsDe": [
+              "einwand",
+              "widerrede",
+              "diskurs",
+              "gegenargument",
+              "prüfung"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 225,
+        "targetConnectors": [
+          "insofern",
+          "hingegen",
+          "mithin",
+          "gleichwohl"
+        ],
+        "modelAnswerDe": "In einer aufgeheizten Öffentlichkeit verschwimmt allzu leicht die Grenze zwischen redlicher Überzeugungsarbeit und rhetorischer Überwältigung. Überzeugend wirkt ein Argument insofern, als es seine eigenen Prämissen transparent macht und dadurch eine faire, sachliche Prüfung überhaupt erst ermöglicht. Manipulation bedient sich hingegen häufig verdeckter Trugschlüsse oder starrer Dichotomien, indem sie komplexe Sachfragen auf zwingende Scheinalternativen verkürzt und moralisches Pathos an die Stelle nüchterner Begründung setzt. Wer seinem Gegenüber keine Luft für berechtigte Einwände lässt, betreibt keinen offenen Diskurs, sondern zielt auf bloße Einschüchterung. Gleichwohl wäre es verfehlt, jede anschauliche Zuspitzung sogleich als unlauter abzutun, denn auch die klarste Analyse bedarf lebendiger Sprache, um im Gedächtnis zu haften und breiteres Gehör zu finden. Mithin bemisst sich die intellektuelle Redlichkeit einer Rede weder an kühler Trockenheit noch an bloßer Wortgewalt, sondern allein an ihrer Bereitschaft, selbst den schärfsten Gegenargumenten offen standzuhalten und das eigene Urteil nötigenfalls redlich zu korrigieren.",
+        "id": "c2-02-write-easy-1"
+      },
+      {
+        "id": "c2-02-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Erkenntnistheoretischer Kommentar — Aufgabe 2",
+        "scenarioEn": "Write a C2 philosophical commentary distinguishing honest persuasion from sophistic manipulation in public debate. (Variation 2: include \"fallacy / erroneous inference\")",
+        "promptDe": "Erörtern Sie in einem kompakten Essay den Unterschied zwischen redlicher Überzeugungsarbeit und rhetorischer Manipulation. Gehen Sie auf offengelegte Prämissen, den Umgang mit Gegenargumenten sowie auf Gefahren von Scheinalternativen ein.\nZusatzpunkt: Verwenden Sie das Wort \"Trugschluss\" (fallacy / erroneous inference).",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-easy-p1",
+            "labelEn": "Explain transparent premises & logical grounding",
+            "keywordsDe": [
+              "prämisse",
+              "voraussetzung",
+              "begründung",
+              "offenleg",
+              "redlich"
+            ]
+          },
+          {
+            "id": "c2-02-w-easy-p2",
+            "labelEn": "Critique false dichotomies / fallacies",
+            "keywordsDe": [
+              "dichotomie",
+              "trugschluss",
+              "scheinalternative",
+              "verkürz",
+              "manipul"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Trugschluss\" (fallacy / erroneous inference) in context",
+            "keywordsDe": [
+              "trugschluss",
+              "prämisse",
+              "voraussetzung",
+              "begründung",
+              "offenleg",
+              "redlich"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 250,
+        "targetConnectors": [
+          "insofern",
+          "hingegen",
+          "mithin",
+          "gleichwohl"
+        ],
+        "modelAnswerDe": "In einer aufgeheizten Öffentlichkeit verschwimmt allzu leicht die Grenze zwischen redlicher Überzeugungsarbeit und rhetorischer Überwältigung. Überzeugend wirkt ein Argument insofern, als es seine eigenen Prämissen transparent macht und dadurch eine faire, sachliche Prüfung überhaupt erst ermöglicht. Manipulation bedient sich hingegen häufig verdeckter Trugschlüsse oder starrer Dichotomien, indem sie komplexe Sachfragen auf zwingende Scheinalternativen verkürzt und moralisches Pathos an die Stelle nüchterner Begründung setzt. Wer seinem Gegenüber keine Luft für berechtigte Einwände lässt, betreibt keinen offenen Diskurs, sondern zielt auf bloße Einschüchterung. Gleichwohl wäre es verfehlt, jede anschauliche Zuspitzung sogleich als unlauter abzutun, denn auch die klarste Analyse bedarf lebendiger Sprache, um im Gedächtnis zu haften und breiteres Gehör zu finden. Mithin bemisst sich die intellektuelle Redlichkeit einer Rede weder an kühler Trockenheit noch an bloßer Wortgewalt, sondern allein an ihrer Bereitschaft, selbst den schärfsten Gegenargumenten offen standzuhalten und das eigene Urteil nötigenfalls redlich zu korrigieren. Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss."
+      },
+      {
+        "id": "c2-02-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Erkenntnistheoretischer Kommentar — Aufgabe 3",
+        "scenarioEn": "Write a C2 philosophical commentary distinguishing honest persuasion from sophistic manipulation in public debate. (Variation 3: include \"premise / foundational assumption\")",
+        "promptDe": "Erörtern Sie in einem kompakten Essay den Unterschied zwischen redlicher Überzeugungsarbeit und rhetorischer Manipulation. Gehen Sie auf offengelegte Prämissen, den Umgang mit Gegenargumenten sowie auf Gefahren von Scheinalternativen ein.\nZusatzpunkt: Verwenden Sie das Wort \"Prämisse\" (premise / foundational assumption).",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-easy-p1",
+            "labelEn": "Explain transparent premises & logical grounding",
+            "keywordsDe": [
+              "prämisse",
+              "voraussetzung",
+              "begründung",
+              "offenleg",
+              "redlich"
+            ]
+          },
+          {
+            "id": "c2-02-w-easy-p2",
+            "labelEn": "Critique false dichotomies / fallacies",
+            "keywordsDe": [
+              "dichotomie",
+              "trugschluss",
+              "scheinalternative",
+              "verkürz",
+              "manipul"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Prämisse\" (premise / foundational assumption) in context",
+            "keywordsDe": [
+              "prämisse",
+              "prämisse",
+              "voraussetzung",
+              "begründung",
+              "offenleg",
+              "redlich"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 250,
+        "targetConnectors": [
+          "insofern",
+          "hingegen",
+          "mithin",
+          "gleichwohl"
+        ],
+        "modelAnswerDe": "In einer aufgeheizten Öffentlichkeit verschwimmt allzu leicht die Grenze zwischen redlicher Überzeugungsarbeit und rhetorischer Überwältigung. Überzeugend wirkt ein Argument insofern, als es seine eigenen Prämissen transparent macht und dadurch eine faire, sachliche Prüfung überhaupt erst ermöglicht. Manipulation bedient sich hingegen häufig verdeckter Trugschlüsse oder starrer Dichotomien, indem sie komplexe Sachfragen auf zwingende Scheinalternativen verkürzt und moralisches Pathos an die Stelle nüchterner Begründung setzt. Wer seinem Gegenüber keine Luft für berechtigte Einwände lässt, betreibt keinen offenen Diskurs, sondern zielt auf bloße Einschüchterung. Gleichwohl wäre es verfehlt, jede anschauliche Zuspitzung sogleich als unlauter abzutun, denn auch die klarste Analyse bedarf lebendiger Sprache, um im Gedächtnis zu haften und breiteres Gehör zu finden. Mithin bemisst sich die intellektuelle Redlichkeit einer Rede weder an kühler Trockenheit noch an bloßer Wortgewalt, sondern allein an ihrer Bereitschaft, selbst den schärfsten Gegenargumenten offen standzuhalten und das eigene Urteil nötigenfalls redlich zu korrigieren. Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Akademische Umformulierung",
+        "scenarioEn": "Rewrite casual everyday assertions about 'objective truth' vs. 'mere opinion' into elevated C2 philosophical prose.",
+        "promptDe": "Übertragen Sie folgende Thesen in eine geschlossene, akademisch präzise Abhandlung: (1) Viele Leute verwechseln ‚ich habe ein Bauchgefühl‘ mit echtem Wissen; (2) andererseits kann auch Wissenschaft sich irren und alles später korrigieren; (3) trotzdem sind nicht alle Meinungen gleich viel wert.",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-int-p1",
+            "labelEn": "Distinguish subjective intuition from justified knowledge",
+            "keywordsDe": [
+              "meinung",
+              "intuition",
+              "rechtfertigung",
+              "wissen",
+              "gewissheit"
+            ]
+          },
+          {
+            "id": "c2-02-w-int-p2",
+            "labelEn": "Articulate scientific fallibility",
+            "keywordsDe": [
+              "irrtum",
+              "fallibil",
+              "vorbehalt",
+              "korrektur",
+              "falsifik"
+            ]
+          },
+          {
+            "id": "c2-02-w-int-p3",
+            "labelEn": "Reject naive epistemic relativism",
+            "keywordsDe": [
+              "relativismus",
+              "beliebig",
+              "gleichgültig",
+              "plausib",
+              "kriteri"
+            ]
+          }
+        ],
+        "minWords": 160,
+        "maxWords": 250,
+        "targetConnectors": [
+          "demgegenüber",
+          "allerdings",
+          "keineswegs",
+          "vielmehr"
+        ],
+        "modelAnswerDe": "In öffentlichen Auseinandersetzungen werden subjektive Gewissheit und begründetes Wissen nicht selten in unzulässiger Weise gleichgesetzt. Während eine bloße Meinung häufig auf spontaner Intuition oder privater Gewohnheit beruht und keiner weiteren Rechenschaft bedarf, erfordert tragfähige Erkenntnis eine intersubjektiv nachvollziehbare Rechtfertigung anhand überprüfbarer Kriterien und offengelegter Belege. Demgegenüber steht allerdings die Einsicht moderner Erkenntnistheorie, dass auch wissenschaftliche Aussagen stets unter dem Vorbehalt möglicher Irrtümer stehen und sich im Lichte neuer Befunde einer grundlegenden Korrektur unterziehen müssen. Aus dieser prinzipiellen Fallibilität folgt jedoch keineswegs ein wohlfeiler Relativismus, dem sämtliche Behauptungen gleichermaßen beliebig oder gleichrangig gelten. Vielmehr unterscheiden sich belastbare Erklärungsmodelle von haltlosen Spekulationen durch ihre methodische Bereitschaft, sich präzisen Gegenfragen auszusetzen, überprüfbare Voraussagen zu wagen und notfalls an widersprechenden Erfahrungen zu scheitern. Wer Irrtumsoffenheit mit Gleichgültigkeit gegenüber Wahrheitsansprüchen verwechselt, untergräbt mithin genau jene prüfende Urteilskraft, ohne die jede gemeinsame Verständigung im Unverbindlichen versandet.",
+        "id": "c2-02-write-intermediate-1"
+      },
+      {
+        "id": "c2-02-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Akademische Umformulierung — Aufgabe 2",
+        "scenarioEn": "Rewrite casual everyday assertions about 'objective truth' vs. 'mere opinion' into elevated C2 philosophical prose. (Variation 2: include \"fallacy / erroneous inference\")",
+        "promptDe": "Übertragen Sie folgende Thesen in eine geschlossene, akademisch präzise Abhandlung: (1) Viele Leute verwechseln ‚ich habe ein Bauchgefühl‘ mit echtem Wissen; (2) andererseits kann auch Wissenschaft sich irren und alles später korrigieren; (3) trotzdem sind nicht alle Meinungen gleich viel wert.\nZusatzpunkt: Verwenden Sie das Wort \"Trugschluss\" (fallacy / erroneous inference).",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-int-p1",
+            "labelEn": "Distinguish subjective intuition from justified knowledge",
+            "keywordsDe": [
+              "meinung",
+              "intuition",
+              "rechtfertigung",
+              "wissen",
+              "gewissheit"
+            ]
+          },
+          {
+            "id": "c2-02-w-int-p2",
+            "labelEn": "Articulate scientific fallibility",
+            "keywordsDe": [
+              "irrtum",
+              "fallibil",
+              "vorbehalt",
+              "korrektur",
+              "falsifik"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Trugschluss\" (fallacy / erroneous inference) in context",
+            "keywordsDe": [
+              "trugschluss",
+              "meinung",
+              "intuition",
+              "rechtfertigung",
+              "wissen",
+              "gewissheit"
+            ]
+          }
+        ],
+        "minWords": 155,
+        "maxWords": 275,
+        "targetConnectors": [
+          "demgegenüber",
+          "allerdings",
+          "keineswegs",
+          "vielmehr"
+        ],
+        "modelAnswerDe": "In öffentlichen Auseinandersetzungen werden subjektive Gewissheit und begründetes Wissen nicht selten in unzulässiger Weise gleichgesetzt. Während eine bloße Meinung häufig auf spontaner Intuition oder privater Gewohnheit beruht und keiner weiteren Rechenschaft bedarf, erfordert tragfähige Erkenntnis eine intersubjektiv nachvollziehbare Rechtfertigung anhand überprüfbarer Kriterien und offengelegter Belege. Demgegenüber steht allerdings die Einsicht moderner Erkenntnistheorie, dass auch wissenschaftliche Aussagen stets unter dem Vorbehalt möglicher Irrtümer stehen und sich im Lichte neuer Befunde einer grundlegenden Korrektur unterziehen müssen. Aus dieser prinzipiellen Fallibilität folgt jedoch keineswegs ein wohlfeiler Relativismus, dem sämtliche Behauptungen gleichermaßen beliebig oder gleichrangig gelten. Vielmehr unterscheiden sich belastbare Erklärungsmodelle von haltlosen Spekulationen durch ihre methodische Bereitschaft, sich präzisen Gegenfragen auszusetzen, überprüfbare Voraussagen zu wagen und notfalls an widersprechenden Erfahrungen zu scheitern. Wer Irrtumsoffenheit mit Gleichgültigkeit gegenüber Wahrheitsansprüchen verwechselt, untergräbt mithin genau jene prüfende Urteilskraft, ohne die jede gemeinsame Verständigung im Unverbindlichen versandet. Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss."
+      },
+      {
+        "id": "c2-02-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Akademische Umformulierung — Aufgabe 3",
+        "scenarioEn": "Rewrite casual everyday assertions about 'objective truth' vs. 'mere opinion' into elevated C2 philosophical prose. (Variation 3: include \"premise / foundational assumption\")",
+        "promptDe": "Übertragen Sie folgende Thesen in eine geschlossene, akademisch präzise Abhandlung: (1) Viele Leute verwechseln ‚ich habe ein Bauchgefühl‘ mit echtem Wissen; (2) andererseits kann auch Wissenschaft sich irren und alles später korrigieren; (3) trotzdem sind nicht alle Meinungen gleich viel wert.\nZusatzpunkt: Verwenden Sie das Wort \"Prämisse\" (premise / foundational assumption).",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-int-p1",
+            "labelEn": "Distinguish subjective intuition from justified knowledge",
+            "keywordsDe": [
+              "meinung",
+              "intuition",
+              "rechtfertigung",
+              "wissen",
+              "gewissheit"
+            ]
+          },
+          {
+            "id": "c2-02-w-int-p2",
+            "labelEn": "Articulate scientific fallibility",
+            "keywordsDe": [
+              "irrtum",
+              "fallibil",
+              "vorbehalt",
+              "korrektur",
+              "falsifik"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Prämisse\" (premise / foundational assumption) in context",
+            "keywordsDe": [
+              "prämisse",
+              "meinung",
+              "intuition",
+              "rechtfertigung",
+              "wissen",
+              "gewissheit"
+            ]
+          }
+        ],
+        "minWords": 155,
+        "maxWords": 275,
+        "targetConnectors": [
+          "demgegenüber",
+          "allerdings",
+          "keineswegs",
+          "vielmehr"
+        ],
+        "modelAnswerDe": "In öffentlichen Auseinandersetzungen werden subjektive Gewissheit und begründetes Wissen nicht selten in unzulässiger Weise gleichgesetzt. Während eine bloße Meinung häufig auf spontaner Intuition oder privater Gewohnheit beruht und keiner weiteren Rechenschaft bedarf, erfordert tragfähige Erkenntnis eine intersubjektiv nachvollziehbare Rechtfertigung anhand überprüfbarer Kriterien und offengelegter Belege. Demgegenüber steht allerdings die Einsicht moderner Erkenntnistheorie, dass auch wissenschaftliche Aussagen stets unter dem Vorbehalt möglicher Irrtümer stehen und sich im Lichte neuer Befunde einer grundlegenden Korrektur unterziehen müssen. Aus dieser prinzipiellen Fallibilität folgt jedoch keineswegs ein wohlfeiler Relativismus, dem sämtliche Behauptungen gleichermaßen beliebig oder gleichrangig gelten. Vielmehr unterscheiden sich belastbare Erklärungsmodelle von haltlosen Spekulationen durch ihre methodische Bereitschaft, sich präzisen Gegenfragen auszusetzen, überprüfbare Voraussagen zu wagen und notfalls an widersprechenden Erfahrungen zu scheitern. Wer Irrtumsoffenheit mit Gleichgültigkeit gegenüber Wahrheitsansprüchen verwechselt, untergräbt mithin genau jene prüfende Urteilskraft, ohne die jede gemeinsame Verständigung im Unverbindlichen versandet. Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Dialektische Abhandlung",
+        "scenarioEn": "Write a rigorous Goethe C2 dialectical essay evaluating whether radical skepticism undermines civic responsibility.",
+        "promptDe": "Beziehen Sie in einer philosophischen Abhandlung Stellung zu der These: ‚Radikaler Zweifel lähmt moralische und politische Handlungsfähigkeit, weil Verantwortung verlässliche Gewissheiten voraussetzt.‘",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-hard-p1",
+            "labelEn": "Present the danger of paralyzing skepticism",
+            "keywordsDe": [
+              "lähm",
+              "handlungsunfähig",
+              "aporie",
+              "radikal",
+              "verantwortung"
+            ]
+          },
+          {
+            "id": "c2-02-w-hard-p2",
+            "labelEn": "Contrast destructive skepticism with critical inquiry",
+            "keywordsDe": [
+              "produktiv",
+              "methodisch",
+              "dogma",
+              "prüfung",
+              "irrtum"
+            ]
+          },
+          {
+            "id": "c2-02-w-hard-p3",
+            "labelEn": "Propose accountable action under uncertainty",
+            "keywordsDe": [
+              "ungewissheit",
+              "vorläufig",
+              "rechenschaft",
+              "urteilskraft",
+              "mündig"
+            ]
+          }
+        ],
+        "minWords": 190,
+        "maxWords": 285,
+        "targetConnectors": [
+          "einerseits",
+          "indessen",
+          "es sei denn",
+          "gleichwohl",
+          "infolgedessen"
+        ],
+        "modelAnswerDe": "Die Befürchtung, ein grenzenloser Zweifel könne jede moralische Orientierung zersetzen, entbehrt auf den ersten Blick nicht einer gewissen Plausibilität. Einerseits bedarf politisches wie ethisches Handeln tragfähiger Gründe und verlässlicher Bezugspunkte; wer aus Prinzip jede normative Forderung in eine unauflösliche Aporie treibt, läuft tatsächlich Gefahr, angesichts konkreter Ungerechtigkeiten in bequeme Tatenlosigkeit auszuweichen und sich aus der Verantwortung zu stehlen. Indessen verkennt diese pauschale Warnung den tiefgreifenden Unterschied zwischen lähmender Alles-Infragestellung und methodischem, kritischem Denken. Nicht der Zweifel schlechthin zerstört moralische Verantwortung, sondern allenfalls jene zynische Haltung, die hinter jedem Werturteil nur verkapptes Machtinteresse wittert. Gleichwohl zeigt die Geschichte verheerender Ideologien eindringlich, wie rasch ungebrochene Gewissheiten in blinden Dogmatismus und Selbstgerechtigkeit umschlagen, es sei denn, man unterwirft selbst die eigenen Überzeugungen fortwährender, unbestechlicher Prüfung. Infolgedessen erfordert bürgerliche Mündigkeit keineswegs die trügerische Illusion unfehlbarer Wahrheiten, wohl aber den praktischen Mut zum begründeten, wenngleich vorläufigen Urteil. Gerade wer im Bewusstsein eigener Irrtumsanfälligkeit handelt, bleibt fähig, öffentlich Rechenschaft abzulegen, begründete Gegenargumente ernst zu nehmen und erkannte Fehlentwicklungen rechtzeitig zu berichtigen. Verantwortung gedeiht somit nicht im Schatten starrer Dogmen, sondern allein in der wachen Spannung zwischen Entschlusskraft und Selbstkritik.",
+        "id": "c2-02-write-hard-1"
+      },
+      {
+        "id": "c2-02-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Dialektische Abhandlung — Aufgabe 2",
+        "scenarioEn": "Write a rigorous Goethe C2 dialectical essay evaluating whether radical skepticism undermines civic responsibility. (Variation 2: include \"fallacy / erroneous inference\")",
+        "promptDe": "Beziehen Sie in einer philosophischen Abhandlung Stellung zu der These: ‚Radikaler Zweifel lähmt moralische und politische Handlungsfähigkeit, weil Verantwortung verlässliche Gewissheiten voraussetzt.‘\nZusatzpunkt: Verwenden Sie das Wort \"Trugschluss\" (fallacy / erroneous inference).",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-hard-p1",
+            "labelEn": "Present the danger of paralyzing skepticism",
+            "keywordsDe": [
+              "lähm",
+              "handlungsunfähig",
+              "aporie",
+              "radikal",
+              "verantwortung"
+            ]
+          },
+          {
+            "id": "c2-02-w-hard-p2",
+            "labelEn": "Contrast destructive skepticism with critical inquiry",
+            "keywordsDe": [
+              "produktiv",
+              "methodisch",
+              "dogma",
+              "prüfung",
+              "irrtum"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Trugschluss\" (fallacy / erroneous inference) in context",
+            "keywordsDe": [
+              "trugschluss",
+              "lähm",
+              "handlungsunfähig",
+              "aporie",
+              "radikal",
+              "verantwortung"
+            ]
+          }
+        ],
+        "minWords": 185,
+        "maxWords": 310,
+        "targetConnectors": [
+          "einerseits",
+          "indessen",
+          "es sei denn",
+          "gleichwohl",
+          "infolgedessen"
+        ],
+        "modelAnswerDe": "Die Befürchtung, ein grenzenloser Zweifel könne jede moralische Orientierung zersetzen, entbehrt auf den ersten Blick nicht einer gewissen Plausibilität. Einerseits bedarf politisches wie ethisches Handeln tragfähiger Gründe und verlässlicher Bezugspunkte; wer aus Prinzip jede normative Forderung in eine unauflösliche Aporie treibt, läuft tatsächlich Gefahr, angesichts konkreter Ungerechtigkeiten in bequeme Tatenlosigkeit auszuweichen und sich aus der Verantwortung zu stehlen. Indessen verkennt diese pauschale Warnung den tiefgreifenden Unterschied zwischen lähmender Alles-Infragestellung und methodischem, kritischem Denken. Nicht der Zweifel schlechthin zerstört moralische Verantwortung, sondern allenfalls jene zynische Haltung, die hinter jedem Werturteil nur verkapptes Machtinteresse wittert. Gleichwohl zeigt die Geschichte verheerender Ideologien eindringlich, wie rasch ungebrochene Gewissheiten in blinden Dogmatismus und Selbstgerechtigkeit umschlagen, es sei denn, man unterwirft selbst die eigenen Überzeugungen fortwährender, unbestechlicher Prüfung. Infolgedessen erfordert bürgerliche Mündigkeit keineswegs die trügerische Illusion unfehlbarer Wahrheiten, wohl aber den praktischen Mut zum begründeten, wenngleich vorläufigen Urteil. Gerade wer im Bewusstsein eigener Irrtumsanfälligkeit handelt, bleibt fähig, öffentlich Rechenschaft abzulegen, begründete Gegenargumente ernst zu nehmen und erkannte Fehlentwicklungen rechtzeitig zu berichtigen. Verantwortung gedeiht somit nicht im Schatten starrer Dogmen, sondern allein in der wachen Spannung zwischen Entschlusskraft und Selbstkritik. Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss."
+      },
+      {
+        "id": "c2-02-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Dialektische Abhandlung — Aufgabe 3",
+        "scenarioEn": "Write a rigorous Goethe C2 dialectical essay evaluating whether radical skepticism undermines civic responsibility. (Variation 3: include \"premise / foundational assumption\")",
+        "promptDe": "Beziehen Sie in einer philosophischen Abhandlung Stellung zu der These: ‚Radikaler Zweifel lähmt moralische und politische Handlungsfähigkeit, weil Verantwortung verlässliche Gewissheiten voraussetzt.‘\nZusatzpunkt: Verwenden Sie das Wort \"Prämisse\" (premise / foundational assumption).",
+        "requiredPoints": [
+          {
+            "id": "c2-02-w-hard-p1",
+            "labelEn": "Present the danger of paralyzing skepticism",
+            "keywordsDe": [
+              "lähm",
+              "handlungsunfähig",
+              "aporie",
+              "radikal",
+              "verantwortung"
+            ]
+          },
+          {
+            "id": "c2-02-w-hard-p2",
+            "labelEn": "Contrast destructive skepticism with critical inquiry",
+            "keywordsDe": [
+              "produktiv",
+              "methodisch",
+              "dogma",
+              "prüfung",
+              "irrtum"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Prämisse\" (premise / foundational assumption) in context",
+            "keywordsDe": [
+              "prämisse",
+              "lähm",
+              "handlungsunfähig",
+              "aporie",
+              "radikal",
+              "verantwortung"
+            ]
+          }
+        ],
+        "minWords": 185,
+        "maxWords": 310,
+        "targetConnectors": [
+          "einerseits",
+          "indessen",
+          "es sei denn",
+          "gleichwohl",
+          "infolgedessen"
+        ],
+        "modelAnswerDe": "Die Befürchtung, ein grenzenloser Zweifel könne jede moralische Orientierung zersetzen, entbehrt auf den ersten Blick nicht einer gewissen Plausibilität. Einerseits bedarf politisches wie ethisches Handeln tragfähiger Gründe und verlässlicher Bezugspunkte; wer aus Prinzip jede normative Forderung in eine unauflösliche Aporie treibt, läuft tatsächlich Gefahr, angesichts konkreter Ungerechtigkeiten in bequeme Tatenlosigkeit auszuweichen und sich aus der Verantwortung zu stehlen. Indessen verkennt diese pauschale Warnung den tiefgreifenden Unterschied zwischen lähmender Alles-Infragestellung und methodischem, kritischem Denken. Nicht der Zweifel schlechthin zerstört moralische Verantwortung, sondern allenfalls jene zynische Haltung, die hinter jedem Werturteil nur verkapptes Machtinteresse wittert. Gleichwohl zeigt die Geschichte verheerender Ideologien eindringlich, wie rasch ungebrochene Gewissheiten in blinden Dogmatismus und Selbstgerechtigkeit umschlagen, es sei denn, man unterwirft selbst die eigenen Überzeugungen fortwährender, unbestechlicher Prüfung. Infolgedessen erfordert bürgerliche Mündigkeit keineswegs die trügerische Illusion unfehlbarer Wahrheiten, wohl aber den praktischen Mut zum begründeten, wenngleich vorläufigen Urteil. Gerade wer im Bewusstsein eigener Irrtumsanfälligkeit handelt, bleibt fähig, öffentlich Rechenschaft abzulegen, begründete Gegenargumente ernst zu nehmen und erkannte Fehlentwicklungen rechtzeitig zu berichtigen. Verantwortung gedeiht somit nicht im Schatten starrer Dogmen, sondern allein in der wachen Spannung zwischen Entschlusskraft und Selbstkritik. Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Logik im Alltag",
+        "scenarioEn": "Give a clear C2 talk on why everyday public debates fail due to hidden premises and false dichotomies.",
+        "promptDe": "Erklären Sie in einem strukturierten Kurzvortrag, warum öffentliche Kontroversen oft an unausgesprochenen Prämissen und falschen Gegensätzen scheitern, und skizzieren Sie Gegenmittel.",
+        "cueCards": [
+          "Wirkung verdeckter Grundannahmen in politischen und moralischen Debatten",
+          "Verführungskraft schlichter Entweder-oder-Konstruktionen (Dichotomien)",
+          "Praktische Regeln für eine faire, klärende Gesprächskultur"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identifying the core flaw",
+            "patternsDe": [
+              "häufig übersehen wird",
+              "der eigentliche kern des problems",
+              "entscheidend ist hierbei"
+            ]
+          },
+          {
+            "labelEn": "Explaining fallacy mechanics",
+            "patternsDe": [
+              "dieser trugschluss beruht darauf",
+              "indem man suggeriert",
+              "dadurch entsteht der eindruck"
+            ]
+          },
+          {
+            "labelEn": "Constructive conclusion",
+            "patternsDe": [
+              "deshalb lohnt es sich",
+              "für eine redliche debatte",
+              "abschließend bleibt festzuhalten"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Häufig übersehen wird in hitzigen Debatten, dass Streitparteien gar nicht über konkrete Maßnahmen streiten, sondern über unausgesprochene Prämissen, die sie als selbstverständlich voraussetzen. Dadurch entsteht der Eindruck unversöhnlicher Feindschaft, obwohl man einander schlicht auf unterschiedlichen Grundlagen missversteht. Besonders tückisch wirken dabei künstliche Dichotomien, indem man suggeriert, es gebe nur totale Zustimmung oder völligen Verzicht. Solche Verkürzungen erzeugen rhetorische Schlagkraft, opfern aber jedes Differenzierungsvermögen. Außerdem blockieren sie jene produktive Rückfrage, die einen echten Diskurs überhaupt erst in Gang hält. Deshalb lohnt es sich, die verborgenen Annahmen des Gegenübers zunächst wohlwollend zu klären und eigene Unsicherheiten offen einzuräumen. Abschließend bleibt festzuhalten, dass präzises Nachfragen kein Zeichen von Schwäche ist, sondern die unabdingbare Basis jeder vernünftigen Verständigung.",
+        "partnerQuestionDe": "Setzt Ihre Forderung nach wohlwollendem Nachfragen nicht ein Maß an Zeit und gutem Willen voraus, das im politischen Schlagabtausch schlicht unrealistisch ist?",
+        "id": "c2-02-speak-easy-1"
+      },
+      {
+        "id": "c2-02-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Logik im Alltag — Teil 2",
+        "scenarioEn": "Give a clear C2 talk on why everyday public debates fail due to hidden premises and false dichotomies. (Part 2)",
+        "promptDe": "Erklären Sie in einem strukturierten Kurzvortrag, warum öffentliche Kontroversen oft an unausgesprochenen Prämissen und falschen Gegensätzen scheitern, und skizzieren Sie Gegenmittel. Beziehen Sie auch \"Trugschluss\" (fallacy / erroneous inference) ein.",
+        "cueCards": [
+          "Wirkung verdeckter Grundannahmen in politischen und moralischen Debatten",
+          "Verführungskraft schlichter Entweder-oder-Konstruktionen (Dichotomien)",
+          "Praktische Regeln für eine faire, klärende Gesprächskultur",
+          "Trugschluss"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identifying the core flaw",
+            "patternsDe": [
+              "häufig übersehen wird",
+              "der eigentliche kern des problems",
+              "entscheidend ist hierbei"
+            ]
+          },
+          {
+            "labelEn": "Explaining fallacy mechanics",
+            "patternsDe": [
+              "dieser trugschluss beruht darauf",
+              "indem man suggeriert",
+              "dadurch entsteht der eindruck"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Trugschluss\" (fallacy / erroneous inference)",
+            "patternsDe": [
+              "trugschluss"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Häufig übersehen wird in hitzigen Debatten, dass Streitparteien gar nicht über konkrete Maßnahmen streiten, sondern über unausgesprochene Prämissen, die sie als selbstverständlich voraussetzen. Dadurch entsteht der Eindruck unversöhnlicher Feindschaft, obwohl man einander schlicht auf unterschiedlichen Grundlagen missversteht. Besonders tückisch wirken dabei künstliche Dichotomien, indem man suggeriert, es gebe nur totale Zustimmung oder völligen Verzicht. Solche Verkürzungen erzeugen rhetorische Schlagkraft, opfern aber jedes Differenzierungsvermögen. Außerdem blockieren sie jene produktive Rückfrage, die einen echten Diskurs überhaupt erst in Gang hält. Deshalb lohnt es sich, die verborgenen Annahmen des Gegenübers zunächst wohlwollend zu klären und eigene Unsicherheiten offen einzuräumen. Abschließend bleibt festzuhalten, dass präzises Nachfragen kein Zeichen von Schwäche ist, sondern die unabdingbare Basis jeder vernünftigen Verständigung. Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+        "partnerQuestionDe": "Setzt Ihre Forderung nach wohlwollendem Nachfragen nicht ein Maß an Zeit und gutem Willen voraus, das im politischen Schlagabtausch schlicht unrealistisch ist?"
+      },
+      {
+        "id": "c2-02-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Logik im Alltag — Teil 3",
+        "scenarioEn": "Give a clear C2 talk on why everyday public debates fail due to hidden premises and false dichotomies. (Part 3)",
+        "promptDe": "Erklären Sie in einem strukturierten Kurzvortrag, warum öffentliche Kontroversen oft an unausgesprochenen Prämissen und falschen Gegensätzen scheitern, und skizzieren Sie Gegenmittel. Beziehen Sie auch \"Prämisse\" (premise / foundational assumption) ein.",
+        "cueCards": [
+          "Wirkung verdeckter Grundannahmen in politischen und moralischen Debatten",
+          "Verführungskraft schlichter Entweder-oder-Konstruktionen (Dichotomien)",
+          "Praktische Regeln für eine faire, klärende Gesprächskultur",
+          "Prämisse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identifying the core flaw",
+            "patternsDe": [
+              "häufig übersehen wird",
+              "der eigentliche kern des problems",
+              "entscheidend ist hierbei"
+            ]
+          },
+          {
+            "labelEn": "Explaining fallacy mechanics",
+            "patternsDe": [
+              "dieser trugschluss beruht darauf",
+              "indem man suggeriert",
+              "dadurch entsteht der eindruck"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Prämisse\" (premise / foundational assumption)",
+            "patternsDe": [
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Häufig übersehen wird in hitzigen Debatten, dass Streitparteien gar nicht über konkrete Maßnahmen streiten, sondern über unausgesprochene Prämissen, die sie als selbstverständlich voraussetzen. Dadurch entsteht der Eindruck unversöhnlicher Feindschaft, obwohl man einander schlicht auf unterschiedlichen Grundlagen missversteht. Besonders tückisch wirken dabei künstliche Dichotomien, indem man suggeriert, es gebe nur totale Zustimmung oder völligen Verzicht. Solche Verkürzungen erzeugen rhetorische Schlagkraft, opfern aber jedes Differenzierungsvermögen. Außerdem blockieren sie jene produktive Rückfrage, die einen echten Diskurs überhaupt erst in Gang hält. Deshalb lohnt es sich, die verborgenen Annahmen des Gegenübers zunächst wohlwollend zu klären und eigene Unsicherheiten offen einzuräumen. Abschließend bleibt festzuhalten, dass präzises Nachfragen kein Zeichen von Schwäche ist, sondern die unabdingbare Basis jeder vernünftigen Verständigung. Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung.",
+        "partnerQuestionDe": "Setzt Ihre Forderung nach wohlwollendem Nachfragen nicht ein Maß an Zeit und gutem Willen voraus, das im politischen Schlagabtausch schlicht unrealistisch ist?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Philosophischer Vortrag — Erkenntnis",
+        "scenarioEn": "Present a structured C2 monologue on intellectual humility in an era of instant online certainty.",
+        "promptDe": "Halten Sie einen Vortrag über die Bedeutung intellektueller Bescheidenheit in einer Zeit, in der schnelle Meinungsäußerungen oft tiefgehende Prüfung verdrängen.",
+        "cueCards": [
+          "Druck zur sofortigen Stellungnahme in digitalen Öffentlichkeiten",
+          "Unterscheidung zwischen sachlicher Unsicherheit und Gleichgültigkeit",
+          "Förderung von Irrtumskultur als Zeichen wissenschaftlicher und demokratischer Reife"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Situational diagnosis",
+            "patternsDe": [
+              "wer heute die öffentliche debatte",
+              "unter dem druck",
+              "kaum ein phänomen prägt"
+            ]
+          },
+          {
+            "labelEn": "Nuanced distinction",
+            "patternsDe": [
+              "hierbei gilt es streng zu unterscheiden",
+              "auf keinen fall darf",
+              "vielmehr bedeutet"
+            ]
+          },
+          {
+            "labelEn": "Normative appeal",
+            "patternsDe": [
+              "wünschenswert wäre daher",
+              "gerade deshalb sollten wir",
+              "so verstanden wird"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "modelTranscriptDe": "Wer heute die öffentliche Debatte verfolgt, bemerkt rasch einen eigentümlichen Zwang zur unmittelbaren Gewissheit: Kaum bricht eine Krise aus, erwarten alle binnen Minuten endgültige Urteile. Hierbei gilt es streng zu unterscheiden zwischen feiger Ausflucht und jener intellektuellen Bescheidenheit, die das Ausmaß eigenen Nichtwissens nüchtern anerkennt. Vielmehr bedeutet ein bewusstes ‚Ich weiß es noch nicht‘ keineswegs den Verzicht auf Urteilskraft, sondern die Weigerung, Vorurteile als gesicherte Befunde auszugeben. Außerdem zeigt gerade die Wissenschaftsgeschichte, wie oft vorläufige Hypothesen unter dem Eindruck neuer Tatsachen verworfen werden mussten. Gerade deshalb sollten wir eine Kultur einüben, in der die begründete Korrektur einer früheren Ansicht nicht als Blamage verspottet, sondern als Ausweis geistiger Redlichkeit gewürdigt wird. So verstanden wird methodischer Zweifel zur stärksten Schutzmauer gegen vorschnellen Dogmatismus.",
+        "partnerQuestionDe": "Führt das ständige Betonen eigener Vorläufigkeit in der Politik nicht genau dazu, dass skrupellose Akteure mit einfachen Heilsversprechen die Oberhand gewinnen?",
+        "id": "c2-02-speak-intermediate-1"
+      },
+      {
+        "id": "c2-02-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Philosophischer Vortrag — Erkenntnis — Teil 2",
+        "scenarioEn": "Present a structured C2 monologue on intellectual humility in an era of instant online certainty. (Part 2)",
+        "promptDe": "Halten Sie einen Vortrag über die Bedeutung intellektueller Bescheidenheit in einer Zeit, in der schnelle Meinungsäußerungen oft tiefgehende Prüfung verdrängen. Beziehen Sie auch \"Trugschluss\" (fallacy / erroneous inference) ein.",
+        "cueCards": [
+          "Druck zur sofortigen Stellungnahme in digitalen Öffentlichkeiten",
+          "Unterscheidung zwischen sachlicher Unsicherheit und Gleichgültigkeit",
+          "Förderung von Irrtumskultur als Zeichen wissenschaftlicher und demokratischer Reife",
+          "Trugschluss"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Situational diagnosis",
+            "patternsDe": [
+              "wer heute die öffentliche debatte",
+              "unter dem druck",
+              "kaum ein phänomen prägt"
+            ]
+          },
+          {
+            "labelEn": "Nuanced distinction",
+            "patternsDe": [
+              "hierbei gilt es streng zu unterscheiden",
+              "auf keinen fall darf",
+              "vielmehr bedeutet"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Trugschluss\" (fallacy / erroneous inference)",
+            "patternsDe": [
+              "trugschluss"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Wer heute die öffentliche Debatte verfolgt, bemerkt rasch einen eigentümlichen Zwang zur unmittelbaren Gewissheit: Kaum bricht eine Krise aus, erwarten alle binnen Minuten endgültige Urteile. Hierbei gilt es streng zu unterscheiden zwischen feiger Ausflucht und jener intellektuellen Bescheidenheit, die das Ausmaß eigenen Nichtwissens nüchtern anerkennt. Vielmehr bedeutet ein bewusstes ‚Ich weiß es noch nicht‘ keineswegs den Verzicht auf Urteilskraft, sondern die Weigerung, Vorurteile als gesicherte Befunde auszugeben. Außerdem zeigt gerade die Wissenschaftsgeschichte, wie oft vorläufige Hypothesen unter dem Eindruck neuer Tatsachen verworfen werden mussten. Gerade deshalb sollten wir eine Kultur einüben, in der die begründete Korrektur einer früheren Ansicht nicht als Blamage verspottet, sondern als Ausweis geistiger Redlichkeit gewürdigt wird. So verstanden wird methodischer Zweifel zur stärksten Schutzmauer gegen vorschnellen Dogmatismus. Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+        "partnerQuestionDe": "Führt das ständige Betonen eigener Vorläufigkeit in der Politik nicht genau dazu, dass skrupellose Akteure mit einfachen Heilsversprechen die Oberhand gewinnen?"
+      },
+      {
+        "id": "c2-02-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Philosophischer Vortrag — Erkenntnis — Teil 3",
+        "scenarioEn": "Present a structured C2 monologue on intellectual humility in an era of instant online certainty. (Part 3)",
+        "promptDe": "Halten Sie einen Vortrag über die Bedeutung intellektueller Bescheidenheit in einer Zeit, in der schnelle Meinungsäußerungen oft tiefgehende Prüfung verdrängen. Beziehen Sie auch \"Prämisse\" (premise / foundational assumption) ein.",
+        "cueCards": [
+          "Druck zur sofortigen Stellungnahme in digitalen Öffentlichkeiten",
+          "Unterscheidung zwischen sachlicher Unsicherheit und Gleichgültigkeit",
+          "Förderung von Irrtumskultur als Zeichen wissenschaftlicher und demokratischer Reife",
+          "Prämisse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Situational diagnosis",
+            "patternsDe": [
+              "wer heute die öffentliche debatte",
+              "unter dem druck",
+              "kaum ein phänomen prägt"
+            ]
+          },
+          {
+            "labelEn": "Nuanced distinction",
+            "patternsDe": [
+              "hierbei gilt es streng zu unterscheiden",
+              "auf keinen fall darf",
+              "vielmehr bedeutet"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Prämisse\" (premise / foundational assumption)",
+            "patternsDe": [
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Wer heute die öffentliche Debatte verfolgt, bemerkt rasch einen eigentümlichen Zwang zur unmittelbaren Gewissheit: Kaum bricht eine Krise aus, erwarten alle binnen Minuten endgültige Urteile. Hierbei gilt es streng zu unterscheiden zwischen feiger Ausflucht und jener intellektuellen Bescheidenheit, die das Ausmaß eigenen Nichtwissens nüchtern anerkennt. Vielmehr bedeutet ein bewusstes ‚Ich weiß es noch nicht‘ keineswegs den Verzicht auf Urteilskraft, sondern die Weigerung, Vorurteile als gesicherte Befunde auszugeben. Außerdem zeigt gerade die Wissenschaftsgeschichte, wie oft vorläufige Hypothesen unter dem Eindruck neuer Tatsachen verworfen werden mussten. Gerade deshalb sollten wir eine Kultur einüben, in der die begründete Korrektur einer früheren Ansicht nicht als Blamage verspottet, sondern als Ausweis geistiger Redlichkeit gewürdigt wird. So verstanden wird methodischer Zweifel zur stärksten Schutzmauer gegen vorschnellen Dogmatismus. Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung.",
+        "partnerQuestionDe": "Führt das ständige Betonen eigener Vorläufigkeit in der Politik nicht genau dazu, dass skrupellose Akteure mit einfachen Heilsversprechen die Oberhand gewinnen?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Rhetorische Kontroverse",
+        "scenarioEn": "Dismantle the linguistic relativism thesis in an advanced philosophical debate: argue against the claim that language wholly imprisons thought.",
+        "promptDe": "Widerlegen Sie in einer dialektischen Stellungnahme die extreme These, unser Denken sei vollständig Gefangener unserer jeweiligen Muttersprache und lasse keine sprachübergreifende Vernunft zu.",
+        "cueCards": [
+          "Anerkennung sprachlicher Prägung bei gleichzeitiger Zurückweisung völliger Determination",
+          "Belege durch erfolgreiche Übersetzungen, Neuschöpfungen und begriffliche Selbstkritik",
+          "Fazit zur universellen Verständigungsmöglichkeit trotz kultureller Vielfalt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Granting partial truth then pivoting",
+            "patternsDe": [
+              "gewiss prägt die sprache",
+              "so einleuchtend der hinweis auf",
+              "gleichwohl greift diese behauptung"
+            ]
+          },
+          {
+            "labelEn": "Refutation via counter-evidence",
+            "patternsDe": [
+              "wäre diese these zutreffend",
+              "schon die tatsache, dass",
+              "damit führt sich die annahme"
+            ]
+          },
+          {
+            "labelEn": "Philosophical synthesis",
+            "patternsDe": [
+              "folglich bildet sprache",
+              "alles in allem zeigt sich",
+              "eben weil wir"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "modelTranscriptDe": "So einleuchtend der Hinweis auf die prägende Kraft sprachlicher Kategorien auf den ersten Blick erscheint, gleichwohl greift die Behauptung eines totalen Sprachgefängnisses deutlich zu kurz. Wäre diese These zutreffend, so bliebe jede ernsthafte Übersetzung zwischen entfernten Kulturen ein Ding der Unmöglichkeit, und niemand vermöchte die blinden Flecken seiner eigenen Muttersprache überhaupt je zu bemerken. Schon die Tatsache, dass wir bestehende Begriffe kritisieren, präziser neu definieren oder durch schöpferische Lehnübersetzungen erweitern können, beweist die geistige Beweglichkeit des Denkens. Damit führt sich die Annahme einer starren sprachlichen Abschottung selbst ad absurdum, denn bereits um ihre Grenzen überhaupt zu beschreiben, muss die Vernunft über diese Grenzen hinausdenken. Außerdem zeigen interdisziplinäre Dialoge immer wieder, dass sachliche Verständigung zwar mühsam bleibt, aber keineswegs ausgeschlossen ist. Folglich bildet Sprache keinen geschlossenen Käfig, sondern einen wandelbaren Horizont, den wir durch geduldige Auseinandersetzung fortwährend erweitern können.",
+        "partnerQuestionDe": "Wenn Sie eine sprachübergreifende Vernunft verteidigen — wie erklären Sie dann, dass gerade zentrale politische Grundbegriffe wie Freiheit oder Gerechtigkeit weltweit völlig unterschiedlich verstanden werden?",
+        "id": "c2-02-speak-hard-1"
+      },
+      {
+        "id": "c2-02-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Rhetorische Kontroverse — Teil 2",
+        "scenarioEn": "Dismantle the linguistic relativism thesis in an advanced philosophical debate: argue against the claim that language wholly imprisons thought. (Part 2)",
+        "promptDe": "Widerlegen Sie in einer dialektischen Stellungnahme die extreme These, unser Denken sei vollständig Gefangener unserer jeweiligen Muttersprache und lasse keine sprachübergreifende Vernunft zu. Beziehen Sie auch \"Trugschluss\" (fallacy / erroneous inference) ein.",
+        "cueCards": [
+          "Anerkennung sprachlicher Prägung bei gleichzeitiger Zurückweisung völliger Determination",
+          "Belege durch erfolgreiche Übersetzungen, Neuschöpfungen und begriffliche Selbstkritik",
+          "Fazit zur universellen Verständigungsmöglichkeit trotz kultureller Vielfalt",
+          "Trugschluss"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Granting partial truth then pivoting",
+            "patternsDe": [
+              "gewiss prägt die sprache",
+              "so einleuchtend der hinweis auf",
+              "gleichwohl greift diese behauptung"
+            ]
+          },
+          {
+            "labelEn": "Refutation via counter-evidence",
+            "patternsDe": [
+              "wäre diese these zutreffend",
+              "schon die tatsache, dass",
+              "damit führt sich die annahme"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Trugschluss\" (fallacy / erroneous inference)",
+            "patternsDe": [
+              "trugschluss"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "So einleuchtend der Hinweis auf die prägende Kraft sprachlicher Kategorien auf den ersten Blick erscheint, gleichwohl greift die Behauptung eines totalen Sprachgefängnisses deutlich zu kurz. Wäre diese These zutreffend, so bliebe jede ernsthafte Übersetzung zwischen entfernten Kulturen ein Ding der Unmöglichkeit, und niemand vermöchte die blinden Flecken seiner eigenen Muttersprache überhaupt je zu bemerken. Schon die Tatsache, dass wir bestehende Begriffe kritisieren, präziser neu definieren oder durch schöpferische Lehnübersetzungen erweitern können, beweist die geistige Beweglichkeit des Denkens. Damit führt sich die Annahme einer starren sprachlichen Abschottung selbst ad absurdum, denn bereits um ihre Grenzen überhaupt zu beschreiben, muss die Vernunft über diese Grenzen hinausdenken. Außerdem zeigen interdisziplinäre Dialoge immer wieder, dass sachliche Verständigung zwar mühsam bleibt, aber keineswegs ausgeschlossen ist. Folglich bildet Sprache keinen geschlossenen Käfig, sondern einen wandelbaren Horizont, den wir durch geduldige Auseinandersetzung fortwährend erweitern können. Aus bloßer zeitlicher Abfolge eine Ursache abzuleiten, gilt in der Logik als klassischer Trugschluss.",
+        "partnerQuestionDe": "Wenn Sie eine sprachübergreifende Vernunft verteidigen — wie erklären Sie dann, dass gerade zentrale politische Grundbegriffe wie Freiheit oder Gerechtigkeit weltweit völlig unterschiedlich verstanden werden?"
+      },
+      {
+        "id": "c2-02-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Rhetorische Kontroverse — Teil 3",
+        "scenarioEn": "Dismantle the linguistic relativism thesis in an advanced philosophical debate: argue against the claim that language wholly imprisons thought. (Part 3)",
+        "promptDe": "Widerlegen Sie in einer dialektischen Stellungnahme die extreme These, unser Denken sei vollständig Gefangener unserer jeweiligen Muttersprache und lasse keine sprachübergreifende Vernunft zu. Beziehen Sie auch \"Prämisse\" (premise / foundational assumption) ein.",
+        "cueCards": [
+          "Anerkennung sprachlicher Prägung bei gleichzeitiger Zurückweisung völliger Determination",
+          "Belege durch erfolgreiche Übersetzungen, Neuschöpfungen und begriffliche Selbstkritik",
+          "Fazit zur universellen Verständigungsmöglichkeit trotz kultureller Vielfalt",
+          "Prämisse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Granting partial truth then pivoting",
+            "patternsDe": [
+              "gewiss prägt die sprache",
+              "so einleuchtend der hinweis auf",
+              "gleichwohl greift diese behauptung"
+            ]
+          },
+          {
+            "labelEn": "Refutation via counter-evidence",
+            "patternsDe": [
+              "wäre diese these zutreffend",
+              "schon die tatsache, dass",
+              "damit führt sich die annahme"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Prämisse\" (premise / foundational assumption)",
+            "patternsDe": [
+              "prämisse"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "So einleuchtend der Hinweis auf die prägende Kraft sprachlicher Kategorien auf den ersten Blick erscheint, gleichwohl greift die Behauptung eines totalen Sprachgefängnisses deutlich zu kurz. Wäre diese These zutreffend, so bliebe jede ernsthafte Übersetzung zwischen entfernten Kulturen ein Ding der Unmöglichkeit, und niemand vermöchte die blinden Flecken seiner eigenen Muttersprache überhaupt je zu bemerken. Schon die Tatsache, dass wir bestehende Begriffe kritisieren, präziser neu definieren oder durch schöpferische Lehnübersetzungen erweitern können, beweist die geistige Beweglichkeit des Denkens. Damit führt sich die Annahme einer starren sprachlichen Abschottung selbst ad absurdum, denn bereits um ihre Grenzen überhaupt zu beschreiben, muss die Vernunft über diese Grenzen hinausdenken. Außerdem zeigen interdisziplinäre Dialoge immer wieder, dass sachliche Verständigung zwar mühsam bleibt, aber keineswegs ausgeschlossen ist. Folglich bildet Sprache keinen geschlossenen Käfig, sondern einen wandelbaren Horizont, den wir durch geduldige Auseinandersetzung fortwährend erweitern können. Wer seine unausgesprochenen Prämissen nicht offenlegt, verwehrt dem Gegenüber eine faire Prüfung.",
+        "partnerQuestionDe": "Wenn Sie eine sprachübergreifende Vernunft verteidigen — wie erklären Sie dann, dass gerade zentrale politische Grundbegriffe wie Freiheit oder Gerechtigkeit weltweit völlig unterschiedlich verstanden werden?"
+      }
+    ]
+  }
+}

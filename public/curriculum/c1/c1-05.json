@@ -1,0 +1,2126 @@
+{
+  "id": "c1-05",
+  "level": "C1",
+  "kind": "topic",
+  "order": 10,
+  "titleDe": "Globale Nachhaltigkeit & Stadtplanung",
+  "titleEn": "Global Sustainability & Urban Design",
+  "description": "Circular economy, heat-resilient cities, and climate litigation.",
+  "goetheFocus": "Conditional & consecutive syntax without 'wenn' (V1 conditionals)",
+  "vocab": [
+    {
+      "id": "c1-05-v1",
+      "article": "die",
+      "word": "Kommune",
+      "plural": "die Kommunen",
+      "partOfSpeech": "Nomen",
+      "english": "municipality, local authority",
+      "exampleDe": "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.",
+      "exampleEn": "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+      "clozeDe": "Bei der Entsiegelung dicht bebauter Innenstädte trägt jede ___ die operative Verantwortung vor Ort.",
+      "clozeAnswer": "Kommune"
+    },
+    {
+      "id": "c1-05-v2",
+      "article": "die",
+      "word": "Klage",
+      "plural": "die Klagen",
+      "partOfSpeech": "Nomen",
+      "english": "lawsuit, legal claim",
+      "exampleDe": "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+      "exampleEn": "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+      "clozeDe": "Das Oberlandesgericht wies die ___ des Umweltverbandes mangels unmittelbarer Betroffenheit zunächst ab.",
+      "clozeAnswer": "Klage"
+    },
+    {
+      "id": "c1-05-v3",
+      "article": "die",
+      "word": "Ressource",
+      "plural": "die Ressourcen",
+      "partOfSpeech": "Nomen",
+      "english": "resource",
+      "exampleDe": "Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme.",
+      "exampleEn": "A consistent circular economy conserves primary resources and reduces industrial waste streams.",
+      "clozeDe": "Wasser entwickelt sich in trockenen Sommermonaten selbst in Mitteleuropa zu einer knappen ___.",
+      "clozeAnswer": "Ressource"
+    },
+    {
+      "id": "c1-05-v4",
+      "article": "das",
+      "word": "Ökosystem",
+      "plural": "die Ökosysteme",
+      "partOfSpeech": "Nomen",
+      "english": "ecosystem",
+      "exampleDe": "Renaturierte Flussauen stabilisieren lokale Ökosysteme und bieten zugleich wirksamen Hochwasserschutz.",
+      "exampleEn": "Renatured river floodplains stabilize local ecosystems and simultaneously provide effective flood protection.",
+      "clozeDe": "Sobald Feuchtgebiete trockengelegt werden, verliert das gesamte regionale ___ seine Speicherfähigkeit.",
+      "clozeAnswer": "Ökosystem"
+    },
+    {
+      "id": "c1-05-v5",
+      "article": "",
+      "word": "versiegeln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to seal (soil with asphalt or concrete)",
+      "exampleDe": "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.",
+      "exampleEn": "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+      "clozeDe": "Statt weitere Grünflächen am Stadtrand zu ___, sollten Kommunen vorrangig Brachen nachverdichten.",
+      "clozeAnswer": "versiegeln"
+    },
+    {
+      "id": "c1-05-v6",
+      "article": "",
+      "word": "verpflichten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to legally obligate, bind",
+      "exampleDe": "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.",
+      "exampleEn": "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+      "clozeDe": "Neue Bauordnungen sollten Investoren gesetzlich ___, mindestens dreißig Prozent Recyclingbaustoffe einzusetzen.",
+      "clozeAnswer": "verpflichten"
+    },
+    {
+      "id": "c1-05-v7",
+      "article": "",
+      "word": "resilient",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "resilient",
+      "exampleDe": "Nur eine sozial durchmischte und begrünte Nachbarschaft erweist sich gegenüber Extremwetter als resilient.",
+      "exampleEn": "Only a socially mixed and green neighborhood proves resilient to extreme weather.",
+      "clozeDe": "Durch unterirdische Zisternen und schattige Alleen wird das Quartier gegenüber Hitzewellen deutlich ___.",
+      "clozeAnswer": "resilient"
+    },
+    {
+      "id": "c1-05-v8",
+      "article": "",
+      "word": "in Kraft treten",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to enter into force, take legal effect",
+      "exampleDe": "Strengere Vorgaben für die Rückbaubarkeit öffentlicher Gebäude sollen bereits im kommenden Jahr in Kraft treten.",
+      "exampleEn": "Stricter requirements for the deconstructability of public buildings are set to take effect as early as next year.",
+      "clozeDe": "Die kommunale Satzung zur Dachbegrünung wird nach der Sommerpause verbindlich ___.",
+      "clozeAnswer": "in Kraft treten"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c1-05-tr-e1",
+      "tier": "easy",
+      "english": "If a city unseals asphalt surfaces, rainwater can seep away directly into the ground.",
+      "acceptedAnswers": [
+        "Entsiegelt eine Stadt Asphaltflächen, kann Regenwasser direkt im Boden versickern.",
+        "Entsiegelt eine Kommune Asphaltflächen, kann das Regenwasser unmittelbar im Boden versickern."
+      ],
+      "grammarHint": "Omit 'wenn' and begin the conditional clause directly with the finite verb 'Entsiegelt'.",
+      "keyGrammarPoint": "V1 conditional without 'wenn' (Indicative)"
+    },
+    {
+      "id": "c1-05-tr-e2",
+      "tier": "easy",
+      "english": "Urban heat islands are expanding so strongly that night temperatures scarcely cool down anymore.",
+      "acceptedAnswers": [
+        "Städtische Hitzeinseln dehnen sich derart stark aus, dass die Nachttemperaturen kaum noch abkühlen.",
+        "Städtische Hitzeinseln breiten sich so stark aus, dass die Temperaturen nachts kaum noch sinken."
+      ],
+      "grammarHint": "Express a consecutive result using 'derart stark ..., dass' or 'so stark ..., dass'.",
+      "keyGrammarPoint": "Consecutive clause ('derart ... dass')"
+    },
+    {
+      "id": "c1-05-tr-e3",
+      "tier": "easy",
+      "english": "Should the new building regulation take effect, developers must document all materials.",
+      "acceptedAnswers": [
+        "Tritt die neue Bauverordnung in Kraft, müssen Bauherren sämtliche Materialien dokumentieren.",
+        "Sollte die neue Bauverordnung in Kraft treten, müssen Bauträger alle Materialien dokumentieren."
+      ],
+      "grammarHint": "Use V1 'Tritt ... in Kraft' or 'Sollte ... in Kraft treten' without 'wenn'.",
+      "keyGrammarPoint": "V1 conditional with 'sollte' / indicative"
+    },
+    {
+      "id": "c1-05-tr-i1",
+      "tier": "intermediate",
+      "english": "Were municipalities to receive reliable funding, heat-resilient neighborhood parks could be built far faster.",
+      "acceptedAnswers": [
+        "Erhielten Kommunen verlässliche Fördermittel, ließen sich hitzeresiliente Quartiersparks deutlich schneller anlegen.",
+        "Würden Kommunen verlässliche Fördermittel erhalten, könnten hitzeresiliente Stadtteilparks weit schneller gebaut werden."
+      ],
+      "grammarHint": "Combine a Konjunktiv II V1 conditional ('Erhielten ...' / 'Würden ... erhalten') with 'ließen sich' or 'könnten'.",
+      "keyGrammarPoint": "V1 Konjunktiv II conditional"
+    },
+    {
+      "id": "c1-05-tr-i2",
+      "tier": "intermediate",
+      "english": "Raw-material prices are rising steadily; consequently, circular construction is becoming economically attractive.",
+      "acceptedAnswers": [
+        "Die Rohstoffpreise steigen stetig; infolgedessen wird zirkuläres Bauen wirtschaftlich attraktiv.",
+        "Die Rohstoffpreise klettern kontinuierlich, sodass zirkuläres Bauen wirtschaftlich attraktiv wird."
+      ],
+      "grammarHint": "Connect cause and result using the consecutive adverb 'infolgedessen' or the conjunction 'sodass'.",
+      "keyGrammarPoint": "Consecutive linkage ('infolgedessen' / 'sodass')"
+    },
+    {
+      "id": "c1-05-tr-i3",
+      "tier": "intermediate",
+      "english": "Unless industrial emissions fall noticeably, further climate lawsuits are virtually unavoidable.",
+      "acceptedAnswers": [
+        "Sinken die industriellen Emissionen nicht spürbar, sind weitere Klimaklagen kaum vermeidbar.",
+        "Es sei denn, die industriellen Emissionen sinken spürbar, lassen sich weitere Klimaklagen kaum vermeiden."
+      ],
+      "grammarHint": "Express a negative condition with V1 ('Sinken ... nicht ...') or 'es sei denn'.",
+      "keyGrammarPoint": "Negative V1 conditional / 'es sei denn'"
+    },
+    {
+      "id": "c1-05-tr-h1",
+      "tier": "hard",
+      "english": "Had urban planners preserved fresh-air corridors earlier, extreme summer heatwaves would have burdened inner cities far less.",
+      "acceptedAnswers": [
+        "Hätten Stadtplaner Frischluftschneisen früher geschützt, hätten extreme Sommerhitzewellen die Innenstädte deutlich weniger belastet.",
+        "Hätten Stadtplaner Frischluftkorridore eher erhalten, wären die Innenstädte durch extreme Hitzewellen weit geringer belastet worden."
+      ],
+      "grammarHint": "Form a V1 counterfactual past conditional using 'Hätten ... geschützt, hätten/wären ...'.",
+      "keyGrammarPoint": "V1 counterfactual past conditional"
+    },
+    {
+      "id": "c1-05-tr-h2",
+      "tier": "hard",
+      "english": "Assuming that material passports become mandatory throughout Europe, building demolition will lose its wasteful character.",
+      "acceptedAnswers": [
+        "Gesetzt den Fall, dass Gebäuderessourcenpässe europaweit verpflichtend werden, verliert der Gebäudeabriss seinen verschwenderischen Charakter.",
+        "Vorausgesetzt, dass Materialpässe europaweit verbindlich werden, büßt der Gebäuderückbau seinen verschwenderischen Charakter ein."
+      ],
+      "grammarHint": "Introduce the formal hypothetical premise with 'Gesetzt den Fall, dass' or 'Vorausgesetzt, dass'.",
+      "keyGrammarPoint": "High-register conditional ('gesetzt den Fall, dass')"
+    },
+    {
+      "id": "c1-05-tr-h3",
+      "tier": "hard",
+      "english": "The soil was sealed to such an extent that heavy rainfall immediately overwhelmed the sewer system, causing basement flooding.",
+      "acceptedAnswers": [
+        "Der Boden war derart stark versiegelt, dass Starkregen die Kanalisation sofort überforderte und infolgedessen Keller überflutete.",
+        "Die Flächen waren in einem solchen Ausmaß versiegelt, dass heftige Regenfälle das Kanalnetz umgehend überlasteten, wodurch Keller überflutet wurden."
+      ],
+      "grammarHint": "Combine consecutive 'derart ... dass' (or 'in einem solchen Ausmaß ..., dass') with a consequential clause.",
+      "keyGrammarPoint": "Nested consecutive syntax without 'wenn'"
+    },
+    {
+      "id": "c1-05-tr-10",
+      "tier": "easy",
+      "english": "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+      "acceptedAnswers": [
+        "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen."
+      ],
+      "grammarHint": "Use \"die Kommune\" (Nomen).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v1"
+      ]
+    },
+    {
+      "id": "c1-05-tr-11",
+      "tier": "intermediate",
+      "english": "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+      "acceptedAnswers": [
+        "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten."
+      ],
+      "grammarHint": "Use \"die Klage\" (Nomen).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v2"
+      ]
+    },
+    {
+      "id": "c1-05-tr-12",
+      "tier": "hard",
+      "english": "A consistent circular economy conserves primary resources and reduces industrial waste streams.",
+      "acceptedAnswers": [
+        "Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme."
+      ],
+      "grammarHint": "Use \"die Ressource\" (Nomen).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v3"
+      ]
+    },
+    {
+      "id": "c1-05-tr-13",
+      "tier": "easy",
+      "english": "Renatured river floodplains stabilize local ecosystems and simultaneously provide effective flood protection.",
+      "acceptedAnswers": [
+        "Renaturierte Flussauen stabilisieren lokale Ökosysteme und bieten zugleich wirksamen Hochwasserschutz."
+      ],
+      "grammarHint": "Use \"das Ökosystem\" (Nomen).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v4"
+      ]
+    },
+    {
+      "id": "c1-05-tr-14",
+      "tier": "intermediate",
+      "english": "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+      "acceptedAnswers": [
+        "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken."
+      ],
+      "grammarHint": "Use \"versiegeln\" (Verb).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v5"
+      ]
+    },
+    {
+      "id": "c1-05-tr-15",
+      "tier": "hard",
+      "english": "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+      "acceptedAnswers": [
+        "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen."
+      ],
+      "grammarHint": "Use \"verpflichten\" (Verb).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v6"
+      ]
+    },
+    {
+      "id": "c1-05-tr-16",
+      "tier": "easy",
+      "english": "Only a socially mixed and green neighborhood proves resilient to extreme weather.",
+      "acceptedAnswers": [
+        "Nur eine sozial durchmischte und begrünte Nachbarschaft erweist sich gegenüber Extremwetter als resilient."
+      ],
+      "grammarHint": "Use \"resilient\" (Adjektiv).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v7"
+      ]
+    },
+    {
+      "id": "c1-05-tr-17",
+      "tier": "intermediate",
+      "english": "Stricter requirements for the deconstructability of public buildings are set to take effect as early as next year.",
+      "acceptedAnswers": [
+        "Strengere Vorgaben für die Rückbaubarkeit öffentlicher Gebäude sollen bereits im kommenden Jahr in Kraft treten."
+      ],
+      "grammarHint": "Use \"in Kraft treten\" (Ausdruck).",
+      "keyGrammarPoint": "Global Sustainability & Urban Design",
+      "requiredVocabIds": [
+        "c1-05-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Stadtplanungsbericht",
+        "title": "Schwammstadt statt Betonwüste: Wie Metropolen auf Extremhitze reagieren",
+        "passage": "Dicht bebaute Innenstädte heizen sich während sommerlicher Dürreperioden oft um mehrere Grad stärker auf als das umliegende Land. Dunkle Asphaltflächen und versiegelte Plätze speichern Sonnenwärme bis tief in die Nacht und lassen bei Starkregen kaum Wasser versickern. Um diesem doppelten Extrem zu begegnen, setzen moderne Planungsämter zunehmend auf das Konzept der Schwammstadt. Dabei werden versickerungsfähige Beläge verlegt, begrünte Retentionsmulden angelegt und Hausdächer mit hitzetoleranten Pflanzen versehen. Verdunstet gespeichertes Regenwasser an heißen Tagen über die Vegetation, sinkt die gefühlte Umgebungstemperatur im Straßenraum spürbar ab. Allerdings scheitert die rasche Umsetzung vielerorts noch an konkurrierenden Flächenansprüchen: Wo oberirdische Parkplätze, breite Fahrspuren oder unterirdische Leitungen Vorrang genießen, fehlt schlicht der Wurzelraum für widerstandsfähige Stadtbäume. Dennoch zeigen Pilotquartiere in Wien, Zürich und Hamburg, dass vorausschauende Stadtplanung sowohl Lebensqualität als auch Hochwasserschutz kostengünstiger sichert als spätere Katastrophenreparaturen.",
+        "questions": [
+          {
+            "id": "c1-05-rd-e1",
+            "prompt": "What dual problem do dark asphalt and sealed urban squares create?",
+            "options": [
+              "They store heat overnight and prevent rainwater infiltration during cloudbursts.",
+              "They reflect too much sunlight and freeze sewer pipes in summer.",
+              "They reduce property values while increasing tree growth.",
+              "They require constant repainting after light rain."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Dunkle Asphaltflächen und versiegelte Plätze speichern Sonnenwärme bis tief in die Nacht und lassen bei Starkregen kaum Wasser versickern.",
+            "explanation": "Sealed dark surfaces worsen both nocturnal heat retention and surface runoff."
+          },
+          {
+            "id": "c1-05-rd-e2",
+            "prompt": "How does the 'sponge city' cool streets during hot weather?",
+            "options": [
+              "By installing outdoor air-conditioning vents along highways",
+              "Through evaporation of stored rainwater via vegetation on roofs and retention basins",
+              "By banning residential construction in city centers",
+              "Through pumping cold river water over asphalt lanes"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Verdunstet gespeichertes Regenwasser an heißen Tagen über die Vegetation, sinkt die gefühlte Umgebungstemperatur im Straßenraum spürbar ab.",
+            "explanation": "Evapotranspiration from green roofs and swales lowers perceived street temperatures."
+          },
+          {
+            "id": "c1-05-rd-e3",
+            "prompt": "What practical obstacle slows implementation in many cities?",
+            "options": [
+              "Lack of rainfall anywhere in Central Europe",
+              "Unwillingness of citizens to visit public parks",
+              "Competing land demands from parking, wide lanes, and underground utilities leaving little root space",
+              "Excessive legal protection for asphalt pavements"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Wo oberirdische Parkplätze, breite Fahrspuren oder unterirdische Leitungen Vorrang genießen, fehlt schlicht der Wurzelraum für widerstandsfähige Stadtbäume.",
+            "explanation": "Car infrastructure and subsurface pipes crowd out tree root zones."
+          },
+          {
+            "id": "c1-05-rd-e4",
+            "prompt": "What economic lesson do pilot districts in Vienna, Zurich, and Hamburg offer?",
+            "options": [
+              "Sponge-city infrastructure costs more than post-disaster reconstruction.",
+              "Only tiny suburban villages can afford permeable pavements.",
+              "Flood defenses work only without vegetation.",
+              "Preventive urban design ensures quality of life and flood protection more cheaply than post-disaster repairs."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "dass vorausschauende Stadtplanung sowohl Lebensqualität als auch Hochwasserschutz kostengünstiger sichert als spätere Katastrophenreparaturen.",
+            "explanation": "Proactive climate adaptation proves cheaper than repairing flood and heat damage."
+          }
+        ],
+        "id": "c1-05-read-easy-1"
+      },
+      {
+        "id": "c1-05-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Stadtplanungsbericht — Teil 2 (Kurznachricht)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Globale Nachhaltigkeit & Stadtplanung\" üben wir heute wichtige Wörter: die Kommune, die Klage, die Ressource, das Ökosystem. Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen. Außerdem sagt man oft: Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+        "questions": [
+          {
+            "id": "c1-05-read-easy-2-q1",
+            "prompt": "Which statement matches \"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\"?",
+            "options": [
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.",
+            "explanation": "\"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\" means \"Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.\"."
+          },
+          {
+            "id": "c1-05-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+            "explanation": "The second sentence states: \"Following several successful environmental cases, the number of international lawsuits against major emitters is growing.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-05-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Stadtplanungsbericht — Teil 3 (Aushang / Hinweis)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Wichtige Information",
+        "passage": "Hinweis zu \"Globale Nachhaltigkeit & Stadtplanung\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken. Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen. Wichtige Begriffe hierfür sind versiegeln und verpflichten und resilient und in Kraft treten.",
+        "questions": [
+          {
+            "id": "c1-05-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "All appointments are canceled.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.",
+            "explanation": "\"Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.\" translates to \"Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.\"."
+          },
+          {
+            "id": "c1-05-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.",
+            "explanation": "\"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\" means \"Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Nachhaltigkeitsanalyse",
+        "title": "Vom Recycling zur echten Kreislaufwirtschaft am Bau",
+        "passage": "Der Bausektor zählt weltweit zu den ressourcenintensivsten Wirtschaftszweigen, weil Beton- und Stahlproduktion gewaltige Mengen an grauer Energie verschlingen und Abbruchmaterialien bislang meist minderwertig als Straßenunterbau geschreddert werden. Eine echte Kreislaufwirtschaft verlangt weit mehr als nachträgliche Mülltrennung: Gebäude müssten bereits am Reißbrett als temporäre Rohstofflager konzipiert werden. Werden Tragelemente etwa verschraubt statt unlösbar verklebt und sämtliche verbauten Stoffe in einem digitalen Materialpass verzeichnet, lassen sich ganze Fassadenbauteile Jahrzehnte später sortenrein demontieren und gleichwertig wiederverwenden. Bislang bremsen jedoch Haftungsfragen und Normen diesen Wandel aus, da gebrauchte Stahlträger oder Ziegel oft aufwendig neu zertifiziert werden müssen, ehe Versicherer ihre Wiederverwendung billigen. Zudem bleiben Primärrohstoffe wie Kies und Sand vielfach so billig, dass sich der behutsame Rückbau rechnerisch kaum lohnt, solange ökologische Folgekosten nicht eingepreist sind. Erst wenn öffentliche Ausschreibungen zirkuläre Quoten verpflichtend vorschreiben, dürfte serielles Wiederverwenden vom Nischenprojekt zum wirtschaftlichen Standard avancieren.",
+        "questions": [
+          {
+            "id": "c1-05-rd-i1",
+            "prompt": "Why does the author call current construction demolition practices insufficient?",
+            "options": [
+              "Demolished materials are mostly downcycled as roadbed aggregate rather than reused at equal value.",
+              "Concrete and steel cannot be separated under any circumstances.",
+              "Recycling plants reject all brick waste.",
+              "Buildings consume energy only after demolition."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "und Abbruchmaterialien bislang meist minderwertig als Straßenunterbau geschreddert werden.",
+            "explanation": "Crushing materials for road fill represents low-value downcycling, not true circularity."
+          },
+          {
+            "id": "c1-05-rd-i2",
+            "prompt": "What design practices enable buildings to serve as temporary material banks?",
+            "options": [
+              "Using permanent adhesives instead of mechanical fasteners",
+              "Bolting structural parts instead of gluing them and logging materials in a digital passport",
+              "Eliminating steel components from commercial buildings",
+              "Prohibiting facade renovations for fifty years"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Werden Tragelemente etwa verschraubt statt unlösbar verklebt und sämtliche verbauten Stoffe in einem digitalen Materialpass verzeichnet, lassen sich ganze Fassadenbauteile Jahrzehnte später sortenrein demontieren und gleichwertig wiederverwenden.",
+            "explanation": "Reversible joints and digital material inventories allow high-grade reuse."
+          },
+          {
+            "id": "c1-05-rd-i3",
+            "prompt": "Which two barriers currently impede circular reuse of building components?",
+            "options": [
+              "Shortage of demolition cranes and worker resistance",
+              "Lack of urban land and excess timber supply",
+              "Costly recertification/liability hurdles plus cheap unpriced virgin sand and gravel",
+              "Bans on digital passports by municipal offices"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "da gebrauchte Stahlträger oder Ziegel oft aufwendig neu zertifiziert werden müssen, ehe Versicherer ihre Wiederverwendung billigen. Zudem bleiben Primärrohstoffe wie Kies und Sand vielfach so billig",
+            "explanation": "Certification rules for reused parts and artificially cheap raw materials hinder uptake."
+          },
+          {
+            "id": "c1-05-rd-i4",
+            "prompt": "What policy lever could make circular reuse the commercial norm?",
+            "options": [
+              "Voluntary architecture awards every five years",
+              "Lowering safety insurance standards for new bridges",
+              "Banning public infrastructure tenders completely",
+              "Mandatory circularity quotas in public procurement tenders"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Erst wenn öffentliche Ausschreibungen zirkuläre Quoten verpflichtend vorschreiben, dürfte serielles Wiederverwenden vom Nischenprojekt zum wirtschaftlichen Standard avancieren.",
+            "explanation": "Public procurement quotas create reliable scale for circular construction."
+          }
+        ],
+        "id": "c1-05-read-intermediate-1"
+      },
+      {
+        "id": "c1-05-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Nachhaltigkeitsanalyse — Teil 2 (Kurznachricht)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Globale Nachhaltigkeit & Stadtplanung\" üben wir heute wichtige Wörter: die Kommune, die Klage, die Ressource, das Ökosystem. Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen. Außerdem sagt man oft: Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+        "questions": [
+          {
+            "id": "c1-05-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\"?",
+            "options": [
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.",
+            "explanation": "\"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\" means \"Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.\"."
+          },
+          {
+            "id": "c1-05-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+            "explanation": "The second sentence states: \"Following several successful environmental cases, the number of international lawsuits against major emitters is growing.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-05-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Nachhaltigkeitsanalyse — Teil 3 (Aushang / Hinweis)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Wichtige Information",
+        "passage": "Hinweis zu \"Globale Nachhaltigkeit & Stadtplanung\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken. Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen. Wichtige Begriffe hierfür sind versiegeln und verpflichten und resilient und in Kraft treten.",
+        "questions": [
+          {
+            "id": "c1-05-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "All appointments are canceled.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.",
+            "explanation": "\"Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.\" translates to \"Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.\"."
+          },
+          {
+            "id": "c1-05-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.",
+            "explanation": "\"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\" means \"Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Verfassungs- und Umweltrecht",
+        "title": "Klimaklagen vor Höchstgerichten: Korrektiv oder Übergriff in die Politik?",
+        "passage": "Seit Verfassungs- und Menschenrechtsgerichte in mehreren europäischen Staaten Regierungen dazu verpflichtet haben, unzureichende Emissionsziele nachzuschärfen, tobt eine Grundsatzdebatte über die Grenzen richterlicher Macht. Befürworter dieser sogenannten Klimaklagen betonen, dass Parlamenten durch kurzfristige Wahlzyklen häufig der Anreiz fehle, die Freiheitsrechte künftiger Generationen gegen heutige Mehrheitsinteressen abzusichern. Griffe die Justiz hier nicht als verfassungsrechtliches Korrektiv ein, würden ökologische Kipppunkte Tatsachen schaffen, die künftige demokratische Spielräume irreversibel einengten. Kritiker hingegen warnen vor einer schleichenden Entmachtung der Legislative: Gerichte verfügten weder über das Mandat noch über die wirtschaftspolitische Expertise, um detaillierte Sektorkürzungen gegen gesellschaftliche Verteilungskonflikte abzuwägen. Würden konkrete Verkehrs- oder Energiemaßnahmen im Gerichtssaal statt im Parlament entschieden, drohe zudem eine gefährliche Delegitimierung demokratischer Kompromissfindung. Genau betrachtet trennen besonnene Urteile jedoch klug zwischen Zweck und Mittel: Sie erzwingen verbindliche Schutzziele als Verfassungsgebot, überlassen die politische Ausgestaltung konkreter Instrumente aber ausdrücklich den gewählten Volksvertretungen.",
+        "questions": [
+          {
+            "id": "c1-05-rd-h1",
+            "prompt": "Why do supporters view climate litigation as a necessary constitutional corrective?",
+            "options": [
+              "Short electoral cycles weaken parliaments' incentive to protect future generations' freedoms.",
+              "Parliaments lack constitutional authority to pass environmental taxes.",
+              "Judges possess superior macroeconomic modeling software.",
+              "Electoral turnout in environmental referenda is zero."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Befürworter dieser sogenannten Klimaklagen betonen, dass Parlamenten durch kurzfristige Wahlzyklen häufig der Anreiz fehle, die Freiheitsrechte künftiger Generationen gegen heutige Mehrheitsinteressen abzusichern.",
+            "explanation": "Short-term election incentives can lead legislatures to defer long-term ecological duties."
+          },
+          {
+            "id": "c1-05-rd-h2",
+            "prompt": "What risk do critics warn against regarding judicial climate rulings?",
+            "options": [
+              "Higher legal fees for energy corporations",
+              "Erosion of legislative legitimacy if courts dictate detailed policy trade-offs without a democratic mandate",
+              "Delayed implementation of municipal bike lanes",
+              "Weakening of international criminal courts"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Gerichte verfügten weder über das Mandat noch über die wirtschaftspolitische Expertise, um detaillierte Sektorkürzungen gegen gesellschaftliche Verteilungskonflikte abzuwägen. Würden konkrete Verkehrs- oder Energiemaßnahmen im Gerichtssaal statt im Parlament entschieden, drohe zudem eine gefährliche Delegitimierung demokratischer Kompromissfindung.",
+            "explanation": "Critics fear judicial overreach into distributive political choices properly settled by elected parliaments."
+          },
+          {
+            "id": "c1-05-rd-h3",
+            "prompt": "How do prudent court rulings resolve the separation-of-powers tension according to the author?",
+            "options": [
+              "By dismissing every climate petition automatically",
+              "By drafting detailed national energy budgets inside the courtroom",
+              "By mandating binding protection goals while leaving specific policy instruments to elected legislatures",
+              "By transferring legislative seats to scientific advisory councils"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Sie erzwingen verbindliche Schutzziele als Verfassungsgebot, überlassen die politische Ausgestaltung konkreter Instrumente aber ausdrücklich den gewählten Volksvertretungen.",
+            "explanation": "Courts uphold constitutional endpoints (ends) while preserving parliamentary discretion over policy tools (means)."
+          },
+          {
+            "id": "c1-05-rd-h4",
+            "prompt": "What irreversible threat would arise without judicial intervention, according to plaintiffs' supporters?",
+            "options": [
+              "Complete abolition of parliamentary elections",
+              "Collapse of municipal water pricing",
+              "Loss of export tariffs in industrial sectors",
+              "Ecological tipping points permanently narrowing future generations' democratic room for maneuver"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Griffe die Justiz hier nicht als verfassungsrechtliches Korrektiv ein, würden ökologische Kipppunkte Tatsachen schaffen, die künftige demokratische Spielräume irreversibel einengten.",
+            "explanation": "Irreversible climate damage forecloses future citizens' practical choices and freedoms."
+          }
+        ],
+        "id": "c1-05-read-hard-1"
+      },
+      {
+        "id": "c1-05-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Verfassungs- und Umweltrecht — Teil 2 (Kurznachricht)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Globale Nachhaltigkeit & Stadtplanung\" üben wir heute wichtige Wörter: die Kommune, die Klage, die Ressource, das Ökosystem. Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen. Außerdem sagt man oft: Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+        "questions": [
+          {
+            "id": "c1-05-read-hard-2-q1",
+            "prompt": "Which statement matches \"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\"?",
+            "options": [
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.",
+            "explanation": "\"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\" means \"Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.\"."
+          },
+          {
+            "id": "c1-05-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+            "explanation": "The second sentence states: \"Following several successful environmental cases, the number of international lawsuits against major emitters is growing.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-05-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Verfassungs- und Umweltrecht — Teil 3 (Aushang / Hinweis)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Wichtige Information",
+        "passage": "Hinweis zu \"Globale Nachhaltigkeit & Stadtplanung\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken. Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen. Wichtige Begriffe hierfür sind versiegeln und verpflichten und resilient und in Kraft treten.",
+        "questions": [
+          {
+            "id": "c1-05-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "All appointments are canceled.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.",
+            "explanation": "\"Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.\" translates to \"Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.\"."
+          },
+          {
+            "id": "c1-05-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.",
+            "explanation": "\"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\" means \"Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Stadtentwicklungsforum",
+        "title": "Umbau versiegelter Quartiere für extreme Sommer",
+        "contextEn": "Urban planner Martina Beck speaks with reporter David Braun during a walkthrough of a newly redesigned inner-city plaza.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "David Braun",
+            "gender": "male",
+            "lineDe": "Frau Beck, auf diesem Platz standen früher vierzig Pkw-Stellplätze auf dunklem Asphalt. Welche unmittelbare Wirkung beobachten Sie nach der Entsiegelung?",
+            "lineEn": "Ms. Beck, forty car parking spaces on dark asphalt used to occupy this square. What immediate effect do you observe after unsealing it?"
+          },
+          {
+            "speaker": "Martina Beck",
+            "gender": "female",
+            "lineDe": "Bereits im ersten Hitzesommer messen wir abends rund drei Grad kühlere Lufttemperaturen, weil die neuen Bäume und Beete gespeichertes Regenwasser verdunsten.",
+            "lineEn": "Already in the first hot summer, we measure air temperatures roughly three degrees cooler in the evening because the new trees and beds evaporate stored rainwater."
+          },
+          {
+            "speaker": "David Braun",
+            "gender": "male",
+            "lineDe": "Gab es denn bei Anwohnern und Geschäften zunächst Widerstand gegen den Wegfall der Parkplätze?",
+            "lineEn": "Was there initially resistance among residents and shops against removing the parking spaces?"
+          },
+          {
+            "speaker": "Martina Beck",
+            "gender": "female",
+            "lineDe": "Durchaus, einige Einzelhändler fürchteten Umsatzeinbußen. Verweilt man jedoch heute unter schattigen Bäumen, steigen die Besucherzahlen in Cafés und Läden spürbar an.",
+            "lineEn": "Certainly, some retailers feared revenue losses. Yet today, as people linger under shady trees, visitor numbers in cafés and shops are rising noticeably."
+          },
+          {
+            "speaker": "David Braun",
+            "gender": "male",
+            "lineDe": "Hätten die Kommunen solche Umbauten früher begonnen, ließen sich wohl auch teure Kanalschäden nach Starkregen eindämmen.",
+            "lineEn": "Had municipalities begun such conversions earlier, expensive sewer damage after heavy rain could probably also have been curbed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-ls-e1",
+            "prompt": "What measurable temperature change did Martina Beck report after unsealing the square?",
+            "options": [
+              "Evening air temperatures dropped by roughly three degrees.",
+              "Midday ground temperatures rose by three degrees.",
+              "Winter temperatures became three degrees warmer.",
+              "No cooling occurred until five years later."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Bereits im ersten Hitzesommer messen wir abends rund drei Grad kühlere Lufttemperaturen",
+            "explanation": "Evaporative cooling from trees and planted beds lowered evening temperatures by ~3°C."
+          },
+          {
+            "id": "c1-05-ls-e2",
+            "prompt": "Why did local shopkeepers initially oppose the project?",
+            "options": [
+              "They disliked planting shade trees.",
+              "They feared losing revenue after the removal of parking spots.",
+              "They were forced to pay the entire construction bill.",
+              "They wanted wider delivery lanes for heavy trucks."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Durchaus, einige Einzelhändler fürchteten Umsatzeinbußen.",
+            "explanation": "Retailers worried that fewer car spaces would hurt customer turnout."
+          },
+          {
+            "id": "c1-05-ls-e3",
+            "prompt": "How did foot traffic actually develop after the redesign?",
+            "options": [
+              "Shops had to close during the summer months.",
+              "Pedestrians avoided the square completely.",
+              "Visitor numbers in cafés and stores increased noticeably thanks to shaded seating.",
+              "Only commuters passed through without stopping."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Verweilt man jedoch heute unter schattigen Bäumen, steigen die Besucherzahlen in Cafés und Läden spürbar an.",
+            "explanation": "Pleasant shaded public space attracted more pedestrians and boosted local businesses."
+          },
+          {
+            "id": "c1-05-ls-e4",
+            "prompt": "What additional benefit does David Braun highlight at the end?",
+            "options": [
+              "Higher municipal parking fine revenues",
+              "Faster inner-city car commutes",
+              "Reduced property taxes for commercial landlords",
+              "Curbing costly storm-sewer damage after heavy rainfall"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "ließen sich wohl auch teure Kanalschäden nach Starkregen eindämmen.",
+            "explanation": "Permeable squares absorb cloudbursts and relieve overwhelmed drainage systems."
+          }
+        ],
+        "id": "c1-05-listen-easy-1"
+      },
+      {
+        "id": "c1-05-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Stadtentwicklungsforum — Teil 2 (Gespräch)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Global Sustainability & Urban Design.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.",
+            "lineEn": "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+            "lineEn": "Following several successful environmental cases, the number of international lawsuits against major emitters is growing."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\"."
+          },
+          {
+            "id": "c1-05-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-05-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Stadtentwicklungsforum — Teil 3 (Ansage / Nachricht)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Sprachnachricht",
+        "contextEn": "Short audio message on Global Sustainability & Urban Design.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.",
+            "lineEn": "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.",
+            "lineEn": "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "The museum opens at midnight.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.\"."
+          },
+          {
+            "id": "c1-05-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "No food is allowed.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Fachgespräch Bauwirtschaft",
+        "title": "Graue Energie, Materialpässe und Rückbaupflicht",
+        "contextEn": "Moderator Martin Kurz speaks with architect Dr. Jan Peters and contractor Sandra Vogel about circular construction obligations.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Martin Kurz",
+            "gender": "male",
+            "lineDe": "Herr Dr. Peters, weshalb fordern Architekten heute, bestehende Gebäude möglichst lange umzubauen, statt neu zu errichten?",
+            "lineEn": "Dr. Peters, why do architects today demand converting existing buildings for as long as possible rather than building anew?"
+          },
+          {
+            "speaker": "Dr. Jan Peters",
+            "gender": "male",
+            "lineDe": "Reißt man ein intaktes Bürohaus ab, vernichtet man all die graue Energie, die einst in Zement und Stahl steckte – und setzt beim Neubau sofort wieder gewaltige Emissionen frei.",
+            "lineEn": "If one demolishes an intact office building, one destroys all the embodied energy once invested in cement and steel—and immediately releases huge emissions again during new construction."
+          },
+          {
+            "speaker": "Sandra Vogel",
+            "gender": "female",
+            "lineDe": "Dem stimme ich im Grundsatz zu, doch bei maroder Bausubstanz bleibt manchmal nur der Rückbau. Entscheidend ist, dass wir dabei Materialien sortenrein gewinnen.",
+            "lineEn": "I agree in principle, yet with dilapidated fabric sometimes only deconstruction remains. What matters is recovering materials cleanly sorted in the process."
+          },
+          {
+            "speaker": "Martin Kurz",
+            "gender": "male",
+            "lineDe": "Frau Vogel, was verhindert in Ihrem Bauunternehmen bislang den routinemäßigen Einsatz gebrauchter Träger oder Fenster?",
+            "lineEn": "Ms. Vogel, what has so far prevented routine use of salvaged beams or windows in your construction firm?"
+          },
+          {
+            "speaker": "Sandra Vogel",
+            "gender": "female",
+            "lineDe": "Vor allem unklare Gewährleistungsregeln und hohe Lagerkosten. Solange frischer Baustoff billiger ist als geprüfte Gebrauchtware, rechnet sich die Kreislaufwirtschaft betriebswirtschaftlich kaum.",
+            "lineEn": "Above all, unclear warranty rules and high storage costs. As long as fresh building material is cheaper than inspected salvaged goods, the circular economy barely pays off financially."
+          },
+          {
+            "speaker": "Dr. Jan Peters",
+            "gender": "male",
+            "lineDe": "Genau deshalb braucht die Branche einheitliche Materialpässe und eine echte CO2-Bepreisung von Primärbaustoffen – sonst verpuffen alle freiwilligen Appelle.",
+            "lineEn": "That is precisely why the sector needs uniform material passports and genuine carbon pricing on virgin materials—otherwise all voluntary appeals fizzle out."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-ls-i1",
+            "prompt": "Why does Dr. Peters warn against demolishing intact buildings?",
+            "options": [
+              "It destroys embodied energy in existing materials and causes massive new-build emissions.",
+              "Demolition equipment violates urban noise laws.",
+              "Architects lose historical design awards.",
+              "Steel beams cannot be transported by truck."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Reißt man ein intaktes Bürohaus ab, vernichtet man all die graue Energie, die einst in Zement und Stahl steckte – und setzt beim Neubau sofort wieder gewaltige Emissionen frei.",
+            "explanation": "Demolition wastes embodied energy and doubles carbon emissions via replacement construction."
+          },
+          {
+            "id": "c1-05-ls-i2",
+            "prompt": "What does Sandra Vogel emphasize when older structures cannot be saved?",
+            "options": [
+              "Burning timber components for heating",
+              "Recovering building materials cleanly sorted by type",
+              "Burying crushed concrete in rural landfills",
+              "Leaving structural shells abandoned"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Entscheidend ist, dass wir dabei Materialien sortenrein gewinnen.",
+            "explanation": "Selective deconstruction preserves pure material streams for high-value reuse."
+          },
+          {
+            "id": "c1-05-ls-i3",
+            "prompt": "What holds Sandra Vogel's firm back from routinely reusing salvaged elements?",
+            "options": [
+              "Lack of qualified crane operators",
+              "Consumer preference for plastic windows",
+              "Unclear warranty liability, storage expenses, and cheaper virgin materials",
+              "Complete prohibition on recycled steel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Vor allem unklare Gewährleistungsregeln und hohe Lagerkosten. Solange frischer Baustoff billiger ist als geprüfte Gebrauchtware, rechnet sich die Kreislaufwirtschaft betriebswirtschaftlich kaum.",
+            "explanation": "Warranty liability, logistics costs, and low virgin material prices make reuse uneconomical."
+          },
+          {
+            "id": "c1-05-ls-i4",
+            "prompt": "What structural measures does Dr. Peters propose to overcome voluntary inertia?",
+            "options": [
+              "Subsidizing primary cement factories",
+              "Banning renovations of historic office buildings",
+              "Exempting contractors from building safety norms",
+              "Uniform material passports combined with carbon pricing for virgin materials"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Genau deshalb braucht die Branche einheitliche Materialpässe und eine echte CO2-Bepreisung von Primärbaustoffen",
+            "explanation": "Digital tracking and internalizing carbon costs shift incentives toward circular reuse."
+          }
+        ],
+        "id": "c1-05-listen-intermediate-1"
+      },
+      {
+        "id": "c1-05-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Fachgespräch Bauwirtschaft — Teil 2 (Gespräch)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Global Sustainability & Urban Design.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.",
+            "lineEn": "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+            "lineEn": "Following several successful environmental cases, the number of international lawsuits against major emitters is growing."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\"."
+          },
+          {
+            "id": "c1-05-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-05-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Fachgespräch Bauwirtschaft — Teil 3 (Ansage / Nachricht)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Sprachnachricht",
+        "contextEn": "Short audio message on Global Sustainability & Urban Design.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.",
+            "lineEn": "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.",
+            "lineEn": "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "The museum opens at midnight.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.\"."
+          },
+          {
+            "id": "c1-05-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "No food is allowed.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Juristisches Streitgespräch",
+        "title": "Klimaklagen: Verfassungsauftrag oder Verschiebung der Gewaltenteilung?",
+        "contextEn": "Environmental law scholar Prof. Dr. Beate Krug debates constitutional lawyer Dr. Thomas Weiß on court-mandated climate action.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Dr. Thomas Weiß",
+            "gender": "male",
+            "lineDe": "Frau Kollegin Krug, wenn Gerichte detaillierte Treibhausgasbudgets anmahnen, greifen sie in politische Prioritäten ein, die eigentlich vom gewählten Parlament verantwortet werden müssen.",
+            "lineEn": "Colleague Krug, when courts demand detailed greenhouse-gas budgets, they intervene in political priorities that actually must be answered for by the elected parliament."
+          },
+          {
+            "speaker": "Prof. Dr. Beate Krug",
+            "gender": "female",
+            "lineDe": "Verstieße ein Gesetz nicht gegen grundrechtliche Schutzpflichten, gäbe es auch keinen Anlass für eine Klage. Gerichte schreiben jedoch keine Tempolimits vor, sondern erinnern an verfassungsrechtliche Leitplanken.",
+            "lineEn": "Were a statute not violating fundamental-rights protection duties, there would be no cause for a lawsuit either. Courts, however, do not prescribe speed limits, but remind lawmakers of constitutional guardrails."
+          },
+          {
+            "speaker": "Dr. Thomas Weiß",
+            "gender": "male",
+            "lineDe": "Dennoch entsteht ein gefährlicher Druck auf die Legislative: Werden Abgeordnete zu bloßen Vollzugsorganen richterlicher Prognosen, leidet am Ende das Vertrauen in demokratische Wahlen.",
+            "lineEn": "Nevertheless, dangerous pressure arises on the legislature: if lawmakers become mere execution organs of judicial forecasts, trust in democratic elections ultimately suffers."
+          },
+          {
+            "speaker": "Prof. Dr. Beate Krug",
+            "gender": "female",
+            "lineDe": "Umgekehrt gilt dasselbe: Würde eine Generation die Lebensgrundlagen der nächsten schrankenlos verbrauchen, blieben künftige Parlamente de facto handlungsunfähig – Freiheit heute darf Freiheit morgen nicht ersticken.",
+            "lineEn": "Conversely, the same holds: were one generation to consume the existential foundations of the next without limit, future parliaments would remain de facto unable to act—freedom today must not suffocate freedom tomorrow."
+          },
+          {
+            "speaker": "Dr. Thomas Weiß",
+            "gender": "male",
+            "lineDe": "Ein starkes Prinzip – solange Höchstgerichte sich streng darauf beschränken, den verfassungsrechtlichen Rahmen abzustecken, statt selbst Konjunktur- und Steuerpolitik zu betreiben.",
+            "lineEn": "A strong principle—as long as supreme courts strictly confine themselves to marking out the constitutional framework rather than conducting fiscal and economic policy themselves."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-ls-h1",
+            "prompt": "What constitutional concern does Dr. Weiß raise at the start?",
+            "options": [
+              "Court orders on emissions intrude on political priorities belonging to elected parliaments.",
+              "Judges lack access to climate scientific reports.",
+              "Lawsuits take too long to reach appellate panels.",
+              "Environmental agencies receive excessive funding."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "wenn Gerichte detaillierte Treibhausgasbudgets anmahnen, greifen sie in politische Prioritäten ein, die eigentlich vom gewählten Parlament verantwortet werden müssen.",
+            "explanation": "Weiß worries courts displace legislative accountability over policy trade-offs."
+          },
+          {
+            "id": "c1-05-ls-h2",
+            "prompt": "How does Prof. Krug defend judicial intervention?",
+            "options": [
+              "Courts replace traffic laws with direct decrees.",
+              "Courts act only when statutes breach fundamental rights duties, enforcing guardrails rather than specific measures.",
+              "Judges stand for national election every four years.",
+              "Parliaments asked judges to draft tax policy."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Gerichte schreiben jedoch keine Tempolimits vor, sondern erinnern an verfassungsrechtliche Leitplanken.",
+            "explanation": "Krug distinguishes enforcing constitutional boundaries from prescribing specific regulations."
+          },
+          {
+            "id": "c1-05-ls-h3",
+            "prompt": "What intergenerational argument does Prof. Krug advance?",
+            "options": [
+              "Future citizens should vote in current elections.",
+              "Constitutions must be rewritten every decade.",
+              "Unchecked resource exhaustion today would paralyze future parliaments and suffocate tomorrow's freedom.",
+              "Economic growth matters more than constitutional guardrails."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Würde eine Generation die Lebensgrundlagen der nächsten schrankenlos verbrauchen, blieben künftige Parlamente de facto handlungsunfähig – Freiheit heute darf Freiheit morgen nicht ersticken.",
+            "explanation": "Intergenerational justice preserves the material basis for future democratic freedom."
+          },
+          {
+            "id": "c1-05-ls-h4",
+            "prompt": "On what condition does Dr. Weiß acknowledge Prof. Krug's principle?",
+            "options": [
+              "If climate lawsuits are restricted to private corporations",
+              "If parliament abolishes constitutional review",
+              "If courts lower greenhouse-gas targets",
+              "If supreme courts strictly limit themselves to setting constitutional boundaries without running fiscal policy"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "solange Höchstgerichte sich streng darauf beschränken, den verfassungsrechtlichen Rahmen abzustecken, statt selbst Konjunktur- und Steuerpolitik zu betreiben.",
+            "explanation": "He accepts constitutional guardrails provided courts refrain from detailed fiscal governance."
+          }
+        ],
+        "id": "c1-05-listen-hard-1"
+      },
+      {
+        "id": "c1-05-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Juristisches Streitgespräch — Teil 2 (Gespräch)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Global Sustainability & Urban Design.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.",
+            "lineEn": "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+            "lineEn": "Following several successful environmental cases, the number of international lawsuits against major emitters is growing."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Ohne ausreichende Fördermittel des Bundes kann kaum eine Kommune ihre Wärmeversorgung zügig umbauen.\"."
+          },
+          {
+            "id": "c1-05-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Following several successful environmental cases, the number of international lawsuits against major emitters is growing.",
+              "Without sufficient federal funding, hardly any municipality can rapidly convert its heating supply.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-05-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Juristisches Streitgespräch — Teil 3 (Ansage / Nachricht)",
+        "title": "Globale Nachhaltigkeit & Stadtplanung: Sprachnachricht",
+        "contextEn": "Short audio message on Global Sustainability & Urban Design.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.",
+            "lineEn": "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.",
+            "lineEn": "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-05-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "The museum opens at midnight.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Flächen mit Asphalt zu versiegeln verschärft sowohl sommerliche Hitzeinseln als auch Starkregenrisiken.\"."
+          },
+          {
+            "id": "c1-05-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Sealing land with asphalt exacerbates both summer heat islands and heavy-rain risks.",
+              "No food is allowed.",
+              "Constitutional courts can obligate legislatures to submit binding reduction pathways for greenhouse gases.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Verfassungsgerichte können Gesetzgeber darauf verpflichten, verbindliche Reduktionspfade für Treibhausgase vorzulegen.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Kommunaler Maßnahmenvorschlag",
+        "scenarioEn": "Write a C1 policy proposal explaining how municipalities should transform sealed city districts into heat-resilient sponge neighborhoods.",
+        "promptDe": "Skizzieren Sie die Folgen stark versiegelter Innenstädte bei Extremwetter und schlagen Sie umsetzbare Maßnahmen vor, wie Kommunen Wohnquartiere klimaresilient umgestalten können.",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-e-p1",
+            "labelEn": "Explain dual hazard of sealed surfaces (heat & flooding)",
+            "keywordsDe": [
+              "versiegel",
+              "hitze",
+              "starkregen",
+              "asphalt"
+            ]
+          },
+          {
+            "id": "c1-05-wr-e-p2",
+            "labelEn": "Propose concrete sponge-city measures",
+            "keywordsDe": [
+              "entsiegelung",
+              "schwammstadt",
+              "dachbegrünung",
+              "bäume",
+              "verdunst"
+            ]
+          },
+          {
+            "id": "c1-05-wr-e-p3",
+            "labelEn": "Address space conflicts & municipal financing",
+            "keywordsDe": [
+              "kommune",
+              "parkplätze",
+              "fördermittel",
+              "resilient"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "maxWords": 195,
+        "targetConnectors": [
+          "infolgedessen",
+          "sodass",
+          "allerdings",
+          "folglich"
+        ],
+        "modelAnswerDe": "Angesichts häufigerer Hitzesommer geraten dicht bebaute Innenstädte zunehmend an ihre ökologischen Belastungsgrenzen. Versiegeln Kommunen weite Straßenräume mit dunklem Asphalt, speichert der Untergrund tagsüber immense Wärme; infolgedessen kühlen Wohnquartiere nachts kaum noch ab, sodass ältere und chronisch kranke Menschen erheblich unter Kreislaufbelastungen leiden. Zugleich kann Wasser bei plötzlichem Starkregen nicht versickern und überlastet regelmäßig die städtische Kanalisation. Abhilfe verspricht der gezielte Umbau nach dem Prinzip der Schwammstadt: Werden versiegelte Parkplätze reduziert, wasserdurchlässige Beläge verlegt sowie Dachbegrünung und schattige Bäume gefördert, verdunstet gespeichertes Regenwasser genau dann, wenn Kühlung am dringendsten gebraucht wird. Allerdings scheitern entsprechende Vorhaben häufig an knappen kommunalen Haushalten und harten Nutzungskonflikten um knappe Verkehrsflächen. Folglich sollte eine Kommune Pilotstraßen frühzeitig gemeinsam mit dem lokalen Gewerbe planen und auf verlässliche staatliche Fördermittel zurückgreifen, um Wohnviertel dauerhaft resilient zu gestalten.",
+        "id": "c1-05-write-easy-1"
+      },
+      {
+        "id": "c1-05-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Kommunaler Maßnahmenvorschlag — Aufgabe 2",
+        "scenarioEn": "Write a C1 policy proposal explaining how municipalities should transform sealed city districts into heat-resilient sponge neighborhoods. (Variation 2: include \"lawsuit, legal claim\")",
+        "promptDe": "Skizzieren Sie die Folgen stark versiegelter Innenstädte bei Extremwetter und schlagen Sie umsetzbare Maßnahmen vor, wie Kommunen Wohnquartiere klimaresilient umgestalten können.\nZusatzpunkt: Verwenden Sie das Wort \"Klage\" (lawsuit, legal claim).",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-e-p1",
+            "labelEn": "Explain dual hazard of sealed surfaces (heat & flooding)",
+            "keywordsDe": [
+              "versiegel",
+              "hitze",
+              "starkregen",
+              "asphalt"
+            ]
+          },
+          {
+            "id": "c1-05-wr-e-p2",
+            "labelEn": "Propose concrete sponge-city measures",
+            "keywordsDe": [
+              "entsiegelung",
+              "schwammstadt",
+              "dachbegrünung",
+              "bäume",
+              "verdunst"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Klage\" (lawsuit, legal claim) in context",
+            "keywordsDe": [
+              "klage",
+              "versiegel",
+              "hitze",
+              "starkregen",
+              "asphalt"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "infolgedessen",
+          "sodass",
+          "allerdings",
+          "folglich"
+        ],
+        "modelAnswerDe": "Angesichts häufigerer Hitzesommer geraten dicht bebaute Innenstädte zunehmend an ihre ökologischen Belastungsgrenzen. Versiegeln Kommunen weite Straßenräume mit dunklem Asphalt, speichert der Untergrund tagsüber immense Wärme; infolgedessen kühlen Wohnquartiere nachts kaum noch ab, sodass ältere und chronisch kranke Menschen erheblich unter Kreislaufbelastungen leiden. Zugleich kann Wasser bei plötzlichem Starkregen nicht versickern und überlastet regelmäßig die städtische Kanalisation. Abhilfe verspricht der gezielte Umbau nach dem Prinzip der Schwammstadt: Werden versiegelte Parkplätze reduziert, wasserdurchlässige Beläge verlegt sowie Dachbegrünung und schattige Bäume gefördert, verdunstet gespeichertes Regenwasser genau dann, wenn Kühlung am dringendsten gebraucht wird. Allerdings scheitern entsprechende Vorhaben häufig an knappen kommunalen Haushalten und harten Nutzungskonflikten um knappe Verkehrsflächen. Folglich sollte eine Kommune Pilotstraßen frühzeitig gemeinsam mit dem lokalen Gewerbe planen und auf verlässliche staatliche Fördermittel zurückgreifen, um Wohnviertel dauerhaft resilient zu gestalten. Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten."
+      },
+      {
+        "id": "c1-05-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Kommunaler Maßnahmenvorschlag — Aufgabe 3",
+        "scenarioEn": "Write a C1 policy proposal explaining how municipalities should transform sealed city districts into heat-resilient sponge neighborhoods. (Variation 3: include \"resource\")",
+        "promptDe": "Skizzieren Sie die Folgen stark versiegelter Innenstädte bei Extremwetter und schlagen Sie umsetzbare Maßnahmen vor, wie Kommunen Wohnquartiere klimaresilient umgestalten können.\nZusatzpunkt: Verwenden Sie das Wort \"Ressource\" (resource).",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-e-p1",
+            "labelEn": "Explain dual hazard of sealed surfaces (heat & flooding)",
+            "keywordsDe": [
+              "versiegel",
+              "hitze",
+              "starkregen",
+              "asphalt"
+            ]
+          },
+          {
+            "id": "c1-05-wr-e-p2",
+            "labelEn": "Propose concrete sponge-city measures",
+            "keywordsDe": [
+              "entsiegelung",
+              "schwammstadt",
+              "dachbegrünung",
+              "bäume",
+              "verdunst"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Ressource\" (resource) in context",
+            "keywordsDe": [
+              "ressource",
+              "versiegel",
+              "hitze",
+              "starkregen",
+              "asphalt"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "infolgedessen",
+          "sodass",
+          "allerdings",
+          "folglich"
+        ],
+        "modelAnswerDe": "Angesichts häufigerer Hitzesommer geraten dicht bebaute Innenstädte zunehmend an ihre ökologischen Belastungsgrenzen. Versiegeln Kommunen weite Straßenräume mit dunklem Asphalt, speichert der Untergrund tagsüber immense Wärme; infolgedessen kühlen Wohnquartiere nachts kaum noch ab, sodass ältere und chronisch kranke Menschen erheblich unter Kreislaufbelastungen leiden. Zugleich kann Wasser bei plötzlichem Starkregen nicht versickern und überlastet regelmäßig die städtische Kanalisation. Abhilfe verspricht der gezielte Umbau nach dem Prinzip der Schwammstadt: Werden versiegelte Parkplätze reduziert, wasserdurchlässige Beläge verlegt sowie Dachbegrünung und schattige Bäume gefördert, verdunstet gespeichertes Regenwasser genau dann, wenn Kühlung am dringendsten gebraucht wird. Allerdings scheitern entsprechende Vorhaben häufig an knappen kommunalen Haushalten und harten Nutzungskonflikten um knappe Verkehrsflächen. Folglich sollte eine Kommune Pilotstraßen frühzeitig gemeinsam mit dem lokalen Gewerbe planen und auf verlässliche staatliche Fördermittel zurückgreifen, um Wohnviertel dauerhaft resilient zu gestalten. Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Analytischer Fachbeitrag",
+        "scenarioEn": "Write a C1 report advocating binding circular-economy standards in public construction tenders.",
+        "promptDe": "Obwohl der Bausektor enorme Ressourcen verbraucht, werden Abbruchmaterialien meist nur minderwertig geschreddert. Analysieren Sie Hürden echter Kreislaufwirtschaft und begründen Sie verbindliche Quoten bei öffentlichen Bauvorhaben.",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-i-p1",
+            "labelEn": "Critique current downcycling & loss of embodied energy",
+            "keywordsDe": [
+              "ressourcen",
+              "graue energie",
+              "kreislaufwirtschaft",
+              "abbruch"
+            ]
+          },
+          {
+            "id": "c1-05-wr-i-p2",
+            "labelEn": "Identify warranty, certification & raw-material price barriers",
+            "keywordsDe": [
+              "gewährleistung",
+              "zertifizier",
+              "materialpass",
+              "primärrohstoff"
+            ]
+          },
+          {
+            "id": "c1-05-wr-i-p3",
+            "labelEn": "Argue for mandatory public circularity quotas",
+            "keywordsDe": [
+              "verpflichten",
+              "ausschreibung",
+              "quote",
+              "in kraft treten"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 225,
+        "targetConnectors": [
+          "solange",
+          "hingegen",
+          "deshalb",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Obwohl die Bauwirtschaft weltweit gewaltige Mengen an primären Ressourcen verschlingt, dominiert in der täglichen Praxis nach wie vor lineares Wirtschaften. Wird ein bestehendes Gebäude vorschnell abgerissen, geht nicht nur die gesamte darin gebundene graue Energie verloren, sondern potenziell verwertbare Bauteile landen geschreddert als minderwertiger Füllstoff im Straßenbau. Echte Kreislaufwirtschaft hingegen setzt darauf, Tragelemente mechanisch lösbar zu verschrauben und sämtliche verbauten Stoffe lückenlos in einem digitalen Materialpass festzuhalten. Solange jedoch Primärrohstoffe wie Sand und Kies künstlich billig verfügbar bleiben und unklare Gewährleistungsregeln die Zertifizierung gebrauchter Stahlträger oder Ziegel verteuern, lohnt sich ein behutsamer selektiver Rückbau für private Firmen kaum. Deshalb genügt es keinesfalls, bloß auf freiwillige Selbstverpflichtungen der Branche zu hoffen. Demzufolge sollte der Gesetzgeber Bauherren bei Neubauten frühzeitig auf Rückbaubarkeit verpflichten und sicherstellen, dass verbindliche Quoten für geprüfte Recyclingbaustoffe in öffentlichen Ausschreibungen rasch in Kraft treten. Erst verlässliche Nachfrage im großen Maßstab senkt Prüfkosten spürbar und macht zirkuläres Bauen wettbewerbsfähig.",
+        "id": "c1-05-write-intermediate-1"
+      },
+      {
+        "id": "c1-05-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Analytischer Fachbeitrag — Aufgabe 2",
+        "scenarioEn": "Write a C1 report advocating binding circular-economy standards in public construction tenders. (Variation 2: include \"lawsuit, legal claim\")",
+        "promptDe": "Obwohl der Bausektor enorme Ressourcen verbraucht, werden Abbruchmaterialien meist nur minderwertig geschreddert. Analysieren Sie Hürden echter Kreislaufwirtschaft und begründen Sie verbindliche Quoten bei öffentlichen Bauvorhaben.\nZusatzpunkt: Verwenden Sie das Wort \"Klage\" (lawsuit, legal claim).",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-i-p1",
+            "labelEn": "Critique current downcycling & loss of embodied energy",
+            "keywordsDe": [
+              "ressourcen",
+              "graue energie",
+              "kreislaufwirtschaft",
+              "abbruch"
+            ]
+          },
+          {
+            "id": "c1-05-wr-i-p2",
+            "labelEn": "Identify warranty, certification & raw-material price barriers",
+            "keywordsDe": [
+              "gewährleistung",
+              "zertifizier",
+              "materialpass",
+              "primärrohstoff"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Klage\" (lawsuit, legal claim) in context",
+            "keywordsDe": [
+              "klage",
+              "ressourcen",
+              "graue energie",
+              "kreislaufwirtschaft",
+              "abbruch"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "solange",
+          "hingegen",
+          "deshalb",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Obwohl die Bauwirtschaft weltweit gewaltige Mengen an primären Ressourcen verschlingt, dominiert in der täglichen Praxis nach wie vor lineares Wirtschaften. Wird ein bestehendes Gebäude vorschnell abgerissen, geht nicht nur die gesamte darin gebundene graue Energie verloren, sondern potenziell verwertbare Bauteile landen geschreddert als minderwertiger Füllstoff im Straßenbau. Echte Kreislaufwirtschaft hingegen setzt darauf, Tragelemente mechanisch lösbar zu verschrauben und sämtliche verbauten Stoffe lückenlos in einem digitalen Materialpass festzuhalten. Solange jedoch Primärrohstoffe wie Sand und Kies künstlich billig verfügbar bleiben und unklare Gewährleistungsregeln die Zertifizierung gebrauchter Stahlträger oder Ziegel verteuern, lohnt sich ein behutsamer selektiver Rückbau für private Firmen kaum. Deshalb genügt es keinesfalls, bloß auf freiwillige Selbstverpflichtungen der Branche zu hoffen. Demzufolge sollte der Gesetzgeber Bauherren bei Neubauten frühzeitig auf Rückbaubarkeit verpflichten und sicherstellen, dass verbindliche Quoten für geprüfte Recyclingbaustoffe in öffentlichen Ausschreibungen rasch in Kraft treten. Erst verlässliche Nachfrage im großen Maßstab senkt Prüfkosten spürbar und macht zirkuläres Bauen wettbewerbsfähig. Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten."
+      },
+      {
+        "id": "c1-05-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Analytischer Fachbeitrag — Aufgabe 3",
+        "scenarioEn": "Write a C1 report advocating binding circular-economy standards in public construction tenders. (Variation 3: include \"resource\")",
+        "promptDe": "Obwohl der Bausektor enorme Ressourcen verbraucht, werden Abbruchmaterialien meist nur minderwertig geschreddert. Analysieren Sie Hürden echter Kreislaufwirtschaft und begründen Sie verbindliche Quoten bei öffentlichen Bauvorhaben.\nZusatzpunkt: Verwenden Sie das Wort \"Ressource\" (resource).",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-i-p1",
+            "labelEn": "Critique current downcycling & loss of embodied energy",
+            "keywordsDe": [
+              "ressourcen",
+              "graue energie",
+              "kreislaufwirtschaft",
+              "abbruch"
+            ]
+          },
+          {
+            "id": "c1-05-wr-i-p2",
+            "labelEn": "Identify warranty, certification & raw-material price barriers",
+            "keywordsDe": [
+              "gewährleistung",
+              "zertifizier",
+              "materialpass",
+              "primärrohstoff"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Ressource\" (resource) in context",
+            "keywordsDe": [
+              "ressource",
+              "ressourcen",
+              "graue energie",
+              "kreislaufwirtschaft",
+              "abbruch"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "solange",
+          "hingegen",
+          "deshalb",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Obwohl die Bauwirtschaft weltweit gewaltige Mengen an primären Ressourcen verschlingt, dominiert in der täglichen Praxis nach wie vor lineares Wirtschaften. Wird ein bestehendes Gebäude vorschnell abgerissen, geht nicht nur die gesamte darin gebundene graue Energie verloren, sondern potenziell verwertbare Bauteile landen geschreddert als minderwertiger Füllstoff im Straßenbau. Echte Kreislaufwirtschaft hingegen setzt darauf, Tragelemente mechanisch lösbar zu verschrauben und sämtliche verbauten Stoffe lückenlos in einem digitalen Materialpass festzuhalten. Solange jedoch Primärrohstoffe wie Sand und Kies künstlich billig verfügbar bleiben und unklare Gewährleistungsregeln die Zertifizierung gebrauchter Stahlträger oder Ziegel verteuern, lohnt sich ein behutsamer selektiver Rückbau für private Firmen kaum. Deshalb genügt es keinesfalls, bloß auf freiwillige Selbstverpflichtungen der Branche zu hoffen. Demzufolge sollte der Gesetzgeber Bauherren bei Neubauten frühzeitig auf Rückbaubarkeit verpflichten und sicherstellen, dass verbindliche Quoten für geprüfte Recyclingbaustoffe in öffentlichen Ausschreibungen rasch in Kraft treten. Erst verlässliche Nachfrage im großen Maßstab senkt Prüfkosten spürbar und macht zirkuläres Bauen wettbewerbsfähig. Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Rechts- und Umweltpolitische Erörterung",
+        "scenarioEn": "Write a rigorous Goethe C1 essay evaluating whether climate litigation against states strengthens constitutional protection or encroaches on parliamentary democracy.",
+        "promptDe": "Verfassungsgerichte verpflichten Staaten zunehmend zu ambitionierterem Klimaschutz. Stellen solche Klagen ein notwendiges Korrektiv zum Schutz künftiger Generationen dar oder gefährden sie die demokratische Gewaltenteilung?",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-h-p1",
+            "labelEn": "Present plaintiffs' intergenerational-freedom argument",
+            "keywordsDe": [
+              "klagen",
+              "generationen",
+              "freiheitsrecht",
+              "kipppunkt",
+              "schutzpflicht"
+            ]
+          },
+          {
+            "id": "c1-05-wr-h-p2",
+            "labelEn": "Present critics' separation-of-powers objection",
+            "keywordsDe": [
+              "gewaltenteilung",
+              "parlament",
+              "mandat",
+              "legislative",
+              "verteilung"
+            ]
+          },
+          {
+            "id": "c1-05-wr-h-p3",
+            "labelEn": "Synthesize ends vs means constitutional distinction",
+            "keywordsDe": [
+              "leitplanken",
+              "verpflichten",
+              "ausgestaltung",
+              "mittel"
+            ]
+          }
+        ],
+        "minWords": 170,
+        "maxWords": 255,
+        "targetConnectors": [
+          "wenngleich",
+          "andernfalls",
+          "allerdings",
+          "insofern"
+        ],
+        "modelAnswerDe": "Die Frage, wie weit gerichtliche Kontrolle in der Klimapolitik reichen darf, berührt unmittelbar das empfindliche Kernverhältnis von Grundrechtsschutz und demokratischer Selbstbestimmung. Einerseits gründen erfolgreiche Klimaklagen auf der verfassungsrechtlich überzeugenden Einsicht, dass kurzfristige Wahlzyklen Parlamente allzu oft dazu verleiten, schmerzhafte Reduktionslasten in spätere Jahrzehnte zu verschieben. Würde die Justiz hier keine intertemporalen Schutzpflichten anmahnen, könnten unumkehrbare ökologische Kipppunkte Tatsachen schaffen, welche die Freiheitsrechte künftiger Generationen unwiederbringlich beschneiden; andernfalls verliere Verfassungsrecht seinen zeitübergreifenden Schutzauftrag gegenüber heute noch nicht stimmberechtigten Bürgern. Wenngleich diese Begründung schwer wiegt, geben Kritiker berechtigt zu bedenken, dass Richterinnen weder über ein direktes demokratisches Mandat noch über das wirtschaftspolitische Instrumentarium verfügen, um gesellschaftliche Verteilungskonflikte im Detail auszutarieren. Allerdings verliert die Gewaltenteilung ihre Balance nur dort, wo Gerichte selbst konkrete Steuern, Tempolimits oder Subventionen vorschreiben würden. Insofern erweist sich eine klare Aufgabenverteilung zwischen verbindlichem Zweck und politischem Mittel als tragfähig: Höchstgerichte dürfen Gesetzgeber verbindlich auf verfassungsrechtliche Leitplanken und messbare Schutzziele verpflichten, müssen die konkrete Ausgestaltung der Maßnahmen aber strikt dem gewählten Parlament überlassen.",
+        "id": "c1-05-write-hard-1"
+      },
+      {
+        "id": "c1-05-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Rechts- und Umweltpolitische Erörterung — Aufgabe 2",
+        "scenarioEn": "Write a rigorous Goethe C1 essay evaluating whether climate litigation against states strengthens constitutional protection or encroaches on parliamentary democracy. (Variation 2: include \"lawsuit, legal claim\")",
+        "promptDe": "Verfassungsgerichte verpflichten Staaten zunehmend zu ambitionierterem Klimaschutz. Stellen solche Klagen ein notwendiges Korrektiv zum Schutz künftiger Generationen dar oder gefährden sie die demokratische Gewaltenteilung?\nZusatzpunkt: Verwenden Sie das Wort \"Klage\" (lawsuit, legal claim).",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-h-p1",
+            "labelEn": "Present plaintiffs' intergenerational-freedom argument",
+            "keywordsDe": [
+              "klagen",
+              "generationen",
+              "freiheitsrecht",
+              "kipppunkt",
+              "schutzpflicht"
+            ]
+          },
+          {
+            "id": "c1-05-wr-h-p2",
+            "labelEn": "Present critics' separation-of-powers objection",
+            "keywordsDe": [
+              "gewaltenteilung",
+              "parlament",
+              "mandat",
+              "legislative",
+              "verteilung"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Klage\" (lawsuit, legal claim) in context",
+            "keywordsDe": [
+              "klage",
+              "klagen",
+              "generationen",
+              "freiheitsrecht",
+              "kipppunkt",
+              "schutzpflicht"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "wenngleich",
+          "andernfalls",
+          "allerdings",
+          "insofern"
+        ],
+        "modelAnswerDe": "Die Frage, wie weit gerichtliche Kontrolle in der Klimapolitik reichen darf, berührt unmittelbar das empfindliche Kernverhältnis von Grundrechtsschutz und demokratischer Selbstbestimmung. Einerseits gründen erfolgreiche Klimaklagen auf der verfassungsrechtlich überzeugenden Einsicht, dass kurzfristige Wahlzyklen Parlamente allzu oft dazu verleiten, schmerzhafte Reduktionslasten in spätere Jahrzehnte zu verschieben. Würde die Justiz hier keine intertemporalen Schutzpflichten anmahnen, könnten unumkehrbare ökologische Kipppunkte Tatsachen schaffen, welche die Freiheitsrechte künftiger Generationen unwiederbringlich beschneiden; andernfalls verliere Verfassungsrecht seinen zeitübergreifenden Schutzauftrag gegenüber heute noch nicht stimmberechtigten Bürgern. Wenngleich diese Begründung schwer wiegt, geben Kritiker berechtigt zu bedenken, dass Richterinnen weder über ein direktes demokratisches Mandat noch über das wirtschaftspolitische Instrumentarium verfügen, um gesellschaftliche Verteilungskonflikte im Detail auszutarieren. Allerdings verliert die Gewaltenteilung ihre Balance nur dort, wo Gerichte selbst konkrete Steuern, Tempolimits oder Subventionen vorschreiben würden. Insofern erweist sich eine klare Aufgabenverteilung zwischen verbindlichem Zweck und politischem Mittel als tragfähig: Höchstgerichte dürfen Gesetzgeber verbindlich auf verfassungsrechtliche Leitplanken und messbare Schutzziele verpflichten, müssen die konkrete Ausgestaltung der Maßnahmen aber strikt dem gewählten Parlament überlassen. Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten."
+      },
+      {
+        "id": "c1-05-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Rechts- und Umweltpolitische Erörterung — Aufgabe 3",
+        "scenarioEn": "Write a rigorous Goethe C1 essay evaluating whether climate litigation against states strengthens constitutional protection or encroaches on parliamentary democracy. (Variation 3: include \"resource\")",
+        "promptDe": "Verfassungsgerichte verpflichten Staaten zunehmend zu ambitionierterem Klimaschutz. Stellen solche Klagen ein notwendiges Korrektiv zum Schutz künftiger Generationen dar oder gefährden sie die demokratische Gewaltenteilung?\nZusatzpunkt: Verwenden Sie das Wort \"Ressource\" (resource).",
+        "requiredPoints": [
+          {
+            "id": "c1-05-wr-h-p1",
+            "labelEn": "Present plaintiffs' intergenerational-freedom argument",
+            "keywordsDe": [
+              "klagen",
+              "generationen",
+              "freiheitsrecht",
+              "kipppunkt",
+              "schutzpflicht"
+            ]
+          },
+          {
+            "id": "c1-05-wr-h-p2",
+            "labelEn": "Present critics' separation-of-powers objection",
+            "keywordsDe": [
+              "gewaltenteilung",
+              "parlament",
+              "mandat",
+              "legislative",
+              "verteilung"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Ressource\" (resource) in context",
+            "keywordsDe": [
+              "ressource",
+              "klagen",
+              "generationen",
+              "freiheitsrecht",
+              "kipppunkt",
+              "schutzpflicht"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "wenngleich",
+          "andernfalls",
+          "allerdings",
+          "insofern"
+        ],
+        "modelAnswerDe": "Die Frage, wie weit gerichtliche Kontrolle in der Klimapolitik reichen darf, berührt unmittelbar das empfindliche Kernverhältnis von Grundrechtsschutz und demokratischer Selbstbestimmung. Einerseits gründen erfolgreiche Klimaklagen auf der verfassungsrechtlich überzeugenden Einsicht, dass kurzfristige Wahlzyklen Parlamente allzu oft dazu verleiten, schmerzhafte Reduktionslasten in spätere Jahrzehnte zu verschieben. Würde die Justiz hier keine intertemporalen Schutzpflichten anmahnen, könnten unumkehrbare ökologische Kipppunkte Tatsachen schaffen, welche die Freiheitsrechte künftiger Generationen unwiederbringlich beschneiden; andernfalls verliere Verfassungsrecht seinen zeitübergreifenden Schutzauftrag gegenüber heute noch nicht stimmberechtigten Bürgern. Wenngleich diese Begründung schwer wiegt, geben Kritiker berechtigt zu bedenken, dass Richterinnen weder über ein direktes demokratisches Mandat noch über das wirtschaftspolitische Instrumentarium verfügen, um gesellschaftliche Verteilungskonflikte im Detail auszutarieren. Allerdings verliert die Gewaltenteilung ihre Balance nur dort, wo Gerichte selbst konkrete Steuern, Tempolimits oder Subventionen vorschreiben würden. Insofern erweist sich eine klare Aufgabenverteilung zwischen verbindlichem Zweck und politischem Mittel als tragfähig: Höchstgerichte dürfen Gesetzgeber verbindlich auf verfassungsrechtliche Leitplanken und messbare Schutzziele verpflichten, müssen die konkrete Ausgestaltung der Maßnahmen aber strikt dem gewählten Parlament überlassen. Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Strukturierter Kurzvortrag",
+        "scenarioEn": "Present practical steps municipalities can take to make urban neighborhoods resilient against heatwaves and flash floods.",
+        "promptDe": "Erläutern Sie, mit welchen Maßnahmen Städte Wohngebiete besser gegen Extremhitze und Starkregen wappnen können, und gehen Sie auf mögliche Konflikte ein.",
+        "cueCards": [
+          "Probleme versiegelter Flächen in Innenstädten beschreiben",
+          "Konkrete Elemente der Schwammstadt vorstellen",
+          "Nutzungskonflikte (z. B. Parkplätze, Kosten) ansprechen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identify urban vulnerability",
+            "patternsDe": [
+              "versiegeln städte zu viele flächen",
+              "ein hauptproblem besteht darin",
+              "besonders belastend wirkt sich"
+            ]
+          },
+          {
+            "labelEn": "Explain sponge-city principle",
+            "patternsDe": [
+              "abhilfe schafft das prinzip",
+              "entscheidend trägt dazu bei",
+              "durch gezielte entsiegelung"
+            ]
+          },
+          {
+            "labelEn": "Address local resistance constructively",
+            "patternsDe": [
+              "zwar regt sich anfangs oft widerstand",
+              "wichtig ist deshalb ein dialog",
+              "um akzeptanz zu gewinnen"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Ich möchte heute vorstellen, wie unsere Städte resilienter gegen Sommerhitze und Starkregen werden können. Ein Hauptproblem besteht darin, dass dunkler Asphalt tagsüber enorme Hitze speichert und bei Unwettern kein Wasser aufnimmt. Abhilfe schafft das Prinzip der Schwammstadt: Durch gezielte Entsiegelung, begrünte Dächer und neue Stadtbäume kann Regenwasser im Boden versickern und an heißen Tagen kühlend verdunsten. Zwar regt sich anfangs oft Widerstand, wenn Parkplätze wegfallen und Umbauten Geld kosten. Außerdem zeigt die Erfahrung vieler Pilotprojekte meiner Meinung nach, dass schattige Plätze den Einzelhandel sogar beleben. Deshalb sollten Kommunen Bürger früh einbinden, um breite Zustimmung zu gewinnen.",
+        "partnerQuestionDe": "Wie lassen sich ältere Wohnviertel mit sehr engen Straßen begrünen, ohne dass Rettungsfahrzeuge behindert werden?",
+        "id": "c1-05-speak-easy-1"
+      },
+      {
+        "id": "c1-05-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Strukturierter Kurzvortrag — Teil 2",
+        "scenarioEn": "Present practical steps municipalities can take to make urban neighborhoods resilient against heatwaves and flash floods. (Part 2)",
+        "promptDe": "Erläutern Sie, mit welchen Maßnahmen Städte Wohngebiete besser gegen Extremhitze und Starkregen wappnen können, und gehen Sie auf mögliche Konflikte ein. Beziehen Sie auch \"Klage\" (lawsuit, legal claim) ein.",
+        "cueCards": [
+          "Probleme versiegelter Flächen in Innenstädten beschreiben",
+          "Konkrete Elemente der Schwammstadt vorstellen",
+          "Nutzungskonflikte (z. B. Parkplätze, Kosten) ansprechen",
+          "Klage"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identify urban vulnerability",
+            "patternsDe": [
+              "versiegeln städte zu viele flächen",
+              "ein hauptproblem besteht darin",
+              "besonders belastend wirkt sich"
+            ]
+          },
+          {
+            "labelEn": "Explain sponge-city principle",
+            "patternsDe": [
+              "abhilfe schafft das prinzip",
+              "entscheidend trägt dazu bei",
+              "durch gezielte entsiegelung"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Klage\" (lawsuit, legal claim)",
+            "patternsDe": [
+              "klage"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Ich möchte heute vorstellen, wie unsere Städte resilienter gegen Sommerhitze und Starkregen werden können. Ein Hauptproblem besteht darin, dass dunkler Asphalt tagsüber enorme Hitze speichert und bei Unwettern kein Wasser aufnimmt. Abhilfe schafft das Prinzip der Schwammstadt: Durch gezielte Entsiegelung, begrünte Dächer und neue Stadtbäume kann Regenwasser im Boden versickern und an heißen Tagen kühlend verdunsten. Zwar regt sich anfangs oft Widerstand, wenn Parkplätze wegfallen und Umbauten Geld kosten. Außerdem zeigt die Erfahrung vieler Pilotprojekte meiner Meinung nach, dass schattige Plätze den Einzelhandel sogar beleben. Deshalb sollten Kommunen Bürger früh einbinden, um breite Zustimmung zu gewinnen. Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+        "partnerQuestionDe": "Wie lassen sich ältere Wohnviertel mit sehr engen Straßen begrünen, ohne dass Rettungsfahrzeuge behindert werden?"
+      },
+      {
+        "id": "c1-05-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Strukturierter Kurzvortrag — Teil 3",
+        "scenarioEn": "Present practical steps municipalities can take to make urban neighborhoods resilient against heatwaves and flash floods. (Part 3)",
+        "promptDe": "Erläutern Sie, mit welchen Maßnahmen Städte Wohngebiete besser gegen Extremhitze und Starkregen wappnen können, und gehen Sie auf mögliche Konflikte ein. Beziehen Sie auch \"Ressource\" (resource) ein.",
+        "cueCards": [
+          "Probleme versiegelter Flächen in Innenstädten beschreiben",
+          "Konkrete Elemente der Schwammstadt vorstellen",
+          "Nutzungskonflikte (z. B. Parkplätze, Kosten) ansprechen",
+          "Ressource"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identify urban vulnerability",
+            "patternsDe": [
+              "versiegeln städte zu viele flächen",
+              "ein hauptproblem besteht darin",
+              "besonders belastend wirkt sich"
+            ]
+          },
+          {
+            "labelEn": "Explain sponge-city principle",
+            "patternsDe": [
+              "abhilfe schafft das prinzip",
+              "entscheidend trägt dazu bei",
+              "durch gezielte entsiegelung"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Ressource\" (resource)",
+            "patternsDe": [
+              "ressource"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Ich möchte heute vorstellen, wie unsere Städte resilienter gegen Sommerhitze und Starkregen werden können. Ein Hauptproblem besteht darin, dass dunkler Asphalt tagsüber enorme Hitze speichert und bei Unwettern kein Wasser aufnimmt. Abhilfe schafft das Prinzip der Schwammstadt: Durch gezielte Entsiegelung, begrünte Dächer und neue Stadtbäume kann Regenwasser im Boden versickern und an heißen Tagen kühlend verdunsten. Zwar regt sich anfangs oft Widerstand, wenn Parkplätze wegfallen und Umbauten Geld kosten. Außerdem zeigt die Erfahrung vieler Pilotprojekte meiner Meinung nach, dass schattige Plätze den Einzelhandel sogar beleben. Deshalb sollten Kommunen Bürger früh einbinden, um breite Zustimmung zu gewinnen. Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme.",
+        "partnerQuestionDe": "Wie lassen sich ältere Wohnviertel mit sehr engen Straßen begrünen, ohne dass Rettungsfahrzeuge behindert werden?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Nachhaltigkeitspolitischer Impuls",
+        "scenarioEn": "Argue for binding circular-economy requirements in public and commercial construction.",
+        "promptDe": "Begründen Sie, warum freiwillige Appelle in der Bauwirtschaft nicht ausreichen und weshalb verbindliche Vorgaben für Wiederverwendung nötig sind.",
+        "cueCards": [
+          "Ökologisches Gewicht von grauer Energie erklären",
+          "Wirtschaftliche Hürden (Preise, Haftung) benennen",
+          "Nutzen von Materialpässen und Quoten darlegen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlight embodied energy",
+            "patternsDe": [
+              "oft unterschätzt wird die graue energie",
+              "reißt man bestehende gebäude ab",
+              "aus ressourcensicht ist es problematisch"
+            ]
+          },
+          {
+            "labelEn": "Explain market failure",
+            "patternsDe": [
+              "solange primärrohstoffe künstlich billig bleiben",
+              "ohne klare rahmenbedingungen",
+              "aus betriebswirtschaftlicher sicht"
+            ]
+          },
+          {
+            "labelEn": "Advocate binding rules",
+            "patternsDe": [
+              "verbindliche quoten würden",
+              "erst gesetzliche leitplanken",
+              "unverzichtbar erscheint mir deshalb"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "In der Bauwirtschaft entscheidet sich meiner Meinung nach ein enorm großer Teil unserer langfristigen Klimaziele. Oft unterschätzt wird die graue Energie, die bereits in stehenden Beton- und Stahlbauten steckt und beim vorschnellen Abriss unwiederbringlich verloren geht. Solange Primärrohstoffe künstlich billig bleiben und unklare Haftungsregeln geprüfte gebrauchte Bauteile wie Stahlträger oder Ziegel verteuern, setzen sich freiwillige Konzepte kaum durch. Zuerst muss der Umbau bestehender Gebäude klaren Vorrang vor Neubauten erhalten. Außerdem brauchen wir einheitliche digitale Materialpässe, damit wertvolle Elemente später sortenrein demontiert und weiterverwendet werden können. Unverzichtbar erscheint mir deshalb, dass öffentliche Ausschreibungen verbindliche Quoten für Recyclingbaustoffe vorschreiben, weil erst verlässliche Nachfrage wirtschaftliche Skaleneffekte auslöst und nachhaltige Innovationen spürbar beschleunigt.",
+        "partnerQuestionDe": "Wer trägt denn das Sicherheitsrisiko, falls ein wiederverwendeter Stahlträger aus einem älteren Gebäude nach zehn Jahren Schäden zeigt?",
+        "id": "c1-05-speak-intermediate-1"
+      },
+      {
+        "id": "c1-05-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Nachhaltigkeitspolitischer Impuls — Teil 2",
+        "scenarioEn": "Argue for binding circular-economy requirements in public and commercial construction. (Part 2)",
+        "promptDe": "Begründen Sie, warum freiwillige Appelle in der Bauwirtschaft nicht ausreichen und weshalb verbindliche Vorgaben für Wiederverwendung nötig sind. Beziehen Sie auch \"Klage\" (lawsuit, legal claim) ein.",
+        "cueCards": [
+          "Ökologisches Gewicht von grauer Energie erklären",
+          "Wirtschaftliche Hürden (Preise, Haftung) benennen",
+          "Nutzen von Materialpässen und Quoten darlegen",
+          "Klage"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlight embodied energy",
+            "patternsDe": [
+              "oft unterschätzt wird die graue energie",
+              "reißt man bestehende gebäude ab",
+              "aus ressourcensicht ist es problematisch"
+            ]
+          },
+          {
+            "labelEn": "Explain market failure",
+            "patternsDe": [
+              "solange primärrohstoffe künstlich billig bleiben",
+              "ohne klare rahmenbedingungen",
+              "aus betriebswirtschaftlicher sicht"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Klage\" (lawsuit, legal claim)",
+            "patternsDe": [
+              "klage"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "In der Bauwirtschaft entscheidet sich meiner Meinung nach ein enorm großer Teil unserer langfristigen Klimaziele. Oft unterschätzt wird die graue Energie, die bereits in stehenden Beton- und Stahlbauten steckt und beim vorschnellen Abriss unwiederbringlich verloren geht. Solange Primärrohstoffe künstlich billig bleiben und unklare Haftungsregeln geprüfte gebrauchte Bauteile wie Stahlträger oder Ziegel verteuern, setzen sich freiwillige Konzepte kaum durch. Zuerst muss der Umbau bestehender Gebäude klaren Vorrang vor Neubauten erhalten. Außerdem brauchen wir einheitliche digitale Materialpässe, damit wertvolle Elemente später sortenrein demontiert und weiterverwendet werden können. Unverzichtbar erscheint mir deshalb, dass öffentliche Ausschreibungen verbindliche Quoten für Recyclingbaustoffe vorschreiben, weil erst verlässliche Nachfrage wirtschaftliche Skaleneffekte auslöst und nachhaltige Innovationen spürbar beschleunigt. Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+        "partnerQuestionDe": "Wer trägt denn das Sicherheitsrisiko, falls ein wiederverwendeter Stahlträger aus einem älteren Gebäude nach zehn Jahren Schäden zeigt?"
+      },
+      {
+        "id": "c1-05-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Nachhaltigkeitspolitischer Impuls — Teil 3",
+        "scenarioEn": "Argue for binding circular-economy requirements in public and commercial construction. (Part 3)",
+        "promptDe": "Begründen Sie, warum freiwillige Appelle in der Bauwirtschaft nicht ausreichen und weshalb verbindliche Vorgaben für Wiederverwendung nötig sind. Beziehen Sie auch \"Ressource\" (resource) ein.",
+        "cueCards": [
+          "Ökologisches Gewicht von grauer Energie erklären",
+          "Wirtschaftliche Hürden (Preise, Haftung) benennen",
+          "Nutzen von Materialpässen und Quoten darlegen",
+          "Ressource"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlight embodied energy",
+            "patternsDe": [
+              "oft unterschätzt wird die graue energie",
+              "reißt man bestehende gebäude ab",
+              "aus ressourcensicht ist es problematisch"
+            ]
+          },
+          {
+            "labelEn": "Explain market failure",
+            "patternsDe": [
+              "solange primärrohstoffe künstlich billig bleiben",
+              "ohne klare rahmenbedingungen",
+              "aus betriebswirtschaftlicher sicht"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Ressource\" (resource)",
+            "patternsDe": [
+              "ressource"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "In der Bauwirtschaft entscheidet sich meiner Meinung nach ein enorm großer Teil unserer langfristigen Klimaziele. Oft unterschätzt wird die graue Energie, die bereits in stehenden Beton- und Stahlbauten steckt und beim vorschnellen Abriss unwiederbringlich verloren geht. Solange Primärrohstoffe künstlich billig bleiben und unklare Haftungsregeln geprüfte gebrauchte Bauteile wie Stahlträger oder Ziegel verteuern, setzen sich freiwillige Konzepte kaum durch. Zuerst muss der Umbau bestehender Gebäude klaren Vorrang vor Neubauten erhalten. Außerdem brauchen wir einheitliche digitale Materialpässe, damit wertvolle Elemente später sortenrein demontiert und weiterverwendet werden können. Unverzichtbar erscheint mir deshalb, dass öffentliche Ausschreibungen verbindliche Quoten für Recyclingbaustoffe vorschreiben, weil erst verlässliche Nachfrage wirtschaftliche Skaleneffekte auslöst und nachhaltige Innovationen spürbar beschleunigt. Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme.",
+        "partnerQuestionDe": "Wer trägt denn das Sicherheitsrisiko, falls ein wiederverwendeter Stahlträger aus einem älteren Gebäude nach zehn Jahren Schäden zeigt?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Verfassungspolitische Debatte",
+        "scenarioEn": "Defend a balanced C1 position on whether constitutional courts should enforce binding climate targets on elected governments.",
+        "promptDe": "Nehmen Sie Stellung zu der Kontroverse um Klimaklagen: Stützen Gerichtsurteile die Demokratie oder überschreiten Richter damit ihre Kompetenzen?",
+        "cueCards": [
+          "Schutzpflicht gegenüber künftigen Generationen erläutern",
+          "Einwand der Gewaltenteilung ernst nehmen",
+          "Abgrenzung zwischen Zielvorgabe und Instrumentenwahl verteidigen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Frame constitutional protection",
+            "patternsDe": [
+              "verfassungsrechtlich betrachtet geht es darum",
+              "auf dem spiel stehen hier",
+              "gerade weil wahlperioden kurz sind"
+            ]
+          },
+          {
+            "labelEn": "Acknowledge separation of powers",
+            "patternsDe": [
+              "berechtigt ist allerdings die warnung",
+              "kritiker weisen zu recht darauf hin",
+              "ernst zu nehmen ist der einwand"
+            ]
+          },
+          {
+            "labelEn": "Draw the boundary line",
+            "patternsDe": [
+              "die entscheidende grenzlinie verläuft zwischen",
+              "gerichte sollten ziele einfordern",
+              "aufgabe des parlaments bleibt"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "modelTranscriptDe": "Ich halte Klimaklagen in engen verfassungsrechtlichen Grenzen für ein legitimes und ausgesprochen wichtiges Korrektiv. Gerade weil Wahlperioden kurz sind, neigen Regierungen dazu, unpopuläre Einschnitte auf spätere Jahrzehnte zu vertagen und dadurch Freiheitsrechte junger Menschen faktisch auszuhöhlen. Berechtigt ist allerdings die Warnung, dass Richterinnen keine eigenen Gesetze schreiben dürfen, weil ihnen dafür schlicht das demokratische Mandat fehlt. Würde ein Gericht selbst Benzinpreise, Steuersätze oder konkrete Förderprogramme festlegen, entstünde tatsächlich ein problematischer Übergriff in die Gewaltenteilung. Die entscheidende Grenzlinie verläuft zwischen verbindlichen Verfassungszielen und konkreten politischen Mitteln. Aufgabe des Parlaments bleibt meiner Meinung nach immer die soziale und wirtschaftliche Ausgestaltung, während Gerichte lediglich sicherstellen, dass zugesagte Schutzpflichten nicht leerlaufen und langfristige Lebensgrundlagen für kommende Generationen wirksam bewahrt werden.",
+        "partnerQuestionDe": "Wie verlässlich können Richter eigentlich beurteilen, welche wissenschaftlichen Emissionspfade noch verfassungskonform sind?",
+        "id": "c1-05-speak-hard-1"
+      },
+      {
+        "id": "c1-05-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Verfassungspolitische Debatte — Teil 2",
+        "scenarioEn": "Defend a balanced C1 position on whether constitutional courts should enforce binding climate targets on elected governments. (Part 2)",
+        "promptDe": "Nehmen Sie Stellung zu der Kontroverse um Klimaklagen: Stützen Gerichtsurteile die Demokratie oder überschreiten Richter damit ihre Kompetenzen? Beziehen Sie auch \"Klage\" (lawsuit, legal claim) ein.",
+        "cueCards": [
+          "Schutzpflicht gegenüber künftigen Generationen erläutern",
+          "Einwand der Gewaltenteilung ernst nehmen",
+          "Abgrenzung zwischen Zielvorgabe und Instrumentenwahl verteidigen",
+          "Klage"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Frame constitutional protection",
+            "patternsDe": [
+              "verfassungsrechtlich betrachtet geht es darum",
+              "auf dem spiel stehen hier",
+              "gerade weil wahlperioden kurz sind"
+            ]
+          },
+          {
+            "labelEn": "Acknowledge separation of powers",
+            "patternsDe": [
+              "berechtigt ist allerdings die warnung",
+              "kritiker weisen zu recht darauf hin",
+              "ernst zu nehmen ist der einwand"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Klage\" (lawsuit, legal claim)",
+            "patternsDe": [
+              "klage"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "Ich halte Klimaklagen in engen verfassungsrechtlichen Grenzen für ein legitimes und ausgesprochen wichtiges Korrektiv. Gerade weil Wahlperioden kurz sind, neigen Regierungen dazu, unpopuläre Einschnitte auf spätere Jahrzehnte zu vertagen und dadurch Freiheitsrechte junger Menschen faktisch auszuhöhlen. Berechtigt ist allerdings die Warnung, dass Richterinnen keine eigenen Gesetze schreiben dürfen, weil ihnen dafür schlicht das demokratische Mandat fehlt. Würde ein Gericht selbst Benzinpreise, Steuersätze oder konkrete Förderprogramme festlegen, entstünde tatsächlich ein problematischer Übergriff in die Gewaltenteilung. Die entscheidende Grenzlinie verläuft zwischen verbindlichen Verfassungszielen und konkreten politischen Mitteln. Aufgabe des Parlaments bleibt meiner Meinung nach immer die soziale und wirtschaftliche Ausgestaltung, während Gerichte lediglich sicherstellen, dass zugesagte Schutzpflichten nicht leerlaufen und langfristige Lebensgrundlagen für kommende Generationen wirksam bewahrt werden. Nach mehreren erfolgreichen Umweltverfahren wächst die Zahl internationaler Klagen gegen Großemittenten.",
+        "partnerQuestionDe": "Wie verlässlich können Richter eigentlich beurteilen, welche wissenschaftlichen Emissionspfade noch verfassungskonform sind?"
+      },
+      {
+        "id": "c1-05-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Verfassungspolitische Debatte — Teil 3",
+        "scenarioEn": "Defend a balanced C1 position on whether constitutional courts should enforce binding climate targets on elected governments. (Part 3)",
+        "promptDe": "Nehmen Sie Stellung zu der Kontroverse um Klimaklagen: Stützen Gerichtsurteile die Demokratie oder überschreiten Richter damit ihre Kompetenzen? Beziehen Sie auch \"Ressource\" (resource) ein.",
+        "cueCards": [
+          "Schutzpflicht gegenüber künftigen Generationen erläutern",
+          "Einwand der Gewaltenteilung ernst nehmen",
+          "Abgrenzung zwischen Zielvorgabe und Instrumentenwahl verteidigen",
+          "Ressource"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Frame constitutional protection",
+            "patternsDe": [
+              "verfassungsrechtlich betrachtet geht es darum",
+              "auf dem spiel stehen hier",
+              "gerade weil wahlperioden kurz sind"
+            ]
+          },
+          {
+            "labelEn": "Acknowledge separation of powers",
+            "patternsDe": [
+              "berechtigt ist allerdings die warnung",
+              "kritiker weisen zu recht darauf hin",
+              "ernst zu nehmen ist der einwand"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Ressource\" (resource)",
+            "patternsDe": [
+              "ressource"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "Ich halte Klimaklagen in engen verfassungsrechtlichen Grenzen für ein legitimes und ausgesprochen wichtiges Korrektiv. Gerade weil Wahlperioden kurz sind, neigen Regierungen dazu, unpopuläre Einschnitte auf spätere Jahrzehnte zu vertagen und dadurch Freiheitsrechte junger Menschen faktisch auszuhöhlen. Berechtigt ist allerdings die Warnung, dass Richterinnen keine eigenen Gesetze schreiben dürfen, weil ihnen dafür schlicht das demokratische Mandat fehlt. Würde ein Gericht selbst Benzinpreise, Steuersätze oder konkrete Förderprogramme festlegen, entstünde tatsächlich ein problematischer Übergriff in die Gewaltenteilung. Die entscheidende Grenzlinie verläuft zwischen verbindlichen Verfassungszielen und konkreten politischen Mitteln. Aufgabe des Parlaments bleibt meiner Meinung nach immer die soziale und wirtschaftliche Ausgestaltung, während Gerichte lediglich sicherstellen, dass zugesagte Schutzpflichten nicht leerlaufen und langfristige Lebensgrundlagen für kommende Generationen wirksam bewahrt werden. Eine konsequente Kreislaufwirtschaft schont primäre Ressourcen und reduziert industrielle Abfallströme.",
+        "partnerQuestionDe": "Wie verlässlich können Richter eigentlich beurteilen, welche wissenschaftlichen Emissionspfade noch verfassungskonform sind?"
+      }
+    ]
+  }
+}

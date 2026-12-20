@@ -1,0 +1,2976 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "kind": "topic",
+  "order": 17,
+  "titleDe": "Wetter, Jahreszeiten & Natur",
+  "titleEn": "Weather, Seasons & Nature",
+  "description": "Weather forecasts, months, seasons, and outdoor activities.",
+  "goetheFocus": "Impersonal 'es' (Es regnet), Perfekt intro with 'haben/sein'",
+  "vocab": [
+    {
+      "id": "v-a1-09-001",
+      "article": "das",
+      "word": "Wetter",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "weather",
+      "exampleDe": "Das Wetter ist sehr wichtig.",
+      "exampleEn": "The weather is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Wetter"
+    },
+    {
+      "id": "v-a1-09-002",
+      "article": "die",
+      "word": "Sonne",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "sun",
+      "exampleDe": "Wir sprechen über die Sonne.",
+      "exampleEn": "We are talking about the sun.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Sonne"
+    },
+    {
+      "id": "v-a1-09-003",
+      "article": "",
+      "word": "scheinen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to shine / seem",
+      "exampleDe": "Ich scheine gern.",
+      "exampleEn": "I like to shine / seem.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "scheine"
+    },
+    {
+      "id": "v-a1-09-004",
+      "article": "der",
+      "word": "Regen",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "rain",
+      "exampleDe": "Der Regen ist hier.",
+      "exampleEn": "The rain is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Regen"
+    },
+    {
+      "id": "v-a1-09-005",
+      "article": "",
+      "word": "regnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to rain",
+      "exampleDe": "Paul und Anna regnen oft.",
+      "exampleEn": "Paul and Anna often rain.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "regnen"
+    },
+    {
+      "id": "v-a1-09-006",
+      "article": "der",
+      "word": "Wind",
+      "plural": "die Winde",
+      "partOfSpeech": "Nomen",
+      "english": "wind",
+      "exampleDe": "Wir sprechen über den Wind.",
+      "exampleEn": "We are talking about the wind.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Wind"
+    },
+    {
+      "id": "v-a1-09-007",
+      "article": "das",
+      "word": "Grad",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "degree (temperature)",
+      "exampleDe": "Paul findet das Grad gut.",
+      "exampleEn": "Paul thinks the degree (temperature) is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Grad"
+    },
+    {
+      "id": "v-a1-09-008",
+      "article": "der",
+      "word": "Frühling",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "spring (der Frühling)",
+      "exampleDe": "Der Frühling ist hier.",
+      "exampleEn": "The spring (der Frühling) is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Frühling"
+    },
+    {
+      "id": "v-a1-09-009",
+      "article": "das",
+      "word": "Frühjahr",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "spring (das Frühjahr)",
+      "exampleDe": "Das Frühjahr ist sehr wichtig.",
+      "exampleEn": "The spring (das Frühjahr) is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Frühjahr"
+    },
+    {
+      "id": "v-a1-09-010",
+      "article": "der",
+      "word": "Sommer",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "summer",
+      "exampleDe": "Wir sprechen über den Sommer.",
+      "exampleEn": "We are talking about the summer.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Sommer"
+    },
+    {
+      "id": "v-a1-09-011",
+      "article": "der",
+      "word": "Herbst",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "autumn / fall",
+      "exampleDe": "Paul findet den Herbst gut.",
+      "exampleEn": "Paul thinks the autumn / fall is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Herbst"
+    },
+    {
+      "id": "v-a1-09-012",
+      "article": "der",
+      "word": "Winter",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "winter",
+      "exampleDe": "Der Winter ist hier.",
+      "exampleEn": "The winter is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Winter"
+    },
+    {
+      "id": "v-a1-09-013",
+      "article": "der",
+      "word": "Januar",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "January",
+      "exampleDe": "Der Januar ist sehr wichtig.",
+      "exampleEn": "The January is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Januar"
+    },
+    {
+      "id": "v-a1-09-014",
+      "article": "der",
+      "word": "Februar",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "February",
+      "exampleDe": "Wir sprechen über den Februar.",
+      "exampleEn": "We are talking about the February.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Februar"
+    },
+    {
+      "id": "v-a1-09-015",
+      "article": "der",
+      "word": "März",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "March",
+      "exampleDe": "Paul findet den März gut.",
+      "exampleEn": "Paul thinks the March is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "März"
+    },
+    {
+      "id": "v-a1-09-016",
+      "article": "der",
+      "word": "April",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "April",
+      "exampleDe": "Der April ist hier.",
+      "exampleEn": "The April is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "April"
+    },
+    {
+      "id": "v-a1-09-017",
+      "article": "der",
+      "word": "Mai",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "May",
+      "exampleDe": "Der Mai ist sehr wichtig.",
+      "exampleEn": "The May is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Mai"
+    },
+    {
+      "id": "v-a1-09-018",
+      "article": "der",
+      "word": "Juni",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "June",
+      "exampleDe": "Wir sprechen über den Juni.",
+      "exampleEn": "We are talking about the June.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Juni"
+    },
+    {
+      "id": "v-a1-09-019",
+      "article": "der",
+      "word": "Juli",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "July",
+      "exampleDe": "Paul findet den Juli gut.",
+      "exampleEn": "Paul thinks the July is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Juli"
+    },
+    {
+      "id": "v-a1-09-020",
+      "article": "der",
+      "word": "August",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "August",
+      "exampleDe": "Der August ist hier.",
+      "exampleEn": "The August is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "August"
+    },
+    {
+      "id": "v-a1-09-021",
+      "article": "der",
+      "word": "September",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "September",
+      "exampleDe": "Der September ist sehr wichtig.",
+      "exampleEn": "The September is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "September"
+    },
+    {
+      "id": "v-a1-09-022",
+      "article": "der",
+      "word": "Oktober",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "October",
+      "exampleDe": "Wir sprechen über den Oktober.",
+      "exampleEn": "We are talking about the October.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Oktober"
+    },
+    {
+      "id": "v-a1-09-023",
+      "article": "der",
+      "word": "November",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "November",
+      "exampleDe": "Paul findet den November gut.",
+      "exampleEn": "Paul thinks the November is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "November"
+    },
+    {
+      "id": "v-a1-09-024",
+      "article": "der",
+      "word": "Dezember",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "December",
+      "exampleDe": "Der Dezember ist hier.",
+      "exampleEn": "The December is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Dezember"
+    },
+    {
+      "id": "v-a1-09-025",
+      "article": "der",
+      "word": "Norden",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "north",
+      "exampleDe": "Der Norden ist sehr wichtig.",
+      "exampleEn": "The north is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Norden"
+    },
+    {
+      "id": "v-a1-09-026",
+      "article": "der",
+      "word": "Süden",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "south",
+      "exampleDe": "Wir sprechen über den Süden.",
+      "exampleEn": "We are talking about the south.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Süden"
+    },
+    {
+      "id": "v-a1-09-027",
+      "article": "der",
+      "word": "Westen",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "west",
+      "exampleDe": "Paul findet den Westen gut.",
+      "exampleEn": "Paul thinks the west is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Westen"
+    },
+    {
+      "id": "v-a1-09-028",
+      "article": "der",
+      "word": "Osten",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "east",
+      "exampleDe": "Der Osten ist hier.",
+      "exampleEn": "The east is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Osten"
+    },
+    {
+      "id": "v-a1-09-029",
+      "article": "der",
+      "word": "Baum",
+      "plural": "die Bäume",
+      "partOfSpeech": "Nomen",
+      "english": "tree",
+      "exampleDe": "Der Baum ist sehr wichtig.",
+      "exampleEn": "The tree is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Baum"
+    },
+    {
+      "id": "v-a1-09-030",
+      "article": "die",
+      "word": "Blume",
+      "plural": "die Blumen",
+      "partOfSpeech": "Nomen",
+      "english": "flower",
+      "exampleDe": "Wir sprechen über die Blume.",
+      "exampleEn": "We are talking about the flower.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Blume"
+    },
+    {
+      "id": "v-a1-09-031",
+      "article": "der",
+      "word": "Hund",
+      "plural": "die Hunde",
+      "partOfSpeech": "Nomen",
+      "english": "dog",
+      "exampleDe": "Paul findet den Hund gut.",
+      "exampleEn": "Paul thinks the dog is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Hund"
+    },
+    {
+      "id": "v-a1-09-032",
+      "article": "das",
+      "word": "Meer",
+      "plural": "die Meere",
+      "partOfSpeech": "Nomen",
+      "english": "sea / ocean",
+      "exampleDe": "Ich habe ein Meer.",
+      "exampleEn": "I have sea / ocean.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Meer"
+    },
+    {
+      "id": "v-a1-09-033",
+      "article": "der",
+      "word": "See",
+      "plural": "die Seen",
+      "partOfSpeech": "Nomen",
+      "english": "lake",
+      "exampleDe": "Der See ist sehr wichtig.",
+      "exampleEn": "The lake is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "See"
+    },
+    {
+      "id": "v-a1-09-034",
+      "article": "die",
+      "word": "Welt",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "world",
+      "exampleDe": "Wir sprechen über die Welt.",
+      "exampleEn": "We are talking about the world.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Welt"
+    },
+    {
+      "id": "v-a1-09-035",
+      "article": "",
+      "word": "leise",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "quiet / soft (sound)",
+      "exampleDe": "Es ist leise.",
+      "exampleEn": "It is quiet / soft (sound).",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "leise"
+    },
+    {
+      "id": "v-a1-09-036",
+      "article": "",
+      "word": "laut",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "loud",
+      "exampleDe": "Das ist sehr laut.",
+      "exampleEn": "That is very loud.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "laut"
+    },
+    {
+      "id": "v-a1-09-037",
+      "article": "der",
+      "word": "Ausländer",
+      "plural": "die Ausländer",
+      "partOfSpeech": "Nomen",
+      "english": "foreigner",
+      "exampleDe": "Der Ausländer ist sehr wichtig.",
+      "exampleEn": "The foreigner is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Ausländer"
+    },
+    {
+      "id": "v-a1-09-038",
+      "article": "",
+      "word": "ausländisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "foreign",
+      "exampleDe": "Mein Freund ist ausländisch.",
+      "exampleEn": "My friend is foreign.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "ausländisch"
+    },
+    {
+      "id": "v-a1-09-039",
+      "article": "die",
+      "word": "Sprache",
+      "plural": "die Sprachen",
+      "partOfSpeech": "Nomen",
+      "english": "language",
+      "exampleDe": "Paul findet die Sprache gut.",
+      "exampleEn": "Paul thinks the language is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Sprache"
+    },
+    {
+      "id": "v-a1-09-040",
+      "article": "der",
+      "word": "Hunger",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "hunger",
+      "exampleDe": "Der Hunger ist hier.",
+      "exampleEn": "The hunger is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Hunger"
+    },
+    {
+      "id": "v-a1-09-041",
+      "article": "der",
+      "word": "Durst",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "thirst",
+      "exampleDe": "Der Durst ist sehr wichtig.",
+      "exampleEn": "The thirst is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Durst"
+    },
+    {
+      "id": "v-a1-09-042",
+      "article": "der",
+      "word": "Appetit",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "appetite",
+      "exampleDe": "Wir sprechen über den Appetit.",
+      "exampleEn": "We are talking about the appetite.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Appetit"
+    },
+    {
+      "id": "v-a1-09-043",
+      "article": "",
+      "word": "schmecken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to taste (good)",
+      "exampleDe": "Wir schmecken heute.",
+      "exampleEn": "We taste (good) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "schmecken"
+    },
+    {
+      "id": "v-a1-09-044",
+      "article": "",
+      "word": "kochen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to cook",
+      "exampleDe": "Paul und Anna kochen oft.",
+      "exampleEn": "Paul and Anna often cook.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "kochen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-09-t1",
+      "tier": "easy",
+      "english": "The weather is good today.",
+      "acceptedAnswers": [
+        "Das Wetter ist heute gut."
+      ],
+      "grammarHint": "'das Wetter'.",
+      "keyGrammarPoint": "Vocab: Wetter",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-001",
+        "v-a1-c1-037",
+        "v-a1-c7-017",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t2",
+      "tier": "easy",
+      "english": "The sun is shining.",
+      "acceptedAnswers": [
+        "Die Sonne scheint."
+      ],
+      "grammarHint": "'scheinen' regular verb.",
+      "keyGrammarPoint": "Vocab: Sonne/scheinen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-002",
+        "v-a1-09-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t3",
+      "tier": "easy",
+      "english": "It is raining.",
+      "acceptedAnswers": [
+        "Es regnet."
+      ],
+      "grammarHint": "'regnen' keeps stem 'regn' + '-et'.",
+      "keyGrammarPoint": "Impersonal: es regnet",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-09-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t4",
+      "tier": "easy",
+      "english": "In winter it is windy.",
+      "acceptedAnswers": [
+        "Im Winter gibt es viel Wind."
+      ],
+      "grammarHint": "'im' + season.",
+      "keyGrammarPoint": "im + Winter",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-012",
+        "v-a1-c2-012",
+        "v-a1-c1-004",
+        "v-a1-c7-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t5",
+      "tier": "easy",
+      "english": "In summer the sun shines.",
+      "acceptedAnswers": [
+        "Im Sommer scheint die Sonne."
+      ],
+      "grammarHint": "'im Sommer'.",
+      "keyGrammarPoint": "im + Sommer",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-010",
+        "v-a1-09-003",
+        "v-a1-c5-001",
+        "v-a1-09-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t6",
+      "tier": "easy",
+      "english": "Today it is twenty degrees.",
+      "acceptedAnswers": [
+        "Heute sind es zwanzig Grad.",
+        "Heute hat es zwanzig Grad."
+      ],
+      "grammarHint": "Plural number + 'Grad'.",
+      "keyGrammarPoint": "Grad",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a1-c1-004",
+        "v-a1-01-021",
+        "v-a1-09-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t7",
+      "tier": "easy",
+      "english": "I have a dog.",
+      "acceptedAnswers": [
+        "Ich habe einen Hund."
+      ],
+      "grammarHint": "Masculine accusative 'einen Hund'.",
+      "keyGrammarPoint": "Akkusativ: Hund",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-09-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t8",
+      "tier": "easy",
+      "english": "The flower in the garden is red.",
+      "acceptedAnswers": [
+        "Die Blume im Garten ist rot."
+      ],
+      "grammarHint": "'die Blume'.",
+      "keyGrammarPoint": "Vocab: Blume",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-030",
+        "v-a1-c6-001",
+        "v-a1-02-011",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t9",
+      "tier": "easy",
+      "english": "My birthday is in May.",
+      "acceptedAnswers": [
+        "Mein Geburtstag ist im Mai."
+      ],
+      "grammarHint": "'im + month'.",
+      "keyGrammarPoint": "im + Mai",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-02-039",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-09-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t10",
+      "tier": "easy",
+      "english": "She is hungry and thirsty.",
+      "acceptedAnswers": [
+        "Sie hat Hunger und Durst."
+      ],
+      "grammarHint": "'Hunger/Durst haben'.",
+      "keyGrammarPoint": "Hunger + Durst",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-09-040",
+        "v-a1-c7-001",
+        "v-a1-09-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t11",
+      "tier": "easy",
+      "english": "The food tastes good.",
+      "acceptedAnswers": [
+        "Das Essen schmeckt gut."
+      ],
+      "grammarHint": "'schmecken' = to taste.",
+      "keyGrammarPoint": "schmecken",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-005",
+        "v-a1-09-043",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t12",
+      "tier": "easy",
+      "english": "My mother cooks well.",
+      "acceptedAnswers": [
+        "Meine Mutter kocht gut."
+      ],
+      "grammarHint": "'kochen' = to cook.",
+      "keyGrammarPoint": "Vocab: kochen",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-038",
+        "v-a1-09-044",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t13",
+      "tier": "intermediate",
+      "english": "In spring and in autumn there is often wind and rain.",
+      "acceptedAnswers": [
+        "Im Frühling und im Herbst gibt es oft Wind und Regen."
+      ],
+      "grammarHint": "'im' + season; 'es gibt'.",
+      "keyGrammarPoint": "Frühling + Herbst",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-008",
+        "v-a1-c7-001",
+        "v-a1-09-011",
+        "v-a1-c2-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t14",
+      "tier": "intermediate",
+      "english": "January, February, and March are often rainy.",
+      "acceptedAnswers": [
+        "Im Januar, Februar und März regnet es oft."
+      ],
+      "grammarHint": "Months with 'im'.",
+      "keyGrammarPoint": "Months 1-3",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-013",
+        "v-a1-09-014",
+        "v-a1-c7-001",
+        "v-a1-09-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t15",
+      "tier": "intermediate",
+      "english": "We want to travel to the sea in July or August.",
+      "acceptedAnswers": [
+        "Wir wollen im Juli oder im August ans Meer fahren."
+      ],
+      "grammarHint": "'ans Meer' = to the sea.",
+      "keyGrammarPoint": "ans Meer + Juli/August",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-003",
+        "v-a1-c6-001",
+        "v-a1-09-019",
+        "v-a1-c7-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t16",
+      "tier": "intermediate",
+      "english": "In April it often rains, and in June the sun shines.",
+      "acceptedAnswers": [
+        "Im April regnet es oft, und im Juni scheint die Sonne."
+      ],
+      "grammarHint": "V2 inversion after 'im + month'.",
+      "keyGrammarPoint": "April/Juni + V2",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-016",
+        "v-a1-09-005",
+        "v-a1-c1-004",
+        "v-a1-c7-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t17",
+      "tier": "intermediate",
+      "english": "In September, October, and November the trees are yellow and brown.",
+      "acceptedAnswers": [
+        "Im September, Oktober und November sind die Bäume gelb und braun."
+      ],
+      "grammarHint": "Plural 'die Bäume'.",
+      "keyGrammarPoint": "Bäume + Autumn months",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-021",
+        "v-a1-09-022",
+        "v-a1-c7-001",
+        "v-a1-09-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t18",
+      "tier": "intermediate",
+      "english": "In December there is often winter weather.",
+      "acceptedAnswers": [
+        "Im Dezember ist oft Winter."
+      ],
+      "grammarHint": "'im Dezember'.",
+      "keyGrammarPoint": "Im Dezember",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-024",
+        "v-a1-c1-037",
+        "v-a1-c7-025",
+        "v-a1-09-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t19",
+      "tier": "intermediate",
+      "english": "Hamburg is in the north, and Munich is in the south.",
+      "acceptedAnswers": [
+        "Hamburg ist im Norden, und München ist im Süden."
+      ],
+      "grammarHint": "'im Norden / im Süden'.",
+      "keyGrammarPoint": "Norden + Süden",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-09-025",
+        "v-a1-c7-001",
+        "v-a1-09-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t20",
+      "tier": "intermediate",
+      "english": "Cologne is in the west, and Berlin is in the east.",
+      "acceptedAnswers": [
+        "Köln ist im Westen, und Berlin ist im Osten."
+      ],
+      "grammarHint": "'im Westen / im Osten'.",
+      "keyGrammarPoint": "Westen + Osten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-09-027",
+        "v-a1-c7-001",
+        "v-a1-09-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t21",
+      "tier": "intermediate",
+      "english": "Please speak quietly, the baby is sleeping! (formal)",
+      "acceptedAnswers": [
+        "Sprechen Sie bitte leise, das Baby schläft!"
+      ],
+      "grammarHint": "'leise' = quiet.",
+      "keyGrammarPoint": "leise + Imperative",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-09-035",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t22",
+      "tier": "intermediate",
+      "english": "The party in the disco is too loud!",
+      "acceptedAnswers": [
+        "Die Party in der Disco ist zu laut!"
+      ],
+      "grammarHint": "'zu laut' = too loud.",
+      "keyGrammarPoint": "laut",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-06-018",
+        "v-a1-c6-001",
+        "v-a1-06-019",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t23",
+      "tier": "intermediate",
+      "english": "Enjoy your meal!",
+      "acceptedAnswers": [
+        "Guten Appetit!"
+      ],
+      "grammarHint": "Fixed expression 'Guten Appetit!'.",
+      "keyGrammarPoint": "Guten Appetit",
+      "requiredVocabIds": [
+        "v-a1-c1-031",
+        "v-a1-09-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t24",
+      "tier": "intermediate",
+      "english": "Which language do you speak at home? (formal)",
+      "acceptedAnswers": [
+        "Welche Sprache sprechen Sie zu Hause?"
+      ],
+      "grammarHint": "'die Sprache'.",
+      "keyGrammarPoint": "Sprache",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-09-039",
+        "v-a1-c2-004",
+        "v-a1-c1-003",
+        "v-a1-c4-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t25",
+      "tier": "hard",
+      "english": "In spring the sun shines often, and many flowers are in the garden.",
+      "acceptedAnswers": [
+        "Im Frühjahr scheint die Sonne oft, und viele Blumen sind im Garten."
+      ],
+      "grammarHint": "'das Frühjahr' synonym for 'Frühling'.",
+      "keyGrammarPoint": "Frühjahr + Blumen",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-009",
+        "v-a1-09-003",
+        "v-a1-c5-001",
+        "v-a1-09-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t26",
+      "tier": "hard",
+      "english": "Yesterday there was a lot of wind and rain, so we stayed at home and cooked.",
+      "acceptedAnswers": [
+        "Gestern war viel Wind und Regen, also sind wir zu Hause geblieben und haben gekocht."
+      ],
+      "grammarHint": "'war' + Perfekt.",
+      "keyGrammarPoint": "Wind + Regen + also",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-037",
+        "v-a1-c7-016",
+        "v-a1-09-006",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t27",
+      "tier": "hard",
+      "english": "Many foreigners live in the cities of the world and learn our language.",
+      "acceptedAnswers": [
+        "Viele Ausländer wohnen in den Städten auf der Welt und lernen unsere Sprache."
+      ],
+      "grammarHint": "'auf der Welt' = in the world.",
+      "keyGrammarPoint": "Ausländer + Welt",
+      "requiredVocabIds": [
+        "v-a1-c8-028",
+        "v-a1-09-037",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t28",
+      "tier": "hard",
+      "english": "Are you hungry and thirsty? By the lake there is a restaurant, and the food tastes good!",
+      "acceptedAnswers": [
+        "Haben Sie Hunger und Durst? Am See gibt es ein Lokal, und das Essen schmeckt gut!"
+      ],
+      "grammarHint": "'am See' = by the lake.",
+      "keyGrammarPoint": "See + schmecken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-09-040",
+        "v-a1-c7-001",
+        "v-a1-09-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t29",
+      "tier": "hard",
+      "english": "Do you want to cook fish with potatoes and vegetables today? (sg. inf.)",
+      "acceptedAnswers": [
+        "Willst du heute Fisch mit Kartoffeln und Gemüse kochen?"
+      ],
+      "grammarHint": "Modal + infinitive 'kochen' at end.",
+      "keyGrammarPoint": "Modal + kochen",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-008",
+        "v-a1-c7-017",
+        "v-a1-04-011",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t30",
+      "tier": "hard",
+      "english": "In August it was thirty degrees, so our dog swam in the lake every day.",
+      "acceptedAnswers": [
+        "Im August waren es dreißig Grad, also ist unser Hund jeden Tag im See geschwommen."
+      ],
+      "grammarHint": "'schwimmen -> ist geschwommen'.",
+      "keyGrammarPoint": "Grad + Hund + See",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-020",
+        "v-a1-c1-037",
+        "v-a1-c1-004",
+        "v-a1-01-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t31",
+      "tier": "hard",
+      "english": "Do not speak so loudly in the bus, because the other people want to read quietly! (formal)",
+      "acceptedAnswers": [
+        "Sprechen Sie im Bus bitte nicht so laut, denn die anderen Leute wollen leise lesen!"
+      ],
+      "grammarHint": "'laut' vs 'leise'.",
+      "keyGrammarPoint": "laut/leise + denn",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-003",
+        "v-a1-c6-001",
+        "v-a1-07-032",
+        "v-a1-c1-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t32",
+      "tier": "hard",
+      "english": "In the north there is often wind, but in the south the sun shines.",
+      "acceptedAnswers": [
+        "Im Norden ist oft Wind, aber im Süden scheint die Sonne."
+      ],
+      "grammarHint": "Simple V2 contrast.",
+      "keyGrammarPoint": "Norden vs Süden",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-025",
+        "v-a1-c1-037",
+        "v-a1-c7-025",
+        "v-a1-09-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t33",
+      "tier": "hard",
+      "english": "After hiking I am very hungry, so we eat at the restaurant by the sea!",
+      "acceptedAnswers": [
+        "Nach dem Wandern habe ich viel Hunger, also essen wir am Meer im Restaurant!"
+      ],
+      "grammarHint": "'Hunger haben' + 'also'.",
+      "keyGrammarPoint": "Hunger + Meer",
+      "requiredVocabIds": [
+        "v-a1-c6-007",
+        "v-a1-c5-001",
+        "v-a1-06-008",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t34",
+      "tier": "hard",
+      "english": "In winter we like to drink tea and stay quietly at home.",
+      "acceptedAnswers": [
+        "Im Winter trinken wir gern Tee und bleiben leise zu Hause."
+      ],
+      "grammarHint": "'leise' as adverb.",
+      "keyGrammarPoint": "Winter + leise",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-012",
+        "v-a1-c2-006",
+        "v-a1-c1-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t35",
+      "tier": "hard",
+      "english": "Every year in July my family makes a trip to the sea in the north.",
+      "acceptedAnswers": [
+        "Jedes Jahr im Juli macht meine Familie eine Reise ans Meer im Norden."
+      ],
+      "grammarHint": "'ans Meer' (direction), 'im Norden' (location).",
+      "keyGrammarPoint": "ans Meer + im Norden",
+      "requiredVocabIds": [
+        "v-a1-c5-012",
+        "v-a1-05-042",
+        "v-a1-c6-001",
+        "v-a1-09-019",
+        "v-a1-c1-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-09-t36",
+      "tier": "hard",
+      "english": "Our guests from abroad cooked rice with chicken, and everything tasted good!",
+      "acceptedAnswers": [
+        "Unsere Gäste aus dem Ausland haben Reis mit Hähnchen gekocht, und alles hat gut geschmeckt!"
+      ],
+      "grammarHint": "Perfekt of 'kochen' and 'schmecken'.",
+      "keyGrammarPoint": "aus dem Ausland + schmecken",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-06-016",
+        "v-a1-c4-012",
+        "v-a1-c5-001",
+        "v-a1-08-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-09-r-e1",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Das Wetter am Wochenende",
+        "passage": "Wetter für das Wochenende: Im Norden regnet es am Samstag viel, und es gibt viel Wind bei zehn Grad. Im Süden scheint die Sonne, und es sind zwanzig Grad. Am Sonntag wird es auch im Westen schön!",
+        "questions": [
+          {
+            "id": "a1-09-r-e1-q1",
+            "prompt": "Wie ist das Wetter am Samstag im Norden?",
+            "options": [
+              "Die Sonne scheint",
+              "Es regnet viel",
+              "Es sind zwanzig Grad",
+              "Es ist ohne Wind"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "regnet es am Samstag viel",
+            "explanation": "Lots of rain."
+          },
+          {
+            "id": "a1-09-r-e1-q2",
+            "prompt": "Wie viel Grad sind im Süden?",
+            "options": [
+              "Zehn Grad",
+              "Zwanzig Grad",
+              "Dreißig Grad",
+              "Fünfzehn Grad"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "es sind zwanzig Grad.",
+            "explanation": "20 degrees."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-r-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Mein Hund und der See",
+        "passage": "Hallo Max! Heute scheint die Sonne, und es sind zwanzig Grad. Ich gehe mit meinem Hund an den See. Dort gibt es viele Bäume und rote Blumen. Mein Hund schwimmt sehr gern im Wasser! Viele Grüße, Sara",
+        "questions": [
+          {
+            "id": "a1-09-r-e2-q1",
+            "prompt": "Wohin geht Sara mit ihrem Hund?",
+            "options": [
+              "Ans Meer",
+              "An den See",
+              "In die Stadt",
+              "Ins Schwimmbad"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "an den See.",
+            "explanation": "To the lake."
+          },
+          {
+            "id": "a1-09-r-e2-q2",
+            "prompt": "Was macht der Hund gern?",
+            "options": [
+              "Tanzen",
+              "Schlafen",
+              "Im Wasser schwimmen",
+              "Rad fahren"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "schwimmt sehr gern im Wasser!",
+            "explanation": "Swimming."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-r-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Essen und Trinken",
+        "passage": "Lieber Tom! Hast du heute Abend Hunger und Durst? Ich koche um achtzehn Uhr Fisch mit Reis und Salat. Komm einfach zu mir und bring guten Appetit mit! Bis gleich, Anna",
+        "questions": [
+          {
+            "id": "a1-09-r-e3-q1",
+            "prompt": "Was kocht Anna heute Abend?",
+            "options": [
+              "Fleisch und Kartoffeln",
+              "Fisch mit Reis und Salat",
+              "Kuchen",
+              "Pommes frites"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Fisch mit Reis und Salat.",
+            "explanation": "Fish with rice and salad."
+          },
+          {
+            "id": "a1-09-r-e3-q2",
+            "prompt": "Um wie viel Uhr kocht Anna?",
+            "options": [
+              "Um siebzehn Uhr",
+              "Um achtzehn Uhr",
+              "Um neunzehn Uhr",
+              "Um zwanzig Uhr"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "um achtzehn Uhr",
+            "explanation": "At 18:00."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-09-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Frühling bis Winter",
+        "passage": "In Deutschland ist das Wetter im Jahr nicht immer gleich. Im März und im April im Frühling kommen oft Regen und Wind, aber im Mai scheint oft die Sonne. Im Sommer im Juli und August fahren viele Familien ans Meer. Im Herbst im Oktober sind die Bäume rot und gelb. Und im Winter im Januar und Februar ist es nicht zwanzig Grad!",
+        "questions": [
+          {
+            "id": "a1-09-r-m1-q1",
+            "prompt": "Wann fahren viele Familien ans Meer?",
+            "options": [
+              "Im März und April",
+              "Im Mai",
+              "Im Juli und August",
+              "Im Oktober"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im Juli und August fahren viele Familien ans Meer.",
+            "explanation": "July and August."
+          },
+          {
+            "id": "a1-09-r-m1-q2",
+            "prompt": "Wie sind die Bäume im Oktober?",
+            "options": [
+              "Grün",
+              "Rot und gelb",
+              "Blau",
+              "Schwarz"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Bäume rot und gelb.",
+            "explanation": "Red and yellow."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Schild",
+        "title": "Deutsch und viele Sprachen",
+        "passage": "Herzlich willkommen in unserer Schule! Hier lernen Ausländer aus der Welt zusammen Deutsch. In der Pause sprechen die Studenten über ihre Heimat, und am Freitag kocht jede Gruppe Essen aus ihrem Land. Das Essen schmeckt immer wunderbar! Unsere Kurse beginnen immer im September und im November.",
+        "questions": [
+          {
+            "id": "a1-09-r-m2-q1",
+            "prompt": "Was machen die Gruppen am Freitag?",
+            "options": [
+              "Sie machen eine Prüfung",
+              "Sie kochen Essen aus ihrem Land",
+              "Sie fahren ans Meer",
+              "Sie schwimmen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kocht jede Gruppe Essen aus ihrem Land.",
+            "explanation": "Cook food from their country."
+          },
+          {
+            "id": "a1-09-r-m2-q2",
+            "prompt": "Wann beginnen Kurse?",
+            "options": [
+              "Im Juli und August",
+              "Im September und im November",
+              "Im Dezember",
+              "Im Januar"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im September und im November.",
+            "explanation": "September and November."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Schild",
+        "title": "Bitte leise!",
+        "passage": "Liebe Gäste! Im Sommer sitzen viele Leute gern bis spät am Abend im Garten vor unserem Lokal. Aber bitte sprechen Sie ab einundzwanzig Uhr leise! Die Familien im Haus wollen um zehn Uhr schlafen. Vielen Dank!",
+        "questions": [
+          {
+            "id": "a1-09-r-m3-q1",
+            "prompt": "Wo sitzen die Gäste im Sommer gern?",
+            "options": [
+              "In der Küche",
+              "Im Garten vor unserem Lokal",
+              "Am See",
+              "Im Bus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im Garten vor unserem Lokal.",
+            "explanation": "In the garden."
+          },
+          {
+            "id": "a1-09-r-m3-q2",
+            "prompt": "Wann müssen die Gäste leise sein?",
+            "options": [
+              "Ab zwanzig Uhr",
+              "Ab einundzwanzig Uhr",
+              "Ab elf Uhr",
+              "Ab achtzehn Uhr"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ab einundzwanzig Uhr leise!",
+            "explanation": "From 21:00."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-09-r-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Urlaub am Meer im Juni",
+        "passage": "Liebe Oma, wir sind seit Samstag im Norden am Meer! Am ersten Tag hat es leider viel geregnet, aber seit Montag ist das Wetter wunderbar und es sind einundzwanzig Grad. Die Sonne scheint den Tag über, und wir bleiben am Meer! Am Abend kochen wir im Apartment zusammen oder essen Fisch im Restaurant. Alles Liebe, Lukas",
+        "questions": [
+          {
+            "id": "a1-09-r-h1-q1",
+            "prompt": "Wie war das Wetter am ersten Tag?",
+            "options": [
+              "Die Sonne schien",
+              "Es hat viel geregnet",
+              "Es war dreißig Grad",
+              "Kein Wind"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hat es leider viel geregnet",
+            "explanation": "Rained a lot."
+          },
+          {
+            "id": "a1-09-r-h1-q2",
+            "prompt": "Wie viel Grad sind es seit Montag?",
+            "options": [
+              "Zwanzig Grad",
+              "Einundzwanzig Grad",
+              "Dreißig Grad",
+              "Zehn Grad"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einundzwanzig Grad.",
+            "explanation": "21 degrees."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-r-h2",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "title": "Ein Hund im Haus",
+        "passage": "Lieber Paul, seit einer Woche haben wir einen Hund! Er ist noch klein und sehr lustig. Jeden Morgen vor der Arbeit gehe ich mit ihm dreißig Minuten auf die Straße. Am Abend hat er immer viel Hunger und Durst, aber er ist vor Gästen oft zu laut. Aber wir freuen uns sehr über ihn!",
+        "questions": [
+          {
+            "id": "a1-09-r-h2-q1",
+            "prompt": "Wie lange ist der Hund schon da?",
+            "options": [
+              "Seit einem Tag",
+              "Seit einer Woche",
+              "Seit einem Jahr",
+              "Seit gestern"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "seit einer Woche haben wir einen Hund!",
+            "explanation": "One week."
+          },
+          {
+            "id": "a1-09-r-h2-q2",
+            "prompt": "Wann ist der Hund oft zu laut?",
+            "options": [
+              "Am Morgen",
+              "Beim Essen",
+              "Vor Gästen",
+              "Beim Schlafen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "vor Gästen oft zu laut.",
+            "explanation": "In front of guests."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-r-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Essen aus der Welt",
+        "passage": "In unserer Straße gibt es ein Treffen im Mai und im Oktober. Dort treffen sich Leute aus Deutschland und viele Ausländer aus dem Osten und Westen. Jeder bringt Blumen oder Essen mit. Man hört viele Sprachen, aber beim Kochen verstehen sich alle gut! So schmeckt das Essen an einem Tisch.",
+        "questions": [
+          {
+            "id": "a1-09-r-h3-q1",
+            "prompt": "Wann ist das Treffen in der Straße?",
+            "options": [
+              "Im Januar und Februar",
+              "Im Mai und im Oktober",
+              "Im Juni und Juli",
+              "Im Dezember"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im Mai und im Oktober.",
+            "explanation": "May and October."
+          },
+          {
+            "id": "a1-09-r-h3-q2",
+            "prompt": "Woher kommen die Ausländer?",
+            "options": [
+              "Nur aus dem Süden",
+              "Nur aus dem Norden",
+              "Aus dem Osten und Westen",
+              "Aus Hamburg"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "aus dem Osten und Westen.",
+            "explanation": "East and west."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-09-l-e1",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Wetter heute",
+        "contextEn": "Talking about today's weather.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Wie ist das Wetter draußen, Tim? Brauchen wir eine Jacke?",
+            "lineEn": "How is the weather?"
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Ja, nimm eine Jacke mit! Es regnet, und es ist Wind bei neun Grad.",
+            "lineEn": "Yes, rain and wind at 9 degrees."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-e1-q1",
+            "prompt": "Wie viel Grad sind es?",
+            "options": [
+              "Fünf Grad",
+              "Neun Grad",
+              "Zehn Grad",
+              "Fünfzehn Grad"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bei neun Grad.",
+            "explanation": "9 degrees."
+          },
+          {
+            "id": "a1-09-l-e1-q2",
+            "prompt": "Was soll Lisa mitnehmen?",
+            "options": [
+              "Eine Tasche",
+              "Einen Koffer",
+              "Eine Jacke",
+              "Blumen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nimm eine Jacke mit!",
+            "explanation": "A jacket."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Hunger und Durst",
+        "contextEn": "Offering food and drink.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Hallo Anna! Hast du Hunger oder Durst?",
+            "lineEn": "Hungry or thirsty?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Ich habe viel Durst! Gib mir bitte ein Glas Wasser. Und dein Kuchen schmeckt immer so gut!",
+            "lineEn": "Thirsty, water and cake."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-e2-q1",
+            "prompt": "Was möchte Anna trinken?",
+            "options": [
+              "Kaffee",
+              "Saft",
+              "Wasser",
+              "Milch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Glas Wasser.",
+            "explanation": "Water."
+          },
+          {
+            "id": "a1-09-l-e2-q2",
+            "prompt": "Was schmeckt Anna gut?",
+            "options": [
+              "Der Salat",
+              "Der Kuchen",
+              "Das Brot",
+              "Der Fisch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dein Kuchen schmeckt immer so gut!",
+            "explanation": "The cake."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-l-e3",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Geburtstag im Herbst",
+        "contextEn": "Talking about birthday months.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Wann hast du Geburtstag, Sara? Im Sommer?",
+            "lineEn": "Birthday in summer?"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Nein, im Oktober, also im Herbst! Meine Schwester hat im April im Frühling.",
+            "lineEn": "October in autumn; sister in April."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-e3-q1",
+            "prompt": "Wann hat Sara Geburtstag?",
+            "options": [
+              "Im April",
+              "Im Juni",
+              "Im Oktober",
+              "Im Dezember"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im Oktober",
+            "explanation": "October."
+          },
+          {
+            "id": "a1-09-l-e3-q2",
+            "prompt": "Wann hat ihre Schwester Geburtstag?",
+            "options": [
+              "Im Winter",
+              "Im Frühling",
+              "Im Sommer",
+              "Im Herbst"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im April im Frühling.",
+            "explanation": "Spring."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-09-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Ansage",
+        "title": "Wetter in Deutschland",
+        "contextEn": "Brief weather forecast.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Das Wetter für morgen: Im Norden und Westen gibt es am Morgen viel Regen.",
+            "lineEn": "Weather forecast."
+          },
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Aber im Osten und Süden scheint am Nachmittag die Sonne, und es sind zwanzig Grad.",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-m1-q1",
+            "prompt": "Wo scheint am Nachmittag die Sonne?",
+            "options": [
+              "Im Norden und Westen",
+              "Im Osten und Süden",
+              "Nur im Norden",
+              "Im Herbst"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im Osten und Süden",
+            "explanation": "East and south."
+          },
+          {
+            "id": "a1-09-l-m1-q2",
+            "prompt": "Wo regnet es am Morgen?",
+            "options": [
+              "Im Süden",
+              "Im Osten",
+              "Im Norden und Westen",
+              "Am See"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Im Norden und Westen",
+            "explanation": "North and west."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Kochen für Freunde",
+        "contextEn": "Planning what to cook for guests.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Am Samstag kommen zwei Freunde aus dem Ausland. Was kochen wir?",
+            "lineEn": "What do we cook for foreign friends?"
+          },
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Ich koche Hähnchen mit Kartoffeln und Gemüse, und dann gibt es Obst und Kuchen. Ich glaube, das Essen schmeckt!",
+            "lineEn": "Chicken, potatoes, vegetables, fruit, cake."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-m2-q1",
+            "prompt": "Wann kommen die Freunde?",
+            "options": [
+              "Am Freitag",
+              "Am Samstag",
+              "Am Sonntag",
+              "Am Montag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Am Samstag",
+            "explanation": "Saturday."
+          },
+          {
+            "id": "a1-09-l-m2-q2",
+            "prompt": "Was kocht Lena?",
+            "options": [
+              "Fisch mit Reis",
+              "Hähnchen mit Kartoffeln und Gemüse",
+              "Nur Salat",
+              "Pommes frites"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Hähnchen mit Kartoffeln und Gemüse",
+            "explanation": "Chicken, potatoes, veggies."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Unter den Bäumen",
+        "contextEn": "Asking someone to be quiet.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Entschuldigung, Ihre Lieder sind sehr laut! Können Sie bitte ein bisschen leise machen? Ich möchte hier ruhig lesen.",
+            "lineEn": "Music is loud, please quieter."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Entschuldigung! Ich mache sofort leise. Viel Glück beim Lesen unter den Bäumen!",
+            "lineEn": "Sorry, I'll turn it down."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-m3-q1",
+            "prompt": "Warum soll der Mann leise machen?",
+            "options": [
+              "Das Baby schläft",
+              "Die Frau möchte ruhig lesen",
+              "Der Hund schläft",
+              "Es regnet"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ich möchte hier ruhig lesen.",
+            "explanation": "Wants to read."
+          },
+          {
+            "id": "a1-09-l-m3-q2",
+            "prompt": "Wo sitzen die Leute?",
+            "options": [
+              "Im Bus",
+              "Unter den Bäumen",
+              "Im Kino",
+              "In der Küche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "unter den Bäumen!",
+            "explanation": "Under the trees."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-09-l-h1",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Wann reisen wir?",
+        "contextEn": "Comparing travel seasons.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Wann reist du am liebsten ans Meer, Anna? Im Juli oder August?",
+            "lineEn": "When do you travel to the sea?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Im Juli sind oft dreißig Grad, das ist mir zu viel. Am liebsten fahre ich im Mai im Frühjahr oder im September! Dann sind es zwanzig Grad, und im Garten stehen viele Blumen.",
+            "lineEn": "Prefer May or September, 20 degrees."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-h1-q1",
+            "prompt": "Warum fährt Anna im Juli nicht gern ans Meer?",
+            "options": [
+              "Es regnet zu viel",
+              "Dreißig Grad ist ihr zu viel",
+              "Die Hotels sind geschlossen",
+              "Sie hat keine Zeit"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dreißig Grad, das ist mir zu viel.",
+            "explanation": "Too hot."
+          },
+          {
+            "id": "a1-09-l-h1-q2",
+            "prompt": "Wann fährt Anna am liebsten?",
+            "options": [
+              "Im Januar und Februar",
+              "Im Mai im Frühjahr oder im September",
+              "Im Juli und August",
+              "Im November und Dezember"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im Mai im Frühjahr oder im September!",
+            "explanation": "May and September."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Eine neue Sprache lernen",
+        "contextEn": "Talking about learning languages.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Du sprichst so viele Sprachen! Wo hast du sie gelernt?",
+            "lineEn": "Where did you learn so many languages?"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Meine Mutter kommt aus dem Ausland, und dort sprechen die Leute eine andere Sprache. Und in der Schule habe ich ab September Deutsch gelernt. Am besten lernt man im Land!",
+            "lineEn": "Mother from abroad, learned in school."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-h2-q1",
+            "prompt": "Wann hat Sara in der Schule Deutsch gelernt?",
+            "options": [
+              "Ab Januar",
+              "Ab Mai",
+              "Ab September",
+              "Ab Dezember"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ab September Deutsch",
+            "explanation": "From September."
+          },
+          {
+            "id": "a1-09-l-h2-q2",
+            "prompt": "Wo lernt man nach Sara eine Sprache am besten?",
+            "options": [
+              "Im Bett",
+              "In der Küche",
+              "Im Land",
+              "Nur am Tisch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Am besten lernt man im Land!",
+            "explanation": "In the country."
+          }
+        ]
+      },
+      {
+        "id": "a1-09-l-h3",
+        "tier": "hard",
+        "formatLabel": "Ansage",
+        "title": "Treffen am See",
+        "contextEn": "Autumn festival by the lake.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Willkommen beim Treffen am See im November! Heute ist ein bisschen Wind, aber kein Regen.",
+            "lineEn": "November lake gathering."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Am Eingang bekommen Sie Getränke und eine Blume. Nach dem Wandern unter den Bäumen essen wir alle zusammen im Restaurant. Guten Appetit!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-09-l-h3-q1",
+            "prompt": "Wann ist das Treffen am See?",
+            "options": [
+              "Im Oktober",
+              "Im November",
+              "Im Dezember",
+              "Im September"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im November!",
+            "explanation": "November."
+          },
+          {
+            "id": "a1-09-l-h3-q2",
+            "prompt": "Wo essen alle nach dem Wandern zusammen?",
+            "options": [
+              "Am Eingang",
+              "Im Garten",
+              "Im Restaurant",
+              "Zu Hause"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "essen wir alle zusammen im Restaurant.",
+            "explanation": "In the restaurant."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-09-w-e1",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Describe today's weather and season to a friend.",
+        "promptDe": "Schreiben Sie an Lisa: Wie ist das Wetter heute? Wie viel Grad sind es? Was machen Sie?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-e1-p1",
+            "labelEn": "Describe weather",
+            "keywordsDe": [
+              "wetter",
+              "sonne",
+              "regen",
+              "wind",
+              "regnet",
+              "scheint"
+            ]
+          },
+          {
+            "id": "a1-09-w-e1-p2",
+            "labelEn": "Mention temperature or season",
+            "keywordsDe": [
+              "grad",
+              "sommer",
+              "winter",
+              "frühling",
+              "herbst"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "heute"
+        ],
+        "modelAnswerDe": "Hallo Lisa! Heute ist das Wetter im Mai sehr schön, denn die Sonne scheint und es sind zwanzig Grad. Es gibt keinen Regen, also gehe ich mit meinem Hund an den See! Bis bald, Tim."
+      },
+      {
+        "id": "a1-09-w-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Invite a friend for a home-cooked meal.",
+        "promptDe": "Sie haben Hunger und kochen heute Abend. Laden Sie Paul ein: Was kochen Sie? Wann essen Sie?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-e2-p1",
+            "labelEn": "Mention cooking & dish",
+            "keywordsDe": [
+              "koche",
+              "kochen",
+              "fisch",
+              "fleisch",
+              "reis",
+              "kartoffeln",
+              "salat"
+            ]
+          },
+          {
+            "id": "a1-09-w-e2-p2",
+            "labelEn": "Say time & invite",
+            "keywordsDe": [
+              "uhr",
+              "komm",
+              "appetit",
+              "schmeckt"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "um"
+        ],
+        "modelAnswerDe": "Hallo Paul! Hast du heute Abend Hunger? Ich koche um neunzehn Uhr Hähnchen mit Reis und Gemüse. Komm gern zu mir, denn es schmeckt gut! Guten Appetit! Sara."
+      },
+      {
+        "id": "a1-09-w-e3",
+        "tier": "easy",
+        "formatLabel": "Karte",
+        "scenarioEn": "Write a quick birthday greeting for August.",
+        "promptDe": "Ihr Freund hat im August Geburtstag. Schreiben Sie ihm: Gratulieren Sie. Wie ist das Wetter? Wohin gehen Sie?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-e3-p1",
+            "labelEn": "Mention August / birthday",
+            "keywordsDe": [
+              "august",
+              "geburtstag",
+              "glückwunsch"
+            ]
+          },
+          {
+            "id": "a1-09-w-e3-p2",
+            "labelEn": "Mention place/weather",
+            "keywordsDe": [
+              "sommer",
+              "sonne",
+              "see",
+              "meer",
+              "garten"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 32,
+        "targetConnectors": [
+          "und",
+          "im"
+        ],
+        "modelAnswerDe": "Lieber Max! Herzlichen Glückwunsch zu deinem Geburtstag im August! Im Sommer scheint die Sonne oft sehr schön, also gehen wir am Sonntag alle an den See! Viele Grüße, Lukas."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-09-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "scenarioEn": "Describe the weather in your country in different months.",
+        "promptDe": "Ihr Freund aus dem Ausland fragt nach dem Wetter in Ihrem Land. Schreiben Sie ihm: Wie ist es im Winter, Frühling und Sommer?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-m1-p1",
+            "labelEn": "Mention 2+ months or seasons",
+            "keywordsDe": [
+              "winter",
+              "frühling",
+              "sommer",
+              "herbst",
+              "januar",
+              "juli"
+            ]
+          },
+          {
+            "id": "a1-09-w-m1-p2",
+            "labelEn": "Describe weather words",
+            "keywordsDe": [
+              "sonne",
+              "regen",
+              "wind",
+              "grad"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "im"
+        ],
+        "modelAnswerDe": "Hallo Maria! Du fragst nach dem Wetter in meiner Heimat: Im Januar im Winter gibt es oft viel Wind. Im Frühjahr ab April regnet es oft, aber im Mai scheint schon die Sonne! Im Juli und August im Sommer sind es oft dreißig Grad. Komm im Sommer zu uns!"
+      },
+      {
+        "id": "a1-09-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Ask someone in the building politely to be quieter in the evening.",
+        "promptDe": "Die Lieder im Zimmer sind zu laut. Schreiben Sie kurz: Wann ist es laut? Warum brauchen Sie ein leises Haus?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-m2-p1",
+            "labelEn": "Mention loud sound",
+            "keywordsDe": [
+              "laut",
+              "lieder",
+              "cd"
+            ]
+          },
+          {
+            "id": "a1-09-w-m2-p2",
+            "labelEn": "Ask to be quiet",
+            "keywordsDe": [
+              "leise",
+              "bitte",
+              "baby",
+              "schlafen",
+              "abend"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "maxWords": 42,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "bitte"
+        ],
+        "modelAnswerDe": "Liebe Freunde im Haus! Abends ab einundzwanzig Uhr sind die Lieder auf Ihrer CD leider oft sehr laut. Können Sie bitte leise sein? Unser kleines Baby möchte schlafen, und wir müssen bald aufstehen. Vielen Dank für Ihre Hilfe!"
+      },
+      {
+        "id": "a1-09-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "scenarioEn": "Describe your dog and daily walk.",
+        "promptDe": "Sie haben einen Hund. Schreiben Sie an Ihre Oma: Wie heißt er? Wohin gehen Sie mit ihm? Was mag er?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-m3-p1",
+            "labelEn": "Mention dog",
+            "keywordsDe": [
+              "hund"
+            ]
+          },
+          {
+            "id": "a1-09-w-m3-p2",
+            "labelEn": "Mention nature/food",
+            "keywordsDe": [
+              "baum",
+              "bäume",
+              "blume",
+              "see",
+              "hunger",
+              "durst"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn"
+        ],
+        "modelAnswerDe": "Liebe Oma! Unser neuer Hund ist sehr lustig. Jeden Nachmittag gehe ich mit ihm an den See unter die Bäume, denn dort läuft er viel. Dann hat er viel Hunger und Durst! Wann besuchst du uns und siehst den Hund? Dein Tom."
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-09-w-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Compare north and south of a country for a summer trip.",
+        "promptDe": "Sie planen im Juli oder August eine Reise ans Meer. Schreiben Sie an Ihren Partner: Wo ist das Wetter besser, im Norden oder im Süden?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-h1-p1",
+            "labelEn": "Mention north/south & weather",
+            "keywordsDe": [
+              "norden",
+              "süden",
+              "wetter",
+              "sonne",
+              "regen",
+              "wind"
+            ]
+          },
+          {
+            "id": "a1-09-w-h1-p2",
+            "labelEn": "Mention months/sea",
+            "keywordsDe": [
+              "juli",
+              "august",
+              "meer",
+              "grad"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "oder",
+          "also"
+        ],
+        "modelAnswerDe": "Lieber Paul! Wohin fahren wir im Juli ans Meer, in den Norden oder in den Süden? Im Norden gibt es oft viel Wind und Regen. Im Süden scheint im Sommer immer die Sonne bei dreißig Grad! Also nehmen wir den Zug in den Süden und schwimmen jeden Tag im Meer!"
+      },
+      {
+        "id": "a1-09-w-h2",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about cooking dinner for guests from abroad.",
+        "promptDe": "Sie haben Ausländer zum Essen eingeladen. Schreiben Sie für den Kurs: Was haben Sie gekocht? Welche Sprachen haben Sie gesprochen? Wie hat es geschmeckt?",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-h2-p1",
+            "labelEn": "Mention foreign guests & language",
+            "keywordsDe": [
+              "ausländer",
+              "ausland",
+              "sprache",
+              "deutsch"
+            ]
+          },
+          {
+            "id": "a1-09-w-h2-p2",
+            "labelEn": "Mention cooking & taste in Perfekt",
+            "keywordsDe": [
+              "gekocht",
+              "geschmeckt",
+              "hunger",
+              "appetit"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn",
+          "dann"
+        ],
+        "modelAnswerDe": "Am Samstag habe ich drei Freunde aus dem Ausland in meine Wohnung eingeladen. Sie lernen jetzt unsere Sprache, also haben wir am Abend langsam Deutsch gesprochen! Ich habe Fisch mit Kartoffeln und Gemüse gekocht. Nach dem langen Tag hatten alle viel Hunger, und das Essen hat gut geschmeckt!"
+      },
+      {
+        "id": "a1-09-w-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about seasons near the lake.",
+        "promptDe": "Schreiben Sie einen kleinen Text über die Zeit am See von Frühling bis Winter.",
+        "requiredPoints": [
+          {
+            "id": "a1-09-w-h3-p1",
+            "labelEn": "Mention seasons/months",
+            "keywordsDe": [
+              "frühling",
+              "sommer",
+              "herbst",
+              "winter"
+            ]
+          },
+          {
+            "id": "a1-09-w-h3-p2",
+            "labelEn": "Mention nature & weather",
+            "keywordsDe": [
+              "see",
+              "bäume",
+              "blumen",
+              "sonne",
+              "regen",
+              "wind"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "dann",
+          "im"
+        ],
+        "modelAnswerDe": "Der See in meiner Heimat ist immer schön! Im Frühling kommen viele Blumen, und im Sommer scheint die Sonne über dem Wasser. Im Herbst bringt der Wind Regen, und die Bäume werden gelb. Im Winter ist alles ruhig und leise, aber auch dann gehe ich gern an den See!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-09-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about your favorite season.",
+        "promptDe": "Sprechen Sie über das Thema 'Sommer oder Winter'.",
+        "cueCards": [
+          "Sommer",
+          "Winter",
+          "Sonne",
+          "Grad"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name favorite season",
+            "patternsDe": [
+              "sommer",
+              "winter",
+              "frühling",
+              "herbst"
+            ]
+          },
+          {
+            "labelEn": "Describe weather",
+            "patternsDe": [
+              "sonne",
+              "regen",
+              "wind",
+              "grad"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich mag den Sommer am liebsten, denn die Sonne scheint und ich gehe oft an den See.",
+        "partnerQuestionDe": "Wie viel Grad sind es heute bei Ihnen?"
+      },
+      {
+        "id": "a1-09-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about cooking at home.",
+        "promptDe": "Sprechen Sie über das Thema 'Kochen und Appetit'.",
+        "cueCards": [
+          "kochen",
+          "Hunger",
+          "schmecken",
+          "Gemüse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention cooking",
+            "patternsDe": [
+              "koche",
+              "kochen"
+            ]
+          },
+          {
+            "labelEn": "Mention food/taste",
+            "patternsDe": [
+              "schmeckt",
+              "hunger",
+              "gemüse",
+              "fleisch",
+              "fisch"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich koche gern zu Hause mit Gemüse und Reis, und habe ich viel Hunger, dann schmeckt das Essen gut.",
+        "partnerQuestionDe": "Wer kocht bei Ihnen zu Hause am meisten?"
+      },
+      {
+        "id": "a1-09-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a friend about the weather outside.",
+        "promptDe": "Sie sind noch im Zimmer. Fragen Sie nach dem Wetter draußen.",
+        "cueCards": [
+          "Wetter",
+          "Regen",
+          "Wind",
+          "Jacke"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask about weather",
+            "patternsDe": [
+              "wetter",
+              "regnet",
+              "sonne",
+              "wind"
+            ]
+          },
+          {
+            "labelEn": "Ask what to wear",
+            "patternsDe": [
+              "jacke",
+              "schuhe",
+              "mitnehmen"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Wie ist das Wetter heute draußen, und gibt es noch Regen? Ich möchte heute meine neue Jacke und meine Schuhe mitnehmen!",
+        "partnerQuestionDe": "Nehmen wir eine Jacke mit?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-09-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare months and holidays in your family.",
+        "promptDe": "Wann im Jahr fahren Sie gern in Urlaub?",
+        "cueCards": [
+          "Mai",
+          "August",
+          "Dezember",
+          "Urlaub"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name 2+ months",
+            "patternsDe": [
+              "januar",
+              "februar",
+              "märz",
+              "april",
+              "mai",
+              "juni",
+              "juli",
+              "august",
+              "september",
+              "oktober",
+              "november",
+              "dezember"
+            ]
+          },
+          {
+            "labelEn": "Say what you do",
+            "patternsDe": [
+              "urlaub",
+              "meer",
+              "schwimmbad",
+              "geburtstag"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Ich mag den Mai sehr gern, denn da scheint oft die Sonne und die Blumen sind im Garten. Aber im August fahren wir immer ans Meer in den Urlaub!",
+        "partnerQuestionDe": "Wann haben Ihre Eltern Geburtstag?"
+      },
+      {
+        "id": "a1-09-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Ask someone politely to turn down loud songs.",
+        "promptDe": "Ein Mann hört sehr laute Lieder. Bitten Sie um leise Lieder.",
+        "cueCards": [
+          "laut",
+          "leise",
+          "Lieder",
+          "bitte"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Point out loudness",
+            "patternsDe": [
+              "laut",
+              "lieder"
+            ]
+          },
+          {
+            "labelEn": "Ask nicely",
+            "patternsDe": [
+              "leise",
+              "bitte",
+              "möchte",
+              "schlafen",
+              "sprechen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Entschuldigung, Ihre Lieder sind leider zu laut, aber wir möchten hier ruhig essen und sprechen. Können Sie bitte leiser machen?",
+        "partnerQuestionDe": "Danke, ist es so besser?"
+      },
+      {
+        "id": "a1-09-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Talk about languages around the world.",
+        "promptDe": "Welche Sprachen sprechen Sie, und warum lernen Sie Deutsch?",
+        "cueCards": [
+          "Sprache",
+          "Welt",
+          "Ausländer",
+          "Deutsch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention language(s)",
+            "patternsDe": [
+              "sprache",
+              "deutsch",
+              "ausländer"
+            ]
+          },
+          {
+            "labelEn": "Explain reason",
+            "patternsDe": [
+              "welt",
+              "ausland",
+              "arbeit",
+              "reisen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "In meiner Heimat lernen viele Leute Deutsch oder eine andere Sprache. Ich möchte viel auf der Welt reisen und mit den Leuten sprechen!",
+        "partnerQuestionDe": "Finden Sie Deutsch schwer oder leicht?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-09-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a weekend trip to the sea or a lake.",
+        "promptDe": "Erzählen Sie: Wann waren Sie am Meer oder am See? Wie war das Wetter? Was haben Sie gegessen?",
+        "cueCards": [
+          "Meer",
+          "See",
+          "Wetter",
+          "schmecken"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past narrative",
+            "patternsDe": [
+              "gewesen",
+              "gefahren",
+              "geschwommen",
+              "gekocht"
+            ]
+          },
+          {
+            "labelEn": "Weather & food",
+            "patternsDe": [
+              "sonne",
+              "regen",
+              "wind",
+              "fisch",
+              "schmeckt"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Letzten Sommer im Juli war ich mit Freunden im Norden am Meer. Das Wetter war wunderbar, die Sonne hat geschienen und wir hatten keinen Regen! Nach dem Schwimmen hatten wir viel Hunger und haben Fisch gekocht. Das hat uns gut geschmeckt!",
+        "partnerQuestionDe": "Mögen Sie lieber den Norden oder den Süden?"
+      },
+      {
+        "id": "a1-09-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan a picnic by the lake with a partner.",
+        "promptDe": "Planen Sie einen Tag am See: Wer kocht oder bringt Essen mit? Was machen Sie bei Regen?",
+        "cueCards": [
+          "See",
+          "Essen",
+          "kochen",
+          "Regen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Plan lake & food",
+            "patternsDe": [
+              "see",
+              "essen",
+              "kochen",
+              "getränke"
+            ]
+          },
+          {
+            "labelEn": "Plan rain backup",
+            "patternsDe": [
+              "regen",
+              "regnet",
+              "restaurant",
+              "kino"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Ich möchte am Samstag an den See fahren, und ich koche vor dem Ausflug einen guten Salat mit Brot. Bei Regen gehen wir aber einfach ins Kino oder in ein Restaurant!",
+        "partnerQuestionDe": "Was möchtest du zum Trinken mitbringen?"
+      },
+      {
+        "id": "a1-09-s-h3",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Discuss dogs in the city.",
+        "promptDe": "Ein Hund in der Stadt: Was finden Sie gut, und was ist schwer?",
+        "cueCards": [
+          "Hund",
+          "Stadt",
+          "Bäume",
+          "laut"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give pro/con",
+            "patternsDe": [
+              "hund",
+              "stadt",
+              "wohnung",
+              "bäume",
+              "laut"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "aber",
+              "denn",
+              "ich",
+              "und"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Ein Hund macht viel Glück, aber in einer kleinen Wohnung in der Stadt hat er nicht viel Platz. Also muss man jeden Tag zu den Bäumen gehen! Und oft ist ein Hund im Haus leider laut für andere Leute.",
+        "partnerQuestionDe": "Haben Sie oder Ihre Freunde einen Hund?"
+      }
+    ]
+  }
+}

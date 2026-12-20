@@ -1,0 +1,2601 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "kind": "topic",
+  "order": 15,
+  "titleDe": "Gesundheit, Sport & Wohlbefinden",
+  "titleEn": "Health, Fitness & Wellbeing",
+  "description": "Healthy routines, sports injuries, pharmacy advice, and sick leave.",
+  "goetheFocus": "Giving advice with 'sollte', 'müsste' & 'um ... zu'",
+  "vocab": [
+    {
+      "id": "v-a2-08-001",
+      "article": "die",
+      "word": "Gesundheit",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "health",
+      "exampleDe": "Die Gesundheit ist sehr wichtig.",
+      "exampleEn": "The health is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Gesundheit"
+    },
+    {
+      "id": "v-a2-08-002",
+      "article": "",
+      "word": "gesund",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "healthy",
+      "exampleDe": "Diese Idee ist gesund.",
+      "exampleEn": "This idea is healthy.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "gesund"
+    },
+    {
+      "id": "v-a2-08-003",
+      "article": "die",
+      "word": "Krankheit",
+      "plural": "die Krankheiten",
+      "partOfSpeech": "Nomen",
+      "english": "illness / disease",
+      "exampleDe": "Paul findet die Krankheit gut.",
+      "exampleEn": "Paul thinks the illness / disease is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Krankheit"
+    },
+    {
+      "id": "v-a2-08-004",
+      "article": "das",
+      "word": "Krankenhaus",
+      "plural": "die Krankenhäuser",
+      "partOfSpeech": "Nomen",
+      "english": "hospital",
+      "exampleDe": "Ich habe ein Krankenhaus.",
+      "exampleEn": "I have hospital.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Krankenhaus"
+    },
+    {
+      "id": "v-a2-08-005",
+      "article": "die",
+      "word": "Krankenkasse",
+      "plural": "die Krankenkassen",
+      "partOfSpeech": "Nomen",
+      "english": "health insurance fund",
+      "exampleDe": "Die Krankenkasse ist sehr wichtig.",
+      "exampleEn": "The health insurance fund is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Krankenkasse"
+    },
+    {
+      "id": "v-a2-08-006",
+      "article": "die",
+      "word": "Apotheke",
+      "plural": "die Apotheken",
+      "partOfSpeech": "Nomen",
+      "english": "pharmacy",
+      "exampleDe": "Wir sprechen über die Apotheke.",
+      "exampleEn": "We are talking about the pharmacy.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Apotheke"
+    },
+    {
+      "id": "v-a2-08-007",
+      "article": "die",
+      "word": "Sprechstunde",
+      "plural": "die Sprechstunden",
+      "partOfSpeech": "Nomen",
+      "english": "office/consultation hours",
+      "exampleDe": "Paul findet die Sprechstunde gut.",
+      "exampleEn": "Paul thinks the office/consultation hours is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Sprechstunde"
+    },
+    {
+      "id": "v-a2-08-008",
+      "article": "",
+      "word": "untersuchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to examine (patient)",
+      "exampleDe": "Paul und Anna untersuchen oft.",
+      "exampleEn": "Paul and Anna often examine (patient).",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "untersuchen"
+    },
+    {
+      "id": "v-a2-08-009",
+      "article": "das",
+      "word": "Medikament",
+      "plural": "die Medikamente",
+      "partOfSpeech": "Nomen",
+      "english": "medication / medicine",
+      "exampleDe": "Das Medikament ist sehr wichtig.",
+      "exampleEn": "The medication / medicine is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Medikament"
+    },
+    {
+      "id": "v-a2-08-010",
+      "article": "die",
+      "word": "Tablette",
+      "plural": "die Tabletten",
+      "partOfSpeech": "Nomen",
+      "english": "pill / tablet",
+      "exampleDe": "Wir sprechen über die Tablette.",
+      "exampleEn": "We are talking about the pill / tablet.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Tablette"
+    },
+    {
+      "id": "v-a2-08-011",
+      "article": "das",
+      "word": "Mittel",
+      "plural": "die Mittel",
+      "partOfSpeech": "Nomen",
+      "english": "remedy / means",
+      "exampleDe": "Paul findet das Mittel gut.",
+      "exampleEn": "Paul thinks the remedy / means is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Mittel"
+    },
+    {
+      "id": "v-a2-08-012",
+      "article": "die",
+      "word": "Grippe",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "flu",
+      "exampleDe": "Die Grippe ist hier.",
+      "exampleEn": "The flu is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Grippe"
+    },
+    {
+      "id": "v-a2-08-013",
+      "article": "der",
+      "word": "Schmerz",
+      "plural": "die Schmerzen",
+      "partOfSpeech": "Nomen",
+      "english": "pain",
+      "exampleDe": "Der Schmerz ist sehr wichtig.",
+      "exampleEn": "The pain is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Schmerz"
+    },
+    {
+      "id": "v-a2-08-014",
+      "article": "",
+      "word": "husten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to cough",
+      "exampleDe": "Paul und Anna husten oft.",
+      "exampleEn": "Paul and Anna often cough.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "husten"
+    },
+    {
+      "id": "v-a2-08-015",
+      "article": "der",
+      "word": "Unfall",
+      "plural": "die Unfälle",
+      "partOfSpeech": "Nomen",
+      "english": "accident",
+      "exampleDe": "Paul findet den Unfall gut.",
+      "exampleEn": "Paul thinks the accident is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Unfall"
+    },
+    {
+      "id": "v-a2-08-016",
+      "article": "der",
+      "word": "Körper",
+      "plural": "die Körper",
+      "partOfSpeech": "Nomen",
+      "english": "body",
+      "exampleDe": "Ich habe einen Körper.",
+      "exampleEn": "I have body.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Körper"
+    },
+    {
+      "id": "v-a2-08-017",
+      "article": "das",
+      "word": "Gesicht",
+      "plural": "die Gesichter",
+      "partOfSpeech": "Nomen",
+      "english": "face",
+      "exampleDe": "Das Gesicht ist sehr wichtig.",
+      "exampleEn": "The face is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Gesicht"
+    },
+    {
+      "id": "v-a2-08-018",
+      "article": "das",
+      "word": "Ohr",
+      "plural": "die Ohren",
+      "partOfSpeech": "Nomen",
+      "english": "ear",
+      "exampleDe": "Wir sprechen über das Ohr.",
+      "exampleEn": "We are talking about the ear.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Ohr"
+    },
+    {
+      "id": "v-a2-08-019",
+      "article": "der",
+      "word": "Zahn",
+      "plural": "die Zähne",
+      "partOfSpeech": "Nomen",
+      "english": "tooth",
+      "exampleDe": "Paul findet den Zahn gut.",
+      "exampleEn": "Paul thinks the tooth is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Zahn"
+    },
+    {
+      "id": "v-a2-08-020",
+      "article": "der",
+      "word": "Hals",
+      "plural": "die Hälse",
+      "partOfSpeech": "Nomen",
+      "english": "neck / throat",
+      "exampleDe": "Ich habe einen Hals.",
+      "exampleEn": "I have neck / throat.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Hals"
+    },
+    {
+      "id": "v-a2-08-021",
+      "article": "der",
+      "word": "Rücken",
+      "plural": "die Rücken",
+      "partOfSpeech": "Nomen",
+      "english": "back (body)",
+      "exampleDe": "Der Rücken ist sehr wichtig.",
+      "exampleEn": "The back (body) is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Rücken"
+    },
+    {
+      "id": "v-a2-08-022",
+      "article": "der",
+      "word": "Magen",
+      "plural": "die Mägen",
+      "partOfSpeech": "Nomen",
+      "english": "stomach",
+      "exampleDe": "Wir sprechen über den Magen.",
+      "exampleEn": "We are talking about the stomach.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Magen"
+    },
+    {
+      "id": "v-a2-08-023",
+      "article": "",
+      "word": "schädlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "harmful",
+      "exampleDe": "Mein Freund ist schädlich.",
+      "exampleEn": "My friend is harmful.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "schädlich"
+    },
+    {
+      "id": "v-a2-08-024",
+      "article": "",
+      "word": "wecken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to wake (someone) up",
+      "exampleDe": "Ich wecke gern.",
+      "exampleEn": "I like to wake (someone) up.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "wecke"
+    },
+    {
+      "id": "v-a2-08-025",
+      "article": "",
+      "word": "sportlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "athletic / sporty",
+      "exampleDe": "Es ist sportlich.",
+      "exampleEn": "It is athletic / sporty.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "sportlich"
+    },
+    {
+      "id": "v-a2-08-026",
+      "article": "das",
+      "word": "Training",
+      "plural": "die Trainings",
+      "partOfSpeech": "Nomen",
+      "english": "training / practice",
+      "exampleDe": "Wir sprechen über das Training.",
+      "exampleEn": "We are talking about the training / practice.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Training"
+    },
+    {
+      "id": "v-a2-08-027",
+      "article": "",
+      "word": "trainieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to train / work out",
+      "exampleDe": "Ich trainiere gern.",
+      "exampleEn": "I like to train / work out.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "trainiere"
+    },
+    {
+      "id": "v-a2-08-028",
+      "article": "der",
+      "word": "Sportplatz",
+      "plural": "die Sportplätze",
+      "partOfSpeech": "Nomen",
+      "english": "sports field",
+      "exampleDe": "Ich habe einen Sportplatz.",
+      "exampleEn": "I have sports field.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Sportplatz"
+    },
+    {
+      "id": "v-a2-08-029",
+      "article": "die",
+      "word": "Mannschaft",
+      "plural": "die Mannschaften",
+      "partOfSpeech": "Nomen",
+      "english": "sports team",
+      "exampleDe": "Die Mannschaft ist sehr wichtig.",
+      "exampleEn": "The sports team is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Mannschaft"
+    },
+    {
+      "id": "v-a2-08-030",
+      "article": "das",
+      "word": "Team",
+      "plural": "die Teams",
+      "partOfSpeech": "Nomen",
+      "english": "team",
+      "exampleDe": "Wir sprechen über das Team.",
+      "exampleEn": "We are talking about the team.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Team"
+    },
+    {
+      "id": "v-a2-08-031",
+      "article": "der",
+      "word": "Wettbewerb",
+      "plural": "die Wettbewerbe",
+      "partOfSpeech": "Nomen",
+      "english": "competition / contest",
+      "exampleDe": "Paul findet den Wettbewerb gut.",
+      "exampleEn": "Paul thinks the competition / contest is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Wettbewerb"
+    },
+    {
+      "id": "v-a2-08-032",
+      "article": "der",
+      "word": "Ball",
+      "plural": "die Bälle",
+      "partOfSpeech": "Nomen",
+      "english": "ball",
+      "exampleDe": "Ich habe einen Ball.",
+      "exampleEn": "I have ball.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Ball"
+    },
+    {
+      "id": "v-a2-08-033",
+      "article": "der",
+      "word": "Basketball",
+      "plural": "die Basketbälle",
+      "partOfSpeech": "Nomen",
+      "english": "basketball",
+      "exampleDe": "Der Basketball ist sehr wichtig.",
+      "exampleEn": "The basketball is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Basketball"
+    },
+    {
+      "id": "v-a2-08-034",
+      "article": "der",
+      "word": "Volleyball",
+      "plural": "die Volleybälle",
+      "partOfSpeech": "Nomen",
+      "english": "volleyball",
+      "exampleDe": "Wir sprechen über den Volleyball.",
+      "exampleEn": "We are talking about the volleyball.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Volleyball"
+    },
+    {
+      "id": "v-a2-08-035",
+      "article": "das",
+      "word": "Tennis",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "tennis",
+      "exampleDe": "Paul findet das Tennis gut.",
+      "exampleEn": "Paul thinks the tennis is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Tennis"
+    },
+    {
+      "id": "v-a2-08-036",
+      "article": "der",
+      "word": "Ski",
+      "plural": "die Skier",
+      "partOfSpeech": "Nomen",
+      "english": "ski",
+      "exampleDe": "Ich habe einen Ski.",
+      "exampleEn": "I have ski.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Ski"
+    },
+    {
+      "id": "v-a2-08-037",
+      "article": "",
+      "word": "joggen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to jog",
+      "exampleDe": "Wir joggen heute.",
+      "exampleEn": "We jog today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "joggen"
+    },
+    {
+      "id": "v-a2-08-038",
+      "article": "",
+      "word": "reiten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to ride (a horse)",
+      "exampleDe": "Paul und Anna reiten oft.",
+      "exampleEn": "Paul and Anna often ride (a horse).",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "reiten"
+    },
+    {
+      "id": "v-a2-08-039",
+      "article": "das",
+      "word": "Pferd",
+      "plural": "die Pferde",
+      "partOfSpeech": "Nomen",
+      "english": "horse",
+      "exampleDe": "Paul findet das Pferd gut.",
+      "exampleEn": "Paul thinks the horse is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Pferd"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-08-t1",
+      "tier": "easy",
+      "english": "Health is more important than money.",
+      "acceptedAnswers": [
+        "Gesundheit ist wichtiger als Geld."
+      ],
+      "grammarHint": "Comparative + 'als'.",
+      "keyGrammarPoint": "Gesundheit + als",
+      "requiredVocabIds": [
+        "v-a2-08-001",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a2-c5-001",
+        "v-a1-10-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t2",
+      "tier": "easy",
+      "english": "I have a bad backache and stomach pain.",
+      "acceptedAnswers": [
+        "Ich habe Schmerzen im Rücken und im Magen."
+      ],
+      "grammarHint": "'Schmerz' plural 'Schmerzen'.",
+      "keyGrammarPoint": "Rücken + Magen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a2-08-013",
+        "v-a1-c6-001",
+        "v-a2-08-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t3",
+      "tier": "easy",
+      "english": "During the consultation hour the doctor examines my throat and ears.",
+      "acceptedAnswers": [
+        "In der Sprechstunde untersucht der Arzt meinen Hals und meine Ohren."
+      ],
+      "grammarHint": "'Sprechstunde', 'untersuchen', 'Ohr/Hals'.",
+      "keyGrammarPoint": "Sprechstunde + untersuchen",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a2-08-007",
+        "v-a2-08-008",
+        "v-a1-08-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t4",
+      "tier": "easy",
+      "english": "You must pick up this medicine at the pharmacy.",
+      "acceptedAnswers": [
+        "Sie müssen dieses Medikament in der Apotheke holen."
+      ],
+      "grammarHint": "'Medikament', 'Apotheke'.",
+      "keyGrammarPoint": "Apotheke + Medikament",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-002",
+        "v-a1-c5-011",
+        "v-a2-08-009",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t5",
+      "tier": "easy",
+      "english": "Please wake me up early tomorrow because we have training! (sg. inf.)",
+      "acceptedAnswers": [
+        "Weck mich bitte morgen früh, weil wir Training haben!"
+      ],
+      "grammarHint": "'wecken', 'Training'.",
+      "keyGrammarPoint": "wecken + Training",
+      "requiredVocabIds": [
+        "v-a2-08-024",
+        "v-a1-c1-001",
+        "v-a1-c1-018",
+        "v-a1-c7-018",
+        "v-a2-c6-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t6",
+      "tier": "easy",
+      "english": "Our team won the basketball competition.",
+      "acceptedAnswers": [
+        "Unsere Mannschaft hat den Wettbewerb im Basketball gewonnen."
+      ],
+      "grammarHint": "'Mannschaft', 'Wettbewerb'.",
+      "keyGrammarPoint": "Mannschaft + Wettbewerb",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a2-08-029",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a2-08-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t7",
+      "tier": "intermediate",
+      "english": "When I had the flu, I had to take three tablets every day.",
+      "acceptedAnswers": [
+        "Als ich Grippe hatte, musste ich jeden Tag drei Tabletten nehmen."
+      ],
+      "grammarHint": "'Grippe', 'Tablette'.",
+      "keyGrammarPoint": "Grippe + Tablette",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c1-001",
+        "v-a2-08-012",
+        "v-a1-c1-038",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t8",
+      "tier": "intermediate",
+      "english": "My tooth hurts terribly, so I am going to the hospital or doctor right away.",
+      "acceptedAnswers": [
+        "Mein Zahn tut furchtbar weh, deshalb gehe ich sofort zum Arzt oder ins Krankenhaus."
+      ],
+      "grammarHint": "'Zahn', 'Krankenhaus'.",
+      "keyGrammarPoint": "Zahn + Krankenhaus",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a2-08-019",
+        "v-a1-c2-002",
+        "v-a2-c6-020",
+        "v-a1-08-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t9",
+      "tier": "intermediate",
+      "english": "Smoking is very harmful to the entire body.",
+      "acceptedAnswers": [
+        "Rauchen ist für den ganzen Körper sehr schlecht."
+      ],
+      "grammarHint": "'schlecht', 'Körper'.",
+      "keyGrammarPoint": "schlecht + Körper",
+      "requiredVocabIds": [
+        "v-a1-08-025",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-001",
+        "v-a2-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t10",
+      "tier": "intermediate",
+      "english": "You must call your health insurance company after an accident.",
+      "acceptedAnswers": [
+        "Nach einem Unfall müssen Sie Ihre Krankenkasse anrufen."
+      ],
+      "grammarHint": "'Unfall', 'Krankenkasse'.",
+      "keyGrammarPoint": "Unfall + Krankenkasse",
+      "requiredVocabIds": [
+        "v-a1-c6-007",
+        "v-a1-c5-002",
+        "v-a2-08-015",
+        "v-a1-c3-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t11",
+      "tier": "intermediate",
+      "english": "Because she coughs a lot, she washes her face with cold water and stays in bed.",
+      "acceptedAnswers": [
+        "Weil sie viel hustet, wäscht sie ihr Gesicht mit kaltem Wasser und bleibt im Bett."
+      ],
+      "grammarHint": "'husten', 'Gesicht'.",
+      "keyGrammarPoint": "husten + Gesicht",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-003",
+        "v-a1-c7-016",
+        "v-a2-08-014",
+        "v-a1-08-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t12",
+      "tier": "intermediate",
+      "english": "Every weekend our sporty team plays volleyball or tennis at the sports field.",
+      "acceptedAnswers": [
+        "Jedes Wochenende spielt unser sportliches Team Volleyball oder Tennis auf dem Sportplatz."
+      ],
+      "grammarHint": "'sportlich', 'Team', 'Sportplatz'.",
+      "keyGrammarPoint": "Sportplatz + Team",
+      "requiredVocabIds": [
+        "v-a1-c5-012",
+        "v-a1-c7-040",
+        "v-a1-06-005",
+        "v-a1-c1-005",
+        "v-a2-08-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t13",
+      "tier": "hard",
+      "english": "If you feel healthier, you can go jogging in the morning or ride a horse.",
+      "acceptedAnswers": [
+        "Wenn du dich gesünder fühlst, kannst du morgens joggen gehen oder auf einem Pferd reiten."
+      ],
+      "grammarHint": "'joggen', 'reiten', 'Pferd'.",
+      "keyGrammarPoint": "joggen + reiten",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-008",
+        "v-a2-08-002",
+        "v-a2-c3-008",
+        "v-a1-c3-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t14",
+      "tier": "hard",
+      "english": "In winter many tourists love skiing in the mountains, even though accidents sometimes happen.",
+      "acceptedAnswers": [
+        "Im Winter lieben viele Touristen Ski fahren in den Bergen, aber leider passieren manchmal Unfälle."
+      ],
+      "grammarHint": "'Ski', 'Unfall' plural 'Unfälle'.",
+      "keyGrammarPoint": "Ski + Unfall",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-012",
+        "v-a1-06-026",
+        "v-a1-c8-028",
+        "v-a2-07-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t15",
+      "tier": "hard",
+      "english": "Play the ball directly to your team, because we want to win the game!",
+      "acceptedAnswers": [
+        "Spiel den Ball direkt zu deinem Team, weil wir das Spiel gewinnen wollen!"
+      ],
+      "grammarHint": "Immitative 'spiel' + 'Team'.",
+      "keyGrammarPoint": "Ball + Team",
+      "requiredVocabIds": [
+        "v-a1-06-005",
+        "v-a1-c5-001",
+        "v-a2-08-032",
+        "v-a2-c2-031",
+        "v-a1-c4-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t16",
+      "tier": "hard",
+      "english": "Do you think that this remedy helps against a cold and coughing?",
+      "acceptedAnswers": [
+        "Meinst du, dass dieses Mittel gegen eine Krankheit und Husten hilft?"
+      ],
+      "grammarHint": "'Mittel', 'Krankheit', 'dass'.",
+      "keyGrammarPoint": "Mittel + Krankheit",
+      "requiredVocabIds": [
+        "v-a2-c1-027",
+        "v-a1-c1-008",
+        "v-a2-c7-001",
+        "v-a1-c5-011",
+        "v-a2-08-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t17",
+      "tier": "hard",
+      "english": "After his accident he trained carefully every day until he was completely fit again.",
+      "acceptedAnswers": [
+        "Nach seinem Unfall hat er jeden Tag vorsichtig trainiert, bis er wieder ganz fit war."
+      ],
+      "grammarHint": "'trainieren', 'fit'.",
+      "keyGrammarPoint": "trainieren + fit",
+      "requiredVocabIds": [
+        "v-a1-c6-007",
+        "v-a1-c1-037",
+        "v-a2-08-015",
+        "v-a1-c1-038",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-08-t18",
+      "tier": "hard",
+      "english": "Eating fresh fruit and sleeping enough is best, because you stay healthy without medicines.",
+      "acceptedAnswers": [
+        "Frisches Obst essen und genug schlafen ist am besten, weil man dann ohne Medikamente gesund bleibt."
+      ],
+      "grammarHint": "A2 infinitive subject + 'weil'-clause.",
+      "keyGrammarPoint": "gesund + weil",
+      "requiredVocabIds": [
+        "v-a2-04-033",
+        "v-a1-04-019",
+        "v-a1-c2-005",
+        "v-a1-c7-001",
+        "v-a2-c5-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-08-r-e1",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Apotheke am Rathaus",
+        "passage": "Ihre Apotheke für Gesundheit! Wir sind von Montag bis Samstag bis neunzehn Uhr für Sie da. Sie bekommen bei uns alle wichtigen Medikamente, Tabletten gegen Schmerzen im Kopf und gute Mittel gegen Grippe und Husten.",
+        "questions": [
+          {
+            "id": "a2-08-r-e1-q1",
+            "prompt": "Wie lange ist die Apotheke von Montag bis Samstag geöffnet?",
+            "options": [
+              "Bis siebzehn Uhr",
+              "Bis achtzehn Uhr",
+              "Bis neunzehn Uhr",
+              "Bis zwanzig Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis neunzehn Uhr",
+            "explanation": "19:00."
+          },
+          {
+            "id": "a2-08-r-e1-q2",
+            "prompt": "Für was gibt es dort gute Mittel?",
+            "options": [
+              "Gegen Sport",
+              "Gegen Grippe und Husten",
+              "Gegen Hunger",
+              "Gegen kaltes Wetter"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "gegen Grippe und Husten.",
+            "explanation": "Flu and cough."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Training am Nachmittag",
+        "passage": "Hallo Max! Unser Training für Volleyball findet heute um siebzehn Uhr auf dem Sportplatz statt! Denk darauf, dass wir am Sonntag einen wichtigen Wettbewerb gegen eine andere Mannschaft haben. Bring bitte deinen Ball und viel Wasser mit! Dein Tim",
+        "questions": [
+          {
+            "id": "a2-08-r-e2-q1",
+            "prompt": "Wann findet heute das Training statt?",
+            "options": [
+              "Um fünfzehn Uhr",
+              "Um sechzehn Uhr",
+              "Um siebzehn Uhr",
+              "Um achtzehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "um siebzehn Uhr",
+            "explanation": "17:00."
+          },
+          {
+            "id": "a2-08-r-e2-q2",
+            "prompt": "Was hat die Mannschaft am Sonntag?",
+            "options": [
+              "Urlaub",
+              "Einen wichtigen Wettbewerb",
+              "Eine Feier",
+              "Keine Zeit"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einen wichtigen Wettbewerb",
+            "explanation": "Important competition."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Nach dem Unfall",
+        "passage": "Gestern hatte mein Freund Paul einen kleinen Unfall mit dem Fahrrad. Jetzt tut ihm der Rücken etwas weh, aber zum Glück muss er nicht ins Krankenhaus! Der Arzt hat ihn in der Sprechstunde untersucht und gesagt, dass er sich drei Tage ausruhen muss.",
+        "questions": [
+          {
+            "id": "a2-08-r-e3-q1",
+            "prompt": "Was tut Paul nach dem Unfall weh?",
+            "options": [
+              "Der Zahn",
+              "Der Magen",
+              "Der Rücken",
+              "Das Ohr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "tut ihm der Rücken etwas weh",
+            "explanation": "His back."
+          },
+          {
+            "id": "a2-08-r-e3-q2",
+            "prompt": "Muss Paul ins Krankenhaus?",
+            "options": [
+              "Ja, für eine Woche",
+              "Ja, für drei Tage",
+              "Nein",
+              "Nur morgen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nicht ins Krankenhaus!",
+            "explanation": "No hospital."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-08-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Grippe im Winter",
+        "passage": "Liebe Anna! Leider kann ich heute Abend nicht mit dir Tennis spielen, weil ich seit gestern Grippe habe! Ich muss viel husten, mein Hals tut weh, und mein ganzer Körper fühlt sich schwach an. Deshalb bleibe ich im Bett, trinke Tee und nehme das Medikament aus der Apotheke. Wenn es mir am Wochenende besser geht, treffen wir uns wieder! Dein Lukas",
+        "questions": [
+          {
+            "id": "a2-08-r-m1-q1",
+            "prompt": "Warum kann Lukas heute kein Tennis spielen?",
+            "options": [
+              "Er hat zu viel Arbeit",
+              "Er hat seit gestern Grippe",
+              "Sein Rücken tut weh",
+              "Der Sportplatz ist zu"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil ich seit gestern Grippe habe!",
+            "explanation": "Has the flu."
+          },
+          {
+            "id": "a2-08-r-m1-q2",
+            "prompt": "Was nimmt Lukas?",
+            "options": [
+              "Nur Kaffee",
+              "Ein Medikament aus der Apotheke",
+              "Schokolade",
+              "Nichts"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das Medikament aus der Apotheke.",
+            "explanation": "Medicine from pharmacy."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Gesund und fit durch Sport",
+        "passage": "Meine Schwester Sara ist wirklich sehr sportlich! Jeden Morgen steht sie um sechs Uhr auf und geht dreißig Minuten im Park joggen. Am Wochenende reitet sie auf ihrem Pferd im Wald oder spielt im Team Basketball. Sie sagt, dass viel Sport gut für die Gesundheit ist und man weniger Schmerzen im Rücken bekommt, wenn man den ganzen Tag sitzt!",
+        "questions": [
+          {
+            "id": "a2-08-r-m2-q1",
+            "prompt": "Was macht Sara jeden Morgen im Park?",
+            "options": [
+              "Sie reitet",
+              "Sie geht dreißig Minuten joggen",
+              "Sie spielt Tennis",
+              "Sie schläft"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "geht dreißig Minuten im Park joggen.",
+            "explanation": "Jogs for 30 min."
+          },
+          {
+            "id": "a2-08-r-m2-q2",
+            "prompt": "Was wird durch viel Sport nach Sara besser?",
+            "options": [
+              "Gegen Hunger",
+              "Gegen Schmerzen im Rücken",
+              "Gegen Probleme mit dem Geld",
+              "Gegen Verspätung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weniger Schmerzen im Rücken bekommt",
+            "explanation": "Less back pain."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "title": "Hilfe von der Krankenkasse",
+        "passage": "Sehr geehrte Frau Peter! Wir haben Ihren Brief bekommen und freuen uns, dass es Ihnen nach der langen Krankheit wieder besser geht! Ihre Krankenkasse bezahlt natürlich die Kosten für das Krankenhaus und alle wichtigen Tabletten. Bitte schicken Sie uns nur die Rechnungen aus der Apotheke mit der Post. Viele Grüße!",
+        "questions": [
+          {
+            "id": "a2-08-r-m3-q1",
+            "prompt": "Was bezahlt die Krankenkasse?",
+            "options": [
+              "Ein neues Fahrrad",
+              "Die Kosten im Krankenhaus und alle wichtigen Tabletten",
+              "Einen Urlaub",
+              "Das Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für das Krankenhaus und alle wichtigen Tabletten.",
+            "explanation": "Hospital & tablets."
+          },
+          {
+            "id": "a2-08-r-m3-q2",
+            "prompt": "Was soll Frau Peter mit der Post schicken?",
+            "options": [
+              "Ihren Ausweis",
+              "Ihre Rechnungen aus der Apotheke",
+              "Ihr Zeugnis",
+              "Einen Stadtplan"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Rechnungen aus der Apotheke",
+            "explanation": "Pharmacy bills."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-08-r-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Gesund bleiben ohne Probleme",
+        "passage": "Viele Leute fragen sich, was eigentlich wirklich gesund für unseren Körper ist. Ärzte sagen oft, dass man auf seinen Magen und seinen Rücken aufpassen soll! Zu viel fettes Essen und wenig Schlaf sind schlecht, weil man schnell müde und krank wird. Wer aber dreimal in der Woche ein bisschen trainiert — joggen geht, Ski fährt oder Basketball spielt — schläft nachts besser und fühlt sich fitter!",
+        "questions": [
+          {
+            "id": "a2-08-r-h1-q1",
+            "prompt": "Was ist nach den Ärzten schlecht für den Körper?",
+            "options": [
+              "Viel Wasser",
+              "Zu viel fettes Essen und wenig Schlaf",
+              "Obst und Gemüse",
+              "Joggen im Park"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Zu viel fettes Essen und wenig Schlaf sind schlecht",
+            "explanation": "Fatty food & little sleep."
+          },
+          {
+            "id": "a2-08-r-h1-q2",
+            "prompt": "Wie oft soll man in der Woche trainieren?",
+            "options": [
+              "Einmal",
+              "Zweimal",
+              "Dreimal",
+              "Jeden Tag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dreimal in der Woche",
+            "explanation": "Three times a week."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Kein Ski ohne Training!",
+        "passage": "Lieber Tom! Du willst im Januar zum ersten Mal in die Berge fahren und Ski lernen. Das wird sicher super! Aber denk darauf, dass Ski fahren schwer für Beine und Rücken ist! Wenn man vorher nicht trainiert, kann schnell ein Unfall passieren. Deshalb mein Vorschlag: Geh schon jetzt zweimal in der Woche joggen und mach kleine Spiele für deine Gesundheit! Dann bist du total fit für den Schnee! Dein Paul",
+        "questions": [
+          {
+            "id": "a2-08-r-h2-q1",
+            "prompt": "Was möchte Tom im Januar zum ersten Mal machen?",
+            "options": [
+              "Reiten",
+              "Tennis spielen",
+              "Ski lernen in den Bergen",
+              "Volleyball spielen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "in die Berge fahren und Ski lernen.",
+            "explanation": "Learn to ski."
+          },
+          {
+            "id": "a2-08-r-h2-q2",
+            "prompt": "Was kann passieren, wenn man vorher nicht trainiert?",
+            "options": [
+              "Man verpasst den Zug",
+              "Es kann schnell ein Unfall passieren",
+              "Die Hotels sind voll",
+              "Es schneit nicht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kann schnell ein Unfall passieren.",
+            "explanation": "Accident can happen."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-r-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Zusammen im Team gewinnen",
+        "passage": "Seit drei Jahren spiele ich in einer Volleyball-Mannschaft in unserer Stadt. Am Anfang haben wir fast jedes Spiel verloren, weil wir nie genug geübt haben und beim Wettbewerb nervös waren. Aber unser neuer Chef im Team hat alles geändert! Jetzt trainieren wir fleißig, helfen uns zusammen und haben wieder viel Spaß mit dem Ball. Letzte Woche haben wir endlich den zweiten Platz geschafft!",
+        "questions": [
+          {
+            "id": "a2-08-r-h3-q1",
+            "prompt": "Warum hat das Team am Anfang oft verloren?",
+            "options": [
+              "Der Sportplatz war schlecht",
+              "Sie haben nie genug geübt und waren nervös",
+              "Es gab keinen Ball",
+              "Sie waren krank"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil wir nie genug geübt haben und beim Wettbewerb nervös waren.",
+            "explanation": "Didn't practice enough & nervous."
+          },
+          {
+            "id": "a2-08-r-h3-q2",
+            "prompt": "Welchen Platz haben sie letzte Woche geschafft?",
+            "options": [
+              "Den ersten Platz",
+              "Den zweiten Platz",
+              "Den dritten Platz",
+              "Den vierten Platz"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "den zweiten Platz geschafft!",
+            "explanation": "Second place."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-08-l-e1",
+        "tier": "easy",
+        "formatLabel": "In der Praxis",
+        "title": "Sprechstunde beim Arzt",
+        "contextEn": "Visiting doctor's consultation hour.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag! Ich möchte in die Sprechstunde, weil mein Hals und mein Ohr seit gestern wehtun.",
+            "lineEn": "Here for consultation, throat and ear hurt."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Nehmen Sie bitte Platz! Der Doktor untersucht Sie in zehn Minuten.",
+            "lineEn": "Take a seat, doctor examines in 10 min."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-e1-q1",
+            "prompt": "Was tut der Frau seit gestern weh?",
+            "options": [
+              "Der Magen",
+              "Der Zahn",
+              "Hals und Ohr",
+              "Der Rücken"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "mein Hals und mein Ohr",
+            "explanation": "Throat and ear."
+          },
+          {
+            "id": "a2-08-l-e1-q2",
+            "prompt": "Wann untersucht der Doktor die Frau?",
+            "options": [
+              "Sofort",
+              "In fünf Minuten",
+              "In zehn Minuten",
+              "In einer Stunde"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "in zehn Minuten.",
+            "explanation": "In 10 minutes."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "In der Apotheke",
+        "contextEn": "Buying cough medicine.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Entschuldigung, ich muss viel husten! Haben Sie ein gutes Mittel dagegen?",
+            "lineEn": "Coughing a lot, any remedy?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Ja, nehmen Sie diese Tabletten dreimal am Tag nach dem Essen mit viel Wasser! Bald wird es besser!",
+            "lineEn": "Take tablets 3x a day after meals."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-e2-q1",
+            "prompt": "Warum ist der Mann in der Apotheke?",
+            "options": [
+              "Er hat Fieber",
+              "Er muss viel husten",
+              "Er hatte einen Unfall",
+              "Sein Zahn tut weh"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ich muss viel husten!",
+            "explanation": "Coughing a lot."
+          },
+          {
+            "id": "a2-08-l-e2-q2",
+            "prompt": "Wie oft soll er die Tabletten nehmen?",
+            "options": [
+              "Einmal am Tag",
+              "Zweimal am Tag",
+              "Dreimal am Tag",
+              "Nur abends"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dreimal am Tag",
+            "explanation": "Three times a day."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-l-e3",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Sport am Wochenende",
+        "contextEn": "Talking about weekend sports.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Was machst du am Samstag, Tim? Spielst du wieder Tennis?",
+            "lineEn": "Playing tennis Saturday?"
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Nein, am Samstag gehe ich auf einem Pferd reiten, und am Sonntag spielt unsere Mannschaft Basketball auf dem Sportplatz!",
+            "lineEn": "Horse riding Saturday, basketball Sunday."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-e3-q1",
+            "prompt": "Was macht Tim am Samstag?",
+            "options": [
+              "Er geht joggen",
+              "Er fährt Ski",
+              "Er geht auf einem Pferd reiten",
+              "Er schwimmt"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf einem Pferd reiten",
+            "explanation": "Horse riding."
+          },
+          {
+            "id": "a2-08-l-e3-q2",
+            "prompt": "Wann spielt seine Mannschaft Basketball?",
+            "options": [
+              "Am Freitag",
+              "Am Samstag",
+              "Am Sonntag",
+              "Am Montag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "am Sonntag",
+            "explanation": "Sunday."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-08-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Telefon",
+        "title": "Termin beim Arzt",
+        "contextEn": "Calling about toothache.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Hallo! Mein Gesicht ist ganz dick, weil mein rechter Zahn so wehtut! Kann ich heute noch kommen?",
+            "lineEn": "Face swollen, tooth hurts!"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "das ist schlimm! Kommen Sie direkt um elf Uhr dreißig zu uns, und bringen Sie bitte die Karte von Ihrer Krankenkasse mit!",
+            "lineEn": "Come at 11:30 with health insurance card."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-m1-q1",
+            "prompt": "Was tut Max weh?",
+            "options": [
+              "Sein Rücken",
+              "Sein Ohr",
+              "Sein rechter Zahn",
+              "Sein Magen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "mein rechter Zahn so wehtut!",
+            "explanation": "Right tooth."
+          },
+          {
+            "id": "a2-08-l-m1-q2",
+            "prompt": "Was muss Max um elf Uhr dreißig mitbringen?",
+            "options": [
+              "Seinen Pass",
+              "Ein Medikament",
+              "Die Karte von seiner Krankenkasse",
+              "Geld"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Karte von Ihrer Krankenkasse mit!",
+            "explanation": "Health insurance card."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Schmerzen im Magen",
+        "contextEn": "Friend giving stomach advice.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Ich habe heute große Schmerzen im Magen, Paul! Vielleicht habe ich gestern zu spät gegessen.",
+            "lineEn": "Stomach pain, maybe ate too late."
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Iss heute lieber nur eine leichte Suppe und keinen schweren Käse! Wenn der Schmerz morgen nicht weg ist, musst du zum Arzt!",
+            "lineEn": "Light soup only today; see doctor if ruhig hurts tomorrow."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-m2-q1",
+            "prompt": "Was tut Sara heute weh?",
+            "options": [
+              "Der Hals",
+              "Der Rücken",
+              "Der Magen",
+              "Der Kopf"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Schmerzen im Magen",
+            "explanation": "Stomach."
+          },
+          {
+            "id": "a2-08-l-m2-q2",
+            "prompt": "Was rät Paul Sara für heute zum Essen?",
+            "options": [
+              "Pizza",
+              "Süßigkeiten",
+              "Nur eine leichte Suppe",
+              "Wurst"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nur eine leichte Suppe",
+            "explanation": "Light soup."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Früh aufstehen zum Joggen",
+        "contextEn": "Setting an alarm for morning run.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Lukas, vergiss nicht, mich morgen um halb sieben zu wecken! Wir wollten doch vor der Arbeit joggen!",
+            "lineEn": "Wake me at 6:30 to jog!"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Klar, ich wecke dich! Aber wenn es stark regnet oder schneit, bleiben wir lieber noch eine halbe Stunde im warmen Bett!",
+            "lineEn": "If it rains/snows heavily, stay in bed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-m3-q1",
+            "prompt": "Um wie viel Uhr soll Lukas Lena wecken?",
+            "options": [
+              "Um sechs Uhr",
+              "Um halb sieben",
+              "Um sieben Uhr",
+              "Um halb acht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "um halb sieben zu wecken!",
+            "explanation": "6:30."
+          },
+          {
+            "id": "a2-08-l-m3-q2",
+            "prompt": "Was machen sie, wenn es stark regnet?",
+            "options": [
+              "Sie spielen Basketball",
+              "Sie fahren Ski",
+              "Sie bleiben im warmen Bett",
+              "Sie gehen zur Apotheke"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bleiben wir lieber noch eine halbe Stunde im warmen Bett!",
+            "explanation": "Stay in bed."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-08-l-h1",
+        "tier": "hard",
+        "formatLabel": "Ansage",
+        "title": "Ideen für Leute im Team",
+        "contextEn": "Coach speaking before tournament.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Liebe Mannschaft! Morgen beginnt unser großer Wettbewerb im Volleyball!",
+            "lineEn": "Volleyball tournament tomorrow: sleep early, play as a team."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Denkt bitte darauf, dass ihr heute früh schlafen geht und nicht zu viel Süßes esst. Wenn wir auf dem Sportplatz stehen, müssen wir als ein Team zusammen spielen und aufpassen, dass niemand einen Unfall hat!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-h1-q1",
+            "prompt": "In welchem Sport hat das Team morgen den Wettbewerb?",
+            "options": [
+              "Basketball",
+              "Tennis",
+              "Volleyball",
+              "Fußball"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Wettbewerb im Volleyball!",
+            "explanation": "Volleyball."
+          },
+          {
+            "id": "a2-08-l-h1-q2",
+            "prompt": "Was sollen die Leute im Team heute machen?",
+            "options": [
+              "Spät feiern",
+              "Früh schlafen gehen und nicht zu viel Süßes essen",
+              "Viel joggen",
+              "Ski fahren"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "früh schlafen geht und nicht zu viel Süßes esst.",
+            "explanation": "Sleep early, avoid sweets."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Im Krankenhaus besuchen",
+        "contextEn": "Visiting an injured friend.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Wie geht es dir nach deinem Unfall beim Ski fahren, Nina? Tut der Rücken noch sehr weh?",
+            "lineEn": "How are you after ski accident?"
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Danke für die Blumen, Peter! Die Ärzte hier im Krankenhaus sagen, dass die Tabletten sehr gut helfen. Ich darf in drei Tagen nach Hause, aber drei Wochen lang muss ich noch sehr vorsichtig sein und darf keinen Sport machen.",
+            "lineEn": "Home in 3 days, careful for 3 weeks."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-h2-q1",
+            "prompt": "Wann darf Nina aus dem Krankenhaus nach Hause?",
+            "options": [
+              "Heute",
+              "Morgen",
+              "In drei Tagen",
+              "In drei Wochen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "in drei Tagen nach Hause",
+            "explanation": "In 3 days."
+          },
+          {
+            "id": "a2-08-l-h2-q2",
+            "prompt": "Wie lange muss sie noch vorsichtig sein?",
+            "options": [
+              "Drei Tage",
+              "Eine Woche",
+              "Drei Wochen",
+              "Zwei Jahre"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "drei Wochen lang muss ich noch sehr vorsichtig sein",
+            "explanation": "Three weeks."
+          }
+        ]
+      },
+      {
+        "id": "a2-08-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Ist Rauchen wirklich so schlimm?",
+        "contextEn": "Debating smoking vs fitness.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Mein Bruder raucht zehn Zigaretten am Tag und glaubt nicht, dass das so schlecht ist!",
+            "lineEn": "Brother smokes 10 a day, thinks it's not harmful."
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Aber für die Gesundheit und den Körper ist Rauchen sehr schlecht! Wenn er jeden Tag trainiert und bald aufhört, merkt er schon nach zwei Wochen, dass er beim Joggen viel besser laufen kann!",
+            "lineEn": "Bad for body; if he quits & trains, runs better in 2 weeks."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-08-l-h3-q1",
+            "prompt": "Wie viele Zigaretten raucht der Bruder von Tim am Tag?",
+            "options": [
+              "Fünf",
+              "Zehn",
+              "Zwanzig",
+              "Dreißig"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zehn Zigaretten am Tag",
+            "explanation": "Ten."
+          },
+          {
+            "id": "a2-08-l-h3-q2",
+            "prompt": "Wann merkt er nach Anna beim Joggen einen Unterschied?",
+            "options": [
+              "Nach zwei Tagen",
+              "Nach einer Woche",
+              "Nach zwei Wochen",
+              "Nach einem Jahr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "schon nach zwei Wochen",
+            "explanation": "After 2 weeks."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-08-w-e1",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask your doctor's office for a consultation because of flu symptoms.",
+        "promptDe": "Sie haben Grippe und Schmerzen. Schreiben Sie an die Praxis: Was fehlt Ihnen? Wann möchten Sie zur Sprechstunde kommen?",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-e1-p1",
+            "labelEn": "Describe symptoms",
+            "keywordsDe": [
+              "grippe",
+              "hals",
+              "ohr",
+              "husten",
+              "schmerz",
+              "schmerzen"
+            ]
+          },
+          {
+            "id": "a2-08-w-e1-p2",
+            "labelEn": "Ask for consultation hour",
+            "keywordsDe": [
+              "sprechstunde",
+              "untersuchen",
+              "krankenkasse",
+              "uhr",
+              "morgen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Guten Tag! Ich habe wahrscheinlich Grippe, weil mein Hals sehr weh tut und ich viel husten muss. Wann darf ich heute in Ihre Sprechstunde kommen? Meine Karte von der Krankenkasse bringe ich natürlich mit! Vielen Dank, Max."
+      },
+      {
+        "id": "a2-08-w-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend about a sport you play in a team.",
+        "promptDe": "Schreiben Sie an Paul: Welchen Sport machen Sie? Wann trainieren Sie? Haben Sie bald einen Wettbewerb?",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-e2-p1",
+            "labelEn": "Name team sport & training",
+            "keywordsDe": [
+              "basketball",
+              "volleyball",
+              "fußball",
+              "tennis",
+              "team",
+              "mannschaft",
+              "training",
+              "sportplatz"
+            ]
+          },
+          {
+            "id": "a2-08-w-e2-p2",
+            "labelEn": "Mention competition/fun",
+            "keywordsDe": [
+              "wettbewerb",
+              "ball",
+              "fit",
+              "spaß"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Hallo Paul! Ich spiele jetzt in einer Basketball-Mannschaft! Jeden Dienstag haben wir Training auf dem Sportplatz, und außerdem gehen wir am Samstag joggen, weil wir fit bleiben wollen. Nächste Woche haben wir unseren ersten Wettbewerb! Dein Tim."
+      },
+      {
+        "id": "a2-08-w-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Explain to a friend which medicine to buy at the pharmacy for you.",
+        "promptDe": "Sie sind krank zu Hause. Schreiben Sie an Anna: Was soll sie in der Apotheke holen? Warum brauchen Sie es?",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-e3-p1",
+            "labelEn": "Ask to go to pharmacy",
+            "keywordsDe": [
+              "apotheke",
+              "medikament",
+              "tablette",
+              "tabletten",
+              "mittel"
+            ]
+          },
+          {
+            "id": "a2-08-w-e3-p2",
+            "labelEn": "Explain symptoms",
+            "keywordsDe": [
+              "magen",
+              "rücken",
+              "zahn",
+              "husten",
+              "schmerzen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "bitte"
+        ],
+        "modelAnswerDe": "Liebe Anna! Könntest du bitte für mich zur Apotheke gehen? Ich habe seit heute Morgen Schmerzen im Magen, deshalb brauche ich ein gutes Mittel oder Tabletten gegen die Schmerzen! Das Geld liegt auf dem Tisch. Danke!"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-08-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Cancel a sports match because of a small accident or toothache.",
+        "promptDe": "Sie können heute nicht zum Training oder Wettbewerb kommen. Schreiben Sie an Ihr Team: Was ist passiert? Wann sind Sie wieder fit?",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-m1-p1",
+            "labelEn": "Explain injury/illness",
+            "keywordsDe": [
+              "unfall",
+              "zahn",
+              "rücken",
+              "schmerz",
+              "krankenhaus",
+              "arzt"
+            ]
+          },
+          {
+            "id": "a2-08-w-m1-p2",
+            "labelEn": "Mention team & recovery",
+            "keywordsDe": [
+              "team",
+              "mannschaft",
+              "training",
+              "wettbewerb",
+              "fit"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "leider"
+        ],
+        "modelAnswerDe": "Liebe Mannschaft! Es tut mir wirklich leid, aber ich kann heute nicht zum Training auf dem Sportplatz kommen! Gestern hatte ich beim Ski fahren einen kleinen Unfall, und mein Rücken tut noch weh. Der Arzt hat gesagt, dass ich ein paar Tage nicht trainieren darf. Deshalb hoffe ich, dass ich beim nächsten Wettbewerb wieder ganz fit bin!"
+      },
+      {
+        "id": "a2-08-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about how you stay healthy and sporty every week.",
+        "promptDe": "Was machen Sie für Ihre Gesundheit? Schreiben Sie über Sport, Essen und Schlaf.",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-m2-p1",
+            "labelEn": "Mention fitness activities",
+            "keywordsDe": [
+              "gesundheit",
+              "gesund",
+              "sportlich",
+              "joggen",
+              "trainieren",
+              "reiten"
+            ]
+          },
+          {
+            "id": "a2-08-w-m2-p2",
+            "labelEn": "Mention healthy habits",
+            "keywordsDe": [
+              "schlafen",
+              "obst",
+              "gemüse",
+              "schlecht",
+              "fit"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "wenn",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Für meine Gesundheit versuche ich, jede Woche sehr sportlich zu bleiben! Wenn das Wetter gut ist, gehe ich morgens vor der Arbeit dreißig Minuten im Park joggen. Außerdem esse ich wenig Süßigkeiten, weil zu viel Zucker schlecht für die Zähne und den Körper ist. Am Wochenende spiele ich auch gern Tennis mit Freunden!"
+      },
+      {
+        "id": "a2-08-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "scenarioEn": "Give advice to a friend who sleeps poorly and has back pain.",
+        "promptDe": "Ihr Freund sitzt viel am PC und hat Schmerzen im Rücken. Geben Sie ihm gesunde Vorschläge.",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-m3-p1",
+            "labelEn": "Acknowledge back pain",
+            "keywordsDe": [
+              "rücken",
+              "schmerzen",
+              "gesundheit",
+              "körper"
+            ]
+          },
+          {
+            "id": "a2-08-w-m3-p2",
+            "labelEn": "Suggest remedies/exercise",
+            "keywordsDe": [
+              "vorschlag",
+              "joggen",
+              "spazieren",
+              "sport",
+              "wecken",
+              "arzt"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Lieber Lukas! Es ist nicht gut, dass du jeden Abend Schmerzen im Rücken hast! Wenn man zehn Stunden am PC sitzt, braucht der Körper unbedingt Sport! Deshalb ist mein Vorschlag: Geh abends eine Runde spazieren oder komm am Samstag mit zu meinem Volleyball-Training! Außerdem solltest du beim Doktor in der Sprechstunde fragen, wenn es nicht besser wird!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-08-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write a message after visiting a sick friend in the hospital.",
+        "promptDe": "Ihr Freund liegt nach einem Unfall im Krankenhaus. Schreiben Sie ihm: Wie war Ihr Besuch? Was bringen Sie nächstes Mal mit?",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-h1-p1",
+            "labelEn": "Mention hospital visit",
+            "keywordsDe": [
+              "krankenhaus",
+              "unfall",
+              "untersuchen",
+              "tabletten",
+              "medikament"
+            ]
+          },
+          {
+            "id": "a2-08-w-h1-p2",
+            "labelEn": "Encourage friend",
+            "keywordsDe": [
+              "froh",
+              "gesund",
+              "fit",
+              "zeit",
+              "besuchen",
+              "obst"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "als",
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Lieber Max! Als ich dich gestern im Krankenhaus besucht habe, war ich sehr froh zu sehen, dass es dir schon besser geht! Der Arzt hat gesagt, dass du nach der letzten Sprechstunde sicher keine Schmerzen mehr hast, wenn du die neuen Tabletten nimmst. Außerdem bringe ich dir am Freitag frische Orangen und deinen Krimi mit, weil die Zeit dort sonst langweilig wird! Bald bist du wieder ganz fit!"
+      },
+      {
+        "id": "a2-08-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Compare individual sports (jogging, riding) vs. team sports (basketball, volleyball).",
+        "promptDe": "Allein trainieren oder im Team spielen? Schreiben Sie über die Unterschiede und Ihre Meinung.",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-h2-p1",
+            "labelEn": "Compare individual vs team sports",
+            "keywordsDe": [
+              "joggen",
+              "reiten",
+              "pferd",
+              "team",
+              "mannschaft",
+              "basketball",
+              "volleyball"
+            ]
+          },
+          {
+            "id": "a2-08-w-h2-p2",
+            "labelEn": "Give reasons",
+            "keywordsDe": [
+              "weil",
+              "dass",
+              "deshalb",
+              "aber",
+              "wettbewerb"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "aber",
+          "deshalb",
+          "wenn"
+        ],
+        "modelAnswerDe": "Wenn ich nach einem langen Tag nur Ruhe möchte, gehe ich am liebsten allein im Wald joggen oder reite auf einem Pferd, weil man dabei keine Uhr braucht! Aber in einer Mannschaft wie beim Basketball oder Volleyball lernt man, dass alle zusammen spielen! Besonders bei einem großen Wettbewerb macht ein starkes Team viel mehr Spaß, deshalb mache ich gern beides!"
+      },
+      {
+        "id": "a2-08-w-h3",
+        "tier": "hard",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Write to your health insurance company about costs after an accident or illness.",
+        "promptDe": "Sie waren wegen einer Krankheit im Krankenhaus und haben Medikamente gekauft. Schreiben Sie an die Krankenkasse.",
+        "requiredPoints": [
+          {
+            "id": "a2-08-w-h3-p1",
+            "labelEn": "State insurance context",
+            "keywordsDe": [
+              "krankenkasse",
+              "krankheit",
+              "unfall",
+              "krankenhaus",
+              "apotheke",
+              "medikament"
+            ]
+          },
+          {
+            "id": "a2-08-w-h3-p2",
+            "labelEn": "Ask about payment",
+            "keywordsDe": [
+              "bezahlen",
+              "kosten",
+              "rechnung",
+              "überweisen",
+              "auskunft"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem",
+          "leider"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Leider hatte ich vor zwei Wochen einen kleinen Unfall und musste zwei Tage im Krankenhaus bleiben. Außerdem musste ich in der Apotheke teure Medikamente für meinen Magen und meinen Rücken kaufen. Ich möchte fragen, wie Sie alle Rechnungen direkt bezahlen oder mir das Geld auf mein Konto überweisen, weil ich sie schon alle geschickt habe!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-08-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about what you do for fitness and health.",
+        "promptDe": "Sprechen Sie über das Thema 'Gesundheit und Sport'.",
+        "cueCards": [
+          "Gesundheit",
+          "gesund",
+          "joggen",
+          "Training"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention fitness",
+            "patternsDe": [
+              "gesundheit",
+              "gesund",
+              "fit",
+              "joggen",
+              "trainieren",
+              "training"
+            ]
+          },
+          {
+            "labelEn": "Explain benefit",
+            "patternsDe": [
+              "weil",
+              "rücken",
+              "körper",
+              "sportlich"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Für meine Gesundheit gehe ich zweimal in der Woche joggen, weil Sport gut für den Körper und den Rücken ist!",
+        "partnerQuestionDe": "Welchen Sport machen Sie am liebsten?"
+      },
+      {
+        "id": "a2-08-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about going to the doctor or pharmacy.",
+        "promptDe": "Sprechen Sie über 'Krankheit, Arzt und Apotheke'.",
+        "cueCards": [
+          "Apotheke",
+          "Medikament",
+          "Grippe",
+          "untersuchen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention medical visit",
+            "patternsDe": [
+              "apotheke",
+              "medikament",
+              "tablette",
+              "tabletten",
+              "untersuchen",
+              "sprechstunde"
+            ]
+          },
+          {
+            "labelEn": "Mention symptom",
+            "patternsDe": [
+              "grippe",
+              "husten",
+              "hals",
+              "magen",
+              "zahn"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Wenn ich Grippe habe und viel husten muss, gehe ich in die Sprechstunde und hole Tabletten in der Apotheke.",
+        "partnerQuestionDe": "Was hilft Ihnen am besten gegen Grippe?"
+      },
+      {
+        "id": "a2-08-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a friend to wake you up early for training.",
+        "promptDe": "Sie haben früh Training. Bitten Sie Ihren Partner um Hilfe.",
+        "cueCards": [
+          "wecken",
+          "Training",
+          "Sportplatz",
+          "Uhr"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask to be woken",
+            "patternsDe": [
+              "wecken",
+              "weck",
+              "früh",
+              "uhr"
+            ]
+          },
+          {
+            "labelEn": "Mention sport/place",
+            "patternsDe": [
+              "training",
+              "sportplatz",
+              "ball",
+              "joggen"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Wir haben morgen schon um acht Uhr Training auf dem Sportplatz! Könntest du mich bitte um sieben Uhr wecken?",
+        "partnerQuestionDe": "Soll ich auch unseren Basketball mitbringen?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-08-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare winter sports like skiing with summer sports.",
+        "promptDe": "Mögen Sie lieber Sport im Winter wie Ski fahren oder Sport im Sommer wie Tennis?",
+        "cueCards": [
+          "Ski",
+          "Tennis",
+          "Winter",
+          "Wettbewerb"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare sports",
+            "patternsDe": [
+              "ski",
+              "tennis",
+              "basketball",
+              "volleyball"
+            ]
+          },
+          {
+            "labelEn": "Explain preference",
+            "patternsDe": [
+              "weil",
+              "berge",
+              "schnee",
+              "sportplatz",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Im Winter fahre ich gern Ski in den Bergen, weil die Landschaft im Schnee fantastisch ist! Aber im Sommer spiele ich lieber mit Freunden Tennis auf dem Sportplatz.",
+        "partnerQuestionDe": "Haben Sie beim Ski fahren keine Angst vor einem Unfall?"
+      },
+      {
+        "id": "a2-08-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Explain symptoms to a doctor in consultation hour.",
+        "promptDe": "Sie sind beim Arzt. Erklären Sie Ihre Schmerzen (Rücken, Magen, Ohr, Zahn) und fragen Sie nach Medikamenten.",
+        "cueCards": [
+          "Sprechstunde",
+          "Schmerz",
+          "Mittel",
+          "Krankenkasse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Describe symptoms",
+            "patternsDe": [
+              "schmerz",
+              "schmerzen",
+              "rücken",
+              "magen",
+              "ohr",
+              "hals"
+            ]
+          },
+          {
+            "labelEn": "Ask about treatment",
+            "patternsDe": [
+              "medikament",
+              "tabletten",
+              "mittel",
+              "untersuchen",
+              "krankenkasse"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Guten Tag Herr Doktor! Seit drei Tagen habe ich starke Schmerzen im Rücken und mein Magen tut auch weh. Könnten Sie mich bitte untersuchen und mir ein gutes Mittel für die Apotheke geben?",
+        "partnerQuestionDe": "Soll ich jetzt zu Hause bleiben und kein Training machen?"
+      },
+      {
+        "id": "a2-08-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Are horse riding or team sports good for children?",
+        "promptDe": "Sollten Kinder in einer Mannschaft spielen oder reiten lernen?",
+        "cueCards": [
+          "Mannschaft",
+          "Team",
+          "reiten",
+          "Pferd"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give opinion",
+            "patternsDe": [
+              "mannschaft",
+              "team",
+              "reiten",
+              "pferd"
+            ]
+          },
+          {
+            "labelEn": "Explain benefits",
+            "patternsDe": [
+              "sportlich",
+              "spaß",
+              "freunde",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Ich meine, dass ein Team wie beim Basketball für Kinder super ist, weil man zusammen spielt und neue Freunde findet! Aber auf einem Pferd zu reiten macht vielen Kindern auch großen Spaß.",
+        "partnerQuestionDe": "In welchem Sport möchten Sie gern einen Wettbewerb gewinnen?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-08-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about recovering from a cold or injury.",
+        "promptDe": "Erzählen Sie: Wann hatten Sie Grippe oder einen kleinen Unfall? Wer hat geholfen, und wie sind Sie wieder fit geworden?",
+        "cueCards": [
+          "Grippe",
+          "Unfall",
+          "Apotheke",
+          "fit"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past recovery",
+            "patternsDe": [
+              "gehabt",
+              "geblieben",
+              "genommen",
+              "geholfen",
+              "geworden"
+            ]
+          },
+          {
+            "labelEn": "Include medical details",
+            "patternsDe": [
+              "grippe",
+              "unfall",
+              "apotheke",
+              "tabletten",
+              "fit",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Letzten Winter hatte ich eine starke Grippe und musste fünf Tage mit Fieber im Bett bleiben! Mein Hals tat weh, und ich musste oft husten. Zum Glück hat mein Nachbar mir Medikamente aus der Apotheke geholt! Nach zwei Wochen bin ich wieder ganz fit geworden.",
+        "partnerQuestionDe": "Was trinken Sie am liebsten, wenn Sie erkältet sind?"
+      },
+      {
+        "id": "a2-08-s-h2",
+        "tier": "hard",
+        "formatLabel": "Plan",
+        "scenarioEn": "Plan a weekly fitness and healthy living schedule with a friend.",
+        "promptDe": "Sie und Ihr Partner wollen fitter werden. Planen Sie Training, Joggen und gesundes Essen für die Woche.",
+        "cueCards": [
+          "trainieren",
+          "joggen",
+          "gesund",
+          "Sportplatz"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Schedule exercises",
+            "patternsDe": [
+              "trainieren",
+              "joggen",
+              "sportplatz",
+              "tennis",
+              "volleyball"
+            ]
+          },
+          {
+            "labelEn": "Include health & structure",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "gesund",
+              "süßigkeiten",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Wir wollen beide fitter werden! Zuerst könnten wir jeden Dienstag und Donnerstag nach der Arbeit zusammen joggen gehen, und außerdem spielen wir am Samstag Tennis auf dem Sportplatz! Wenn wir dann wenig fettes Essen nehmen, bleiben wir ganz gesund!",
+        "partnerQuestionDe": "Um wie viel Uhr sollen wir uns am Dienstag zum Joggen treffen?"
+      },
+      {
+        "id": "a2-08-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss what things are most harmful to health today.",
+        "promptDe": "Was ist heute für unseren Körper am schlimmsten: Rauchen, wenig Schlaf oder keine Ruhe?",
+        "cueCards": [
+          "schlecht",
+          "Körper",
+          "Gesundheit",
+          "Gesicht"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identify harmful habits",
+            "patternsDe": [
+              "schlecht",
+              "rauchen",
+              "schlafen",
+              "fett",
+              "körper",
+              "gesundheit"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "dass",
+              "deshalb",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich glaube, dass Rauchen für den Körper besonders schlecht ist! Aber wenn man jeden Tag zu wenig schläft und keinen Sport macht, wird man auch schnell krank. Deshalb ist es wichtig, dass wir jeden Tag auf unsere Gesundheit aufpassen!",
+        "partnerQuestionDe": "Wie viele Stunden schlafen Sie meistens in der Nacht?"
+      }
+    ]
+  }
+}

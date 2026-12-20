@@ -1,0 +1,2149 @@
+{
+  "id": "c2-01",
+  "level": "C2",
+  "kind": "topic",
+  "order": 5,
+  "titleDe": "Literaturanalyse & Sprachstilistik",
+  "titleEn": "Literary Analysis & Stylistics",
+  "description": "Unadapted prose, unreliable narrators, metaphor, and register nuance.",
+  "goetheFocus": "Literary tropes, archaic/elevated syntax & implicit tone analysis",
+  "vocab": [
+    {
+      "id": "c2-01-v1",
+      "article": "die",
+      "word": "Spitzfindigkeit",
+      "plural": "die Spitzfindigkeiten",
+      "partOfSpeech": "Nomen",
+      "english": "hairsplitting / sophistry",
+      "exampleDe": "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.",
+      "exampleEn": "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+      "clozeDe": "Mancher Literaturkritiker verwechselt analytische Schärfe mit bloßer ___.",
+      "clozeAnswer": "Spitzfindigkeit"
+    },
+    {
+      "id": "c2-01-v2",
+      "article": "der",
+      "word": "Topos",
+      "plural": "die Topoi",
+      "partOfSpeech": "Nomen",
+      "english": "literary trope / conventional motif",
+      "exampleDe": "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+      "exampleEn": "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+      "clozeDe": "Das Motiv des verlorenen Briefes erweist sich in der Erzählung als klassischer ___.",
+      "clozeAnswer": "Topos"
+    },
+    {
+      "id": "c2-01-v3",
+      "article": "die",
+      "word": "Zäsur",
+      "plural": "die Zäsuren",
+      "partOfSpeech": "Nomen",
+      "english": "caesura / decisive rupture",
+      "exampleDe": "Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur.",
+      "exampleEn": "The abrupt shift in pace in the third chapter marks a stylistic caesura.",
+      "clozeDe": "Der Abschiedsbrief bildet innerhalb der Chronik eine unübersehbare narrative ___.",
+      "clozeAnswer": "Zäsur"
+    },
+    {
+      "id": "c2-01-v4",
+      "article": "die",
+      "word": "Parabel",
+      "plural": "die Parabeln",
+      "partOfSpeech": "Nomen",
+      "english": "parable / allegorical narrative",
+      "exampleDe": "Kafkas kurze Prosatexte entziehen sich eindeutiger Auslegung und wirken dennoch wie strenge Parabeln.",
+      "exampleEn": "Kafka's short prose texts resist unambiguous interpretation and yet read like austere parables.",
+      "clozeDe": "Die Erzählung über den schweigenden Kartografen lässt sich als zeitlose ___ auf Macht lesen.",
+      "clozeAnswer": "Parabel"
+    },
+    {
+      "id": "c2-01-v5",
+      "article": "die",
+      "word": "Lesart",
+      "plural": "die Lesarten",
+      "partOfSpeech": "Nomen",
+      "english": "reading / interpretive angle",
+      "exampleDe": "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.",
+      "exampleEn": "Several ironic fractures in the closing section argue against this psychologizing reading.",
+      "clozeDe": "Eine rein biografische ___ greift angesichts der kunstvollen Verfremdung zu kurz.",
+      "clozeAnswer": "Lesart"
+    },
+    {
+      "id": "c2-01-v6",
+      "article": "",
+      "word": "konterkarieren",
+      "plural": "-",
+      "partOfSpeech": "Verb",
+      "english": "to counteract / deliberately subvert",
+      "exampleDe": "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.",
+      "exampleEn": "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+      "clozeDe": "Die Autorin versteht es meisterhaft, erhabene Gesten durch trockenen Spott zu ___.",
+      "clozeAnswer": "konterkarieren"
+    },
+    {
+      "id": "c2-01-v7",
+      "article": "",
+      "word": "hintergründig",
+      "plural": "-",
+      "partOfSpeech": "Adjektiv",
+      "english": "cryptic / subtly layered / tongue-in-cheek",
+      "exampleDe": "Unter der scheinbar harmlosen Oberfläche entfaltet der Dialog eine hintergründige Gesellschaftskritik.",
+      "exampleEn": "Beneath its seemingly harmless surface, the dialogue unfolds a subtle social critique.",
+      "clozeDe": "Sein nüchterner Tonfall erweist sich bei wiederholter Lektüre als erstaunlich ___.",
+      "clozeAnswer": "hintergründig"
+    },
+    {
+      "id": "c2-01-v8",
+      "article": "",
+      "word": "zwischen den Zeilen",
+      "plural": "-",
+      "partOfSpeech": "Ausdruck",
+      "english": "between the lines (implicitly)",
+      "exampleDe": "Die eigentliche Anklage des Briefwechsels erschließt sich erst beim Lesen zwischen den Zeilen.",
+      "exampleEn": "The actual indictment in the correspondence only reveals itself when reading between the lines.",
+      "clozeDe": "Wer den Tonfall genau prüft, vernimmt die bittere Ironie vor allem ___.",
+      "clozeAnswer": "zwischen den Zeilen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c2-01-t1",
+      "tier": "easy",
+      "english": "Although the narrator claims impartiality, his choice of words betrays deep resentment.",
+      "acceptedAnswers": [
+        "Obgleich der Erzähler Unparteilichkeit beansprucht, verrät seine Wortwahl tiefen Groll.",
+        "Wenngleich der Erzähler Unparteilichkeit für sich beansprucht, verrät seine Wortwahl tiefen Groll.",
+        "Obwohl der Erzähler Unparteilichkeit behauptet, verrät seine Wortwahl tiefen Groll."
+      ],
+      "grammarHint": "Use a formal concessive conjunction ('obgleich' / 'wenngleich') + V2 inversion in the main clause.",
+      "keyGrammarPoint": "Elevated concessive conjunctions ('obgleich', 'wenngleich')"
+    },
+    {
+      "id": "c2-01-t2",
+      "tier": "easy",
+      "english": "The author avails himself of an archaic syntax in order to distance the scene from the present.",
+      "acceptedAnswers": [
+        "Der Autor bedient sich einer archaischen Syntax, um die Szene von der Gegenwart zu entrücken.",
+        "Der Autor bedient sich einer archaischen Syntax, um die Szene von der Gegenwart abzurücken."
+      ],
+      "grammarHint": "'sich bedienen' takes the genitive case ('einer archaischen Syntax').",
+      "keyGrammarPoint": "Genitive-governing reflexive verb ('sich bedienen' + Gen.)"
+    },
+    {
+      "id": "c2-01-t3",
+      "tier": "easy",
+      "english": "The first volume dazzles through its linguistic brilliance; meanwhile, the sequel feels strangely pale.",
+      "acceptedAnswers": [
+        "Der erste Band besticht durch sprachliche Brillanz; indes wirkt die Fortsetzung seltsam blass.",
+        "Der erste Band besticht durch seine sprachliche Brillanz, indes wirkt die Fortsetzung merkwürdig blass."
+      ],
+      "grammarHint": "Use the literary adversative connector 'indes' (or 'indessen') to contrast two clauses.",
+      "keyGrammarPoint": "Literary adversative conjunction ('indes')"
+    },
+    {
+      "id": "c2-01-t4",
+      "tier": "intermediate",
+      "english": "The critic remarked that the novel's irony was scarcely perceptible without knowledge of the historical backdrop.",
+      "acceptedAnswers": [
+        "Die Kritikerin merkte an, die Ironie des Romans sei ohne Kenntnis des historischen Hintergrunds kaum wahrnehmbar.",
+        "Der Kritiker merkte an, dass die Ironie des Romans ohne Kenntnis des historischen Hintergrunds kaum wahrnehmbar sei.",
+        "Die Kritikerin bemerkte, die Ironie des Romans sei ohne Kenntnis des historischen Hintergrunds wohl kaum fassbar."
+      ],
+      "grammarHint": "Use Konjunktiv I ('sei') for reported critical commentary and omit 'dass' for elevated register.",
+      "keyGrammarPoint": "Konjunktiv I in literary criticism"
+    },
+    {
+      "id": "c2-01-t5",
+      "tier": "intermediate",
+      "english": "The silence deliberately maintained by the protagonist speaks volumes more eloquently than any monologue.",
+      "acceptedAnswers": [
+        "Das von der Protagonistin bewusst gewahrte Schweigen spricht beredter als jeder Monolog.",
+        "Das vom Protagonisten bewusst bewahrte Schweigen spricht Bände und wirkt beredter als jeder Monolog.",
+        "Das von dem Protagonisten absichtlich aufrechterhaltene Schweigen spricht beredter als jeder Monolog."
+      ],
+      "grammarHint": "Pack the passive agent and adverb into an extended pre-nominal participial attribute.",
+      "keyGrammarPoint": "Extended participial attribute (erweitertes Partizipialattribut)"
+    },
+    {
+      "id": "c2-01-t6",
+      "tier": "intermediate",
+      "english": "This turn of phrase can hardly be dismissed as a mere slip of the pen, after all.",
+      "acceptedAnswers": [
+        "Diese Wendung lässt sich doch wohl kaum als bloßer Lapsus abtun.",
+        "Diese Formulierung lässt sich ja doch kaum als bloßer Schreibfehler abtun.",
+        "Diese Redewendung lässt sich wohl kaum als reiner Lapsus abtun."
+      ],
+      "grammarHint": "Combine 'sich abtun lassen' with modal particles ('doch wohl kaum' / 'ja doch').",
+      "keyGrammarPoint": "Passive substitute ('sich lassen') + modal particles"
+    },
+    {
+      "id": "c2-01-t7",
+      "tier": "hard",
+      "english": "Had the translator smoothed out those jagged repetitions, the text's disquieting rhythm would have been lost.",
+      "acceptedAnswers": [
+        "Hätte der Übersetzer jene sperrigen Wiederholungen geglättet, wäre der beunruhigende Rhythmus des Textes verloren gegangen.",
+        "Hätte die Übersetzerin jene schroffen Wiederholungen geglättet, so wäre der verstörende Rhythmus des Textes verloren gegangen."
+      ],
+      "grammarHint": "Omit 'wenn' using verb-first Konjunktiv II pluperfect ('Hätte ... geglättet, (so) wäre ...').",
+      "keyGrammarPoint": "V1 irrealis conditional (Konjunktiv II Plusquamperfekt)"
+    },
+    {
+      "id": "c2-01-t8",
+      "tier": "hard",
+      "english": "The essay refuses easy consolation, let alone an unambiguous moral verdict; nevertheless, it captivates the reader.",
+      "acceptedAnswers": [
+        "Der Essay verweigert wohlfeilen Trost, geschweige denn ein eindeutiges moralisches Urteil; gleichwohl fesselt er die Leserschaft.",
+        "Der Essay verwehrt leichten Trost, geschweige denn ein klares moralisches Urteil; gleichwohl zieht er den Leser in seinen Bann."
+      ],
+      "grammarHint": "Pair 'geschweige denn' (let alone) with the literary concessive 'gleichwohl'.",
+      "keyGrammarPoint": "Scalar negation ('geschweige denn') & 'gleichwohl'"
+    },
+    {
+      "id": "c2-01-t9",
+      "tier": "hard",
+      "english": "Seldom does an unassuming footnote dismantle the authority of an entire memoir as subtly as in this passage.",
+      "acceptedAnswers": [
+        "Selten demontiert eine unscheinbare Fußnote die Autorität einer ganzen Autobiografie so subtil wie in dieser Passage.",
+        "Nur selten untergräbt eine beiläufige Fußnote die Glaubwürdigkeit ganzer Memoiren so feinsinnig wie an dieser Stelle."
+      ],
+      "grammarHint": "Front 'Selten' in position 1 to trigger stylistic verb inversion.",
+      "keyGrammarPoint": "Emphatic adverbial fronting & inversion"
+    },
+    {
+      "id": "c2-01-tr-10",
+      "tier": "easy",
+      "english": "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+      "acceptedAnswers": [
+        "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen."
+      ],
+      "grammarHint": "Use \"die Spitzfindigkeit\" (Nomen).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v1"
+      ]
+    },
+    {
+      "id": "c2-01-tr-11",
+      "tier": "intermediate",
+      "english": "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+      "acceptedAnswers": [
+        "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung."
+      ],
+      "grammarHint": "Use \"der Topos\" (Nomen).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v2"
+      ]
+    },
+    {
+      "id": "c2-01-tr-12",
+      "tier": "hard",
+      "english": "The abrupt shift in pace in the third chapter marks a stylistic caesura.",
+      "acceptedAnswers": [
+        "Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur."
+      ],
+      "grammarHint": "Use \"die Zäsur\" (Nomen).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v3"
+      ]
+    },
+    {
+      "id": "c2-01-tr-13",
+      "tier": "easy",
+      "english": "Kafka's short prose texts resist unambiguous interpretation and yet read like austere parables.",
+      "acceptedAnswers": [
+        "Kafkas kurze Prosatexte entziehen sich eindeutiger Auslegung und wirken dennoch wie strenge Parabeln."
+      ],
+      "grammarHint": "Use \"die Parabel\" (Nomen).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v4"
+      ]
+    },
+    {
+      "id": "c2-01-tr-14",
+      "tier": "intermediate",
+      "english": "Several ironic fractures in the closing section argue against this psychologizing reading.",
+      "acceptedAnswers": [
+        "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil."
+      ],
+      "grammarHint": "Use \"die Lesart\" (Nomen).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v5"
+      ]
+    },
+    {
+      "id": "c2-01-tr-15",
+      "tier": "hard",
+      "english": "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+      "acceptedAnswers": [
+        "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte."
+      ],
+      "grammarHint": "Use \"konterkarieren\" (Verb).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v6"
+      ]
+    },
+    {
+      "id": "c2-01-tr-16",
+      "tier": "easy",
+      "english": "Beneath its seemingly harmless surface, the dialogue unfolds a subtle social critique.",
+      "acceptedAnswers": [
+        "Unter der scheinbar harmlosen Oberfläche entfaltet der Dialog eine hintergründige Gesellschaftskritik."
+      ],
+      "grammarHint": "Use \"hintergründig\" (Adjektiv).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v7"
+      ]
+    },
+    {
+      "id": "c2-01-tr-17",
+      "tier": "intermediate",
+      "english": "The actual indictment in the correspondence only reveals itself when reading between the lines.",
+      "acceptedAnswers": [
+        "Die eigentliche Anklage des Briefwechsels erschließt sich erst beim Lesen zwischen den Zeilen."
+      ],
+      "grammarHint": "Use \"zwischen den Zeilen\" (Ausdruck).",
+      "keyGrammarPoint": "Literary Analysis & Stylistics",
+      "requiredVocabIds": [
+        "c2-01-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Feuilleton — Literaturkritik",
+        "title": "Die trügerische Geometrie der Erinnerung",
+        "passage": "Seit geraumer Zeit erfreut sich die sogenannte Autofiktion einer Konjunktur, die nicht selten mit einem merkwürdigen Vertrauensvorschuss einhergeht: Wo ein Ich bekenntnishaft von versäumten Gelegenheiten, Familienbrüchen oder späten Einsichten berichtet, neigt ein Teil der Kritik dazu, stilistische Nachlässigkeit für Authentizität zu halten. Genau diesen Reflex konterkariert Nora Lindners schmaler Roman „Winterglas“. Ihr Ich-Erzähler korrigiert sich bereits auf den ersten dreißig Seiten dreimal in Bezug auf ein und dasselbe Gespräch — zunächst beiläufig in einer Parenthese, sodann mit gespielter Pedanterie im Haupttext und schließlich durch das Einrücken eines widersprechenden Tagebuchzitats. Nicht die Rekonstruktion einer verbürgten Vergangenheit bildet folglich das Zentrum des Buches, sondern die Mechanik nachträglicher Selbstrechtfertigung. Wer dem Text vorhält, ihm fehle die epische Wärme, verkennt seine eigentliche Pointe: Gerade in der kühlen Präzision, mit der jede Gefühlsregung auf ihre sprachliche Formbarkeit geprüft wird, offenbart sich eine hintergründige Melancholie, die weit über bloße Nabelschau hinausweist.",
+        "questions": [
+          {
+            "id": "c2-01-r-easy-q1",
+            "prompt": "Welche verbreitete Tendenz in der Literaturkritik problematisiert der Artikel einleitend?",
+            "options": [
+              "Die grundsätzliche Ablehnung autobiografisch geprägter Gegenwartsliteratur",
+              "Die Verwechslung von mangelnder stilistischer Sorgfalt mit Echtheit",
+              "Die Überbewertung kurzer Parenthesen gegenüber dem Haupttext",
+              "Die Forderung nach strikt chronologischen Familienchroniken"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "neigt ein Teil der Kritik dazu, stilistische Nachlässigkeit für Authentizität zu halten.",
+            "explanation": "The opening warns that critics frequently mistake stylistic carelessness in autofiction for genuine authenticity."
+          },
+          {
+            "id": "c2-01-r-easy-q2",
+            "prompt": "Wodurch untergräbt Lindners Ich-Erzähler gezielt die eigene Verlässlichkeit?",
+            "options": [
+              "Er verweigert jede zeitliche Verortung der Ereignisse.",
+              "Er lässt Nebenfiguren ganze Kapitel aus Sicht der Konkurrenz schreiben.",
+              "Er revidiert dieselbe Erinnerung mehrfach in unterschiedlichen Textformen.",
+              "Er verzichtet vollständig auf innere Monologe und Tagebucheinträge."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ihr Ich-Erzähler korrigiert sich bereits auf den ersten dreißig Seiten dreimal in Bezug auf ein und dasselbe Gespräch",
+            "explanation": "The narrator corrects his account of the very same conversation three times—via parenthesis, main text, and a contradicting diary quote."
+          },
+          {
+            "id": "c2-01-r-easy-q3",
+            "prompt": "Was bildet laut Rezension den eigentlichen thematischen Kern des Romans?",
+            "options": [
+              "Die historisch exakte Aufarbeitung einer Familiengeschichte",
+              "Die Funktionsweise rückblickender Selbstrechtfertigung",
+              "Der Verlust mündlicher Erzähltraditionen in der Großstadt",
+              "Die Überlegenheit dokumentarischer Quellen gegenüber fiktionaler Prosa"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Nicht die Rekonstruktion einer verbürgten Vergangenheit bildet folglich das Zentrum des Buches, sondern die Mechanik nachträglicher Selbstrechtfertigung.",
+            "explanation": "The reviewer explicitly shifts focus from factual reconstruction to how memory serves retrospective self-justification."
+          },
+          {
+            "id": "c2-01-r-easy-q4",
+            "prompt": "Wie begegnet der Rezensent dem möglichen Einwand, der Roman wirke emotional kühl?",
+            "options": [
+              "Er stimmt dem Vorwurf zu, lobt aber dennoch die kurze Seitenanzahl.",
+              "Er führt die Kälte auf unzureichende Überarbeitung durch das Lektorat zurück.",
+              "Er deutet die formale Strenge selbst als Ausdruck tiefer Melancholie.",
+              "Er vergleicht das Buch abwertend mit älteren Werken der Autorin."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Gerade in der kühlen Präzision, mit der jede Gefühlsregung auf ihre sprachliche Formbarkeit geprüft wird, offenbart sich eine hintergründige Melancholie",
+            "explanation": "Rather than conceding coldness as a flaw, the critic interprets the cool precision as the vessel of subtle melancholy."
+          }
+        ],
+        "id": "c2-01-read-easy-1"
+      },
+      {
+        "id": "c2-01-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Feuilleton — Literaturkritik — Teil 2 (Kurznachricht)",
+        "title": "Literaturanalyse & Sprachstilistik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Literaturanalyse & Sprachstilistik\" üben wir heute wichtige Wörter: die Spitzfindigkeit, der Topos, die Zäsur, die Parabel. Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen. Außerdem sagt man oft: Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+        "questions": [
+          {
+            "id": "c2-01-read-easy-2-q1",
+            "prompt": "Which statement matches \"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\"?",
+            "options": [
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.",
+            "explanation": "\"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\" means \"The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.\"."
+          },
+          {
+            "id": "c2-01-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+            "explanation": "The second sentence states: \"The sleepless metropolis night serves in late modernism as a recurring trope of alienation.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-01-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Feuilleton — Literaturkritik — Teil 3 (Aushang / Hinweis)",
+        "title": "Literaturanalyse & Sprachstilistik: Wichtige Information",
+        "passage": "Hinweis zu \"Literaturanalyse & Sprachstilistik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil. Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte. Wichtige Begriffe hierfür sind die Lesart und konterkarieren und hintergründig und zwischen den Zeilen.",
+        "questions": [
+          {
+            "id": "c2-01-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "All appointments are canceled.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.",
+            "explanation": "\"Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.\" translates to \"Several ironic fractures in the closing section argue against this psychologizing reading.\"."
+          },
+          {
+            "id": "c2-01-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.",
+            "explanation": "\"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\" means \"Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Stilistischer Essay",
+        "title": "Atemlose Syntax: Vom Fallgewicht des Nebensatzes",
+        "passage": "Wer heute nach dem Ideal „klarer Sprache“ ruft, meint zumeist jene wohltemperierte Kurzsatzprosa, die dem Lesepublikum jede Geduldsprobe ersparen möchte. Dass damit unbemerkt auch eine Verengung des Denkhorizonts einhergehen kann, lehrt ein Blick auf die Periodenkunst Heinrich von Kleists. In dessen Novellen schachteln sich Konzessivsätze, Partizipialkonstruktionen und eingeschobene Rechtsauskünfte mitunter zu Gebilden auf, die den Atem des Lesenden bis hart an die Grenze des Zumutbaren spannen. Doch diese syntaktische Überlastung ist keineswegs bildungsbürgerlicher Zierrat; vielmehr vollzieht der Satzbau selbst die moralische und kognitive Zerreißprobe der Figuren nach. Indem die entscheidende Verbklammer erst nach einer Kette widersprüchlicher Umstände einrastet, erlebt die Leserschaft die Unausweichlichkeit einer Katastrophe nicht bloß inhaltlich, sondern gleichsam körperlich im Rhythmus der Lektüre. Freilich wäre es verfehlt, den geschraubten Kanzleistil um seiner selbst willen zu verklären — wo Komplexität zum bloßen Imponiergehabe erstarrt, verkommt sie zur Parodie. Gleichwohl erinnert Kleists Hypotaxe daran, dass ein unbedingtes Vertrauen in die Eindeutigkeit schlichter Hauptsätze bisweilen trügt.",
+        "questions": [
+          {
+            "id": "c2-01-r-intermediate-q1",
+            "prompt": "Welche Funktion schreibt der Essayist Kleists verschachtelten Satzperioden zu?",
+            "options": [
+              "Sie dienen vor allem als elitärer Schmuck für ein gelehrtes Publikum.",
+              "Sie spiegeln im Leseerlebnis die innere Ausweglosigkeit der Figuren wider.",
+              "Sie sollen historische Gerichtsakten möglichst wortgetreu archivieren.",
+              "Sie mildern dramatische Höhepunkte durch ruhige Beschreibungen ab."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "vielmehr vollzieht der Satzbau selbst die moralische und kognitive Zerreißprobe der Figuren nach.",
+            "explanation": "The syntax is not ornamental; its delayed resolution enacts the characters' moral and cognitive crisis physically for the reader."
+          },
+          {
+            "id": "c2-01-r-intermediate-q2",
+            "prompt": "Worauf zielt die Kritik an der heutigen Forderung nach „klarer Sprache“?",
+            "options": [
+              "Sie führe zu einer Zunahme unverständlicher Fremdwörter.",
+              "Sie erschwere das Verfassen moderner Rechtstexte.",
+              "Sie könne unmerklich die gedankliche Differenzierung beschneiden.",
+              "Sie verhindere erfolgreiche Übersetzungen in andere Sprachen."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Dass damit unbemerkt auch eine Verengung des Denkhorizonts einhergehen kann, lehrt ein Blick auf die Periodenkunst Heinrich von Kleists.",
+            "explanation": "The author suggests that equating clarity exclusively with short sentences risks narrowing conceptual horizons."
+          },
+          {
+            "id": "c2-01-r-intermediate-q3",
+            "prompt": "Welche Einschränkung formuliert der Verfasser gegen eine blinde Nachahmung komplizierter Syntax?",
+            "options": [
+              "Komplexe Sätze seien im 21. Jahrhundert grammatikalisch nicht mehr zulässig.",
+              "Selbstzweckhafte Verschachtelung degeneriere zu hohler Angeberei.",
+              "Nur juristische Fachtexte dürften Konzessivsätze enthalten.",
+              "Kurze Hauptsätze seien für erzählende Literatur grundsätzlich überlegen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wo Komplexität zum bloßen Imponiergehabe erstarrt, verkommt sie zur Parodie.",
+            "explanation": "With 'Freilich wäre es verfehlt...', the author concedes that complexity without expressive necessity becomes mere showing off and self-parody."
+          },
+          {
+            "id": "c2-01-r-intermediate-q4",
+            "prompt": "Was bewirkt laut Text die späte Positionierung des schließenden Verbs (Verbklammer)?",
+            "options": [
+              "Sie erzeugt eine körperlich spürbare Spannung hin auf das unvermeidliche Ende.",
+              "Sie verdeckt geschickt logische Widersprüche in der Argumentation.",
+              "Sie erleichtert das Überfliegen langer Novellenkapitel.",
+              "Sie verwandelt indirekte Rede unauffällig in direkte Rede."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Indem die entscheidende Verbklammer erst nach einer Kette widersprüchlicher Umstände einrastet, erlebt die Leserschaft die Unausweichlichkeit einer Katastrophe nicht bloß inhaltlich, sondern gleichsam körperlich",
+            "explanation": "Delaying the closing verb until after contradictory clauses lets readers experience the catastrophe somatically through reading rhythm."
+          }
+        ],
+        "id": "c2-01-read-intermediate-1"
+      },
+      {
+        "id": "c2-01-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Stilistischer Essay — Teil 2 (Kurznachricht)",
+        "title": "Literaturanalyse & Sprachstilistik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Literaturanalyse & Sprachstilistik\" üben wir heute wichtige Wörter: die Spitzfindigkeit, der Topos, die Zäsur, die Parabel. Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen. Außerdem sagt man oft: Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+        "questions": [
+          {
+            "id": "c2-01-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\"?",
+            "options": [
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.",
+            "explanation": "\"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\" means \"The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.\"."
+          },
+          {
+            "id": "c2-01-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+            "explanation": "The second sentence states: \"The sleepless metropolis night serves in late modernism as a recurring trope of alienation.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-01-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Stilistischer Essay — Teil 3 (Aushang / Hinweis)",
+        "title": "Literaturanalyse & Sprachstilistik: Wichtige Information",
+        "passage": "Hinweis zu \"Literaturanalyse & Sprachstilistik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil. Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte. Wichtige Begriffe hierfür sind die Lesart und konterkarieren und hintergründig und zwischen den Zeilen.",
+        "questions": [
+          {
+            "id": "c2-01-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "All appointments are canceled.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.",
+            "explanation": "\"Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.\" translates to \"Several ironic fractures in the closing section argue against this psychologizing reading.\"."
+          },
+          {
+            "id": "c2-01-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.",
+            "explanation": "\"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\" means \"Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Literaturphilosophische Abhandlung",
+        "title": "Das Verstummen als letzte Figur",
+        "passage": "Zu den folgenreichsten Paradoxien der deutschsprachigen Nachkriegslyrik zählt der Umstand, dass sie ihre eigene Legitimität aus dem Misstrauen gegenüber jenem Medium schöpfte, auf das sie unentrinnbar angewiesen blieb: der Sprache selbst. Wo jedes wohllautende Pathos in den Verdacht geriet, geschichtliche Brüche rhetorisch zu übertünchen, konnte poetische Glaubwürdigkeit nicht länger in der Fülle des Ausdrucks liegen, sondern in dessen gezielter Verknappung bis an die Schwelle des Verstummens. In Paul Celans späten Gedichten etwa schrumpft das Vokabular keineswegs aus Mangel an Erfindungskraft; vielmehr wird die Wortzertrümmerung zum präzisen Seismografen einer beschädigten Wirklichkeit. Wenn Neologismen wie brüchige Nähte aneinandergeraten und Gedankenstriche ganze Strophen zerklüften, so vollzieht sich darin keine Absage an Kommunikation schlechthin, wohl aber eine Aufkündigung wohlfeilen Einverständnisses. Der Leser sieht sich einer Sprachlandschaft ausgesetzt, die ihn weder tröstlich einhegt noch durch hermetische Dunkelheit abfertigt, sondern ihm jene langsame Arbeit der Entzifferung abverlangt, ohne die Erinnerung zur bloßen Formel verblasst.",
+        "questions": [
+          {
+            "id": "c2-01-r-hard-q1",
+            "prompt": "Worin besteht laut dem ersten Satz das zentrale Paradoxon der Nachkriegslyrik?",
+            "options": [
+              "Sie lehnte jede Veröffentlichung in gedruckten Zeitschriften ab.",
+              "Sie bezog ihre Rechtfertigung aus der Skepsis gegenüber ihrem eigenen Werkzeug.",
+              "Sie bediente sich ausschließlich fremdsprachiger Vorbilder aus der Antike.",
+              "Sie kehrte nach anfänglichen Experimenten rasch zum klassischen Reim zurück."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass sie ihre eigene Legitimität aus dem Misstrauen gegenüber jenem Medium schöpfte, auf das sie unentrinnbar angewiesen blieb: der Sprache selbst.",
+            "explanation": "Its legitimacy came precisely from distrusting the very medium—language—without which poetry cannot exist."
+          },
+          {
+            "id": "c2-01-r-hard-q2",
+            "prompt": "Wie bewertet der Autor die karge Wortwahl in Celans Spätwerk?",
+            "options": [
+              "Als Zeichen nachlassender dichterischer Fantasie im Alter",
+              "Als bewusste Anlehnung an alltagssprachliche Kurzberichte",
+              "Als feinfühliges Messinstrument für eine versehrte Realität",
+              "Als Versuch, politische Zensur durch Verschlüsselung zu umgehen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "vielmehr wird die Wortzertrümmerung zum präzisen Seismografen einer beschädigten Wirklichkeit.",
+            "explanation": "The text explicitly rejects 'Mangel an Erfindungskraft' and characterizes linguistic fragmentation as a precise seismograph."
+          },
+          {
+            "id": "c2-01-r-hard-q3",
+            "prompt": "Was verweigern laut Passage die schroffen Brüche und Wortneuschöpfungen dem Publikum?",
+            "options": [
+              "Jede Möglichkeit, einzelne Verse laut vorzutragen",
+              "Ein bequemes, unreflektiertes Gefühl sofortigen Verstehens",
+              "Die historische Einordnung in die deutsche Literaturgeschichte",
+              "Den Zugang zu biografischen Briefen des Autors"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "so vollzieht sich darin keine Absage an Kommunikation schlechthin, wohl aber eine Aufkündigung wohlfeilen Einverständnisses.",
+            "explanation": "'Aufkündigung wohlfeilen Einverständnisses' means refusing easy, superficial consensus/comfort while not abandoning communication itself."
+          },
+          {
+            "id": "c2-01-r-hard-q4",
+            "prompt": "Welche Haltung wird der Leserschaft im Schlusssatz abverlangt?",
+            "options": [
+              "Geduldiges, mühsames Entschlüsseln als Schutz vor gedankenloser Routine",
+              "Akzeptanz völliger Unverständlichkeit ohne Interpretationsversuch",
+              "Emotionale Distanzierung von jeglicher geschichtlicher Erinnerung",
+              "Kritische Korrektur grammatisch unvollständiger Gedichtzeilen"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "sondern ihm jene langsame Arbeit der Entzifferung abverlangt, ohne die Erinnerung zur bloßen Formel verblasst.",
+            "explanation": "Slow deciphering is required so that remembrance does not ossify into empty formulas."
+          }
+        ],
+        "id": "c2-01-read-hard-1"
+      },
+      {
+        "id": "c2-01-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Literaturphilosophische Abhandlung — Teil 2 (Kurznachricht)",
+        "title": "Literaturanalyse & Sprachstilistik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Literaturanalyse & Sprachstilistik\" üben wir heute wichtige Wörter: die Spitzfindigkeit, der Topos, die Zäsur, die Parabel. Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen. Außerdem sagt man oft: Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+        "questions": [
+          {
+            "id": "c2-01-read-hard-2-q1",
+            "prompt": "Which statement matches \"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\"?",
+            "options": [
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.",
+            "explanation": "\"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\" means \"The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.\"."
+          },
+          {
+            "id": "c2-01-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+            "explanation": "The second sentence states: \"The sleepless metropolis night serves in late modernism as a recurring trope of alienation.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-01-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Literaturphilosophische Abhandlung — Teil 3 (Aushang / Hinweis)",
+        "title": "Literaturanalyse & Sprachstilistik: Wichtige Information",
+        "passage": "Hinweis zu \"Literaturanalyse & Sprachstilistik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil. Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte. Wichtige Begriffe hierfür sind die Lesart und konterkarieren und hintergründig und zwischen den Zeilen.",
+        "questions": [
+          {
+            "id": "c2-01-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "All appointments are canceled.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.",
+            "explanation": "\"Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.\" translates to \"Several ironic fractures in the closing section argue against this psychologizing reading.\"."
+          },
+          {
+            "id": "c2-01-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.",
+            "explanation": "\"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\" means \"Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Kulturradio — Literaturgespräch",
+        "title": "Ich-Sucht oder Erkenntnisform? Streit um die Autofiktion",
+        "contextEn": "A literary podcast host and a novelist debate whether contemporary autofiction deepens psychological insight or narrows literary imagination.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderation (Dr. Klara Vetter)",
+            "gender": "female",
+            "lineDe": "Herr Brandner, kaum ein Literaturpreis vergeht noch ohne einen Roman, dessen Protagonist verdächtig genau dem Lebenslauf seines Autors gleicht. Verlernt die Gegenwartsliteratur das Erfinden?",
+            "lineEn": "Mr. Brandner, scarcely a literary prize passes without a novel whose protagonist suspiciously mirrors its author's biography. Is contemporary literature unlearning how to invent?"
+          },
+          {
+            "speaker": "Schriftsteller (Fabian Brandner)",
+            "gender": "male",
+            "lineDe": "Das klingt mir doch arg pauschal, Frau Vetter. Die eigentliche Erfindung liegt ja nicht im Ausdenken exotischer Schauplätze, sondern in der Komposition der Erinnerung — und die ist ohnehin stets fiktionalisiert.",
+            "lineEn": "That sounds terribly sweeping to me, Ms. Vetter. True invention doesn't lie in dreaming up exotic settings, after all, but in composing memory—and memory is always fictionalized anyway."
+          },
+          {
+            "speaker": "Moderation (Dr. Klara Vetter)",
+            "gender": "female",
+            "lineDe": "Mag sein, indes beobachten wir beim Publikum oft eine seltsame Voyeur-Erwartung: Man sucht nicht mehr nach stilistischer Formung, sondern nach dem verbürgten Skandal im Privatleben.",
+            "lineEn": "That may be, yet we often observe a curious voyeuristic expectation among readers: people no longer look for stylistic craft, but for the verified scandal in private life."
+          },
+          {
+            "speaker": "Schriftsteller (Fabian Brandner)",
+            "gender": "male",
+            "lineDe": "Da treffe ich mich mit Ihnen: Wo ein Verlag das bloße Bekenntnis als Wahrheitsgarantie vermarktet, gerät die Literatur tatsächlich unter Verdacht, nur noch verlängertes Tagebuch zu sein.",
+            "lineEn": "There I meet you halfway: wherever a publisher markets mere confession as a guarantee of truth, literature genuinely risks being seen as an extended diary."
+          },
+          {
+            "speaker": "Moderation (Dr. Klara Vetter)",
+            "gender": "female",
+            "lineDe": "Dann entscheidet also weniger der Stoff als vielmehr die ironische Distanz, mit der das schreibende Ich sich selbst in Zweifel zieht?",
+            "lineEn": "So it is less the raw material that decides, and rather the ironic distance with which the writing 'I' calls itself into question?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-l-easy-q1",
+            "prompt": "Wie wehrt Fabian Brandner den Vorwurf ab, heutige Autorinnen und Autoren könnten nicht mehr erfinden?",
+            "options": [
+              "Er verweist auf einen neuen Boom fantastischer Abenteuerromane.",
+              "Er betrachtet bereits die literarische Gestaltung von Erinnerung als schöpferische Fiktion.",
+              "Er hält die Erfindung fiktiver Handlungen für grundsätzlich veraltet.",
+              "Er macht sinkende Druckauflagen für die Stoffwahl verantwortlich."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die eigentliche Erfindung liegt ja nicht im Ausdenken exotischer Schauplätze, sondern in der Komposition der Erinnerung",
+            "explanation": "Brandner argues that shaping and composing memory is itself the core act of literary invention."
+          },
+          {
+            "id": "c2-01-l-easy-q2",
+            "prompt": "Welchen Vorbehalt äußert Dr. Vetter gegenüber einem Teil der Leserschaft?",
+            "options": [
+              "Lesende lehnten autobiografische Andeutungen zunehmend ab.",
+              "Das Publikum interessiere sich eher für reale Enthüllungen als für literarische Form.",
+              "Moderne Romane würden kaum noch aufmerksam bis zum Ende gelesen.",
+              "Die Kritik vergebe Preise ausschließlich an Debütanten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Man sucht nicht mehr nach stilistischer Formung, sondern nach dem verbürgten Skandal im Privatleben.",
+            "explanation": "Dr. Vetter notes a voyeuristic shift away from stylistic craft toward private-life scandals."
+          },
+          {
+            "id": "c2-01-l-easy-q3",
+            "prompt": "Worin stimmen beide Gesprächspartner ausdrücklich überein?",
+            "options": [
+              "Tagebücher sollten nicht mehr gedruckt werden.",
+              "Verlage dürften keine autobiografischen Klappentexte mehr verfassen.",
+              "Bloßes Bekenntnis-Marketing schadet dem literarischen Anspruch.",
+              "Literaturpreise sollten die Jury-Kriterien öffentlich abstimmen lassen."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Wo ein Verlag das bloße Bekenntnis als Wahrheitsgarantie vermarktet, gerät die Literatur tatsächlich unter Verdacht, nur noch verlängertes Tagebuch zu sein.",
+            "explanation": "Brandner agrees with Vetter's concern when publishers market raw confession as guaranteed truth."
+          },
+          {
+            "id": "c2-01-l-easy-q4",
+            "prompt": "Welches Kriterium formuliert Dr. Vetter abschließend für gelungene Autofiktion?",
+            "options": [
+              "Die konsequente Anonymisierung aller Ortsnamen",
+              "Die selbstkritische, ironische Brechung durch das schreibende Ich",
+              "Der Verzicht auf jede Vermarktung durch große Verlage",
+              "Die Einbindung historischer Fußnoten im Anhang"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Dann entscheidet also weniger der Stoff als vielmehr die ironische Distanz, mit der das schreibende Ich sich selbst in Zweifel zieht?",
+            "explanation": "She concludes that ironic self-questioning—not the autobiographical material itself—is decisive."
+          }
+        ],
+        "id": "c2-01-listen-easy-1"
+      },
+      {
+        "id": "c2-01-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Kulturradio — Literaturgespräch — Teil 2 (Gespräch)",
+        "title": "Literaturanalyse & Sprachstilistik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Literary Analysis & Stylistics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.",
+            "lineEn": "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+            "lineEn": "The sleepless metropolis night serves in late modernism as a recurring trope of alienation."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\"."
+          },
+          {
+            "id": "c2-01-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-01-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Kulturradio — Literaturgespräch — Teil 3 (Ansage / Nachricht)",
+        "title": "Literaturanalyse & Sprachstilistik: Sprachnachricht",
+        "contextEn": "Short audio message on Literary Analysis & Stylistics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.",
+            "lineEn": "Several ironic fractures in the closing section argue against this psychologizing reading."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.",
+            "lineEn": "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "The museum opens at midnight.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.\"."
+          },
+          {
+            "id": "c2-01-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "No food is allowed.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Podiumsdiskussion — Übersetzungswissenschaft",
+        "title": "Unübersetzbare Zwischentöne? Modalpartikeln und Ironie im Transfer",
+        "contextEn": "A literary translator and a comparative literature professor discuss why modal particles and subtle register shifts test the limits of translation.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Prof. Lukas Reimann",
+            "gender": "male",
+            "lineDe": "Frau Solberg, wenn in einem deutschen Roman jemand trocken sagt: ‚Das hätten Sie sich ja wohl denken können‘, steckt in diesen beiden unscheinbaren Partikeln ein ganzes soziales Machtgefälle.",
+            "lineEn": "Ms. Solberg, when someone in a German novel dryly says 'Das hätten Sie sich ja wohl denken können', those two unassuming particles contain an entire social power dynamic."
+          },
+          {
+            "speaker": "Übersetzerin (Ina Solberg)",
+            "gender": "female",
+            "lineDe": "Allerdings! Wer das im Englischen einfach wortwörtlich glättet, verliert sofort die Mischung aus gekränkter Überlegenheit und gespielter Beiläufigkeit. Man muss oft über Rhythmus oder Satzmelodie kompensieren.",
+            "lineEn": "Indeed! Anyone who simply irons that out literally into English immediately loses the blend of wounded superiority and feigned casualness. You often have to compensate through rhythm or intonation."
+          },
+          {
+            "speaker": "Prof. Lukas Reimann",
+            "gender": "male",
+            "lineDe": "Manche Theoretiker behaupten gleichwohl, solche Kompensationen grenzten an unzulässige Nachdichtung — der Zieltext dürfe nicht expliziter werden als das Original.",
+            "lineEn": "Some theorists nonetheless contend that such compensations border on illegitimate rewriting—the target text ought not to become more explicit than the original."
+          },
+          {
+            "speaker": "Übersetzerin (Ina Solberg)",
+            "gender": "female",
+            "lineDe": "Ein hübscher Lehrsatz für das Seminar, nur in der Praxis schlicht undurchführbar! Gerade wortwörtliche Treue produziert bisweilen die größte Verfälschung, weil sie einen trockenen Seitenhieb in hölzerne Steifheit verwandelt.",
+            "lineEn": "A lovely maxim for the seminar room, only utterly unworkable in practice! Literal fidelity in particular sometimes produces the greatest distortion, turning a dry jab into wooden stiffness."
+          },
+          {
+            "speaker": "Prof. Lukas Reimann",
+            "gender": "male",
+            "lineDe": "Sie plädieren also dafür, den impliziten Spott notfalls an einer anderen Satzstelle einzufädeln, um die Gesamtspannung der Szene zu retten?",
+            "lineEn": "So you advocate weaving the implicit mockery into another part of the sentence if necessary, in order to salvage the scene's overall tension?"
+          },
+          {
+            "speaker": "Übersetzerin (Ina Solberg)",
+            "gender": "female",
+            "lineDe": "Exakt. Übersetzen heißt eben nicht Wörter abwiegen, sondern Wirkungen äquivalent rekonstruieren.",
+            "lineEn": "Precisely. Translating does not mean weighing individual words, after all, but reconstructing equivalent effects."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-l-intermediate-q1",
+            "prompt": "Welche Funktion schreibt Prof. Reimann den deutschen Modalpartikeln ‚ja wohl‘ im Beispielsatz zu?",
+            "options": [
+              "Sie mildern jeden sozialen Konflikt zwischen den Figuren ab.",
+              "Sie verdichten subtil eine bestehende Machtbeziehung zwischen Sprechenden.",
+              "Sie markieren eine rein regionale Mundart ohne stilistische Bedeutung.",
+              "Sie dienen lediglich der metrischen Füllung in Versdramen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "steckt in diesen beiden unscheinbaren Partikeln ein ganzes soziales Machtgefälle.",
+            "explanation": "Reimann points out that tiny particles like 'ja wohl' encode an entire social hierarchy."
+          },
+          {
+            "id": "c2-01-l-intermediate-q2",
+            "prompt": "Welchen Einwand zitiert Prof. Reimann aus der Übersetzungstheorie?",
+            "options": [
+              "Zielsprachen dürften grundsätzlich keine ironischen Untertöne enthalten.",
+              "Kompensierende Umschreibungen könnten den Text unnötig verdeutlichen.",
+              "Rhythmische Anpassungen seien nur in der Lyrik erlaubt.",
+              "Englische Dialoge sollten stets kürzer sein als deutsche Vorlagen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "der Zieltext dürfe nicht expliziter werden als das Original.",
+            "explanation": "He cites theorists who worry that compensatory strategies turn into rewriting by making implicit cues overly explicit."
+          },
+          {
+            "id": "c2-01-l-intermediate-q3",
+            "prompt": "Wie reagiert Ina Solberg auf das theoretische Prinzip wortgetreuer Übersetzung?",
+            "options": [
+              "Sie übernimmt es als strengen Maßstab für ihre eigene Arbeit.",
+              "Sie hält es für praxisfern und warnt vor unbeabsichtigter Steifheit.",
+              "Sie empfiehlt erklärende Fußnoten am Ende jedes Kapitels.",
+              "Sie schlägt vor, ironische Stellen im Zieltext einfach zu streichen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Gerade wortwörtliche Treue produziert bisweilen die größte Verfälschung, weil sie einen trockenen Seitenhieb in hölzerne Steifheit verwandelt.",
+            "explanation": "She dismisses the rule as impractical seminar dogma, arguing literalism distorts dry irony into wooden stiffness."
+          },
+          {
+            "id": "c2-01-l-intermediate-q4",
+            "prompt": "Was beschreibt laut Solberg den Kern literarischen Übersetzens?",
+            "options": [
+              "Die lückenlose Erhaltung der ursprünglichen Wortanzahl",
+              "Die Wiederherstellung einer gleichwertigen ästhetischen Wirkung",
+              "Die Anpassung historischer Stoffe an den modernen Jargon",
+              "Die Neutralisierung kultureller Unterschiede zugunsten leichter Lesbarkeit"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Übersetzen heißt eben nicht Wörter abwiegen, sondern Wirkungen äquivalent rekonstruieren.",
+            "explanation": "Solberg summarizes her philosophy as reconstructing equivalent effects rather than counting individual words."
+          }
+        ],
+        "id": "c2-01-listen-intermediate-1"
+      },
+      {
+        "id": "c2-01-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Podiumsdiskussion — Übersetzungswissenschaft — Teil 2 (Gespräch)",
+        "title": "Literaturanalyse & Sprachstilistik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Literary Analysis & Stylistics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.",
+            "lineEn": "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+            "lineEn": "The sleepless metropolis night serves in late modernism as a recurring trope of alienation."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\"."
+          },
+          {
+            "id": "c2-01-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-01-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Podiumsdiskussion — Übersetzungswissenschaft — Teil 3 (Ansage / Nachricht)",
+        "title": "Literaturanalyse & Sprachstilistik: Sprachnachricht",
+        "contextEn": "Short audio message on Literary Analysis & Stylistics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.",
+            "lineEn": "Several ironic fractures in the closing section argue against this psychologizing reading."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.",
+            "lineEn": "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "The museum opens at midnight.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.\"."
+          },
+          {
+            "id": "c2-01-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "No food is allowed.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Radio-Feature — Ironische Kulturglosse",
+        "title": "Der Kanon im Zeitalter des Geschmacksalgorithmus",
+        "contextEn": "Two sharp-tongued cultural commentators exchange ironical reflections on algorithmic book curation versus traditional literary canons.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kommentatorin (Vera Hübner)",
+            "gender": "female",
+            "lineDe": "Man muss es den Empfehlungsalgorithmen immerhin lassen: Sie haben den verstaubten Literaturkanon binnen weniger Jahre durch etwas weit Demokratischeres ersetzt — nämlich durch unsere eigene Langeweile in Endlosschleife.",
+            "lineEn": "You have to grant recommendation algorithms one thing: within a few years they replaced the dusty literary canon with something far more democratic—namely, our own boredom on an endless loop."
+          },
+          {
+            "speaker": "Essayist (Martin Degen)",
+            "gender": "male",
+            "lineDe": "Sie spotten, Frau Hübner, doch genau darin liegt die Verheißung: Kein gestrenger Studienrat schreibt uns mehr vor, welche Sperrigkeit wir gefälligst zu bewundern hätten.",
+            "lineEn": "You mock, Ms. Hübner, yet therein lies the promise: no stern schoolmaster dictates to us anymore which difficult prose we are kindly expected to admire."
+          },
+          {
+            "speaker": "Kommentatorin (Vera Hübner)",
+            "gender": "female",
+            "lineDe": "Gewiss — stattdessen übernimmt das ein System, das mir nach einem einzigen Spionageroman dreiundzwanzig nahezu identische Doppelgänger serviert, auf dass mir jede heilsame Irritation erspart bleibe.",
+            "lineEn": "Certainly—instead, a system takes over that serves me twenty-three near-identical clones after a single spy novel, lest I ever suffer a salutary irritation."
+          },
+          {
+            "speaker": "Essayist (Martin Degen)",
+            "gender": "male",
+            "lineDe": "Wobei wir fairerhalber einräumen sollten, dass auch der traditionelle Kanon oft genug ein Selbstbestätigungszirkel war — nur eben einer mit Goldschnitt und Fußnotenapparat.",
+            "lineEn": "Though to be fair, we ought to concede that the traditional canon was often enough a self-affirmation club too—just one with gilt edges and footnotes."
+          },
+          {
+            "speaker": "Kommentatorin (Vera Hübner)",
+            "gender": "female",
+            "lineDe": "Ein Punkt für Sie. Indes zwang uns selbst der elitärste Kanon zumindest gelegentlich an Texte, an denen sich der eigene Geschmack erst einmal wundreiben konnte.",
+            "lineEn": "Point taken. Yet even the most elitist canon forced us at least occasionally to confront texts against which our own taste first had to chafe."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-l-hard-q1",
+            "prompt": "Welche ironische Pointe verbirgt sich in Vera Hübners erstem Redebeitrag?",
+            "options": [
+              "Sie lobt die hohe literarische Vielfalt moderner Plattformen aufrichtig.",
+              "Sie entlarvt die angebliche Demokratisierung als endlose Wiederholung derselben Routine.",
+              "Sie fordert die sofortige Rückkehr zum klassischen Schulkanon des 19. Jahrhunderts.",
+              "Sie kritisiert ausschließlich zu teure Buchpreise im Onlinehandel."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "durch etwas weit Demokratischeres ersetzt — nämlich durch unsere eigene Langeweile in Endlosschleife.",
+            "explanation": "Calling 'endless boredom' democratic is biting irony exposing algorithmic echo chambers."
+          },
+          {
+            "id": "c2-01-l-hard-q2",
+            "prompt": "Welchen Vorzug sieht Martin Degen ironisch oder zumindest halbernst in der Abkehr vom klassischen Kanon?",
+            "options": [
+              "Lesende werden nicht länger bevormundet, was sie zwingend schätzen müssen.",
+              "Verlage drucken wieder aufwendiger gestaltete Ausgaben mit Goldschnitt.",
+              "Algorithmen fördern gezielt unbekannte Lyrikbände.",
+              "Lehrkräfte sparen Vorbereitungszeit durch digitale Zusammenfassungen."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Kein gestrenger Studienrat schreibt uns mehr vor, welche Sperrigkeit wir gefälligst zu bewundern hätten.",
+            "explanation": "Degen highlights liberation from paternalistic authorities dictating admiration for difficult works."
+          },
+          {
+            "id": "c2-01-l-hard-q3",
+            "prompt": "Wie bewertet Martin Degen im vierten Turn den historischen Kanon selbstkritisch?",
+            "options": [
+              "Als vollkommen objektiven Maßstab zeitloser Weltliteratur",
+              "Als ebenfalls geschlossenen Zirkel der Selbstbestätigung in gelehrter Aufmachung",
+              "Als Erfindung moderner Buchhändler aus Marketinggründen",
+              "Als wesentlich vielfältiger als jedes heutige Buchangebot"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass auch der traditionelle Kanon oft genug ein Selbstbestätigungszirkel war — nur eben einer mit Goldschnitt und Fußnotenapparat.",
+            "explanation": "Degen points out that the traditional canon also functioned as a closed circle of self-confirmation, merely dressed up in scholarly prestige."
+          },
+          {
+            "id": "c2-01-l-hard-q4",
+            "prompt": "Worin erkennt Vera Hübner trotz aller Berechtigung von Degens Einwand den Vorzug kanonischer Zumutungen?",
+            "options": [
+              "Sie bieten die Möglichkeit zur Reibung am Fremden statt reiner Bestätigung.",
+              "Sie verkürzen die Lesezeit durch verbindliche Lektürelisten.",
+              "Sie garantieren wirtschaftlichen Erfolg für kleine Literaturzeitschriften.",
+              "Sie schützen vor veralteten Fußnoten und historischen Irrtümern."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "zwang uns selbst der elitärste Kanon zumindest gelegentlich an Texte, an denen sich der eigene Geschmack erst einmal wundreiben konnte.",
+            "explanation": "She values friction against unfamiliar, challenging texts ('wundreiben') that algorithms shield users from."
+          }
+        ],
+        "id": "c2-01-listen-hard-1"
+      },
+      {
+        "id": "c2-01-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Radio-Feature — Ironische Kulturglosse — Teil 2 (Gespräch)",
+        "title": "Literaturanalyse & Sprachstilistik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Literary Analysis & Stylistics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.",
+            "lineEn": "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+            "lineEn": "The sleepless metropolis night serves in late modernism as a recurring trope of alienation."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Der Rezensent verlor sich in philologischer Spitzfindigkeit, statt das Kernmotiv des Romans zu würdigen.\"."
+          },
+          {
+            "id": "c2-01-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "The sleepless metropolis night serves in late modernism as a recurring trope of alienation.",
+              "The reviewer got lost in philological hairsplitting instead of appreciating the novel's core motif.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-01-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Radio-Feature — Ironische Kulturglosse — Teil 3 (Ansage / Nachricht)",
+        "title": "Literaturanalyse & Sprachstilistik: Sprachnachricht",
+        "contextEn": "Short audio message on Literary Analysis & Stylistics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.",
+            "lineEn": "Several ironic fractures in the closing section argue against this psychologizing reading."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.",
+            "lineEn": "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-01-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "The museum opens at midnight.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Gegen diese psychologisierende Lesart sprechen mehrere ironische Brechungen im Schlussteil.\"."
+          },
+          {
+            "id": "c2-01-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Several ironic fractures in the closing section argue against this psychologizing reading.",
+              "No food is allowed.",
+              "Through laconic marginal remarks, the narrator subverts the pathos of the embedded story.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Durch lakonische Randbemerkungen konterkariert die Erzählerin das Pathos der Binnengeschichte.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Kritische Rezension (Feuilleton)",
+        "scenarioEn": "Write a concise C2 literary review evaluating a modern novel that employs an unreliable narrator. Weigh stylistic merit against reader disorientation.",
+        "promptDe": "Verfassen Sie für das Feuilleton eine pointierte Kurzrezension zu einem fiktiven Gegenwartsroman mit unzuverlässiger Erzählinstanz. Würdigen Sie die sprachliche Komposition, benennen Sie jedoch auch Gefahren stilistischer Überfrachtung.",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-easy-p1",
+            "labelEn": "Analyze unreliable narrative perspective",
+            "keywordsDe": [
+              "unzuverlässig",
+              "erzähl",
+              "perspektive",
+              "widerspruch",
+              "brechung"
+            ]
+          },
+          {
+            "id": "c2-01-w-easy-p2",
+            "labelEn": "Evaluate stylistic composition & language",
+            "keywordsDe": [
+              "stil",
+              "komposition",
+              "sprache",
+              "syntax",
+              "ironie"
+            ]
+          },
+          {
+            "id": "c2-01-w-easy-p3",
+            "labelEn": "Critique potential overcomplication / reader fatigue",
+            "keywordsDe": [
+              "überfracht",
+              "spitzfindigkeit",
+              "gefahr",
+              "ermüd",
+              "zumut"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 220,
+        "targetConnectors": [
+          "obgleich",
+          "indes",
+          "vielmehr",
+          "gleichwohl"
+        ],
+        "modelAnswerDe": "Selten täuscht ein Gegenwartsroman seine Leserschaft so kunstvoll wie dieses schmale Werk über die Brüchigkeit biografischer Gewissheit. Obgleich die unzuverlässige Erzählinstanz immer wieder beiläufige Widersprüche in ihre eigenen Rückblenden einflicht, zerfällt das Buch keineswegs in bloße Beliebigkeit. Vielmehr dient die lakonische Syntax als präzises Instrument, um nachträgliche Selbsttäuschung und verzerrte Erinnerungsbilder sichtbar zu machen; insbesondere die hintergründige Ironie vieler Nebensätze konterkariert das scheinbare Bekenntnis. Indes birgt diese konsequente Verweigerung eindeutiger Orientierung auch eine spürbare Gefahr: Im Mittelteil droht das dichte Geflecht aus Parenthesen, Fußnoten und Zeitverschiebungen zur ermüdenden Spitzfindigkeit zu erstarren, die manchen Leser auf Dauer auf Distanz hält. Gleichwohl überzeugt die sprachliche Komposition gerade dort, wo sie Zweifel nicht glättend auflöst, sondern produktiv offenlegt. Wer literarische Spannung nicht allein aus äußerer Handlung bezieht, sondern aus dem Misstrauen gegenüber wohlfeilen Erinnerungen, findet hier eine anspruchsvolle, sprachlich bemerkenswert reife Lektüre.",
+        "id": "c2-01-write-easy-1"
+      },
+      {
+        "id": "c2-01-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Kritische Rezension (Feuilleton) — Aufgabe 2",
+        "scenarioEn": "Write a concise C2 literary review evaluating a modern novel that employs an unreliable narrator. Weigh stylistic merit against reader disorientation. (Variation 2: include \"literary trope / conventional motif\")",
+        "promptDe": "Verfassen Sie für das Feuilleton eine pointierte Kurzrezension zu einem fiktiven Gegenwartsroman mit unzuverlässiger Erzählinstanz. Würdigen Sie die sprachliche Komposition, benennen Sie jedoch auch Gefahren stilistischer Überfrachtung.\nZusatzpunkt: Verwenden Sie das Wort \"Topos\" (literary trope / conventional motif).",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-easy-p1",
+            "labelEn": "Analyze unreliable narrative perspective",
+            "keywordsDe": [
+              "unzuverlässig",
+              "erzähl",
+              "perspektive",
+              "widerspruch",
+              "brechung"
+            ]
+          },
+          {
+            "id": "c2-01-w-easy-p2",
+            "labelEn": "Evaluate stylistic composition & language",
+            "keywordsDe": [
+              "stil",
+              "komposition",
+              "sprache",
+              "syntax",
+              "ironie"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Topos\" (literary trope / conventional motif) in context",
+            "keywordsDe": [
+              "topos",
+              "unzuverlässig",
+              "erzähl",
+              "perspektive",
+              "widerspruch",
+              "brechung"
+            ]
+          }
+        ],
+        "minWords": 130,
+        "maxWords": 245,
+        "targetConnectors": [
+          "obgleich",
+          "indes",
+          "vielmehr",
+          "gleichwohl"
+        ],
+        "modelAnswerDe": "Selten täuscht ein Gegenwartsroman seine Leserschaft so kunstvoll wie dieses schmale Werk über die Brüchigkeit biografischer Gewissheit. Obgleich die unzuverlässige Erzählinstanz immer wieder beiläufige Widersprüche in ihre eigenen Rückblenden einflicht, zerfällt das Buch keineswegs in bloße Beliebigkeit. Vielmehr dient die lakonische Syntax als präzises Instrument, um nachträgliche Selbsttäuschung und verzerrte Erinnerungsbilder sichtbar zu machen; insbesondere die hintergründige Ironie vieler Nebensätze konterkariert das scheinbare Bekenntnis. Indes birgt diese konsequente Verweigerung eindeutiger Orientierung auch eine spürbare Gefahr: Im Mittelteil droht das dichte Geflecht aus Parenthesen, Fußnoten und Zeitverschiebungen zur ermüdenden Spitzfindigkeit zu erstarren, die manchen Leser auf Dauer auf Distanz hält. Gleichwohl überzeugt die sprachliche Komposition gerade dort, wo sie Zweifel nicht glättend auflöst, sondern produktiv offenlegt. Wer literarische Spannung nicht allein aus äußerer Handlung bezieht, sondern aus dem Misstrauen gegenüber wohlfeilen Erinnerungen, findet hier eine anspruchsvolle, sprachlich bemerkenswert reife Lektüre. Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung."
+      },
+      {
+        "id": "c2-01-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Kritische Rezension (Feuilleton) — Aufgabe 3",
+        "scenarioEn": "Write a concise C2 literary review evaluating a modern novel that employs an unreliable narrator. Weigh stylistic merit against reader disorientation. (Variation 3: include \"caesura / decisive rupture\")",
+        "promptDe": "Verfassen Sie für das Feuilleton eine pointierte Kurzrezension zu einem fiktiven Gegenwartsroman mit unzuverlässiger Erzählinstanz. Würdigen Sie die sprachliche Komposition, benennen Sie jedoch auch Gefahren stilistischer Überfrachtung.\nZusatzpunkt: Verwenden Sie das Wort \"Zäsur\" (caesura / decisive rupture).",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-easy-p1",
+            "labelEn": "Analyze unreliable narrative perspective",
+            "keywordsDe": [
+              "unzuverlässig",
+              "erzähl",
+              "perspektive",
+              "widerspruch",
+              "brechung"
+            ]
+          },
+          {
+            "id": "c2-01-w-easy-p2",
+            "labelEn": "Evaluate stylistic composition & language",
+            "keywordsDe": [
+              "stil",
+              "komposition",
+              "sprache",
+              "syntax",
+              "ironie"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Zäsur\" (caesura / decisive rupture) in context",
+            "keywordsDe": [
+              "zäsur",
+              "unzuverlässig",
+              "erzähl",
+              "perspektive",
+              "widerspruch",
+              "brechung"
+            ]
+          }
+        ],
+        "minWords": 130,
+        "maxWords": 245,
+        "targetConnectors": [
+          "obgleich",
+          "indes",
+          "vielmehr",
+          "gleichwohl"
+        ],
+        "modelAnswerDe": "Selten täuscht ein Gegenwartsroman seine Leserschaft so kunstvoll wie dieses schmale Werk über die Brüchigkeit biografischer Gewissheit. Obgleich die unzuverlässige Erzählinstanz immer wieder beiläufige Widersprüche in ihre eigenen Rückblenden einflicht, zerfällt das Buch keineswegs in bloße Beliebigkeit. Vielmehr dient die lakonische Syntax als präzises Instrument, um nachträgliche Selbsttäuschung und verzerrte Erinnerungsbilder sichtbar zu machen; insbesondere die hintergründige Ironie vieler Nebensätze konterkariert das scheinbare Bekenntnis. Indes birgt diese konsequente Verweigerung eindeutiger Orientierung auch eine spürbare Gefahr: Im Mittelteil droht das dichte Geflecht aus Parenthesen, Fußnoten und Zeitverschiebungen zur ermüdenden Spitzfindigkeit zu erstarren, die manchen Leser auf Dauer auf Distanz hält. Gleichwohl überzeugt die sprachliche Komposition gerade dort, wo sie Zweifel nicht glättend auflöst, sondern produktiv offenlegt. Wer literarische Spannung nicht allein aus äußerer Handlung bezieht, sondern aus dem Misstrauen gegenüber wohlfeilen Erinnerungen, findet hier eine anspruchsvolle, sprachlich bemerkenswert reife Lektüre. Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Stilistische Umformulierung",
+        "scenarioEn": "Transform colloquial book-club observations into cohesive, high-register feuilleton commentary (Goethe C2 GDS stylistic transformation task).",
+        "promptDe": "Formulieren Sie folgende umgangssprachliche Eindrücke in einen geschlossenen Feuilleton-Kommentar auf C2-Niveau um: (1) Viele heutige Romane klingen total gleich und vermeiden schwierige Sätze; (2) dabei braucht Literatur manchmal Ecken und Kanten, damit man richtig nachdenkt; (3) allerdings darf ein Autor nicht bloß angeben, sonst nervt der Stil nur noch.",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-int-p1",
+            "labelEn": "Address homogenization & simplified prose",
+            "keywordsDe": [
+              "einförmig",
+              "gleichförmig",
+              "kurzsatz",
+              "glättung",
+              "verflach"
+            ]
+          },
+          {
+            "id": "c2-01-w-int-p2",
+            "labelEn": "Defend productive stylistic friction",
+            "keywordsDe": [
+              "sperrig",
+              "widerstand",
+              "reibung",
+              "nachdenk",
+              "anspruch"
+            ]
+          },
+          {
+            "id": "c2-01-w-int-p3",
+            "labelEn": "Warn against pretentious self-indulgence",
+            "keywordsDe": [
+              "imponier",
+              "manier",
+              "selbstzweck",
+              "überheblich",
+              "prätentiös"
+            ]
+          }
+        ],
+        "minWords": 155,
+        "maxWords": 245,
+        "targetConnectors": [
+          "wenngleich",
+          "indessen",
+          "zumal",
+          "hingegen"
+        ],
+        "modelAnswerDe": "Ein aufmerksamer Blick auf den gegenwärtigen Buchmarkt offenbart eine wachsende Neigung zur stilistischen Gleichförmigkeit, die dem Publikum jede gedankliche Reibung zu ersparen sucht. Wenngleich diese Glättung der Prosa auf den ersten Blick zugänglicher und gefälliger wirken mag, geht mit dem systematischen Verzicht auf komplexe Satzgefüge unweigerlich eine spürbare Verflachung der sprachlichen Ausdruckskraft einher. Literatur bedarf indessen gerade jener sperrigen Widerstände, die gewohnte Lesemuster aufbrechen und zu eigenständiger Reflexion herausfordern, zumal sich moralische Ambivalenzen und innere Widersprüche nur selten in schlichte Kurzsätze bannen lassen. Wo hingegen syntaktische Dunkelheit zum bloßen Manierismus erstarrt und ausschließlich akademischem Imponiergehabe dient, verliert selbst das kühnste Stilmittel rasch seine Überzeugungskraft und ermüdet die Leserschaft. Zwischen anspruchsloser Gefälligkeit und leerem Selbstzweck öffnet sich somit jener schmale Grat, auf dem sprachliche Präzision überhaupt erst ihre eigentliche Tiefenwirkung zu entfalten vermag. Nur wenn die gewählte Form einer inneren Notwendigkeit des Stoffes entspringt, behält die Literatur jene unverwechselbare Schärfe, die über den Tag hinaus Bestand hat.",
+        "id": "c2-01-write-intermediate-1"
+      },
+      {
+        "id": "c2-01-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Stilistische Umformulierung — Aufgabe 2",
+        "scenarioEn": "Transform colloquial book-club observations into cohesive, high-register feuilleton commentary (Goethe C2 GDS stylistic transformation task). (Variation 2: include \"literary trope / conventional motif\")",
+        "promptDe": "Formulieren Sie folgende umgangssprachliche Eindrücke in einen geschlossenen Feuilleton-Kommentar auf C2-Niveau um: (1) Viele heutige Romane klingen total gleich und vermeiden schwierige Sätze; (2) dabei braucht Literatur manchmal Ecken und Kanten, damit man richtig nachdenkt; (3) allerdings darf ein Autor nicht bloß angeben, sonst nervt der Stil nur noch.\nZusatzpunkt: Verwenden Sie das Wort \"Topos\" (literary trope / conventional motif).",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-int-p1",
+            "labelEn": "Address homogenization & simplified prose",
+            "keywordsDe": [
+              "einförmig",
+              "gleichförmig",
+              "kurzsatz",
+              "glättung",
+              "verflach"
+            ]
+          },
+          {
+            "id": "c2-01-w-int-p2",
+            "labelEn": "Defend productive stylistic friction",
+            "keywordsDe": [
+              "sperrig",
+              "widerstand",
+              "reibung",
+              "nachdenk",
+              "anspruch"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Topos\" (literary trope / conventional motif) in context",
+            "keywordsDe": [
+              "topos",
+              "einförmig",
+              "gleichförmig",
+              "kurzsatz",
+              "glättung",
+              "verflach"
+            ]
+          }
+        ],
+        "minWords": 150,
+        "maxWords": 270,
+        "targetConnectors": [
+          "wenngleich",
+          "indessen",
+          "zumal",
+          "hingegen"
+        ],
+        "modelAnswerDe": "Ein aufmerksamer Blick auf den gegenwärtigen Buchmarkt offenbart eine wachsende Neigung zur stilistischen Gleichförmigkeit, die dem Publikum jede gedankliche Reibung zu ersparen sucht. Wenngleich diese Glättung der Prosa auf den ersten Blick zugänglicher und gefälliger wirken mag, geht mit dem systematischen Verzicht auf komplexe Satzgefüge unweigerlich eine spürbare Verflachung der sprachlichen Ausdruckskraft einher. Literatur bedarf indessen gerade jener sperrigen Widerstände, die gewohnte Lesemuster aufbrechen und zu eigenständiger Reflexion herausfordern, zumal sich moralische Ambivalenzen und innere Widersprüche nur selten in schlichte Kurzsätze bannen lassen. Wo hingegen syntaktische Dunkelheit zum bloßen Manierismus erstarrt und ausschließlich akademischem Imponiergehabe dient, verliert selbst das kühnste Stilmittel rasch seine Überzeugungskraft und ermüdet die Leserschaft. Zwischen anspruchsloser Gefälligkeit und leerem Selbstzweck öffnet sich somit jener schmale Grat, auf dem sprachliche Präzision überhaupt erst ihre eigentliche Tiefenwirkung zu entfalten vermag. Nur wenn die gewählte Form einer inneren Notwendigkeit des Stoffes entspringt, behält die Literatur jene unverwechselbare Schärfe, die über den Tag hinaus Bestand hat. Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung."
+      },
+      {
+        "id": "c2-01-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Stilistische Umformulierung — Aufgabe 3",
+        "scenarioEn": "Transform colloquial book-club observations into cohesive, high-register feuilleton commentary (Goethe C2 GDS stylistic transformation task). (Variation 3: include \"caesura / decisive rupture\")",
+        "promptDe": "Formulieren Sie folgende umgangssprachliche Eindrücke in einen geschlossenen Feuilleton-Kommentar auf C2-Niveau um: (1) Viele heutige Romane klingen total gleich und vermeiden schwierige Sätze; (2) dabei braucht Literatur manchmal Ecken und Kanten, damit man richtig nachdenkt; (3) allerdings darf ein Autor nicht bloß angeben, sonst nervt der Stil nur noch.\nZusatzpunkt: Verwenden Sie das Wort \"Zäsur\" (caesura / decisive rupture).",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-int-p1",
+            "labelEn": "Address homogenization & simplified prose",
+            "keywordsDe": [
+              "einförmig",
+              "gleichförmig",
+              "kurzsatz",
+              "glättung",
+              "verflach"
+            ]
+          },
+          {
+            "id": "c2-01-w-int-p2",
+            "labelEn": "Defend productive stylistic friction",
+            "keywordsDe": [
+              "sperrig",
+              "widerstand",
+              "reibung",
+              "nachdenk",
+              "anspruch"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Zäsur\" (caesura / decisive rupture) in context",
+            "keywordsDe": [
+              "zäsur",
+              "einförmig",
+              "gleichförmig",
+              "kurzsatz",
+              "glättung",
+              "verflach"
+            ]
+          }
+        ],
+        "minWords": 150,
+        "maxWords": 270,
+        "targetConnectors": [
+          "wenngleich",
+          "indessen",
+          "zumal",
+          "hingegen"
+        ],
+        "modelAnswerDe": "Ein aufmerksamer Blick auf den gegenwärtigen Buchmarkt offenbart eine wachsende Neigung zur stilistischen Gleichförmigkeit, die dem Publikum jede gedankliche Reibung zu ersparen sucht. Wenngleich diese Glättung der Prosa auf den ersten Blick zugänglicher und gefälliger wirken mag, geht mit dem systematischen Verzicht auf komplexe Satzgefüge unweigerlich eine spürbare Verflachung der sprachlichen Ausdruckskraft einher. Literatur bedarf indessen gerade jener sperrigen Widerstände, die gewohnte Lesemuster aufbrechen und zu eigenständiger Reflexion herausfordern, zumal sich moralische Ambivalenzen und innere Widersprüche nur selten in schlichte Kurzsätze bannen lassen. Wo hingegen syntaktische Dunkelheit zum bloßen Manierismus erstarrt und ausschließlich akademischem Imponiergehabe dient, verliert selbst das kühnste Stilmittel rasch seine Überzeugungskraft und ermüdet die Leserschaft. Zwischen anspruchsloser Gefälligkeit und leerem Selbstzweck öffnet sich somit jener schmale Grat, auf dem sprachliche Präzision überhaupt erst ihre eigentliche Tiefenwirkung zu entfalten vermag. Nur wenn die gewählte Form einer inneren Notwendigkeit des Stoffes entspringt, behält die Literatur jene unverwechselbare Schärfe, die über den Tag hinaus Bestand hat. Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Erörterung & Thesenverteidigung",
+        "scenarioEn": "Write a high-register literary essay defending or qualifying the thesis that aesthetic form must remain autonomous from moralizing expectations.",
+        "promptDe": "Nehmen Sie in einer literaturkritischen Erörterung zu der These Stellung: ‚Ein Kunstwerk bemisst sich allein an seiner formalen Strenge, nicht an seiner moralischen Gefälligkeit.‘ Wägen Sie ästhetische Autonomie gegen ethische Verantwortung differenziert ab.",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-hard-p1",
+            "labelEn": "Articulate the case for aesthetic autonomy",
+            "keywordsDe": [
+              "autonomie",
+              "form",
+              "ästhetisch",
+              "eigenrecht",
+              "gesinnung"
+            ]
+          },
+          {
+            "id": "c2-01-w-hard-p2",
+            "labelEn": "Consider ethical boundaries or historical responsibility",
+            "keywordsDe": [
+              "ethisch",
+              "moral",
+              "verantwortung",
+              "verharmlos",
+              "grenze"
+            ]
+          },
+          {
+            "id": "c2-01-w-hard-p3",
+            "labelEn": "Synthesize both dimensions without simplistic dogma",
+            "keywordsDe": [
+              "spannungsfeld",
+              "weder",
+              "synthese",
+              "ambivalenz",
+              "lesart"
+            ]
+          }
+        ],
+        "minWords": 185,
+        "maxWords": 280,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "gleichwohl",
+          "insofern",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Kaum eine Debatte entzweit das Feuilleton so nachhaltig wie die Frage, ob künstlerische Qualität unabhängig von moralischen Maßstäben beurteilt werden dürfe. Einerseits spricht vieles für das Eigenrecht ästhetischer Autonomie: Wer Literatur primär als Erbauungsschrift oder bequemes Gesinnungszeugnis liest, verkennt ihre ureigene Aufgabe, menschliche Abgründe ohne vorschnelle Beschwichtigung auszuloten. Gerade dort, wo eine Erzählung verstört, provoziert und vertraute Gewissheiten erschüttert, statt gefällig zu versöhnen, entfaltet sie häufig erst ihre größte Erkenntniskraft. Andererseits griffe ein strenger Formalismus zu kurz, sofern er völlig ausblendete, wie sprachliche Mittel reale Gewalt verharmlosen, historische Schuld verschleiern oder soziale Ressentiments ästhetisch nobilitieren können. Insofern bleibt die Behauptung, allein die formale Strenge begründe den Rang eines Werkes, eine verlockende, doch unvollständige Verkürzung der literarischen Wirkungsgeschichte. Gleichwohl hieße es, das Kind mit dem Bade auszuschütten, wollte man ästhetische Komplexität unter allgemeinen Moralvorbehalt stellen und jede verstörende Perspektive abwehren. Demzufolge verlangt eine redliche Kritik weder moralistische Zensur noch ethische Blindheit, sondern die Bereitschaft, jenes produktive Spannungsfeld auszuhalten, in dem Form und Verantwortung einander unaufhörlich befragen. Erst in dieser doppelten Wachsamkeit bewährt sich ein wahrhaft mündiges Urteil, das sprachliche Meisterschaft ebenso ernst nimmt wie menschliche Maßstäbe.",
+        "id": "c2-01-write-hard-1"
+      },
+      {
+        "id": "c2-01-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Erörterung & Thesenverteidigung — Aufgabe 2",
+        "scenarioEn": "Write a high-register literary essay defending or qualifying the thesis that aesthetic form must remain autonomous from moralizing expectations. (Variation 2: include \"literary trope / conventional motif\")",
+        "promptDe": "Nehmen Sie in einer literaturkritischen Erörterung zu der These Stellung: ‚Ein Kunstwerk bemisst sich allein an seiner formalen Strenge, nicht an seiner moralischen Gefälligkeit.‘ Wägen Sie ästhetische Autonomie gegen ethische Verantwortung differenziert ab.\nZusatzpunkt: Verwenden Sie das Wort \"Topos\" (literary trope / conventional motif).",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-hard-p1",
+            "labelEn": "Articulate the case for aesthetic autonomy",
+            "keywordsDe": [
+              "autonomie",
+              "form",
+              "ästhetisch",
+              "eigenrecht",
+              "gesinnung"
+            ]
+          },
+          {
+            "id": "c2-01-w-hard-p2",
+            "labelEn": "Consider ethical boundaries or historical responsibility",
+            "keywordsDe": [
+              "ethisch",
+              "moral",
+              "verantwortung",
+              "verharmlos",
+              "grenze"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Topos\" (literary trope / conventional motif) in context",
+            "keywordsDe": [
+              "topos",
+              "autonomie",
+              "form",
+              "ästhetisch",
+              "eigenrecht",
+              "gesinnung"
+            ]
+          }
+        ],
+        "minWords": 180,
+        "maxWords": 305,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "gleichwohl",
+          "insofern",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Kaum eine Debatte entzweit das Feuilleton so nachhaltig wie die Frage, ob künstlerische Qualität unabhängig von moralischen Maßstäben beurteilt werden dürfe. Einerseits spricht vieles für das Eigenrecht ästhetischer Autonomie: Wer Literatur primär als Erbauungsschrift oder bequemes Gesinnungszeugnis liest, verkennt ihre ureigene Aufgabe, menschliche Abgründe ohne vorschnelle Beschwichtigung auszuloten. Gerade dort, wo eine Erzählung verstört, provoziert und vertraute Gewissheiten erschüttert, statt gefällig zu versöhnen, entfaltet sie häufig erst ihre größte Erkenntniskraft. Andererseits griffe ein strenger Formalismus zu kurz, sofern er völlig ausblendete, wie sprachliche Mittel reale Gewalt verharmlosen, historische Schuld verschleiern oder soziale Ressentiments ästhetisch nobilitieren können. Insofern bleibt die Behauptung, allein die formale Strenge begründe den Rang eines Werkes, eine verlockende, doch unvollständige Verkürzung der literarischen Wirkungsgeschichte. Gleichwohl hieße es, das Kind mit dem Bade auszuschütten, wollte man ästhetische Komplexität unter allgemeinen Moralvorbehalt stellen und jede verstörende Perspektive abwehren. Demzufolge verlangt eine redliche Kritik weder moralistische Zensur noch ethische Blindheit, sondern die Bereitschaft, jenes produktive Spannungsfeld auszuhalten, in dem Form und Verantwortung einander unaufhörlich befragen. Erst in dieser doppelten Wachsamkeit bewährt sich ein wahrhaft mündiges Urteil, das sprachliche Meisterschaft ebenso ernst nimmt wie menschliche Maßstäbe. Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung."
+      },
+      {
+        "id": "c2-01-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Erörterung & Thesenverteidigung — Aufgabe 3",
+        "scenarioEn": "Write a high-register literary essay defending or qualifying the thesis that aesthetic form must remain autonomous from moralizing expectations. (Variation 3: include \"caesura / decisive rupture\")",
+        "promptDe": "Nehmen Sie in einer literaturkritischen Erörterung zu der These Stellung: ‚Ein Kunstwerk bemisst sich allein an seiner formalen Strenge, nicht an seiner moralischen Gefälligkeit.‘ Wägen Sie ästhetische Autonomie gegen ethische Verantwortung differenziert ab.\nZusatzpunkt: Verwenden Sie das Wort \"Zäsur\" (caesura / decisive rupture).",
+        "requiredPoints": [
+          {
+            "id": "c2-01-w-hard-p1",
+            "labelEn": "Articulate the case for aesthetic autonomy",
+            "keywordsDe": [
+              "autonomie",
+              "form",
+              "ästhetisch",
+              "eigenrecht",
+              "gesinnung"
+            ]
+          },
+          {
+            "id": "c2-01-w-hard-p2",
+            "labelEn": "Consider ethical boundaries or historical responsibility",
+            "keywordsDe": [
+              "ethisch",
+              "moral",
+              "verantwortung",
+              "verharmlos",
+              "grenze"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Zäsur\" (caesura / decisive rupture) in context",
+            "keywordsDe": [
+              "zäsur",
+              "autonomie",
+              "form",
+              "ästhetisch",
+              "eigenrecht",
+              "gesinnung"
+            ]
+          }
+        ],
+        "minWords": 180,
+        "maxWords": 305,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "gleichwohl",
+          "insofern",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Kaum eine Debatte entzweit das Feuilleton so nachhaltig wie die Frage, ob künstlerische Qualität unabhängig von moralischen Maßstäben beurteilt werden dürfe. Einerseits spricht vieles für das Eigenrecht ästhetischer Autonomie: Wer Literatur primär als Erbauungsschrift oder bequemes Gesinnungszeugnis liest, verkennt ihre ureigene Aufgabe, menschliche Abgründe ohne vorschnelle Beschwichtigung auszuloten. Gerade dort, wo eine Erzählung verstört, provoziert und vertraute Gewissheiten erschüttert, statt gefällig zu versöhnen, entfaltet sie häufig erst ihre größte Erkenntniskraft. Andererseits griffe ein strenger Formalismus zu kurz, sofern er völlig ausblendete, wie sprachliche Mittel reale Gewalt verharmlosen, historische Schuld verschleiern oder soziale Ressentiments ästhetisch nobilitieren können. Insofern bleibt die Behauptung, allein die formale Strenge begründe den Rang eines Werkes, eine verlockende, doch unvollständige Verkürzung der literarischen Wirkungsgeschichte. Gleichwohl hieße es, das Kind mit dem Bade auszuschütten, wollte man ästhetische Komplexität unter allgemeinen Moralvorbehalt stellen und jede verstörende Perspektive abwehren. Demzufolge verlangt eine redliche Kritik weder moralistische Zensur noch ethische Blindheit, sondern die Bereitschaft, jenes produktive Spannungsfeld auszuhalten, in dem Form und Verantwortung einander unaufhörlich befragen. Erst in dieser doppelten Wachsamkeit bewährt sich ein wahrhaft mündiges Urteil, das sprachliche Meisterschaft ebenso ernst nimmt wie menschliche Maßstäbe. Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Sprachkultur",
+        "scenarioEn": "Deliver a structured 3-minute C2 lecture analyzing whether vivid metaphor clarifies or obscures public debate.",
+        "promptDe": "Halten Sie einen strukturierten Kurzvortrag zum Thema ‚Metapher oder Klartext: Welche Sprache braucht öffentliche Kritik?‘ Gehen Sie auf Chancen bildhafter Sprache, mögliche Missverständnisse und einen ausgewogenen Mittelweg ein.",
+        "cueCards": [
+          "Erkenntnisgewinn durch treffende Sprachbilder und literarische Tropen",
+          "Risiko der Verschleierung oder emotionalen Überwältigung in Debatten",
+          "Verbindung von bildhafter Anschaulichkeit und begrifflicher Präzision"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening thesis framing",
+            "patternsDe": [
+              "im zentrum meiner überlegungen",
+              "meines erachtens",
+              "zunächst stellt sich die frage"
+            ]
+          },
+          {
+            "labelEn": "Concessive counter-perspective",
+            "patternsDe": [
+              "andererseits darf nicht übersehen werden",
+              "dem ließe sich entgegenhalten",
+              "gleichwohl birgt"
+            ]
+          },
+          {
+            "labelEn": "Nuanced concluding synthesis",
+            "patternsDe": [
+              "abschließend lässt sich festhalten",
+              "zusammenfassend plädiere ich",
+              "entscheidend scheint mir"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Meines Erachtens greift der oft beschworene Gegensatz zwischen nüchternem Klartext und literarischer Metaphorik deutlich zu kurz. Zunächst erschließt ein präzises Sprachbild komplexe Zusammenhänge oft schlagartiger als eine endlose Begriffserklärung, weil es abstrakte Konflikte anschaulich verdichtet und im Gedächtnis verankert. Andererseits darf nicht übersehen werden, dass verbrauchte oder reißerische Metaphern politische wie kulturelle Debatten vernebeln können, indem sie differenzierte Sachverhalte auf Schwarz-Weiß-Bilder verkürzen. Außerdem neigen schiefe Vergleiche dazu, moralische Empörung an die Stelle ruhiger Analyse zu setzen, weshalb man sprachliche Bilder stets kritisch auf ihre Tragfähigkeit prüfen sollte. Abschließend lässt sich festhalten, dass wir keine bilderlose Dürre brauchen, sondern einen wachen Umgang mit Sprache: Nur wo Metapher und begriffliche Schärfe einander korrigieren, bleibt öffentliche Kritik sowohl lebendig als auch intellektuell redlich.",
+        "partnerQuestionDe": "Würden Sie nicht einräumen, dass gerade in Krisenzeiten eine bildhafte, zugespitzte Sprache unverzichtbar ist, um gesellschaftliche Gleichgültigkeit überhaupt erst zu durchbrechen?",
+        "id": "c2-01-speak-easy-1"
+      },
+      {
+        "id": "c2-01-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Sprachkultur — Teil 2",
+        "scenarioEn": "Deliver a structured 3-minute C2 lecture analyzing whether vivid metaphor clarifies or obscures public debate. (Part 2)",
+        "promptDe": "Halten Sie einen strukturierten Kurzvortrag zum Thema ‚Metapher oder Klartext: Welche Sprache braucht öffentliche Kritik?‘ Gehen Sie auf Chancen bildhafter Sprache, mögliche Missverständnisse und einen ausgewogenen Mittelweg ein. Beziehen Sie auch \"Topos\" (literary trope / conventional motif) ein.",
+        "cueCards": [
+          "Erkenntnisgewinn durch treffende Sprachbilder und literarische Tropen",
+          "Risiko der Verschleierung oder emotionalen Überwältigung in Debatten",
+          "Verbindung von bildhafter Anschaulichkeit und begrifflicher Präzision",
+          "Topos"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening thesis framing",
+            "patternsDe": [
+              "im zentrum meiner überlegungen",
+              "meines erachtens",
+              "zunächst stellt sich die frage"
+            ]
+          },
+          {
+            "labelEn": "Concessive counter-perspective",
+            "patternsDe": [
+              "andererseits darf nicht übersehen werden",
+              "dem ließe sich entgegenhalten",
+              "gleichwohl birgt"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Topos\" (literary trope / conventional motif)",
+            "patternsDe": [
+              "topos"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Meines Erachtens greift der oft beschworene Gegensatz zwischen nüchternem Klartext und literarischer Metaphorik deutlich zu kurz. Zunächst erschließt ein präzises Sprachbild komplexe Zusammenhänge oft schlagartiger als eine endlose Begriffserklärung, weil es abstrakte Konflikte anschaulich verdichtet und im Gedächtnis verankert. Andererseits darf nicht übersehen werden, dass verbrauchte oder reißerische Metaphern politische wie kulturelle Debatten vernebeln können, indem sie differenzierte Sachverhalte auf Schwarz-Weiß-Bilder verkürzen. Außerdem neigen schiefe Vergleiche dazu, moralische Empörung an die Stelle ruhiger Analyse zu setzen, weshalb man sprachliche Bilder stets kritisch auf ihre Tragfähigkeit prüfen sollte. Abschließend lässt sich festhalten, dass wir keine bilderlose Dürre brauchen, sondern einen wachen Umgang mit Sprache: Nur wo Metapher und begriffliche Schärfe einander korrigieren, bleibt öffentliche Kritik sowohl lebendig als auch intellektuell redlich. Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+        "partnerQuestionDe": "Würden Sie nicht einräumen, dass gerade in Krisenzeiten eine bildhafte, zugespitzte Sprache unverzichtbar ist, um gesellschaftliche Gleichgültigkeit überhaupt erst zu durchbrechen?"
+      },
+      {
+        "id": "c2-01-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Sprachkultur — Teil 3",
+        "scenarioEn": "Deliver a structured 3-minute C2 lecture analyzing whether vivid metaphor clarifies or obscures public debate. (Part 3)",
+        "promptDe": "Halten Sie einen strukturierten Kurzvortrag zum Thema ‚Metapher oder Klartext: Welche Sprache braucht öffentliche Kritik?‘ Gehen Sie auf Chancen bildhafter Sprache, mögliche Missverständnisse und einen ausgewogenen Mittelweg ein. Beziehen Sie auch \"Zäsur\" (caesura / decisive rupture) ein.",
+        "cueCards": [
+          "Erkenntnisgewinn durch treffende Sprachbilder und literarische Tropen",
+          "Risiko der Verschleierung oder emotionalen Überwältigung in Debatten",
+          "Verbindung von bildhafter Anschaulichkeit und begrifflicher Präzision",
+          "Zäsur"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening thesis framing",
+            "patternsDe": [
+              "im zentrum meiner überlegungen",
+              "meines erachtens",
+              "zunächst stellt sich die frage"
+            ]
+          },
+          {
+            "labelEn": "Concessive counter-perspective",
+            "patternsDe": [
+              "andererseits darf nicht übersehen werden",
+              "dem ließe sich entgegenhalten",
+              "gleichwohl birgt"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Zäsur\" (caesura / decisive rupture)",
+            "patternsDe": [
+              "zäsur"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Meines Erachtens greift der oft beschworene Gegensatz zwischen nüchternem Klartext und literarischer Metaphorik deutlich zu kurz. Zunächst erschließt ein präzises Sprachbild komplexe Zusammenhänge oft schlagartiger als eine endlose Begriffserklärung, weil es abstrakte Konflikte anschaulich verdichtet und im Gedächtnis verankert. Andererseits darf nicht übersehen werden, dass verbrauchte oder reißerische Metaphern politische wie kulturelle Debatten vernebeln können, indem sie differenzierte Sachverhalte auf Schwarz-Weiß-Bilder verkürzen. Außerdem neigen schiefe Vergleiche dazu, moralische Empörung an die Stelle ruhiger Analyse zu setzen, weshalb man sprachliche Bilder stets kritisch auf ihre Tragfähigkeit prüfen sollte. Abschließend lässt sich festhalten, dass wir keine bilderlose Dürre brauchen, sondern einen wachen Umgang mit Sprache: Nur wo Metapher und begriffliche Schärfe einander korrigieren, bleibt öffentliche Kritik sowohl lebendig als auch intellektuell redlich. Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur.",
+        "partnerQuestionDe": "Würden Sie nicht einräumen, dass gerade in Krisenzeiten eine bildhafte, zugespitzte Sprache unverzichtbar ist, um gesellschaftliche Gleichgültigkeit überhaupt erst zu durchbrechen?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Rhetorischer Fachbeitrag — Übersetzung & Kultur",
+        "scenarioEn": "Present a persuasive academic talk on whether literary translation inevitably domesticates foreignness or creates new linguistic richness.",
+        "promptDe": "Referieren Sie über das Spannungsverhältnis zwischen einbürgernder Lesbarkeit und verfremdender Treue beim Übersetzen anspruchsvoller Prosa. Positionieren Sie sich klar gegenüber dem Ideal völliger Glätte.",
+        "cueCards": [
+          "Konflikt zwischen flüssigem Lesefluss und Bewahrung stilistischer Fremdheit",
+          "Rolle subtiler Tonlagen, Modalpartikeln und historischer Färbung",
+          "Plädoyer für produktive Irritation statt kultureller Nivellierung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dialectical framing",
+            "patternsDe": [
+              "zwischen diesen beiden polen",
+              "einerseits wird gefordert",
+              "im spannungsfeld von"
+            ]
+          },
+          {
+            "labelEn": "Critical refutation",
+            "patternsDe": [
+              "diese forderung verkennt",
+              "bei genauerer betrachtung erweist sich",
+              "dem steht entgegen"
+            ]
+          },
+          {
+            "labelEn": "Weighted conclusion",
+            "patternsDe": [
+              "unterm strich",
+              "somit spricht vieles dafür",
+              "vor diesem hintergrund"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "modelTranscriptDe": "Im Spannungsfeld von maximaler Lesbarkeit und werkgetreuer Fremdheit entscheidet sich jede literarische Übersetzung neu. Einerseits erwartet das Publikum oft einen Text, der sich so geschmeidig liest, als wäre er ursprünglich auf Deutsch verfasst worden. Bei genauerer Betrachtung erweist sich diese kompromisslose Glättung jedoch häufig als Verlust, weil sie jene kulturellen Brüche, eigentümlichen Rhythmen und sperrigen Modalitäten einebnet, die das Original überhaupt erst unverwechselbar machen. Ich halte es außerdem für einen Irrtum zu glauben, die Leserschaft dürfe beim Lesen nie stolpern; im Gegenteil eröffnet gerade eine behutsame Verfremdung den Blick auf fremde Denkweisen und erweitert die Ausdrucksmöglichkeiten der Zielsprache. Vor diesem Hintergrund spricht vieles dafür, stilistische Eigenwilligkeit nicht als Fehler auszumerzen, sondern als produktive Irritation zu bewahren, sofern die innere Lebendigkeit des Textes erhalten bleibt.",
+        "partnerQuestionDe": "Wo ziehen Sie denn konkret die Grenze zwischen fruchtbarer Verfremdung und einer schlicht unverständlichen, hölzernen Übersetzung?",
+        "id": "c2-01-speak-intermediate-1"
+      },
+      {
+        "id": "c2-01-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Rhetorischer Fachbeitrag — Übersetzung & Kultur — Teil 2",
+        "scenarioEn": "Present a persuasive academic talk on whether literary translation inevitably domesticates foreignness or creates new linguistic richness. (Part 2)",
+        "promptDe": "Referieren Sie über das Spannungsverhältnis zwischen einbürgernder Lesbarkeit und verfremdender Treue beim Übersetzen anspruchsvoller Prosa. Positionieren Sie sich klar gegenüber dem Ideal völliger Glätte. Beziehen Sie auch \"Topos\" (literary trope / conventional motif) ein.",
+        "cueCards": [
+          "Konflikt zwischen flüssigem Lesefluss und Bewahrung stilistischer Fremdheit",
+          "Rolle subtiler Tonlagen, Modalpartikeln und historischer Färbung",
+          "Plädoyer für produktive Irritation statt kultureller Nivellierung",
+          "Topos"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dialectical framing",
+            "patternsDe": [
+              "zwischen diesen beiden polen",
+              "einerseits wird gefordert",
+              "im spannungsfeld von"
+            ]
+          },
+          {
+            "labelEn": "Critical refutation",
+            "patternsDe": [
+              "diese forderung verkennt",
+              "bei genauerer betrachtung erweist sich",
+              "dem steht entgegen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Topos\" (literary trope / conventional motif)",
+            "patternsDe": [
+              "topos"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Im Spannungsfeld von maximaler Lesbarkeit und werkgetreuer Fremdheit entscheidet sich jede literarische Übersetzung neu. Einerseits erwartet das Publikum oft einen Text, der sich so geschmeidig liest, als wäre er ursprünglich auf Deutsch verfasst worden. Bei genauerer Betrachtung erweist sich diese kompromisslose Glättung jedoch häufig als Verlust, weil sie jene kulturellen Brüche, eigentümlichen Rhythmen und sperrigen Modalitäten einebnet, die das Original überhaupt erst unverwechselbar machen. Ich halte es außerdem für einen Irrtum zu glauben, die Leserschaft dürfe beim Lesen nie stolpern; im Gegenteil eröffnet gerade eine behutsame Verfremdung den Blick auf fremde Denkweisen und erweitert die Ausdrucksmöglichkeiten der Zielsprache. Vor diesem Hintergrund spricht vieles dafür, stilistische Eigenwilligkeit nicht als Fehler auszumerzen, sondern als produktive Irritation zu bewahren, sofern die innere Lebendigkeit des Textes erhalten bleibt. Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+        "partnerQuestionDe": "Wo ziehen Sie denn konkret die Grenze zwischen fruchtbarer Verfremdung und einer schlicht unverständlichen, hölzernen Übersetzung?"
+      },
+      {
+        "id": "c2-01-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Rhetorischer Fachbeitrag — Übersetzung & Kultur — Teil 3",
+        "scenarioEn": "Present a persuasive academic talk on whether literary translation inevitably domesticates foreignness or creates new linguistic richness. (Part 3)",
+        "promptDe": "Referieren Sie über das Spannungsverhältnis zwischen einbürgernder Lesbarkeit und verfremdender Treue beim Übersetzen anspruchsvoller Prosa. Positionieren Sie sich klar gegenüber dem Ideal völliger Glätte. Beziehen Sie auch \"Zäsur\" (caesura / decisive rupture) ein.",
+        "cueCards": [
+          "Konflikt zwischen flüssigem Lesefluss und Bewahrung stilistischer Fremdheit",
+          "Rolle subtiler Tonlagen, Modalpartikeln und historischer Färbung",
+          "Plädoyer für produktive Irritation statt kultureller Nivellierung",
+          "Zäsur"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dialectical framing",
+            "patternsDe": [
+              "zwischen diesen beiden polen",
+              "einerseits wird gefordert",
+              "im spannungsfeld von"
+            ]
+          },
+          {
+            "labelEn": "Critical refutation",
+            "patternsDe": [
+              "diese forderung verkennt",
+              "bei genauerer betrachtung erweist sich",
+              "dem steht entgegen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Zäsur\" (caesura / decisive rupture)",
+            "patternsDe": [
+              "zäsur"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Im Spannungsfeld von maximaler Lesbarkeit und werkgetreuer Fremdheit entscheidet sich jede literarische Übersetzung neu. Einerseits erwartet das Publikum oft einen Text, der sich so geschmeidig liest, als wäre er ursprünglich auf Deutsch verfasst worden. Bei genauerer Betrachtung erweist sich diese kompromisslose Glättung jedoch häufig als Verlust, weil sie jene kulturellen Brüche, eigentümlichen Rhythmen und sperrigen Modalitäten einebnet, die das Original überhaupt erst unverwechselbar machen. Ich halte es außerdem für einen Irrtum zu glauben, die Leserschaft dürfe beim Lesen nie stolpern; im Gegenteil eröffnet gerade eine behutsame Verfremdung den Blick auf fremde Denkweisen und erweitert die Ausdrucksmöglichkeiten der Zielsprache. Vor diesem Hintergrund spricht vieles dafür, stilistische Eigenwilligkeit nicht als Fehler auszumerzen, sondern als produktive Irritation zu bewahren, sofern die innere Lebendigkeit des Textes erhalten bleibt. Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur.",
+        "partnerQuestionDe": "Wo ziehen Sie denn konkret die Grenze zwischen fruchtbarer Verfremdung und einer schlicht unverständlichen, hölzernen Übersetzung?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Debatte — Widerlegung von Gegenargumenten",
+        "scenarioEn": "Engage in an advanced Goethe C2 debate dismantling the claim that digital short-form habits render complex literary prose obsolete.",
+        "promptDe": "Entkräften Sie in einer rhetorisch zugespitzten Stellungnahme die Behauptung: ‚In einer beschleunigten Medienwelt hat komplexe, vieldeutige Literatur ihre gesellschaftliche Relevanz endgültig eingebüßt.‘",
+        "cueCards": [
+          "Widerlegung des Effizienzdenkens als Maßstab kultureller Bedeutung",
+          "Spezifische Leistungsfähigkeit langsamer Lektüre gegenüber schnellen Feeds",
+          "Strategien zur Vermittlung anspruchsvoller Texte ohne Qualitätsverlust"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dismantling the opponent's premise",
+            "patternsDe": [
+              "dieser einwand unterstellt",
+              "auf den ersten blick mag diese these",
+              "so verführerisch diese diagnose"
+            ]
+          },
+          {
+            "labelEn": "Strategic counter-argument",
+            "patternsDe": [
+              "dem möchte ich entgegenhalten",
+              "gerade umgekehrt verhält es sich",
+              "vielmehr liegt darin"
+            ]
+          },
+          {
+            "labelEn": "Incisive summation",
+            "patternsDe": [
+              "solange wir",
+              "folglich wäre es fatal",
+              "kurzum: wer"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "modelTranscriptDe": "So verführerisch diese Diagnose der kulturellen Ermüdung auch klingen mag, sie verwechselt mediale Sichtbarkeit mit geistiger Relevanz. Dieser Einwand unterstellt nämlich stillschweigend, nur das rasch Konsumierbare besitze noch prägende Kraft. Dem möchte ich entgegenhalten, dass gerade in einer von verkürzten Impulsen durchzogenen Gegenwart das Bedürfnis nach ruhigen Gegenräumen wächst, in denen Widersprüche nicht binnen Sekunden entschieden werden müssen. Vielmehr liegt darin die unersetzliche Leistung vieldeutiger Prosa: Sie schult unsere Geduld für feine Grautöne, weil sie uns zwingt, unterschiedliche Lesarten nebeneinander auszuhalten, falsche Gewissheiten zu prüfen und zwischen den Zeilen mitzudenken. Außerdem zeigen lebendige Literaturhäuser, Übersetzungsprojekte und unabhängige Zeitschriften, dass selbst anspruchsvolle Texte durchaus ein neugieriges Publikum erreichen, sofern man sie nicht museal abschottet. Folglich wäre es fatal, komplexe Literatur voreilig abzuschreiben — sie ist kein verstaubtes Relikt, sondern ein unentbehrliches Korrektiv gegen die Kurzatmigkeit unseres Alltags.",
+        "partnerQuestionDe": "Überzeugt Ihr Optimismus angesichts schrumpfender Feuilletons und sinkender Lesezeiten tatsächlich, oder reden wir uns hier eine Nischenkultur schön?",
+        "id": "c2-01-speak-hard-1"
+      },
+      {
+        "id": "c2-01-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Debatte — Widerlegung von Gegenargumenten — Teil 2",
+        "scenarioEn": "Engage in an advanced Goethe C2 debate dismantling the claim that digital short-form habits render complex literary prose obsolete. (Part 2)",
+        "promptDe": "Entkräften Sie in einer rhetorisch zugespitzten Stellungnahme die Behauptung: ‚In einer beschleunigten Medienwelt hat komplexe, vieldeutige Literatur ihre gesellschaftliche Relevanz endgültig eingebüßt.‘ Beziehen Sie auch \"Topos\" (literary trope / conventional motif) ein.",
+        "cueCards": [
+          "Widerlegung des Effizienzdenkens als Maßstab kultureller Bedeutung",
+          "Spezifische Leistungsfähigkeit langsamer Lektüre gegenüber schnellen Feeds",
+          "Strategien zur Vermittlung anspruchsvoller Texte ohne Qualitätsverlust",
+          "Topos"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dismantling the opponent's premise",
+            "patternsDe": [
+              "dieser einwand unterstellt",
+              "auf den ersten blick mag diese these",
+              "so verführerisch diese diagnose"
+            ]
+          },
+          {
+            "labelEn": "Strategic counter-argument",
+            "patternsDe": [
+              "dem möchte ich entgegenhalten",
+              "gerade umgekehrt verhält es sich",
+              "vielmehr liegt darin"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Topos\" (literary trope / conventional motif)",
+            "patternsDe": [
+              "topos"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "So verführerisch diese Diagnose der kulturellen Ermüdung auch klingen mag, sie verwechselt mediale Sichtbarkeit mit geistiger Relevanz. Dieser Einwand unterstellt nämlich stillschweigend, nur das rasch Konsumierbare besitze noch prägende Kraft. Dem möchte ich entgegenhalten, dass gerade in einer von verkürzten Impulsen durchzogenen Gegenwart das Bedürfnis nach ruhigen Gegenräumen wächst, in denen Widersprüche nicht binnen Sekunden entschieden werden müssen. Vielmehr liegt darin die unersetzliche Leistung vieldeutiger Prosa: Sie schult unsere Geduld für feine Grautöne, weil sie uns zwingt, unterschiedliche Lesarten nebeneinander auszuhalten, falsche Gewissheiten zu prüfen und zwischen den Zeilen mitzudenken. Außerdem zeigen lebendige Literaturhäuser, Übersetzungsprojekte und unabhängige Zeitschriften, dass selbst anspruchsvolle Texte durchaus ein neugieriges Publikum erreichen, sofern man sie nicht museal abschottet. Folglich wäre es fatal, komplexe Literatur voreilig abzuschreiben — sie ist kein verstaubtes Relikt, sondern ein unentbehrliches Korrektiv gegen die Kurzatmigkeit unseres Alltags. Die schlaflose Großstadtnacht dient in der Spätmoderne als wiederkehrender Topos der Entfremdung.",
+        "partnerQuestionDe": "Überzeugt Ihr Optimismus angesichts schrumpfender Feuilletons und sinkender Lesezeiten tatsächlich, oder reden wir uns hier eine Nischenkultur schön?"
+      },
+      {
+        "id": "c2-01-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Debatte — Widerlegung von Gegenargumenten — Teil 3",
+        "scenarioEn": "Engage in an advanced Goethe C2 debate dismantling the claim that digital short-form habits render complex literary prose obsolete. (Part 3)",
+        "promptDe": "Entkräften Sie in einer rhetorisch zugespitzten Stellungnahme die Behauptung: ‚In einer beschleunigten Medienwelt hat komplexe, vieldeutige Literatur ihre gesellschaftliche Relevanz endgültig eingebüßt.‘ Beziehen Sie auch \"Zäsur\" (caesura / decisive rupture) ein.",
+        "cueCards": [
+          "Widerlegung des Effizienzdenkens als Maßstab kultureller Bedeutung",
+          "Spezifische Leistungsfähigkeit langsamer Lektüre gegenüber schnellen Feeds",
+          "Strategien zur Vermittlung anspruchsvoller Texte ohne Qualitätsverlust",
+          "Zäsur"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dismantling the opponent's premise",
+            "patternsDe": [
+              "dieser einwand unterstellt",
+              "auf den ersten blick mag diese these",
+              "so verführerisch diese diagnose"
+            ]
+          },
+          {
+            "labelEn": "Strategic counter-argument",
+            "patternsDe": [
+              "dem möchte ich entgegenhalten",
+              "gerade umgekehrt verhält es sich",
+              "vielmehr liegt darin"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Zäsur\" (caesura / decisive rupture)",
+            "patternsDe": [
+              "zäsur"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "So verführerisch diese Diagnose der kulturellen Ermüdung auch klingen mag, sie verwechselt mediale Sichtbarkeit mit geistiger Relevanz. Dieser Einwand unterstellt nämlich stillschweigend, nur das rasch Konsumierbare besitze noch prägende Kraft. Dem möchte ich entgegenhalten, dass gerade in einer von verkürzten Impulsen durchzogenen Gegenwart das Bedürfnis nach ruhigen Gegenräumen wächst, in denen Widersprüche nicht binnen Sekunden entschieden werden müssen. Vielmehr liegt darin die unersetzliche Leistung vieldeutiger Prosa: Sie schult unsere Geduld für feine Grautöne, weil sie uns zwingt, unterschiedliche Lesarten nebeneinander auszuhalten, falsche Gewissheiten zu prüfen und zwischen den Zeilen mitzudenken. Außerdem zeigen lebendige Literaturhäuser, Übersetzungsprojekte und unabhängige Zeitschriften, dass selbst anspruchsvolle Texte durchaus ein neugieriges Publikum erreichen, sofern man sie nicht museal abschottet. Folglich wäre es fatal, komplexe Literatur voreilig abzuschreiben — sie ist kein verstaubtes Relikt, sondern ein unentbehrliches Korrektiv gegen die Kurzatmigkeit unseres Alltags. Der unvermittelte Tempowechsel im dritten Kapitel markiert eine stilistische Zäsur.",
+        "partnerQuestionDe": "Überzeugt Ihr Optimismus angesichts schrumpfender Feuilletons und sinkender Lesezeiten tatsächlich, oder reden wir uns hier eine Nischenkultur schön?"
+      }
+    ]
+  }
+}

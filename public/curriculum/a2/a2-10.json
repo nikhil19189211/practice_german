@@ -1,0 +1,2579 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "kind": "topic",
+  "order": 17,
+  "titleDe": "Ämter, Bank & Behörden",
+  "titleEn": "Offices, Banking & Registrations",
+  "description": "City registration (Anmeldung), opening bank accounts, and official notices.",
+  "goetheFocus": "Polite requests, 'dürfen/müssen' & indirect questions ('ob/wann')",
+  "vocab": [
+    {
+      "id": "v-a2-10-001",
+      "article": "der",
+      "word": "Vertrag",
+      "plural": "die Verträge",
+      "partOfSpeech": "Nomen",
+      "english": "contract",
+      "exampleDe": "Der Vertrag ist sehr wichtig.",
+      "exampleEn": "The contract is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Vertrag"
+    },
+    {
+      "id": "v-a2-10-002",
+      "article": "die",
+      "word": "Erlaubnis",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "permission / permit",
+      "exampleDe": "Wir sprechen über die Erlaubnis.",
+      "exampleEn": "We are talking about the permission / permit.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Erlaubnis"
+    },
+    {
+      "id": "v-a2-10-003",
+      "article": "die",
+      "word": "Ermäßigung",
+      "plural": "die Ermäßigungen",
+      "partOfSpeech": "Nomen",
+      "english": "discount / reduction",
+      "exampleDe": "Paul findet die Ermäßigung gut.",
+      "exampleEn": "Paul thinks the discount / reduction is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Ermäßigung"
+    },
+    {
+      "id": "v-a2-10-004",
+      "article": "der",
+      "word": "Kredit",
+      "plural": "die Kredite",
+      "partOfSpeech": "Nomen",
+      "english": "loan / credit",
+      "exampleDe": "Ich habe einen Kredit.",
+      "exampleEn": "I have loan / credit.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Kredit"
+    },
+    {
+      "id": "v-a2-10-005",
+      "article": "der",
+      "word": "Franke",
+      "plural": "die Franken",
+      "partOfSpeech": "Nomen",
+      "english": "Swiss franc",
+      "exampleDe": "Der Franke ist sehr wichtig.",
+      "exampleEn": "The Swiss franc is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Franke"
+    },
+    {
+      "id": "v-a2-10-006",
+      "article": "der",
+      "word": "Rappen",
+      "plural": "die Rappen",
+      "partOfSpeech": "Nomen",
+      "english": "Swiss centime (Rappen)",
+      "exampleDe": "Wir sprechen über den Rappen.",
+      "exampleEn": "We are talking about the Swiss centime (Rappen).",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Rappen"
+    },
+    {
+      "id": "v-a2-10-007",
+      "article": "die",
+      "word": "Geldbörse",
+      "plural": "die Geldbörsen",
+      "partOfSpeech": "Nomen",
+      "english": "wallet / purse",
+      "exampleDe": "Paul findet die Geldbörse gut.",
+      "exampleEn": "Paul thinks the wallet / purse is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Geldbörse"
+    },
+    {
+      "id": "v-a2-10-008",
+      "article": "das",
+      "word": "Paket",
+      "plural": "die Pakete",
+      "partOfSpeech": "Nomen",
+      "english": "package / parcel",
+      "exampleDe": "Ich habe ein Paket.",
+      "exampleEn": "I have package / parcel.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Paket"
+    },
+    {
+      "id": "v-a2-10-009",
+      "article": "das",
+      "word": "WC",
+      "plural": "die WCs",
+      "partOfSpeech": "Nomen",
+      "english": "WC / restroom",
+      "exampleDe": "Das WC ist sehr wichtig.",
+      "exampleEn": "The WC / restroom is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "WC"
+    },
+    {
+      "id": "v-a2-10-010",
+      "article": "der",
+      "word": "Kontakt",
+      "plural": "die Kontakte",
+      "partOfSpeech": "Nomen",
+      "english": "contact",
+      "exampleDe": "Wir sprechen über den Kontakt.",
+      "exampleEn": "We are talking about the contact.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Kontakt"
+    },
+    {
+      "id": "v-a2-10-011",
+      "article": "die",
+      "word": "Notiz",
+      "plural": "die Notizen",
+      "partOfSpeech": "Nomen",
+      "english": "note / memo",
+      "exampleDe": "Paul findet die Notiz gut.",
+      "exampleEn": "Paul thinks the note / memo is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Notiz"
+    },
+    {
+      "id": "v-a2-10-012",
+      "article": "der",
+      "word": "Zettel",
+      "plural": "die Zettel",
+      "partOfSpeech": "Nomen",
+      "english": "slip of paper / note",
+      "exampleDe": "Ich habe einen Zettel.",
+      "exampleEn": "I have slip of paper / note.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Zettel"
+    },
+    {
+      "id": "v-a2-10-013",
+      "article": "der",
+      "word": "Kalender",
+      "plural": "die Kalender",
+      "partOfSpeech": "Nomen",
+      "english": "calendar",
+      "exampleDe": "Der Kalender ist sehr wichtig.",
+      "exampleEn": "The calendar is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Kalender"
+    },
+    {
+      "id": "v-a2-10-014",
+      "article": "die",
+      "word": "Zahl",
+      "plural": "die Zahlen",
+      "partOfSpeech": "Nomen",
+      "english": "number / figure",
+      "exampleDe": "Wir sprechen über die Zahl.",
+      "exampleEn": "We are talking about the number / figure.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Zahl"
+    },
+    {
+      "id": "v-a2-10-015",
+      "article": "die",
+      "word": "Reihe",
+      "plural": "die Reihen",
+      "partOfSpeech": "Nomen",
+      "english": "row / turn",
+      "exampleDe": "Paul findet die Reihe gut.",
+      "exampleEn": "Paul thinks the row / turn is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Reihe"
+    },
+    {
+      "id": "v-a2-10-016",
+      "article": "die",
+      "word": "Fundsachen",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "lost and found items",
+      "exampleDe": "Mein Schirm liegt bei den Fundsachen.",
+      "exampleEn": "My umbrella is at the lost and found.",
+      "clozeDe": "Mein Schirm liegt bei den ___.",
+      "clozeAnswer": "Fundsachen"
+    },
+    {
+      "id": "v-a2-10-017",
+      "article": "das",
+      "word": "Mal",
+      "plural": "die Male",
+      "partOfSpeech": "Nomen",
+      "english": "time (instance)",
+      "exampleDe": "Das Mal ist sehr wichtig.",
+      "exampleEn": "The time (instance) is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Mal"
+    },
+    {
+      "id": "v-a2-10-018",
+      "article": "der",
+      "word": "Tipp",
+      "plural": "die Tipps",
+      "partOfSpeech": "Nomen",
+      "english": "tip / hint",
+      "exampleDe": "Wir sprechen über den Tipp.",
+      "exampleEn": "We are talking about the tip / hint.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Tipp"
+    },
+    {
+      "id": "v-a2-10-019",
+      "article": "das",
+      "word": "Ziel",
+      "plural": "die Ziele",
+      "partOfSpeech": "Nomen",
+      "english": "goal / destination",
+      "exampleDe": "Paul findet das Ziel gut.",
+      "exampleEn": "Paul thinks the goal / destination is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Ziel"
+    },
+    {
+      "id": "v-a2-10-020",
+      "article": "der",
+      "word": "Traum",
+      "plural": "die Träume",
+      "partOfSpeech": "Nomen",
+      "english": "dream",
+      "exampleDe": "Ich habe einen Traum.",
+      "exampleEn": "I have dream.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Traum"
+    },
+    {
+      "id": "v-a2-10-021",
+      "article": "",
+      "word": "notieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to jot down / note",
+      "exampleDe": "Ich notiere gern.",
+      "exampleEn": "I like to jot down / note.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "notiere"
+    },
+    {
+      "id": "v-a2-10-022",
+      "article": "",
+      "word": "rechnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to calculate",
+      "exampleDe": "Wir rechnen heute.",
+      "exampleEn": "We calculate today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "rechnen"
+    },
+    {
+      "id": "v-a2-10-023",
+      "article": "",
+      "word": "organisieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to organize",
+      "exampleDe": "Paul und Anna organisieren oft.",
+      "exampleEn": "Paul and Anna often organize.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "organisieren"
+    },
+    {
+      "id": "v-a2-10-024",
+      "article": "",
+      "word": "planen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to plan",
+      "exampleDe": "Ich plane gern.",
+      "exampleEn": "I like to plan.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "plane"
+    },
+    {
+      "id": "v-a2-10-025",
+      "article": "",
+      "word": "kontrollieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to check / inspect",
+      "exampleDe": "Wir kontrollieren heute.",
+      "exampleEn": "We check / inspect today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "kontrollieren"
+    },
+    {
+      "id": "v-a2-10-026",
+      "article": "",
+      "word": "unternehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to undertake / do",
+      "exampleDe": "Paul und Anna unternehmen oft.",
+      "exampleEn": "Paul and Anna often undertake / do.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "unternehmen"
+    },
+    {
+      "id": "v-a2-10-027",
+      "article": "",
+      "word": "teilnehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to take part / participate",
+      "exampleDe": "Ich teilnehme gern.",
+      "exampleEn": "I like to take part / participate.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "teilnehme"
+    },
+    {
+      "id": "v-a2-10-028",
+      "article": "",
+      "word": "austragen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to deliver (newspapers/mail)",
+      "exampleDe": "Ich trage heute aus.",
+      "exampleEn": "I deliver (newspapers/mail) today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "trage"
+    },
+    {
+      "id": "v-a2-10-029",
+      "article": "",
+      "word": "übersetzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to translate",
+      "exampleDe": "Paul und Anna übersetzen oft.",
+      "exampleEn": "Paul and Anna often translate.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "übersetzen"
+    },
+    {
+      "id": "v-a2-10-030",
+      "article": "die",
+      "word": "Übersetzung",
+      "plural": "die Übersetzungen",
+      "partOfSpeech": "Nomen",
+      "english": "translation",
+      "exampleDe": "Wir sprechen über die Übersetzung.",
+      "exampleEn": "We are talking about the translation.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Übersetzung"
+    },
+    {
+      "id": "v-a2-10-031",
+      "article": "",
+      "word": "wählen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to choose / dial / vote",
+      "exampleDe": "Wir wählen heute.",
+      "exampleEn": "We choose / dial / vote today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "wählen"
+    },
+    {
+      "id": "v-a2-10-032",
+      "article": "",
+      "word": "ausgehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to go out",
+      "exampleDe": "Ich gehe heute aus.",
+      "exampleEn": "I go out today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "gehe"
+    },
+    {
+      "id": "v-a2-10-033",
+      "article": "",
+      "word": "unterwegs",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on the way",
+      "exampleDe": "Wir arbeiten unterwegs in Berlin.",
+      "exampleEn": "We work (on the way) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "unterwegs"
+    },
+    {
+      "id": "v-a2-10-034",
+      "article": "der",
+      "word": "Bäcker",
+      "plural": "die Bäcker",
+      "partOfSpeech": "Nomen",
+      "english": "baker",
+      "exampleDe": "Der Bäcker wohnt in Berlin.",
+      "exampleEn": "The baker lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Bäcker"
+    },
+    {
+      "id": "v-a2-10-035",
+      "article": "der",
+      "word": "Friseur",
+      "plural": "die Friseure",
+      "partOfSpeech": "Nomen",
+      "english": "hairdresser",
+      "exampleDe": "Der Friseur hilft mir heute.",
+      "exampleEn": "The hairdresser is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Friseur"
+    },
+    {
+      "id": "v-a2-10-036",
+      "article": "der",
+      "word": "Handwerker",
+      "plural": "die Handwerker",
+      "partOfSpeech": "Nomen",
+      "english": "craftsperson / tradesperson",
+      "exampleDe": "Wir besuchen den Handwerker.",
+      "exampleEn": "We are visiting the craftsperson / tradesperson.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Handwerker"
+    },
+    {
+      "id": "v-a2-10-037",
+      "article": "der",
+      "word": "Journalist",
+      "plural": "die Journalisten",
+      "partOfSpeech": "Nomen",
+      "english": "journalist",
+      "exampleDe": "Der Journalist wohnt in Berlin.",
+      "exampleEn": "The journalist lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Journalist"
+    },
+    {
+      "id": "v-a2-10-038",
+      "article": "der",
+      "word": "Kaufmann",
+      "plural": "die Kaufleute",
+      "partOfSpeech": "Nomen",
+      "english": "merchant / businessperson",
+      "exampleDe": "Der Kaufmann hilft mir heute.",
+      "exampleEn": "The merchant / businessperson is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Kaufmann"
+    },
+    {
+      "id": "v-a2-10-039",
+      "article": "der",
+      "word": "Kellner",
+      "plural": "die Kellner",
+      "partOfSpeech": "Nomen",
+      "english": "waiter",
+      "exampleDe": "Wir besuchen den Kellner.",
+      "exampleEn": "We are visiting the waiter.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Kellner"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-10-t1",
+      "tier": "easy",
+      "english": "Please sign the contract at the bottom! (formal)",
+      "acceptedAnswers": [
+        "Unterschreiben Sie bitte den Vertrag unten!"
+      ],
+      "grammarHint": "'der Vertrag'.",
+      "keyGrammarPoint": "Vertrag",
+      "requiredVocabIds": [
+        "v-a1-10-018",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c5-001",
+        "v-a2-10-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t2",
+      "tier": "easy",
+      "english": "Do I get a discount with my student ID?",
+      "acceptedAnswers": [
+        "Bekomme ich mit meinem Ausweis eine Ermäßigung?"
+      ],
+      "grammarHint": "'die Ermäßigung'.",
+      "keyGrammarPoint": "Ermäßigung",
+      "requiredVocabIds": [
+        "v-a1-c3-026",
+        "v-a1-c1-001",
+        "v-a1-c4-023",
+        "v-a1-c5-007",
+        "v-a1-10-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t3",
+      "tier": "easy",
+      "english": "I have lost my wallet in Switzerland!",
+      "acceptedAnswers": [
+        "Ich habe meine Geldbörse in der Schweiz verloren!"
+      ],
+      "grammarHint": "'die Geldbörse', 'verlieren -> verloren'.",
+      "keyGrammarPoint": "Geldbörse + verloren",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-007",
+        "v-a2-10-007",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t4",
+      "tier": "easy",
+      "english": "The parcel has five kilograms and costs ten francs.",
+      "acceptedAnswers": [
+        "Das Paket hat fünf Kilogramm und kostet zehn Franken."
+      ],
+      "grammarHint": "'das Paket', 'Franke -> Franken'.",
+      "keyGrammarPoint": "Paket + Franken",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-10-008",
+        "v-a1-c1-038",
+        "v-a1-01-006",
+        "v-a1-04-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t5",
+      "tier": "easy",
+      "english": "Write a quick note on this slip of pamit! (sg. inf.)",
+      "acceptedAnswers": [
+        "Schreib eine kurze Notiz auf diesen Zettel!"
+      ],
+      "grammarHint": "'Notiz', 'Zettel'.",
+      "keyGrammarPoint": "Notiz + Zettel",
+      "requiredVocabIds": [
+        "v-a1-c2-009",
+        "v-a1-c5-002",
+        "v-a1-c8-018",
+        "v-a2-10-011",
+        "v-a1-c4-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t6",
+      "tier": "easy",
+      "english": "The hairdresser and the baker work next door.",
+      "acceptedAnswers": [
+        "Der Friseur und der Bäcker arbeiten nebenan."
+      ],
+      "grammarHint": "'Friseur', 'Bäcker'.",
+      "keyGrammarPoint": "Friseur + Bäcker",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-10-035",
+        "v-a1-c7-001",
+        "v-a2-10-034",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t7",
+      "tier": "intermediate",
+      "english": "Do you need mitmission from the boss before you take part in the course?",
+      "acceptedAnswers": [
+        "Brauchst du eine Erlaubnis vom Chef, wenn du am Kurs teilnimmst?"
+      ],
+      "grammarHint": "'Erlaubnis', 'teilnehmen'.",
+      "keyGrammarPoint": "Erlaubnis + teilnehmen",
+      "requiredVocabIds": [
+        "v-a1-c2-021",
+        "v-a1-c1-008",
+        "v-a1-c5-002",
+        "v-a2-10-002",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t8",
+      "tier": "intermediate",
+      "english": "I wrote down the important date in my calendar so I do not forget it.",
+      "acceptedAnswers": [
+        "Ich habe die wichtige Zahl in meinen Kalender notiert, weil ich sie nicht vergessen will."
+      ],
+      "grammarHint": "'Kalender', 'notieren'.",
+      "keyGrammarPoint": "Kalender + notieren",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c8-010",
+        "v-a2-10-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t9",
+      "tier": "intermediate",
+      "english": "The journalist asked the craftsman and checked every number carefully.",
+      "acceptedAnswers": [
+        "Der Journalist hat den Handwerker gefragt und jede Zahl genau kontrolliert."
+      ],
+      "grammarHint": "'Journalist', 'Handwerker', 'kontrollieren'.",
+      "keyGrammarPoint": "Journalist + kontrollieren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-10-037",
+        "v-a1-c1-038",
+        "v-a2-10-036",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t10",
+      "tier": "intermediate",
+      "english": "At the lost-and-found office we found our umbrella on the way.",
+      "acceptedAnswers": [
+        "Bei den Fundsachen haben wir unterwegs unseren Schirm gefunden."
+      ],
+      "grammarHint": "'Fundsachen', 'unterwegs'.",
+      "keyGrammarPoint": "Fundsachen + unterwegs",
+      "requiredVocabIds": [
+        "v-a1-c6-005",
+        "v-a1-c5-001",
+        "v-a2-10-016",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t11",
+      "tier": "intermediate",
+      "english": "Can you translate this short text from German into English?",
+      "acceptedAnswers": [
+        "Kannst du diesen kurzen Text von Deutsch in Englisch übersetzen?"
+      ],
+      "grammarHint": "'übersetzen' (inseparable).",
+      "keyGrammarPoint": "übersetzen",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-011",
+        "v-a1-c8-018",
+        "v-a1-05-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t12",
+      "tier": "intermediate",
+      "english": "The waiter in the café is friendly, and his big dream is to travel around the world.",
+      "acceptedAnswers": [
+        "Der Kellner im Café ist freundlich, und sein großer Traum ist eine Reise um die Welt."
+      ],
+      "grammarHint": "'Kellner', 'Traum'.",
+      "keyGrammarPoint": "Kellner + Traum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-10-039",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t13",
+      "tier": "hard",
+      "english": "Because we planned the trip well and organized everything early, nothing went wrong.",
+      "acceptedAnswers": [
+        "Weil wir die Reise gut geplant und alles früh organisiert haben, ist nichts passiert."
+      ],
+      "grammarHint": "'planen', 'planen'.",
+      "keyGrammarPoint": "planen + planen",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-07-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t14",
+      "tier": "hard",
+      "english": "In Switzerland one hundred rappen equal one Swiss franc, and the merchant calculates fast.",
+      "acceptedAnswers": [
+        "In der Schweiz sind hundert Rappen ein Franke, und der Kaufmann rechnet schnell."
+      ],
+      "grammarHint": "'Rappen', 'Franke', 'Kaufmann', 'rechnen'.",
+      "keyGrammarPoint": "Franken + Rappen",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a2-c2-036",
+        "v-a1-c1-037",
+        "v-a1-01-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t15",
+      "tier": "hard",
+      "english": "My biggest goal is that I finish the translation without mistakes.",
+      "acceptedAnswers": [
+        "Mein größtes Ziel ist, dass ich die Übersetzung ohne Fehler abschließe."
+      ],
+      "grammarHint": "Goal clause with 'dass'.",
+      "keyGrammarPoint": "Ziel + Übersetzung",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c8-014",
+        "v-a2-10-019",
+        "v-a1-c1-037",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t16",
+      "tier": "hard",
+      "english": "When we go out on Friday evening, let us choose a quiet restaurant!",
+      "acceptedAnswers": [
+        "Wenn wir am Freitag Abend ausgehen, wählen wir ein ruhiges Lokal!"
+      ],
+      "grammarHint": "'ausgehen', 'wählen'.",
+      "keyGrammarPoint": "ausgehen + wählen",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c6-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t17",
+      "tier": "hard",
+      "english": "I need a small bank loan for my workshop, so I arranged an appointment.",
+      "acceptedAnswers": [
+        "Ich brauche einen kleinen Kredit für meine Werkstatt, deshalb habe ich einen Termin vereinbart."
+      ],
+      "grammarHint": "'Kredit', 'vereinbaren'.",
+      "keyGrammarPoint": "Kredit + vereinbaren",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-002",
+        "v-a1-c8-015",
+        "v-a2-10-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-10-t18",
+      "tier": "hard",
+      "english": "In the morning the young man delivers newspamits, and we are ruhig dreaming in bed.",
+      "acceptedAnswers": [
+        "Am Morgen trägt der junge Mann Zeitungen aus, und wir liegen noch im Bett und träumen."
+      ],
+      "grammarHint": "'austragen' splits; 'träumen'.",
+      "keyGrammarPoint": "austragen + träumen",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c7-018",
+        "v-a2-10-028",
+        "v-a1-c5-001",
+        "v-a1-c5-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-10-r-e1",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Fundsachen am Bahnhof",
+        "passage": "Haben Sie Ihre Geldbörse, Ihre Brille oder Ihren Schirm im Zug vergessen? Kommen Sie in unser Raum für Fundsachen in der Halle neben dem WC! Wir prüfen jede Nummer und geben Ihnen einen Zettel für Ihre Sachen.",
+        "questions": [
+          {
+            "id": "a2-10-r-e1-q1",
+            "prompt": "Wo liegt das Raum für Fundsachen?",
+            "options": [
+              "Im ersten Stock",
+              "In der Halle neben dem WC",
+              "Vor der Bank",
+              "Im Café"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in der Halle neben dem WC!",
+            "explanation": "In hall next to WC."
+          },
+          {
+            "id": "a2-10-r-e1-q2",
+            "prompt": "Was vergessen Leute oft im Zug?",
+            "options": [
+              "Einen Tisch",
+              "Geldbörse, Brille oder Schirm",
+              "Ein Auto",
+              "Einen Herd"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ihre Geldbörse, Ihre Brille oder Ihren Schirm",
+            "explanation": "Wallet, glasses, umbrella."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Kalender und Termine",
+        "passage": "Lieber Tom! Ich habe alle wichtigen Zahlen und Termine für diese Woche in unseren Kalender notiert: Am Dienstag um neun Uhr kommt der Handwerker für die Heizung. Am Donnerstag gehst du um sechzehn Uhr zum Friseur, und am Freitag holen wir das Paket bei der Post ab! Deine Anna",
+        "questions": [
+          {
+            "id": "a2-10-r-e2-q1",
+            "prompt": "Wer kommt am Dienstag um neun Uhr?",
+            "options": [
+              "Der Bäcker",
+              "Der Friseur",
+              "Der Handwerker",
+              "Der Kellner"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "kommt der Handwerker",
+            "explanation": "Craftsman."
+          },
+          {
+            "id": "a2-10-r-e2-q2",
+            "prompt": "Wann holen sie das Paket bei der Post ab?",
+            "options": [
+              "Am Dienstag",
+              "Am Mittwoch",
+              "Am Donnerstag",
+              "Am Freitag"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "am Freitag holen wir das Paket bei der Post ab!",
+            "explanation": "Friday."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "In der Schweiz einkaufen",
+        "passage": "In der Schweiz bezahlt man nicht mit Euro, man bezahlt mit Franken und Rappen! Ein Schweizer Franke hat hundert Rappen. Beim Bäcker kostet ein frisches Brot heute drei Franken fünfzig Rappen. Für Kinder und Studenten gibt es im Museum oft eine gute Ermäßigung!",
+        "questions": [
+          {
+            "id": "a2-10-r-e3-q1",
+            "prompt": "Mit was bezahlt man in der Schweiz?",
+            "options": [
+              "Mit Euro",
+              "Mit Franken und Rappen",
+              "Mit Cent",
+              "Nur mit Karte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mit Franken und Rappen!",
+            "explanation": "Francs and rappen."
+          },
+          {
+            "id": "a2-10-r-e3-q2",
+            "prompt": "Was kostet beim Bäcker drei Franken fünfzig?",
+            "options": [
+              "Ein Kuchen",
+              "Ein frisches Brot",
+              "Ein Kaffee",
+              "Eine Torte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein frisches Brot",
+            "explanation": "Fresh bread."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-10-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Vertrag und Kredit",
+        "passage": "Sehr geehrter Herr Kaufmann! Vielen Dank für das gute Gespräch gestern in der Bank. Ich habe den neuen Vertrag für meinen Kredit heute genau geprüft und auf meinem Zettel alle Zahlen gerechnet. Wenn Sie mir die Erlaubnis geben, komme ich morgen um elf Uhr vorbei und bringe meine Unterschrift direkt mit! Viele Grüße, Lukas",
+        "questions": [
+          {
+            "id": "a2-10-r-m1-q1",
+            "prompt": "Was hat Lukas auf seinem Zettel gemacht?",
+            "options": [
+              "Er hat gemalt",
+              "Er hat alle Zahlen gerechnet",
+              "Er hat einen Text übersetzt",
+              "Er hat gekündigt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "alle Zahlen gerechnet.",
+            "explanation": "Calculated numbers."
+          },
+          {
+            "id": "a2-10-r-m1-q2",
+            "prompt": "Wann möchte Lukas mit seiner Unterschrift kommen?",
+            "options": [
+              "Heute Abend",
+              "Morgen um elf Uhr",
+              "Am Freitag",
+              "Nächste Woche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "morgen um elf Uhr vorbei",
+            "explanation": "Tomorrow 11:00."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Anzeige",
+        "title": "Etwas zusammen unternehmen!",
+        "passage": "Unser Club möchte im nächsten Jahr wieder viele Reisen planen und spannende Ausflüge planen! Wenn Sie gern bei uns teilnehmen möchten, notieren Sie bitte Ihren Kontakt in unsere Reihe in Reihe drei. Jedes zweite Mal wählen wir zusammen ein neues Ziel auf der Karte! Besonders willkommen sind auch Leute mit Kenntnissen für die Übersetzung unserer Webseite.",
+        "questions": [
+          {
+            "id": "a2-10-r-m2-q1",
+            "prompt": "Wo soll man seinen Kontakt notieren?",
+            "options": [
+              "In einem Brief",
+              "In der Reihe in Reihe drei",
+              "Auf dem Handy",
+              "Im Kalender"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in unsere Reihe in Reihe drei.",
+            "explanation": "Row three."
+          },
+          {
+            "id": "a2-10-r-m2-q2",
+            "prompt": "Was wählen sie jedes zweite Mal zusammen?",
+            "options": [
+              "Ein Restaurant",
+              "Ein neues Ziel auf der Karte",
+              "Einen Film",
+              "Ein Hotel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein neues Ziel auf der Karte",
+            "explanation": "New destination on map."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Mein Traum als Journalist",
+        "passage": "Schon als Kind war es mein größter Traum, dass ich Journalist werde! Ich wollte durch die Welt reisen, viele spannende Leute treffen und interessante Artikel schreiben. Heute bin ich oft unterwegs, arbeite manchmal im Café, wo ein freundlicher Kellner arbeitet, und übersetze Texte aus drei Sprachen!",
+        "questions": [
+          {
+            "id": "a2-10-r-m3-q1",
+            "prompt": "Was war schon als Kind sein größter Traum?",
+            "options": [
+              "Bäcker werden",
+              "Journalist werden",
+              "Kaufmann werden",
+              "Handwerker werden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass ich Journalist werde!",
+            "explanation": "Become a journalist."
+          },
+          {
+            "id": "a2-10-r-m3-q2",
+            "prompt": "Was macht er heute oft unterwegs?",
+            "options": [
+              "Er backt Brot",
+              "Er übersetzt Texte aus drei Sprachen",
+              "Er schneidet Haare",
+              "Er repariert Autos"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "übersetze Texte aus drei Sprachen!",
+            "explanation": "Translates texts."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-10-r-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Ideen für die Reise",
+        "passage": "Wenn man eine große Reise gut planen will, braucht man vor allem einen guten Plan! Mein bester Tipp: Notieren Sie zuerst das genaue Ziel und alle wichtigen Termine im Kalender. Zweitens müssen Sie die Kosten richtig rechnen, weil Sie unterwegs keine Probleme mit dem Geld haben wollen. Und drittens: Kontrollieren Sie zweimal Ihre Papiere, wenn Sie die Tür zumachen und ausgehen!",
+        "questions": [
+          {
+            "id": "a2-10-r-h1-q1",
+            "prompt": "Was soll man zuerst im Kalender notieren?",
+            "options": [
+              "Nur die Preise",
+              "Das genaue Ziel und alle wichtigen Termine",
+              "Die Namen der Kellner",
+              "Das Wetter"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das genaue Ziel und alle wichtigen Termine",
+            "explanation": "Destination and dates."
+          },
+          {
+            "id": "a2-10-r-h1-q2",
+            "prompt": "Warum soll man die Kosten richtig rechnen?",
+            "options": [
+              "Um ein Paket zu schicken",
+              "Weil man unterwegs keine Probleme mit dem Geld haben will",
+              "Für die Ermäßigung",
+              "Für den Handwerker"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "unterwegs keine Probleme mit dem Geld haben wollen.",
+            "explanation": "Avoid money troubles."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Zeitungen austragen als Job",
+        "passage": "Lieber Paul! Du hast mich gefragt, was ich neben meinem Studium mache, weil ich etwas Geld verdienen will. Seit drei Wochen trage ich jeden Morgen um fünf Uhr dreißig Zeitungen aus! Das dauert nur neunzig Minuten. Natürlich muss ich früh aufstehen, aber der Kaufmann in der Straße sagt mir jedes Mal einen lieben Gruß, und am Nachmittag kann ich dann frei planen, wann ich lerne!",
+        "questions": [
+          {
+            "id": "a2-10-r-h2-q1",
+            "prompt": "Wann trägt der Student die Zeitungen aus?",
+            "options": [
+              "Am Abend",
+              "Jeden Morgen um fünf Uhr dreißig",
+              "Am Nachmittag",
+              "Nur am Sonntag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "jeden Morgen um fünf Uhr dreißig",
+            "explanation": "5:30 AM."
+          },
+          {
+            "id": "a2-10-r-h2-q2",
+            "prompt": "Wie lange dauert die Arbeit am Morgen?",
+            "options": [
+              "Dreißig Minuten",
+              "Sechzig Minuten",
+              "Neunzig Minuten",
+              "Zwei Stunden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nur neunzig Minuten.",
+            "explanation": "90 minutes."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-r-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Der nette Handwerker",
+        "passage": "Letzten Samstag war unsere Heizung im Bad kaputt, und wir konnten nirgends einen Handwerker finden. Endlich hat ein junger Kaufmann aus dem Haus nebenan uns die Nummer von seinem Bruder gegeben! Er hatte eigentlich schon frei, doch er ist sofort gekommen und hat den Fehler kontrolliert und repariert. Wir waren total froh und haben ihm viel gedankt!",
+        "questions": [
+          {
+            "id": "a2-10-r-h3-q1",
+            "prompt": "Wer hat die Nummer von dem Handwerker gegeben?",
+            "options": [
+              "Der Kellner",
+              "Der Friseur",
+              "Ein junger Kaufmann aus dem Haus nebenan",
+              "Der Bäcker"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein junger Kaufmann aus dem Haus nebenan",
+            "explanation": "Merchant next door."
+          },
+          {
+            "id": "a2-10-r-h3-q2",
+            "prompt": "Was hat der Handwerker sofort gemacht?",
+            "options": [
+              "Er hat einen Kaffee getrunken",
+              "Er ist gekommen und hat den Fehler kontrolliert und repariert",
+              "Er hat einen Vertrag geschrieben",
+              "Er hat ein Paket geholt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "den Fehler kontrolliert und repariert.",
+            "explanation": "Checked and repaired."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-10-l-e1",
+        "tier": "easy",
+        "formatLabel": "Am Schalter",
+        "title": "Paket schicken",
+        "contextEn": "Sending a parcel at post counter.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Guten Tag! Ich möchte dieses kleine Paket nach Basel in der Schweiz schicken.",
+            "lineEn": "Send parcel to Basel."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Gern! Schreiben Sie bitte eine kurze Notiz mit der Adresse auf diesen Zettel! Das kostet zwölf Euro.",
+            "lineEn": "Write address on slip, 12 euros."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-e1-q1",
+            "prompt": "Wohin geht das Paket?",
+            "options": [
+              "Nach Wien",
+              "Nach Berlin",
+              "Nach Basel in der Schweiz",
+              "Nach Hamburg"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nach Basel in der Schweiz",
+            "explanation": "Basel, Switzerland."
+          },
+          {
+            "id": "a2-10-l-e1-q2",
+            "prompt": "Was kostet es?",
+            "options": [
+              "Acht Euro",
+              "Zehn Euro",
+              "Zwölf Euro",
+              "Fünfzehn Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "kostet zwölf Euro.",
+            "explanation": "12 euros."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Beim Friseur",
+        "contextEn": "Booking a haircut.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Hallo! Wann haben Sie diese Woche Zeit? Ich möchte gern zum Friseur kommen.",
+            "lineEn": "When do you have time this week?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Am Freitag um fünfzehn Uhr! Ich notiere Ihren Namen sofort in meinem Kalender.",
+            "lineEn": "Friday 15:00, writing in calendar."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-e2-q1",
+            "prompt": "Wann hat der Friseur Zeit?",
+            "options": [
+              "Am Mittwoch",
+              "Am Donnerstag",
+              "Am Freitag um fünfzehn Uhr",
+              "Am Samstag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Am Freitag um fünfzehn Uhr!",
+            "explanation": "Friday 15:00."
+          },
+          {
+            "id": "a2-10-l-e2-q2",
+            "prompt": "Wo notiert er den Namen?",
+            "options": [
+              "Auf einem Paket",
+              "In seinem Kalender",
+              "Auf einer Rechnung",
+              "Im Handy"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in meinem Kalender.",
+            "explanation": "In calendar."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-l-e3",
+        "tier": "easy",
+        "formatLabel": "Im Café",
+        "title": "Mit dem Kellner sprechen",
+        "contextEn": "Paying at a café and asking for restroom.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Gast",
+            "gender": "male",
+            "lineDe": "Entschuldigung, Herr Kellner! Ich möchte bitte zahlen. Und wo ist hier das WC?",
+            "lineEn": "Pay please, where is WC?"
+          },
+          {
+            "speaker": "Kellner",
+            "gender": "male",
+            "lineDe": "Sofort! Der Weg zum WC ist hinten rechts. Alles zusammen kostet vierzehn Franken.",
+            "lineEn": "WC back right, 14 francs."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-e3-q1",
+            "prompt": "Wo ist das WC?",
+            "options": [
+              "Vorn links",
+              "Hinten rechts",
+              "Im Keller",
+              "Neben dem Eingang"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hinten rechts.",
+            "explanation": "Back right."
+          },
+          {
+            "id": "a2-10-l-e3-q2",
+            "prompt": "Was kostet alles zusammen?",
+            "options": [
+              "Zehn Franken",
+              "Zwölf Franken",
+              "Vierzehn Franken",
+              "Sechzehn Franken"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "vierzehn Franken.",
+            "explanation": "14 francs."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-10-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Ermäßigung im Museum",
+        "contextEn": "Checking student discount and lost items.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Sieh, Tim! Mit unserem Studenten-Ausweis bekommen wir an der Kasse fünfzig Prozent Ermäßigung!",
+            "lineEn": "50% student discount!"
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Super! Aber warte mal, ich muss erst schnell meine Geldbörse suchen — ich hoffe, sie liegt nicht bei den Fundsachen!",
+            "lineEn": "Need to find wallet first."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-m1-q1",
+            "prompt": "Wie viel Ermäßigung bekommen sie mit dem Ausweis?",
+            "options": [
+              "Zwanzig Prozent",
+              "Dreißig Prozent",
+              "Fünfzig Prozent",
+              "Zehn Prozent"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "fünfzig Prozent Ermäßigung!",
+            "explanation": "50%."
+          },
+          {
+            "id": "a2-10-l-m1-q2",
+            "prompt": "Was sucht Tim zuerst?",
+            "options": [
+              "Seinen Zettel",
+              "Seine Geldbörse",
+              "Seine Brille",
+              "Seinen Schirm"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "meine Geldbörse suchen",
+            "explanation": "Wallet."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Telefon",
+        "title": "Handwerker bestellen",
+        "contextEn": "Calling a craftsman.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag! Unser Schloss an der Tür geht nicht auf. Kann ein Handwerker morgen kommen?",
+            "lineEn": "Door lock broken, can craftsman come tomorrow?"
+          },
+          {
+            "speaker": "Handwerker",
+            "gender": "male",
+            "lineDe": "Ja, ich bin morgen um zehn Uhr ganz in Ihrer Nähe unterwegs! Ich rufe Sie zwanzig Minuten vorher an, dann mache ich das.",
+            "lineEn": "Nearby tomorrow at 10:00, call 20 min before."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-m2-q1",
+            "prompt": "Wann kommt der Handwerker?",
+            "options": [
+              "Heute Nachmittag",
+              "Morgen um zehn Uhr",
+              "Am Freitag",
+              "Nächste Woche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "morgen um zehn Uhr",
+            "explanation": "Tomorrow 10:00."
+          },
+          {
+            "id": "a2-10-l-m2-q2",
+            "prompt": "Wann ruft er die Frau vorher an?",
+            "options": [
+              "Zehn Minuten vorher",
+              "Zwanzig Minuten vorher",
+              "Dreißig Minuten vorher",
+              "Nie"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwanzig Minuten vorher",
+            "explanation": "20 min before."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Übersetzung prüfen",
+        "contextEn": "Translating an article.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Journalist",
+            "gender": "male",
+            "lineDe": "Sara, kannst du mir bei der Übersetzung von diesem Artikel helfen? Es geht um einen Vertrag.",
+            "lineEn": "Help with translation of contract article?"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Gern! Wenn wir heute zwei Stunden zusammen arbeiten, können wir jedes Wort genau kontrollieren und haben noch Zeit für das Essen am Abend.",
+            "lineEn": "Check every word in 2 hours."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-m3-q1",
+            "prompt": "Um was geht es in dem Artikel?",
+            "options": [
+              "Um einen Urlaub",
+              "Um einen Vertrag",
+              "Um eine Party",
+              "Um einen Sportplatz"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "um einen Vertrag.",
+            "explanation": "A contract."
+          },
+          {
+            "id": "a2-10-l-m3-q2",
+            "prompt": "Wie lange wollen sie zusammen arbeiten?",
+            "options": [
+              "Eine Stunde",
+              "Zwei Stunden",
+              "Drei Stunden",
+              "Vier Stunden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwei Stunden zusammen arbeiten",
+            "explanation": "2 hours."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-10-l-h1",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Einen Kredit planen",
+        "contextEn": "Discussing a bank loan.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Ich habe einen großen Traum: Ich möchte eine eigene Bäckerei öffnen! Deshalb war ich heute bei der Bank wegen einem Kredit.",
+            "lineEn": "Dream: open bakery, visited bank for loan."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Das ist eine tolle Idee, aber ein Kredit kostet viel Geld! Habt ihr alles genau gerechnet und einen klaren Plan für das erste Jahr organisiert? Ein Kaufmann kann dir beim Rechnen helfen!",
+            "lineEn": "Calculate carefully, ask a merchant to help."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-h1-q1",
+            "prompt": "Was ist der große Traum des Mannes?",
+            "options": [
+              "Journalist werden",
+              "Eine eigene Bäckerei öffnen",
+              "In die Schweiz fahren",
+              "Einen Workshop machen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine eigene Bäckerei öffnen!",
+            "explanation": "Open a bakery."
+          },
+          {
+            "id": "a2-10-l-h1-q2",
+            "prompt": "Wer soll ihm beim Rechnen helfen?",
+            "options": [
+              "Ein Kellner",
+              "Ein Friseur",
+              "Ein Kaufmann",
+              "Ein Handwerker"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ein Kaufmann kann dir beim Rechnen helfen!",
+            "explanation": "Merchant."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-l-h2",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Ausgehen am Wochenende",
+        "contextEn": "Choosing an activity for Saturday night.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Wollen wir am Samstag endlich mal wieder zusammen ausgehen? Was möchtest du unternehmen?",
+            "lineEn": "Go out Saturday, what to do?"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Ich habe einen Tipp für dich: Im Zentrum hat ein neues Lokal aufgemacht, und später spielt dort eine Band! Wenn wir um neunzehn Uhr abfahren, müssen wir aber noch unseren Babysitter anrufen!",
+            "lineEn": "New restaurant + band, call babysitter."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-h2-q1",
+            "prompt": "Was ist der Tipp von Max für Samstag?",
+            "options": [
+              "Ins Kino gehen",
+              "In ein neues Lokal mit einer Band gehen",
+              "Zu Hause bleiben",
+              "Einen Rundgang machen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein neues Lokal aufgemacht, und später spielt dort eine Band!",
+            "explanation": "New restaurant + band."
+          },
+          {
+            "id": "a2-10-l-h2-q2",
+            "prompt": "Wen müssen sie vorher noch anrufen?",
+            "options": [
+              "Den Kellner",
+              "Ihren Babysitter",
+              "Den Handwerker",
+              "Die Nachbar"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "unseren Babysitter anrufen!",
+            "explanation": "Babysitter."
+          }
+        ]
+      },
+      {
+        "id": "a2-10-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Am Workshop teilnehmen",
+        "contextEn": "Preparing for an international conference.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Nimmst du nächste Woche an dem großen Workshop für Journalisten in Basel teil?",
+            "lineEn": "Participating in journalist workshop?"
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Ja, ich habe mich schon angemeldet! Mein Ziel ist, dass ich dort viele neue Leute kennenlerne und ein Interview auf Deutsch mache. Hast du noch einen guten Tipp für mich?",
+            "lineEn": "Goal: meet people and do a German interview."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-10-l-h3-q1",
+            "prompt": "Für wen ist der Workshop in Basel?",
+            "options": [
+              "Für Bäcker",
+              "Für Journalisten",
+              "Für Handwerker",
+              "Für Friseure"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Workshop für Journalisten",
+            "explanation": "Journalists."
+          },
+          {
+            "id": "a2-10-l-h3-q2",
+            "prompt": "Was möchte Nina dort auf Deutsch machen?",
+            "options": [
+              "Ein Buch lesen",
+              "Einen Vertrag schreiben",
+              "Ein Interview machen",
+              "Rechnen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Interview auf Deutsch mache.",
+            "explanation": "An interview."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-10-w-e1",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to the lost-and-found office about a lost wallet.",
+        "promptDe": "Sie haben Ihre Geldbörse verloren. Schreiben Sie an die Fundsachen: Was ist weg? Wo waren Sie unterwegs?",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-e1-p1",
+            "labelEn": "Mention lost item",
+            "keywordsDe": [
+              "geldbörse",
+              "verloren",
+              "fundsachen"
+            ]
+          },
+          {
+            "id": "a2-10-w-e1-p2",
+            "labelEn": "Give contact & location",
+            "keywordsDe": [
+              "unterwegs",
+              "zug",
+              "kontakt",
+              "nummer",
+              "ausweis"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Guten Tag! Ich war gestern im ICE in der Schweiz unterwegs und habe leider meine schwarze Geldbörse verloren! Dort waren mein Ausweis und zwanzig Franken. Deshalb frage ich, wann ich bei den Fundsachen anrufen kann? Meine Nummer steht unten. Vielen Dank, Paul."
+      },
+      {
+        "id": "a2-10-w-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Ask a friend to help plan a party or trip in your calendar.",
+        "promptDe": "Sie planen etwas mit Tom. Schreiben Sie kurz: Was ist Ihr Ziel? Wann schreiben Sie alles in den Kalender?",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-e2-p1",
+            "labelEn": "Mention planning & calendar",
+            "keywordsDe": [
+              "planen",
+              "planen",
+              "kalender",
+              "notieren",
+              "zettel"
+            ]
+          },
+          {
+            "id": "a2-10-w-e2-p2",
+            "labelEn": "Suggest date/goal",
+            "keywordsDe": [
+              "ziel",
+              "samstag",
+              "uhr",
+              "treffen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "zuerst"
+        ],
+        "modelAnswerDe": "Hallo Tom! Unser Ziel ist, dass wir nächste Woche unsere Ferien gut planen! Zuerst notieren wir alle Termine auf einem Zettel und schreiben sie dann in den Kalender. Hast du am Freitag Zeit, weil wir auch die Fahrkarten wählen müssen? Max."
+      },
+      {
+        "id": "a2-10-w-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend about your dream job.",
+        "promptDe": "Was ist Ihr Traum (wie Journalist, Bäcker, Friseur, Kaufmann)? Schreiben Sie kurz an Lisa.",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-e3-p1",
+            "labelEn": "State dream & job",
+            "keywordsDe": [
+              "traum",
+              "journalist",
+              "bäcker",
+              "friseur",
+              "kaufmann",
+              "handwerker",
+              "kellner"
+            ]
+          },
+          {
+            "id": "a2-10-w-e3-p2",
+            "labelEn": "Explain why",
+            "keywordsDe": [
+              "weil",
+              "spaß",
+              "leute",
+              "gern"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Liebe Lisa! Mein größter Traum ist, dass ich später als Journalist arbeite! Ich reise sehr gern und spreche gern mit verschiedenen Leuten. Außerdem schreibe ich schon jetzt viele Artikel für unseren Blog! Was möchtest du gern machen? Sara."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-10-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to your boss asking mitmission to attend a workshop.",
+        "promptDe": "Sie möchten an einem Kurs oder Workshop teilnehmen. Schreiben Sie an Ihren Chef: Wann ist er? Warum brauchen Sie eine Erlaubnis?",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-m1-p1",
+            "labelEn": "Ask mitmission & mention participation",
+            "keywordsDe": [
+              "erlaubnis",
+              "teilnehmen",
+              "workshop",
+              "kalender"
+            ]
+          },
+          {
+            "id": "a2-10-w-m1-p2",
+            "labelEn": "Explain benefit",
+            "keywordsDe": [
+              "lernen",
+              "übersetzung",
+              "kontakt",
+              "wichtig",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "wenn"
+        ],
+        "modelAnswerDe": "Sehr geehrter Herr Peter! Am nächsten Donnerstag findet in Basel ein interessanter Workshop über moderne Gespräche statt, und ich möchte sehr gern darauf teilnehmen. Deshalb bitte ich Sie um Ihre Erlaubnis, dass ich diesen Werktag frei nehmen darf! Ich bin sicher, dass ich dort viel Nützliches für unsere neuen Verträge lernen kann."
+      },
+      {
+        "id": "a2-10-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about paying and prices in Switzerland or your travels.",
+        "promptDe": "Was ist beim Geld auf Reisen wichtig (Franken, Rappen, Ermäßigung, Kredit, rechnen)? Schreiben Sie für Ihren Kurs.",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-m2-p1",
+            "labelEn": "Mention currency/discount",
+            "keywordsDe": [
+              "franke",
+              "franken",
+              "rappen",
+              "ermäßigung",
+              "geldbörse",
+              "ausweis"
+            ]
+          },
+          {
+            "id": "a2-10-w-m2-p2",
+            "labelEn": "Mention planning/calculating",
+            "keywordsDe": [
+              "rechnen",
+              "sparen",
+              "weil",
+              "wenn"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Wenn man in die Schweiz reist, muss man sein Geld oft wechseln, weil dort mit Franken und Rappen bezahlt wird! Am Anfang muss man alle Preise immer genau rechnen, aber das lernt man schnell. Außerdem sollte man nie seinen Studenten-Ausweis vergessen, denn weil bekommt man im Museum oder bei der Bahn oft eine tolle Ermäßigung!"
+      },
+      {
+        "id": "a2-10-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "scenarioEn": "Leave a note for a craftsman coming to your apartment.",
+        "promptDe": "Ein Handwerker kommt morgen. Schreiben Sie ihm eine freundliche Notiz: Was soll er kontrollieren? Wo liegt das Geld?",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-m3-p1",
+            "labelEn": "Address craftsman & task",
+            "keywordsDe": [
+              "handwerker",
+              "kontrollieren",
+              "heizung",
+              "schloss",
+              "tür"
+            ]
+          },
+          {
+            "id": "a2-10-w-m3-p2",
+            "labelEn": "Give key/note/contact",
+            "keywordsDe": [
+              "zettel",
+              "notiz",
+              "schlüssel",
+              "nachbar",
+              "kontakt"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "außerdem",
+          "wenn"
+        ],
+        "modelAnswerDe": "Lieber Herr Handwerker! Danke, dass Sie heute um zehn Uhr kommen! Den Schlüssel finden Sie bei unserem netten Nachbarn unten im Erdgeschoss. Bitte kontrollieren Sie zuerst die Heizung im Wohnzimmer, und außerdem schließt das Fenster im Bad nicht richtig. Ich habe meine Nummer für das Handy für jeden Kontakt auf diesen Zettel geschrieben!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-10-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write a polite reply about checking a contract and translating documents.",
+        "promptDe": "Ein Partner hat Ihnen einen Vertrag geschickt. Schreiben Sie ihm: Was haben Sie kontrolliert? Was muss noch übersetzt werden?",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-h1-p1",
+            "labelEn": "Mention contract & checking",
+            "keywordsDe": [
+              "vertrag",
+              "kontrollieren",
+              "zahl",
+              "zahlen",
+              "rechnen",
+              "unterschreiben"
+            ]
+          },
+          {
+            "id": "a2-10-w-h1-p2",
+            "labelEn": "Mention translation & appointment",
+            "keywordsDe": [
+              "übersetzen",
+              "übersetzung",
+              "kalender",
+              "termin",
+              "vereinbaren"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "als",
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Sehr geehrter Herr Kaufmann! Als ich gestern Ihren Vertrag gelesen habe, habe ich noch einmal jede Zahl genau gerechnet und kontrolliert. Fast alle Punkte sind super, aber die letzte Seite ist leider noch auf Englisch! Deshalb brauche ich bis Freitag eine genaue Übersetzung, weil ich alles richtig verstehen will und dann erst unterschreibe! Außerdem möchte ich für Montag einen Termin in meinem Kalender vereinbaren."
+      },
+      {
+        "id": "a2-10-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Write about planning a big dream trip or organizing a neighborhood event.",
+        "promptDe": "Träume und Ziele: Schreiben Sie über ein großes Ziel, das Sie planen (wie eine Reise oder ein Fest planen).",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-h2-p1",
+            "labelEn": "State goal & dream",
+            "keywordsDe": [
+              "ziel",
+              "traum",
+              "planen",
+              "planen",
+              "unternehmen",
+              "reisen"
+            ]
+          },
+          {
+            "id": "a2-10-w-h2-p2",
+            "labelEn": "Explain concrete steps",
+            "keywordsDe": [
+              "zuerst",
+              "kalender",
+              "rechnen",
+              "tipp",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem",
+          "wenn"
+        ],
+        "modelAnswerDe": "Mein größter Traum ist, dass ich nächstes Jahr mit zwei Freunden eine lange Tour durch Europa unternehme! Weil so eine große Reise viel Geld kostet, haben wir schon jetzt angefangen, alles genau zu planen und zu rechnen. Zuerst notieren wir jede Woche unsere besten Ideen für preiswerte Unterkünfte in einem kleinen Heft, und außerdem legen wir jedes Wochenende etwas Geld in eine besondere Geldbörse. Wenn man sein Ziel fest im Kalender hat, klappt es sicher!"
+      },
+      {
+        "id": "a2-10-w-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "scenarioEn": "Recommend a great café or restaurant and praise the service.",
+        "promptDe": "Schreiben Sie einem Freund über einen Abend beim Ausgehen: Wo waren Sie? Wie waren der Kellner und der Service?",
+        "requiredPoints": [
+          {
+            "id": "a2-10-w-h3-p1",
+            "labelEn": "Mention going out & venue",
+            "keywordsDe": [
+              "ausgehen",
+              "lokal",
+              "café",
+              "kellner",
+              "reihe",
+              "tisch"
+            ]
+          },
+          {
+            "id": "a2-10-w-h3-p2",
+            "labelEn": "Give praise & recommendation",
+            "keywordsDe": [
+              "tipp",
+              "wünschen",
+              "freundlich",
+              "frisch",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "als",
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Liebe Nina! Letzten Samstag sind Max und ich endlich wieder zusammen ausgegangen, und ich habe einen super Tipp für dich: Geh unbedingt in das kleine Lokal neben dem Rathaus! Als wir angekommen sind, war der Kellner so freundlich und hat uns sofort einen Tisch in der ersten Reihe am Fenster gegeben. Außerdem waren die Gerichte frisch gekocht, deshalb möchten wir dort nächste Woche gleich noch einmal essen!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-10-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about planning your time with a calendar or notes.",
+        "promptDe": "Sprechen Sie über das Thema 'Kalender, Notiz und planen'.",
+        "cueCards": [
+          "Kalender",
+          "Notiz",
+          "Zettel",
+          "planen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention planning tools",
+            "patternsDe": [
+              "kalender",
+              "notiz",
+              "zettel",
+              "notieren"
+            ]
+          },
+          {
+            "labelEn": "Explain why",
+            "patternsDe": [
+              "planen",
+              "planen",
+              "vergessen",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich schreibe alle meine Termine in meinen Kalender, weil ich alles gut planen will, und mache eine Notiz auf einem Zettel.",
+        "partnerQuestionDe": "Benutzen Sie lieber Papier oder Ihr Handy für den Kalender?"
+      },
+      {
+        "id": "a2-10-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about different jobs like baker, hairdresser, or waiter.",
+        "promptDe": "Sprechen Sie über 'Berufe in der Stadt'.",
+        "cueCards": [
+          "Bäcker",
+          "Friseur",
+          "Kellner",
+          "Handwerker"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name 2+ jobs",
+            "patternsDe": [
+              "bäcker",
+              "friseur",
+              "kellner",
+              "handwerker",
+              "journalist",
+              "kaufmann"
+            ]
+          },
+          {
+            "labelEn": "Describe one",
+            "patternsDe": [
+              "früh",
+              "freundlich",
+              "helfen",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ein Bäcker muss jeden Morgen sehr früh aufstehen, und ein Kellner im Café spricht den ganzen Tag mit vielen Gästen!",
+        "partnerQuestionDe": "Kennen Sie einen guten Friseur in der Nähe?"
+      },
+      {
+        "id": "a2-10-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a friend for a tip or mitmission.",
+        "promptDe": "Sie planen einen Ausflug. Bitten Sie Ihren Partner um einen Tipp.",
+        "cueCards": [
+          "Tipp",
+          "planen",
+          "unterwegs",
+          "ausgehen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask for tip/advice",
+            "patternsDe": [
+              "tipp",
+              "vorschlag",
+              "wählen"
+            ]
+          },
+          {
+            "labelEn": "Mention outing/trip",
+            "patternsDe": [
+              "ausgehen",
+              "unternehmen",
+              "unterwegs",
+              "wochenende"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Wir möchten am Samstag endlich wieder ausgehen! Hast du einen guten Tipp, was wir am Abend unternehmen können?",
+        "partnerQuestionDe": "Wollen wir zuerst etwas essen und dann ins Kino gehen?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-10-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Talk about losing something and going to lost-and-found.",
+        "promptDe": "Haben Sie schon einmal Ihre Geldbörse oder einen Schirm verloren? Was haben Sie gemacht?",
+        "cueCards": [
+          "Geldbörse",
+          "Fundsachen",
+          "unterwegs",
+          "verloren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explain what happened",
+            "patternsDe": [
+              "geldbörse",
+              "verloren",
+              "vergessen",
+              "unterwegs"
+            ]
+          },
+          {
+            "labelEn": "Mention lost-and-found/recovery",
+            "patternsDe": [
+              "fundsachen",
+              "zettel",
+              "ausweis",
+              "froh"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Letztes Jahr war ich mit dem Zug unterwegs und habe meine Geldbörse auf dem Sitz vergessen! Ich hatte zuerst große Angst, aber am nächsten Tag lag sie bei den Fundsachen am Bahnhof!",
+        "partnerQuestionDe": "Waren noch alle Karten und das Geld dort?"
+      },
+      {
+        "id": "a2-10-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Ask an office clerk about a contract and discount.",
+        "promptDe": "Sie möchten einen Vertrag unterschreiben. Fragen Sie nach einer Ermäßigung und einer Übersetzung.",
+        "cueCards": [
+          "Vertrag",
+          "Ermäßigung",
+          "Übersetzung",
+          "rechnen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Discuss contract & discount",
+            "patternsDe": [
+              "vertrag",
+              "ermäßigung",
+              "unterschreiben",
+              "rechnen"
+            ]
+          },
+          {
+            "labelEn": "Ask about translation",
+            "patternsDe": [
+              "übersetzung",
+              "übersetzen",
+              "verstehen",
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Guten Tag! Ich möchte diesen Vertrag gern unterschreiben, aber zuerst möchte ich fragen, wie hoch die Ermäßigung für Studenten ist? Außerdem verstehe ich einen Satz nicht — haben Sie vielleicht eine Übersetzung auf Englisch?",
+        "partnerQuestionDe": "Könnten wir die Zahlen zusammen noch einmal rechnen?"
+      },
+      {
+        "id": "a2-10-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Discuss big dreams and goals in life.",
+        "promptDe": "Was ist Ihr größter Traum oder Ihr nächstes Ziel?",
+        "cueCards": [
+          "Traum",
+          "Ziel",
+          "reisen",
+          "lernen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "State goal/dream",
+            "patternsDe": [
+              "traum",
+              "ziel"
+            ]
+          },
+          {
+            "labelEn": "Explain steps",
+            "patternsDe": [
+              "lernen",
+              "reisen",
+              "sparen",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Mein größter Traum ist, dass ich in der Schweiz arbeite und sehr gut Deutsch spreche! Deshalb lerne ich jetzt jeden Tag fleißig, weil das mein wichtigstes Ziel für dieses Jahr ist.",
+        "partnerQuestionDe": "Wie möchten Sie Ihr Deutsch am besten üben?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-10-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about an event you organized or took part in.",
+        "promptDe": "Erzählen Sie: Wann haben Sie eine Feier oder einen Ausflug organisiert oder darauf teilgenommen? Was mussten Sie planen?",
+        "cueCards": [
+          "planen",
+          "planen",
+          "teilnehmen",
+          "klappen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past organization in Mitfekt",
+            "patternsDe": [
+              "organisiert",
+              "geplant",
+              "teilgenommen",
+              "geklappt"
+            ]
+          },
+          {
+            "labelEn": "Include planning details",
+            "patternsDe": [
+              "kalender",
+              "zettel",
+              "rechnen",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Letzten Sommer habe ich mit drei Freunden ein großes Fest für unseren Club organisiert! Zuerst mussten wir alle Kosten genau rechnen und das Essen planen. Weil wir jeden Punkt früh auf einen Zettel notiert haben, hat alles super geklappt, und vierzig Gäste haben teilgenommen!",
+        "partnerQuestionDe": "Was hat bei der Plan am meisten Spaß gemacht?"
+      },
+      {
+        "id": "a2-10-s-h2",
+        "tier": "hard",
+        "formatLabel": "Plan",
+        "scenarioEn": "Plan starting a small café or shop and dividing financial tasks.",
+        "promptDe": "Sie möchten ein kleines Café aufmachen. Planen Sie mit Ihrem Partner: Kredit, Vertrag, Bäcker, Kellner.",
+        "cueCards": [
+          "Kredit",
+          "Vertrag",
+          "Bäcker",
+          "Kellner"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Address financial/legal steps",
+            "patternsDe": [
+              "kredit",
+              "vertrag",
+              "rechnen",
+              "erlaubnis"
+            ]
+          },
+          {
+            "labelEn": "Plan staff & structure",
+            "patternsDe": [
+              "bäcker",
+              "kellner",
+              "zuerst",
+              "außerdem",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Wenn wir ein kleines Café aufmachen wollen, müssen wir zuerst bei der Bank über einen Kredit sprechen und alle Kosten genau rechnen! Außerdem brauchen wir einen guten Bäcker für frisches Brot und freundliche Kellner, weil der Service für unsere Gäste das Wichtigste ist!",
+        "partnerQuestionDe": "Wo in der Stadt sollten wir das Lokal mieten?"
+      },
+      {
+        "id": "a2-10-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss learning foreign languages and translating vs. using apps.",
+        "promptDe": "Braucht man heute noch Übersetzungen von Leuten, oder können Computer alles übersetzen?",
+        "cueCards": [
+          "Übersetzung",
+          "übersetzen",
+          "Sprache",
+          "Journalist"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Weigh human vs computer translation",
+            "patternsDe": [
+              "übersetzung",
+              "übersetzen",
+              "sprache",
+              "computer"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "dass",
+              "aber",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich glaube, dass ein Computer kleine Sätze oder einen Zettel sehr schnell übersetzen kann. Aber bei einem wichtigen Vertrag oder bei einem Artikel von einem Journalisten braucht man noch immer echte Menschen, weil Maschinen nicht immer genau verstehen, was der Autor meint!",
+        "partnerQuestionDe": "Welche Sprache finden Sie am schwierigsten zu übersetzen?"
+      }
+    ]
+  }
+}

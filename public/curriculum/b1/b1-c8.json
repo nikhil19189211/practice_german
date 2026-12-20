@@ -1,0 +1,5504 @@
+{
+  "id": "b1-c8",
+  "level": "B1",
+  "kind": "concept",
+  "order": 8,
+  "titleDe": "Konzept 8: Zeit- & Logikkonnektoren",
+  "titleEn": "Time & Logical Connectors",
+  "description": "als vs. wenn vs. wann, bevor, während, seit(dem), bis, and two-part connectors (entweder ... oder, nicht nur ... sondern auch).",
+  "goetheFocus": "als/wenn/wann, bevor/während/seitdem/bis & double connectors",
+  "vocab": [
+    {
+      "id": "v-b1-c8-001",
+      "article": "",
+      "word": "nachdem",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "after (conjunction)",
+      "exampleDe": "Wir lernen gut, nachdem wir Zeit haben.",
+      "exampleEn": "(after (conjunction)) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "nachdem"
+    },
+    {
+      "id": "v-b1-c8-002",
+      "article": "",
+      "word": "bevor",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "before (conjunction)",
+      "exampleDe": "Wir lernen gut, bevor wir Zeit haben.",
+      "exampleEn": "(before (conjunction)) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "bevor"
+    },
+    {
+      "id": "v-b1-c8-003",
+      "article": "",
+      "word": "seitdem",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "since then / ever since",
+      "exampleDe": "Wir lernen gut, seitdem wir Zeit haben.",
+      "exampleEn": "(since then / ever since) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "seitdem"
+    },
+    {
+      "id": "v-b1-c8-004",
+      "article": "",
+      "word": "sobald",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "as soon as",
+      "exampleDe": "Wir lernen gut, sobald wir Zeit haben.",
+      "exampleEn": "(as soon as) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "sobald"
+    },
+    {
+      "id": "v-b1-c8-005",
+      "article": "",
+      "word": "solange",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "as long as",
+      "exampleDe": "Wir lernen gut, solange wir Zeit haben.",
+      "exampleEn": "(as long as) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "solange"
+    },
+    {
+      "id": "v-b1-c8-006",
+      "article": "",
+      "word": "ob",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "whether / if",
+      "exampleDe": "Ich frage mich, ob Anna kommt.",
+      "exampleEn": "(whether / if) ...",
+      "clozeDe": "Ich frage mich, ___ Anna kommt.",
+      "clozeAnswer": "ob"
+    },
+    {
+      "id": "v-b1-c8-007",
+      "article": "",
+      "word": "obwohl",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "although",
+      "exampleDe": "Wir lernen gut, obwohl wir Zeit haben.",
+      "exampleEn": "(although) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "obwohl"
+    },
+    {
+      "id": "v-b1-c8-008",
+      "article": "",
+      "word": "falls",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in case / if",
+      "exampleDe": "Wir lernen gut, falls wir Zeit haben.",
+      "exampleEn": "(in case / if) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "falls"
+    },
+    {
+      "id": "v-b1-c8-009",
+      "article": "",
+      "word": "damit",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "so that",
+      "exampleDe": "Wir lernen gut, damit wir Zeit haben.",
+      "exampleEn": "(so that) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "damit"
+    },
+    {
+      "id": "v-b1-c8-010",
+      "article": "",
+      "word": "um ... zu",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in order to",
+      "exampleDe": "Ich lerne Deutsch, um gut zu arbeiten.",
+      "exampleEn": "I learn German in order to work well.",
+      "clozeDe": "Ich lerne Deutsch, ___ gut zu arbeiten.",
+      "clozeAnswer": "um"
+    },
+    {
+      "id": "v-b1-c8-011",
+      "article": "",
+      "word": "sodass",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "so that (result)",
+      "exampleDe": "Wir lernen gut, sodass wir Zeit haben.",
+      "exampleEn": "(so that (result)) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "sodass"
+    },
+    {
+      "id": "v-b1-c8-012",
+      "article": "",
+      "word": "indem",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "by (doing something)",
+      "exampleDe": "Wir lernen gut, indem wir Zeit haben.",
+      "exampleEn": "(by (doing something)) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "indem"
+    },
+    {
+      "id": "v-b1-c8-013",
+      "article": "",
+      "word": "sondern",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "but rather",
+      "exampleDe": "Er schläft nicht, sondern er arbeitet.",
+      "exampleEn": "He does not sleep, rather he works.",
+      "clozeDe": "Er schläft nicht, ___ er arbeitet.",
+      "clozeAnswer": "sondern"
+    },
+    {
+      "id": "v-b1-c8-014",
+      "article": "",
+      "word": "entweder ... oder",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "either ... or",
+      "exampleDe": "Entweder fahren wir mit dem Bus oder wir gehen zu Fuß.",
+      "exampleEn": "Either we go by bus or we walk.",
+      "clozeDe": "___ fahren wir mit dem Bus oder wir gehen zu Fuß.",
+      "clozeAnswer": "Entweder"
+    },
+    {
+      "id": "v-b1-c8-015",
+      "article": "",
+      "word": "weder ... noch",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "neither ... nor",
+      "exampleDe": "Wir haben weder Zeit noch Geld.",
+      "exampleEn": "We have neither time nor money.",
+      "clozeDe": "Wir haben ___ Zeit noch Geld.",
+      "clozeAnswer": "weder"
+    },
+    {
+      "id": "v-b1-c8-016",
+      "article": "",
+      "word": "sowohl ... als auch",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "both ... and",
+      "exampleDe": "Sowohl Paul als auch Anna kommen heute.",
+      "exampleEn": "Both Paul and Anna are coming today.",
+      "clozeDe": "___ Paul als auch Anna kommen heute.",
+      "clozeAnswer": "Sowohl"
+    },
+    {
+      "id": "v-b1-c8-017",
+      "article": "",
+      "word": "je ... desto",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "the ... the (comparison)",
+      "exampleDe": "Je mehr ich lerne, desto besser verstehe ich Deutsch.",
+      "exampleEn": "The more I learn, the better I understand German.",
+      "clozeDe": "___ mehr ich lerne, desto besser verstehe ich Deutsch.",
+      "clozeAnswer": "Je"
+    },
+    {
+      "id": "v-b1-c8-018",
+      "article": "",
+      "word": "umso",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "all the more",
+      "exampleDe": "Wir arbeiten umso in Berlin.",
+      "exampleEn": "We work (all the more) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "umso"
+    },
+    {
+      "id": "v-b1-c8-019",
+      "article": "",
+      "word": "einerseits",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on the one hand",
+      "exampleDe": "Wir arbeiten einerseits in Berlin.",
+      "exampleEn": "We work (on the one hand) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "einerseits"
+    },
+    {
+      "id": "v-b1-c8-020",
+      "article": "",
+      "word": "andererseits",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on the other hand",
+      "exampleDe": "Wir arbeiten andererseits in Berlin.",
+      "exampleEn": "We work (on the other hand) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "andererseits"
+    },
+    {
+      "id": "v-b1-c8-021",
+      "article": "",
+      "word": "allerdings",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "though / however",
+      "exampleDe": "Wir arbeiten allerdings in Berlin.",
+      "exampleEn": "We work (though / however) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "allerdings"
+    },
+    {
+      "id": "v-b1-c8-022",
+      "article": "",
+      "word": "jedoch",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "however",
+      "exampleDe": "Wir arbeiten jedoch in Berlin.",
+      "exampleEn": "We work (however) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "jedoch"
+    },
+    {
+      "id": "v-b1-c8-023",
+      "article": "",
+      "word": "daher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "therefore / from there",
+      "exampleDe": "Wir arbeiten daher in Berlin.",
+      "exampleEn": "We work (therefore / from there) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "daher"
+    },
+    {
+      "id": "v-b1-c8-024",
+      "article": "",
+      "word": "dahin",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to that place / by then",
+      "exampleDe": "Wir arbeiten dahin in Berlin.",
+      "exampleEn": "We work (to that place / by then) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "dahin"
+    },
+    {
+      "id": "v-b1-c8-025",
+      "article": "",
+      "word": "nämlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "namely / you see",
+      "exampleDe": "Wir arbeiten nämlich in Berlin.",
+      "exampleEn": "We work (namely / you see) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nämlich"
+    },
+    {
+      "id": "v-b1-c8-026",
+      "article": "",
+      "word": "übrigens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "by the way",
+      "exampleDe": "Wir arbeiten übrigens in Berlin.",
+      "exampleEn": "We work (by the way) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "übrigens"
+    },
+    {
+      "id": "v-b1-c8-027",
+      "article": "",
+      "word": "sowieso",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "anyway",
+      "exampleDe": "Wir arbeiten sowieso in Berlin.",
+      "exampleEn": "We work (anyway) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "sowieso"
+    },
+    {
+      "id": "v-b1-c8-028",
+      "article": "",
+      "word": "schließlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "finally / after all",
+      "exampleDe": "Wir arbeiten schließlich in Berlin.",
+      "exampleEn": "We work (finally / after all) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "schließlich"
+    },
+    {
+      "id": "v-b1-c8-029",
+      "article": "",
+      "word": "zunächst",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "first of all / for now",
+      "exampleDe": "Wir arbeiten zunächst in Berlin.",
+      "exampleEn": "We work (first of all / for now) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zunächst"
+    },
+    {
+      "id": "v-b1-c8-030",
+      "article": "",
+      "word": "zwar",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "admittedly / indeed",
+      "exampleDe": "Wir arbeiten zwar in Berlin.",
+      "exampleEn": "We work (admittedly / indeed) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zwar"
+    },
+    {
+      "id": "v-b1-c8-031",
+      "article": "",
+      "word": "beziehungsweise",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "respectively / or rather",
+      "exampleDe": "Wir arbeiten beziehungsweise in Berlin.",
+      "exampleEn": "We work (respectively / or rather) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "beziehungsweise"
+    },
+    {
+      "id": "v-b1-c8-032",
+      "article": "",
+      "word": "ebenfalls",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "likewise",
+      "exampleDe": "Wir arbeiten ebenfalls in Berlin.",
+      "exampleEn": "We work (likewise) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "ebenfalls"
+    },
+    {
+      "id": "v-b1-c8-033",
+      "article": "",
+      "word": "ebenso",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "just as / likewise",
+      "exampleDe": "Wir arbeiten ebenso in Berlin.",
+      "exampleEn": "We work (just as / likewise) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "ebenso"
+    },
+    {
+      "id": "v-b1-c8-034",
+      "article": "",
+      "word": "gleichfalls",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "likewise (to you too)",
+      "exampleDe": "Wir arbeiten gleichfalls in Berlin.",
+      "exampleEn": "We work (likewise (to you too)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "gleichfalls"
+    },
+    {
+      "id": "v-b1-c8-035",
+      "article": "",
+      "word": "gleichzeitig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "simultaneous / at the same time",
+      "exampleDe": "Es ist gleichzeitig.",
+      "exampleEn": "It is simultaneous / at the same time.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "gleichzeitig"
+    },
+    {
+      "id": "v-b1-c8-036",
+      "article": "",
+      "word": "soviel",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "as far as (I know)",
+      "exampleDe": "Wir arbeiten soviel in Berlin.",
+      "exampleEn": "We work (as far as (I know)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "soviel"
+    },
+    {
+      "id": "v-b1-c8-037",
+      "article": "",
+      "word": "nun",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "now / well",
+      "exampleDe": "Wir arbeiten nun in Berlin.",
+      "exampleEn": "We work (now / well) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nun"
+    },
+    {
+      "id": "v-b1-c8-038",
+      "article": "",
+      "word": "halt",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "simply / just (particle)",
+      "exampleDe": "Wir arbeiten halt in Berlin.",
+      "exampleEn": "We work (simply / just (particle)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "halt"
+    },
+    {
+      "id": "v-b1-c8-039",
+      "article": "",
+      "word": "insgesamt",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "altogether / in total",
+      "exampleDe": "Wir arbeiten insgesamt in Berlin.",
+      "exampleEn": "We work (altogether / in total) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "insgesamt"
+    },
+    {
+      "id": "v-b1-c8-040",
+      "article": "",
+      "word": "meinetwegen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "as far as I'm concerned",
+      "exampleDe": "Wir arbeiten meinetwegen in Berlin.",
+      "exampleEn": "We work (as far as I'm concerned) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "meinetwegen"
+    },
+    {
+      "id": "v-b1-c8-041",
+      "article": "",
+      "word": "vor allem",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "above all / especially",
+      "exampleDe": "Ich mag Obst, vor allem Äpfel.",
+      "exampleEn": "I like fruit, above all apples.",
+      "clozeDe": "Ich mag Obst, vor ___ Äpfel.",
+      "clozeAnswer": "allem"
+    },
+    {
+      "id": "v-b1-c8-042",
+      "article": "",
+      "word": "voraus",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "ahead / in advance",
+      "exampleDe": "Wir arbeiten voraus in Berlin.",
+      "exampleEn": "We work (ahead / in advance) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "voraus"
+    },
+    {
+      "id": "v-b1-c8-043",
+      "article": "",
+      "word": "voraussichtlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "expected / probably",
+      "exampleDe": "Mein Freund ist voraussichtlich.",
+      "exampleEn": "My friend is expected / probably.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "voraussichtlich"
+    },
+    {
+      "id": "v-b1-c8-044",
+      "article": "",
+      "word": "vorläufig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "temporary / for now",
+      "exampleDe": "Das Zimmer ist vorläufig.",
+      "exampleEn": "The room is temporary / for now.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "vorläufig"
+    },
+    {
+      "id": "v-b1-c8-045",
+      "article": "",
+      "word": "so viel",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "so much",
+      "exampleDe": "Ich habe so viel gelernt.",
+      "exampleEn": "I have learned so much.",
+      "clozeDe": "Ich habe so ___ gelernt.",
+      "clozeAnswer": "viel"
+    },
+    {
+      "id": "v-b1-c8-046",
+      "article": "das",
+      "word": "Streichholz",
+      "plural": "die Streichhölzer",
+      "partOfSpeech": "Nomen",
+      "english": "match (fire)",
+      "exampleDe": "Wir sprechen über das Streichholz.",
+      "exampleEn": "We are talking about the match (fire).",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Streichholz"
+    },
+    {
+      "id": "v-b1-c8-047",
+      "article": "das",
+      "word": "Zündholz",
+      "plural": "die Zündhölzer",
+      "partOfSpeech": "Nomen",
+      "english": "matchstick (CH/Zündholz)",
+      "exampleDe": "Paul findet das Zündholz gut.",
+      "exampleEn": "Paul thinks the matchstick (CH/Zündholz) is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Zündholz"
+    },
+    {
+      "id": "v-b1-c8-048",
+      "article": "das",
+      "word": "Feuerzeug",
+      "plural": "die Feuerzeuge",
+      "partOfSpeech": "Nomen",
+      "english": "lighter",
+      "exampleDe": "Ich habe ein Feuerzeug.",
+      "exampleEn": "I have lighter.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Feuerzeug"
+    },
+    {
+      "id": "v-b1-c8-049",
+      "article": "das",
+      "word": "Loch",
+      "plural": "die Löcher",
+      "partOfSpeech": "Nomen",
+      "english": "hole",
+      "exampleDe": "Das Loch ist sehr wichtig.",
+      "exampleEn": "The hole is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Loch"
+    },
+    {
+      "id": "v-b1-c8-050",
+      "article": "die",
+      "word": "Metropole",
+      "plural": "die Metropolen",
+      "partOfSpeech": "Nomen",
+      "english": "metropolis",
+      "exampleDe": "Wir sprechen über die Metropole.",
+      "exampleEn": "We are talking about the metropolis.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Metropole"
+    },
+    {
+      "id": "v-b1-c8-051",
+      "article": "die",
+      "word": "Umgebung",
+      "plural": "die Umgebungen",
+      "partOfSpeech": "Nomen",
+      "english": "surroundings / area",
+      "exampleDe": "Paul findet die Umgebung gut.",
+      "exampleEn": "Paul thinks the surroundings / area is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Umgebung"
+    },
+    {
+      "id": "v-b1-c8-052",
+      "article": "die",
+      "word": "Gegend",
+      "plural": "die Gegenden",
+      "partOfSpeech": "Nomen",
+      "english": "region / area",
+      "exampleDe": "Ich habe eine Gegend.",
+      "exampleEn": "I have region / area.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Gegend"
+    },
+    {
+      "id": "v-b1-c8-053",
+      "article": "die",
+      "word": "Region",
+      "plural": "die Regionen",
+      "partOfSpeech": "Nomen",
+      "english": "region",
+      "exampleDe": "Die Region ist sehr wichtig.",
+      "exampleEn": "The region is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Region"
+    },
+    {
+      "id": "v-b1-c8-054",
+      "article": "",
+      "word": "regional",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "regional",
+      "exampleDe": "Das Zimmer ist regional.",
+      "exampleEn": "The room is regional.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "regional"
+    },
+    {
+      "id": "v-b1-c8-055",
+      "article": "die",
+      "word": "Lage",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "location / situation",
+      "exampleDe": "Paul findet die Lage gut.",
+      "exampleEn": "Paul thinks the location / situation is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Lage"
+    },
+    {
+      "id": "v-b1-c8-056",
+      "article": "",
+      "word": "zentral",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "central",
+      "exampleDe": "Das ist sehr zentral.",
+      "exampleEn": "That is very central.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "zentral"
+    },
+    {
+      "id": "v-b1-c8-057",
+      "article": "",
+      "word": "städtisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "urban / municipal",
+      "exampleDe": "Diese Idee ist städtisch.",
+      "exampleEn": "This idea is urban / municipal.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "städtisch"
+    },
+    {
+      "id": "v-b1-c8-058",
+      "article": "der",
+      "word": "Rand",
+      "plural": "die Ränder",
+      "partOfSpeech": "Nomen",
+      "english": "edge / outskirts",
+      "exampleDe": "Wir sprechen über den Rand.",
+      "exampleEn": "We are talking about the edge / outskirts.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Rand"
+    },
+    {
+      "id": "v-b1-c8-059",
+      "article": "der",
+      "word": "Rasen",
+      "plural": "die Rasen",
+      "partOfSpeech": "Nomen",
+      "english": "lawn / turf",
+      "exampleDe": "Paul findet den Rasen gut.",
+      "exampleEn": "Paul thinks the lawn / turf is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Rasen"
+    },
+    {
+      "id": "v-b1-c8-060",
+      "article": "der",
+      "word": "Bewohner",
+      "plural": "die Bewohner",
+      "partOfSpeech": "Nomen",
+      "english": "resident",
+      "exampleDe": "Wir besuchen den Bewohner.",
+      "exampleEn": "We are visiting the resident.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Bewohner"
+    },
+    {
+      "id": "v-b1-c8-061",
+      "article": "der",
+      "word": "Einwohner",
+      "plural": "die Einwohner",
+      "partOfSpeech": "Nomen",
+      "english": "inhabitant",
+      "exampleDe": "Der Einwohner wohnt in Berlin.",
+      "exampleEn": "The inhabitant lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Einwohner"
+    },
+    {
+      "id": "v-b1-c8-062",
+      "article": "der",
+      "word": "Affe",
+      "plural": "die Affen",
+      "partOfSpeech": "Nomen",
+      "english": "monkey / ape",
+      "exampleDe": "Wir sprechen über den Affe.",
+      "exampleEn": "We are talking about the monkey / ape.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Affe"
+    },
+    {
+      "id": "v-b1-c8-063",
+      "article": "der",
+      "word": "Bär",
+      "plural": "die Bären",
+      "partOfSpeech": "Nomen",
+      "english": "bear",
+      "exampleDe": "Paul findet den Bär gut.",
+      "exampleEn": "Paul thinks the bear is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Bär"
+    },
+    {
+      "id": "v-b1-c8-064",
+      "article": "die",
+      "word": "Biene",
+      "plural": "die Bienen",
+      "partOfSpeech": "Nomen",
+      "english": "bee",
+      "exampleDe": "Ich habe eine Biene.",
+      "exampleEn": "I have bee.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Biene"
+    },
+    {
+      "id": "v-b1-c8-065",
+      "article": "der",
+      "word": "Elefant",
+      "plural": "die Elefanten",
+      "partOfSpeech": "Nomen",
+      "english": "elephant",
+      "exampleDe": "Der Elefant ist sehr wichtig.",
+      "exampleEn": "The elephant is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Elefant"
+    },
+    {
+      "id": "v-b1-c8-066",
+      "article": "die",
+      "word": "Ente",
+      "plural": "die Enten",
+      "partOfSpeech": "Nomen",
+      "english": "duck",
+      "exampleDe": "Wir sprechen über die Ente.",
+      "exampleEn": "We are talking about the duck.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Ente"
+    },
+    {
+      "id": "v-b1-c8-067",
+      "article": "die",
+      "word": "Fliege",
+      "plural": "die Fliegen",
+      "partOfSpeech": "Nomen",
+      "english": "fly (insect)",
+      "exampleDe": "Paul findet die Fliege gut.",
+      "exampleEn": "Paul thinks the fly (insect) is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Fliege"
+    },
+    {
+      "id": "v-b1-c8-068",
+      "article": "die",
+      "word": "Giraffe",
+      "plural": "die Giraffen",
+      "partOfSpeech": "Nomen",
+      "english": "giraffe",
+      "exampleDe": "Ich habe eine Giraffe.",
+      "exampleEn": "I have giraffe.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Giraffe"
+    },
+    {
+      "id": "v-b1-c8-069",
+      "article": "der",
+      "word": "Hase",
+      "plural": "die Hasen",
+      "partOfSpeech": "Nomen",
+      "english": "hare / rabbit",
+      "exampleDe": "Der Hase ist sehr wichtig.",
+      "exampleEn": "The hare / rabbit is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Hase"
+    },
+    {
+      "id": "v-b1-c8-070",
+      "article": "das",
+      "word": "Insekt",
+      "plural": "die Insekten",
+      "partOfSpeech": "Nomen",
+      "english": "insect",
+      "exampleDe": "Wir sprechen über das Insekt.",
+      "exampleEn": "We are talking about the insect.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Insekt"
+    },
+    {
+      "id": "v-b1-c8-071",
+      "article": "das",
+      "word": "Krokodil",
+      "plural": "die Krokodile",
+      "partOfSpeech": "Nomen",
+      "english": "crocodile",
+      "exampleDe": "Paul findet das Krokodil gut.",
+      "exampleEn": "Paul thinks the crocodile is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Krokodil"
+    },
+    {
+      "id": "v-b1-c8-072",
+      "article": "die",
+      "word": "Kuh",
+      "plural": "die Kühe",
+      "partOfSpeech": "Nomen",
+      "english": "cow",
+      "exampleDe": "Ich habe eine Kuh.",
+      "exampleEn": "I have cow.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Kuh"
+    },
+    {
+      "id": "v-b1-c8-073",
+      "article": "der",
+      "word": "Löwe",
+      "plural": "die Löwen",
+      "partOfSpeech": "Nomen",
+      "english": "lion",
+      "exampleDe": "Der Löwe ist sehr wichtig.",
+      "exampleEn": "The lion is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Löwe"
+    },
+    {
+      "id": "v-b1-c8-074",
+      "article": "die",
+      "word": "Maus",
+      "plural": "die Mäuse",
+      "partOfSpeech": "Nomen",
+      "english": "mouse",
+      "exampleDe": "Wir sprechen über die Maus.",
+      "exampleEn": "We are talking about the mouse.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Maus"
+    },
+    {
+      "id": "v-b1-c8-075",
+      "article": "die",
+      "word": "Mücke",
+      "plural": "die Mücken",
+      "partOfSpeech": "Nomen",
+      "english": "mosquito",
+      "exampleDe": "Paul findet die Mücke gut.",
+      "exampleEn": "Paul thinks the mosquito is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Mücke"
+    },
+    {
+      "id": "v-b1-c8-076",
+      "article": "der",
+      "word": "Pinguin",
+      "plural": "die Pinguine",
+      "partOfSpeech": "Nomen",
+      "english": "penguin",
+      "exampleDe": "Ich habe einen Pinguin.",
+      "exampleEn": "I have penguin.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Pinguin"
+    },
+    {
+      "id": "v-b1-c8-077",
+      "article": "das",
+      "word": "Schaf",
+      "plural": "die Schafe",
+      "partOfSpeech": "Nomen",
+      "english": "sheep",
+      "exampleDe": "Das Schaf ist sehr wichtig.",
+      "exampleEn": "The sheep is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Schaf"
+    },
+    {
+      "id": "v-b1-c8-078",
+      "article": "die",
+      "word": "Schildkröte",
+      "plural": "die Schildkröten",
+      "partOfSpeech": "Nomen",
+      "english": "turtle / tortoise",
+      "exampleDe": "Wir sprechen über die Schildkröte.",
+      "exampleEn": "We are talking about the turtle / tortoise.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Schildkröte"
+    },
+    {
+      "id": "v-b1-c8-079",
+      "article": "die",
+      "word": "Schlange",
+      "plural": "die Schlangen",
+      "partOfSpeech": "Nomen",
+      "english": "snake / queue",
+      "exampleDe": "Paul findet die Schlange gut.",
+      "exampleEn": "Paul thinks the snake / queue is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Schlange"
+    },
+    {
+      "id": "v-b1-c8-080",
+      "article": "das",
+      "word": "Haustier",
+      "plural": "die Haustiere",
+      "partOfSpeech": "Nomen",
+      "english": "pet",
+      "exampleDe": "Ich habe ein Haustier.",
+      "exampleEn": "I have pet.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Haustier"
+    },
+    {
+      "id": "v-b1-c8-081",
+      "article": "der",
+      "word": "Tierpark",
+      "plural": "die Tierparks",
+      "partOfSpeech": "Nomen",
+      "english": "wildlife park",
+      "exampleDe": "Der Tierpark ist sehr wichtig.",
+      "exampleEn": "The wildlife park is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Tierpark"
+    },
+    {
+      "id": "v-b1-c8-082",
+      "article": "",
+      "word": "füttern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to feed (animals)",
+      "exampleDe": "Wir füttern heute.",
+      "exampleEn": "We feed (animals) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "füttern"
+    },
+    {
+      "id": "v-b1-c8-083",
+      "article": "",
+      "word": "fressen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to eat (animals)",
+      "exampleDe": "Paul und Anna fressen oft.",
+      "exampleEn": "Paul and Anna often eat (animals).",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "fressen"
+    },
+    {
+      "id": "v-b1-c8-084",
+      "article": "der",
+      "word": "König",
+      "plural": "die Könige",
+      "partOfSpeech": "Nomen",
+      "english": "king",
+      "exampleDe": "Wir besuchen den König.",
+      "exampleEn": "We are visiting the king.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "König"
+    },
+    {
+      "id": "v-b1-c8-085",
+      "article": "das",
+      "word": "Denkmal",
+      "plural": "die Denkmäler",
+      "partOfSpeech": "Nomen",
+      "english": "monument",
+      "exampleDe": "Das Denkmal ist sehr wichtig.",
+      "exampleEn": "The monument is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Denkmal"
+    },
+    {
+      "id": "v-b1-c8-086",
+      "article": "die",
+      "word": "Tradition",
+      "plural": "die Traditionen",
+      "partOfSpeech": "Nomen",
+      "english": "tradition",
+      "exampleDe": "Wir sprechen über die Tradition.",
+      "exampleEn": "We are talking about the tradition.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Tradition"
+    },
+    {
+      "id": "v-b1-c8-087",
+      "article": "",
+      "word": "traditionell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "traditional",
+      "exampleDe": "Diese Idee ist traditionell.",
+      "exampleEn": "This idea is traditional.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "traditionell"
+    },
+    {
+      "id": "v-b1-c8-088",
+      "article": "der",
+      "word": "Alltag",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "everyday life",
+      "exampleDe": "Der Alltag ist hier.",
+      "exampleEn": "The everyday life is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Alltag"
+    },
+    {
+      "id": "v-b1-c8-089",
+      "article": "",
+      "word": "alltäglich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "everyday / ordinary",
+      "exampleDe": "Das Zimmer ist alltäglich.",
+      "exampleEn": "The room is everyday / ordinary.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "alltäglich"
+    },
+    {
+      "id": "v-b1-c8-090",
+      "article": "die",
+      "word": "Gewohnheit",
+      "plural": "die Gewohnheiten",
+      "partOfSpeech": "Nomen",
+      "english": "habit",
+      "exampleDe": "Wir sprechen über die Gewohnheit.",
+      "exampleEn": "We are talking about the habit.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Gewohnheit"
+    },
+    {
+      "id": "v-b1-c8-091",
+      "article": "",
+      "word": "gewöhnlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "usual / ordinary",
+      "exampleDe": "Das ist sehr gewöhnlich.",
+      "exampleEn": "That is very usual / ordinary.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "gewöhnlich"
+    },
+    {
+      "id": "v-b1-c8-092",
+      "article": "",
+      "word": "üblich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "customary / usual",
+      "exampleDe": "Diese Idee ist üblich.",
+      "exampleEn": "This idea is customary / usual.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "üblich"
+    },
+    {
+      "id": "v-b1-c8-093",
+      "article": "",
+      "word": "selten",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "rare / seldom",
+      "exampleDe": "Mein Freund ist selten.",
+      "exampleEn": "My friend is rare / seldom.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "selten"
+    },
+    {
+      "id": "v-b1-c8-094",
+      "article": "",
+      "word": "duzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to address with 'du'",
+      "exampleDe": "Wir duzen heute.",
+      "exampleEn": "We address with 'du' today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "duzen"
+    },
+    {
+      "id": "v-b1-c8-095",
+      "article": "",
+      "word": "siezen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to address formally with 'Sie'",
+      "exampleDe": "Paul und Anna siezen oft.",
+      "exampleEn": "Paul and Anna often address formally with 'Sie'.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "siezen"
+    },
+    {
+      "id": "v-b1-c8-096",
+      "article": "",
+      "word": "begrüßen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to greet",
+      "exampleDe": "Ich begrüße gern.",
+      "exampleEn": "I like to greet.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "begrüße"
+    },
+    {
+      "id": "v-b1-c8-097",
+      "article": "der",
+      "word": "Abschied",
+      "plural": "die Abschiede",
+      "partOfSpeech": "Nomen",
+      "english": "farewell",
+      "exampleDe": "Der Abschied ist sehr wichtig.",
+      "exampleEn": "The farewell is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Abschied"
+    },
+    {
+      "id": "v-b1-c8-098",
+      "article": "",
+      "word": "nördlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "northern",
+      "exampleDe": "Mein Freund ist nördlich.",
+      "exampleEn": "My friend is northern.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "nördlich"
+    },
+    {
+      "id": "v-b1-c8-099",
+      "article": "",
+      "word": "östlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "eastern",
+      "exampleDe": "Das Zimmer ist östlich.",
+      "exampleEn": "The room is eastern.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "östlich"
+    },
+    {
+      "id": "v-b1-c8-100",
+      "article": "",
+      "word": "südlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "southern",
+      "exampleDe": "Es ist südlich.",
+      "exampleEn": "It is southern.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "südlich"
+    },
+    {
+      "id": "v-b1-c8-101",
+      "article": "",
+      "word": "westlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "western",
+      "exampleDe": "Das ist sehr westlich.",
+      "exampleEn": "That is very western.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "westlich"
+    },
+    {
+      "id": "v-b1-c8-102",
+      "article": "der",
+      "word": "Hit",
+      "plural": "die Hits",
+      "partOfSpeech": "Nomen",
+      "english": "hit song",
+      "exampleDe": "Wir sprechen über den Hit.",
+      "exampleEn": "We are talking about the hit song.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Hit"
+    },
+    {
+      "id": "v-b1-c8-103",
+      "article": "die",
+      "word": "Flöte",
+      "plural": "die Flöten",
+      "partOfSpeech": "Nomen",
+      "english": "flute",
+      "exampleDe": "Paul findet die Flöte gut.",
+      "exampleEn": "Paul thinks the flute is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Flöte"
+    },
+    {
+      "id": "v-b1-c8-104",
+      "article": "der",
+      "word": "Tanz",
+      "plural": "die Tänze",
+      "partOfSpeech": "Nomen",
+      "english": "dance",
+      "exampleDe": "Ich habe einen Tanz.",
+      "exampleEn": "I have dance.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Tanz"
+    },
+    {
+      "id": "v-b1-c8-105",
+      "article": "die",
+      "word": "Show",
+      "plural": "die Shows",
+      "partOfSpeech": "Nomen",
+      "english": "show",
+      "exampleDe": "Die Show ist sehr wichtig.",
+      "exampleEn": "The show is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Show"
+    },
+    {
+      "id": "v-b1-c8-106",
+      "article": "die",
+      "word": "Szene",
+      "plural": "die Szenen",
+      "partOfSpeech": "Nomen",
+      "english": "scene",
+      "exampleDe": "Wir sprechen über die Szene.",
+      "exampleEn": "We are talking about the scene.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Szene"
+    },
+    {
+      "id": "v-b1-c8-107",
+      "article": "der",
+      "word": "Stil",
+      "plural": "die Stile",
+      "partOfSpeech": "Nomen",
+      "english": "style",
+      "exampleDe": "Paul findet den Stil gut.",
+      "exampleEn": "Paul thinks the style is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Stil"
+    },
+    {
+      "id": "v-b1-c8-108",
+      "article": "",
+      "word": "stilistisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "stylistic",
+      "exampleDe": "Mein Freund ist stilistisch.",
+      "exampleEn": "My friend is stylistic.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "stilistisch"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-c8-t1",
+      "tier": "easy",
+      "english": "Before I eat, I wash my hands.",
+      "acceptedAnswers": [
+        "Bevor ich esse, wasche ich mir die Hände."
+      ],
+      "grammarHint": "'bevor' pushes verb to end; main clause starts with verb.",
+      "keyGrammarPoint": "bevor",
+      "requiredVocabIds": [
+        "v-b1-c8-002",
+        "v-a1-c1-001",
+        "v-a1-c2-005",
+        "v-a1-08-024",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t2",
+      "tier": "easy",
+      "english": "While he cooks, she reads the newspaper.",
+      "acceptedAnswers": [
+        "Während er kocht, liest sie die Zeitung."
+      ],
+      "grammarHint": "'während' for simultaneous actions.",
+      "keyGrammarPoint": "während (temporal)",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c1-002",
+        "v-a1-09-044",
+        "v-a1-c2-008",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t3",
+      "tier": "easy",
+      "english": "Since she has been living in Berlin, she is very happy.",
+      "acceptedAnswers": [
+        "Seitdem sie in Berlin wohnt, ist sie sehr glücklich."
+      ],
+      "grammarHint": "'seitdem' uses present tense for ongoing situations.",
+      "keyGrammarPoint": "seitdem",
+      "requiredVocabIds": [
+        "v-b1-c8-003",
+        "v-a1-c1-003",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t4",
+      "tier": "easy",
+      "english": "Wait here until the train arrives! (formal)",
+      "acceptedAnswers": [
+        "Warten Sie hier, bis der Zug ankommt!"
+      ],
+      "grammarHint": "'bis' keeps separable 'ankommt' together at the end.",
+      "keyGrammarPoint": "bis + separable",
+      "requiredVocabIds": [
+        "v-a1-c3-031",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c6-018",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t5",
+      "tier": "easy",
+      "english": "As soon as I have time, I will call you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Sobald ich Zeit habe, rufe ich dich an."
+      ],
+      "grammarHint": "'sobald' = as soon as.",
+      "keyGrammarPoint": "sobald",
+      "requiredVocabIds": [
+        "v-b1-c8-004",
+        "v-a1-c1-001",
+        "v-a1-c6-040",
+        "v-a1-c1-038",
+        "v-a1-c4-004"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t6",
+      "tier": "easy",
+      "english": "As long as it is warm, we sit in the garden.",
+      "acceptedAnswers": [
+        "Solange es warm ist, sitzen wir im Garten."
+      ],
+      "grammarHint": "'solange' = as long as.",
+      "keyGrammarPoint": "solange",
+      "requiredVocabIds": [
+        "v-b1-c8-005",
+        "v-a1-c1-004",
+        "v-a2-c3-034",
+        "v-a1-c1-037",
+        "v-a1-c2-027"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t7",
+      "tier": "easy",
+      "english": "Although it is raining, we go for a walk.",
+      "acceptedAnswers": [
+        "Obwohl es regnet, gehen wir spazieren."
+      ],
+      "grammarHint": "'obwohl' expresses contrast despite an obstacle.",
+      "keyGrammarPoint": "obwohl",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c1-004",
+        "v-a1-09-005",
+        "v-a1-c1-041",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t8",
+      "tier": "easy",
+      "english": "In case it rains, we stay indoors.",
+      "acceptedAnswers": [
+        "Falls es regnet, bleiben wir drinnen."
+      ],
+      "grammarHint": "'falls' = in case / if.",
+      "keyGrammarPoint": "falls",
+      "requiredVocabIds": [
+        "v-b1-c8-008",
+        "v-a1-c1-004",
+        "v-a1-09-005",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t9",
+      "tier": "easy",
+      "english": "When I was a child, I lived in Munich.",
+      "acceptedAnswers": [
+        "Als ich ein Kind war, wohnte ich in München."
+      ],
+      "grammarHint": "'als' is used for a SINGLE period/event in the past!",
+      "keyGrammarPoint": "als vs wenn vs wann",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a1-c1-001",
+        "v-a1-c4-019",
+        "v-a1-c5-019",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t10",
+      "tier": "easy",
+      "english": "When she arrived in Vienna, it was late.",
+      "acceptedAnswers": [
+        "Als sie in Wien ankam, war es spät."
+      ],
+      "grammarHint": "'als' = single past event.",
+      "keyGrammarPoint": "als vs wenn vs wann",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a1-c1-003",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t11",
+      "tier": "easy",
+      "english": "When I have time, I always read a book.",
+      "acceptedAnswers": [
+        "Wenn ich Zeit habe, lese ich immer ein Buch."
+      ],
+      "grammarHint": "'wenn' = repeated events (past/present/future).",
+      "keyGrammarPoint": "als vs wenn vs wann",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c6-040",
+        "v-a1-c1-038",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t12",
+      "tier": "easy",
+      "english": "Whenever he came home, the dog was glad.",
+      "acceptedAnswers": [
+        "Immer wenn er nach Hause kam, freute sich der Hund."
+      ],
+      "grammarHint": "'immer wenn' = whenever (repeated in the past!).",
+      "keyGrammarPoint": "als vs wenn vs wann",
+      "requiredVocabIds": [
+        "v-a1-c7-024",
+        "v-a2-c7-003",
+        "v-a1-c1-002",
+        "v-a1-c6-007",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t13",
+      "tier": "easy",
+      "english": "Do you know when the film starts? (sg. inf.)",
+      "acceptedAnswers": [
+        "Weißt du, wann der Film beginnt?"
+      ],
+      "grammarHint": "'wann' is ONLY for direct or indirect time QUESTIONS!",
+      "keyGrammarPoint": "als vs wenn vs wann",
+      "requiredVocabIds": [
+        "v-a1-c2-015",
+        "v-a1-c1-008",
+        "v-a1-c7-013",
+        "v-a1-c5-001",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t14",
+      "tier": "easy",
+      "english": "Tell me when you are arriving tomorrow! (formal)",
+      "acceptedAnswers": [
+        "Sagen Sie mir, wann Sie morgen ankommen!"
+      ],
+      "grammarHint": "'wann' in an indirect question.",
+      "keyGrammarPoint": "als vs wenn vs wann",
+      "requiredVocabIds": [
+        "v-a1-c2-003",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c7-013",
+        "v-a1-c7-018"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t15",
+      "tier": "easy",
+      "english": "I speak slowly, so that everyone understands me.",
+      "acceptedAnswers": [
+        "Ich langsam spreche, damit mich alle verstehen."
+      ],
+      "grammarHint": "'damit' introduces purpose when subjects are DIFFERENT.",
+      "keyGrammarPoint": "damit",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c8-020",
+        "v-a1-c2-004",
+        "v-b1-c8-009",
+        "v-a1-c5-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t16",
+      "tier": "easy",
+      "english": "He speaks loudly, so that we hear him.",
+      "acceptedAnswers": [
+        "Er laut spricht, damit wir ihn hören."
+      ],
+      "grammarHint": "'damit' introduces purpose when subjects are DIFFERENT.",
+      "keyGrammarPoint": "damit",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-09-036",
+        "v-a1-c2-004",
+        "v-b1-c8-009",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t17",
+      "tier": "easy",
+      "english": "She writes clearly, so that you can read it.",
+      "acceptedAnswers": [
+        "Sie klar schreibt, damit du es lesen kannst."
+      ],
+      "grammarHint": "'damit' introduces purpose when subjects are DIFFERENT.",
+      "keyGrammarPoint": "damit",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-034",
+        "v-a1-c2-009",
+        "v-b1-c8-009",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t18",
+      "tier": "easy",
+      "english": "We leave early, so that we arrive on time.",
+      "acceptedAnswers": [
+        "Wir früh abfahren, damit wir pünktlich ankommen."
+      ],
+      "grammarHint": "'damit' introduces purpose when subjects are DIFFERENT.",
+      "keyGrammarPoint": "damit",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-c6-019",
+        "v-a1-c4-006",
+        "v-b1-c8-009",
+        "v-a1-c6-042"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t19",
+      "tier": "easy",
+      "english": "Anna helps Paul, so that he finishes faster.",
+      "acceptedAnswers": [
+        "Anna Paul hilft, damit er schneller fertig wird."
+      ],
+      "grammarHint": "'damit' introduces purpose when subjects are DIFFERENT.",
+      "keyGrammarPoint": "damit",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-b1-c8-009",
+        "v-a1-c1-002",
+        "v-a1-c8-019",
+        "v-a1-c8-006"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t20",
+      "tier": "easy",
+      "english": "Tom learns every day, so that he passes the exam.",
+      "acceptedAnswers": [
+        "Tom jeden Tag lernt, damit er die Prüfung besteht."
+      ],
+      "grammarHint": "'damit' introduces purpose when subjects are DIFFERENT.",
+      "keyGrammarPoint": "damit",
+      "requiredVocabIds": [
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-a1-c2-018",
+        "v-b1-c8-009",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t21",
+      "tier": "easy",
+      "english": "He is not in Berlin, but rather in München.",
+      "acceptedAnswers": [
+        "Er ist nicht in Berlin, sondern in München."
+      ],
+      "grammarHint": "'nicht ... sondern' corrects a negated statement ('but rather').",
+      "keyGrammarPoint": "nicht ... sondern",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c6-001",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t22",
+      "tier": "easy",
+      "english": "She does not drink tea, but rather coffee.",
+      "acceptedAnswers": [
+        "Sie trinkt keinen Tee, sondern Kaffee."
+      ],
+      "grammarHint": "'nicht ... sondern' corrects a negated statement ('but rather').",
+      "keyGrammarPoint": "nicht ... sondern",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-006",
+        "v-a1-c5-003",
+        "v-a1-04-030",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t23",
+      "tier": "easy",
+      "english": "They are coming not on Monday, but rather on Tuesday.",
+      "acceptedAnswers": [
+        "Sie kommen nicht am Montag, sondern am Dienstag."
+      ],
+      "grammarHint": "'nicht ... sondern' corrects a negated statement ('but rather').",
+      "keyGrammarPoint": "nicht ... sondern",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c5-004",
+        "v-a1-c6-002",
+        "v-a1-05-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t24",
+      "tier": "easy",
+      "english": "We are reading not a book, but rather a newspaper.",
+      "acceptedAnswers": [
+        "Wir lesen kein ein Buch, sondern eine Zeitung."
+      ],
+      "grammarHint": "'nicht ... sondern' corrects a negated statement ('but rather').",
+      "keyGrammarPoint": "nicht ... sondern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-008",
+        "v-a1-c5-003",
+        "v-a1-c4-019",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t25",
+      "tier": "easy",
+      "english": "I am not taking the bus, but rather the train.",
+      "acceptedAnswers": [
+        "Ich nehme nicht den Bus, sondern den Zug."
+      ],
+      "grammarHint": "'nicht ... sondern' corrects a negated statement ('but rather').",
+      "keyGrammarPoint": "nicht ... sondern",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-013",
+        "v-a1-c5-004",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t26",
+      "tier": "easy",
+      "english": "He is not in hotel, but rather in apartment.",
+      "acceptedAnswers": [
+        "Er ist nicht im Hotel, sondern in der Wohnung."
+      ],
+      "grammarHint": "'nicht ... sondern' corrects a negated statement ('but rather').",
+      "keyGrammarPoint": "nicht ... sondern",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c6-001",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t27",
+      "tier": "easy",
+      "english": "Although he lives in Berlin, he works in Hamburg.",
+      "acceptedAnswers": [
+        "Obwohl er in Berlin wohnt, arbeitet er in Hamburg."
+      ],
+      "grammarHint": "'obwohl' + verb-final, then V2 main verb.",
+      "keyGrammarPoint": "obwohl",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c1-002",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t28",
+      "tier": "easy",
+      "english": "Before she flies to Berlin, she visits Paul in Hamburg.",
+      "acceptedAnswers": [
+        "Bevor sie nach Berlin fliegt, besucht sie Paul in Hamburg."
+      ],
+      "grammarHint": "'bevor' clause first -> main verb 'besucht' right after comma.",
+      "keyGrammarPoint": "bevor",
+      "requiredVocabIds": [
+        "v-b1-c8-002",
+        "v-a1-c1-003",
+        "v-a1-c6-007",
+        "v-a1-c4-007",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t29",
+      "tier": "easy",
+      "english": "Since Lukas has lived in Berlin, he speaks German better.",
+      "acceptedAnswers": [
+        "Seitdem Lukas in Berlin wohnt, spricht er besser Deutsch."
+      ],
+      "grammarHint": "'seitdem' = since (ongoing).",
+      "keyGrammarPoint": "seitdem",
+      "requiredVocabIds": [
+        "v-b1-c8-003",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t30",
+      "tier": "easy",
+      "english": "When we were in Berlin, we visited the museum.",
+      "acceptedAnswers": [
+        "Als wir in Berlin waren, haben wir das Museum besucht."
+      ],
+      "grammarHint": "'als' for single past time.",
+      "keyGrammarPoint": "als (past)",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c1-037",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t31",
+      "tier": "easy",
+      "english": "If we drive to Hamburg, we take the train.",
+      "acceptedAnswers": [
+        "Wenn wir nach Hamburg fahren, nehmen wir den Zug."
+      ],
+      "grammarHint": "'wenn' for general/present condition.",
+      "keyGrammarPoint": "wenn",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c6-007",
+        "v-a1-c2-007",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t32",
+      "tier": "easy",
+      "english": "As soon as Paul arrives in Berlin, he calls me.",
+      "acceptedAnswers": [
+        "Sobald Paul in Berlin ankommt, ruft er mich an."
+      ],
+      "grammarHint": "'sobald' + separable 'ankommt' at end.",
+      "keyGrammarPoint": "sobald",
+      "requiredVocabIds": [
+        "v-b1-c8-004",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c4-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t33",
+      "tier": "easy",
+      "english": "While Anna works in Berlin, Tom learns in Hamburg.",
+      "acceptedAnswers": [
+        "Während Anna in Berlin arbeitet, lernt Tom in Hamburg."
+      ],
+      "grammarHint": "'während' = while.",
+      "keyGrammarPoint": "während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c6-001",
+        "v-a1-c2-019",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t34",
+      "tier": "easy",
+      "english": "In case it rains in Berlin, we stay at the hotel.",
+      "acceptedAnswers": [
+        "Falls es in Berlin regnet, bleiben wir im Hotel."
+      ],
+      "grammarHint": "'falls' = in case.",
+      "keyGrammarPoint": "falls",
+      "requiredVocabIds": [
+        "v-b1-c8-008",
+        "v-a1-c1-004",
+        "v-a1-c6-001",
+        "v-a1-09-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t35",
+      "tier": "easy",
+      "english": "Do you know when Tom arrives in Berlin? (sg. inf.)",
+      "acceptedAnswers": [
+        "Weißt du, wann Tom in Berlin ankommt?"
+      ],
+      "grammarHint": "'wann' for time questions + verb at end.",
+      "keyGrammarPoint": "wann (indirect)",
+      "requiredVocabIds": [
+        "v-a1-c2-015",
+        "v-a1-c1-008",
+        "v-a1-c7-013",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t36",
+      "tier": "easy",
+      "english": "As long as Lisa lives in Hamburg, she studies music.",
+      "acceptedAnswers": [
+        "Solange Lisa in Hamburg wohnt, studiert sie Musik."
+      ],
+      "grammarHint": "'solange' = as long as.",
+      "keyGrammarPoint": "solange",
+      "requiredVocabIds": [
+        "v-b1-c8-005",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-05-020",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t37",
+      "tier": "easy",
+      "english": "Wait until the bus from Berlin arrives! (formal)",
+      "acceptedAnswers": [
+        "Warten Sie, bis der Bus aus Berlin ankommt!"
+      ],
+      "grammarHint": "'bis' = until.",
+      "keyGrammarPoint": "bis",
+      "requiredVocabIds": [
+        "v-a1-c3-031",
+        "v-a1-c1-003",
+        "v-a1-c6-018",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t38",
+      "tier": "easy",
+      "english": "Although he lives in München, he works in Wien.",
+      "acceptedAnswers": [
+        "Obwohl er in München wohnt, arbeitet er in Wien."
+      ],
+      "grammarHint": "'obwohl' + verb-final, then V2 main verb.",
+      "keyGrammarPoint": "obwohl",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c1-002",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t39",
+      "tier": "easy",
+      "english": "Before she flies to München, she visits Paul in Wien.",
+      "acceptedAnswers": [
+        "Bevor sie nach München fliegt, besucht sie Paul in Wien."
+      ],
+      "grammarHint": "'bevor' clause first -> main verb 'besucht' right after comma.",
+      "keyGrammarPoint": "bevor",
+      "requiredVocabIds": [
+        "v-b1-c8-002",
+        "v-a1-c1-003",
+        "v-a1-c6-007",
+        "v-a1-c4-007",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t40",
+      "tier": "easy",
+      "english": "Since Lukas has lived in München, he speaks German better.",
+      "acceptedAnswers": [
+        "Seitdem Lukas in München wohnt, spricht er besser Deutsch."
+      ],
+      "grammarHint": "'seitdem' = since (ongoing).",
+      "keyGrammarPoint": "seitdem",
+      "requiredVocabIds": [
+        "v-b1-c8-003",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t41",
+      "tier": "easy",
+      "english": "When we were in München, we visited the museum.",
+      "acceptedAnswers": [
+        "Als wir in München waren, haben wir das Museum besucht."
+      ],
+      "grammarHint": "'als' for single past time.",
+      "keyGrammarPoint": "als (past)",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c1-037",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t42",
+      "tier": "easy",
+      "english": "If we drive to Wien, we take the train.",
+      "acceptedAnswers": [
+        "Wenn wir nach Wien fahren, nehmen wir den Zug."
+      ],
+      "grammarHint": "'wenn' for general/present condition.",
+      "keyGrammarPoint": "wenn",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c6-007",
+        "v-a1-c2-007",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t43",
+      "tier": "easy",
+      "english": "As soon as Paul arrives in München, he calls me.",
+      "acceptedAnswers": [
+        "Sobald Paul in München ankommt, ruft er mich an."
+      ],
+      "grammarHint": "'sobald' + separable 'ankommt' at end.",
+      "keyGrammarPoint": "sobald",
+      "requiredVocabIds": [
+        "v-b1-c8-004",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c4-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t44",
+      "tier": "easy",
+      "english": "While Anna works in München, Tom learns in Wien.",
+      "acceptedAnswers": [
+        "Während Anna in München arbeitet, lernt Tom in Wien."
+      ],
+      "grammarHint": "'während' = while.",
+      "keyGrammarPoint": "während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c6-001",
+        "v-a1-c2-019",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t45",
+      "tier": "easy",
+      "english": "In case it rains in München, we stay at the hotel.",
+      "acceptedAnswers": [
+        "Falls es in München regnet, bleiben wir im Hotel."
+      ],
+      "grammarHint": "'falls' = in case.",
+      "keyGrammarPoint": "falls",
+      "requiredVocabIds": [
+        "v-b1-c8-008",
+        "v-a1-c1-004",
+        "v-a1-c6-001",
+        "v-a1-09-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t46",
+      "tier": "easy",
+      "english": "Do you know when Tom arrives in München? (sg. inf.)",
+      "acceptedAnswers": [
+        "Weißt du, wann Tom in München ankommt?"
+      ],
+      "grammarHint": "'wann' for time questions + verb at end.",
+      "keyGrammarPoint": "wann (indirect)",
+      "requiredVocabIds": [
+        "v-a1-c2-015",
+        "v-a1-c1-008",
+        "v-a1-c7-013",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t47",
+      "tier": "easy",
+      "english": "As long as Lisa lives in Wien, she studies music.",
+      "acceptedAnswers": [
+        "Solange Lisa in Wien wohnt, studiert sie Musik."
+      ],
+      "grammarHint": "'solange' = as long as.",
+      "keyGrammarPoint": "solange",
+      "requiredVocabIds": [
+        "v-b1-c8-005",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-05-020",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t48",
+      "tier": "easy",
+      "english": "Wait until the bus from München arrives! (formal)",
+      "acceptedAnswers": [
+        "Warten Sie, bis der Bus aus München ankommt!"
+      ],
+      "grammarHint": "'bis' = until.",
+      "keyGrammarPoint": "bis",
+      "requiredVocabIds": [
+        "v-a1-c3-031",
+        "v-a1-c1-003",
+        "v-a1-c6-018",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t49",
+      "tier": "easy",
+      "english": "Although he lives in Köln, he works in Dresden.",
+      "acceptedAnswers": [
+        "Obwohl er in Köln wohnt, arbeitet er in Dresden."
+      ],
+      "grammarHint": "'obwohl' + verb-final, then V2 main verb.",
+      "keyGrammarPoint": "obwohl",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c1-002",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t50",
+      "tier": "easy",
+      "english": "Before she flies to Köln, she visits Paul in Dresden.",
+      "acceptedAnswers": [
+        "Bevor sie nach Köln fliegt, besucht sie Paul in Dresden."
+      ],
+      "grammarHint": "'bevor' clause first -> main verb 'besucht' right after comma.",
+      "keyGrammarPoint": "bevor",
+      "requiredVocabIds": [
+        "v-b1-c8-002",
+        "v-a1-c1-003",
+        "v-a1-c6-007",
+        "v-a1-c4-007",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t51",
+      "tier": "easy",
+      "english": "Since Lukas has lived in Köln, he speaks German better.",
+      "acceptedAnswers": [
+        "Seitdem Lukas in Köln wohnt, spricht er besser Deutsch."
+      ],
+      "grammarHint": "'seitdem' = since (ongoing).",
+      "keyGrammarPoint": "seitdem",
+      "requiredVocabIds": [
+        "v-b1-c8-003",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t52",
+      "tier": "easy",
+      "english": "When we were in Köln, we visited the museum.",
+      "acceptedAnswers": [
+        "Als wir in Köln waren, haben wir das Museum besucht."
+      ],
+      "grammarHint": "'als' for single past time.",
+      "keyGrammarPoint": "als (past)",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c1-037",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t53",
+      "tier": "easy",
+      "english": "If we drive to Dresden, we take the train.",
+      "acceptedAnswers": [
+        "Wenn wir nach Dresden fahren, nehmen wir den Zug."
+      ],
+      "grammarHint": "'wenn' for general/present condition.",
+      "keyGrammarPoint": "wenn",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c6-007",
+        "v-a1-c2-007",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t54",
+      "tier": "easy",
+      "english": "As soon as Paul arrives in Köln, he calls me.",
+      "acceptedAnswers": [
+        "Sobald Paul in Köln ankommt, ruft er mich an."
+      ],
+      "grammarHint": "'sobald' + separable 'ankommt' at end.",
+      "keyGrammarPoint": "sobald",
+      "requiredVocabIds": [
+        "v-b1-c8-004",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c4-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t55",
+      "tier": "easy",
+      "english": "While Anna works in Köln, Tom learns in Dresden.",
+      "acceptedAnswers": [
+        "Während Anna in Köln arbeitet, lernt Tom in Dresden."
+      ],
+      "grammarHint": "'während' = while.",
+      "keyGrammarPoint": "während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c6-001",
+        "v-a1-c2-019",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t56",
+      "tier": "easy",
+      "english": "In case it rains in Köln, we stay at the hotel.",
+      "acceptedAnswers": [
+        "Falls es in Köln regnet, bleiben wir im Hotel."
+      ],
+      "grammarHint": "'falls' = in case.",
+      "keyGrammarPoint": "falls",
+      "requiredVocabIds": [
+        "v-b1-c8-008",
+        "v-a1-c1-004",
+        "v-a1-c6-001",
+        "v-a1-09-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t57",
+      "tier": "easy",
+      "english": "Do you know when Tom arrives in Köln? (sg. inf.)",
+      "acceptedAnswers": [
+        "Weißt du, wann Tom in Köln ankommt?"
+      ],
+      "grammarHint": "'wann' for time questions + verb at end.",
+      "keyGrammarPoint": "wann (indirect)",
+      "requiredVocabIds": [
+        "v-a1-c2-015",
+        "v-a1-c1-008",
+        "v-a1-c7-013",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t58",
+      "tier": "easy",
+      "english": "As long as Lisa lives in Dresden, she studies music.",
+      "acceptedAnswers": [
+        "Solange Lisa in Dresden wohnt, studiert sie Musik."
+      ],
+      "grammarHint": "'solange' = as long as.",
+      "keyGrammarPoint": "solange",
+      "requiredVocabIds": [
+        "v-b1-c8-005",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-05-020",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t59",
+      "tier": "easy",
+      "english": "Wait until the bus from Köln arrives! (formal)",
+      "acceptedAnswers": [
+        "Warten Sie, bis der Bus aus Köln ankommt!"
+      ],
+      "grammarHint": "'bis' = until.",
+      "keyGrammarPoint": "bis",
+      "requiredVocabIds": [
+        "v-a1-c3-031",
+        "v-a1-c1-003",
+        "v-a1-c6-018",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t60",
+      "tier": "easy",
+      "english": "Although he lives in Frankfurt, he works in Stuttgart.",
+      "acceptedAnswers": [
+        "Obwohl er in Frankfurt wohnt, arbeitet er in Stuttgart."
+      ],
+      "grammarHint": "'obwohl' + verb-final, then V2 main verb.",
+      "keyGrammarPoint": "obwohl",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c1-002",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t61",
+      "tier": "easy",
+      "english": "Before she flies to Frankfurt, she visits Paul in Stuttgart.",
+      "acceptedAnswers": [
+        "Bevor sie nach Frankfurt fliegt, besucht sie Paul in Stuttgart."
+      ],
+      "grammarHint": "'bevor' clause first -> main verb 'besucht' right after comma.",
+      "keyGrammarPoint": "bevor",
+      "requiredVocabIds": [
+        "v-b1-c8-002",
+        "v-a1-c1-003",
+        "v-a1-c6-007",
+        "v-a1-c4-007",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t62",
+      "tier": "easy",
+      "english": "Since Lukas has lived in Frankfurt, he speaks German better.",
+      "acceptedAnswers": [
+        "Seitdem Lukas in Frankfurt wohnt, spricht er besser Deutsch."
+      ],
+      "grammarHint": "'seitdem' = since (ongoing).",
+      "keyGrammarPoint": "seitdem",
+      "requiredVocabIds": [
+        "v-b1-c8-003",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t63",
+      "tier": "easy",
+      "english": "When we were in Frankfurt, we visited the museum.",
+      "acceptedAnswers": [
+        "Als wir in Frankfurt waren, haben wir das Museum besucht."
+      ],
+      "grammarHint": "'als' for single past time.",
+      "keyGrammarPoint": "als (past)",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c1-037",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t64",
+      "tier": "easy",
+      "english": "If we drive to Stuttgart, we take the train.",
+      "acceptedAnswers": [
+        "Wenn wir nach Stuttgart fahren, nehmen wir den Zug."
+      ],
+      "grammarHint": "'wenn' for general/present condition.",
+      "keyGrammarPoint": "wenn",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c6-007",
+        "v-a1-c2-007",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t65",
+      "tier": "easy",
+      "english": "As soon as Paul arrives in Frankfurt, he calls me.",
+      "acceptedAnswers": [
+        "Sobald Paul in Frankfurt ankommt, ruft er mich an."
+      ],
+      "grammarHint": "'sobald' + separable 'ankommt' at end.",
+      "keyGrammarPoint": "sobald",
+      "requiredVocabIds": [
+        "v-b1-c8-004",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c4-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t66",
+      "tier": "easy",
+      "english": "While Anna works in Frankfurt, Tom learns in Stuttgart.",
+      "acceptedAnswers": [
+        "Während Anna in Frankfurt arbeitet, lernt Tom in Stuttgart."
+      ],
+      "grammarHint": "'während' = while.",
+      "keyGrammarPoint": "während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c6-001",
+        "v-a1-c2-019",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t67",
+      "tier": "easy",
+      "english": "In case it rains in Frankfurt, we stay at the hotel.",
+      "acceptedAnswers": [
+        "Falls es in Frankfurt regnet, bleiben wir im Hotel."
+      ],
+      "grammarHint": "'falls' = in case.",
+      "keyGrammarPoint": "falls",
+      "requiredVocabIds": [
+        "v-b1-c8-008",
+        "v-a1-c1-004",
+        "v-a1-c6-001",
+        "v-a1-09-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t68",
+      "tier": "intermediate",
+      "english": "After I had eaten, I went for a walk.",
+      "acceptedAnswers": [
+        "Nachdem ich gegessen hatte, ging ich spazieren."
+      ],
+      "grammarHint": "After 'nachdem' (Plusquamperfekt!), main clause uses Präteritum/Perfekt.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c1-001",
+        "v-a1-c2-005",
+        "v-a1-c1-038",
+        "v-a1-c1-041"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t69",
+      "tier": "intermediate",
+      "english": "After she had arrived, she called us immediately.",
+      "acceptedAnswers": [
+        "Nachdem sie angekommen war, rief sie uns sofort an."
+      ],
+      "grammarHint": "Movement verb 'angekommen war' before Präteritum 'rief ... an'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c1-003",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-004"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t70",
+      "tier": "intermediate",
+      "english": "After he has finished the work, he rests.",
+      "acceptedAnswers": [
+        "Nachdem er die Arbeit beendet hat, ruht er sich aus."
+      ],
+      "grammarHint": "Present/Future sequence: Perfekt after 'nachdem' -> Präsens main clause!",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c1-002",
+        "v-a1-c5-001",
+        "v-a1-c2-019",
+        "v-a2-05-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t71",
+      "tier": "intermediate",
+      "english": "After we had read the letter, we wrote an answer.",
+      "acceptedAnswers": [
+        "Nachdem wir den Brief gelesen hatten, schrieben wir eine Antwort."
+      ],
+      "grammarHint": "Plusquamperfekt ('gelesen hatten') -> Präteritum ('schrieben').",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t72",
+      "tier": "intermediate",
+      "english": "After they had paid, they went out of the restaurant.",
+      "acceptedAnswers": [
+        "Nachdem sie bezahlt hatten, gingen sie aus dem Restaurant."
+      ],
+      "grammarHint": "'nachdem' + Plusquamperfekt -> Präteritum.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c1-003",
+        "v-a1-c3-024",
+        "v-a1-c1-038",
+        "v-a1-c1-041"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t73",
+      "tier": "intermediate",
+      "english": "He spoke very quietly, so that nobody understood him.",
+      "acceptedAnswers": [
+        "Er sprach sehr leise, sodass ihn niemand verstand."
+      ],
+      "grammarHint": "'sodass' introduces a consequence/result.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-004",
+        "v-a1-c1-030",
+        "v-a1-09-035",
+        "v-b1-c8-011"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t74",
+      "tier": "intermediate",
+      "english": "The film was so boring that we went home early.",
+      "acceptedAnswers": [
+        "Der Film war so langweilig, dass wir früh nach Hause gingen."
+      ],
+      "grammarHint": "'so + Adj + dass' shows consequence.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-06-032",
+        "v-a1-c1-037",
+        "v-b1-c8-045",
+        "v-a2-c6-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t75",
+      "tier": "intermediate",
+      "english": "You save money by turning off the light. (sg. inf.)",
+      "acceptedAnswers": [
+        "Du sparst Geld, indem du das Licht ausmachst."
+      ],
+      "grammarHint": "'indem' = 'by doing something'.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-a1-c1-008",
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t76",
+      "tier": "intermediate",
+      "english": "We protect nature by driving less.",
+      "acceptedAnswers": [
+        "Wir schützen die Natur, indem wir weniger fahren."
+      ],
+      "grammarHint": "'indem' + verb at end.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c5-034",
+        "v-a1-c5-001",
+        "v-a2-07-037",
+        "v-b1-c8-012"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t77",
+      "tier": "intermediate",
+      "english": "He wants to come, however he has little time today.",
+      "acceptedAnswers": [
+        "Er will kommen, allerdings hat er heute wenig Zeit."
+      ],
+      "grammarHint": "'allerdings' (however) triggers V2 inversion.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-003",
+        "v-a1-c1-040",
+        "v-b1-c8-021",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t78",
+      "tier": "intermediate",
+      "english": "She works hard; however, she is always friendly.",
+      "acceptedAnswers": [
+        "Sie arbeitet viel, jedoch ist sie immer freundlich."
+      ],
+      "grammarHint": "'jedoch' (however) in pos 1 -> V2.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-019",
+        "v-b1-c8-045",
+        "v-b1-c8-022",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t79",
+      "tier": "intermediate",
+      "english": "I cannot come today, because you know I am sick.",
+      "acceptedAnswers": [
+        "Ich kann heute nicht kommen, ich bin nämlich krank."
+      ],
+      "grammarHint": "'nämlich' (because/you see) ALWAYS sits inside the middle field (NOT pos 1)!",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-001",
+        "v-a1-c7-017",
+        "v-a1-c5-004",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t80",
+      "tier": "intermediate",
+      "english": "By the way, tomorrow we have no class!",
+      "acceptedAnswers": [
+        "Übrigens haben wir morgen keinen Unterricht!"
+      ],
+      "grammarHint": "'übrigens' in pos 1 -> verb pos 2.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c7-018",
+        "v-a1-c5-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t81",
+      "tier": "intermediate",
+      "english": "Admittedly the apartment is small, but it is very bright.",
+      "acceptedAnswers": [
+        "Zwar ist die Wohnung klein, aber sie ist sehr hell."
+      ],
+      "grammarHint": "Two-part 'zwar ..., aber ...' expresses concession.",
+      "keyGrammarPoint": "B1 Connectors",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c8-015"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t82",
+      "tier": "intermediate",
+      "english": "After Anna had bought the ticket, Anna got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Anna die Fahrkarte gekauft hatte, stieg Anna in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t83",
+      "tier": "intermediate",
+      "english": "After Anna had arrived in Berlin, Anna looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Anna in Berlin angekommen war, suchte Anna ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t84",
+      "tier": "intermediate",
+      "english": "Anna learns every day, so that Anna passes the test.",
+      "acceptedAnswers": [
+        "Anna lernt jeden Tag, sodass Anna den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t85",
+      "tier": "intermediate",
+      "english": "Anna saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Anna spart Geld, indem Anna zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t86",
+      "tier": "intermediate",
+      "english": "Admittedly Anna speaks fast, but Anna explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Anna schnell, aber Anna erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t87",
+      "tier": "intermediate",
+      "english": "By the way, Anna visited Hamburg yesterday; therefore Anna is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Anna gestern Hamburg besucht, daher ist Anna heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t88",
+      "tier": "intermediate",
+      "english": "After Paul had bought the ticket, Paul got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Paul die Fahrkarte gekauft hatte, stieg Paul in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t89",
+      "tier": "intermediate",
+      "english": "After Paul had arrived in München, Paul looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Paul in München angekommen war, suchte Paul ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t90",
+      "tier": "intermediate",
+      "english": "Paul learns every day, so that Paul passes the test.",
+      "acceptedAnswers": [
+        "Paul lernt jeden Tag, sodass Paul den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t91",
+      "tier": "intermediate",
+      "english": "Paul saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Paul spart Geld, indem Paul zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t92",
+      "tier": "intermediate",
+      "english": "Admittedly Paul speaks fast, but Paul explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Paul schnell, aber Paul erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t93",
+      "tier": "intermediate",
+      "english": "By the way, Paul visited Wien yesterday; therefore Paul is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Paul gestern Wien besucht, daher ist Paul heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t94",
+      "tier": "intermediate",
+      "english": "After Lisa had bought the ticket, Lisa got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Lisa die Fahrkarte gekauft hatte, stieg Lisa in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t95",
+      "tier": "intermediate",
+      "english": "After Lisa had arrived in Köln, Lisa looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Lisa in Köln angekommen war, suchte Lisa ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t96",
+      "tier": "intermediate",
+      "english": "Lisa learns every day, so that Lisa passes the test.",
+      "acceptedAnswers": [
+        "Lisa lernt jeden Tag, sodass Lisa den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t97",
+      "tier": "intermediate",
+      "english": "Lisa saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Lisa spart Geld, indem Lisa zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t98",
+      "tier": "intermediate",
+      "english": "Admittedly Lisa speaks fast, but Lisa explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Lisa schnell, aber Lisa erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t99",
+      "tier": "intermediate",
+      "english": "By the way, Lisa visited Dresden yesterday; therefore Lisa is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Lisa gestern Dresden besucht, daher ist Lisa heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t100",
+      "tier": "intermediate",
+      "english": "After Lukas had bought the ticket, Lukas got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Lukas die Fahrkarte gekauft hatte, stieg Lukas in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t101",
+      "tier": "intermediate",
+      "english": "After Lukas had arrived in Frankfurt, Lukas looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Lukas in Frankfurt angekommen war, suchte Lukas ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t102",
+      "tier": "intermediate",
+      "english": "Lukas learns every day, so that Lukas passes the test.",
+      "acceptedAnswers": [
+        "Lukas lernt jeden Tag, sodass Lukas den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t103",
+      "tier": "intermediate",
+      "english": "Lukas saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Lukas spart Geld, indem Lukas zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t104",
+      "tier": "intermediate",
+      "english": "Admittedly Lukas speaks fast, but Lukas explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Lukas schnell, aber Lukas erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t105",
+      "tier": "intermediate",
+      "english": "By the way, Lukas visited Stuttgart yesterday; therefore Lukas is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Lukas gestern Stuttgart besucht, daher ist Lukas heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t106",
+      "tier": "intermediate",
+      "english": "After Sara had bought the ticket, Sara got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Sara die Fahrkarte gekauft hatte, stieg Sara in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t107",
+      "tier": "intermediate",
+      "english": "After Sara had arrived in Mainz, Sara looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Sara in Mainz angekommen war, suchte Sara ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t108",
+      "tier": "intermediate",
+      "english": "Sara learns every day, so that Sara passes the test.",
+      "acceptedAnswers": [
+        "Sara lernt jeden Tag, sodass Sara den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t109",
+      "tier": "intermediate",
+      "english": "Sara saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Sara spart Geld, indem Sara zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t110",
+      "tier": "intermediate",
+      "english": "Admittedly Sara speaks fast, but Sara explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Sara schnell, aber Sara erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t111",
+      "tier": "intermediate",
+      "english": "By the way, Sara visited Basel yesterday; therefore Sara is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Sara gestern Basel besucht, daher ist Sara heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t112",
+      "tier": "intermediate",
+      "english": "After Tom had bought the ticket, Tom got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Tom die Fahrkarte gekauft hatte, stieg Tom in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t113",
+      "tier": "intermediate",
+      "english": "After Tom had arrived in Berlin, Tom looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Tom in Berlin angekommen war, suchte Tom ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t114",
+      "tier": "intermediate",
+      "english": "Tom learns every day, so that Tom passes the test.",
+      "acceptedAnswers": [
+        "Tom lernt jeden Tag, sodass Tom den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t115",
+      "tier": "intermediate",
+      "english": "Tom saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Tom spart Geld, indem Tom zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t116",
+      "tier": "intermediate",
+      "english": "Admittedly Tom speaks fast, but Tom explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Tom schnell, aber Tom erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t117",
+      "tier": "intermediate",
+      "english": "By the way, Tom visited Hamburg yesterday; therefore Tom is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Tom gestern Hamburg besucht, daher ist Tom heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t118",
+      "tier": "intermediate",
+      "english": "After Eva had bought the ticket, Eva got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Eva die Fahrkarte gekauft hatte, stieg Eva in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t119",
+      "tier": "intermediate",
+      "english": "After Eva had arrived in München, Eva looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Eva in München angekommen war, suchte Eva ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t120",
+      "tier": "intermediate",
+      "english": "Eva learns every day, so that Eva passes the test.",
+      "acceptedAnswers": [
+        "Eva lernt jeden Tag, sodass Eva den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t121",
+      "tier": "intermediate",
+      "english": "Eva saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Eva spart Geld, indem Eva zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t122",
+      "tier": "intermediate",
+      "english": "Admittedly Eva speaks fast, but Eva explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Eva schnell, aber Eva erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t123",
+      "tier": "intermediate",
+      "english": "By the way, Eva visited Wien yesterday; therefore Eva is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Eva gestern Wien besucht, daher ist Eva heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t124",
+      "tier": "intermediate",
+      "english": "After Max had bought the ticket, Max got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Max die Fahrkarte gekauft hatte, stieg Max in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t125",
+      "tier": "intermediate",
+      "english": "After Max had arrived in Köln, Max looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Max in Köln angekommen war, suchte Max ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t126",
+      "tier": "intermediate",
+      "english": "Max learns every day, so that Max passes the test.",
+      "acceptedAnswers": [
+        "Max lernt jeden Tag, sodass Max den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t127",
+      "tier": "intermediate",
+      "english": "Max saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Max spart Geld, indem Max zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t128",
+      "tier": "intermediate",
+      "english": "Admittedly Max speaks fast, but Max explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Max schnell, aber Max erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t129",
+      "tier": "intermediate",
+      "english": "By the way, Max visited Dresden yesterday; therefore Max is tired today.",
+      "acceptedAnswers": [
+        "Übrigens hat Max gestern Dresden besucht, daher ist Max heute müde."
+      ],
+      "grammarHint": "'übrigens' and 'daher' both cause V2.",
+      "keyGrammarPoint": "übrigens / daher",
+      "requiredVocabIds": [
+        "v-b1-c8-026",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035",
+        "v-b1-c8-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t130",
+      "tier": "intermediate",
+      "english": "After Nina had bought the ticket, Nina got on the train.",
+      "acceptedAnswers": [
+        "Nachdem Nina die Fahrkarte gekauft hatte, stieg Nina in den Zug ein."
+      ],
+      "grammarHint": "Plusquamperfekt after 'nachdem', Präteritum 'stieg ein'.",
+      "keyGrammarPoint": "nachdem + Tense shift",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t131",
+      "tier": "intermediate",
+      "english": "After Nina had arrived in Frankfurt, Nina looked for a hotel.",
+      "acceptedAnswers": [
+        "Nachdem Nina in Frankfurt angekommen war, suchte Nina ein Hotel."
+      ],
+      "grammarHint": "'war angekommen' -> Präteritum 'suchte'.",
+      "keyGrammarPoint": "nachdem + war + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c6-001",
+        "v-a1-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c3-019"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t132",
+      "tier": "intermediate",
+      "english": "Nina learns every day, so that Nina passes the test.",
+      "acceptedAnswers": [
+        "Nina lernt jeden Tag, sodass Nina den Test besteht."
+      ],
+      "grammarHint": "'sodass' expresses consequence.",
+      "keyGrammarPoint": "sodass",
+      "requiredVocabIds": [
+        "v-a1-c2-018",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-b1-c8-011",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t133",
+      "tier": "intermediate",
+      "english": "Nina saves money by cooking at home.",
+      "acceptedAnswers": [
+        "Nina spart Geld, indem Nina zu Hause kocht."
+      ],
+      "grammarHint": "'indem' = by cooking.",
+      "keyGrammarPoint": "indem",
+      "requiredVocabIds": [
+        "v-a2-03-013",
+        "v-a1-10-009",
+        "v-b1-c8-012",
+        "v-b1-c8-010",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t134",
+      "tier": "intermediate",
+      "english": "Admittedly Nina speaks fast, but Nina explains everything clearly.",
+      "acceptedAnswers": [
+        "Zwar spricht Nina schnell, aber Nina erklärt alles klar."
+      ],
+      "grammarHint": "'zwar ... aber' contrast.",
+      "keyGrammarPoint": "zwar ... aber",
+      "requiredVocabIds": [
+        "v-b1-c8-030",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t135",
+      "tier": "hard",
+      "english": "Either we go by bus or we go on foot.",
+      "acceptedAnswers": [
+        "Entweder fahren wir mit dem Bus oder wir gehen zu Fuß."
+      ],
+      "grammarHint": "'entweder' (V2) ... 'oder' (pos 0).",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c2-007",
+        "v-a1-c1-005",
+        "v-a1-c4-023",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t136",
+      "tier": "hard",
+      "english": "We have neither time nor money today.",
+      "acceptedAnswers": [
+        "Wir haben heute weder Zeit noch Geld."
+      ],
+      "grammarHint": "'weder ... noch' joins two negated elements.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c7-017",
+        "v-b1-c8-015",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t137",
+      "tier": "hard",
+      "english": "Both Paul and Anna speak three languages.",
+      "acceptedAnswers": [
+        "Sowohl Paul als auch Anna sprechen drei Sprachen."
+      ],
+      "grammarHint": "'sowohl ... als auch' takes plural verb when joining two subjects.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a1-c2-004",
+        "v-a1-01-004"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t138",
+      "tier": "hard",
+      "english": "The more I practice, the better I speak German.",
+      "acceptedAnswers": [
+        "Je mehr ich übe, desto besser spreche ich Deutsch."
+      ],
+      "grammarHint": "'je + comp ... verb(end), desto + comp + verb(V2) + subject'!",
+      "keyGrammarPoint": "je ... desto",
+      "requiredVocabIds": [
+        "v-b1-c8-017",
+        "v-a1-c8-028",
+        "v-a1-c1-001",
+        "v-a2-05-036",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t139",
+      "tier": "hard",
+      "english": "The faster we drive, the earlier we arrive.",
+      "acceptedAnswers": [
+        "Je schneller wir fahren, umso früher kommen wir an."
+      ],
+      "grammarHint": "'je ... umso' follows the exact same word order rule as 'je ... desto'.",
+      "keyGrammarPoint": "je ... umso",
+      "requiredVocabIds": [
+        "v-b1-c8-017",
+        "v-a1-c8-019",
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-b1-c8-018"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t140",
+      "tier": "hard",
+      "english": "The longer I wait, the more nervous I become.",
+      "acceptedAnswers": [
+        "Je länger ich warte, desto nervöser werde ich."
+      ],
+      "grammarHint": "'desto + comparative + verb + subject'.",
+      "keyGrammarPoint": "je ... desto",
+      "requiredVocabIds": [
+        "v-b1-c8-017",
+        "v-a1-c8-016",
+        "v-a1-c1-001",
+        "v-a1-c3-031",
+        "v-a2-c3-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t141",
+      "tier": "hard",
+      "english": "The cheaper the ticket is, the more people travel.",
+      "acceptedAnswers": [
+        "Je billiger die Fahrkarte ist, desto mehr Leute reisen."
+      ],
+      "grammarHint": "'desto mehr' + plural.",
+      "keyGrammarPoint": "je ... desto",
+      "requiredVocabIds": [
+        "v-b1-c8-017",
+        "v-a1-03-013",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t142",
+      "tier": "hard",
+      "english": "On the one hand the city is loud, on the other hand it offers much culture.",
+      "acceptedAnswers": [
+        "Einerseits ist die Stadt laut, andererseits bietet sie viel Kultur."
+      ],
+      "grammarHint": "'einerseits' and 'andererseits' both trigger V2 inversion!",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-09-036"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t143",
+      "tier": "hard",
+      "english": "She speaks not only German, but also French.",
+      "acceptedAnswers": [
+        "Sie spricht nicht nur Deutsch, sondern auch Französisch."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch'.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a1-08-037"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t144",
+      "tier": "hard",
+      "english": "First we check the plan, finally we sign the contract.",
+      "acceptedAnswers": [
+        "Zunächst prüfen wir den Plan, schließlich unterschreiben wir den Vertrag."
+      ],
+      "grammarHint": "'zunächst' (at first) + 'schließlich' (finally) trigger V2.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a2-c7-030",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-c5-043"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t145",
+      "tier": "hard",
+      "english": "Either Anna visits us on Friday or Anna sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Anna uns am Freitag oder Anna schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Anna').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t146",
+      "tier": "hard",
+      "english": "Anna drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Anna hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t147",
+      "tier": "hard",
+      "english": "Both Anna and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Anna als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t148",
+      "tier": "hard",
+      "english": "Anna is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Anna ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t149",
+      "tier": "hard",
+      "english": "On the one hand Anna would like to live in Berlin, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Anna in Berlin wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t150",
+      "tier": "hard",
+      "english": "First Anna worked at a bank, finally Anna opened a firm in Hamburg.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Anna bei einer Bank, schließlich machte Anna eine Firma in Hamburg auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t151",
+      "tier": "hard",
+      "english": "Either Paul visits us on Friday or Paul sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Paul uns am Freitag oder Paul schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Paul').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t152",
+      "tier": "hard",
+      "english": "Paul drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Paul hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t153",
+      "tier": "hard",
+      "english": "Both Paul and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Paul als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t154",
+      "tier": "hard",
+      "english": "Paul is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Paul ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t155",
+      "tier": "hard",
+      "english": "On the one hand Paul would like to live in München, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Paul in München wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t156",
+      "tier": "hard",
+      "english": "First Paul worked at a bank, finally Paul opened a firm in Wien.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Paul bei einer Bank, schließlich machte Paul eine Firma in Wien auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t157",
+      "tier": "hard",
+      "english": "Either Lisa visits us on Friday or Lisa sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Lisa uns am Freitag oder Lisa schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Lisa').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t158",
+      "tier": "hard",
+      "english": "Lisa drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Lisa hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t159",
+      "tier": "hard",
+      "english": "Both Lisa and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Lisa als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t160",
+      "tier": "hard",
+      "english": "Lisa is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Lisa ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t161",
+      "tier": "hard",
+      "english": "On the one hand Lisa would like to live in Köln, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Lisa in Köln wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t162",
+      "tier": "hard",
+      "english": "First Lisa worked at a bank, finally Lisa opened a firm in Dresden.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Lisa bei einer Bank, schließlich machte Lisa eine Firma in Dresden auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t163",
+      "tier": "hard",
+      "english": "Either Lukas visits us on Friday or Lukas sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Lukas uns am Freitag oder Lukas schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Lukas').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t164",
+      "tier": "hard",
+      "english": "Lukas drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Lukas hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t165",
+      "tier": "hard",
+      "english": "Both Lukas and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Lukas als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t166",
+      "tier": "hard",
+      "english": "Lukas is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Lukas ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t167",
+      "tier": "hard",
+      "english": "On the one hand Lukas would like to live in Frankfurt, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Lukas in Frankfurt wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t168",
+      "tier": "hard",
+      "english": "First Lukas worked at a bank, finally Lukas opened a firm in Stuttgart.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Lukas bei einer Bank, schließlich machte Lukas eine Firma in Stuttgart auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t169",
+      "tier": "hard",
+      "english": "Either Sara visits us on Friday or Sara sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Sara uns am Freitag oder Sara schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Sara').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t170",
+      "tier": "hard",
+      "english": "Sara drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Sara hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t171",
+      "tier": "hard",
+      "english": "Both Sara and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Sara als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t172",
+      "tier": "hard",
+      "english": "Sara is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Sara ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t173",
+      "tier": "hard",
+      "english": "On the one hand Sara would like to live in Mainz, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Sara in Mainz wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t174",
+      "tier": "hard",
+      "english": "First Sara worked at a bank, finally Sara opened a firm in Basel.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Sara bei einer Bank, schließlich machte Sara eine Firma in Basel auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t175",
+      "tier": "hard",
+      "english": "Either Tom visits us on Friday or Tom sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Tom uns am Freitag oder Tom schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Tom').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t176",
+      "tier": "hard",
+      "english": "Tom drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Tom hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t177",
+      "tier": "hard",
+      "english": "Both Tom and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Tom als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t178",
+      "tier": "hard",
+      "english": "Tom is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Tom ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t179",
+      "tier": "hard",
+      "english": "On the one hand Tom would like to live in Berlin, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Tom in Berlin wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t180",
+      "tier": "hard",
+      "english": "First Tom worked at a bank, finally Tom opened a firm in Hamburg.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Tom bei einer Bank, schließlich machte Tom eine Firma in Hamburg auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t181",
+      "tier": "hard",
+      "english": "Either Eva visits us on Friday or Eva sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Eva uns am Freitag oder Eva schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Eva').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t182",
+      "tier": "hard",
+      "english": "Eva drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Eva hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t183",
+      "tier": "hard",
+      "english": "Both Eva and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Eva als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t184",
+      "tier": "hard",
+      "english": "Eva is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Eva ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t185",
+      "tier": "hard",
+      "english": "On the one hand Eva would like to live in München, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Eva in München wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t186",
+      "tier": "hard",
+      "english": "First Eva worked at a bank, finally Eva opened a firm in Wien.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Eva bei einer Bank, schließlich machte Eva eine Firma in Wien auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t187",
+      "tier": "hard",
+      "english": "Either Max visits us on Friday or Max sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Max uns am Freitag oder Max schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Max').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t188",
+      "tier": "hard",
+      "english": "Max drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Max hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t189",
+      "tier": "hard",
+      "english": "Both Max and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Max als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t190",
+      "tier": "hard",
+      "english": "Max is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Max ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t191",
+      "tier": "hard",
+      "english": "On the one hand Max would like to live in Köln, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Max in Köln wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t192",
+      "tier": "hard",
+      "english": "First Max worked at a bank, finally Max opened a firm in Dresden.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Max bei einer Bank, schließlich machte Max eine Firma in Dresden auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t193",
+      "tier": "hard",
+      "english": "Either Nina visits us on Friday or Nina sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Nina uns am Freitag oder Nina schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Nina').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t194",
+      "tier": "hard",
+      "english": "Nina drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Nina hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t195",
+      "tier": "hard",
+      "english": "Both Nina and Lisa are interested in the new project.",
+      "acceptedAnswers": [
+        "Sowohl Nina als auch Lisa interessieren sich für das neue Projekt."
+      ],
+      "grammarHint": "Dual subject -> plural 'interessieren sich'.",
+      "keyGrammarPoint": "sowohl ... als auch",
+      "requiredVocabIds": [
+        "v-b1-c8-016",
+        "v-a2-c3-010",
+        "v-a1-c1-012",
+        "v-a1-c6-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t196",
+      "tier": "hard",
+      "english": "Nina is not only intelligent, but also very hard-working.",
+      "acceptedAnswers": [
+        "Nina ist nicht nur intelligent, sondern auch sehr fleißig."
+      ],
+      "grammarHint": "'nicht nur ... sondern auch' with adjectives.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a2-c6-024",
+        "v-b1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t197",
+      "tier": "hard",
+      "english": "On the one hand Nina would like to live in Frankfurt, on the other hand the rent there is high.",
+      "acceptedAnswers": [
+        "Einerseits möchte Nina in Frankfurt wohnen, andererseits ist die Miete dort hoch."
+      ],
+      "grammarHint": "Inversion after 'einerseits' and 'andererseits'.",
+      "keyGrammarPoint": "einerseits ... andererseits",
+      "requiredVocabIds": [
+        "v-b1-c8-019",
+        "v-a1-c3-004",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-b1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t198",
+      "tier": "hard",
+      "english": "First Nina worked at a bank, finally Nina opened a firm in Stuttgart.",
+      "acceptedAnswers": [
+        "Zunächst arbeitete Nina bei einer Bank, schließlich machte Nina eine Firma in Stuttgart auf."
+      ],
+      "grammarHint": "Präteritum sequencing with 'zunächst' and 'schließlich'.",
+      "keyGrammarPoint": "zunächst ... schließlich",
+      "requiredVocabIds": [
+        "v-b1-c8-029",
+        "v-a1-c2-019",
+        "v-a1-c6-005",
+        "v-a1-c5-002",
+        "v-a1-10-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t199",
+      "tier": "hard",
+      "english": "Either Jonas visits us on Friday or Jonas sends a message.",
+      "acceptedAnswers": [
+        "Entweder besucht Jonas uns am Freitag oder Jonas schickt eine Nachricht."
+      ],
+      "grammarHint": "'entweder' in pos 1 inverts verb ('besucht Jonas').",
+      "keyGrammarPoint": "entweder ... oder",
+      "requiredVocabIds": [
+        "v-b1-c8-014",
+        "v-a1-c8-035",
+        "v-a1-c1-005",
+        "v-a1-c6-002",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-c8-t200",
+      "tier": "hard",
+      "english": "Jonas drank neither coffee nor tea at the café.",
+      "acceptedAnswers": [
+        "Jonas hat im Café weder Kaffee noch Tee getrunken."
+      ],
+      "grammarHint": "'weder ... noch' replaces 'kein / nicht'.",
+      "keyGrammarPoint": "weder ... noch",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-b1-c8-015",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c8"
+      ]
+    }
+  ]
+}

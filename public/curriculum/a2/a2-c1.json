@@ -1,0 +1,4618 @@
+{
+  "id": "a2-c1",
+  "level": "A2",
+  "kind": "concept",
+  "order": 1,
+  "titleDe": "Konzept 1: Dativ-Erweiterung",
+  "titleEn": "Dative Case Expansion",
+  "description": "Dative articles, dative pronouns, dative verbs (helfen, gefallen, gehören), and combining dative + accusative objects.",
+  "goetheFocus": "dem/der/den+n, mir/dir/ihm/ihr/uns, dative verbs & Dativ+Akkusativ",
+  "vocab": [
+    {
+      "id": "v-a2-c1-001",
+      "article": "",
+      "word": "raten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to advise / guess",
+      "exampleDe": "Wir raten heute.",
+      "exampleEn": "We advise / guess today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "raten"
+    },
+    {
+      "id": "v-a2-c1-002",
+      "article": "",
+      "word": "beantworten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to answer (a question/email)",
+      "exampleDe": "Paul und Anna beantworten oft.",
+      "exampleEn": "Paul and Anna often answer (a question/email).",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "beantworten"
+    },
+    {
+      "id": "v-a2-c1-003",
+      "article": "",
+      "word": "beraten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to advise / counsel",
+      "exampleDe": "Ich berate gern.",
+      "exampleEn": "I like to advise / counsel.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "berate"
+    },
+    {
+      "id": "v-a2-c1-004",
+      "article": "",
+      "word": "leihen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to lend / borrow",
+      "exampleDe": "Wir leihen heute.",
+      "exampleEn": "We lend / borrow today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "leihen"
+    },
+    {
+      "id": "v-a2-c1-005",
+      "article": "",
+      "word": "schenken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to give as a gift",
+      "exampleDe": "Paul und Anna schenken oft.",
+      "exampleEn": "Paul and Anna often give as a gift.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "schenken"
+    },
+    {
+      "id": "v-a2-c1-006",
+      "article": "",
+      "word": "zeigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to show",
+      "exampleDe": "Ich zeige gern.",
+      "exampleEn": "I like to show.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "zeige"
+    },
+    {
+      "id": "v-a2-c1-007",
+      "article": "",
+      "word": "liefern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to deliver",
+      "exampleDe": "Wir liefern heute.",
+      "exampleEn": "We deliver today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "liefern"
+    },
+    {
+      "id": "v-a2-c1-008",
+      "article": "",
+      "word": "nennen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to name / call",
+      "exampleDe": "Paul und Anna nennen oft.",
+      "exampleEn": "Paul and Anna often name / call.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "nennen"
+    },
+    {
+      "id": "v-a2-c1-009",
+      "article": "",
+      "word": "rufen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to call / shout",
+      "exampleDe": "Ich rufe gern.",
+      "exampleEn": "I like to call / shout.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "rufe"
+    },
+    {
+      "id": "v-a2-c1-010",
+      "article": "",
+      "word": "zuhören",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to listen closely",
+      "exampleDe": "Ich höre heute zu.",
+      "exampleEn": "I listen closely today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "höre"
+    },
+    {
+      "id": "v-a2-c1-011",
+      "article": "",
+      "word": "leidtun",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to feel sorry",
+      "exampleDe": "Paul und Anna leidtun oft.",
+      "exampleEn": "Paul and Anna often feel sorry.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "leidtun"
+    },
+    {
+      "id": "v-a2-c1-012",
+      "article": "",
+      "word": "passen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fit / suit",
+      "exampleDe": "Ich passe gern.",
+      "exampleEn": "I like to fit / suit.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "passe"
+    },
+    {
+      "id": "v-a2-c1-013",
+      "article": "",
+      "word": "stören",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to disturb / bother",
+      "exampleDe": "Wir stören heute.",
+      "exampleEn": "We disturb / bother today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "stören"
+    },
+    {
+      "id": "v-a2-c1-014",
+      "article": "",
+      "word": "jemand",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "someone / somebody",
+      "exampleDe": "Wir arbeiten jemand in Berlin.",
+      "exampleEn": "We work (someone / somebody) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "jemand"
+    },
+    {
+      "id": "v-a2-c1-015",
+      "article": "",
+      "word": "niemand",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "nobody / no one",
+      "exampleDe": "Wir arbeiten niemand in Berlin.",
+      "exampleEn": "We work (nobody / no one) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "niemand"
+    },
+    {
+      "id": "v-a2-c1-016",
+      "article": "",
+      "word": "etwas",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "something",
+      "exampleDe": "Wir arbeiten etwas in Berlin.",
+      "exampleEn": "We work (something) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "etwas"
+    },
+    {
+      "id": "v-a2-c1-017",
+      "article": "",
+      "word": "einige",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "some / a few",
+      "exampleDe": "Wir arbeiten einige in Berlin.",
+      "exampleEn": "We work (some / a few) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "einige"
+    },
+    {
+      "id": "v-a2-c1-018",
+      "article": "",
+      "word": "manche",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "some / certain",
+      "exampleDe": "Wir arbeiten manche in Berlin.",
+      "exampleEn": "We work (some / certain) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "manche"
+    },
+    {
+      "id": "v-a2-c1-019",
+      "article": "",
+      "word": "selbst",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "oneself / myself",
+      "exampleDe": "Wir arbeiten selbst in Berlin.",
+      "exampleEn": "We work (oneself / myself) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "selbst"
+    },
+    {
+      "id": "v-a2-c1-020",
+      "article": "",
+      "word": "aufpassen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pay attention / watch out",
+      "exampleDe": "Ich passe heute auf.",
+      "exampleEn": "I pay attention / watch out today.",
+      "clozeDe": "Ich ___ heute auf.",
+      "clozeAnswer": "passe"
+    },
+    {
+      "id": "v-a2-c1-021",
+      "article": "",
+      "word": "aussprechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pronounce",
+      "exampleDe": "Ich spreche heute aus.",
+      "exampleEn": "I pronounce today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "spreche"
+    },
+    {
+      "id": "v-a2-c1-022",
+      "article": "",
+      "word": "begründen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to justify / give reasons for",
+      "exampleDe": "Wir begründen heute.",
+      "exampleEn": "We justify / give reasons for today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "begründen"
+    },
+    {
+      "id": "v-a2-c1-023",
+      "article": "",
+      "word": "berichten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to report",
+      "exampleDe": "Paul und Anna berichten oft.",
+      "exampleEn": "Paul and Anna often report.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "berichten"
+    },
+    {
+      "id": "v-a2-c1-024",
+      "article": "",
+      "word": "beschreiben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to describe",
+      "exampleDe": "Ich beschreibe gern.",
+      "exampleEn": "I like to describe.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "beschreibe"
+    },
+    {
+      "id": "v-a2-c1-025",
+      "article": "",
+      "word": "bestätigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to confirm",
+      "exampleDe": "Wir bestätigen heute.",
+      "exampleEn": "We confirm today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "bestätigen"
+    },
+    {
+      "id": "v-a2-c1-026",
+      "article": "",
+      "word": "diskutieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to discuss",
+      "exampleDe": "Paul und Anna diskutieren oft.",
+      "exampleEn": "Paul and Anna often discuss.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "diskutieren"
+    },
+    {
+      "id": "v-a2-c1-027",
+      "article": "",
+      "word": "meinen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to think / mean",
+      "exampleDe": "Ich meine gern.",
+      "exampleEn": "I like to think / mean.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "meine"
+    },
+    {
+      "id": "v-a2-c1-028",
+      "article": "",
+      "word": "reden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to talk",
+      "exampleDe": "Wir reden heute.",
+      "exampleEn": "We talk today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "reden"
+    },
+    {
+      "id": "v-a2-c1-029",
+      "article": "",
+      "word": "versuchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to try / attempt",
+      "exampleDe": "Paul und Anna versuchen oft.",
+      "exampleEn": "Paul and Anna often try / attempt.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "versuchen"
+    },
+    {
+      "id": "v-a2-c1-030",
+      "article": "",
+      "word": "sich bedanken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to thank (reflexive)",
+      "exampleDe": "Ich bedanke mich oft.",
+      "exampleEn": "I often thank (reflexive).",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "bedanke"
+    },
+    {
+      "id": "v-a2-c1-031",
+      "article": "der",
+      "word": "Bescheid",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "notification / reply (Bescheid geben)",
+      "exampleDe": "Paul findet den Bescheid gut.",
+      "exampleEn": "Paul thinks the notification / reply (Bescheid geben) is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Bescheid"
+    },
+    {
+      "id": "v-a2-c1-032",
+      "article": "",
+      "word": "ansehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to look at / watch",
+      "exampleDe": "Ich sehe heute an.",
+      "exampleEn": "I look at / watch today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "sehe"
+    },
+    {
+      "id": "v-a2-c1-033",
+      "article": "",
+      "word": "vorsichtig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "careful / cautious",
+      "exampleDe": "Mein Freund ist vorsichtig.",
+      "exampleEn": "My friend is careful / cautious.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "vorsichtig"
+    },
+    {
+      "id": "v-a2-c1-034",
+      "article": "",
+      "word": "praktisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "practical",
+      "exampleDe": "Das Zimmer ist praktisch.",
+      "exampleEn": "The room is practical.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "praktisch"
+    },
+    {
+      "id": "v-a2-c1-035",
+      "article": "",
+      "word": "recht haben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to be right",
+      "exampleDe": "Ich glaube, du hast recht.",
+      "exampleEn": "I think you are right.",
+      "clozeDe": "Ich glaube, du hast ___.",
+      "clozeAnswer": "recht"
+    },
+    {
+      "id": "v-a2-c1-036",
+      "article": "",
+      "word": "luxemburgisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "Luxembourgish",
+      "exampleDe": "Das ist sehr luxemburgisch.",
+      "exampleEn": "That is very Luxembourgish.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "luxemburgisch"
+    },
+    {
+      "id": "v-a2-c1-037",
+      "article": "das",
+      "word": "Spiel",
+      "plural": "die Spiele",
+      "partOfSpeech": "Nomen",
+      "english": "game / match",
+      "exampleDe": "Das Spiel ist sehr wichtig.",
+      "exampleEn": "The game / match is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Spiel"
+    },
+    {
+      "id": "v-a2-c1-038",
+      "article": "der",
+      "word": "Spaß",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "fun",
+      "exampleDe": "Wir sprechen über den Spaß.",
+      "exampleEn": "We are talking about the fun.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Spaß"
+    },
+    {
+      "id": "v-a2-c1-039",
+      "article": "der",
+      "word": "Spaziergang",
+      "plural": "die Spaziergänge",
+      "partOfSpeech": "Nomen",
+      "english": "stroll / walk",
+      "exampleDe": "Paul findet den Spaziergang gut.",
+      "exampleEn": "Paul thinks the stroll / walk is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Spaziergang"
+    },
+    {
+      "id": "v-a2-c1-040",
+      "article": "",
+      "word": "spazieren gehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to go for a walk",
+      "exampleDe": "Wir spazieren gehen heute.",
+      "exampleEn": "We go for a walk today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "spazieren gehen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-c1-t1",
+      "tier": "easy",
+      "english": "Anna helps me.",
+      "acceptedAnswers": [
+        "Anna hilft mir."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t2",
+      "tier": "easy",
+      "english": "Anna thanks you (sg. inf.).",
+      "acceptedAnswers": [
+        "Anna dankt dir."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t3",
+      "tier": "easy",
+      "english": "Anna believes him.",
+      "acceptedAnswers": [
+        "Anna glaubt ihm."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t4",
+      "tier": "easy",
+      "english": "Anna listens to her.",
+      "acceptedAnswers": [
+        "Anna hört ihr zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t5",
+      "tier": "easy",
+      "english": "Anna answers us.",
+      "acceptedAnswers": [
+        "Anna antwortet uns."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t6",
+      "tier": "easy",
+      "english": "It suits you all. (Anna says: it fits you all.)",
+      "acceptedAnswers": [
+        "Das passt euch gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c1-006",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t7",
+      "tier": "easy",
+      "english": "Anna helps you (formal).",
+      "acceptedAnswers": [
+        "Anna hilft Ihnen."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t8",
+      "tier": "easy",
+      "english": "Anna thanks them.",
+      "acceptedAnswers": [
+        "Anna dankt ihnen."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t9",
+      "tier": "easy",
+      "english": "Anna believes someone.",
+      "acceptedAnswers": [
+        "Anna glaubt jemandem."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a2-c1-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t10",
+      "tier": "easy",
+      "english": "Anna listens to no one.",
+      "acceptedAnswers": [
+        "Anna hört niemandem zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a2-c1-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t11",
+      "tier": "easy",
+      "english": "Anna answers the man.",
+      "acceptedAnswers": [
+        "Anna antwortet dem Mann."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t12",
+      "tier": "easy",
+      "english": "It suits the woman. (Anna says: it fits the woman.)",
+      "acceptedAnswers": [
+        "Das passt der Frau gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c5-018",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t13",
+      "tier": "easy",
+      "english": "Paul thanks me.",
+      "acceptedAnswers": [
+        "Paul dankt mir."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t14",
+      "tier": "easy",
+      "english": "Paul believes you (sg. inf.).",
+      "acceptedAnswers": [
+        "Paul glaubt dir."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t15",
+      "tier": "easy",
+      "english": "Paul listens to him.",
+      "acceptedAnswers": [
+        "Paul hört ihm zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t16",
+      "tier": "easy",
+      "english": "Paul answers her.",
+      "acceptedAnswers": [
+        "Paul antwortet ihr."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t17",
+      "tier": "easy",
+      "english": "It suits us. (Paul says: it fits us.)",
+      "acceptedAnswers": [
+        "Das passt uns gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c1-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t18",
+      "tier": "easy",
+      "english": "Paul helps you all.",
+      "acceptedAnswers": [
+        "Paul hilft euch."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t19",
+      "tier": "easy",
+      "english": "Paul thanks you (formal).",
+      "acceptedAnswers": [
+        "Paul dankt Ihnen."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t20",
+      "tier": "easy",
+      "english": "Paul believes them.",
+      "acceptedAnswers": [
+        "Paul glaubt ihnen."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t21",
+      "tier": "easy",
+      "english": "Paul listens to someone.",
+      "acceptedAnswers": [
+        "Paul hört jemandem zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a2-c1-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t22",
+      "tier": "easy",
+      "english": "Paul answers no one.",
+      "acceptedAnswers": [
+        "Paul antwortet niemandem."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a2-c1-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t23",
+      "tier": "easy",
+      "english": "It suits the man. (Paul says: it fits the man.)",
+      "acceptedAnswers": [
+        "Das passt dem Mann gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c5-017",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t24",
+      "tier": "easy",
+      "english": "Paul helps the woman.",
+      "acceptedAnswers": [
+        "Paul hilft der Frau."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t25",
+      "tier": "easy",
+      "english": "Lisa believes me.",
+      "acceptedAnswers": [
+        "Lisa glaubt mir."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t26",
+      "tier": "easy",
+      "english": "Lisa listens to you (sg. inf.).",
+      "acceptedAnswers": [
+        "Lisa hört dir zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t27",
+      "tier": "easy",
+      "english": "Lisa answers him.",
+      "acceptedAnswers": [
+        "Lisa antwortet ihm."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t28",
+      "tier": "easy",
+      "english": "It suits her. (Lisa says: it fits her.)",
+      "acceptedAnswers": [
+        "Das passt ihr gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c1-003",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t29",
+      "tier": "easy",
+      "english": "Lisa helps us.",
+      "acceptedAnswers": [
+        "Lisa hilft uns."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t30",
+      "tier": "easy",
+      "english": "Lisa thanks you all.",
+      "acceptedAnswers": [
+        "Lisa dankt euch."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t31",
+      "tier": "easy",
+      "english": "Lisa believes you (formal).",
+      "acceptedAnswers": [
+        "Lisa glaubt Ihnen."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t32",
+      "tier": "easy",
+      "english": "Lisa listens to them.",
+      "acceptedAnswers": [
+        "Lisa hört ihnen zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t33",
+      "tier": "easy",
+      "english": "Lisa answers someone.",
+      "acceptedAnswers": [
+        "Lisa antwortet jemandem."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a2-c1-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t34",
+      "tier": "easy",
+      "english": "It suits no one. (Lisa says: it fits no one.)",
+      "acceptedAnswers": [
+        "Das passt niemandem gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a2-c1-015",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t35",
+      "tier": "easy",
+      "english": "Lisa helps the man.",
+      "acceptedAnswers": [
+        "Lisa hilft dem Mann."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t36",
+      "tier": "easy",
+      "english": "Lisa thanks the woman.",
+      "acceptedAnswers": [
+        "Lisa dankt der Frau."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t37",
+      "tier": "easy",
+      "english": "Lukas listens to me.",
+      "acceptedAnswers": [
+        "Lukas hört mir zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t38",
+      "tier": "easy",
+      "english": "Lukas answers you (sg. inf.).",
+      "acceptedAnswers": [
+        "Lukas antwortet dir."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t39",
+      "tier": "easy",
+      "english": "It suits him. (Lukas says: it fits him.)",
+      "acceptedAnswers": [
+        "Das passt ihm gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c1-002",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t40",
+      "tier": "easy",
+      "english": "Lukas helps her.",
+      "acceptedAnswers": [
+        "Lukas hilft ihr."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t41",
+      "tier": "easy",
+      "english": "Lukas thanks us.",
+      "acceptedAnswers": [
+        "Lukas dankt uns."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t42",
+      "tier": "easy",
+      "english": "Lukas believes you all.",
+      "acceptedAnswers": [
+        "Lukas glaubt euch."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t43",
+      "tier": "easy",
+      "english": "Lukas listens to you (formal).",
+      "acceptedAnswers": [
+        "Lukas hört Ihnen zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t44",
+      "tier": "easy",
+      "english": "Lukas answers them.",
+      "acceptedAnswers": [
+        "Lukas antwortet ihnen."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t45",
+      "tier": "easy",
+      "english": "It suits someone. (Lukas says: it fits someone.)",
+      "acceptedAnswers": [
+        "Das passt jemandem gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a2-c1-014",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t46",
+      "tier": "easy",
+      "english": "Lukas helps no one.",
+      "acceptedAnswers": [
+        "Lukas hilft niemandem."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a2-c1-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t47",
+      "tier": "easy",
+      "english": "Lukas thanks the man.",
+      "acceptedAnswers": [
+        "Lukas dankt dem Mann."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t48",
+      "tier": "easy",
+      "english": "Lukas believes the woman.",
+      "acceptedAnswers": [
+        "Lukas glaubt der Frau."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t49",
+      "tier": "easy",
+      "english": "Sara answers me.",
+      "acceptedAnswers": [
+        "Sara antwortet mir."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t50",
+      "tier": "easy",
+      "english": "It suits you (sg. inf.). (Sara says: it fits you (sg. inf.).)",
+      "acceptedAnswers": [
+        "Das passt dir gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c1-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t51",
+      "tier": "easy",
+      "english": "Sara helps him.",
+      "acceptedAnswers": [
+        "Sara hilft ihm."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t52",
+      "tier": "easy",
+      "english": "Sara thanks her.",
+      "acceptedAnswers": [
+        "Sara dankt ihr."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t53",
+      "tier": "easy",
+      "english": "Sara believes us.",
+      "acceptedAnswers": [
+        "Sara glaubt uns."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t54",
+      "tier": "easy",
+      "english": "Sara listens to you all.",
+      "acceptedAnswers": [
+        "Sara hört euch zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t55",
+      "tier": "easy",
+      "english": "Sara answers you (formal).",
+      "acceptedAnswers": [
+        "Sara antwortet Ihnen."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t56",
+      "tier": "easy",
+      "english": "It suits them. (Sara says: it fits them.)",
+      "acceptedAnswers": [
+        "Das passt ihnen gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c1-003",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t57",
+      "tier": "easy",
+      "english": "Sara helps someone.",
+      "acceptedAnswers": [
+        "Sara hilft jemandem."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a2-c1-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t58",
+      "tier": "easy",
+      "english": "Sara thanks no one.",
+      "acceptedAnswers": [
+        "Sara dankt niemandem."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a2-c1-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t59",
+      "tier": "easy",
+      "english": "Sara believes the man.",
+      "acceptedAnswers": [
+        "Sara glaubt dem Mann."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t60",
+      "tier": "easy",
+      "english": "Sara listens to the woman.",
+      "acceptedAnswers": [
+        "Sara hört der Frau zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t61",
+      "tier": "easy",
+      "english": "It suits me. (Tom says: it fits me.)",
+      "acceptedAnswers": [
+        "Das passt mir gut."
+      ],
+      "grammarHint": "'passen' takes dative.",
+      "keyGrammarPoint": "passen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c1-020",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t62",
+      "tier": "easy",
+      "english": "Tom helps you (sg. inf.).",
+      "acceptedAnswers": [
+        "Tom hilft dir."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t63",
+      "tier": "easy",
+      "english": "Tom thanks him.",
+      "acceptedAnswers": [
+        "Tom dankt ihm."
+      ],
+      "grammarHint": "'danken' requires dative.",
+      "keyGrammarPoint": "danken + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-025",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t64",
+      "tier": "easy",
+      "english": "Tom believes her.",
+      "acceptedAnswers": [
+        "Tom glaubt ihr."
+      ],
+      "grammarHint": "'glauben' (to trust/believe someone) takes dative.",
+      "keyGrammarPoint": "glauben + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c3-011",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t65",
+      "tier": "easy",
+      "english": "Tom listens to us.",
+      "acceptedAnswers": [
+        "Tom hört uns zu."
+      ],
+      "grammarHint": "Separable 'zuhören' takes dative before 'zu'.",
+      "keyGrammarPoint": "zuhören + Dativ",
+      "requiredVocabIds": [
+        "v-a2-c1-010",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t66",
+      "tier": "easy",
+      "english": "Tom answers you all.",
+      "acceptedAnswers": [
+        "Tom antwortet euch."
+      ],
+      "grammarHint": "'antworten' takes dative.",
+      "keyGrammarPoint": "antworten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t67",
+      "tier": "easy",
+      "english": "Tom helps them.",
+      "acceptedAnswers": [
+        "Tom hilft ihnen."
+      ],
+      "grammarHint": "'helfen' always takes the dative case.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t68",
+      "tier": "intermediate",
+      "english": "Paul lends me the book.",
+      "acceptedAnswers": [
+        "Paul leiht mir das Buch."
+      ],
+      "grammarHint": "Pronoun Dative ('mir') comes BEFORE Noun Accusative ('das Buch').",
+      "keyGrammarPoint": "leihen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t69",
+      "tier": "intermediate",
+      "english": "Anna lends it to me.",
+      "acceptedAnswers": [
+        "Anna leiht es mir."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('mir')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t70",
+      "tier": "intermediate",
+      "english": "Paul gifts you",
+      "acceptedAnswers": [
+        "Paul schenkt dir das Buch."
+      ],
+      "grammarHint": "Pronoun Dative ('dir') comes BEFORE Noun Accusative ('das Buch').",
+      "keyGrammarPoint": "schenken: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t71",
+      "tier": "intermediate",
+      "english": "Anna gifts it to you",
+      "acceptedAnswers": [
+        "Anna schenkt es dir."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('dir')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-004",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t72",
+      "tier": "intermediate",
+      "english": "Paul shows him the book.",
+      "acceptedAnswers": [
+        "Paul zeigt ihm das Buch."
+      ],
+      "grammarHint": "Pronoun Dative ('ihm') comes BEFORE Noun Accusative ('das Buch').",
+      "keyGrammarPoint": "zeigen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-002",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t73",
+      "tier": "intermediate",
+      "english": "Anna shows it to him.",
+      "acceptedAnswers": [
+        "Anna zeigt es ihm."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('ihm')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t74",
+      "tier": "intermediate",
+      "english": "Paul delivers her the book.",
+      "acceptedAnswers": [
+        "Paul liefert ihr das Buch."
+      ],
+      "grammarHint": "Pronoun Dative ('ihr') comes BEFORE Noun Accusative ('das Buch').",
+      "keyGrammarPoint": "liefern: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t75",
+      "tier": "intermediate",
+      "english": "Anna delivers it to her.",
+      "acceptedAnswers": [
+        "Anna liefert es ihr."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('ihr')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-004",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t76",
+      "tier": "intermediate",
+      "english": "Paul brings us the book.",
+      "acceptedAnswers": [
+        "Paul bringt uns das Buch."
+      ],
+      "grammarHint": "Pronoun Dative ('uns') comes BEFORE Noun Accusative ('das Buch').",
+      "keyGrammarPoint": "bringen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t77",
+      "tier": "intermediate",
+      "english": "Anna brings it to us.",
+      "acceptedAnswers": [
+        "Anna bringt es uns."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('uns')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-004",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t78",
+      "tier": "intermediate",
+      "english": "Paul explains you all the book.",
+      "acceptedAnswers": [
+        "Paul erklärt euch das Buch."
+      ],
+      "grammarHint": "Pronoun Dative ('euch') comes BEFORE Noun Accusative ('das Buch').",
+      "keyGrammarPoint": "erklären: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-006",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t79",
+      "tier": "intermediate",
+      "english": "Anna explains it to you all.",
+      "acceptedAnswers": [
+        "Anna erklärt es euch."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('euch')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-004",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t80",
+      "tier": "intermediate",
+      "english": "Paul lends you",
+      "acceptedAnswers": [
+        "Paul leiht dir den Schlüssel."
+      ],
+      "grammarHint": "Pronoun Dative ('dir') comes BEFORE Noun Accusative ('den Schlüssel').",
+      "keyGrammarPoint": "leihen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t81",
+      "tier": "intermediate",
+      "english": "Anna lends it to you",
+      "acceptedAnswers": [
+        "Anna leiht ihn dir."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('ihn') comes BEFORE Dative ('dir')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-002",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t82",
+      "tier": "intermediate",
+      "english": "Paul gifts him the key.",
+      "acceptedAnswers": [
+        "Paul schenkt ihm den Schlüssel."
+      ],
+      "grammarHint": "Pronoun Dative ('ihm') comes BEFORE Noun Accusative ('den Schlüssel').",
+      "keyGrammarPoint": "schenken: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-002",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t83",
+      "tier": "intermediate",
+      "english": "Anna gifts it to him.",
+      "acceptedAnswers": [
+        "Anna schenkt ihn ihm."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('ihn') comes BEFORE Dative ('ihm')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t84",
+      "tier": "intermediate",
+      "english": "Paul shows her the key.",
+      "acceptedAnswers": [
+        "Paul zeigt ihr den Schlüssel."
+      ],
+      "grammarHint": "Pronoun Dative ('ihr') comes BEFORE Noun Accusative ('den Schlüssel').",
+      "keyGrammarPoint": "zeigen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t85",
+      "tier": "intermediate",
+      "english": "Anna shows it to her.",
+      "acceptedAnswers": [
+        "Anna zeigt ihn ihr."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('ihn') comes BEFORE Dative ('ihr')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t86",
+      "tier": "intermediate",
+      "english": "Paul delivers us the key.",
+      "acceptedAnswers": [
+        "Paul liefert uns den Schlüssel."
+      ],
+      "grammarHint": "Pronoun Dative ('uns') comes BEFORE Noun Accusative ('den Schlüssel').",
+      "keyGrammarPoint": "liefern: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t87",
+      "tier": "intermediate",
+      "english": "Anna delivers it to us.",
+      "acceptedAnswers": [
+        "Anna liefert ihn uns."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('ihn') comes BEFORE Dative ('uns')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-002",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t88",
+      "tier": "intermediate",
+      "english": "Paul brings you all the key.",
+      "acceptedAnswers": [
+        "Paul bringt euch den Schlüssel."
+      ],
+      "grammarHint": "Pronoun Dative ('euch') comes BEFORE Noun Accusative ('den Schlüssel').",
+      "keyGrammarPoint": "bringen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-006",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t89",
+      "tier": "intermediate",
+      "english": "Anna brings it to you all.",
+      "acceptedAnswers": [
+        "Anna bringt ihn euch."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('ihn') comes BEFORE Dative ('euch')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-002",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t90",
+      "tier": "intermediate",
+      "english": "Paul explains you",
+      "acceptedAnswers": [
+        "Paul erklärt Ihnen den Schlüssel."
+      ],
+      "grammarHint": "Pronoun Dative ('Ihnen') comes BEFORE Noun Accusative ('den Schlüssel').",
+      "keyGrammarPoint": "erklären: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t91",
+      "tier": "intermediate",
+      "english": "Anna explains it to you",
+      "acceptedAnswers": [
+        "Anna erklärt ihn Ihnen."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('ihn') comes BEFORE Dative ('Ihnen')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t92",
+      "tier": "intermediate",
+      "english": "Paul lends him the newspaper.",
+      "acceptedAnswers": [
+        "Paul leiht ihm die Zeitung."
+      ],
+      "grammarHint": "Pronoun Dative ('ihm') comes BEFORE Noun Accusative ('die Zeitung').",
+      "keyGrammarPoint": "leihen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-002",
+        "v-a1-c5-001",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t93",
+      "tier": "intermediate",
+      "english": "Anna lends it to him.",
+      "acceptedAnswers": [
+        "Anna leiht sie ihm."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('ihm')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-003",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t94",
+      "tier": "intermediate",
+      "english": "Paul gifts her the newspaper.",
+      "acceptedAnswers": [
+        "Paul schenkt ihr die Zeitung."
+      ],
+      "grammarHint": "Pronoun Dative ('ihr') comes BEFORE Noun Accusative ('die Zeitung').",
+      "keyGrammarPoint": "schenken: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t95",
+      "tier": "intermediate",
+      "english": "Anna gifts it to her.",
+      "acceptedAnswers": [
+        "Anna schenkt sie ihr."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('ihr')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t96",
+      "tier": "intermediate",
+      "english": "Paul shows us the newspaper.",
+      "acceptedAnswers": [
+        "Paul zeigt uns die Zeitung."
+      ],
+      "grammarHint": "Pronoun Dative ('uns') comes BEFORE Noun Accusative ('die Zeitung').",
+      "keyGrammarPoint": "zeigen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t97",
+      "tier": "intermediate",
+      "english": "Anna shows it to us.",
+      "acceptedAnswers": [
+        "Anna zeigt sie uns."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('uns')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-003",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t98",
+      "tier": "intermediate",
+      "english": "Paul delivers you all the newspaper.",
+      "acceptedAnswers": [
+        "Paul liefert euch die Zeitung."
+      ],
+      "grammarHint": "Pronoun Dative ('euch') comes BEFORE Noun Accusative ('die Zeitung').",
+      "keyGrammarPoint": "liefern: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-006",
+        "v-a1-c5-001",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t99",
+      "tier": "intermediate",
+      "english": "Anna delivers it to you all.",
+      "acceptedAnswers": [
+        "Anna liefert sie euch."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('euch')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-003",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t100",
+      "tier": "intermediate",
+      "english": "Paul brings you",
+      "acceptedAnswers": [
+        "Paul bringt Ihnen die Zeitung."
+      ],
+      "grammarHint": "Pronoun Dative ('Ihnen') comes BEFORE Noun Accusative ('die Zeitung').",
+      "keyGrammarPoint": "bringen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t101",
+      "tier": "intermediate",
+      "english": "Anna brings it to you",
+      "acceptedAnswers": [
+        "Anna bringt sie Ihnen."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('Ihnen')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t102",
+      "tier": "intermediate",
+      "english": "Paul explains them the newspaper.",
+      "acceptedAnswers": [
+        "Paul erklärt ihnen die Zeitung."
+      ],
+      "grammarHint": "Pronoun Dative ('ihnen') comes BEFORE Noun Accusative ('die Zeitung').",
+      "keyGrammarPoint": "erklären: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t103",
+      "tier": "intermediate",
+      "english": "Anna explains it to them.",
+      "acceptedAnswers": [
+        "Anna erklärt sie ihnen."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('ihnen')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t104",
+      "tier": "intermediate",
+      "english": "Paul lends her the bag.",
+      "acceptedAnswers": [
+        "Paul leiht ihr die Tasche."
+      ],
+      "grammarHint": "Pronoun Dative ('ihr') comes BEFORE Noun Accusative ('die Tasche').",
+      "keyGrammarPoint": "leihen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t105",
+      "tier": "intermediate",
+      "english": "Anna lends it to her.",
+      "acceptedAnswers": [
+        "Anna leiht sie ihr."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('ihr')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t106",
+      "tier": "intermediate",
+      "english": "Paul gifts us the bag.",
+      "acceptedAnswers": [
+        "Paul schenkt uns die Tasche."
+      ],
+      "grammarHint": "Pronoun Dative ('uns') comes BEFORE Noun Accusative ('die Tasche').",
+      "keyGrammarPoint": "schenken: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t107",
+      "tier": "intermediate",
+      "english": "Anna gifts it to us.",
+      "acceptedAnswers": [
+        "Anna schenkt sie uns."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('uns')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-003",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t108",
+      "tier": "intermediate",
+      "english": "Paul shows you all the bag.",
+      "acceptedAnswers": [
+        "Paul zeigt euch die Tasche."
+      ],
+      "grammarHint": "Pronoun Dative ('euch') comes BEFORE Noun Accusative ('die Tasche').",
+      "keyGrammarPoint": "zeigen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-006",
+        "v-a1-c5-001",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t109",
+      "tier": "intermediate",
+      "english": "Anna shows it to you all.",
+      "acceptedAnswers": [
+        "Anna zeigt sie euch."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('euch')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-003",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t110",
+      "tier": "intermediate",
+      "english": "Paul delivers you",
+      "acceptedAnswers": [
+        "Paul liefert Ihnen die Tasche."
+      ],
+      "grammarHint": "Pronoun Dative ('Ihnen') comes BEFORE Noun Accusative ('die Tasche').",
+      "keyGrammarPoint": "liefern: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t111",
+      "tier": "intermediate",
+      "english": "Anna delivers it to you",
+      "acceptedAnswers": [
+        "Anna liefert sie Ihnen."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('Ihnen')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t112",
+      "tier": "intermediate",
+      "english": "Paul brings them the bag.",
+      "acceptedAnswers": [
+        "Paul bringt ihnen die Tasche."
+      ],
+      "grammarHint": "Pronoun Dative ('ihnen') comes BEFORE Noun Accusative ('die Tasche').",
+      "keyGrammarPoint": "bringen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t113",
+      "tier": "intermediate",
+      "english": "Paul explains me the bag.",
+      "acceptedAnswers": [
+        "Paul erklärt mir die Tasche."
+      ],
+      "grammarHint": "Pronoun Dative ('mir') comes BEFORE Noun Accusative ('die Tasche').",
+      "keyGrammarPoint": "erklären: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t114",
+      "tier": "intermediate",
+      "english": "Anna explains it to me.",
+      "acceptedAnswers": [
+        "Anna erklärt sie mir."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('sie') comes BEFORE Dative ('mir')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-003",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t115",
+      "tier": "intermediate",
+      "english": "Paul lends us the mobile phone.",
+      "acceptedAnswers": [
+        "Paul leiht uns das Handy."
+      ],
+      "grammarHint": "Pronoun Dative ('uns') comes BEFORE Noun Accusative ('das Handy').",
+      "keyGrammarPoint": "leihen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-10-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t116",
+      "tier": "intermediate",
+      "english": "Anna lends it to us.",
+      "acceptedAnswers": [
+        "Anna leiht es uns."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('uns')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-004",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t117",
+      "tier": "intermediate",
+      "english": "Paul gifts you all the mobile phone.",
+      "acceptedAnswers": [
+        "Paul schenkt euch das Handy."
+      ],
+      "grammarHint": "Pronoun Dative ('euch') comes BEFORE Noun Accusative ('das Handy').",
+      "keyGrammarPoint": "schenken: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-006",
+        "v-a1-c5-001",
+        "v-a1-10-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t118",
+      "tier": "intermediate",
+      "english": "Anna gifts it to you all.",
+      "acceptedAnswers": [
+        "Anna schenkt es euch."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('euch')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-004",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t119",
+      "tier": "intermediate",
+      "english": "Paul shows you",
+      "acceptedAnswers": [
+        "Paul zeigt Ihnen das Handy."
+      ],
+      "grammarHint": "Pronoun Dative ('Ihnen') comes BEFORE Noun Accusative ('das Handy').",
+      "keyGrammarPoint": "zeigen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-10-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t120",
+      "tier": "intermediate",
+      "english": "Anna shows it to you",
+      "acceptedAnswers": [
+        "Anna zeigt es Ihnen."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('Ihnen')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-004",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t121",
+      "tier": "intermediate",
+      "english": "Paul delivers them the mobile phone.",
+      "acceptedAnswers": [
+        "Paul liefert ihnen das Handy."
+      ],
+      "grammarHint": "Pronoun Dative ('ihnen') comes BEFORE Noun Accusative ('das Handy').",
+      "keyGrammarPoint": "liefern: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-10-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t122",
+      "tier": "intermediate",
+      "english": "Anna delivers it to them.",
+      "acceptedAnswers": [
+        "Anna liefert es ihnen."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('ihnen')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-004",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t123",
+      "tier": "intermediate",
+      "english": "Paul brings me the mobile phone.",
+      "acceptedAnswers": [
+        "Paul bringt mir das Handy."
+      ],
+      "grammarHint": "Pronoun Dative ('mir') comes BEFORE Noun Accusative ('das Handy').",
+      "keyGrammarPoint": "bringen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-10-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t124",
+      "tier": "intermediate",
+      "english": "Anna brings it to me.",
+      "acceptedAnswers": [
+        "Anna bringt es mir."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('mir')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-020",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t125",
+      "tier": "intermediate",
+      "english": "Paul lends you all the bike.",
+      "acceptedAnswers": [
+        "Paul leiht euch das Fahrrad."
+      ],
+      "grammarHint": "Pronoun Dative ('euch') comes BEFORE Noun Accusative ('das Fahrrad').",
+      "keyGrammarPoint": "leihen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-006",
+        "v-a1-c5-001",
+        "v-a1-07-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t126",
+      "tier": "intermediate",
+      "english": "Anna lends it to you all.",
+      "acceptedAnswers": [
+        "Anna leiht es euch."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('euch')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-004",
+        "v-a1-c1-004",
+        "v-a1-c1-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t127",
+      "tier": "intermediate",
+      "english": "Paul shows them the bike.",
+      "acceptedAnswers": [
+        "Paul zeigt ihnen das Fahrrad."
+      ],
+      "grammarHint": "Pronoun Dative ('ihnen') comes BEFORE Noun Accusative ('das Fahrrad').",
+      "keyGrammarPoint": "zeigen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-07-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t128",
+      "tier": "intermediate",
+      "english": "Paul delivers me the bike.",
+      "acceptedAnswers": [
+        "Paul liefert mir das Fahrrad."
+      ],
+      "grammarHint": "Pronoun Dative ('mir') comes BEFORE Noun Accusative ('das Fahrrad').",
+      "keyGrammarPoint": "liefern: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-07-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t129",
+      "tier": "intermediate",
+      "english": "Anna delivers it to me.",
+      "acceptedAnswers": [
+        "Anna liefert es mir."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('mir')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-007",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t130",
+      "tier": "intermediate",
+      "english": "Paul explains him the bike.",
+      "acceptedAnswers": [
+        "Paul erklärt ihm das Fahrrad."
+      ],
+      "grammarHint": "Pronoun Dative ('ihm') comes BEFORE Noun Accusative ('das Fahrrad').",
+      "keyGrammarPoint": "erklären: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-002",
+        "v-a1-c5-001",
+        "v-a1-07-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t131",
+      "tier": "intermediate",
+      "english": "Anna explains it to him.",
+      "acceptedAnswers": [
+        "Anna erklärt es ihm."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('ihm')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a1-c3-014",
+        "v-a1-c1-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t132",
+      "tier": "intermediate",
+      "english": "Paul gifts them the photo.",
+      "acceptedAnswers": [
+        "Paul schenkt ihnen das Foto."
+      ],
+      "grammarHint": "Pronoun Dative ('ihnen') comes BEFORE Noun Accusative ('das Foto').",
+      "keyGrammarPoint": "schenken: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-06-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t133",
+      "tier": "intermediate",
+      "english": "Anna gifts it to them.",
+      "acceptedAnswers": [
+        "Anna schenkt es ihnen."
+      ],
+      "grammarHint": "When BOTH objects are pronouns, Accusative ('es') comes BEFORE Dative ('ihnen')!",
+      "keyGrammarPoint": "Both pronouns: Akk before Dat",
+      "requiredVocabIds": [
+        "v-a2-c1-005",
+        "v-a1-c1-004",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t134",
+      "tier": "intermediate",
+      "english": "Paul shows me the photo.",
+      "acceptedAnswers": [
+        "Paul zeigt mir das Foto."
+      ],
+      "grammarHint": "Pronoun Dative ('mir') comes BEFORE Noun Accusative ('das Foto').",
+      "keyGrammarPoint": "zeigen: Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-006",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-06-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t135",
+      "tier": "hard",
+      "english": "I advised the man to stay, because the plan was good.",
+      "acceptedAnswers": [
+        "Ich habe dem Mann geraten zu bleiben, denn der Plan war gut."
+      ],
+      "grammarHint": "Past participle of 'raten' is 'geraten' + dative.",
+      "keyGrammarPoint": "raten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a2-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t136",
+      "tier": "hard",
+      "english": "Did you show the man the book yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Mann gestern das Buch gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t137",
+      "tier": "hard",
+      "english": "Anna describes the apartment to the man clearly.",
+      "acceptedAnswers": [
+        "Anna beschreibt dem Mann die Wohnung klar."
+      ],
+      "grammarHint": "'beschreiben' (no ge-) takes Dat + Akk.",
+      "keyGrammarPoint": "beschreiben + Dat + Akk",
+      "requiredVocabIds": [
+        "v-a2-c1-024",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-02-002",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t138",
+      "tier": "hard",
+      "english": "I thank the man for the help and confirm the appointment.",
+      "acceptedAnswers": [
+        "Ich danke dem Mann für die Hilfe und bestätige den Termin."
+      ],
+      "grammarHint": "'danken' (Dat) + 'für' (Akk); 'bestätigen' (Akk).",
+      "keyGrammarPoint": "danken vs bestätigen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t139",
+      "tier": "hard",
+      "english": "Someone is calling Anna, nobody is answering the teacher.",
+      "acceptedAnswers": [
+        "Jemand ruft Anna an, niemand antwortet dem Lehrer."
+      ],
+      "grammarHint": "'anrufen' takes Akk, while 'antworten' takes Dat.",
+      "keyGrammarPoint": "anrufen (Akk) vs antworten (Dat)",
+      "requiredVocabIds": [
+        "v-a2-c1-014",
+        "v-a2-c1-009",
+        "v-a2-c1-032",
+        "v-a2-c1-015",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t140",
+      "tier": "hard",
+      "english": "Some people like the film, many friends like the book.",
+      "acceptedAnswers": [
+        "Einigen Leuten gefällt der Film, manchen Freunden gefällt das Buch."
+      ],
+      "grammarHint": "Dative plural ends in '-n': einigen Leuten, manchen Freunden.",
+      "keyGrammarPoint": "Dativ Plural (-n)",
+      "requiredVocabIds": [
+        "v-a2-c1-017",
+        "v-a1-c5-023",
+        "v-a1-06-040",
+        "v-a1-c5-001",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t141",
+      "tier": "hard",
+      "english": "I am doing it myself and listening to you well! (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich mache es selbst und höre dir gut zu!"
+      ],
+      "grammarHint": "'selbst' = myself; 'zuhören' takes dative 'dir'.",
+      "keyGrammarPoint": "selbst + zuhören",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-042",
+        "v-a1-c1-004",
+        "v-a2-c1-019",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t142",
+      "tier": "hard",
+      "english": "Paul reports to the man about the trip and advises the man to wait.",
+      "acceptedAnswers": [
+        "Paul berichtet dem Mann über die Reise und rät dem Mann zu warten."
+      ],
+      "grammarHint": "'berichten + Dat' and 'raten + Dat'.",
+      "keyGrammarPoint": "berichten / raten",
+      "requiredVocabIds": [
+        "v-a2-c1-023",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c6-013",
+        "v-a1-07-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t143",
+      "tier": "hard",
+      "english": "We talk with the man and discuss the problem.",
+      "acceptedAnswers": [
+        "Wir reden mit dem Mann und diskutieren das Problem."
+      ],
+      "grammarHint": "'reden mit + Dat'.",
+      "keyGrammarPoint": "reden mit",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-c1-028",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t144",
+      "tier": "hard",
+      "english": "Did you show the man the key yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Mann gestern den Schlüssel gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t145",
+      "tier": "hard",
+      "english": "Did you show the man the newspaper yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Mann gestern die Zeitung gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t146",
+      "tier": "hard",
+      "english": "Did you show the man the bag yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Mann gestern die Tasche gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t147",
+      "tier": "hard",
+      "english": "Did you show the man the mobile phone yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Mann gestern das Handy gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t148",
+      "tier": "hard",
+      "english": "Did you show the man the bike yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Mann gestern das Fahrrad gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t149",
+      "tier": "hard",
+      "english": "I advised the woman to stay, because the plan was good.",
+      "acceptedAnswers": [
+        "Ich habe der Frau geraten zu bleiben, denn der Plan war gut."
+      ],
+      "grammarHint": "Past participle of 'raten' is 'geraten' + dative.",
+      "keyGrammarPoint": "raten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a2-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t150",
+      "tier": "hard",
+      "english": "Did you show the woman the book yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie der Frau gestern das Buch gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t151",
+      "tier": "hard",
+      "english": "Paul describes the apartment to the woman clearly.",
+      "acceptedAnswers": [
+        "Paul beschreibt der Frau die Wohnung klar."
+      ],
+      "grammarHint": "'beschreiben' (no ge-) takes Dat + Akk.",
+      "keyGrammarPoint": "beschreiben + Dat + Akk",
+      "requiredVocabIds": [
+        "v-a2-c1-024",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-02-002",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t152",
+      "tier": "hard",
+      "english": "I thank the woman for the help and confirm the appointment.",
+      "acceptedAnswers": [
+        "Ich danke der Frau für die Hilfe und bestätige den Termin."
+      ],
+      "grammarHint": "'danken' (Dat) + 'für' (Akk); 'bestätigen' (Akk).",
+      "keyGrammarPoint": "danken vs bestätigen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t153",
+      "tier": "hard",
+      "english": "Someone is calling Paul, nobody is answering the teacher.",
+      "acceptedAnswers": [
+        "Jemand ruft Paul an, niemand antwortet dem Lehrer."
+      ],
+      "grammarHint": "'anrufen' takes Akk, while 'antworten' takes Dat.",
+      "keyGrammarPoint": "anrufen (Akk) vs antworten (Dat)",
+      "requiredVocabIds": [
+        "v-a2-c1-014",
+        "v-a2-c1-009",
+        "v-a2-c1-032",
+        "v-a2-c1-015",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t154",
+      "tier": "hard",
+      "english": "Paul reports to the woman about the trip and advises the woman to wait.",
+      "acceptedAnswers": [
+        "Paul berichtet der Frau über die Reise und rät der Frau zu warten."
+      ],
+      "grammarHint": "'berichten + Dat' and 'raten + Dat'.",
+      "keyGrammarPoint": "berichten / raten",
+      "requiredVocabIds": [
+        "v-a2-c1-023",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c6-013",
+        "v-a1-07-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t155",
+      "tier": "hard",
+      "english": "We talk with the woman and discuss the problem.",
+      "acceptedAnswers": [
+        "Wir reden mit der Frau und diskutieren das Problem."
+      ],
+      "grammarHint": "'reden mit + Dat'.",
+      "keyGrammarPoint": "reden mit",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-c1-028",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t156",
+      "tier": "hard",
+      "english": "Did you show the woman the key yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie der Frau gestern den Schlüssel gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t157",
+      "tier": "hard",
+      "english": "Did you show the woman the newspaper yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie der Frau gestern die Zeitung gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t158",
+      "tier": "hard",
+      "english": "Did you show the woman the bag yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie der Frau gestern die Tasche gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t159",
+      "tier": "hard",
+      "english": "Did you show the woman the mobile phone yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie der Frau gestern das Handy gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t160",
+      "tier": "hard",
+      "english": "Did you show the woman the bike yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie der Frau gestern das Fahrrad gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t161",
+      "tier": "hard",
+      "english": "I advised the child to stay, because the plan was good.",
+      "acceptedAnswers": [
+        "Ich habe dem Kind geraten zu bleiben, denn der Plan war gut."
+      ],
+      "grammarHint": "Past participle of 'raten' is 'geraten' + dative.",
+      "keyGrammarPoint": "raten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a2-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t162",
+      "tier": "hard",
+      "english": "Did you show the child the book yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Kind gestern das Buch gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t163",
+      "tier": "hard",
+      "english": "Lisa describes the apartment to the child clearly.",
+      "acceptedAnswers": [
+        "Lisa beschreibt dem Kind die Wohnung klar."
+      ],
+      "grammarHint": "'beschreiben' (no ge-) takes Dat + Akk.",
+      "keyGrammarPoint": "beschreiben + Dat + Akk",
+      "requiredVocabIds": [
+        "v-a2-c1-024",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-02-002",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t164",
+      "tier": "hard",
+      "english": "I thank the child for the help and confirm the appointment.",
+      "acceptedAnswers": [
+        "Ich danke dem Kind für die Hilfe und bestätige den Termin."
+      ],
+      "grammarHint": "'danken' (Dat) + 'für' (Akk); 'bestätigen' (Akk).",
+      "keyGrammarPoint": "danken vs bestätigen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t165",
+      "tier": "hard",
+      "english": "Someone is calling Lisa, nobody is answering the teacher.",
+      "acceptedAnswers": [
+        "Jemand ruft Lisa an, niemand antwortet dem Lehrer."
+      ],
+      "grammarHint": "'anrufen' takes Akk, while 'antworten' takes Dat.",
+      "keyGrammarPoint": "anrufen (Akk) vs antworten (Dat)",
+      "requiredVocabIds": [
+        "v-a2-c1-014",
+        "v-a2-c1-009",
+        "v-a2-c1-032",
+        "v-a2-c1-015",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t166",
+      "tier": "hard",
+      "english": "Paul reports to the child about the trip and advises the child to wait.",
+      "acceptedAnswers": [
+        "Paul berichtet dem Kind über die Reise und rät dem Kind zu warten."
+      ],
+      "grammarHint": "'berichten + Dat' and 'raten + Dat'.",
+      "keyGrammarPoint": "berichten / raten",
+      "requiredVocabIds": [
+        "v-a2-c1-023",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c6-013",
+        "v-a1-07-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t167",
+      "tier": "hard",
+      "english": "We talk with the child and discuss the problem.",
+      "acceptedAnswers": [
+        "Wir reden mit dem Kind und diskutieren das Problem."
+      ],
+      "grammarHint": "'reden mit + Dat'.",
+      "keyGrammarPoint": "reden mit",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-c1-028",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t168",
+      "tier": "hard",
+      "english": "Did you show the child the key yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Kind gestern den Schlüssel gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t169",
+      "tier": "hard",
+      "english": "Did you show the child the newspaper yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Kind gestern die Zeitung gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t170",
+      "tier": "hard",
+      "english": "Did you show the child the bag yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Kind gestern die Tasche gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t171",
+      "tier": "hard",
+      "english": "Did you show the child the mobile phone yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Kind gestern das Handy gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t172",
+      "tier": "hard",
+      "english": "Did you show the child the bike yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie dem Kind gestern das Fahrrad gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t173",
+      "tier": "hard",
+      "english": "I advised my friend to stay, because the plan was good.",
+      "acceptedAnswers": [
+        "Ich habe meinem Freund geraten zu bleiben, denn der Plan war gut."
+      ],
+      "grammarHint": "Past participle of 'raten' is 'geraten' + dative.",
+      "keyGrammarPoint": "raten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a2-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t174",
+      "tier": "hard",
+      "english": "Did you show my friend the book yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meinem Freund gestern das Buch gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t175",
+      "tier": "hard",
+      "english": "Lukas describes the apartment to my friend clearly.",
+      "acceptedAnswers": [
+        "Lukas beschreibt meinem Freund die Wohnung klar."
+      ],
+      "grammarHint": "'beschreiben' (no ge-) takes Dat + Akk.",
+      "keyGrammarPoint": "beschreiben + Dat + Akk",
+      "requiredVocabIds": [
+        "v-a2-c1-024",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c5-001",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t176",
+      "tier": "hard",
+      "english": "I thank my friend for the help and confirm the appointment.",
+      "acceptedAnswers": [
+        "Ich danke meinem Freund für die Hilfe und bestätige den Termin."
+      ],
+      "grammarHint": "'danken' (Dat) + 'für' (Akk); 'bestätigen' (Akk).",
+      "keyGrammarPoint": "danken vs bestätigen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t177",
+      "tier": "hard",
+      "english": "Someone is calling Lukas, nobody is answering the teacher.",
+      "acceptedAnswers": [
+        "Jemand ruft Lukas an, niemand antwortet dem Lehrer."
+      ],
+      "grammarHint": "'anrufen' takes Akk, while 'antworten' takes Dat.",
+      "keyGrammarPoint": "anrufen (Akk) vs antworten (Dat)",
+      "requiredVocabIds": [
+        "v-a2-c1-014",
+        "v-a2-c1-009",
+        "v-a2-c1-032",
+        "v-a2-c1-015",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t178",
+      "tier": "hard",
+      "english": "Paul reports to my friend about the trip and advises my friend to wait.",
+      "acceptedAnswers": [
+        "Paul berichtet meinem Freund über die Reise und rät meinem Freund zu warten."
+      ],
+      "grammarHint": "'berichten + Dat' and 'raten + Dat'.",
+      "keyGrammarPoint": "berichten / raten",
+      "requiredVocabIds": [
+        "v-a2-c1-023",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c6-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t179",
+      "tier": "hard",
+      "english": "We talk with my friend and discuss the problem.",
+      "acceptedAnswers": [
+        "Wir reden mit meinem Freund und diskutieren das Problem."
+      ],
+      "grammarHint": "'reden mit + Dat'.",
+      "keyGrammarPoint": "reden mit",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-c1-028",
+        "v-a1-c4-023",
+        "v-a1-c5-007",
+        "v-a1-06-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t180",
+      "tier": "hard",
+      "english": "Did you show my friend the key yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meinem Freund gestern den Schlüssel gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t181",
+      "tier": "hard",
+      "english": "Did you show my friend the newspaper yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meinem Freund gestern die Zeitung gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t182",
+      "tier": "hard",
+      "english": "Did you show my friend the bag yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meinem Freund gestern die Tasche gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t183",
+      "tier": "hard",
+      "english": "Did you show my friend the mobile phone yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meinem Freund gestern das Handy gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t184",
+      "tier": "hard",
+      "english": "Did you show my friend the bike yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meinem Freund gestern das Fahrrad gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t185",
+      "tier": "hard",
+      "english": "I advised my sister to stay, because the plan was good.",
+      "acceptedAnswers": [
+        "Ich habe meiner Schwester geraten zu bleiben, denn der Plan war gut."
+      ],
+      "grammarHint": "Past participle of 'raten' is 'geraten' + dative.",
+      "keyGrammarPoint": "raten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a2-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t186",
+      "tier": "hard",
+      "english": "Did you show my sister the book yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meiner Schwester gestern das Buch gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t187",
+      "tier": "hard",
+      "english": "Sara describes the apartment to my sister clearly.",
+      "acceptedAnswers": [
+        "Sara beschreibt meiner Schwester die Wohnung klar."
+      ],
+      "grammarHint": "'beschreiben' (no ge-) takes Dat + Akk.",
+      "keyGrammarPoint": "beschreiben + Dat + Akk",
+      "requiredVocabIds": [
+        "v-a2-c1-024",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c5-001",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t188",
+      "tier": "hard",
+      "english": "I thank my sister for the help and confirm the appointment.",
+      "acceptedAnswers": [
+        "Ich danke meiner Schwester für die Hilfe und bestätige den Termin."
+      ],
+      "grammarHint": "'danken' (Dat) + 'für' (Akk); 'bestätigen' (Akk).",
+      "keyGrammarPoint": "danken vs bestätigen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t189",
+      "tier": "hard",
+      "english": "Someone is calling Sara, nobody is answering the teacher.",
+      "acceptedAnswers": [
+        "Jemand ruft Sara an, niemand antwortet dem Lehrer."
+      ],
+      "grammarHint": "'anrufen' takes Akk, while 'antworten' takes Dat.",
+      "keyGrammarPoint": "anrufen (Akk) vs antworten (Dat)",
+      "requiredVocabIds": [
+        "v-a2-c1-014",
+        "v-a2-c1-009",
+        "v-a2-c1-032",
+        "v-a2-c1-015",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t190",
+      "tier": "hard",
+      "english": "Paul reports to my sister about the trip and advises my sister to wait.",
+      "acceptedAnswers": [
+        "Paul berichtet meiner Schwester über die Reise und rät meiner Schwester zu warten."
+      ],
+      "grammarHint": "'berichten + Dat' and 'raten + Dat'.",
+      "keyGrammarPoint": "berichten / raten",
+      "requiredVocabIds": [
+        "v-a2-c1-023",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c6-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t191",
+      "tier": "hard",
+      "english": "We talk with my sister and discuss the problem.",
+      "acceptedAnswers": [
+        "Wir reden mit meiner Schwester und diskutieren das Problem."
+      ],
+      "grammarHint": "'reden mit + Dat'.",
+      "keyGrammarPoint": "reden mit",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-c1-028",
+        "v-a1-c4-023",
+        "v-a1-c5-007",
+        "v-a1-03-043"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t192",
+      "tier": "hard",
+      "english": "Did you show my sister the key yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meiner Schwester gestern den Schlüssel gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t193",
+      "tier": "hard",
+      "english": "Did you show my sister the newspaper yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meiner Schwester gestern die Zeitung gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t194",
+      "tier": "hard",
+      "english": "Did you show my sister the bag yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meiner Schwester gestern die Tasche gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t195",
+      "tier": "hard",
+      "english": "Did you show my sister the mobile phone yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meiner Schwester gestern das Handy gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t196",
+      "tier": "hard",
+      "english": "Did you show my sister the bike yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie meiner Schwester gestern das Fahrrad gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t197",
+      "tier": "hard",
+      "english": "I advised our teacher to stay, because the plan was good.",
+      "acceptedAnswers": [
+        "Ich habe unserem Lehrer geraten zu bleiben, denn der Plan war gut."
+      ],
+      "grammarHint": "Past participle of 'raten' is 'geraten' + dative.",
+      "keyGrammarPoint": "raten + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-009",
+        "v-a1-05-013",
+        "v-a2-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t198",
+      "tier": "hard",
+      "english": "Did you show our teacher the book yesterday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie unserem Lehrer gestern das Buch gezeigt?"
+      ],
+      "grammarHint": "Dative object before time ('gestern') or right after subject.",
+      "keyGrammarPoint": "Perfekt + Dativ + Akkusativ",
+      "requiredVocabIds": [
+        "v-a2-c1-035",
+        "v-a1-c1-003",
+        "v-a1-c5-009",
+        "v-a1-05-013",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t199",
+      "tier": "hard",
+      "english": "Tom describes the apartment to our teacher clearly.",
+      "acceptedAnswers": [
+        "Tom beschreibt unserem Lehrer die Wohnung klar."
+      ],
+      "grammarHint": "'beschreiben' (no ge-) takes Dat + Akk.",
+      "keyGrammarPoint": "beschreiben + Dat + Akk",
+      "requiredVocabIds": [
+        "v-a2-c1-024",
+        "v-a1-c5-009",
+        "v-a1-05-013",
+        "v-a1-c5-001",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    },
+    {
+      "id": "a2-c1-t200",
+      "tier": "hard",
+      "english": "I thank our teacher for the help and confirm the appointment.",
+      "acceptedAnswers": [
+        "Ich danke unserem Lehrer für die Hilfe und bestätige den Termin."
+      ],
+      "grammarHint": "'danken' (Dat) + 'für' (Akk); 'bestätigen' (Akk).",
+      "keyGrammarPoint": "danken vs bestätigen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c5-009",
+        "v-a1-05-013",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c6",
+        "a2-c1"
+      ]
+    }
+  ]
+}

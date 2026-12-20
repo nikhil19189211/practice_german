@@ -1,0 +1,4310 @@
+{
+  "id": "a1-c2",
+  "level": "A1",
+  "kind": "concept",
+  "order": 2,
+  "titleDe": "Konzept 2: Hilfs- & Kernverben",
+  "titleEn": "Auxiliary & Core Verbs (Präsens)",
+  "description": "Present tense of haben and sein, plus regular and common stem-changing verbs (essen, fahren, sprechen).",
+  "goetheFocus": "haben, sein, Präsens conjugation & vowel stem changes",
+  "vocab": [
+    {
+      "id": "v-a1-c2-001",
+      "article": "",
+      "word": "werden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to become / will",
+      "exampleDe": "Ich werde gern.",
+      "exampleEn": "I like to become / will.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "werde"
+    },
+    {
+      "id": "v-a1-c2-002",
+      "article": "",
+      "word": "tun",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to do / put",
+      "exampleDe": "Ich tue gern.",
+      "exampleEn": "I like to do / put.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "tue"
+    },
+    {
+      "id": "v-a1-c2-003",
+      "article": "",
+      "word": "sagen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to say",
+      "exampleDe": "Ich sage gern.",
+      "exampleEn": "I like to say.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "sage"
+    },
+    {
+      "id": "v-a1-c2-004",
+      "article": "",
+      "word": "sprechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to speak",
+      "exampleDe": "Ich spreche gern.",
+      "exampleEn": "I like to speak.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "spreche"
+    },
+    {
+      "id": "v-a1-c2-005",
+      "article": "",
+      "word": "essen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to eat",
+      "exampleDe": "Ich esse gern.",
+      "exampleEn": "I like to eat.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "esse"
+    },
+    {
+      "id": "v-a1-c2-006",
+      "article": "",
+      "word": "trinken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to drink",
+      "exampleDe": "Ich trinke gern.",
+      "exampleEn": "I like to drink.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "trinke"
+    },
+    {
+      "id": "v-a1-c2-007",
+      "article": "",
+      "word": "fahren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to drive / travel",
+      "exampleDe": "Ich fahre gern.",
+      "exampleEn": "I like to drive / travel.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "fahre"
+    },
+    {
+      "id": "v-a1-c2-008",
+      "article": "",
+      "word": "lesen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to read",
+      "exampleDe": "Ich lese gern.",
+      "exampleEn": "I like to read.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "lese"
+    },
+    {
+      "id": "v-a1-c2-009",
+      "article": "",
+      "word": "schreiben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to write",
+      "exampleDe": "Ich schreibe gern.",
+      "exampleEn": "I like to write.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schreibe"
+    },
+    {
+      "id": "v-a1-c2-010",
+      "article": "",
+      "word": "sehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to see",
+      "exampleDe": "Ich sehe gern.",
+      "exampleEn": "I like to see.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "sehe"
+    },
+    {
+      "id": "v-a1-c2-011",
+      "article": "",
+      "word": "hören",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to hear / listen",
+      "exampleDe": "Ich höre gern.",
+      "exampleEn": "I like to hear / listen.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "höre"
+    },
+    {
+      "id": "v-a1-c2-012",
+      "article": "",
+      "word": "geben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to give",
+      "exampleDe": "Ich gebe gern.",
+      "exampleEn": "I like to give.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "gebe"
+    },
+    {
+      "id": "v-a1-c2-013",
+      "article": "",
+      "word": "nehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to take",
+      "exampleDe": "Ich nehme gern.",
+      "exampleEn": "I like to take.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "nehme"
+    },
+    {
+      "id": "v-a1-c2-014",
+      "article": "",
+      "word": "finden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to find",
+      "exampleDe": "Ich finde gern.",
+      "exampleEn": "I like to find.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "finde"
+    },
+    {
+      "id": "v-a1-c2-015",
+      "article": "",
+      "word": "wissen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to know (fact)",
+      "exampleDe": "Ich weiß es.",
+      "exampleEn": "I know it.",
+      "clozeDe": "Ich ___ es.",
+      "clozeAnswer": "weiß"
+    },
+    {
+      "id": "v-a1-c2-016",
+      "article": "",
+      "word": "leben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to live / be alive",
+      "exampleDe": "Ich lebe gern.",
+      "exampleEn": "I like to live / be alive.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "lebe"
+    },
+    {
+      "id": "v-a1-c2-017",
+      "article": "",
+      "word": "wohnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to live / reside",
+      "exampleDe": "Ich wohne gern.",
+      "exampleEn": "I like to live / reside.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "wohne"
+    },
+    {
+      "id": "v-a1-c2-018",
+      "article": "",
+      "word": "lernen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to learn",
+      "exampleDe": "Ich lerne gern.",
+      "exampleEn": "I like to learn.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "lerne"
+    },
+    {
+      "id": "v-a1-c2-019",
+      "article": "",
+      "word": "arbeiten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to work",
+      "exampleDe": "Ich arbeite gern.",
+      "exampleEn": "I like to work.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "arbeite"
+    },
+    {
+      "id": "v-a1-c2-020",
+      "article": "",
+      "word": "helfen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to help",
+      "exampleDe": "Ich helfe gern.",
+      "exampleEn": "I like to help.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "helfe"
+    },
+    {
+      "id": "v-a1-c2-021",
+      "article": "",
+      "word": "brauchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to need",
+      "exampleDe": "Ich brauche gern.",
+      "exampleEn": "I like to need.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "brauche"
+    },
+    {
+      "id": "v-a1-c2-022",
+      "article": "",
+      "word": "schlafen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sleep",
+      "exampleDe": "Ich schlafe gern.",
+      "exampleEn": "I like to sleep.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schlafe"
+    },
+    {
+      "id": "v-a1-c2-023",
+      "article": "",
+      "word": "laufen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to run / walk",
+      "exampleDe": "Ich laufe gern.",
+      "exampleEn": "I like to run / walk.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "laufe"
+    },
+    {
+      "id": "v-a1-c2-024",
+      "article": "",
+      "word": "bleiben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stay / remain",
+      "exampleDe": "Ich bleibe gern.",
+      "exampleEn": "I like to stay / remain.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bleibe"
+    },
+    {
+      "id": "v-a1-c2-025",
+      "article": "",
+      "word": "liegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to lie / be located",
+      "exampleDe": "Ich liege gern.",
+      "exampleEn": "I like to lie / be located.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "liege"
+    },
+    {
+      "id": "v-a1-c2-026",
+      "article": "",
+      "word": "stehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stand",
+      "exampleDe": "Ich stehe gern.",
+      "exampleEn": "I like to stand.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "stehe"
+    },
+    {
+      "id": "v-a1-c2-027",
+      "article": "",
+      "word": "sitzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sit",
+      "exampleDe": "Ich sitze gern.",
+      "exampleEn": "I like to sit.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "sitze"
+    },
+    {
+      "id": "v-a1-c2-028",
+      "article": "",
+      "word": "legen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to lay / put flat",
+      "exampleDe": "Ich lege gern.",
+      "exampleEn": "I like to lay / put flat.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "lege"
+    },
+    {
+      "id": "v-a1-c2-029",
+      "article": "",
+      "word": "stellen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to place / put upright",
+      "exampleDe": "Ich stelle gern.",
+      "exampleEn": "I like to place / put upright.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "stelle"
+    },
+    {
+      "id": "v-a1-c2-030",
+      "article": "die",
+      "word": "Vorsicht",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "caution / carefulness",
+      "exampleDe": "Ich kenne Vorsicht.",
+      "exampleEn": "I know caution / carefulness.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Vorsicht"
+    },
+    {
+      "id": "v-a1-c2-031",
+      "article": "das",
+      "word": "Problem",
+      "plural": "die Probleme",
+      "partOfSpeech": "Nomen",
+      "english": "problem",
+      "exampleDe": "Ich kenne Problem.",
+      "exampleEn": "I know problem.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Problem"
+    },
+    {
+      "id": "v-a1-c2-032",
+      "article": "die",
+      "word": "Ordnung",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "order",
+      "exampleDe": "Ich kenne Ordnung.",
+      "exampleEn": "I know order.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Ordnung"
+    },
+    {
+      "id": "v-a1-c2-033",
+      "article": "der",
+      "word": "Bogen",
+      "plural": "die Bogen",
+      "partOfSpeech": "Nomen",
+      "english": "sheet / answer sheet",
+      "exampleDe": "Ich kenne Bogen.",
+      "exampleEn": "I know sheet / answer sheet.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Bogen"
+    },
+    {
+      "id": "v-a1-c2-034",
+      "article": "die",
+      "word": "Aussage",
+      "plural": "die Aussagen",
+      "partOfSpeech": "Nomen",
+      "english": "statement",
+      "exampleDe": "Ich kenne Aussage.",
+      "exampleEn": "I know statement.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Aussage"
+    },
+    {
+      "id": "v-a1-c2-035",
+      "article": "das",
+      "word": "Ergebnis",
+      "plural": "die Ergebnisse",
+      "partOfSpeech": "Nomen",
+      "english": "result",
+      "exampleDe": "Ich kenne Ergebnis.",
+      "exampleEn": "I know result.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Ergebnis"
+    },
+    {
+      "id": "v-a1-c2-036",
+      "article": "der",
+      "word": "Schluss",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "end / conclusion",
+      "exampleDe": "Ich kenne Schluss.",
+      "exampleEn": "I know end / conclusion.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Schluss"
+    },
+    {
+      "id": "v-a1-c2-037",
+      "article": "der",
+      "word": "Anfang",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "beginning",
+      "exampleDe": "Ich kenne Anfang.",
+      "exampleEn": "I know beginning.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Anfang"
+    },
+    {
+      "id": "v-a1-c2-038",
+      "article": "das",
+      "word": "Ende",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "end",
+      "exampleDe": "Ich kenne Ende.",
+      "exampleEn": "I know end.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Ende"
+    },
+    {
+      "id": "v-a1-c2-039",
+      "article": "",
+      "word": "Achtung",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "attention / caution",
+      "exampleDe": "Ich kenne Achtung.",
+      "exampleEn": "I know attention / caution.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Achtung"
+    },
+    {
+      "id": "v-a1-c2-040",
+      "article": "",
+      "word": "gültig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "valid",
+      "exampleDe": "Es ist gültig.",
+      "exampleEn": "It is valid.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "gültig"
+    },
+    {
+      "id": "v-a1-c2-041",
+      "article": "",
+      "word": "circa",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "approximately",
+      "exampleDe": "Paul kommt circa.",
+      "exampleEn": "Paul comes (approximately).",
+      "clozeDe": "Paul kommt ___.",
+      "clozeAnswer": "circa"
+    },
+    {
+      "id": "v-a1-c2-042",
+      "article": "",
+      "word": "reparieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to repair",
+      "exampleDe": "Ich repariere gern.",
+      "exampleEn": "I like to repair.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "repariere"
+    },
+    {
+      "id": "v-a1-c2-043",
+      "article": "die",
+      "word": "Reparatur",
+      "plural": "die Reparaturen",
+      "partOfSpeech": "Nomen",
+      "english": "repair",
+      "exampleDe": "Ich kenne Reparatur.",
+      "exampleEn": "I know repair.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Reparatur"
+    },
+    {
+      "id": "v-a1-c2-044",
+      "article": "",
+      "word": "eilig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "urgent / in a hurry",
+      "exampleDe": "Es ist eilig.",
+      "exampleEn": "It is urgent / in a hurry.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "eilig"
+    },
+    {
+      "id": "v-a1-c2-045",
+      "article": "",
+      "word": "bekannt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "well-known",
+      "exampleDe": "Es ist bekannt.",
+      "exampleEn": "It is well-known.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "bekannt"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-c2-t1",
+      "tier": "easy",
+      "english": "I am learning.",
+      "acceptedAnswers": [
+        "Ich lerne."
+      ],
+      "grammarHint": "1st sg ending '-e'.",
+      "keyGrammarPoint": "Präsens: ich lerne",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t2",
+      "tier": "easy",
+      "english": "Anna is working.",
+      "acceptedAnswers": [
+        "Anna arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t3",
+      "tier": "easy",
+      "english": "Anna sleeps well.",
+      "acceptedAnswers": [
+        "Anna schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t4",
+      "tier": "easy",
+      "english": "Anna runs fast? (no 'fast': Anna runs gladly.)",
+      "acceptedAnswers": [
+        "Anna läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t5",
+      "tier": "easy",
+      "english": "Anna eats gladly.",
+      "acceptedAnswers": [
+        "Anna isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t6",
+      "tier": "easy",
+      "english": "Anna reads gladly.",
+      "acceptedAnswers": [
+        "Anna liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t7",
+      "tier": "easy",
+      "english": "Anna speaks clearly.",
+      "acceptedAnswers": [
+        "Anna spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t8",
+      "tier": "easy",
+      "english": "Anna helps me.",
+      "acceptedAnswers": [
+        "Anna hilft mir."
+      ],
+      "grammarHint": "Stem vowel change e -> i + dative 'mir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t9",
+      "tier": "easy",
+      "english": "Anna sees you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Anna sieht dich."
+      ],
+      "grammarHint": "Stem vowel change e -> ie.",
+      "keyGrammarPoint": "sehen: sieht",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t10",
+      "tier": "easy",
+      "english": "I know it.",
+      "acceptedAnswers": [
+        "Ich weiß es."
+      ],
+      "grammarHint": "Irregular present: 'ich weiß'.",
+      "keyGrammarPoint": "wissen: ich weiß",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t11",
+      "tier": "easy",
+      "english": "You know it. (sg. inf.)",
+      "acceptedAnswers": [
+        "Du weißt es."
+      ],
+      "grammarHint": "Irregular present: 'du weißt'.",
+      "keyGrammarPoint": "wissen: du weißt",
+      "requiredVocabIds": [
+        "v-a1-c1-008",
+        "v-a1-c2-015",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t12",
+      "tier": "easy",
+      "english": "We know it.",
+      "acceptedAnswers": [
+        "Wir wissen es."
+      ],
+      "grammarHint": "Plural stays 'wissen'.",
+      "keyGrammarPoint": "wissen: wir wissen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-015",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t13",
+      "tier": "easy",
+      "english": "Everything? 'Es' is in order.",
+      "acceptedAnswers": [
+        "Es ist bekannt."
+      ],
+      "grammarHint": "Use predicate adjective 'bekannt'.",
+      "keyGrammarPoint": "bekannt",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t14",
+      "tier": "easy",
+      "english": "Paul is working.",
+      "acceptedAnswers": [
+        "Paul arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t15",
+      "tier": "easy",
+      "english": "Paul sleeps well.",
+      "acceptedAnswers": [
+        "Paul schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t16",
+      "tier": "easy",
+      "english": "Paul runs fast? (no 'fast': Paul runs gladly.)",
+      "acceptedAnswers": [
+        "Paul läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t17",
+      "tier": "easy",
+      "english": "Paul eats gladly.",
+      "acceptedAnswers": [
+        "Paul isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t18",
+      "tier": "easy",
+      "english": "Paul reads gladly.",
+      "acceptedAnswers": [
+        "Paul liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t19",
+      "tier": "easy",
+      "english": "Paul speaks clearly.",
+      "acceptedAnswers": [
+        "Paul spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t20",
+      "tier": "easy",
+      "english": "Paul helps me.",
+      "acceptedAnswers": [
+        "Paul hilft mir."
+      ],
+      "grammarHint": "Stem vowel change e -> i + dative 'mir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t21",
+      "tier": "easy",
+      "english": "Paul sees you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Paul sieht dich."
+      ],
+      "grammarHint": "Stem vowel change e -> ie.",
+      "keyGrammarPoint": "sehen: sieht",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t22",
+      "tier": "easy",
+      "english": "Lisa is working.",
+      "acceptedAnswers": [
+        "Lisa arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t23",
+      "tier": "easy",
+      "english": "Lisa sleeps well.",
+      "acceptedAnswers": [
+        "Lisa schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t24",
+      "tier": "easy",
+      "english": "Lisa runs fast? (no 'fast': Lisa runs gladly.)",
+      "acceptedAnswers": [
+        "Lisa läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t25",
+      "tier": "easy",
+      "english": "Lisa eats gladly.",
+      "acceptedAnswers": [
+        "Lisa isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t26",
+      "tier": "easy",
+      "english": "Lisa reads gladly.",
+      "acceptedAnswers": [
+        "Lisa liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t27",
+      "tier": "easy",
+      "english": "Lisa speaks clearly.",
+      "acceptedAnswers": [
+        "Lisa spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t28",
+      "tier": "easy",
+      "english": "Lisa helps me.",
+      "acceptedAnswers": [
+        "Lisa hilft mir."
+      ],
+      "grammarHint": "Stem vowel change e -> i + dative 'mir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t29",
+      "tier": "easy",
+      "english": "Lisa sees you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Lisa sieht dich."
+      ],
+      "grammarHint": "Stem vowel change e -> ie.",
+      "keyGrammarPoint": "sehen: sieht",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t30",
+      "tier": "easy",
+      "english": "Lukas is working.",
+      "acceptedAnswers": [
+        "Lukas arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t31",
+      "tier": "easy",
+      "english": "Lukas sleeps well.",
+      "acceptedAnswers": [
+        "Lukas schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t32",
+      "tier": "easy",
+      "english": "Lukas runs fast? (no 'fast': Lukas runs gladly.)",
+      "acceptedAnswers": [
+        "Lukas läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t33",
+      "tier": "easy",
+      "english": "Lukas eats gladly.",
+      "acceptedAnswers": [
+        "Lukas isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t34",
+      "tier": "easy",
+      "english": "Lukas reads gladly.",
+      "acceptedAnswers": [
+        "Lukas liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t35",
+      "tier": "easy",
+      "english": "Lukas speaks clearly.",
+      "acceptedAnswers": [
+        "Lukas spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t36",
+      "tier": "easy",
+      "english": "Lukas helps me.",
+      "acceptedAnswers": [
+        "Lukas hilft mir."
+      ],
+      "grammarHint": "Stem vowel change e -> i + dative 'mir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t37",
+      "tier": "easy",
+      "english": "Lukas sees you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Lukas sieht dich."
+      ],
+      "grammarHint": "Stem vowel change e -> ie.",
+      "keyGrammarPoint": "sehen: sieht",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t38",
+      "tier": "easy",
+      "english": "Sara is working.",
+      "acceptedAnswers": [
+        "Sara arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t39",
+      "tier": "easy",
+      "english": "Sara sleeps well.",
+      "acceptedAnswers": [
+        "Sara schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t40",
+      "tier": "easy",
+      "english": "Sara runs fast? (no 'fast': Sara runs gladly.)",
+      "acceptedAnswers": [
+        "Sara läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t41",
+      "tier": "easy",
+      "english": "Sara eats gladly.",
+      "acceptedAnswers": [
+        "Sara isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t42",
+      "tier": "easy",
+      "english": "Sara reads gladly.",
+      "acceptedAnswers": [
+        "Sara liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t43",
+      "tier": "easy",
+      "english": "Sara speaks clearly.",
+      "acceptedAnswers": [
+        "Sara spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t44",
+      "tier": "easy",
+      "english": "Sara helps me.",
+      "acceptedAnswers": [
+        "Sara hilft mir."
+      ],
+      "grammarHint": "Stem vowel change e -> i + dative 'mir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t45",
+      "tier": "easy",
+      "english": "Sara sees you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Sara sieht dich."
+      ],
+      "grammarHint": "Stem vowel change e -> ie.",
+      "keyGrammarPoint": "sehen: sieht",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t46",
+      "tier": "easy",
+      "english": "Tom is working.",
+      "acceptedAnswers": [
+        "Tom arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t47",
+      "tier": "easy",
+      "english": "Tom sleeps well.",
+      "acceptedAnswers": [
+        "Tom schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t48",
+      "tier": "easy",
+      "english": "Tom runs fast? (no 'fast': Tom runs gladly.)",
+      "acceptedAnswers": [
+        "Tom läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t49",
+      "tier": "easy",
+      "english": "Tom eats gladly.",
+      "acceptedAnswers": [
+        "Tom isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t50",
+      "tier": "easy",
+      "english": "Tom reads gladly.",
+      "acceptedAnswers": [
+        "Tom liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t51",
+      "tier": "easy",
+      "english": "Tom speaks clearly.",
+      "acceptedAnswers": [
+        "Tom spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t52",
+      "tier": "easy",
+      "english": "Tom helps me.",
+      "acceptedAnswers": [
+        "Tom hilft mir."
+      ],
+      "grammarHint": "Stem vowel change e -> i + dative 'mir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t53",
+      "tier": "easy",
+      "english": "Tom sees you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Tom sieht dich."
+      ],
+      "grammarHint": "Stem vowel change e -> ie.",
+      "keyGrammarPoint": "sehen: sieht",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t54",
+      "tier": "easy",
+      "english": "Maria is working.",
+      "acceptedAnswers": [
+        "Maria arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t55",
+      "tier": "easy",
+      "english": "Maria sleeps well.",
+      "acceptedAnswers": [
+        "Maria schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t56",
+      "tier": "easy",
+      "english": "Maria runs fast? (no 'fast': Maria runs gladly.)",
+      "acceptedAnswers": [
+        "Maria läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t57",
+      "tier": "easy",
+      "english": "Maria eats gladly.",
+      "acceptedAnswers": [
+        "Maria isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t58",
+      "tier": "easy",
+      "english": "Maria reads gladly.",
+      "acceptedAnswers": [
+        "Maria liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t59",
+      "tier": "easy",
+      "english": "Maria speaks clearly.",
+      "acceptedAnswers": [
+        "Maria spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t60",
+      "tier": "easy",
+      "english": "Maria helps me.",
+      "acceptedAnswers": [
+        "Maria hilft mir."
+      ],
+      "grammarHint": "Stem vowel change e -> i + dative 'mir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t61",
+      "tier": "easy",
+      "english": "Maria sees you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Maria sieht dich."
+      ],
+      "grammarHint": "Stem vowel change e -> ie.",
+      "keyGrammarPoint": "sehen: sieht",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t62",
+      "tier": "easy",
+      "english": "Peter is working.",
+      "acceptedAnswers": [
+        "Peter arbeitet."
+      ],
+      "grammarHint": "Stem ending '-t' adds '-et': arbeitet.",
+      "keyGrammarPoint": "Präsens: arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t63",
+      "tier": "easy",
+      "english": "Peter sleeps well.",
+      "acceptedAnswers": [
+        "Peter schläft gut."
+      ],
+      "grammarHint": "Stem-changing verb: schläft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change a -> ä",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t64",
+      "tier": "easy",
+      "english": "Peter runs fast? (no 'fast': Peter runs gladly.)",
+      "acceptedAnswers": [
+        "Peter läuft gern."
+      ],
+      "grammarHint": "Stem-changing verb: läuft (a -> ä).",
+      "keyGrammarPoint": "Stem vowel change au -> äu",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t65",
+      "tier": "easy",
+      "english": "Peter eats gladly.",
+      "acceptedAnswers": [
+        "Peter isst gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie isst.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t66",
+      "tier": "easy",
+      "english": "Peter reads gladly.",
+      "acceptedAnswers": [
+        "Peter liest gern."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie liest.",
+      "keyGrammarPoint": "Stem vowel change e -> ie",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t67",
+      "tier": "easy",
+      "english": "Peter speaks clearly.",
+      "acceptedAnswers": [
+        "Peter spricht klar."
+      ],
+      "grammarHint": "Stem-changing verb: er/sie spricht.",
+      "keyGrammarPoint": "Stem vowel change e -> i",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t68",
+      "tier": "intermediate",
+      "english": "Does Anna speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Anna klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t69",
+      "tier": "intermediate",
+      "english": "Does Anna read well?",
+      "acceptedAnswers": [
+        "Liest Anna gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t70",
+      "tier": "intermediate",
+      "english": "Does Anna drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Anna gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t71",
+      "tier": "intermediate",
+      "english": "Does Anna eat well?",
+      "acceptedAnswers": [
+        "Isst Anna gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t72",
+      "tier": "intermediate",
+      "english": "Does Anna sleep well?",
+      "acceptedAnswers": [
+        "Schläft Anna gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t73",
+      "tier": "intermediate",
+      "english": "Does Anna help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Anna dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t74",
+      "tier": "intermediate",
+      "english": "He gives it to Anna.",
+      "acceptedAnswers": [
+        "Er gibt es Anna."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t75",
+      "tier": "intermediate",
+      "english": "Anna repairs it.",
+      "acceptedAnswers": [
+        "Anna repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t76",
+      "tier": "intermediate",
+      "english": "It is lying. (located horizontally)",
+      "acceptedAnswers": [
+        "Es liegt."
+      ],
+      "grammarHint": "'liegen' = to be lying.",
+      "keyGrammarPoint": "liegen",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c2-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t77",
+      "tier": "intermediate",
+      "english": "It is standing.",
+      "acceptedAnswers": [
+        "Es steht."
+      ],
+      "grammarHint": "'stehen' = to be standing.",
+      "keyGrammarPoint": "stehen",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c2-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t78",
+      "tier": "intermediate",
+      "english": "Does Paul speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Paul klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t79",
+      "tier": "intermediate",
+      "english": "Does Paul read well?",
+      "acceptedAnswers": [
+        "Liest Paul gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t80",
+      "tier": "intermediate",
+      "english": "Does Paul drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Paul gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t81",
+      "tier": "intermediate",
+      "english": "Does Paul eat well?",
+      "acceptedAnswers": [
+        "Isst Paul gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t82",
+      "tier": "intermediate",
+      "english": "Does Paul sleep well?",
+      "acceptedAnswers": [
+        "Schläft Paul gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t83",
+      "tier": "intermediate",
+      "english": "Does Paul help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Paul dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t84",
+      "tier": "intermediate",
+      "english": "He gives it to Paul.",
+      "acceptedAnswers": [
+        "Er gibt es Paul."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t85",
+      "tier": "intermediate",
+      "english": "Paul repairs it.",
+      "acceptedAnswers": [
+        "Paul repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t86",
+      "tier": "intermediate",
+      "english": "Does Lisa speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Lisa klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t87",
+      "tier": "intermediate",
+      "english": "Does Lisa read well?",
+      "acceptedAnswers": [
+        "Liest Lisa gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t88",
+      "tier": "intermediate",
+      "english": "Does Lisa drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Lisa gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t89",
+      "tier": "intermediate",
+      "english": "Does Lisa eat well?",
+      "acceptedAnswers": [
+        "Isst Lisa gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t90",
+      "tier": "intermediate",
+      "english": "Does Lisa sleep well?",
+      "acceptedAnswers": [
+        "Schläft Lisa gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t91",
+      "tier": "intermediate",
+      "english": "Does Lisa help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Lisa dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t92",
+      "tier": "intermediate",
+      "english": "He gives it to Lisa.",
+      "acceptedAnswers": [
+        "Er gibt es Lisa."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t93",
+      "tier": "intermediate",
+      "english": "Lisa repairs it.",
+      "acceptedAnswers": [
+        "Lisa repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t94",
+      "tier": "intermediate",
+      "english": "Does Lukas speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Lukas klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t95",
+      "tier": "intermediate",
+      "english": "Does Lukas read well?",
+      "acceptedAnswers": [
+        "Liest Lukas gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t96",
+      "tier": "intermediate",
+      "english": "Does Lukas drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Lukas gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t97",
+      "tier": "intermediate",
+      "english": "Does Lukas eat well?",
+      "acceptedAnswers": [
+        "Isst Lukas gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t98",
+      "tier": "intermediate",
+      "english": "Does Lukas sleep well?",
+      "acceptedAnswers": [
+        "Schläft Lukas gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t99",
+      "tier": "intermediate",
+      "english": "Does Lukas help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Lukas dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t100",
+      "tier": "intermediate",
+      "english": "He gives it to Lukas.",
+      "acceptedAnswers": [
+        "Er gibt es Lukas."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t101",
+      "tier": "intermediate",
+      "english": "Lukas repairs it.",
+      "acceptedAnswers": [
+        "Lukas repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t102",
+      "tier": "intermediate",
+      "english": "Does Sara speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Sara klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t103",
+      "tier": "intermediate",
+      "english": "Does Sara read well?",
+      "acceptedAnswers": [
+        "Liest Sara gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t104",
+      "tier": "intermediate",
+      "english": "Does Sara drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Sara gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t105",
+      "tier": "intermediate",
+      "english": "Does Sara eat well?",
+      "acceptedAnswers": [
+        "Isst Sara gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t106",
+      "tier": "intermediate",
+      "english": "Does Sara sleep well?",
+      "acceptedAnswers": [
+        "Schläft Sara gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t107",
+      "tier": "intermediate",
+      "english": "Does Sara help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Sara dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t108",
+      "tier": "intermediate",
+      "english": "He gives it to Sara.",
+      "acceptedAnswers": [
+        "Er gibt es Sara."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t109",
+      "tier": "intermediate",
+      "english": "Sara repairs it.",
+      "acceptedAnswers": [
+        "Sara repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t110",
+      "tier": "intermediate",
+      "english": "Does Tom speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Tom klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t111",
+      "tier": "intermediate",
+      "english": "Does Tom read well?",
+      "acceptedAnswers": [
+        "Liest Tom gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t112",
+      "tier": "intermediate",
+      "english": "Does Tom drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Tom gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t113",
+      "tier": "intermediate",
+      "english": "Does Tom eat well?",
+      "acceptedAnswers": [
+        "Isst Tom gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t114",
+      "tier": "intermediate",
+      "english": "Does Tom sleep well?",
+      "acceptedAnswers": [
+        "Schläft Tom gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t115",
+      "tier": "intermediate",
+      "english": "Does Tom help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Tom dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t116",
+      "tier": "intermediate",
+      "english": "He gives it to Tom.",
+      "acceptedAnswers": [
+        "Er gibt es Tom."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t117",
+      "tier": "intermediate",
+      "english": "Tom repairs it.",
+      "acceptedAnswers": [
+        "Tom repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t118",
+      "tier": "intermediate",
+      "english": "Does Maria speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Maria klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t119",
+      "tier": "intermediate",
+      "english": "Does Maria read well?",
+      "acceptedAnswers": [
+        "Liest Maria gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t120",
+      "tier": "intermediate",
+      "english": "Does Maria drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Maria gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t121",
+      "tier": "intermediate",
+      "english": "Does Maria eat well?",
+      "acceptedAnswers": [
+        "Isst Maria gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t122",
+      "tier": "intermediate",
+      "english": "Does Maria sleep well?",
+      "acceptedAnswers": [
+        "Schläft Maria gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t123",
+      "tier": "intermediate",
+      "english": "Does Maria help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Maria dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t124",
+      "tier": "intermediate",
+      "english": "He gives it to Maria.",
+      "acceptedAnswers": [
+        "Er gibt es Maria."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t125",
+      "tier": "intermediate",
+      "english": "Maria repairs it.",
+      "acceptedAnswers": [
+        "Maria repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t126",
+      "tier": "intermediate",
+      "english": "Does Peter speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Peter klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t127",
+      "tier": "intermediate",
+      "english": "Does Peter read well?",
+      "acceptedAnswers": [
+        "Liest Peter gut?"
+      ],
+      "grammarHint": "Stem change e -> ie: liest.",
+      "keyGrammarPoint": "Question + lesen",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t128",
+      "tier": "intermediate",
+      "english": "Does Peter drive gladly?",
+      "acceptedAnswers": [
+        "Fährt Peter gern?"
+      ],
+      "grammarHint": "Stem change a -> ä: fährt.",
+      "keyGrammarPoint": "Question + fahren",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t129",
+      "tier": "intermediate",
+      "english": "Does Peter eat well?",
+      "acceptedAnswers": [
+        "Isst Peter gut?"
+      ],
+      "grammarHint": "Stem change e -> i: isst.",
+      "keyGrammarPoint": "Question + essen",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t130",
+      "tier": "intermediate",
+      "english": "Does Peter sleep well?",
+      "acceptedAnswers": [
+        "Schläft Peter gut?"
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Question + schlafen",
+      "requiredVocabIds": [
+        "v-a1-c2-022",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t131",
+      "tier": "intermediate",
+      "english": "Does Peter help you? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hilft Peter dir?"
+      ],
+      "grammarHint": "'helfen' takes dative 'dir'.",
+      "keyGrammarPoint": "helfen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-020",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t132",
+      "tier": "intermediate",
+      "english": "He gives it to Peter.",
+      "acceptedAnswers": [
+        "Er gibt es Peter."
+      ],
+      "grammarHint": "Dative recipient follows 'es'.",
+      "keyGrammarPoint": "geben + es + Name",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t133",
+      "tier": "intermediate",
+      "english": "Peter repairs it.",
+      "acceptedAnswers": [
+        "Peter repariert es."
+      ],
+      "grammarHint": "Verbs in '-ieren' drop 'ge-' in participle; 3rd sg ends in '-t'.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t134",
+      "tier": "intermediate",
+      "english": "Does Eva speak clearly?",
+      "acceptedAnswers": [
+        "Spricht Eva klar?"
+      ],
+      "grammarHint": "Yes/no question keeps stem vowel change: spricht.",
+      "keyGrammarPoint": "Question + sprechen",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t135",
+      "tier": "hard",
+      "english": "I say it clearly: it is urgent.",
+      "acceptedAnswers": [
+        "Ich sage es klar: es ist eilig."
+      ],
+      "grammarHint": "Statement with colon clause.",
+      "keyGrammarPoint": "sagen + eilig",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c1-004",
+        "v-a1-c1-034",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t136",
+      "tier": "hard",
+      "english": "He finds it good, she finds it bad.",
+      "acceptedAnswers": [
+        "Er findet es gut, sie findet es schlecht."
+      ],
+      "grammarHint": "'finden' takes '-et' after -d.",
+      "keyGrammarPoint": "finden",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-014",
+        "v-a1-c1-004",
+        "v-a1-c1-031",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t137",
+      "tier": "hard",
+      "english": "You all stay, we are going.",
+      "acceptedAnswers": [
+        "Ihr bleibt, wir gehen."
+      ],
+      "grammarHint": "Contrast 2nd pl and 1st pl.",
+      "keyGrammarPoint": "bleiben vs gehen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-024",
+        "v-a1-c1-005",
+        "v-a1-c1-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t138",
+      "tier": "hard",
+      "english": "They know it, we ask them.",
+      "acceptedAnswers": [
+        "Sie wissen es, wir fragen sie."
+      ],
+      "grammarHint": "'wissen' 3rd plural.",
+      "keyGrammarPoint": "wissen + fragen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-015",
+        "v-a1-c1-004",
+        "v-a1-c1-005",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t139",
+      "tier": "hard",
+      "english": "It works? No: It is urgent, please repair it! (formal)",
+      "acceptedAnswers": [
+        "Es ist eilig, bitte reparieren Sie es!"
+      ],
+      "grammarHint": "Formal imperative of 'reparieren'.",
+      "keyGrammarPoint": "reparieren imperative",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044",
+        "v-a1-c1-018",
+        "v-a1-c2-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t140",
+      "tier": "hard",
+      "english": "Hello Lukas, do you see Anna? Yes, she is sitting!",
+      "acceptedAnswers": [
+        "Hallo Lukas, siehst du Anna? Ja, sie sitzt!"
+      ],
+      "grammarHint": "Question + 'sitzen' (stem -tz -> sitzt).",
+      "keyGrammarPoint": "sehen + sitzen",
+      "requiredVocabIds": [
+        "v-a1-c1-014",
+        "v-a1-c2-010",
+        "v-a1-c1-008",
+        "v-a1-c1-015",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t141",
+      "tier": "hard",
+      "english": "Excuse me, do you know it? No, I am asking Paul.",
+      "acceptedAnswers": [
+        "Entschuldigung, wissen Sie es? Nein, ich frage Paul."
+      ],
+      "grammarHint": "Formal 'wissen Sie es?'.",
+      "keyGrammarPoint": "wissen + fragen",
+      "requiredVocabIds": [
+        "v-a1-c1-023",
+        "v-a1-c2-015",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t142",
+      "tier": "hard",
+      "english": "Please help me, Anna, it is urgent!",
+      "acceptedAnswers": [
+        "Bitte helfen Sie mir, Anna, es ist eilig!"
+      ],
+      "grammarHint": "Formal imperative + dative 'mir' + adjective.",
+      "keyGrammarPoint": "helfen + eilig",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-020",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t143",
+      "tier": "hard",
+      "english": "Come gladly, Anna, we are eating.",
+      "acceptedAnswers": [
+        "Komm gern, Anna, wir essen."
+      ],
+      "grammarHint": "Informal imperative + 1st plural.",
+      "keyGrammarPoint": "Imperative + essen",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-033",
+        "v-a1-c1-005",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t144",
+      "tier": "hard",
+      "english": "Anna repairs it, it takes—wait: Anna repairs it well.",
+      "acceptedAnswers": [
+        "Anna repariert es gut."
+      ],
+      "grammarHint": "Regular conjugation of '-ieren' verb.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t145",
+      "tier": "hard",
+      "english": "Please give it to me, Anna! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es mir, Anna!"
+      ],
+      "grammarHint": "Formal imperative with Acc + Dat pronouns.",
+      "keyGrammarPoint": "geben + es + mir",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t146",
+      "tier": "hard",
+      "english": "Listen to me, Anna! (Do you hear me, Anna?)",
+      "acceptedAnswers": [
+        "Hörst du mich, Anna?"
+      ],
+      "grammarHint": "Question with accusative 'mich'.",
+      "keyGrammarPoint": "hören + mich",
+      "requiredVocabIds": [
+        "v-a1-c2-011",
+        "v-a1-c1-008",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t147",
+      "tier": "hard",
+      "english": "Anna speaks clearly, we hear him.",
+      "acceptedAnswers": [
+        "Anna spricht klar, wir hören ihn."
+      ],
+      "grammarHint": "Stem-changing 'spricht' + 'hören ihn'.",
+      "keyGrammarPoint": "sprechen + hören",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-005",
+        "v-a1-c2-011",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t148",
+      "tier": "hard",
+      "english": "Do you see it, Anna? Please tell me! (sg. inf.)",
+      "acceptedAnswers": [
+        "Siehst du es, Anna? Bitte sag es mir!"
+      ],
+      "grammarHint": "Informal imperative 'sag' + 'es mir'.",
+      "keyGrammarPoint": "sehen + sagen",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008",
+        "v-a1-c1-004",
+        "v-a1-c1-018",
+        "v-a1-c2-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t149",
+      "tier": "hard",
+      "english": "Take it, Anna, you need it! (sg. inf.)",
+      "acceptedAnswers": [
+        "Nimm es, Anna, du brauchst es!"
+      ],
+      "grammarHint": "Irregular imperative 'Nimm!' + 'brauchen'.",
+      "keyGrammarPoint": "nimm! + brauchen",
+      "requiredVocabIds": [
+        "v-a1-c2-013",
+        "v-a1-c1-004",
+        "v-a1-c1-008",
+        "v-a1-c2-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t150",
+      "tier": "hard",
+      "english": "Read it clearly, Anna! (sg. inf.)",
+      "acceptedAnswers": [
+        "Lies es klar, Anna!"
+      ],
+      "grammarHint": "Irregular imperative 'Lies!'.",
+      "keyGrammarPoint": "Imperative: lies!",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t151",
+      "tier": "hard",
+      "english": "Eat well, Anna, we are staying! (sg. inf.)",
+      "acceptedAnswers": [
+        "Iss gut, Anna, wir bleiben!"
+      ],
+      "grammarHint": "Irregular imperative 'Iss!'.",
+      "keyGrammarPoint": "Imperative: iss!",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-c1-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t152",
+      "tier": "hard",
+      "english": "Give it to him, Anna, he needs it! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es ihm, Anna, er braucht es!"
+      ],
+      "grammarHint": "Formal 'geben' + Acc/Dat pronoun order.",
+      "keyGrammarPoint": "geben + es + ihm",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t153",
+      "tier": "hard",
+      "english": "Speak clearly, Anna, she hears you! (sg. inf.)",
+      "acceptedAnswers": [
+        "Sprich klar, Anna, sie hört dich!"
+      ],
+      "grammarHint": "Irregular imperative 'Sprich!'.",
+      "keyGrammarPoint": "Imperative: sprich!",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-003",
+        "v-a1-c2-011",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t154",
+      "tier": "hard",
+      "english": "Please help me, Paul, it is urgent!",
+      "acceptedAnswers": [
+        "Bitte helfen Sie mir, Paul, es ist eilig!"
+      ],
+      "grammarHint": "Formal imperative + dative 'mir' + adjective.",
+      "keyGrammarPoint": "helfen + eilig",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-020",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t155",
+      "tier": "hard",
+      "english": "Come gladly, Paul, we are eating.",
+      "acceptedAnswers": [
+        "Komm gern, Paul, wir essen."
+      ],
+      "grammarHint": "Informal imperative + 1st plural.",
+      "keyGrammarPoint": "Imperative + essen",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-033",
+        "v-a1-c1-005",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t156",
+      "tier": "hard",
+      "english": "Paul repairs it, it takes—wait: Paul repairs it well.",
+      "acceptedAnswers": [
+        "Paul repariert es gut."
+      ],
+      "grammarHint": "Regular conjugation of '-ieren' verb.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t157",
+      "tier": "hard",
+      "english": "Please give it to me, Paul! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es mir, Paul!"
+      ],
+      "grammarHint": "Formal imperative with Acc + Dat pronouns.",
+      "keyGrammarPoint": "geben + es + mir",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t158",
+      "tier": "hard",
+      "english": "Listen to me, Paul! (Do you hear me, Paul?)",
+      "acceptedAnswers": [
+        "Hörst du mich, Paul?"
+      ],
+      "grammarHint": "Question with accusative 'mich'.",
+      "keyGrammarPoint": "hören + mich",
+      "requiredVocabIds": [
+        "v-a1-c2-011",
+        "v-a1-c1-008",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t159",
+      "tier": "hard",
+      "english": "Paul speaks clearly, we hear him.",
+      "acceptedAnswers": [
+        "Paul spricht klar, wir hören ihn."
+      ],
+      "grammarHint": "Stem-changing 'spricht' + 'hören ihn'.",
+      "keyGrammarPoint": "sprechen + hören",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-005",
+        "v-a1-c2-011",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t160",
+      "tier": "hard",
+      "english": "Do you see it, Paul? Please tell me! (sg. inf.)",
+      "acceptedAnswers": [
+        "Siehst du es, Paul? Bitte sag es mir!"
+      ],
+      "grammarHint": "Informal imperative 'sag' + 'es mir'.",
+      "keyGrammarPoint": "sehen + sagen",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008",
+        "v-a1-c1-004",
+        "v-a1-c1-018",
+        "v-a1-c2-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t161",
+      "tier": "hard",
+      "english": "Take it, Paul, you need it! (sg. inf.)",
+      "acceptedAnswers": [
+        "Nimm es, Paul, du brauchst es!"
+      ],
+      "grammarHint": "Irregular imperative 'Nimm!' + 'brauchen'.",
+      "keyGrammarPoint": "nimm! + brauchen",
+      "requiredVocabIds": [
+        "v-a1-c2-013",
+        "v-a1-c1-004",
+        "v-a1-c1-008",
+        "v-a1-c2-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t162",
+      "tier": "hard",
+      "english": "Read it clearly, Paul! (sg. inf.)",
+      "acceptedAnswers": [
+        "Lies es klar, Paul!"
+      ],
+      "grammarHint": "Irregular imperative 'Lies!'.",
+      "keyGrammarPoint": "Imperative: lies!",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t163",
+      "tier": "hard",
+      "english": "Eat well, Paul, we are staying! (sg. inf.)",
+      "acceptedAnswers": [
+        "Iss gut, Paul, wir bleiben!"
+      ],
+      "grammarHint": "Irregular imperative 'Iss!'.",
+      "keyGrammarPoint": "Imperative: iss!",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-c1-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t164",
+      "tier": "hard",
+      "english": "Give it to him, Paul, he needs it! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es ihm, Paul, er braucht es!"
+      ],
+      "grammarHint": "Formal 'geben' + Acc/Dat pronoun order.",
+      "keyGrammarPoint": "geben + es + ihm",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t165",
+      "tier": "hard",
+      "english": "Speak clearly, Paul, she hears you! (sg. inf.)",
+      "acceptedAnswers": [
+        "Sprich klar, Paul, sie hört dich!"
+      ],
+      "grammarHint": "Irregular imperative 'Sprich!'.",
+      "keyGrammarPoint": "Imperative: sprich!",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-003",
+        "v-a1-c2-011",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t166",
+      "tier": "hard",
+      "english": "Please help me, Lisa, it is urgent!",
+      "acceptedAnswers": [
+        "Bitte helfen Sie mir, Lisa, es ist eilig!"
+      ],
+      "grammarHint": "Formal imperative + dative 'mir' + adjective.",
+      "keyGrammarPoint": "helfen + eilig",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-020",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t167",
+      "tier": "hard",
+      "english": "Come gladly, Lisa, we are eating.",
+      "acceptedAnswers": [
+        "Komm gern, Lisa, wir essen."
+      ],
+      "grammarHint": "Informal imperative + 1st plural.",
+      "keyGrammarPoint": "Imperative + essen",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-033",
+        "v-a1-c1-005",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t168",
+      "tier": "hard",
+      "english": "Lisa repairs it, it takes—wait: Lisa repairs it well.",
+      "acceptedAnswers": [
+        "Lisa repariert es gut."
+      ],
+      "grammarHint": "Regular conjugation of '-ieren' verb.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t169",
+      "tier": "hard",
+      "english": "Please give it to me, Lisa! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es mir, Lisa!"
+      ],
+      "grammarHint": "Formal imperative with Acc + Dat pronouns.",
+      "keyGrammarPoint": "geben + es + mir",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t170",
+      "tier": "hard",
+      "english": "Listen to me, Lisa! (Do you hear me, Lisa?)",
+      "acceptedAnswers": [
+        "Hörst du mich, Lisa?"
+      ],
+      "grammarHint": "Question with accusative 'mich'.",
+      "keyGrammarPoint": "hören + mich",
+      "requiredVocabIds": [
+        "v-a1-c2-011",
+        "v-a1-c1-008",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t171",
+      "tier": "hard",
+      "english": "Lisa speaks clearly, we hear him.",
+      "acceptedAnswers": [
+        "Lisa spricht klar, wir hören ihn."
+      ],
+      "grammarHint": "Stem-changing 'spricht' + 'hören ihn'.",
+      "keyGrammarPoint": "sprechen + hören",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-005",
+        "v-a1-c2-011",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t172",
+      "tier": "hard",
+      "english": "Do you see it, Lisa? Please tell me! (sg. inf.)",
+      "acceptedAnswers": [
+        "Siehst du es, Lisa? Bitte sag es mir!"
+      ],
+      "grammarHint": "Informal imperative 'sag' + 'es mir'.",
+      "keyGrammarPoint": "sehen + sagen",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008",
+        "v-a1-c1-004",
+        "v-a1-c1-018",
+        "v-a1-c2-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t173",
+      "tier": "hard",
+      "english": "Take it, Lisa, you need it! (sg. inf.)",
+      "acceptedAnswers": [
+        "Nimm es, Lisa, du brauchst es!"
+      ],
+      "grammarHint": "Irregular imperative 'Nimm!' + 'brauchen'.",
+      "keyGrammarPoint": "nimm! + brauchen",
+      "requiredVocabIds": [
+        "v-a1-c2-013",
+        "v-a1-c1-004",
+        "v-a1-c1-008",
+        "v-a1-c2-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t174",
+      "tier": "hard",
+      "english": "Read it clearly, Lisa! (sg. inf.)",
+      "acceptedAnswers": [
+        "Lies es klar, Lisa!"
+      ],
+      "grammarHint": "Irregular imperative 'Lies!'.",
+      "keyGrammarPoint": "Imperative: lies!",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t175",
+      "tier": "hard",
+      "english": "Eat well, Lisa, we are staying! (sg. inf.)",
+      "acceptedAnswers": [
+        "Iss gut, Lisa, wir bleiben!"
+      ],
+      "grammarHint": "Irregular imperative 'Iss!'.",
+      "keyGrammarPoint": "Imperative: iss!",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-c1-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t176",
+      "tier": "hard",
+      "english": "Give it to him, Lisa, he needs it! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es ihm, Lisa, er braucht es!"
+      ],
+      "grammarHint": "Formal 'geben' + Acc/Dat pronoun order.",
+      "keyGrammarPoint": "geben + es + ihm",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t177",
+      "tier": "hard",
+      "english": "Speak clearly, Lisa, she hears you! (sg. inf.)",
+      "acceptedAnswers": [
+        "Sprich klar, Lisa, sie hört dich!"
+      ],
+      "grammarHint": "Irregular imperative 'Sprich!'.",
+      "keyGrammarPoint": "Imperative: sprich!",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-003",
+        "v-a1-c2-011",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t178",
+      "tier": "hard",
+      "english": "Please help me, Lukas, it is urgent!",
+      "acceptedAnswers": [
+        "Bitte helfen Sie mir, Lukas, es ist eilig!"
+      ],
+      "grammarHint": "Formal imperative + dative 'mir' + adjective.",
+      "keyGrammarPoint": "helfen + eilig",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-020",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t179",
+      "tier": "hard",
+      "english": "Come gladly, Lukas, we are eating.",
+      "acceptedAnswers": [
+        "Komm gern, Lukas, wir essen."
+      ],
+      "grammarHint": "Informal imperative + 1st plural.",
+      "keyGrammarPoint": "Imperative + essen",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-033",
+        "v-a1-c1-005",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t180",
+      "tier": "hard",
+      "english": "Lukas repairs it, it takes—wait: Lukas repairs it well.",
+      "acceptedAnswers": [
+        "Lukas repariert es gut."
+      ],
+      "grammarHint": "Regular conjugation of '-ieren' verb.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t181",
+      "tier": "hard",
+      "english": "Please give it to me, Lukas! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es mir, Lukas!"
+      ],
+      "grammarHint": "Formal imperative with Acc + Dat pronouns.",
+      "keyGrammarPoint": "geben + es + mir",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t182",
+      "tier": "hard",
+      "english": "Listen to me, Lukas! (Do you hear me, Lukas?)",
+      "acceptedAnswers": [
+        "Hörst du mich, Lukas?"
+      ],
+      "grammarHint": "Question with accusative 'mich'.",
+      "keyGrammarPoint": "hören + mich",
+      "requiredVocabIds": [
+        "v-a1-c2-011",
+        "v-a1-c1-008",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t183",
+      "tier": "hard",
+      "english": "Lukas speaks clearly, we hear him.",
+      "acceptedAnswers": [
+        "Lukas spricht klar, wir hören ihn."
+      ],
+      "grammarHint": "Stem-changing 'spricht' + 'hören ihn'.",
+      "keyGrammarPoint": "sprechen + hören",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-005",
+        "v-a1-c2-011",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t184",
+      "tier": "hard",
+      "english": "Do you see it, Lukas? Please tell me! (sg. inf.)",
+      "acceptedAnswers": [
+        "Siehst du es, Lukas? Bitte sag es mir!"
+      ],
+      "grammarHint": "Informal imperative 'sag' + 'es mir'.",
+      "keyGrammarPoint": "sehen + sagen",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008",
+        "v-a1-c1-004",
+        "v-a1-c1-018",
+        "v-a1-c2-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t185",
+      "tier": "hard",
+      "english": "Take it, Lukas, you need it! (sg. inf.)",
+      "acceptedAnswers": [
+        "Nimm es, Lukas, du brauchst es!"
+      ],
+      "grammarHint": "Irregular imperative 'Nimm!' + 'brauchen'.",
+      "keyGrammarPoint": "nimm! + brauchen",
+      "requiredVocabIds": [
+        "v-a1-c2-013",
+        "v-a1-c1-004",
+        "v-a1-c1-008",
+        "v-a1-c2-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t186",
+      "tier": "hard",
+      "english": "Read it clearly, Lukas! (sg. inf.)",
+      "acceptedAnswers": [
+        "Lies es klar, Lukas!"
+      ],
+      "grammarHint": "Irregular imperative 'Lies!'.",
+      "keyGrammarPoint": "Imperative: lies!",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t187",
+      "tier": "hard",
+      "english": "Eat well, Lukas, we are staying! (sg. inf.)",
+      "acceptedAnswers": [
+        "Iss gut, Lukas, wir bleiben!"
+      ],
+      "grammarHint": "Irregular imperative 'Iss!'.",
+      "keyGrammarPoint": "Imperative: iss!",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-c1-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t188",
+      "tier": "hard",
+      "english": "Give it to him, Lukas, he needs it! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es ihm, Lukas, er braucht es!"
+      ],
+      "grammarHint": "Formal 'geben' + Acc/Dat pronoun order.",
+      "keyGrammarPoint": "geben + es + ihm",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t189",
+      "tier": "hard",
+      "english": "Speak clearly, Lukas, she hears you! (sg. inf.)",
+      "acceptedAnswers": [
+        "Sprich klar, Lukas, sie hört dich!"
+      ],
+      "grammarHint": "Irregular imperative 'Sprich!'.",
+      "keyGrammarPoint": "Imperative: sprich!",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-003",
+        "v-a1-c2-011",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t190",
+      "tier": "hard",
+      "english": "Please help me, Sara, it is urgent!",
+      "acceptedAnswers": [
+        "Bitte helfen Sie mir, Sara, es ist eilig!"
+      ],
+      "grammarHint": "Formal imperative + dative 'mir' + adjective.",
+      "keyGrammarPoint": "helfen + eilig",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-020",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t191",
+      "tier": "hard",
+      "english": "Come gladly, Sara, we are eating.",
+      "acceptedAnswers": [
+        "Komm gern, Sara, wir essen."
+      ],
+      "grammarHint": "Informal imperative + 1st plural.",
+      "keyGrammarPoint": "Imperative + essen",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-033",
+        "v-a1-c1-005",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t192",
+      "tier": "hard",
+      "english": "Sara repairs it, it takes—wait: Sara repairs it well.",
+      "acceptedAnswers": [
+        "Sara repariert es gut."
+      ],
+      "grammarHint": "Regular conjugation of '-ieren' verb.",
+      "keyGrammarPoint": "reparieren",
+      "requiredVocabIds": [
+        "v-a1-c2-042",
+        "v-a1-c1-004",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t193",
+      "tier": "hard",
+      "english": "Please give it to me, Sara! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es mir, Sara!"
+      ],
+      "grammarHint": "Formal imperative with Acc + Dat pronouns.",
+      "keyGrammarPoint": "geben + es + mir",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t194",
+      "tier": "hard",
+      "english": "Listen to me, Sara! (Do you hear me, Sara?)",
+      "acceptedAnswers": [
+        "Hörst du mich, Sara?"
+      ],
+      "grammarHint": "Question with accusative 'mich'.",
+      "keyGrammarPoint": "hören + mich",
+      "requiredVocabIds": [
+        "v-a1-c2-011",
+        "v-a1-c1-008",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t195",
+      "tier": "hard",
+      "english": "Sara speaks clearly, we hear him.",
+      "acceptedAnswers": [
+        "Sara spricht klar, wir hören ihn."
+      ],
+      "grammarHint": "Stem-changing 'spricht' + 'hören ihn'.",
+      "keyGrammarPoint": "sprechen + hören",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-034",
+        "v-a1-c1-005",
+        "v-a1-c2-011",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t196",
+      "tier": "hard",
+      "english": "Do you see it, Sara? Please tell me! (sg. inf.)",
+      "acceptedAnswers": [
+        "Siehst du es, Sara? Bitte sag es mir!"
+      ],
+      "grammarHint": "Informal imperative 'sag' + 'es mir'.",
+      "keyGrammarPoint": "sehen + sagen",
+      "requiredVocabIds": [
+        "v-a1-c2-010",
+        "v-a1-c1-008",
+        "v-a1-c1-004",
+        "v-a1-c1-018",
+        "v-a1-c2-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t197",
+      "tier": "hard",
+      "english": "Take it, Sara, you need it! (sg. inf.)",
+      "acceptedAnswers": [
+        "Nimm es, Sara, du brauchst es!"
+      ],
+      "grammarHint": "Irregular imperative 'Nimm!' + 'brauchen'.",
+      "keyGrammarPoint": "nimm! + brauchen",
+      "requiredVocabIds": [
+        "v-a1-c2-013",
+        "v-a1-c1-004",
+        "v-a1-c1-008",
+        "v-a1-c2-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t198",
+      "tier": "hard",
+      "english": "Read it clearly, Sara! (sg. inf.)",
+      "acceptedAnswers": [
+        "Lies es klar, Sara!"
+      ],
+      "grammarHint": "Irregular imperative 'Lies!'.",
+      "keyGrammarPoint": "Imperative: lies!",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-004",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t199",
+      "tier": "hard",
+      "english": "Eat well, Sara, we are staying! (sg. inf.)",
+      "acceptedAnswers": [
+        "Iss gut, Sara, wir bleiben!"
+      ],
+      "grammarHint": "Irregular imperative 'Iss!'.",
+      "keyGrammarPoint": "Imperative: iss!",
+      "requiredVocabIds": [
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-c1-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    },
+    {
+      "id": "a1-c2-t200",
+      "tier": "hard",
+      "english": "Give it to him, Sara, he needs it! (formal)",
+      "acceptedAnswers": [
+        "Bitte geben Sie es ihm, Sara, er braucht es!"
+      ],
+      "grammarHint": "Formal 'geben' + Acc/Dat pronoun order.",
+      "keyGrammarPoint": "geben + es + ihm",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2"
+      ]
+    }
+  ]
+}

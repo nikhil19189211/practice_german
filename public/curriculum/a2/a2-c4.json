@@ -1,0 +1,4763 @@
+{
+  "id": "a2-c4",
+  "level": "A2",
+  "kind": "concept",
+  "order": 4,
+  "titleDe": "Konzept 4: Vergangenheit & Zukunft",
+  "titleEn": "Past & Future Forms",
+  "description": "Full Perfekt coverage, Präteritum of modal verbs (konnte, musste, wollte), and Futur I (werden + infinitive).",
+  "goetheFocus": "Perfekt irregular/separable, Präteritum modals & Futur I",
+  "vocab": [
+    {
+      "id": "v-a2-c4-001",
+      "article": "",
+      "word": "damals",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "back then",
+      "exampleDe": "Wir arbeiten damals in Berlin.",
+      "exampleEn": "We work (back then) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "damals"
+    },
+    {
+      "id": "v-a2-c4-002",
+      "article": "",
+      "word": "vorgestern",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "the day before yesterday",
+      "exampleDe": "Wir arbeiten vorgestern in Berlin.",
+      "exampleEn": "We work (the day before yesterday) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "vorgestern"
+    },
+    {
+      "id": "v-a2-c4-003",
+      "article": "",
+      "word": "vorher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "beforehand / earlier",
+      "exampleDe": "Wir arbeiten vorher in Berlin.",
+      "exampleEn": "We work (beforehand / earlier) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "vorher"
+    },
+    {
+      "id": "v-a2-c4-004",
+      "article": "",
+      "word": "übermorgen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "the day after tomorrow",
+      "exampleDe": "Wir arbeiten übermorgen in Berlin.",
+      "exampleEn": "We work (the day after tomorrow) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "übermorgen"
+    },
+    {
+      "id": "v-a2-c4-005",
+      "article": "",
+      "word": "zuerst",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "first / at first",
+      "exampleDe": "Wir arbeiten zuerst in Berlin.",
+      "exampleEn": "We work (first / at first) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zuerst"
+    },
+    {
+      "id": "v-a2-c4-006",
+      "article": "",
+      "word": "zuletzt",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "lastly / last time",
+      "exampleDe": "Wir arbeiten zuletzt in Berlin.",
+      "exampleEn": "We work (lastly / last time) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zuletzt"
+    },
+    {
+      "id": "v-a2-c4-007",
+      "article": "",
+      "word": "plötzlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "suddenly",
+      "exampleDe": "Wir arbeiten plötzlich in Berlin.",
+      "exampleEn": "We work (suddenly) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "plötzlich"
+    },
+    {
+      "id": "v-a2-c4-008",
+      "article": "",
+      "word": "endlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "finally",
+      "exampleDe": "Wir arbeiten endlich in Berlin.",
+      "exampleEn": "We work (finally) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "endlich"
+    },
+    {
+      "id": "v-a2-c4-009",
+      "article": "",
+      "word": "wieder",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "again",
+      "exampleDe": "Wir arbeiten wieder in Berlin.",
+      "exampleEn": "We work (again) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "wieder"
+    },
+    {
+      "id": "v-a2-c4-010",
+      "article": "",
+      "word": "manchmal",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "sometimes",
+      "exampleDe": "Wir arbeiten manchmal in Berlin.",
+      "exampleEn": "We work (sometimes) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "manchmal"
+    },
+    {
+      "id": "v-a2-c4-011",
+      "article": "",
+      "word": "meistens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "mostly",
+      "exampleDe": "Wir arbeiten meistens in Berlin.",
+      "exampleEn": "We work (mostly) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "meistens"
+    },
+    {
+      "id": "v-a2-c4-012",
+      "article": "",
+      "word": "täglich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "daily",
+      "exampleDe": "Mein Freund ist täglich.",
+      "exampleEn": "My friend is daily.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "täglich"
+    },
+    {
+      "id": "v-a2-c4-013",
+      "article": "",
+      "word": "tagsüber",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "during the day",
+      "exampleDe": "Wir arbeiten tagsüber in Berlin.",
+      "exampleEn": "We work (during the day) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "tagsüber"
+    },
+    {
+      "id": "v-a2-c4-014",
+      "article": "",
+      "word": "morgens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in the mornings",
+      "exampleDe": "Wir arbeiten morgens in Berlin.",
+      "exampleEn": "We work (in the mornings) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "morgens"
+    },
+    {
+      "id": "v-a2-c4-015",
+      "article": "",
+      "word": "vormittags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in the late mornings",
+      "exampleDe": "Wir arbeiten vormittags in Berlin.",
+      "exampleEn": "We work (in the late mornings) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "vormittags"
+    },
+    {
+      "id": "v-a2-c4-016",
+      "article": "",
+      "word": "mittags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at midday",
+      "exampleDe": "Wir arbeiten mittags in Berlin.",
+      "exampleEn": "We work (at midday) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "mittags"
+    },
+    {
+      "id": "v-a2-c4-017",
+      "article": "",
+      "word": "nachmittags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in the afternoons",
+      "exampleDe": "Wir arbeiten nachmittags in Berlin.",
+      "exampleEn": "We work (in the afternoons) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nachmittags"
+    },
+    {
+      "id": "v-a2-c4-018",
+      "article": "",
+      "word": "abends",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in the evenings",
+      "exampleDe": "Wir arbeiten abends in Berlin.",
+      "exampleEn": "We work (in the evenings) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "abends"
+    },
+    {
+      "id": "v-a2-c4-019",
+      "article": "",
+      "word": "nachts",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at night",
+      "exampleDe": "Wir arbeiten nachts in Berlin.",
+      "exampleEn": "We work (at night) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nachts"
+    },
+    {
+      "id": "v-a2-c4-020",
+      "article": "",
+      "word": "montags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on Mondays",
+      "exampleDe": "Wir arbeiten montags in Berlin.",
+      "exampleEn": "We work (on Mondays) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "montags"
+    },
+    {
+      "id": "v-a2-c4-021",
+      "article": "",
+      "word": "dienstags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on Tuesdays",
+      "exampleDe": "Wir arbeiten dienstags in Berlin.",
+      "exampleEn": "We work (on Tuesdays) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "dienstags"
+    },
+    {
+      "id": "v-a2-c4-022",
+      "article": "",
+      "word": "mittwochs",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on Wednesdays",
+      "exampleDe": "Wir arbeiten mittwochs in Berlin.",
+      "exampleEn": "We work (on Wednesdays) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "mittwochs"
+    },
+    {
+      "id": "v-a2-c4-023",
+      "article": "",
+      "word": "donnerstags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on Thursdays",
+      "exampleDe": "Wir arbeiten donnerstags in Berlin.",
+      "exampleEn": "We work (on Thursdays) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "donnerstags"
+    },
+    {
+      "id": "v-a2-c4-024",
+      "article": "",
+      "word": "freitags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on Fridays",
+      "exampleDe": "Wir arbeiten freitags in Berlin.",
+      "exampleEn": "We work (on Fridays) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "freitags"
+    },
+    {
+      "id": "v-a2-c4-025",
+      "article": "",
+      "word": "samstags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on Saturdays",
+      "exampleDe": "Wir arbeiten samstags in Berlin.",
+      "exampleEn": "We work (on Saturdays) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "samstags"
+    },
+    {
+      "id": "v-a2-c4-026",
+      "article": "",
+      "word": "sonntags",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on Sundays",
+      "exampleDe": "Wir arbeiten sonntags in Berlin.",
+      "exampleEn": "We work (on Sundays) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "sonntags"
+    },
+    {
+      "id": "v-a2-c4-027",
+      "article": "",
+      "word": "erstens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "firstly",
+      "exampleDe": "Wir arbeiten erstens in Berlin.",
+      "exampleEn": "We work (firstly) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "erstens"
+    },
+    {
+      "id": "v-a2-c4-028",
+      "article": "",
+      "word": "zweitens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "secondly",
+      "exampleDe": "Wir arbeiten zweitens in Berlin.",
+      "exampleEn": "We work (secondly) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zweitens"
+    },
+    {
+      "id": "v-a2-c4-029",
+      "article": "",
+      "word": "drittens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "thirdly",
+      "exampleDe": "Wir arbeiten drittens in Berlin.",
+      "exampleEn": "We work (thirdly) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "drittens"
+    },
+    {
+      "id": "v-a2-c4-030",
+      "article": "",
+      "word": "viertens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "fourthly",
+      "exampleDe": "Wir arbeiten viertens in Berlin.",
+      "exampleEn": "We work (fourthly) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "viertens"
+    },
+    {
+      "id": "v-a2-c4-031",
+      "article": "",
+      "word": "zweimal",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "twice",
+      "exampleDe": "Wir arbeiten zweimal in Berlin.",
+      "exampleEn": "We work (twice) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zweimal"
+    },
+    {
+      "id": "v-a2-c4-032",
+      "article": "",
+      "word": "dreimal",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "three times",
+      "exampleDe": "Wir arbeiten dreimal in Berlin.",
+      "exampleEn": "We work (three times) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "dreimal"
+    },
+    {
+      "id": "v-a2-c4-033",
+      "article": "",
+      "word": "viermal",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "four times",
+      "exampleDe": "Wir arbeiten viermal in Berlin.",
+      "exampleEn": "We work (four times) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "viermal"
+    },
+    {
+      "id": "v-a2-c4-034",
+      "article": "",
+      "word": "passieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to happen",
+      "exampleDe": "Wir passieren heute.",
+      "exampleEn": "We happen today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "passieren"
+    },
+    {
+      "id": "v-a2-c4-035",
+      "article": "",
+      "word": "stattfinden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to take place",
+      "exampleDe": "Paul und Anna stattfinden oft.",
+      "exampleEn": "Paul and Anna often take place.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "stattfinden"
+    },
+    {
+      "id": "v-a2-c4-036",
+      "article": "",
+      "word": "lassen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to let / leave",
+      "exampleDe": "Ich lasse gern.",
+      "exampleEn": "I like to let / leave.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "lasse"
+    },
+    {
+      "id": "v-a2-c4-037",
+      "article": "",
+      "word": "fallen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fall",
+      "exampleDe": "Wir fallen heute.",
+      "exampleEn": "We fall today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "fallen"
+    },
+    {
+      "id": "v-a2-c4-038",
+      "article": "",
+      "word": "sterben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to die",
+      "exampleDe": "Paul und Anna sterben oft.",
+      "exampleEn": "Paul and Anna often die.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "sterben"
+    },
+    {
+      "id": "v-a2-c4-039",
+      "article": "",
+      "word": "verlieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to lose",
+      "exampleDe": "Ich verliere gern.",
+      "exampleEn": "I like to lose.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verliere"
+    },
+    {
+      "id": "v-a2-c4-040",
+      "article": "",
+      "word": "vergessen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to forget",
+      "exampleDe": "Wir vergessen heute.",
+      "exampleEn": "We forget today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "vergessen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-c4-t1",
+      "tier": "easy",
+      "english": "Yesterday I could / was able to work.",
+      "acceptedAnswers": [
+        "Gestern konnte ich arbeiten."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'konnte'.",
+      "keyGrammarPoint": "Präteritum: konnte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t2",
+      "tier": "easy",
+      "english": "She could / was able to work.",
+      "acceptedAnswers": [
+        "Sie konnte arbeiten."
+      ],
+      "grammarHint": "3rd sg 'konnte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie konnte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t3",
+      "tier": "easy",
+      "english": "We could / was able to work.",
+      "acceptedAnswers": [
+        "Wir konnten arbeiten."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'konnten'.",
+      "keyGrammarPoint": "Präteritum: wir konnten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-001",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t4",
+      "tier": "easy",
+      "english": "I will work tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen arbeiten."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('arbeiten') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t5",
+      "tier": "easy",
+      "english": "He will work soon.",
+      "acceptedAnswers": [
+        "Er wird bald arbeiten."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t6",
+      "tier": "easy",
+      "english": "We will work the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen arbeiten."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t7",
+      "tier": "easy",
+      "english": "Yesterday I had to learn.",
+      "acceptedAnswers": [
+        "Gestern musste ich lernen."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'musste'.",
+      "keyGrammarPoint": "Präteritum: musste",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t8",
+      "tier": "easy",
+      "english": "She had to learn.",
+      "acceptedAnswers": [
+        "Sie musste lernen."
+      ],
+      "grammarHint": "3rd sg 'musste' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie musste",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-002",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t9",
+      "tier": "easy",
+      "english": "We had to learn.",
+      "acceptedAnswers": [
+        "Wir mussten lernen."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'mussten'.",
+      "keyGrammarPoint": "Präteritum: wir mussten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t10",
+      "tier": "easy",
+      "english": "I will learn tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen lernen."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('lernen') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t11",
+      "tier": "easy",
+      "english": "He will learn soon.",
+      "acceptedAnswers": [
+        "Er wird bald lernen."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t12",
+      "tier": "easy",
+      "english": "We will learn the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen lernen."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t13",
+      "tier": "easy",
+      "english": "Yesterday I wanted to wait.",
+      "acceptedAnswers": [
+        "Gestern wollte ich warten."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'wollte'.",
+      "keyGrammarPoint": "Präteritum: wollte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-003",
+        "v-a1-c1-001",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t14",
+      "tier": "easy",
+      "english": "She wanted to wait.",
+      "acceptedAnswers": [
+        "Sie wollte warten."
+      ],
+      "grammarHint": "3rd sg 'wollte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie wollte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-003",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t15",
+      "tier": "easy",
+      "english": "We wanted to wait.",
+      "acceptedAnswers": [
+        "Wir wollten warten."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'wollten'.",
+      "keyGrammarPoint": "Präteritum: wir wollten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-003",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t16",
+      "tier": "easy",
+      "english": "I will wait tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen warten."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('warten') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t17",
+      "tier": "easy",
+      "english": "He will wait soon.",
+      "acceptedAnswers": [
+        "Er wird bald warten."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t18",
+      "tier": "easy",
+      "english": "We will wait the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen warten."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t19",
+      "tier": "easy",
+      "english": "Yesterday I was allowed to stay.",
+      "acceptedAnswers": [
+        "Gestern durfte ich bleiben."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'durfte'.",
+      "keyGrammarPoint": "Präteritum: durfte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-006",
+        "v-a1-c1-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t20",
+      "tier": "easy",
+      "english": "She was allowed to stay.",
+      "acceptedAnswers": [
+        "Sie durfte bleiben."
+      ],
+      "grammarHint": "3rd sg 'durfte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie durfte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-006",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t21",
+      "tier": "easy",
+      "english": "We was allowed to stay.",
+      "acceptedAnswers": [
+        "Wir durften bleiben."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'durften'.",
+      "keyGrammarPoint": "Präteritum: wir durften",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-006",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t22",
+      "tier": "easy",
+      "english": "I will stay tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen bleiben."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('bleiben') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t23",
+      "tier": "easy",
+      "english": "He will stay soon.",
+      "acceptedAnswers": [
+        "Er wird bald bleiben."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t24",
+      "tier": "easy",
+      "english": "We will stay the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen bleiben."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t25",
+      "tier": "easy",
+      "english": "Yesterday I was supposed to sleep.",
+      "acceptedAnswers": [
+        "Gestern sollte ich schlafen."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'sollte'.",
+      "keyGrammarPoint": "Präteritum: sollte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-007",
+        "v-a1-c1-001",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t26",
+      "tier": "easy",
+      "english": "She was supposed to sleep.",
+      "acceptedAnswers": [
+        "Sie sollte schlafen."
+      ],
+      "grammarHint": "3rd sg 'sollte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie sollte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t27",
+      "tier": "easy",
+      "english": "We was supposed to sleep.",
+      "acceptedAnswers": [
+        "Wir sollten schlafen."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'sollten'.",
+      "keyGrammarPoint": "Präteritum: wir sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-007",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t28",
+      "tier": "easy",
+      "english": "I will sleep tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen schlafen."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('schlafen') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t29",
+      "tier": "easy",
+      "english": "He will sleep soon.",
+      "acceptedAnswers": [
+        "Er wird bald schlafen."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t30",
+      "tier": "easy",
+      "english": "We will sleep the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen schlafen."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t31",
+      "tier": "easy",
+      "english": "Yesterday I could / was able to help.",
+      "acceptedAnswers": [
+        "Gestern konnte ich helfen."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'konnte'.",
+      "keyGrammarPoint": "Präteritum: konnte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t32",
+      "tier": "easy",
+      "english": "She could / was able to help.",
+      "acceptedAnswers": [
+        "Sie konnte helfen."
+      ],
+      "grammarHint": "3rd sg 'konnte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie konnte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t33",
+      "tier": "easy",
+      "english": "We could / was able to help.",
+      "acceptedAnswers": [
+        "Wir konnten helfen."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'konnten'.",
+      "keyGrammarPoint": "Präteritum: wir konnten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t34",
+      "tier": "easy",
+      "english": "I will help tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen helfen."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('helfen') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t35",
+      "tier": "easy",
+      "english": "He will help soon.",
+      "acceptedAnswers": [
+        "Er wird bald helfen."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t36",
+      "tier": "easy",
+      "english": "We will help the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen helfen."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t37",
+      "tier": "easy",
+      "english": "Yesterday I had to cook.",
+      "acceptedAnswers": [
+        "Gestern musste ich kochen."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'musste'.",
+      "keyGrammarPoint": "Präteritum: musste",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t38",
+      "tier": "easy",
+      "english": "She had to cook.",
+      "acceptedAnswers": [
+        "Sie musste kochen."
+      ],
+      "grammarHint": "3rd sg 'musste' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie musste",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-002",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t39",
+      "tier": "easy",
+      "english": "We had to cook.",
+      "acceptedAnswers": [
+        "Wir mussten kochen."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'mussten'.",
+      "keyGrammarPoint": "Präteritum: wir mussten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t40",
+      "tier": "easy",
+      "english": "I will cook tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen kochen."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('kochen') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t41",
+      "tier": "easy",
+      "english": "He will cook soon.",
+      "acceptedAnswers": [
+        "Er wird bald kochen."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t42",
+      "tier": "easy",
+      "english": "We will cook the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen kochen."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t43",
+      "tier": "easy",
+      "english": "Yesterday I wanted to pay.",
+      "acceptedAnswers": [
+        "Gestern wollte ich bezahlen."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'wollte'.",
+      "keyGrammarPoint": "Präteritum: wollte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-003",
+        "v-a1-c1-001",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t44",
+      "tier": "easy",
+      "english": "She wanted to pay.",
+      "acceptedAnswers": [
+        "Sie wollte bezahlen."
+      ],
+      "grammarHint": "3rd sg 'wollte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie wollte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-003",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t45",
+      "tier": "easy",
+      "english": "We wanted to pay.",
+      "acceptedAnswers": [
+        "Wir wollten bezahlen."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'wollten'.",
+      "keyGrammarPoint": "Präteritum: wir wollten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-003",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t46",
+      "tier": "easy",
+      "english": "I will pay tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen bezahlen."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('bezahlen') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t47",
+      "tier": "easy",
+      "english": "He will pay soon.",
+      "acceptedAnswers": [
+        "Er wird bald bezahlen."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t48",
+      "tier": "easy",
+      "english": "We will pay the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen bezahlen."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t49",
+      "tier": "easy",
+      "english": "Yesterday I was allowed to drive.",
+      "acceptedAnswers": [
+        "Gestern durfte ich fahren."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'durfte'.",
+      "keyGrammarPoint": "Präteritum: durfte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-006",
+        "v-a1-c1-001",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t50",
+      "tier": "easy",
+      "english": "She was allowed to drive.",
+      "acceptedAnswers": [
+        "Sie durfte fahren."
+      ],
+      "grammarHint": "3rd sg 'durfte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie durfte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-006",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t51",
+      "tier": "easy",
+      "english": "We was allowed to drive.",
+      "acceptedAnswers": [
+        "Wir durften fahren."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'durften'.",
+      "keyGrammarPoint": "Präteritum: wir durften",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-006",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t52",
+      "tier": "easy",
+      "english": "I will drive tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen fahren."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('fahren') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t53",
+      "tier": "easy",
+      "english": "He will drive soon.",
+      "acceptedAnswers": [
+        "Er wird bald fahren."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t54",
+      "tier": "easy",
+      "english": "We will drive the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen fahren."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t55",
+      "tier": "easy",
+      "english": "Yesterday I was supposed to come.",
+      "acceptedAnswers": [
+        "Gestern sollte ich kommen."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'sollte'.",
+      "keyGrammarPoint": "Präteritum: sollte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-007",
+        "v-a1-c1-001",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t56",
+      "tier": "easy",
+      "english": "She was supposed to come.",
+      "acceptedAnswers": [
+        "Sie sollte kommen."
+      ],
+      "grammarHint": "3rd sg 'sollte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie sollte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t57",
+      "tier": "easy",
+      "english": "We was supposed to come.",
+      "acceptedAnswers": [
+        "Wir sollten kommen."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'sollten'.",
+      "keyGrammarPoint": "Präteritum: wir sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-007",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t58",
+      "tier": "easy",
+      "english": "I will come tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen kommen."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('kommen') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t59",
+      "tier": "easy",
+      "english": "He will come soon.",
+      "acceptedAnswers": [
+        "Er wird bald kommen."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t60",
+      "tier": "easy",
+      "english": "We will come the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen kommen."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t61",
+      "tier": "easy",
+      "english": "Yesterday I could / was able to read.",
+      "acceptedAnswers": [
+        "Gestern konnte ich lesen."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'konnte'.",
+      "keyGrammarPoint": "Präteritum: konnte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t62",
+      "tier": "easy",
+      "english": "She could / was able to read.",
+      "acceptedAnswers": [
+        "Sie konnte lesen."
+      ],
+      "grammarHint": "3rd sg 'konnte' has no '-t' ending (matches 'ich').",
+      "keyGrammarPoint": "Präteritum: sie konnte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t63",
+      "tier": "easy",
+      "english": "We could / was able to read.",
+      "acceptedAnswers": [
+        "Wir konnten lesen."
+      ],
+      "grammarHint": "1st plural adds '-ten': 'konnten'.",
+      "keyGrammarPoint": "Präteritum: wir konnten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-001",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t64",
+      "tier": "easy",
+      "english": "I will read tomorrow.",
+      "acceptedAnswers": [
+        "Ich werde morgen lesen."
+      ],
+      "grammarHint": "Futur I = werden ('werde') + infinitive ('lesen') at end.",
+      "keyGrammarPoint": "Futur I: werden + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c7-018",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t65",
+      "tier": "easy",
+      "english": "He will read soon.",
+      "acceptedAnswers": [
+        "Er wird bald lesen."
+      ],
+      "grammarHint": "3rd sg of 'werden' is 'wird'.",
+      "keyGrammarPoint": "Futur I: er wird",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c7-022",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t66",
+      "tier": "easy",
+      "english": "We will read the day after tomorrow.",
+      "acceptedAnswers": [
+        "Wir werden übermorgen lesen."
+      ],
+      "grammarHint": "'übermorgen' = the day after tomorrow.",
+      "keyGrammarPoint": "Futur I + übermorgen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a2-c4-004",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t67",
+      "tier": "easy",
+      "english": "Yesterday I had to write.",
+      "acceptedAnswers": [
+        "Gestern musste ich schreiben."
+      ],
+      "grammarHint": "Präteritum of modal verb drops the umlaut: 'musste'.",
+      "keyGrammarPoint": "Präteritum: musste",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t68",
+      "tier": "intermediate",
+      "english": "Back then I could / was able to work on Mondays.",
+      "acceptedAnswers": [
+        "Damals konnte ich montags arbeiten."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'montags' are lowercase.",
+      "keyGrammarPoint": "damals + montags",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a2-c4-020",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t69",
+      "tier": "intermediate",
+      "english": "Did you have to work the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern arbeiten?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t70",
+      "tier": "intermediate",
+      "english": "Will you work on Mondays? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie montags arbeiten?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-020",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t71",
+      "tier": "intermediate",
+      "english": "Sometimes I will work, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich arbeiten, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-019",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t72",
+      "tier": "intermediate",
+      "english": "Back then I had to learn on Tuesdays.",
+      "acceptedAnswers": [
+        "Damals musste ich dienstags lernen."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'dienstags' are lowercase.",
+      "keyGrammarPoint": "damals + dienstags",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a2-c4-021",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t73",
+      "tier": "intermediate",
+      "english": "Did you have to learn the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern lernen?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t74",
+      "tier": "intermediate",
+      "english": "Will you learn on Tuesdays? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie dienstags lernen?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-021",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t75",
+      "tier": "intermediate",
+      "english": "Sometimes I will learn, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich lernen, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-018",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t76",
+      "tier": "intermediate",
+      "english": "Back then I wanted to wait on Wednesdays.",
+      "acceptedAnswers": [
+        "Damals wollte ich mittwochs warten."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'mittwochs' are lowercase.",
+      "keyGrammarPoint": "damals + mittwochs",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-003",
+        "v-a1-c1-001",
+        "v-a2-c4-022",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t77",
+      "tier": "intermediate",
+      "english": "Did you have to wait the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern warten?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t78",
+      "tier": "intermediate",
+      "english": "Will you wait on Wednesdays? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie mittwochs warten?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-022",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t79",
+      "tier": "intermediate",
+      "english": "Sometimes I will wait, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich warten, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c3-031",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t80",
+      "tier": "intermediate",
+      "english": "Back then I was allowed to stay on Thursdays.",
+      "acceptedAnswers": [
+        "Damals durfte ich donnerstags bleiben."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'donnerstags' are lowercase.",
+      "keyGrammarPoint": "damals + donnerstags",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-006",
+        "v-a1-c1-001",
+        "v-a2-c4-023",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t81",
+      "tier": "intermediate",
+      "english": "Did you have to stay the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern bleiben?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t82",
+      "tier": "intermediate",
+      "english": "Will you stay on Thursdays? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie donnerstags bleiben?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-023",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t83",
+      "tier": "intermediate",
+      "english": "Sometimes I will stay, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich bleiben, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t84",
+      "tier": "intermediate",
+      "english": "Back then I was supposed to sleep on Fridays.",
+      "acceptedAnswers": [
+        "Damals sollte ich freitags schlafen."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'freitags' are lowercase.",
+      "keyGrammarPoint": "damals + freitags",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-007",
+        "v-a1-c1-001",
+        "v-a2-c4-024",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t85",
+      "tier": "intermediate",
+      "english": "Did you have to sleep the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern schlafen?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t86",
+      "tier": "intermediate",
+      "english": "Will you sleep on Fridays? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie freitags schlafen?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-024",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t87",
+      "tier": "intermediate",
+      "english": "Sometimes I will sleep, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich schlafen, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-022",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t88",
+      "tier": "intermediate",
+      "english": "Back then I could / was able to help on Saturdays.",
+      "acceptedAnswers": [
+        "Damals konnte ich samstags helfen."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'samstags' are lowercase.",
+      "keyGrammarPoint": "damals + samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a2-c4-025",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t89",
+      "tier": "intermediate",
+      "english": "Did you have to help the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern helfen?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t90",
+      "tier": "intermediate",
+      "english": "Will you help on Saturdays? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie samstags helfen?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-025",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t91",
+      "tier": "intermediate",
+      "english": "Sometimes I will help, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich helfen, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-020",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t92",
+      "tier": "intermediate",
+      "english": "Back then I had to cook on Sundays.",
+      "acceptedAnswers": [
+        "Damals musste ich sonntags kochen."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'sonntags' are lowercase.",
+      "keyGrammarPoint": "damals + sonntags",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a2-c4-026",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t93",
+      "tier": "intermediate",
+      "english": "Did you have to cook the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern kochen?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t94",
+      "tier": "intermediate",
+      "english": "Will you cook on Sundays? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie sonntags kochen?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-026",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t95",
+      "tier": "intermediate",
+      "english": "Sometimes I will cook, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich kochen, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-09-044",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t96",
+      "tier": "intermediate",
+      "english": "Back then I wanted to pay in the mornings.",
+      "acceptedAnswers": [
+        "Damals wollte ich morgens bezahlen."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'morgens' are lowercase.",
+      "keyGrammarPoint": "damals + morgens",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-003",
+        "v-a1-c1-001",
+        "v-a2-c4-014",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t97",
+      "tier": "intermediate",
+      "english": "Did you have to pay the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern bezahlen?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t98",
+      "tier": "intermediate",
+      "english": "Will you pay in the mornings? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie morgens bezahlen?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-014",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t99",
+      "tier": "intermediate",
+      "english": "Sometimes I will pay, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich bezahlen, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c3-024",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t100",
+      "tier": "intermediate",
+      "english": "Back then I was allowed to drive in the afternoons.",
+      "acceptedAnswers": [
+        "Damals durfte ich nachmittags fahren."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'nachmittags' are lowercase.",
+      "keyGrammarPoint": "damals + nachmittags",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-006",
+        "v-a1-c1-001",
+        "v-a2-c4-017",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t101",
+      "tier": "intermediate",
+      "english": "Did you have to drive the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern fahren?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t102",
+      "tier": "intermediate",
+      "english": "Will you drive in the afternoons? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie nachmittags fahren?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-017",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t103",
+      "tier": "intermediate",
+      "english": "Sometimes I will drive, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich fahren, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-007",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t104",
+      "tier": "intermediate",
+      "english": "Back then I was supposed to come in the evenings.",
+      "acceptedAnswers": [
+        "Damals sollte ich abends kommen."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'abends' are lowercase.",
+      "keyGrammarPoint": "damals + abends",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-007",
+        "v-a1-c1-001",
+        "v-a2-c4-018",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t105",
+      "tier": "intermediate",
+      "english": "Did you have to come the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern kommen?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t106",
+      "tier": "intermediate",
+      "english": "Will you come in the evenings? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie abends kommen?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-018",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t107",
+      "tier": "intermediate",
+      "english": "Sometimes I will come, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich kommen, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c1-040",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t108",
+      "tier": "intermediate",
+      "english": "Back then I could / was able to read at night.",
+      "acceptedAnswers": [
+        "Damals konnte ich nachts lesen."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'nachts' are lowercase.",
+      "keyGrammarPoint": "damals + nachts",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a2-c4-019",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t109",
+      "tier": "intermediate",
+      "english": "Did you have to read the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern lesen?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t110",
+      "tier": "intermediate",
+      "english": "Will you read at night? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie nachts lesen?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-019",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t111",
+      "tier": "intermediate",
+      "english": "Sometimes I will read, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich lesen, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-008",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t112",
+      "tier": "intermediate",
+      "english": "Back then I had to write daily.",
+      "acceptedAnswers": [
+        "Damals musste ich täglich schreiben."
+      ],
+      "grammarHint": "Habitual time adverbs ending in '-s' like 'täglich' are lowercase.",
+      "keyGrammarPoint": "damals + täglich",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a2-c4-012",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t113",
+      "tier": "intermediate",
+      "english": "Did you have to write the day before yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Musstest du vorgestern schreiben?"
+      ],
+      "grammarHint": "'vorgestern' = the day before yesterday.",
+      "keyGrammarPoint": "vorgestern + musste",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a2-c4-002",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t114",
+      "tier": "intermediate",
+      "english": "Will you write daily? (formal)",
+      "acceptedAnswers": [
+        "Werden Sie täglich schreiben?"
+      ],
+      "grammarHint": "Futur I question: 'Werden Sie ... + Inf?'",
+      "keyGrammarPoint": "Futur I question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a2-c4-012",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t115",
+      "tier": "intermediate",
+      "english": "Sometimes I will write, mostly in the evening.",
+      "acceptedAnswers": [
+        "Manchmal werde ich schreiben, meistens abends."
+      ],
+      "grammarHint": "'manchmal' (sometimes) vs 'meistens' (mostly).",
+      "keyGrammarPoint": "manchmal / meistens",
+      "requiredVocabIds": [
+        "v-a2-c4-010",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a1-c2-009",
+        "v-a2-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t116",
+      "tier": "intermediate",
+      "english": "Why couldn't you work? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht arbeiten?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t117",
+      "tier": "intermediate",
+      "english": "Were you allowed to work? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie arbeiten?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t118",
+      "tier": "intermediate",
+      "english": "Why couldn't you learn? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht lernen?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t119",
+      "tier": "intermediate",
+      "english": "Were you allowed to learn? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie lernen?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t120",
+      "tier": "intermediate",
+      "english": "Why couldn't you wait? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht warten?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t121",
+      "tier": "intermediate",
+      "english": "Were you allowed to wait? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie warten?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t122",
+      "tier": "intermediate",
+      "english": "Why couldn't you stay? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht bleiben?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t123",
+      "tier": "intermediate",
+      "english": "Were you allowed to stay? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie bleiben?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t124",
+      "tier": "intermediate",
+      "english": "Why couldn't you sleep? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht schlafen?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t125",
+      "tier": "intermediate",
+      "english": "Were you allowed to sleep? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie schlafen?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t126",
+      "tier": "intermediate",
+      "english": "Why couldn't you help? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht helfen?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t127",
+      "tier": "intermediate",
+      "english": "Were you allowed to help? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie helfen?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t128",
+      "tier": "intermediate",
+      "english": "Why couldn't you cook? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht kochen?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t129",
+      "tier": "intermediate",
+      "english": "Were you allowed to cook? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie kochen?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t130",
+      "tier": "intermediate",
+      "english": "Why couldn't you pay? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht bezahlen?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t131",
+      "tier": "intermediate",
+      "english": "Were you allowed to pay? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie bezahlen?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t132",
+      "tier": "intermediate",
+      "english": "Why couldn't you drive? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht fahren?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t133",
+      "tier": "intermediate",
+      "english": "Were you allowed to drive? (formal)",
+      "acceptedAnswers": [
+        "Durften Sie fahren?"
+      ],
+      "grammarHint": "Präteritum of 'dürfen' drops umlaut: 'durften'.",
+      "keyGrammarPoint": "durften",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-003",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t134",
+      "tier": "intermediate",
+      "english": "Why couldn't you come? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum konntest du nicht kommen?"
+      ],
+      "grammarHint": "'du konntest' + 'nicht' before infinitive.",
+      "keyGrammarPoint": "konntest du nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t135",
+      "tier": "hard",
+      "english": "First I had to get up, secondly I wanted to drink coffee.",
+      "acceptedAnswers": [
+        "Erstens musste ich aufstehen, zweitens wollte ich Kaffee trinken."
+      ],
+      "grammarHint": "'erstens / zweitens' in pos 1 invert verb and subject.",
+      "keyGrammarPoint": "erstens / zweitens",
+      "requiredVocabIds": [
+        "v-a2-c4-027",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a1-c4-001",
+        "v-a2-c4-028"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t136",
+      "tier": "hard",
+      "english": "Thirdly we had to hurry, fourthly we will stay calm.",
+      "acceptedAnswers": [
+        "Drittens mussten wir uns beeilen, viertens werden wir ruhig bleiben."
+      ],
+      "grammarHint": "Combine modal past with Futur I.",
+      "keyGrammarPoint": "drittens / viertens + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-029",
+        "v-a1-c3-002",
+        "v-a1-c1-005",
+        "v-a2-c3-003",
+        "v-a2-c4-030"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t137",
+      "tier": "hard",
+      "english": "First he lived in Kiel, finally he moved to Munich.",
+      "acceptedAnswers": [
+        "Zuerst hat er in Kiel gewohnt, endlich ist er nach München umgezogen."
+      ],
+      "grammarHint": "Perfekt sequencing with 'zuerst' and 'endlich'.",
+      "keyGrammarPoint": "zuerst / endlich",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-038",
+        "v-a1-c1-002",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t138",
+      "tier": "hard",
+      "english": "Beforehand I was not allowed to drive, suddenly I could leave.",
+      "acceptedAnswers": [
+        "Vorher durfte ich nicht fahren, plötzlich konnte ich abfahren."
+      ],
+      "grammarHint": "Präteritum modals with 'vorher' and 'plötzlich'.",
+      "keyGrammarPoint": "vorher / plötzlich",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-a1-c3-006",
+        "v-a1-c1-001",
+        "v-a1-c5-004",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t139",
+      "tier": "hard",
+      "english": "Lastly we spoke about the exam, soon we will write it.",
+      "acceptedAnswers": [
+        "Zuletzt haben wir über die Prüfung gesprochen, bald werden wir sie schreiben."
+      ],
+      "grammarHint": "Perfekt ('zuletzt') + Futur I ('bald').",
+      "keyGrammarPoint": "zuletzt + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-006",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c6-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t140",
+      "tier": "hard",
+      "english": "The day before yesterday Anna couldn't sleep, so she was tired.",
+      "acceptedAnswers": [
+        "Vorgestern konnte Anna nicht schlafen, also war sie müde."
+      ],
+      "grammarHint": "Präteritum 'konnte' + 'war'.",
+      "keyGrammarPoint": "konnte + war",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-c2-022",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t141",
+      "tier": "hard",
+      "english": "Back then we mostly worked during the day and slept at night.",
+      "acceptedAnswers": [
+        "Damals haben wir meistens tagsüber gearbeitet und nachts geschlafen."
+      ],
+      "grammarHint": "'tagsüber' (during the day) vs 'nachts'.",
+      "keyGrammarPoint": "tagsüber / nachts",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a2-c4-011",
+        "v-a2-c4-013"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t142",
+      "tier": "hard",
+      "english": "Next week I will come again and bring the book.",
+      "acceptedAnswers": [
+        "Nächste Woche werde ich wieder kommen und das Buch mitbringen."
+      ],
+      "grammarHint": "Single 'werde' governs both 'kommen' and 'mitbringen'.",
+      "keyGrammarPoint": "Futur I compound",
+      "requiredVocabIds": [
+        "v-a1-c8-027",
+        "v-a1-05-041",
+        "v-a1-c2-001",
+        "v-a1-c1-001",
+        "v-a2-c4-009"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t143",
+      "tier": "hard",
+      "english": "The day before yesterday Anna could / was able to work, and the day after tomorrow Anna will stay.",
+      "acceptedAnswers": [
+        "Vorgestern konnte Anna arbeiten, und übermorgen wird Anna bleiben."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-001",
+        "v-a1-c2-019",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t144",
+      "tier": "hard",
+      "english": "First Anna stayed at home, suddenly Anna had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Anna zu Hause geblieben, plötzlich musste Anna zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t145",
+      "tier": "hard",
+      "english": "Back then Anna visited Berlin daily; soon Anna will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Anna täglich Berlin besucht; bald wird Anna wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t146",
+      "tier": "hard",
+      "english": "During the day Anna wanted to work, in the evening Anna finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Anna arbeiten, abends hat Anna endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c2-019",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t147",
+      "tier": "hard",
+      "english": "Previously Anna could not swim, but next summer Anna will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Anna nicht schwimmen, aber nächsten Sommer wird Anna es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t148",
+      "tier": "hard",
+      "english": "On Mondays Anna had to work, on Saturdays Anna will stay.",
+      "acceptedAnswers": [
+        "Montags musste Anna arbeiten, samstags wird Anna bleiben."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c2-019",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t149",
+      "tier": "hard",
+      "english": "The day before yesterday Paul had to learn, and the day after tomorrow Paul will sleep.",
+      "acceptedAnswers": [
+        "Vorgestern musste Paul lernen, und übermorgen wird Paul schlafen."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-002",
+        "v-a1-c2-018",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t150",
+      "tier": "hard",
+      "english": "First Paul stayed at home, suddenly Paul had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Paul zu Hause geblieben, plötzlich musste Paul zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t151",
+      "tier": "hard",
+      "english": "Back then Paul visited Berlin daily; soon Paul will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Paul täglich Berlin besucht; bald wird Paul wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t152",
+      "tier": "hard",
+      "english": "During the day Paul wanted to learn, in the evening Paul finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Paul lernen, abends hat Paul endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c2-018",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t153",
+      "tier": "hard",
+      "english": "Previously Paul could not swim, but next summer Paul will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Paul nicht schwimmen, aber nächsten Sommer wird Paul es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t154",
+      "tier": "hard",
+      "english": "On Mondays Paul had to learn, on Saturdays Paul will sleep.",
+      "acceptedAnswers": [
+        "Montags musste Paul lernen, samstags wird Paul schlafen."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c2-018",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t155",
+      "tier": "hard",
+      "english": "The day before yesterday Lisa wanted to wait, and the day after tomorrow Lisa will help.",
+      "acceptedAnswers": [
+        "Vorgestern wollte Lisa warten, und übermorgen wird Lisa helfen."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-003",
+        "v-a1-c3-031",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t156",
+      "tier": "hard",
+      "english": "First Lisa stayed at home, suddenly Lisa had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Lisa zu Hause geblieben, plötzlich musste Lisa zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t157",
+      "tier": "hard",
+      "english": "Back then Lisa visited Berlin daily; soon Lisa will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Lisa täglich Berlin besucht; bald wird Lisa wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t158",
+      "tier": "hard",
+      "english": "During the day Lisa wanted to wait, in the evening Lisa finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Lisa warten, abends hat Lisa endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c3-031",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t159",
+      "tier": "hard",
+      "english": "Previously Lisa could not swim, but next summer Lisa will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Lisa nicht schwimmen, aber nächsten Sommer wird Lisa es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t160",
+      "tier": "hard",
+      "english": "On Mondays Lisa had to wait, on Saturdays Lisa will help.",
+      "acceptedAnswers": [
+        "Montags musste Lisa warten, samstags wird Lisa helfen."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c3-031",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t161",
+      "tier": "hard",
+      "english": "The day before yesterday Lukas was allowed to stay, and the day after tomorrow Lukas will cook.",
+      "acceptedAnswers": [
+        "Vorgestern durfte Lukas bleiben, und übermorgen wird Lukas kochen."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-006",
+        "v-a1-c2-024",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t162",
+      "tier": "hard",
+      "english": "First Lukas stayed at home, suddenly Lukas had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Lukas zu Hause geblieben, plötzlich musste Lukas zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t163",
+      "tier": "hard",
+      "english": "Back then Lukas visited Berlin daily; soon Lukas will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Lukas täglich Berlin besucht; bald wird Lukas wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t164",
+      "tier": "hard",
+      "english": "During the day Lukas wanted to stay, in the evening Lukas finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Lukas bleiben, abends hat Lukas endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c2-024",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t165",
+      "tier": "hard",
+      "english": "Previously Lukas could not swim, but next summer Lukas will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Lukas nicht schwimmen, aber nächsten Sommer wird Lukas es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t166",
+      "tier": "hard",
+      "english": "On Mondays Lukas had to stay, on Saturdays Lukas will cook.",
+      "acceptedAnswers": [
+        "Montags musste Lukas bleiben, samstags wird Lukas kochen."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c2-024",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t167",
+      "tier": "hard",
+      "english": "The day before yesterday Sara was supposed to sleep, and the day after tomorrow Sara will pay.",
+      "acceptedAnswers": [
+        "Vorgestern sollte Sara schlafen, und übermorgen wird Sara bezahlen."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-007",
+        "v-a1-c2-022",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t168",
+      "tier": "hard",
+      "english": "First Sara stayed at home, suddenly Sara had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Sara zu Hause geblieben, plötzlich musste Sara zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t169",
+      "tier": "hard",
+      "english": "Back then Sara visited Berlin daily; soon Sara will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Sara täglich Berlin besucht; bald wird Sara wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t170",
+      "tier": "hard",
+      "english": "During the day Sara wanted to sleep, in the evening Sara finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Sara schlafen, abends hat Sara endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c2-022",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t171",
+      "tier": "hard",
+      "english": "Previously Sara could not swim, but next summer Sara will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Sara nicht schwimmen, aber nächsten Sommer wird Sara es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t172",
+      "tier": "hard",
+      "english": "On Mondays Sara had to sleep, on Saturdays Sara will pay.",
+      "acceptedAnswers": [
+        "Montags musste Sara schlafen, samstags wird Sara bezahlen."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c2-022",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t173",
+      "tier": "hard",
+      "english": "The day before yesterday Tom could / was able to help, and the day after tomorrow Tom will drive.",
+      "acceptedAnswers": [
+        "Vorgestern konnte Tom helfen, und übermorgen wird Tom fahren."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-001",
+        "v-a1-c2-020",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t174",
+      "tier": "hard",
+      "english": "First Tom stayed at home, suddenly Tom had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Tom zu Hause geblieben, plötzlich musste Tom zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t175",
+      "tier": "hard",
+      "english": "Back then Tom visited Berlin daily; soon Tom will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Tom täglich Berlin besucht; bald wird Tom wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t176",
+      "tier": "hard",
+      "english": "During the day Tom wanted to help, in the evening Tom finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Tom helfen, abends hat Tom endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c2-020",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t177",
+      "tier": "hard",
+      "english": "Previously Tom could not swim, but next summer Tom will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Tom nicht schwimmen, aber nächsten Sommer wird Tom es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t178",
+      "tier": "hard",
+      "english": "On Mondays Tom had to help, on Saturdays Tom will drive.",
+      "acceptedAnswers": [
+        "Montags musste Tom helfen, samstags wird Tom fahren."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c2-020",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t179",
+      "tier": "hard",
+      "english": "The day before yesterday Eva had to cook, and the day after tomorrow Eva will come.",
+      "acceptedAnswers": [
+        "Vorgestern musste Eva kochen, und übermorgen wird Eva kommen."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-002",
+        "v-a1-09-044",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t180",
+      "tier": "hard",
+      "english": "First Eva stayed at home, suddenly Eva had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Eva zu Hause geblieben, plötzlich musste Eva zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t181",
+      "tier": "hard",
+      "english": "Back then Eva visited Berlin daily; soon Eva will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Eva täglich Berlin besucht; bald wird Eva wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t182",
+      "tier": "hard",
+      "english": "During the day Eva wanted to cook, in the evening Eva finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Eva kochen, abends hat Eva endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-09-044",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t183",
+      "tier": "hard",
+      "english": "Previously Eva could not swim, but next summer Eva will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Eva nicht schwimmen, aber nächsten Sommer wird Eva es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t184",
+      "tier": "hard",
+      "english": "On Mondays Eva had to cook, on Saturdays Eva will come.",
+      "acceptedAnswers": [
+        "Montags musste Eva kochen, samstags wird Eva kommen."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-09-044",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t185",
+      "tier": "hard",
+      "english": "The day before yesterday Max wanted to pay, and the day after tomorrow Max will read.",
+      "acceptedAnswers": [
+        "Vorgestern wollte Max bezahlen, und übermorgen wird Max lesen."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-003",
+        "v-a1-c3-024",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t186",
+      "tier": "hard",
+      "english": "First Max stayed at home, suddenly Max had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Max zu Hause geblieben, plötzlich musste Max zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t187",
+      "tier": "hard",
+      "english": "Back then Max visited Berlin daily; soon Max will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Max täglich Berlin besucht; bald wird Max wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t188",
+      "tier": "hard",
+      "english": "During the day Max wanted to pay, in the evening Max finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Max bezahlen, abends hat Max endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c3-024",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t189",
+      "tier": "hard",
+      "english": "Previously Max could not swim, but next summer Max will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Max nicht schwimmen, aber nächsten Sommer wird Max es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t190",
+      "tier": "hard",
+      "english": "On Mondays Max had to pay, on Saturdays Max will read.",
+      "acceptedAnswers": [
+        "Montags musste Max bezahlen, samstags wird Max lesen."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c3-024",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t191",
+      "tier": "hard",
+      "english": "The day before yesterday Nina was allowed to drive, and the day after tomorrow Nina will write.",
+      "acceptedAnswers": [
+        "Vorgestern durfte Nina fahren, und übermorgen wird Nina schreiben."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-006",
+        "v-a1-c2-007",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t192",
+      "tier": "hard",
+      "english": "First Nina stayed at home, suddenly Nina had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Nina zu Hause geblieben, plötzlich musste Nina zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t193",
+      "tier": "hard",
+      "english": "Back then Nina visited Berlin daily; soon Nina will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Nina täglich Berlin besucht; bald wird Nina wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t194",
+      "tier": "hard",
+      "english": "During the day Nina wanted to drive, in the evening Nina finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Nina fahren, abends hat Nina endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c2-007",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t195",
+      "tier": "hard",
+      "english": "Previously Nina could not swim, but next summer Nina will learn it.",
+      "acceptedAnswers": [
+        "Früher konnte Nina nicht schwimmen, aber nächsten Sommer wird Nina es lernen."
+      ],
+      "grammarHint": "Temporal contrast 'früher' vs 'nächsten Sommer'.",
+      "keyGrammarPoint": "früher + Futur I",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-001",
+        "v-a1-c5-004",
+        "v-a1-06-006",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t196",
+      "tier": "hard",
+      "english": "On Mondays Nina had to drive, on Saturdays Nina will write.",
+      "acceptedAnswers": [
+        "Montags musste Nina fahren, samstags wird Nina schreiben."
+      ],
+      "grammarHint": "Contrast habitual Präteritum modal with Futur I.",
+      "keyGrammarPoint": "montags / samstags",
+      "requiredVocabIds": [
+        "v-a2-c4-020",
+        "v-a1-c3-002",
+        "v-a1-c2-007",
+        "v-a2-c4-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t197",
+      "tier": "hard",
+      "english": "The day before yesterday Jonas was supposed to come, and the day after tomorrow Jonas will work.",
+      "acceptedAnswers": [
+        "Vorgestern sollte Jonas kommen, und übermorgen wird Jonas arbeiten."
+      ],
+      "grammarHint": "Contrast modal Präteritum ('vorgestern') and Futur I ('übermorgen').",
+      "keyGrammarPoint": "Präteritum vs Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-002",
+        "v-a1-c3-007",
+        "v-a1-c1-040",
+        "v-a1-c7-001",
+        "v-a2-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t198",
+      "tier": "hard",
+      "english": "First Jonas stayed at home, suddenly Jonas had to go to the doctor.",
+      "acceptedAnswers": [
+        "Zuerst ist Jonas zu Hause geblieben, plötzlich musste Jonas zum Arzt gehen."
+      ],
+      "grammarHint": "Perfekt ('ist geblieben') + Präteritum modal ('musste').",
+      "keyGrammarPoint": "Perfekt + musste",
+      "requiredVocabIds": [
+        "v-a2-c4-005",
+        "v-a1-c1-037",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t199",
+      "tier": "hard",
+      "english": "Back then Jonas visited Berlin daily; soon Jonas will live there again.",
+      "acceptedAnswers": [
+        "Damals hat Jonas täglich Berlin besucht; bald wird Jonas wieder dort wohnen."
+      ],
+      "grammarHint": "Perfekt + Futur I with 'wieder'.",
+      "keyGrammarPoint": "damals vs bald + Futur I",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-038",
+        "v-a2-c4-012",
+        "v-a1-c8-035",
+        "v-a1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    },
+    {
+      "id": "a2-c4-t200",
+      "tier": "hard",
+      "english": "During the day Jonas wanted to come, in the evening Jonas finally slept.",
+      "acceptedAnswers": [
+        "Tagsüber wollte Jonas kommen, abends hat Jonas endlich geschlafen."
+      ],
+      "grammarHint": "'tagsüber' and 'abends' both trigger V2.",
+      "keyGrammarPoint": "tagsüber / abends",
+      "requiredVocabIds": [
+        "v-a2-c4-013",
+        "v-a1-c3-003",
+        "v-a1-c1-040",
+        "v-a2-c4-018",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c3",
+        "a1-c8",
+        "a2-c4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2591 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "kind": "topic",
+  "order": 8,
+  "titleDe": "Familie, Freunde & Kontakte",
+  "titleEn": "Family, Friends & Celebrations",
+  "description": "Talking about relationships, parties, invitations, and biographies.",
+  "goetheFocus": "Perfekt past tense & possessive pronouns in Dative/Accusative",
+  "vocab": [
+    {
+      "id": "v-a2-01-001",
+      "article": "der",
+      "word": "Cousin",
+      "plural": "die Cousins",
+      "partOfSpeech": "Nomen",
+      "english": "male cousin",
+      "exampleDe": "Der Cousin wohnt in Berlin.",
+      "exampleEn": "The male cousin lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Cousin"
+    },
+    {
+      "id": "v-a2-01-002",
+      "article": "die",
+      "word": "Cousine",
+      "plural": "die Cousinen",
+      "partOfSpeech": "Nomen",
+      "english": "female cousin",
+      "exampleDe": "Die Cousine hilft mir heute.",
+      "exampleEn": "The female cousin is helping me today.",
+      "clozeDe": "Die ___ hilft mir heute.",
+      "clozeAnswer": "Cousine"
+    },
+    {
+      "id": "v-a2-01-003",
+      "article": "der",
+      "word": "Enkel",
+      "plural": "die Enkel",
+      "partOfSpeech": "Nomen",
+      "english": "grandson",
+      "exampleDe": "Wir besuchen den Enkel.",
+      "exampleEn": "We are visiting the grandson.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Enkel"
+    },
+    {
+      "id": "v-a2-01-004",
+      "article": "die",
+      "word": "Enkelin",
+      "plural": "die Enkelinnen",
+      "partOfSpeech": "Nomen",
+      "english": "granddaughter",
+      "exampleDe": "Die Enkelin wohnt in Berlin.",
+      "exampleEn": "The granddaughter lives in Berlin.",
+      "clozeDe": "Die ___ wohnt in Berlin.",
+      "clozeAnswer": "Enkelin"
+    },
+    {
+      "id": "v-a2-01-005",
+      "article": "die",
+      "word": "Mama",
+      "plural": "die Mamas",
+      "partOfSpeech": "Nomen",
+      "english": "mom",
+      "exampleDe": "Die Mama hilft mir heute.",
+      "exampleEn": "The mom is helping me today.",
+      "clozeDe": "Die ___ hilft mir heute.",
+      "clozeAnswer": "Mama"
+    },
+    {
+      "id": "v-a2-01-006",
+      "article": "der",
+      "word": "Papa",
+      "plural": "die Papas",
+      "partOfSpeech": "Nomen",
+      "english": "dad",
+      "exampleDe": "Wir besuchen den Papa.",
+      "exampleEn": "We are visiting the dad.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Papa"
+    },
+    {
+      "id": "v-a2-01-007",
+      "article": "der",
+      "word": "Onkel",
+      "plural": "die Onkel",
+      "partOfSpeech": "Nomen",
+      "english": "uncle",
+      "exampleDe": "Der Onkel wohnt in Berlin.",
+      "exampleEn": "The uncle lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Onkel"
+    },
+    {
+      "id": "v-a2-01-008",
+      "article": "die",
+      "word": "Tante",
+      "plural": "die Tanten",
+      "partOfSpeech": "Nomen",
+      "english": "aunt",
+      "exampleDe": "Die Tante hilft mir heute.",
+      "exampleEn": "The aunt is helping me today.",
+      "clozeDe": "Die ___ hilft mir heute.",
+      "clozeAnswer": "Tante"
+    },
+    {
+      "id": "v-a2-01-009",
+      "article": "der",
+      "word": "Ehepartner",
+      "plural": "die Ehepartner",
+      "partOfSpeech": "Nomen",
+      "english": "spouse",
+      "exampleDe": "Wir besuchen den Ehepartner.",
+      "exampleEn": "We are visiting the spouse.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Ehepartner"
+    },
+    {
+      "id": "v-a2-01-010",
+      "article": "der",
+      "word": "Nachbar",
+      "plural": "die Nachbarn",
+      "partOfSpeech": "Nomen",
+      "english": "neighbor",
+      "exampleDe": "Der Nachbar wohnt in Berlin.",
+      "exampleEn": "The neighbor lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Nachbar"
+    },
+    {
+      "id": "v-a2-01-011",
+      "article": "",
+      "word": "getrennt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "separated",
+      "exampleDe": "Das ist sehr getrennt.",
+      "exampleEn": "That is very separated.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "getrennt"
+    },
+    {
+      "id": "v-a2-01-012",
+      "article": "",
+      "word": "geschieden",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "divorced",
+      "exampleDe": "Diese Idee ist geschieden.",
+      "exampleEn": "This idea is divorced.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "geschieden"
+    },
+    {
+      "id": "v-a2-01-013",
+      "article": "der",
+      "word": "Besuch",
+      "plural": "die Besuche",
+      "partOfSpeech": "Nomen",
+      "english": "visit / visitors",
+      "exampleDe": "Der Besuch ist sehr wichtig.",
+      "exampleEn": "The visit / visitors is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Besuch"
+    },
+    {
+      "id": "v-a2-01-014",
+      "article": "die",
+      "word": "Feier",
+      "plural": "die Feiern",
+      "partOfSpeech": "Nomen",
+      "english": "celebration / party",
+      "exampleDe": "Wir sprechen über die Feier.",
+      "exampleEn": "We are talking about the celebration / party.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Feier"
+    },
+    {
+      "id": "v-a2-01-015",
+      "article": "das",
+      "word": "Fest",
+      "plural": "die Feste",
+      "partOfSpeech": "Nomen",
+      "english": "festival / celebration",
+      "exampleDe": "Paul findet das Fest gut.",
+      "exampleEn": "Paul thinks the festival / celebration is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Fest"
+    },
+    {
+      "id": "v-a2-01-016",
+      "article": "der",
+      "word": "Karneval",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "carnival",
+      "exampleDe": "Der Karneval ist hier.",
+      "exampleEn": "The carnival is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Karneval"
+    },
+    {
+      "id": "v-a2-01-017",
+      "article": "",
+      "word": "Ostern",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "Easter",
+      "exampleDe": "Zu Ostern besuchen wir meine Eltern.",
+      "exampleEn": "At Easter we visit my parents.",
+      "clozeDe": "Zu ___ besuchen wir meine Eltern.",
+      "clozeAnswer": "Ostern"
+    },
+    {
+      "id": "v-a2-01-018",
+      "article": "",
+      "word": "Weihnachten",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "Christmas",
+      "exampleDe": "Zu Weihnachten feiern wir zusammen.",
+      "exampleEn": "At Christmas we celebrate together.",
+      "clozeDe": "Zu ___ feiern wir zusammen.",
+      "clozeAnswer": "Weihnachten"
+    },
+    {
+      "id": "v-a2-01-019",
+      "article": "das",
+      "word": "Neujahr",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "New Year",
+      "exampleDe": "Paul findet das Neujahr gut.",
+      "exampleEn": "Paul thinks the New Year is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Neujahr"
+    },
+    {
+      "id": "v-a2-01-020",
+      "article": "",
+      "word": "Silvester",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "New Year's Eve",
+      "exampleDe": "An Silvester treffen wir unsere Freunde.",
+      "exampleEn": "On New Year's Eve we meet our friends.",
+      "clozeDe": "An ___ treffen wir unsere Freunde.",
+      "clozeAnswer": "Silvester"
+    },
+    {
+      "id": "v-a2-01-021",
+      "article": "die",
+      "word": "Mitternacht",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "midnight",
+      "exampleDe": "Die Mitternacht ist sehr wichtig.",
+      "exampleEn": "The midnight is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Mitternacht"
+    },
+    {
+      "id": "v-a2-01-022",
+      "article": "der",
+      "word": "Wunsch",
+      "plural": "die Wünsche",
+      "partOfSpeech": "Nomen",
+      "english": "wish",
+      "exampleDe": "Wir sprechen über den Wunsch.",
+      "exampleEn": "We are talking about the wish.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Wunsch"
+    },
+    {
+      "id": "v-a2-01-023",
+      "article": "die",
+      "word": "Rose",
+      "plural": "die Rosen",
+      "partOfSpeech": "Nomen",
+      "english": "rose",
+      "exampleDe": "Paul findet die Rose gut.",
+      "exampleEn": "Paul thinks the rose is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Rose"
+    },
+    {
+      "id": "v-a2-01-024",
+      "article": "die",
+      "word": "Postkarte",
+      "plural": "die Postkarten",
+      "partOfSpeech": "Nomen",
+      "english": "postcard",
+      "exampleDe": "Ich habe eine Postkarte.",
+      "exampleEn": "I have postcard.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Postkarte"
+    },
+    {
+      "id": "v-a2-01-025",
+      "article": "das",
+      "word": "Paar",
+      "plural": "die Paare",
+      "partOfSpeech": "Nomen",
+      "english": "couple / pair",
+      "exampleDe": "Das Paar ist sehr wichtig.",
+      "exampleEn": "The couple / pair is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Paar"
+    },
+    {
+      "id": "v-a2-01-026",
+      "article": "",
+      "word": "ein paar",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "a few / a couple of",
+      "exampleDe": "Wir warten ein paar Minuten.",
+      "exampleEn": "We wait a few minutes.",
+      "clozeDe": "Wir warten ein ___ Minuten.",
+      "clozeAnswer": "paar"
+    },
+    {
+      "id": "v-a2-01-027",
+      "article": "die",
+      "word": "Person",
+      "plural": "die Personen",
+      "partOfSpeech": "Nomen",
+      "english": "person",
+      "exampleDe": "Paul findet die Person gut.",
+      "exampleEn": "Paul thinks the person is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Person"
+    },
+    {
+      "id": "v-a2-01-028",
+      "article": "",
+      "word": "privat",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "private",
+      "exampleDe": "Mein Freund ist privat.",
+      "exampleEn": "My friend is private.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "privat"
+    },
+    {
+      "id": "v-a2-01-029",
+      "article": "",
+      "word": "schwanger",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "pregnant",
+      "exampleDe": "Das Zimmer ist schwanger.",
+      "exampleEn": "The room is pregnant.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "schwanger"
+    },
+    {
+      "id": "v-a2-01-030",
+      "article": "der",
+      "word": "Künstler",
+      "plural": "die Künstler",
+      "partOfSpeech": "Nomen",
+      "english": "artist",
+      "exampleDe": "Wir besuchen den Künstler.",
+      "exampleEn": "We are visiting the artist.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Künstler"
+    },
+    {
+      "id": "v-a2-01-031",
+      "article": "der",
+      "word": "Musiker",
+      "plural": "die Musiker",
+      "partOfSpeech": "Nomen",
+      "english": "musician",
+      "exampleDe": "Der Musiker wohnt in Berlin.",
+      "exampleEn": "The musician lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Musiker"
+    },
+    {
+      "id": "v-a2-01-032",
+      "article": "der",
+      "word": "Sänger",
+      "plural": "die Sänger",
+      "partOfSpeech": "Nomen",
+      "english": "singer",
+      "exampleDe": "Der Sänger hilft mir heute.",
+      "exampleEn": "The singer is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Sänger"
+    },
+    {
+      "id": "v-a2-01-033",
+      "article": "der",
+      "word": "Schauspieler",
+      "plural": "die Schauspieler",
+      "partOfSpeech": "Nomen",
+      "english": "actor",
+      "exampleDe": "Wir besuchen den Schauspieler.",
+      "exampleEn": "We are visiting the actor.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Schauspieler"
+    },
+    {
+      "id": "v-a2-01-034",
+      "article": "der",
+      "word": "Star",
+      "plural": "die Stars",
+      "partOfSpeech": "Nomen",
+      "english": "celebrity / star",
+      "exampleDe": "Wir sprechen über den Star.",
+      "exampleEn": "We are talking about the celebrity / star.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Star"
+    },
+    {
+      "id": "v-a2-01-035",
+      "article": "der",
+      "word": "Fan",
+      "plural": "die Fans",
+      "partOfSpeech": "Nomen",
+      "english": "fan",
+      "exampleDe": "Paul findet den Fan gut.",
+      "exampleEn": "Paul thinks the fan is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Fan"
+    },
+    {
+      "id": "v-a2-01-036",
+      "article": "das",
+      "word": "Interesse",
+      "plural": "die Interessen",
+      "partOfSpeech": "Nomen",
+      "english": "interest",
+      "exampleDe": "Ich habe ein Interesse.",
+      "exampleEn": "I have interest.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Interesse"
+    },
+    {
+      "id": "v-a2-01-037",
+      "article": "der",
+      "word": "Titel",
+      "plural": "die Titel",
+      "partOfSpeech": "Nomen",
+      "english": "title",
+      "exampleDe": "Der Titel ist sehr wichtig.",
+      "exampleEn": "The title is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Titel"
+    },
+    {
+      "id": "v-a2-01-038",
+      "article": "der",
+      "word": "Witz",
+      "plural": "die Witze",
+      "partOfSpeech": "Nomen",
+      "english": "joke",
+      "exampleDe": "Wir sprechen über den Witz.",
+      "exampleEn": "We are talking about the joke.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Witz"
+    },
+    {
+      "id": "v-a2-01-039",
+      "article": "",
+      "word": "witzig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "funny / witty",
+      "exampleDe": "Das Zimmer ist witzig.",
+      "exampleEn": "The room is funny / witty.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "witzig"
+    },
+    {
+      "id": "v-a2-01-040",
+      "article": "",
+      "word": "spannend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "exciting / thrilling",
+      "exampleDe": "Es ist spannend.",
+      "exampleEn": "It is exciting / thrilling.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "spannend"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-01-t1",
+      "tier": "easy",
+      "english": "My aunt and uncle are coming for a visit today.",
+      "acceptedAnswers": [
+        "Meine Tante und mein Onkel kommen heute zu Besuch."
+      ],
+      "grammarHint": "'zu Besuch kommen' = to come visit.",
+      "keyGrammarPoint": "Familie + Besuch",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a2-01-008",
+        "v-a1-c7-001",
+        "v-a2-01-007",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t2",
+      "tier": "easy",
+      "english": "My cousin lives in Austria with her parents.",
+      "acceptedAnswers": [
+        "Meine Cousine wohnt mit ihren Eltern in Österreich."
+      ],
+      "grammarHint": "'Cousine' (female) vs 'Cousin' (male).",
+      "keyGrammarPoint": "Cousine + Dative",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a2-01-002",
+        "v-a1-c2-017",
+        "v-a1-c4-023",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t3",
+      "tier": "easy",
+      "english": "Mom and Dad are cooking for the celebration.",
+      "acceptedAnswers": [
+        "Mama und Papa kochen für die Feier."
+      ],
+      "grammarHint": "'die Feier' = celebration.",
+      "keyGrammarPoint": "Feier",
+      "requiredVocabIds": [
+        "v-a2-01-005",
+        "v-a1-c7-001",
+        "v-a2-01-006",
+        "v-a1-09-044",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t4",
+      "tier": "easy",
+      "english": "I have a nice neighbor next door.",
+      "acceptedAnswers": [
+        "Ich habe einen netten Nachbarn nebenan."
+      ],
+      "grammarHint": "N-declension: 'einen netten Nachbarn'.",
+      "keyGrammarPoint": "N-Declension: Nachbar",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a2-c6-032",
+        "v-a2-01-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t5",
+      "tier": "easy",
+      "english": "The singer sang a great song at the festival.",
+      "acceptedAnswers": [
+        "Der Sänger hat auf dem Fest ein tolles Spiel gespielt."
+      ],
+      "grammarHint": "Perfekt 'hat gesungen'.",
+      "keyGrammarPoint": "Sänger + Fest",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-01-032",
+        "v-a1-c1-038",
+        "v-a1-c4-001",
+        "v-a2-01-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t6",
+      "tier": "easy",
+      "english": "Happy Easter and Happy New Year!",
+      "acceptedAnswers": [
+        "Frohe Ostern und frohes Neujahr!"
+      ],
+      "grammarHint": "Common holiday greetings.",
+      "keyGrammarPoint": "Ostern + Neujahr",
+      "requiredVocabIds": [
+        "v-a2-c3-025",
+        "v-a2-01-017",
+        "v-a1-c7-001",
+        "v-a2-01-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t7",
+      "tier": "intermediate",
+      "english": "We always celebrate Christmas with our grandchildren and relatives.",
+      "acceptedAnswers": [
+        "Wir feiern Weihnachten immer mit unseren Enkeln und Verwandten."
+      ],
+      "grammarHint": "'mit + Dative plural' adds '-n'.",
+      "keyGrammarPoint": "Weihnachten + Enkel",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-01-014",
+        "v-a2-01-018",
+        "v-a1-c7-024",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t8",
+      "tier": "intermediate",
+      "english": "His parents are divorced, so he visits his father at Easter.",
+      "acceptedAnswers": [
+        "Seine Eltern sind getrennt, deshalb besucht er seinen Vater zu Ostern."
+      ],
+      "grammarHint": "'deshalb' triggers V2 inversion.",
+      "keyGrammarPoint": "getrennt + deshalb",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-03-037",
+        "v-a2-01-011",
+        "v-a2-c7-004",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t9",
+      "tier": "intermediate",
+      "english": "At New Year's Eve we waited until midnight with a few friends.",
+      "acceptedAnswers": [
+        "An Silvester haben wir mit ein paar Freunden bis Mitternacht gewartet."
+      ],
+      "grammarHint": "'ein paar Freunde' = a few friends.",
+      "keyGrammarPoint": "Silvester + Mitternacht",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a2-01-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t10",
+      "tier": "intermediate",
+      "english": "She sent us a lovely postcard with a rose on it.",
+      "acceptedAnswers": [
+        "Sie hat uns eine schöne Postkarte mit einer Rose geschickt."
+      ],
+      "grammarHint": "'mit einer Rose' (dative fem.).",
+      "keyGrammarPoint": "Postkarte + Rose",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c5-002",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t11",
+      "tier": "intermediate",
+      "english": "Why is the actor more famous than the musician?",
+      "acceptedAnswers": [
+        "Warum ist der Schauspieler berühmter als der Musiker?"
+      ],
+      "grammarHint": "Comparative + 'als'.",
+      "keyGrammarPoint": "Comparative + als",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a2-01-033",
+        "v-a2-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t12",
+      "tier": "intermediate",
+      "english": "My friend told a funny joke, and every person laughed.",
+      "acceptedAnswers": [
+        "Mein Freund hat einen witzigen Witz erzählt, und jede Person hat gelacht."
+      ],
+      "grammarHint": "'witzig' adjective ending.",
+      "keyGrammarPoint": "Adj ending: witzigen",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a2-01-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t13",
+      "tier": "hard",
+      "english": "When my aunt got married, all the guests talked happily until midnight.",
+      "acceptedAnswers": [
+        "Als meine Tante geheiratet hat, haben sich alle Gäste froh bis Mitternacht unterhalten."
+      ],
+      "grammarHint": "'als' (single past event) sends finite verb to end.",
+      "keyGrammarPoint": "als + Perfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c5-007",
+        "v-a2-01-008",
+        "v-a1-06-021",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t14",
+      "tier": "hard",
+      "english": "My cousin is pregnant, so the family is buying gifts for the baby.",
+      "acceptedAnswers": [
+        "Meine Cousine ist schwanger, deshalb kauft die Familie Geschenke für das Baby."
+      ],
+      "grammarHint": "'deshalb' + inversion.",
+      "keyGrammarPoint": "schwanger + deshalb",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a2-01-002",
+        "v-a1-c1-037",
+        "v-a2-01-029",
+        "v-a2-c7-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t15",
+      "tier": "hard",
+      "english": "I have a big wish for my birthday, because I want to meet my favorite star.",
+      "acceptedAnswers": [
+        "Ich habe einen großen Wunsch zum Geburtstag, weil ich meinen liebsten Star treffen möchte."
+      ],
+      "grammarHint": "'weil' sends 'möchte' to final position.",
+      "keyGrammarPoint": "weil + Modal",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c8-014",
+        "v-a2-01-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t16",
+      "tier": "hard",
+      "english": "The artist is very interesting, because nobody knows his private life.",
+      "acceptedAnswers": [
+        "Der Künstler ist sehr interessant, weil niemand sein privates Leben kennt."
+      ],
+      "grammarHint": "'niemand' + 'weil' verb-final.",
+      "keyGrammarPoint": "Künstler + weil",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-01-030",
+        "v-a1-c1-037",
+        "v-a1-c1-030",
+        "v-a2-c6-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t17",
+      "tier": "hard",
+      "english": "My colleague has little interest in Carnival, yet she came to the party.",
+      "acceptedAnswers": [
+        "Meine Kollege hat wenig Interesse an Karneval, doch sie ist zur Feier gekommen."
+      ],
+      "grammarHint": "'doch' contrast between clauses.",
+      "keyGrammarPoint": "Interesse + doch",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-05-008",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a2-01-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-01-t18",
+      "tier": "hard",
+      "english": "Do you know the exciting title of the book, because my granddaughter wants to read it?",
+      "acceptedAnswers": [
+        "Kennst du den spannenden Titel von dem Buch, weil meine Enkelin ihn lesen möchte?"
+      ],
+      "grammarHint": "'weil' sends modal 'möchte' to the end.",
+      "keyGrammarPoint": "Enkelin + weil",
+      "requiredVocabIds": [
+        "v-a1-c1-045",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a2-01-040",
+        "v-a2-01-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-01-r-e1",
+        "tier": "easy",
+        "formatLabel": "Einladung",
+        "title": "Großes Fest an Silvester",
+        "passage": "Liebe Freunde! An Silvester machen wir eine Feier bei uns zu Hause. Ab neunzehn Uhr gibt es Essen und Getränke. Um Mitternacht gehen wir in den Garten und wünschen allen ein gutes Neujahr! Eure Maria und euer Paul",
+        "questions": [
+          {
+            "id": "a2-01-r-e1-q1",
+            "prompt": "Wann beginnt das Fest an Silvester?",
+            "options": [
+              "Um achtzehn Uhr",
+              "Um neunzehn Uhr",
+              "Um zwanzig Uhr",
+              "Um Mitternacht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ab neunzehn Uhr gibt es Essen",
+            "explanation": "Starts at 19:00."
+          },
+          {
+            "id": "a2-01-r-e1-q2",
+            "prompt": "Wohin gehen sie um Mitternacht?",
+            "options": [
+              "Ins Restaurant",
+              "Auf die Straße",
+              "In den Garten",
+              "Ins Kino"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "gehen wir in den Garten",
+            "explanation": "Into the garden."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-r-e2",
+        "tier": "easy",
+        "formatLabel": "Postkarte",
+        "title": "Grüße von Oma und Opa",
+        "passage": "Liebe Enkelin Lisa! Wir sind gerade zu Besuch bei Onkel Martin und Tante Eva in Salzburg. Am Sonntag feiern wir hier zusammen Ostern. Das Wetter ist sonnig und warm. Viele Grüße! Oma und Opa",
+        "questions": [
+          {
+            "id": "a2-01-r-e2-q1",
+            "prompt": "Bei wem sind Oma und Opa zu Besuch?",
+            "options": [
+              "Bei Lisa",
+              "Bei Paul",
+              "Bei Onkel Martin und Tante Eva",
+              "Beim Nachbarn"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bei Onkel Martin und Tante Eva",
+            "explanation": "Uncle Martin and Aunt Eva."
+          },
+          {
+            "id": "a2-01-r-e2-q2",
+            "prompt": "Welches Fest feiern sie am Sonntag?",
+            "options": [
+              "Weihnachten",
+              "Karneval",
+              "Silvester",
+              "Ostern"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "feiern wir hier zusammen Ostern.",
+            "explanation": "Easter."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Unser neuer Nachbar",
+        "passage": "Seit letzter Woche wohnt ein netter Mann nebenan. Er heißt Thomas und ist Musiker. Jeden Abend spielt er für sich allein schöne Spiele, aber nie zu laut. Gestern hat er uns zum Kaffee eingeladen und einen lustigen Witz erzählt!",
+        "questions": [
+          {
+            "id": "a2-01-r-e3-q1",
+            "prompt": "Was ist der Beruf von dem Nachbarn?",
+            "options": [
+              "Lehrer",
+              "Arzt",
+              "Musiker",
+              "Fahrer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Er heißt Thomas und ist Musiker.",
+            "explanation": "Musician."
+          },
+          {
+            "id": "a2-01-r-e3-q2",
+            "prompt": "Was hat er gestern gemacht?",
+            "options": [
+              "Er hat viel gearbeitet",
+              "Er hat uns zum Kaffee eingeladen",
+              "Er ist nach Wien gefahren",
+              "Er hat geschlafen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hat er uns zum Kaffee eingeladen",
+            "explanation": "Invited for coffee."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-01-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Hochzeit von meiner Cousine",
+        "passage": "Lieber Max! Du weißt schon: Meine Cousine Laura heiratet nächsten Samstag! Alle Verwandten kommen: meine Tante, mein Onkel, meine Großeltern und sogar mein Cousin aus der Schweiz. Ich habe schon eine schöne Rose und ein tolles Geschenk für das junge Paar gekauft. Kommst du als mein Gast mit? Viele Grüße, Tim",
+        "questions": [
+          {
+            "id": "a2-01-r-m1-q1",
+            "prompt": "Woher kommt von dem Cousin von Tim?",
+            "options": [
+              "Aus Österreich",
+              "Aus der Schweiz",
+              "Aus Luxemburg",
+              "Aus Berlin"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mein Cousin aus der Schweiz.",
+            "explanation": "From Switzerland."
+          },
+          {
+            "id": "a2-01-r-m1-q2",
+            "prompt": "Was hat Tim für das Paar gekauft?",
+            "options": [
+              "Ein Buch",
+              "Eine Rose und ein Geschenk",
+              "Kleidung",
+              "Eine CD"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine schöne Rose und ein tolles Geschenk",
+            "explanation": "Rose and gift."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Mein liebes Fest im Jahr",
+        "passage": "Viele Leute lieben den Karneval im Februar, weil sie gern tanzen und lachen. Ich selbst mag Weihnachten am liebsten! An Weihnachten kommen meine Mama, mein Papa und meine Enkel zusammen. Wir kochen viel, erzählen alte Witze und sitzen ruhig zusammen. Das ist jedes Jahr eine wunderbare Zeit!",
+        "questions": [
+          {
+            "id": "a2-01-r-m2-q1",
+            "prompt": "Warum mögen viele Leute den Karneval?",
+            "options": [
+              "Sie bleiben zu Hause",
+              "Sie tanzen und lachen gern",
+              "Sie bekommen Geschenke",
+              "Es ist warm"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil sie gern tanzen und lachen.",
+            "explanation": "They like to dance and laugh."
+          },
+          {
+            "id": "a2-01-r-m2-q2",
+            "prompt": "Welches Fest mag der Mann am liebsten?",
+            "options": [
+              "Silvester",
+              "Ostern",
+              "Karneval",
+              "Weihnachten"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Ich selbst mag Weihnachten am liebsten!",
+            "explanation": "Christmas."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Anzeige",
+        "title": "Abend mit einem Star",
+        "passage": "Am Freitag kommt der berühmte Schauspieler und Sänger Lukas Karl in unsere Stadt! Um zwanzig Uhr beginnt sein spannendes Spiel im Haus der Stadt. Jeder Fan kann nach dem Abend ein Foto bekommen. Der Eintritt kostet fünfzehn Euro. Bitte holen Sie die Karten früh!",
+        "questions": [
+          {
+            "id": "a2-01-r-m3-q1",
+            "prompt": "Was macht Lukas Karl?",
+            "options": [
+              "Er ist Arzt",
+              "Er ist Schauspieler und Sänger",
+              "Er ist Lehrer",
+              "Er ist Fahrer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "der berühmte Schauspieler und Sänger",
+            "explanation": "Actor and singer."
+          },
+          {
+            "id": "a2-01-r-m3-q2",
+            "prompt": "Was kann jeder Fan dann bekommen?",
+            "options": [
+              "Ein Buch",
+              "Eine Rose",
+              "Ein Foto",
+              "Ein Geschenk"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Foto bekommen.",
+            "explanation": "A photo."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-01-r-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Ein neues Leben",
+        "passage": "Liebe Anna, du fragst nach meinem Bruder Peter. Seit einem Jahr sind Peter und seine Frau leider geschieden, weil sie oft gestritten haben. Aber jetzt geht es ihm viel besser! Er wohnt in einer ruhigen Wohnung mit seinen zwei Kindern, und am Wochenende besuchen ihn oft Papa und Mama. Letzten Jahr hat er sogar eine nette Frau kennengelernt! Dein Paul",
+        "questions": [
+          {
+            "id": "a2-01-r-h1-q1",
+            "prompt": "Warum sind Peter und seine Frau geschieden?",
+            "options": [
+              "Sie hatten kein Geld",
+              "Sie haben oft gestritten",
+              "Er war im Ausland",
+              "Die Wohnung war zu klein"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil sie oft gestritten haben.",
+            "explanation": "They often argued."
+          },
+          {
+            "id": "a2-01-r-h1-q2",
+            "prompt": "Wer besucht Peter am Wochenende oft?",
+            "options": [
+              "Seine Kollegen",
+              "Seine Eltern Papa und Mama",
+              "Sein Onkel",
+              "Seine Cousine"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "besuchen ihn oft Papa und Mama.",
+            "explanation": "His parents."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-r-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Das private Leben von Künstlern",
+        "passage": "Viele Fans haben großes Interesse an dem privaten Leben von Musikern und Künstlern. Sie wollen genau wissen, wo ein Star wohnt und wen er liebt. Doch manche berühmte Personen finden das sehr schlimm und möchten allein sein. Deshalb sprechen sie privat wenig mit der Zeitung und bleiben oft zu Hause.",
+        "questions": [
+          {
+            "id": "a2-01-r-h2-q1",
+            "prompt": "Was finden manche berühmte Personen schlimm?",
+            "options": [
+              "Spiele zu spielen",
+              "Dass Fans zu viel über ihr privates Leben wissen wollen",
+              "Zu arbeiten",
+              "Zu reisen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "manche berühmte Personen finden das sehr schlimm",
+            "explanation": "Fans prying into private life."
+          },
+          {
+            "id": "a2-01-r-h2-q2",
+            "prompt": "Was machen diese Stars deshalb?",
+            "options": [
+              "Sie ziehen weg",
+              "Sie bleiben oft zu Hause",
+              "Sie kaufen neue Autos",
+              "Sie schreiben Postkarten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bleiben oft zu Hause.",
+            "explanation": "Stay at home."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-r-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "title": "Feier für meinen Enkel",
+        "passage": "Lieber Lukas! Jetzt bist du bald nicht mehr allein, denn deine Schwester hat uns gestern gesagt, dass sie schwanger ist! Alle hier sind total froh und haben viele Wünsche für das kleine Baby. Zum Fest im Frühling kommen ein paar Freunde aus Wien auch zu Besuch. Ich schicke dir morgen noch eine Postkarte mit vielen Fotos! Alles Liebe, deine Tante Sara",
+        "questions": [
+          {
+            "id": "a2-01-r-h3-q1",
+            "prompt": "Warum sind alle total froh?",
+            "options": [
+              "Lukas hat Geburtstag",
+              "Die Schwester ist schwanger",
+              "Sie fahren in Urlaub",
+              "Es ist Neujahr"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass sie schwanger ist!",
+            "explanation": "Sister is pregnant."
+          },
+          {
+            "id": "a2-01-r-h3-q2",
+            "prompt": "Woher kommen die Freunde im Frühling?",
+            "options": [
+              "Aus Berlin",
+              "Aus München",
+              "Aus Wien",
+              "Aus Basel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "aus Wien",
+            "explanation": "From Vienna."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-01-l-e1",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Besuch am Wochenende",
+        "contextEn": "Planning a family visit.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Hallo Max! Kommst du am Sonntag zu unserer Feier?",
+            "lineEn": "Coming to our celebration Sunday?"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Leider nicht, denn meine Tante und mein Onkel aus Basel kommen zu Besuch. Ich muss früh kochen!",
+            "lineEn": "Aunt and uncle from Basel visiting."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-e1-q1",
+            "prompt": "Wer besucht Max am Sonntag?",
+            "options": [
+              "Seine Cousine",
+              "Seine Tante und sein Onkel",
+              "Seine Großeltern",
+              "Seine Nachbarn"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "meine Tante und mein Onkel",
+            "explanation": "Aunt and uncle."
+          },
+          {
+            "id": "a2-01-l-e1-q2",
+            "prompt": "Woher kommen die Verwandten?",
+            "options": [
+              "Aus Wien",
+              "Aus Berlin",
+              "Aus Basel",
+              "Aus Köln"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "aus Basel",
+            "explanation": "From Basel."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-l-e2",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Das schönste Fest",
+        "contextEn": "Talking about favorite holiday.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Welches Fest gefällt dir am besten, Nina — Weihnachten oder Ostern?",
+            "lineEn": "Christmas or Easter?"
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Ich mag Weihnachten sehr, weil die ganze Familie zusammen isst und Geschenke gibt. Aber Silvester um Mitternacht ist auch super!",
+            "lineEn": "Likes Christmas; NYE is great too."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-e2-q1",
+            "prompt": "Welches Fest mag Nina am meisten?",
+            "options": [
+              "Karneval",
+              "Ostern",
+              "Weihnachten",
+              "Neujahr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ich mag Weihnachten sehr",
+            "explanation": "Christmas."
+          },
+          {
+            "id": "a2-01-l-e2-q2",
+            "prompt": "Wann findet sie Silvester super?",
+            "options": [
+              "Am Morgen",
+              "Am Nachmittag",
+              "Um Mitternacht",
+              "Am Abend"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Silvester um Mitternacht",
+            "explanation": "Midnight."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-l-e3",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Der lustige Film",
+        "contextEn": "Talking about an actor and film title.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Wie heißt der Film mit dem berühmten Schauspieler aus Hamburg?",
+            "lineEn": "What's the film title?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Der Titel ist 'Ein netter Nachbar'! Er ist wirklich witzig, und ich musste viel lachen.",
+            "lineEn": "'A nice neighbor', funny."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-e3-q1",
+            "prompt": "Wie ist der Titel vom Film?",
+            "options": [
+              "Der Musiker",
+              "Ein netter Nachbar",
+              "Der Künstler",
+              "Große Feier"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "'Ein netter Nachbar'!",
+            "explanation": "A nice neighbor."
+          },
+          {
+            "id": "a2-01-l-e3-q2",
+            "prompt": "Wie fand Anna den Film?",
+            "options": [
+              "Langweilig",
+              "Traurig",
+              "Witzig",
+              "Schlecht"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "wirklich witzig",
+            "explanation": "Funny."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-01-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Nähe mit den Nachbarn",
+        "contextEn": "Chatting about neighbors.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Wie verstehst du dich mit deinen neuen Nachbarn nebenan?",
+            "lineEn": "How do you get along with neighbors?"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Sehr gut! Das junge Paar hat ein kleines Baby und ist total freundlich. Manchmal bringen wir ihnen sogar eine Postkarte oder etwas Kuchen vorbei.",
+            "lineEn": "Friendly young couple with baby."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-m1-q1",
+            "prompt": "Wer wohnt neben Lukas?",
+            "options": [
+              "Ein Student",
+              "Ein junges Paar mit Baby",
+              "Eine Sänger",
+              "Sein Onkel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Das junge Paar hat ein kleines Baby",
+            "explanation": "Young couple with baby."
+          },
+          {
+            "id": "a2-01-l-m1-q2",
+            "prompt": "Was bringt Lukas manchmal vorbei?",
+            "options": [
+              "Geld",
+              "Kaffee",
+              "Eine Postkarte oder etwas Kuchen",
+              "Schuhe"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "eine Postkarte oder etwas Kuchen",
+            "explanation": "Postcard or cake."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Anruf",
+        "title": "Geburtstag von Papa",
+        "contextEn": "Organizing Dad's birthday.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Mama, was schenken wir Papa zum Geburtstag? Hat er einen besonderen Wunsch?",
+            "lineEn": "Does Dad have a wish?"
+          },
+          {
+            "speaker": "Mutter",
+            "gender": "female",
+            "lineDe": "Ja, er hat großes Interesse an alten Spielen! Deshalb habe ich zwei Karten für den Abend mit dem bekannten Musiker gekauft. Du kannst ihm eine rote Rose schenken!",
+            "lineEn": "Tickets for musician + red rose."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-m2-q1",
+            "prompt": "Für was hat Papa Interesse?",
+            "options": [
+              "Für Sport",
+              "Für alte Spiele",
+              "Für Filme",
+              "Für Bücher"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Interesse an alten Spielen!",
+            "explanation": "Old songs."
+          },
+          {
+            "id": "a2-01-l-m2-q2",
+            "prompt": "Was soll Lena Papa schenken?",
+            "options": [
+              "Ein Buch",
+              "Eine CD",
+              "Eine rote Rose",
+              "Eine Jacke"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "eine rote Rose schenken!",
+            "explanation": "Red rose."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Enkel zu Besuch",
+        "contextEn": "Grandparent talking about grandchildren.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Opa",
+            "gender": "male",
+            "lineDe": "Am Wochenende kommen mein Enkel und meine Enkelin zu uns! Sie bleiben drei Tage.",
+            "lineEn": "Grandkids staying 3 days."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "das wird sicher spannend! Wollt ihr zusammen auf die Straße spazieren gehen oder ein lustiges Spiel spielen?",
+            "lineEn": "Walk or play a game?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-m3-q1",
+            "prompt": "Wie lange bleiben der Enkel und die Enkelin?",
+            "options": [
+              "Einen Tag",
+              "Zwei Tage",
+              "Drei Tage",
+              "Eine Woche"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bleiben drei Tage.",
+            "explanation": "3 days."
+          },
+          {
+            "id": "a2-01-l-m3-q2",
+            "prompt": "Was sollen sie vielleicht zusammen machen?",
+            "options": [
+              "Arbeiten",
+              "Lernen",
+              "Spazieren gehen oder ein Spiel spielen",
+              "Kochen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "spazieren gehen oder ein lustiges Spiel spielen?",
+            "explanation": "Walk or play a game."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-01-l-h1",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Feier oder Ruhe an Silvester?",
+        "contextEn": "Debating how to spend New Year's Eve.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Wollen wir an Silvester auf das große Fest in der Stadt gehen, Maria?",
+            "lineEn": "Big party in city for NYE?"
+          },
+          {
+            "speaker": "Maria",
+            "gender": "female",
+            "lineDe": "Ich möchte dieses Jahr lieber privat mit ein paar Freunden feiern. In der Stadt sind so viele Leute, und es ist zu laut! Zu Hause können wir schön kochen, Witze erzählen und um Mitternacht auf das Neujahr warten.",
+            "lineEn": "Prefer private party with a few friends."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-h1-q1",
+            "prompt": "Wie möchte Maria Silvester feiern?",
+            "options": [
+              "Allein im Bett",
+              "Auf dem großen Fest in der Stadt",
+              "Privat mit ein paar Freunden zu Hause",
+              "Im Restaurant"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "lieber privat mit ein paar Freunden feiern.",
+            "explanation": "Privately at home."
+          },
+          {
+            "id": "a2-01-l-h1-q2",
+            "prompt": "Warum will Maria nicht in die Stadt gehen?",
+            "options": [
+              "Es regnet",
+              "Es sind viele Leute und zu laut",
+              "Sie ist krank",
+              "Sie hat keine Fahrkarte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sind so viele Leute, und es ist zu laut!",
+            "explanation": "Too many people and loud."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-l-h2",
+        "tier": "hard",
+        "formatLabel": "Interview",
+        "title": "Ein Künstler erzählt",
+        "contextEn": "CD-style Q&A with a young artist.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Herr Karl, Sie sind jetzt ein echter Star! Haben Sie noch Zeit für Ihre Familie?",
+            "lineEn": "Still time for family?"
+          },
+          {
+            "speaker": "Karl",
+            "gender": "male",
+            "lineDe": "Ja, natürlich! Ich reise viel wegen meiner Arbeit als Schauspieler, aber Ostern und Weihnachten bin ich immer bei Mama, Papa und meiner Cousine. Ohne meine Familie bin ich nicht so glücklich!",
+            "lineEn": "Spends Easter and Christmas with family."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-h2-q1",
+            "prompt": "Welchen Beruf hat Herr Karl?",
+            "options": [
+              "Musiker",
+              "Schauspieler",
+              "Arzt",
+              "Lehrer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Arbeit als Schauspieler",
+            "explanation": "Actor."
+          },
+          {
+            "id": "a2-01-l-h2-q2",
+            "prompt": "Wann ist er immer bei seiner Familie?",
+            "options": [
+              "Im Sommer",
+              "An Karneval",
+              "An Ostern und Weihnachten",
+              "Jeden Montag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ostern und Weihnachten",
+            "explanation": "Easter and Christmas."
+          }
+        ]
+      },
+      {
+        "id": "a2-01-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Geschieden und wieder froh",
+        "contextEn": "Two friends talk about a relative.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Wie geht es deiner Tante seit sie und ihr Ehepartner getrennt leben?",
+            "lineEn": "How is your aunt since separating?"
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Am Anfang war sie sehr traurig und hat oft geweint. Aber jetzt malt sie schöne Bilder, besucht einen Verein und lacht wieder viel! Letzte Woche habe ich sogar einen ganzen Abend mit ihr über lustige alte Zeiten gesprochen.",
+            "lineEn": "Sad at first, now paints and laughs again."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-01-l-h3-q1",
+            "prompt": "Wie fühlte sich die Tante am Anfang?",
+            "options": [
+              "Froh",
+              "Nervös",
+              "Sehr traurig",
+              "Böse"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "war sie sehr traurig",
+            "explanation": "Very sad."
+          },
+          {
+            "id": "a2-01-l-h3-q2",
+            "prompt": "Was macht die Tante jetzt als Hobby?",
+            "options": [
+              "Sie schwimmt",
+              "Sie malt schöne Bilder",
+              "Sie fährt Auto",
+              "Sie spielt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "malt sie schöne Bilder",
+            "explanation": "Paints pictures."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-01-w-e1",
+        "tier": "easy",
+        "formatLabel": "Postkarte",
+        "scenarioEn": "Send holiday greetings to your grandparents.",
+        "promptDe": "Schreiben Sie eine Postkarte an Oma und Opa zu Ostern oder Weihnachten: Wo sind Sie? Was machen Sie?",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-e1-p1",
+            "labelEn": "Greet grandparents & holiday",
+            "keywordsDe": [
+              "oma",
+              "opa",
+              "ostern",
+              "weihnachten"
+            ]
+          },
+          {
+            "id": "a2-01-w-e1-p2",
+            "labelEn": "Describe activities",
+            "keywordsDe": [
+              "feiern",
+              "essen",
+              "besuch",
+              "familie"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "mit",
+          "weil"
+        ],
+        "modelAnswerDe": "Liebe Oma, lieber Opa! Herzliche Grüße zu Ostern! Wir sind bei meiner Tante und meinem Onkel zu Besuch, weil wir zusammen ein schönes Fest feiern. Das Essen schmeckt toll, und wir hoffen, dass es euch gut geht! Bis bald, Tim."
+      },
+      {
+        "id": "a2-01-w-e2",
+        "tier": "easy",
+        "formatLabel": "Einladung",
+        "scenarioEn": "Invite your neighbor to a small New Year's Eve party.",
+        "promptDe": "Sie machen eine kleine Feier an Silvester. Schreiben Sie Ihrem Nachbarn: Wann? Wer kommt? Was gibt es?",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-e2-p1",
+            "labelEn": "Invite neighbor & state NYE",
+            "keywordsDe": [
+              "nachbar",
+              "silvester",
+              "feier",
+              "ein"
+            ]
+          },
+          {
+            "id": "a2-01-w-e2-p2",
+            "labelEn": "Mention time/food/midnight",
+            "keywordsDe": [
+              "uhr",
+              "mitternacht",
+              "essen",
+              "neujahr"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "deshalb",
+          "um"
+        ],
+        "modelAnswerDe": "Lieber Herr Peter! Wir machen an Silvester eine kleine Feier bei uns, deshalb laden wir Sie herzlich ein! Ab zwanzig Uhr kommen ein paar Freunde, und es gibt viel Essen. Um Mitternacht feiern wir das Neujahr zusammen! Viele Grüße, Anna."
+      },
+      {
+        "id": "a2-01-w-e3",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask a friend about a famous musician or actor.",
+        "promptDe": "Schreiben Sie an Lukas: Welchen Star mögen Sie? Warum finden Sie ihn gut?",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-e3-p1",
+            "labelEn": "Name type of artist/star",
+            "keywordsDe": [
+              "musiker",
+              "sänger",
+              "schauspieler",
+              "künstler",
+              "star"
+            ]
+          },
+          {
+            "id": "a2-01-w-e3-p2",
+            "labelEn": "Give reason with weil/dass",
+            "keywordsDe": [
+              "weil",
+              "lieder",
+              "film",
+              "toll",
+              "interessant"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "aber"
+        ],
+        "modelAnswerDe": "Hallo Lukas! Kennst du schon den neuen Sänger Max Karl? Ich bin ein großer Fan von ihm, weil seine Spiele wirklich spannend und witzig sind! Aber sein privates Leben kenne ich nicht. Wer ist dein liebster Star? Viele Grüße, Sara."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-01-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to a cousin about family news.",
+        "promptDe": "Schreiben Sie an Ihre Cousine oder Ihren Cousin: Wer war zu Besuch? Was gibt es Neues in der Familie (wie Baby)?",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-m1-p1",
+            "labelEn": "Address cousin & mention visit",
+            "keywordsDe": [
+              "cousin",
+              "cousine",
+              "besuch",
+              "tante",
+              "onkel"
+            ]
+          },
+          {
+            "id": "a2-01-w-m1-p2",
+            "labelEn": "Mention family news",
+            "keywordsDe": [
+              "baby",
+              "schwanger",
+              "enkel",
+              "froh",
+              "fest"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "und"
+        ],
+        "modelAnswerDe": "Liebe Laura! Ich schreibe dir heute, weil es etwas Tolles in unserer Familie gibt: Meine Schwester ist schwanger, und Mama und Papa werden bald Großeltern! Letztes Wochenende waren Onkel Tom und Tante Nina zu Besuch, und wir sind alle total froh. Wann sehen wir uns? Viele Grüße, Lisa!"
+      },
+      {
+        "id": "a2-01-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Describe how you celebrate Christmas or New Year.",
+        "promptDe": "Wie feiern Sie Weihnachten oder Silvester? Schreiben Sie über Personen, Essen und Wünsche.",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-m2-p1",
+            "labelEn": "Name holiday & family",
+            "keywordsDe": [
+              "weihnachten",
+              "silvester",
+              "neujahr",
+              "mama",
+              "papa",
+              "familie"
+            ]
+          },
+          {
+            "id": "a2-01-w-m2-p2",
+            "labelEn": "Describe celebration",
+            "keywordsDe": [
+              "kochen",
+              "geschenk",
+              "lieder",
+              "mitternacht",
+              "wünsche"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "und",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Wenn bei uns Weihnachten ist, kommen Mama, Papa, meine Tante und meine Enkel zusammen. Zuerst kochen wir ein großes Essen, und außerdem spielen wir alte Spiele. Dann nehmen die Kinder ihre Geschenke, weil das ihr größter Wunsch ist. So ist das Fest jedes Jahr sehr schön!"
+      },
+      {
+        "id": "a2-01-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Tell a friend about a new neighbor and a small conflict/solution.",
+        "promptDe": "Sie haben eine neue Nachbar. Schreiben Sie an Max: Wie ist sie? Was ist passiert? Wie haben Sie sich unterhalten?",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-m3-p1",
+            "labelEn": "Mention neighbor",
+            "keywordsDe": [
+              "nachbar",
+              "nachbar",
+              "nebenan"
+            ]
+          },
+          {
+            "id": "a2-01-w-m3-p2",
+            "labelEn": "Describe meeting/chat",
+            "keywordsDe": [
+              "unterhalten",
+              "freundlich",
+              "witz",
+              "kaffee",
+              "rose"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "als",
+          "weil",
+          "aber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Hallo Max! Seit Montag wohnt eine neue Nachbar nebenan. Als sie angekommen ist, war es abends etwas laut, aber am nächsten Tag hat sie sich sofort entschuldigt und mir eine Rose gebracht! Wir haben uns lange beim Kaffee unterhalten und viele Witze erzählt. Sie ist sehr nett!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-01-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Discuss whether a big wedding or a small private celebration is better.",
+        "promptDe": "Große Hochzeit oder kleine Feier? Schreiben Sie Ihre Meinung an Ihren Partner: Was sind die Ideen?",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-h1-p1",
+            "labelEn": "Contrast big vs small party",
+            "keywordsDe": [
+              "hochzeit",
+              "feier",
+              "fest",
+              "privat",
+              "ein paar"
+            ]
+          },
+          {
+            "id": "a2-01-w-h1-p2",
+            "labelEn": "Give reasons with weil/dass/deshalb",
+            "keywordsDe": [
+              "weil",
+              "dass",
+              "deshalb",
+              "gäste",
+              "teuer"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "aber",
+          "wenn"
+        ],
+        "modelAnswerDe": "Lieber Tom! Du fragst, wie wir unsere Hochzeit feiern sollen. Ich finde, dass eine private Feier mit ein paar Freunden und der Familie am schönsten ist! Wenn man zweihundert Gäste einlädt, wird alles sehr teuer und man hat viel Arbeit. Deshalb möchte ich lieber ein kleines Fest im Garten machen, weil wir uns dann mit jeder Person gut unterhalten können!"
+      },
+      {
+        "id": "a2-01-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Write about a family member who inspires you.",
+        "promptDe": "Schreiben Sie über eine Person in Ihrer Familie (wie Onkel, Tante, Großeltern): Was macht diese Person besonders?",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-h2-p1",
+            "labelEn": "Name relative",
+            "keywordsDe": [
+              "onkel",
+              "tante",
+              "oma",
+              "opa",
+              "cousin",
+              "mama",
+              "papa"
+            ]
+          },
+          {
+            "id": "a2-01-w-h2-p2",
+            "labelEn": "Describe character & reasons",
+            "keywordsDe": [
+              "künstler",
+              "witzig",
+              "freundlich",
+              "interessant",
+              "weil",
+              "dass"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Eine ganz besondere Person in meiner Familie ist mein Onkel Karl. Er arbeitet als Künstler und Musiker, und ich finde es toll, dass er immer freundlich und witzig ist! Wenn er uns an Ostern besucht, bringt er oft ein neues Bild mit und erzählt spannende Witze. Außerdem hört er immer zu, wenn jemand ein Problem hat!"
+      },
+      {
+        "id": "a2-01-w-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "scenarioEn": "Answer a friend who feels lonely after separating from a partner.",
+        "promptDe": "Ihr Freund lebt jetzt getrennt und ist traurig. Schreiben Sie ihm: Sagen Sie, dass es Ihnen leid tut, und machen Sie einen Vorschlag für das Wochenende.",
+        "requiredPoints": [
+          {
+            "id": "a2-01-w-h3-p1",
+            "labelEn": "Show empathy",
+            "keywordsDe": [
+              "leid",
+              "getrennt",
+              "traurig",
+              "allein",
+              "freunde"
+            ]
+          },
+          {
+            "id": "a2-01-w-h3-p2",
+            "labelEn": "Make concrete suggestion",
+            "keywordsDe": [
+              "vorschlag",
+              "besuch",
+              "spazieren",
+              "feier",
+              "wochenende"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "dass",
+          "weil",
+          "deshalb",
+          "wenn",
+          "aber"
+        ],
+        "modelAnswerDe": "Lieber Paul! Es tut mir sehr leid, dass du jetzt getrennt lebst und oft traurig bist! Aber vergiss nicht, dass deine Familie und wir Freunde immer für dich da sind. Deshalb habe ich einen Vorschlag: Komm am Samstag zu mir zu Besuch! Wir kochen zusammen, gehen spazieren und reden über alles!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-01-s-e1",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Talk about your family members.",
+        "promptDe": "Erzählen Sie über Ihre Familie (Mama, Papa, Tante, Onkel, Cousin).",
+        "cueCards": [
+          "Mama",
+          "Papa",
+          "Tante",
+          "Besuch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name relatives",
+            "patternsDe": [
+              "mama",
+              "papa",
+              "tante",
+              "onkel",
+              "cousin"
+            ]
+          },
+          {
+            "labelEn": "Mention visit/living",
+            "patternsDe": [
+              "besuch",
+              "wohnen",
+              "ostern",
+              "weihnachten"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Meine Mama und mein Papa wohnen in Berlin, und meine Tante kommt an Weihnachten oft zu Besuch.",
+        "partnerQuestionDe": "Wie oft besuchen Sie Ihre Verwandten?"
+      },
+      {
+        "id": "a2-01-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about your favorite holiday celebration.",
+        "promptDe": "Sprechen Sie über ein Fest: Weihnachten, Ostern oder Silvester.",
+        "cueCards": [
+          "Fest",
+          "Feier",
+          "Mitternacht",
+          "Geschenk"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name festival",
+            "patternsDe": [
+              "weihnachten",
+              "ostern",
+              "silvester",
+              "karneval"
+            ]
+          },
+          {
+            "labelEn": "Say what you do",
+            "patternsDe": [
+              "feiern",
+              "geschenk",
+              "essen",
+              "mitternacht"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich mag Silvester sehr, weil ich mit Freunden eine Feier mache und wir bis Mitternacht warten!",
+        "partnerQuestionDe": "Mit wem feiern Sie an Silvester?"
+      },
+      {
+        "id": "a2-01-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a neighbor to join for coffee.",
+        "promptDe": "Sie laden Ihren Nachbarn zum Kaffee ein. Sprechen Sie freundlich.",
+        "cueCards": [
+          "Nachbar",
+          "Kaffee",
+          "Kuchen",
+          "Besuch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Greet & invite",
+            "patternsDe": [
+              "nachbar",
+              "einladen",
+              "möchten sie",
+              "kommen"
+            ]
+          },
+          {
+            "labelEn": "Mention coffee/time",
+            "patternsDe": [
+              "kaffee",
+              "kuchen",
+              "sonntag",
+              "uhr"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Hallo Herr Nachbar! Ich möchte Sie am Sonntag um fünfzehn Uhr gern zu Kaffee und Kuchen einladen!",
+        "partnerQuestionDe": "Haben Sie am Sonntag Nachmittag Zeit?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-01-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Talk about a famous musician, singer, or actor you admire.",
+        "promptDe": "Welchen Musiker oder Schauspieler finden Sie interessant? Warum?",
+        "cueCards": [
+          "Star",
+          "Musiker",
+          "Schauspieler",
+          "Fan"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name artist/fan",
+            "patternsDe": [
+              "star",
+              "musiker",
+              "sänger",
+              "schauspieler",
+              "fan"
+            ]
+          },
+          {
+            "labelEn": "Give reason",
+            "patternsDe": [
+              "weil",
+              "lieder",
+              "film",
+              "toll",
+              "berühmt"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Ich bin ein großer Fan von einer bekannten Sänger, weil ihre Spiele wirklich toll sind! Außerdem finde ich sie sehr freundlich, aber ihr privates Leben kenne ich natürlich nicht.",
+        "partnerQuestionDe": "Welchen Film mit Ihrem liebsten Star mögen Sie am meisten?"
+      },
+      {
+        "id": "a2-01-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Discuss plans for a surprise family party.",
+        "promptDe": "Ihre Großeltern haben ein großes Fest. Planen Sie mit Ihrer Cousine: Essen, Geschenke, Postkarte.",
+        "cueCards": [
+          "Cousine",
+          "Fest",
+          "Wunsch",
+          "Rose"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Plan surprise/gift",
+            "patternsDe": [
+              "wunsch",
+              "rose",
+              "geschenk",
+              "postkarte"
+            ]
+          },
+          {
+            "labelEn": "Coordinate with cousin",
+            "patternsDe": [
+              "cousine",
+              "oma",
+              "opa",
+              "feiern",
+              "einladen"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Ich möchte für Oma und Opa eine große Feier machen! Was ist ihr größter Wunsch? Ich kaufe schöne Rosen und eine Postkarte, und außerdem laden wir alle Enkel ein!",
+        "partnerQuestionDe": "Wer kocht das Essen für das Fest?"
+      },
+      {
+        "id": "a2-01-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Are big family celebrations stressful or fun?",
+        "promptDe": "Große Feste mit vielen Verwandten: Was meinen Sie?",
+        "cueCards": [
+          "Verwandte",
+          "Feier",
+          "Spaß",
+          "laut"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give opinion",
+            "patternsDe": [
+              "ich meine",
+              "meiner meinung",
+              "spaß",
+              "laut",
+              "froh"
+            ]
+          },
+          {
+            "labelEn": "Give reason",
+            "patternsDe": [
+              "weil",
+              "deshalb",
+              "familie",
+              "kinder"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Meiner Meinung nach machen große Feste mit Verwandten viel Spaß, weil man viele Witze erzählt und sich lange unterhält. Aber manchmal sind die Kinder abends etwas laut und müde.",
+        "partnerQuestionDe": "Welches Fest gefällt Ihnen am meisten?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-01-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Describe a memorable birthday or New Year's Eve.",
+        "promptDe": "Erzählen Sie: Wann war die Feier? Wer war dort? Was hat besonders Spaß gemacht?",
+        "cueCards": [
+          "Feier",
+          "ein paar",
+          "Mitternacht",
+          "witzig"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past celebration in Perfekt",
+            "patternsDe": [
+              "gefeiert",
+              "gekommen",
+              "gelacht",
+              "unterhalten"
+            ]
+          },
+          {
+            "labelEn": "Details & feelings",
+            "patternsDe": [
+              "mitternacht",
+              "witzig",
+              "spaß",
+              "froh",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Letztes Jahr habe ich mit ein paar Freunden ein tolles Fest an Silvester gefeiert. Zuerst haben wir zusammen gekocht, und später hat mein Cousin viele witzige Witze erzählt! Um Mitternacht sind wir alle froh in den Garten gegangen. Es hat wirklich viel Spaß gemacht!",
+        "partnerQuestionDe": "Was wünschen Sie sich für das nächste Neujahr?"
+      },
+      {
+        "id": "a2-01-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Organize a concert evening or show visit with friends.",
+        "promptDe": "Ein berühmter Künstler kommt in die Stadt. Planen Sie mit Ihrem Partner den Abend.",
+        "cueCards": [
+          "Künstler",
+          "Titel",
+          "Abend",
+          "Eintritt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Suggest event & details",
+            "patternsDe": [
+              "künstler",
+              "sänger",
+              "musiker",
+              "titel",
+              "eintritt"
+            ]
+          },
+          {
+            "labelEn": "Coordinate schedule",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "uhr",
+              "vorher",
+              "restaurant"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich möchte am Freitag gern den berühmten Künstler sehen, weil sein neues Spiel sehr spannend ist! Zuerst könnten wir um achtzehn Uhr in einem Restaurant essen, und außerdem müssen wir die Karten früh kaufen. Was meinst du?",
+        "partnerQuestionDe": "Wie viel darf der Eintritt für uns kosten?"
+      },
+      {
+        "id": "a2-01-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss why friendships with neighbors matter.",
+        "promptDe": "Warum ist ein gutes Leben zu Nachbarn wichtig?",
+        "cueCards": [
+          "Nachbar",
+          "Hilfe",
+          "Gespräch",
+          "Ruhe"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "State importance",
+            "patternsDe": [
+              "nachbar",
+              "nachbarn",
+              "wichtig",
+              "hilfe"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "deshalb",
+              "außerdem",
+              "wenn"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich glaube, dass nette Nachbarn sehr wichtig sind, weil man sich oft helfen kann! Wenn man einmal im Urlaub ist, passen sie auf die Wohnung auf. Außerdem kann man sich oft nett auf der Treppe unterhalten, und deshalb fühlt man sich gut!",
+        "partnerQuestionDe": "Sprechen Sie oft mit Ihren Nachbarn?"
+      }
+    ]
+  }
+}

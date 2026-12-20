@@ -1,0 +1,3103 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "kind": "topic",
+  "order": 12,
+  "titleDe": "Essen & Trinken",
+  "titleEn": "Food, Drinks & Restaurants",
+  "description": "Ordering in cafés, favorite meals, groceries, and simple recipes.",
+  "goetheFocus": "Verb 'mögen', 'gern/lieber', countable vs uncountable nouns",
+  "vocab": [
+    {
+      "id": "v-a1-04-001",
+      "article": "das",
+      "word": "Essen",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "food / meal",
+      "exampleDe": "Ich kaufe ein Essen.",
+      "exampleEn": "I buy food / meal.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Essen"
+    },
+    {
+      "id": "v-a1-04-002",
+      "article": "das",
+      "word": "Frühstück",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "breakfast",
+      "exampleDe": "Ich kaufe ein Frühstück.",
+      "exampleEn": "I buy breakfast.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Frühstück"
+    },
+    {
+      "id": "v-a1-04-003",
+      "article": "",
+      "word": "frühstücken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to have breakfast",
+      "exampleDe": "Ich frühstücke gern.",
+      "exampleEn": "I like to have breakfast.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "frühstücke"
+    },
+    {
+      "id": "v-a1-04-004",
+      "article": "die",
+      "word": "Lebensmittel",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "groceries / food",
+      "exampleDe": "Wir kaufen Lebensmittel im Geschäft.",
+      "exampleEn": "We buy groceries in the shop.",
+      "clozeDe": "Wir kaufen ___ im Geschäft.",
+      "clozeAnswer": "Lebensmittel"
+    },
+    {
+      "id": "v-a1-04-005",
+      "article": "das",
+      "word": "Brot",
+      "plural": "die Brote",
+      "partOfSpeech": "Nomen",
+      "english": "bread",
+      "exampleDe": "Ich kaufe ein Brot.",
+      "exampleEn": "I buy bread.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Brot"
+    },
+    {
+      "id": "v-a1-04-006",
+      "article": "das",
+      "word": "Brötchen",
+      "plural": "die Brötchen",
+      "partOfSpeech": "Nomen",
+      "english": "bread roll",
+      "exampleDe": "Ich kaufe ein Brötchen.",
+      "exampleEn": "I buy bread roll.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Brötchen"
+    },
+    {
+      "id": "v-a1-04-007",
+      "article": "die",
+      "word": "Butter",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "butter",
+      "exampleDe": "Ich kaufe eine Butter.",
+      "exampleEn": "I buy butter.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Butter"
+    },
+    {
+      "id": "v-a1-04-008",
+      "article": "das",
+      "word": "Ei",
+      "plural": "die Eier",
+      "partOfSpeech": "Nomen",
+      "english": "egg",
+      "exampleDe": "Ich kaufe ein Ei.",
+      "exampleEn": "I buy egg.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Ei"
+    },
+    {
+      "id": "v-a1-04-009",
+      "article": "der",
+      "word": "Schinken",
+      "plural": "die Schinken",
+      "partOfSpeech": "Nomen",
+      "english": "ham",
+      "exampleDe": "Ich kaufe einen Schinken.",
+      "exampleEn": "I buy ham.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Schinken"
+    },
+    {
+      "id": "v-a1-04-010",
+      "article": "das",
+      "word": "Fleisch",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "meat",
+      "exampleDe": "Ich kaufe ein Fleisch.",
+      "exampleEn": "I buy meat.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Fleisch"
+    },
+    {
+      "id": "v-a1-04-011",
+      "article": "der",
+      "word": "Fisch",
+      "plural": "die Fische",
+      "partOfSpeech": "Nomen",
+      "english": "fish",
+      "exampleDe": "Ich kaufe einen Fisch.",
+      "exampleEn": "I buy fish.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Fisch"
+    },
+    {
+      "id": "v-a1-04-012",
+      "article": "das",
+      "word": "Hähnchen",
+      "plural": "die Hähnchen",
+      "partOfSpeech": "Nomen",
+      "english": "chicken (dish)",
+      "exampleDe": "Ich kaufe ein Hähnchen.",
+      "exampleEn": "I buy chicken (dish).",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Hähnchen"
+    },
+    {
+      "id": "v-a1-04-013",
+      "article": "der",
+      "word": "Reis",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "rice",
+      "exampleDe": "Ich kaufe einen Reis.",
+      "exampleEn": "I buy rice.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Reis"
+    },
+    {
+      "id": "v-a1-04-014",
+      "article": "die",
+      "word": "Kartoffel",
+      "plural": "die Kartoffeln",
+      "partOfSpeech": "Nomen",
+      "english": "potato",
+      "exampleDe": "Ich kaufe eine Kartoffel.",
+      "exampleEn": "I buy potato.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Kartoffel"
+    },
+    {
+      "id": "v-a1-04-015",
+      "article": "die",
+      "word": "Pommes frites",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "french fries",
+      "exampleDe": "Die Kinder essen gern Pommes frites.",
+      "exampleEn": "The children like to eat french fries.",
+      "clozeDe": "Die Kinder essen gern ___ frites.",
+      "clozeAnswer": "Pommes"
+    },
+    {
+      "id": "v-a1-04-016",
+      "article": "das",
+      "word": "Gemüse",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "vegetables",
+      "exampleDe": "Ich kaufe ein Gemüse.",
+      "exampleEn": "I buy vegetables.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Gemüse"
+    },
+    {
+      "id": "v-a1-04-017",
+      "article": "die",
+      "word": "Tomate",
+      "plural": "die Tomaten",
+      "partOfSpeech": "Nomen",
+      "english": "tomato",
+      "exampleDe": "Ich kaufe eine Tomate.",
+      "exampleEn": "I buy tomato.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Tomate"
+    },
+    {
+      "id": "v-a1-04-018",
+      "article": "der",
+      "word": "Salat",
+      "plural": "die Salate",
+      "partOfSpeech": "Nomen",
+      "english": "salad / lettuce",
+      "exampleDe": "Ich kaufe einen Salat.",
+      "exampleEn": "I buy salad / lettuce.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Salat"
+    },
+    {
+      "id": "v-a1-04-019",
+      "article": "das",
+      "word": "Obst",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "fruit",
+      "exampleDe": "Ich kaufe ein Obst.",
+      "exampleEn": "I buy fruit.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Obst"
+    },
+    {
+      "id": "v-a1-04-020",
+      "article": "der",
+      "word": "Apfel",
+      "plural": "die Äpfel",
+      "partOfSpeech": "Nomen",
+      "english": "apple",
+      "exampleDe": "Ich kaufe einen Apfel.",
+      "exampleEn": "I buy apple.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Apfel"
+    },
+    {
+      "id": "v-a1-04-021",
+      "article": "die",
+      "word": "Banane",
+      "plural": "die Bananen",
+      "partOfSpeech": "Nomen",
+      "english": "banana",
+      "exampleDe": "Ich kaufe eine Banane.",
+      "exampleEn": "I buy banana.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Banane"
+    },
+    {
+      "id": "v-a1-04-022",
+      "article": "die",
+      "word": "Birne",
+      "plural": "die Birnen",
+      "partOfSpeech": "Nomen",
+      "english": "pear",
+      "exampleDe": "Ich kaufe eine Birne.",
+      "exampleEn": "I buy pear.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Birne"
+    },
+    {
+      "id": "v-a1-04-023",
+      "article": "der",
+      "word": "Kuchen",
+      "plural": "die Kuchen",
+      "partOfSpeech": "Nomen",
+      "english": "cake",
+      "exampleDe": "Ich kaufe einen Kuchen.",
+      "exampleEn": "I buy cake.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Kuchen"
+    },
+    {
+      "id": "v-a1-04-024",
+      "article": "das",
+      "word": "Salz",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "salt",
+      "exampleDe": "Ich kaufe ein Salz.",
+      "exampleEn": "I buy salt.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Salz"
+    },
+    {
+      "id": "v-a1-04-025",
+      "article": "das",
+      "word": "Öl",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "oil",
+      "exampleDe": "Ich kaufe ein Öl.",
+      "exampleEn": "I buy oil.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Öl"
+    },
+    {
+      "id": "v-a1-04-026",
+      "article": "das",
+      "word": "Getränk",
+      "plural": "die Getränke",
+      "partOfSpeech": "Nomen",
+      "english": "drink / beverage",
+      "exampleDe": "Ich kaufe ein Getränk.",
+      "exampleEn": "I buy drink / beverage.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Getränk"
+    },
+    {
+      "id": "v-a1-04-027",
+      "article": "das",
+      "word": "Wasser",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "water",
+      "exampleDe": "Ich kaufe ein Wasser.",
+      "exampleEn": "I buy water.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Wasser"
+    },
+    {
+      "id": "v-a1-04-028",
+      "article": "die",
+      "word": "Milch",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "milk",
+      "exampleDe": "Ich kaufe eine Milch.",
+      "exampleEn": "I buy milk.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Milch"
+    },
+    {
+      "id": "v-a1-04-029",
+      "article": "der",
+      "word": "Kaffee",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "coffee",
+      "exampleDe": "Ich kaufe einen Kaffee.",
+      "exampleEn": "I buy coffee.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Kaffee"
+    },
+    {
+      "id": "v-a1-04-030",
+      "article": "der",
+      "word": "Tee",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "tea",
+      "exampleDe": "Ich kaufe einen Tee.",
+      "exampleEn": "I buy tea.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Tee"
+    },
+    {
+      "id": "v-a1-04-031",
+      "article": "der",
+      "word": "Saft",
+      "plural": "die Säfte",
+      "partOfSpeech": "Nomen",
+      "english": "juice",
+      "exampleDe": "Ich kaufe einen Saft.",
+      "exampleEn": "I buy juice.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Saft"
+    },
+    {
+      "id": "v-a1-04-032",
+      "article": "das",
+      "word": "Bier",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "beer",
+      "exampleDe": "Ich kaufe ein Bier.",
+      "exampleEn": "I buy beer.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Bier"
+    },
+    {
+      "id": "v-a1-04-033",
+      "article": "der",
+      "word": "Wein",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "wine",
+      "exampleDe": "Ich kaufe einen Wein.",
+      "exampleEn": "I buy wine.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Wein"
+    },
+    {
+      "id": "v-a1-04-034",
+      "article": "die",
+      "word": "Flasche",
+      "plural": "die Flaschen",
+      "partOfSpeech": "Nomen",
+      "english": "bottle",
+      "exampleDe": "Wir sprechen über die Flasche.",
+      "exampleEn": "We are talking about the bottle.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Flasche"
+    },
+    {
+      "id": "v-a1-04-035",
+      "article": "das",
+      "word": "Glas",
+      "plural": "die Gläser",
+      "partOfSpeech": "Nomen",
+      "english": "glass",
+      "exampleDe": "Paul findet das Glas gut.",
+      "exampleEn": "Paul thinks the glass is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Glas"
+    },
+    {
+      "id": "v-a1-04-036",
+      "article": "das",
+      "word": "Pfund",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "pound (500 g)",
+      "exampleDe": "Das Pfund ist hier.",
+      "exampleEn": "The pound (500 g) is here.",
+      "clozeDe": "Das ___ ist hier.",
+      "clozeAnswer": "Pfund"
+    },
+    {
+      "id": "v-a1-04-037",
+      "article": "das",
+      "word": "Kilogramm",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "kilogram",
+      "exampleDe": "Das Kilogramm ist sehr wichtig.",
+      "exampleEn": "The kilogram is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Kilogramm"
+    },
+    {
+      "id": "v-a1-04-038",
+      "article": "das",
+      "word": "Gramm",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "gram",
+      "exampleDe": "Wir sprechen über das Gramm.",
+      "exampleEn": "We are talking about the gram.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Gramm"
+    },
+    {
+      "id": "v-a1-04-039",
+      "article": "der",
+      "word": "Liter",
+      "plural": "die Liter",
+      "partOfSpeech": "Nomen",
+      "english": "liter",
+      "exampleDe": "Paul findet den Liter gut.",
+      "exampleEn": "Paul thinks the liter is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Liter"
+    },
+    {
+      "id": "v-a1-04-040",
+      "article": "das",
+      "word": "Restaurant",
+      "plural": "die Restaurants",
+      "partOfSpeech": "Nomen",
+      "english": "restaurant",
+      "exampleDe": "Ich habe ein Restaurant.",
+      "exampleEn": "I have restaurant.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Restaurant"
+    },
+    {
+      "id": "v-a1-04-041",
+      "article": "das",
+      "word": "Café",
+      "plural": "die Cafés",
+      "partOfSpeech": "Nomen",
+      "english": "café",
+      "exampleDe": "Das Café ist sehr wichtig.",
+      "exampleEn": "The café is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Café"
+    },
+    {
+      "id": "v-a1-04-042",
+      "article": "das",
+      "word": "Lokal",
+      "plural": "die Lokale",
+      "partOfSpeech": "Nomen",
+      "english": "pub / local eatery",
+      "exampleDe": "Wir sprechen über das Lokal.",
+      "exampleEn": "We are talking about the pub / local eatery.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Lokal"
+    },
+    {
+      "id": "v-a1-04-043",
+      "article": "die",
+      "word": "Speisekarte",
+      "plural": "die Speisekarten",
+      "partOfSpeech": "Nomen",
+      "english": "menu",
+      "exampleDe": "Paul findet die Speisekarte gut.",
+      "exampleEn": "Paul thinks the menu is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Speisekarte"
+    },
+    {
+      "id": "v-a1-04-044",
+      "article": "die",
+      "word": "Rechnung",
+      "plural": "die Rechnungen",
+      "partOfSpeech": "Nomen",
+      "english": "bill / invoice",
+      "exampleDe": "Ich habe eine Rechnung.",
+      "exampleEn": "I have bill / invoice.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Rechnung"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-04-t1",
+      "tier": "easy",
+      "english": "I would like a coffee.",
+      "acceptedAnswers": [
+        "Ich möchte einen Kaffee."
+      ],
+      "grammarHint": "'der Kaffee' -> Akk 'einen Kaffee'.",
+      "keyGrammarPoint": "möchten + Kaffee",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-004",
+        "v-a1-c5-002",
+        "v-a1-04-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t2",
+      "tier": "easy",
+      "english": "I drink water gladly.",
+      "acceptedAnswers": [
+        "Ich trinke gern Wasser."
+      ],
+      "grammarHint": "Uncountable noun without article.",
+      "keyGrammarPoint": "gern + Wasser",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-006",
+        "v-a1-c1-033",
+        "v-a1-04-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t3",
+      "tier": "easy",
+      "english": "The bread is good.",
+      "acceptedAnswers": [
+        "Das Brot ist gut."
+      ],
+      "grammarHint": "'das Brot' = bread.",
+      "keyGrammarPoint": "Brot",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-005",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t4",
+      "tier": "easy",
+      "english": "For breakfast I eat a roll.",
+      "acceptedAnswers": [
+        "Zum Frühstück esse ich ein Brötchen."
+      ],
+      "grammarHint": "'zum Frühstück' + inversion.",
+      "keyGrammarPoint": "Frühstück",
+      "requiredVocabIds": [
+        "v-a1-c5-036",
+        "v-a1-04-003",
+        "v-a1-04-001",
+        "v-a1-c1-001",
+        "v-a1-04-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t5",
+      "tier": "easy",
+      "english": "We need butter and eggs.",
+      "acceptedAnswers": [
+        "Wir brauchen Butter und Eier."
+      ],
+      "grammarHint": "Plural 'Eier' without article.",
+      "keyGrammarPoint": "Butter / Ei",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-021",
+        "v-a1-04-007",
+        "v-a1-c7-001",
+        "v-a1-04-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t6",
+      "tier": "easy",
+      "english": "Do you like fish or meat? (sg. inf.)",
+      "acceptedAnswers": [
+        "Magst du Fisch oder Fleisch?"
+      ],
+      "grammarHint": "'mögen' conjugation: du magst.",
+      "keyGrammarPoint": "mögen",
+      "requiredVocabIds": [
+        "v-a1-c3-005",
+        "v-a1-c1-008",
+        "v-a1-04-011",
+        "v-a1-c7-003",
+        "v-a1-04-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t7",
+      "tier": "easy",
+      "english": "I prefer chicken with rice.",
+      "acceptedAnswers": [
+        "Ich esse lieber Hähnchen mit Reis."
+      ],
+      "grammarHint": "'lieber' expresses preference.",
+      "keyGrammarPoint": "lieber + Hähnchen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-04-001",
+        "v-a1-c1-033",
+        "v-a1-04-012",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t8",
+      "tier": "easy",
+      "english": "The apple and the banana are fruit.",
+      "acceptedAnswers": [
+        "Der Apfel und die Banane sind Obst."
+      ],
+      "grammarHint": "General noun 'Obst' takes no article.",
+      "keyGrammarPoint": "Obst",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-020",
+        "v-a1-c7-001",
+        "v-a1-04-021",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t9",
+      "tier": "easy",
+      "english": "Today we have salad with tomatoes.",
+      "acceptedAnswers": [
+        "Heute haben wir Salat mit Tomaten."
+      ],
+      "grammarHint": "Plural dative 'Tomaten'.",
+      "keyGrammarPoint": "Tomaten",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-04-018",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t10",
+      "tier": "easy",
+      "english": "I drink a glass of juice.",
+      "acceptedAnswers": [
+        "Ich trinke ein Glas Saft."
+      ],
+      "grammarHint": "Measure noun: 'ein Glas Saft'.",
+      "keyGrammarPoint": "Glas + Saft",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-006",
+        "v-a1-04-008",
+        "v-a1-04-035",
+        "v-a1-04-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t11",
+      "tier": "easy",
+      "english": "Here is the menu, please.",
+      "acceptedAnswers": [
+        "Hier ist die Speisekarte, bitte."
+      ],
+      "grammarHint": "'die Speisekarte' = menu.",
+      "keyGrammarPoint": "Speisekarte",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-04-043",
+        "v-a1-c1-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t12",
+      "tier": "easy",
+      "english": "The bill, please!",
+      "acceptedAnswers": [
+        "Die Rechnung, bitte!"
+      ],
+      "grammarHint": "Standard phrase 'Die Rechnung, bitte!'.",
+      "keyGrammarPoint": "Rechnung",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-044",
+        "v-a1-c1-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t13",
+      "tier": "intermediate",
+      "english": "What do you want to eat for breakfast? (formal)",
+      "acceptedAnswers": [
+        "Was möchten Sie zum Frühstück essen?"
+      ],
+      "grammarHint": "W-word + modal + time + infinitive.",
+      "keyGrammarPoint": "zum Frühstück",
+      "requiredVocabIds": [
+        "v-a1-c7-008",
+        "v-a1-c3-004",
+        "v-a1-c1-003",
+        "v-a1-c5-036",
+        "v-a1-04-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t14",
+      "tier": "intermediate",
+      "english": "We need a bottle of milk and a bottle of oil.",
+      "acceptedAnswers": [
+        "Wir brauchen eine Flasche Milch und eine Flasche Öl."
+      ],
+      "grammarHint": "Measure phrase takes no 'von': 'eine Flasche Milch'.",
+      "keyGrammarPoint": "Flasche Milch",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-021",
+        "v-a1-c5-002",
+        "v-a1-04-034",
+        "v-a1-04-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t15",
+      "tier": "intermediate",
+      "english": "Please give me two kilos of potatoes! (formal)",
+      "acceptedAnswers": [
+        "Geben Sie mir bitte zwei Kilogramm Kartoffeln!"
+      ],
+      "grammarHint": "'Kilogramm' stays singular after 'zwei'!",
+      "keyGrammarPoint": "Kilogramm",
+      "requiredVocabIds": [
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c1-018",
+        "v-a1-01-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t16",
+      "tier": "intermediate",
+      "english": "Do you also buy one pound of ham? (formal)",
+      "acceptedAnswers": [
+        "Kaufen Sie auch ein Pfund Schinken?"
+      ],
+      "grammarHint": "'ein Pfund' = 500 grams / half kilo.",
+      "keyGrammarPoint": "Pfund Schinken",
+      "requiredVocabIds": [
+        "v-a1-c3-022",
+        "v-a1-c1-003",
+        "v-a1-c7-029",
+        "v-a1-04-008",
+        "v-a1-04-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t17",
+      "tier": "intermediate",
+      "english": "He prefers tea, but she prefers coffee with milk.",
+      "acceptedAnswers": [
+        "Er trinkt lieber Tee, aber sie trinkt lieber Kaffee mit Milch."
+      ],
+      "grammarHint": "'lieber trinken' for drink preference.",
+      "keyGrammarPoint": "lieber",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-006",
+        "v-a1-c1-033",
+        "v-a1-04-030",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t18",
+      "tier": "intermediate",
+      "english": "In this restaurant the fries are cheap and very good.",
+      "acceptedAnswers": [
+        "In diesem Restaurant sind die Pommes frites billig und sehr gut."
+      ],
+      "grammarHint": "'Pommes frites' is always plural ('sind').",
+      "keyGrammarPoint": "Restaurant + Pommes frites",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-011",
+        "v-a1-04-040",
+        "v-a1-c1-037",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t19",
+      "tier": "intermediate",
+      "english": "At the café my brother orders cake and tea.",
+      "acceptedAnswers": [
+        "Im Café bestellt mein Bruder Kuchen und Tee."
+      ],
+      "grammarHint": "Inversion after 'Im Café'.",
+      "keyGrammarPoint": "Café + bestellen",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-a1-c3-028",
+        "v-a1-c5-007",
+        "v-a1-03-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t20",
+      "tier": "intermediate",
+      "english": "Without salt, I am not eating the salad!",
+      "acceptedAnswers": [
+        "Ohne Salz esse ich den Salat nicht!"
+      ],
+      "grammarHint": "'ohne Salz' + 'nicht'.",
+      "keyGrammarPoint": "ohne Salz",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-04-024",
+        "v-a1-04-001",
+        "v-a1-c1-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t21",
+      "tier": "intermediate",
+      "english": "We have no groceries, so we are going to the shop!",
+      "acceptedAnswers": [
+        "Wir haben keine Lebensmittel, also gehen wir ins Geschäft!"
+      ],
+      "grammarHint": "'die Lebensmittel' (plural 'keine').",
+      "keyGrammarPoint": "Lebensmittel",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-04-004",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t22",
+      "tier": "intermediate",
+      "english": "Excuse me, does Paul drink beer or wine?",
+      "acceptedAnswers": [
+        "Entschuldigung, trinkt Paul Bier oder Wein?"
+      ],
+      "grammarHint": "Uncountable drinks in question.",
+      "keyGrammarPoint": "Bier / Wein",
+      "requiredVocabIds": [
+        "v-a1-c1-023",
+        "v-a1-c2-006",
+        "v-a1-04-032",
+        "v-a1-c7-003",
+        "v-a1-04-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t23",
+      "tier": "intermediate",
+      "english": "Two liters of water and two hundred grams of pears, please!",
+      "acceptedAnswers": [
+        "Zwei Liter Wasser und zweihundert Gramm Birnen, bitte!"
+      ],
+      "grammarHint": "Measure units stay singular ('Liter', 'Gramm').",
+      "keyGrammarPoint": "Liter / Gramm",
+      "requiredVocabIds": [
+        "v-a1-01-003",
+        "v-a1-04-039",
+        "v-a1-04-027",
+        "v-a1-c7-001",
+        "v-a1-01-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t24",
+      "tier": "intermediate",
+      "english": "When do you have breakfast on Sunday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Wann frühstückst du am Sonntag?"
+      ],
+      "grammarHint": "'frühstücken' -> du frühstückst.",
+      "keyGrammarPoint": "frühstücken",
+      "requiredVocabIds": [
+        "v-a1-c7-013",
+        "v-a1-04-003",
+        "v-a1-c1-008",
+        "v-a1-c6-002",
+        "v-a1-c7-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t25",
+      "tier": "hard",
+      "english": "Yesterday evening we ate at the restaurant, and my parents drank wine.",
+      "acceptedAnswers": [
+        "Gestern Abend haben wir im Restaurant gegessen, und meine Eltern haben Wein getrunken."
+      ],
+      "grammarHint": "Both clauses in Perfekt.",
+      "keyGrammarPoint": "Perfekt + Restaurant",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c6-037",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t26",
+      "tier": "hard",
+      "english": "Read the menu! The fish costs twenty euros, and the salad costs eight.",
+      "acceptedAnswers": [
+        "Lesen Sie die Speisekarte! Der Fisch kostet zwanzig Euro, und der Salat kostet acht."
+      ],
+      "grammarHint": "Imperative + prices.",
+      "keyGrammarPoint": "Speisekarte + kosten",
+      "requiredVocabIds": [
+        "v-a1-c2-008",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-04-043",
+        "v-a1-04-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t27",
+      "tier": "hard",
+      "english": "At the café I ordered a bottle of water and cake, because I was waiting for Anna.",
+      "acceptedAnswers": [
+        "Im Café habe ich eine Flasche Wasser und Kuchen bestellt, denn ich habe auf Anna gewartet."
+      ],
+      "grammarHint": "'bestellen' (no ge-!) + 'warten auf + Akk'.",
+      "keyGrammarPoint": "bestellen + warten",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-04-041",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t28",
+      "tier": "hard",
+      "english": "My sister eats no meat and no fish; she eats only vegetables and fruit.",
+      "acceptedAnswers": [
+        "Meine Schwester isst kein Fleisch und keinen Fisch, sie isst nur Gemüse und Obst."
+      ],
+      "grammarHint": "Feminine/neuter 'kein', masculine 'keinen'.",
+      "keyGrammarPoint": "kein Fleisch/Fisch",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-043",
+        "v-a1-04-001",
+        "v-a1-c5-003",
+        "v-a1-04-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t29",
+      "tier": "hard",
+      "english": "Before the weekend I must buy bread, butter, four eggs, and a kilo of apples.",
+      "acceptedAnswers": [
+        "Vor dem Wochenende muss ich Brot, Butter, vier Eier und ein Kilogramm Äpfel kaufen."
+      ],
+      "grammarHint": "Modal bracket with multiple direct objects.",
+      "keyGrammarPoint": "Modal + Lebensmittel",
+      "requiredVocabIds": [
+        "v-a1-c4-027",
+        "v-a1-c5-001",
+        "v-a1-c7-040",
+        "v-a1-c3-002",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t30",
+      "tier": "hard",
+      "english": "Did you have breakfast together on Friday? No, I ate alone, because Paul departed at six.",
+      "acceptedAnswers": [
+        "Habt ihr am Freitag zusammen gefrühstückt? Nein, ich habe allein gegessen, denn Paul ist um sechs abgefahren."
+      ],
+      "grammarHint": "'frühstücken' -> 'gefrühstückt' + 'abgefahren' (sein).",
+      "keyGrammarPoint": "gefrühstückt",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t31",
+      "tier": "hard",
+      "english": "Excuse me, can we get the bill? We must pay and leave!",
+      "acceptedAnswers": [
+        "Entschuldigung, können wir die Rechnung bekommen? Wir müssen zahlen und gehen!"
+      ],
+      "grammarHint": "'können wir ... bekommen?' polite request.",
+      "keyGrammarPoint": "Rechnung bekommen",
+      "requiredVocabIds": [
+        "v-a1-c1-023",
+        "v-a1-c3-001",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-04-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t32",
+      "tier": "hard",
+      "english": "How much is one liter of milk and three rolls? Only two euros and forty cents!",
+      "acceptedAnswers": [
+        "Wie viel kosten ein Liter Milch und drei Brötchen? Nur zwei Euro und vierzig Cent!"
+      ],
+      "grammarHint": "Compound subject -> plural 'kosten'.",
+      "keyGrammarPoint": "Liter + Brötchen",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c7-016",
+        "v-a1-03-012",
+        "v-a1-04-008",
+        "v-a1-04-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t33",
+      "tier": "hard",
+      "english": "Today I am bringing a banana and a pear for the children, because fruit is important.",
+      "acceptedAnswers": [
+        "Heute bringe ich eine Banane und eine Birne für die Kinder mit, denn Obst ist wichtig."
+      ],
+      "grammarHint": "Separable 'mitbringen' + 'denn'.",
+      "keyGrammarPoint": "mitbringen + Obst",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c3-020",
+        "v-a1-c1-001",
+        "v-a1-c5-002",
+        "v-a1-04-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t34",
+      "tier": "hard",
+      "english": "He likes chicken, but today he wants to eat rice with tomatoes and salad.",
+      "acceptedAnswers": [
+        "Er mag Hähnchen, aber heute will er Reis mit Tomaten und Salat essen."
+      ],
+      "grammarHint": "'er mag' vs 'er will ... essen'.",
+      "keyGrammarPoint": "mögen vs wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-005",
+        "v-a1-04-012",
+        "v-a1-c7-002",
+        "v-a1-c7-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t35",
+      "tier": "hard",
+      "english": "Yesterday evening the pub was closed, so we bought groceries and ate in the apartment.",
+      "acceptedAnswers": [
+        "Gestern Abend war das Lokal geschlossen, also haben wir Lebensmittel gekauft und in der Wohnung gegessen."
+      ],
+      "grammarHint": "Präteritum 'war' + 'also' + dual Perfekt.",
+      "keyGrammarPoint": "Lokal + Perfekt",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c6-037",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-04-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-04-t36",
+      "tier": "hard",
+      "english": "For breakfast my father always drinks coffee without milk, but my mother drinks tea.",
+      "acceptedAnswers": [
+        "Zum Frühstück trinkt mein Vater immer Kaffee ohne Milch, aber meine Mutter trinkt Tee."
+      ],
+      "grammarHint": "'Zum Frühstück' inversion + 'ohne Milch'.",
+      "keyGrammarPoint": "Frühstück + ohne",
+      "requiredVocabIds": [
+        "v-a1-c5-036",
+        "v-a1-04-003",
+        "v-a1-c2-006",
+        "v-a1-c5-007",
+        "v-a1-03-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-04-r-e1",
+        "tier": "easy",
+        "formatLabel": "Speisekarte",
+        "title": "Im Lokal am Platz",
+        "passage": "Willkommen! Unser Frühstück von acht bis elf Uhr: Kaffee oder Tee, zwei Brötchen, Butter und ein Ei kosten sechs Euro. Am Mittag haben wir Fisch mit Kartoffeln für elf Euro und Hähnchen mit Reis für neun Euro.",
+        "questions": [
+          {
+            "id": "a1-04-r-e1-q1",
+            "prompt": "Wie viel kostet das Frühstück?",
+            "options": [
+              "Fünf Euro",
+              "Sechs Euro",
+              "Neun Euro",
+              "Elf Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kosten sechs Euro.",
+            "explanation": "6 euros."
+          },
+          {
+            "id": "a1-04-r-e1-q2",
+            "prompt": "Was kostet neun Euro?",
+            "options": [
+              "Fisch mit Kartoffeln",
+              "Das Frühstück",
+              "Hähnchen mit Reis",
+              "Kuchen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Hähnchen mit Reis für neun Euro.",
+            "explanation": "Chicken with rice."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Lebensmittel kaufen",
+        "passage": "Hallo Max! Bitte kauf heute in der Stadt ein: ein Brot, ein Pfund Butter, sechs Eier, zwei Liter Milch und ein Kilogramm Äpfel. Für Paul brauchen wir auch noch eine Flasche Bier und einen Salat. Danke! Anna",
+        "questions": [
+          {
+            "id": "a1-04-r-e2-q1",
+            "prompt": "Wie viele Eier soll Max kaufen?",
+            "options": [
+              "Vier",
+              "Fünf",
+              "Sechs",
+              "Zehn"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "sechs Eier",
+            "explanation": "Six eggs."
+          },
+          {
+            "id": "a1-04-r-e2-q2",
+            "prompt": "Wie viel Milch braucht Anna?",
+            "options": [
+              "Einen Liter",
+              "Zwei Liter",
+              "Drei Liter",
+              "Ein Glas"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwei Liter Milch",
+            "explanation": "Two liters of milk."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-r-e3",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Café Berlin",
+        "passage": "Café Berlin! Jeden Nachmittag von zwei bis sechs Uhr: Kuchen und ein Kaffee für nur vier Euro! Wasser, Saft und Tee haben wir auch. Am Dienstag geschlossen.",
+        "questions": [
+          {
+            "id": "a1-04-r-e3-q1",
+            "prompt": "Wann kostet Kaffee und Kuchen vier Euro?",
+            "options": [
+              "Am Morgen",
+              "Am Nachmittag von zwei bis sechs Uhr",
+              "Am Abend",
+              "In der Nacht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Jeden Nachmittag von zwei bis sechs Uhr: Kuchen und ein Kaffee für nur vier Euro!",
+            "explanation": "Afternoon 2-6 PM."
+          },
+          {
+            "id": "a1-04-r-e3-q2",
+            "prompt": "Wann ist das Café geschlossen?",
+            "options": [
+              "Am Dienstag",
+              "Am Samstag",
+              "Am Sonntag",
+              "Am Freitag"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Am Dienstag geschlossen.",
+            "explanation": "Closed on Tuesday."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-04-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Nachricht",
+        "title": "Essen im Restaurant",
+        "passage": "Hallo Lisa! Wollen wir heute im Restaurant essen? Ich esse sehr gern Fisch, aber ich mag kein Fleisch und keinen Schinken. In dem Lokal in unserer Straße sind alle Salate und der Fisch sehr gut und günstig!",
+        "questions": [
+          {
+            "id": "a1-04-r-m1-q1",
+            "prompt": "Was mag der Mann nicht?",
+            "options": [
+              "Fisch",
+              "Salat",
+              "Fleisch und Schinken",
+              "Reis"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ich mag kein Fleisch und keinen Schinken.",
+            "explanation": "No meat or ham."
+          },
+          {
+            "id": "a1-04-r-m1-q2",
+            "prompt": "Wo liegt das Lokal?",
+            "options": [
+              "Am Schalter",
+              "In unserer Straße",
+              "Im Dorf",
+              "Am Kiosk"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "In dem Lokal in unserer Straße",
+            "explanation": "On their street."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Angebot",
+        "title": "Obst und Gemüse",
+        "passage": "Angebot in dieser—heute im Geschäft! Ein Kilogramm Tomaten kostet nur zwei Euro, fünf Bananen kosten einen Euro, und fünf Birnen kosten zwei Euro. Hundert Gramm Schinken kosten heute ein Euro fünfzig. Alles ist da!",
+        "questions": [
+          {
+            "id": "a1-04-r-m2-q1",
+            "prompt": "Wie viel kosten ein Kilogramm Tomaten?",
+            "options": [
+              "Einen Euro",
+              "Zwei Euro",
+              "Drei Euro",
+              "Vier Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ein Kilogramm Tomaten kostet nur zwei Euro",
+            "explanation": "2 euros per kg."
+          },
+          {
+            "id": "a1-04-r-m2-q2",
+            "prompt": "Wie viele Birnen bekommt man für zwei Euro?",
+            "options": [
+              "Drei",
+              "Vier",
+              "Fünf",
+              "Zehn"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "fünf Birnen kosten zwei Euro.",
+            "explanation": "Five pears."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Tagesbericht",
+        "title": "Unser Frühstück",
+        "passage": "Am Wochenende frühstücken wir immer spät, um halb zehn. Mein Vater trinkt Kaffee und isst Brot mit Butter und Ei. Meine Mutter trinkt lieber Tee und isst Obst: einen Apfel und eine Banane. Die Kinder trinken Milch und essen Kuchen!",
+        "questions": [
+          {
+            "id": "a1-04-r-m3-q1",
+            "prompt": "Wann frühstückt die Familie am Wochenende?",
+            "options": [
+              "Um sieben Uhr",
+              "Um acht Uhr",
+              "Um halb zehn",
+              "Um elf Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "frühstücken wir immer spät, um halb zehn.",
+            "explanation": "At 9:30."
+          },
+          {
+            "id": "a1-04-r-m3-q2",
+            "prompt": "Was isst die Mutter zum Frühstück?",
+            "options": [
+              "Brot und Ei",
+              "Kuchen",
+              "Einen Apfel und eine Banane",
+              "Schinken"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "einen Apfel und eine Banane.",
+            "explanation": "Apple and banana."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-04-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Im Restaurant gestern",
+        "passage": "Gestern Abend waren Paul und Anna im Restaurant. Sie haben lange auf die Speisekarte gewartet. Paul wollte Hähnchen mit Pommes frites, aber das war leider aus! Also hat er Fleisch mit Kartoffeln bestellt, und Anna hat Gemüse und Salat gegessen. Am Ende hat die Rechnung fünfzig Euro gekostet.",
+        "questions": [
+          {
+            "id": "a1-04-r-h1-q1",
+            "prompt": "Was wollte Paul am Anfang essen?",
+            "options": [
+              "Fisch",
+              "Salat",
+              "Hähnchen mit Pommes frites",
+              "Kartoffeln"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Paul wollte Hähnchen mit Pommes frites",
+            "explanation": "Chicken with fries."
+          },
+          {
+            "id": "a1-04-r-h1-q2",
+            "prompt": "Was hat Anna gegessen?",
+            "options": [
+              "Fleisch",
+              "Gemüse und Salat",
+              "Hähnchen",
+              "Fisch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Anna hat Gemüse und Salat gegessen.",
+            "explanation": "Vegetables and salad."
+          },
+          {
+            "id": "a1-04-r-h1-q3",
+            "prompt": "Wie viel hat die Rechnung gekostet?",
+            "options": [
+              "Dreißig Euro",
+              "Vierzig Euro",
+              "Fünfzig Euro",
+              "Sechzig Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "hat die Rechnung fünfzig Euro gekostet.",
+            "explanation": "50 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-r-h2",
+        "tier": "hard",
+        "formatLabel": "Anzeige",
+        "title": "Lebensmittel-Laden",
+        "passage": "Kaufen Sie Ihre Lebensmittel bei uns! Wir haben am Abend gute Preise: Eine Flasche Öl für drei Euro, zweihundert Gramm Salz für achtzig Cent, und drei Liter Saft für vier Euro. Am Freitag ist der Laden bis neun Uhr am Abend geöffnet!",
+        "questions": [
+          {
+            "id": "a1-04-r-h2-q1",
+            "prompt": "Wie viel kostet eine Flasche Öl?",
+            "options": [
+              "Zwei Euro",
+              "Drei Euro",
+              "Vier Euro",
+              "Fünf Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Eine Flasche Öl für drei Euro",
+            "explanation": "3 euros."
+          },
+          {
+            "id": "a1-04-r-h2-q2",
+            "prompt": "Bis wann ist der Laden am Freitag geöffnet?",
+            "options": [
+              "Bis sieben Uhr",
+              "Bis acht Uhr",
+              "Bis neun Uhr am Abend",
+              "Bis zehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis neun Uhr am Abend geöffnet!",
+            "explanation": "Until 9 PM."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-r-h3",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Geburtstag",
+        "passage": "Hallo Sara! Am Samstag feiern wir meinen Geburtstag im Garten! Kannst du zwei Flaschen Wein und eine Flasche Wasser mitbringen? Ich kaufe Fleisch und Fisch zum Grillen ein, und meine Mutter macht drei Kuchen und viel Salat! Tom",
+        "questions": [
+          {
+            "id": "a1-04-r-h3-q1",
+            "prompt": "Was soll Sara mitbringen?",
+            "options": [
+              "Kuchen und Salat",
+              "Wein und Wasser",
+              "Brot und Butter",
+              "Bier und Saft"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwei Flaschen Wein und eine Flasche Wasser mitbringen?",
+            "explanation": "Wine and water."
+          },
+          {
+            "id": "a1-04-r-h3-q2",
+            "prompt": "Wer macht drei Kuchen und viel Salat?",
+            "options": [
+              "Tom",
+              "Sara",
+              "Die Mutter",
+              "Sein Vater"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "meine Mutter macht drei Kuchen und viel Salat!",
+            "explanation": "Tom's mother."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-04-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Restaurant",
+        "title": "Bestellen",
+        "contextEn": "Ordering food at a restaurant.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Hallo! Was möchten Sie essen?",
+            "lineEn": "Hello! What would you like to eat?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Ich möchte bitte Fisch mit Kartoffeln und ein Glas Wasser.",
+            "lineEn": "I would like fish with potatoes and a glass of water, please."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-e1-q1",
+            "prompt": "Was möchte der Mann essen?",
+            "options": [
+              "Fleisch",
+              "Salat",
+              "Fisch mit Kartoffeln",
+              "Hähnchen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Fisch mit Kartoffeln",
+            "explanation": "Fish and potatoes."
+          },
+          {
+            "id": "a1-04-l-e1-q2",
+            "prompt": "Was trinkt er?",
+            "options": [
+              "Bier",
+              "Wein",
+              "Saft",
+              "Wasser"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "ein Glas Wasser.",
+            "explanation": "Water."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-l-e2",
+        "tier": "easy",
+        "formatLabel": "Bäckerei",
+        "title": "Brot und Kuchen",
+        "contextEn": "Buying baked goods.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Verkäufer",
+            "gender": "male",
+            "lineDe": "Bitte sehr, was möchten Sie kaufen?",
+            "lineEn": "What would you like to buy?"
+          },
+          {
+            "speaker": "Kundin",
+            "gender": "female",
+            "lineDe": "Vier Brötchen, ein Brot und ein Kuchen, bitte!",
+            "lineEn": "Four rolls, one bread, and a cake, please!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-e2-q1",
+            "prompt": "Wie viele Brötchen kauft sie?",
+            "options": [
+              "Zwei",
+              "Drei",
+              "Vier",
+              "Fünf"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Vier Brötchen",
+            "explanation": "Four rolls."
+          },
+          {
+            "id": "a1-04-l-e2-q2",
+            "prompt": "Kauft sie auch einen Kuchen?",
+            "options": [
+              "Ja",
+              "Nein",
+              "Nur Eier",
+              "Nur Butter"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "und ein Kuchen, bitte!",
+            "explanation": "Yes."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-l-e3",
+        "tier": "easy",
+        "formatLabel": "Frühstück",
+        "title": "Kaffee oder Tee?",
+        "contextEn": "Choosing a drink.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Trinkst du zum Frühstück Kaffee oder Tee, Anna?",
+            "lineEn": "Do you drink coffee or tea for breakfast, Anna?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Ich trinke lieber Tee, denn ich mag keinen Kaffee. Und ich esse gern Obst!",
+            "lineEn": "I prefer tea, because I do not like coffee. And I like eating fruit!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-e3-q1",
+            "prompt": "Was trinkt Anna lieber?",
+            "options": [
+              "Kaffee",
+              "Milch",
+              "Tee",
+              "Saft"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ich trinke lieber Tee",
+            "explanation": "Tea."
+          },
+          {
+            "id": "a1-04-l-e3-q2",
+            "prompt": "Was isst Anna gern?",
+            "options": [
+              "Fleisch",
+              "Pommes frites",
+              "Schinken",
+              "Obst"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "ich esse gern Obst!",
+            "explanation": "Fruit."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-04-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Einkaufen",
+        "title": "Im Laden",
+        "contextEn": "Shopping for groceries.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Hallo! Ich brauche ein Kilogramm Äpfel, zweihundert Gramm Tomaten und eine Flasche Öl.",
+            "lineEn": "Hello! I need one kilo of apples, 200g tomatoes, and a bottle of oil."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Gern! Brauchen Sie auch Salz oder Butter?",
+            "lineEn": "Gladly! Do you also need salt or butter?"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Nein, danke, ich habe Butter in der Wohnung.",
+            "lineEn": "No thanks, I have butter in the apartment."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-m1-q1",
+            "prompt": "Wie viel Öl kauft Lukas?",
+            "options": [
+              "Zwei Liter",
+              "Eine Flasche",
+              "Ein Glas",
+              "Ein Pfund"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine Flasche Öl.",
+            "explanation": "One bottle."
+          },
+          {
+            "id": "a1-04-l-m1-q2",
+            "prompt": "Was braucht Lukas nicht?",
+            "options": [
+              "Äpfel",
+              "Tomaten",
+              "Butter",
+              "Öl"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ich habe Butter",
+            "explanation": "Butter."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Im Café",
+        "title": "Die Speisekarte",
+        "contextEn": "Ordering at a cafe.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Eva",
+            "gender": "female",
+            "lineDe": "Entschuldigung, können wir bitte die Speisekarte bekommen?",
+            "lineEn": "Excuse me, can we get the menu please?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Ja, sofort! Möchten Sie jetzt viel trinken?",
+            "lineEn": "Yes, right away! Would you like to drink a lot now?"
+          },
+          {
+            "speaker": "Eva",
+            "gender": "female",
+            "lineDe": "Zwei Kaffee mit Milch und einen Saft für das Kind, bitte!",
+            "lineEn": "Two coffees with milk and one juice for the child, please!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-m2-q1",
+            "prompt": "Was fragt Eva am Anfang?",
+            "options": [
+              "Nach dem Schlüssel",
+              "Nach der Rechnung",
+              "Nach der Speisekarte",
+              "Nach dem Preis"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "die Speisekarte bekommen?",
+            "explanation": "Menu."
+          },
+          {
+            "id": "a1-04-l-m2-q2",
+            "prompt": "Was bekommt das Kind?",
+            "options": [
+              "Tee",
+              "Milch",
+              "Saft",
+              "Wasser"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "einen Saft für das Kind",
+            "explanation": "Juice."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Abendessen",
+        "title": "Im Restaurant",
+        "contextEn": "Ordering dinner.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Ich nehme heute den Salat mit Ei, denn ich habe nicht viel Zeit. Was nimmst du?",
+            "lineEn": "I am taking the salad with egg today, because I don't have much time. What are you taking?"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Ich esse Hähnchen mit Pommes frites und trinke ein Glas Bier.",
+            "lineEn": "I eat chicken with fries and drink a glass of beer."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-m3-q1",
+            "prompt": "Warum nimmt Sara nur einen Salat?",
+            "options": [
+              "Sie hat keine Zeit",
+              "Es ist teuer",
+              "Sie mag keinen Reis",
+              "Sie trinkt Bier"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "denn ich habe nicht viel Zeit.",
+            "explanation": "Not much time."
+          },
+          {
+            "id": "a1-04-l-m3-q2",
+            "prompt": "Was trinkt Max?",
+            "options": [
+              "Wein",
+              "Wasser",
+              "Saft",
+              "Bier"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "ein Glas Bier.",
+            "explanation": "Beer."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-04-l-h1",
+        "tier": "hard",
+        "formatLabel": "Rechnung",
+        "title": "Am Ende im Lokal",
+        "contextEn": "Asking for and checking the bill.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Entschuldigung, wir möchten gern zahlen! Bringen Sie bitte die Rechnung?",
+            "lineEn": "Excuse me, we would like to pay! Please bring the bill?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Gern! Sie hatten zwei Fisch, ein Salat, ein Bier und zwei Kaffee. Das sind zusammen dreißig Euro!",
+            "lineEn": "You had two fish, one salad, one beer, and two coffees. Together thirty euros!"
+          },
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Moment, wir hatten kein Bier, nur Wasser!",
+            "lineEn": "No, we had no beer, only water!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-h1-q1",
+            "prompt": "Was haben sie nicht getrunken?",
+            "options": [
+              "Kaffee",
+              "Wasser",
+              "Bier",
+              "Tee"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "wir hatten kein Bier",
+            "explanation": "No beer."
+          },
+          {
+            "id": "a1-04-l-h1-q2",
+            "prompt": "Was kostet alles am Anfang?",
+            "options": [
+              "Zwanzig Euro",
+              "Dreißig Euro",
+              "Vierzig Euro",
+              "Fünfzig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zusammen dreißig Euro!",
+            "explanation": "30 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-l-h2",
+        "tier": "hard",
+        "formatLabel": "Lebensmittel",
+        "title": "Für das Essen",
+        "contextEn": "Preparing groceries for guests.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Maria",
+            "gender": "female",
+            "lineDe": "Morgen kommen sechs Leute zum Essen. Was müssen wir kaufen?",
+            "lineEn": "Tomorrow six people are coming for dinner. What must we buy?"
+          },
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Ich hole zwei Pfund Fleisch und drei Pfund Kartoffeln. Kaufst du bitte Obst: Bananen, Birnen und zwei Kilogramm Äpfel? Wir brauchen auch Salz!",
+            "lineEn": "I will get two pounds of meat and three pounds of potatoes. Can you buy fruit and salt?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-h2-q1",
+            "prompt": "Wie viele Leute kommen zum Essen?",
+            "options": [
+              "Vier",
+              "Fünf",
+              "Sechs",
+              "Acht"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "kommen sechs Leute zum Essen.",
+            "explanation": "Six people."
+          },
+          {
+            "id": "a1-04-l-h2-q2",
+            "prompt": "Was holt Peter?",
+            "options": [
+              "Obst und Brot",
+              "Fleisch und Kartoffeln",
+              "Kuchen und Tee",
+              "Wein und Bier"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwei Pfund Fleisch und drei Pfund Kartoffeln.",
+            "explanation": "Meat and potatoes."
+          }
+        ]
+      },
+      {
+        "id": "a1-04-l-h3",
+        "tier": "hard",
+        "formatLabel": "Gestern",
+        "title": "Frühstück bei Anna",
+        "contextEn": "Talking about yesterday's breakfast.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Wie war das Frühstück bei Anna gestern? Habt ihr Kuchen gegessen?",
+            "lineEn": "How was breakfast at Anna's yesterday? Did you eat cake?"
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Nein, wir hatten Brötchen, Butter, Schinken und Eier. Aber leider hatten wir keine Milch für den Kaffee!",
+            "lineEn": "No, we had rolls, butter, ham, and eggs, but sadly we had no milk for the coffee!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-04-l-h3-q1",
+            "prompt": "Was hatten sie gestern zum Frühstück?",
+            "options": [
+              "Nur Kuchen",
+              "Brötchen, Butter, Schinken und Eier",
+              "Fisch und Reis",
+              "Nur Obst"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wir hatten Brötchen, Butter, Schinken und Eier.",
+            "explanation": "Rolls, butter, ham, eggs."
+          },
+          {
+            "id": "a1-04-l-h3-q2",
+            "prompt": "Was hatten sie nicht für den Kaffee?",
+            "options": [
+              "Milch",
+              "Tee",
+              "Brot",
+              "Salz"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "hatten wir keine Milch für den Kaffee!",
+            "explanation": "No milk."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-04-w-e1",
+        "tier": "easy",
+        "formatLabel": "Frühstück",
+        "scenarioEn": "Write about your breakfast.",
+        "promptDe": "Was essen und trinken Sie zum Frühstück?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-e1-p1",
+            "labelEn": "Breakfast",
+            "keywordsDe": [
+              "frühstück"
+            ]
+          },
+          {
+            "id": "a1-04-w-e1-p2",
+            "labelEn": "Food",
+            "keywordsDe": [
+              "brot",
+              "brötchen",
+              "ei",
+              "butter",
+              "obst"
+            ]
+          },
+          {
+            "id": "a1-04-w-e1-p3",
+            "labelEn": "Drink",
+            "keywordsDe": [
+              "kaffee",
+              "tee",
+              "milch",
+              "saft"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "aber"
+        ],
+        "modelAnswerDe": "Zum Frühstück esse ich gern ein Brötchen mit Butter und ein Ei. Ich trinke Kaffee mit Milch, aber keinen Saft."
+      },
+      {
+        "id": "a1-04-w-e2",
+        "tier": "easy",
+        "formatLabel": "Einkaufsliste",
+        "scenarioEn": "Write a shopping note.",
+        "promptDe": "Schreiben Sie: Welche Lebensmittel brauchen Sie heute?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-e2-p1",
+            "labelEn": "Groceries",
+            "keywordsDe": [
+              "lebensmittel",
+              "brot",
+              "tomate",
+              "tomaten",
+              "apfel",
+              "äpfel"
+            ]
+          },
+          {
+            "id": "a1-04-w-e2-p2",
+            "labelEn": "Measure",
+            "keywordsDe": [
+              "liter",
+              "kilogramm",
+              "pfund",
+              "flasche"
+            ]
+          },
+          {
+            "id": "a1-04-w-e2-p3",
+            "labelEn": "Drink",
+            "keywordsDe": [
+              "wasser",
+              "milch",
+              "saft"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "auch"
+        ],
+        "modelAnswerDe": "Hallo! Ich brauche heute Lebensmittel: zwei Liter Milch, ein Kilogramm Tomaten, ein Brot und auch eine Flasche Wasser."
+      },
+      {
+        "id": "a1-04-w-e3",
+        "tier": "easy",
+        "formatLabel": "Im Café",
+        "scenarioEn": "Order at a café.",
+        "promptDe": "Schreiben Sie: Was bestellen Sie im Café?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-e3-p1",
+            "labelEn": "Cafe",
+            "keywordsDe": [
+              "café"
+            ]
+          },
+          {
+            "id": "a1-04-w-e3-p2",
+            "labelEn": "Order",
+            "keywordsDe": [
+              "möchte",
+              "bestelle",
+              "nehme"
+            ]
+          },
+          {
+            "id": "a1-04-w-e3-p3",
+            "labelEn": "Item",
+            "keywordsDe": [
+              "kaffee",
+              "tee",
+              "kuchen"
+            ]
+          }
+        ],
+        "minWords": 15,
+        "maxWords": 38,
+        "targetConnectors": [
+          "und",
+          "bitte"
+        ],
+        "modelAnswerDe": "Hallo! Ich möchte im Café gern Kuchen essen und einen Kaffee mit Milch trinken. Bitte bringen Sie die Rechnung!"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-04-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Vorlieben",
+        "scenarioEn": "Compare food preferences.",
+        "promptDe": "Was essen und trinken Sie gern und was mögen Sie nicht?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-m1-p1",
+            "labelEn": "Like",
+            "keywordsDe": [
+              "mag",
+              "gern",
+              "lieber"
+            ]
+          },
+          {
+            "id": "a1-04-w-m1-p2",
+            "labelEn": "Food",
+            "keywordsDe": [
+              "fisch",
+              "fleisch",
+              "gemüse",
+              "salat",
+              "hähnchen"
+            ]
+          },
+          {
+            "id": "a1-04-w-m1-p3",
+            "labelEn": "Dislike",
+            "keywordsDe": [
+              "nicht",
+              "kein",
+              "keinen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "und"
+        ],
+        "modelAnswerDe": "Ich esse sehr gern Hähnchen mit Reis und Salat, denn Gemüse ist wichtig. Fisch mag ich auch, aber Fleisch und Schinken esse ich leider nicht gern. Am liebsten trinke ich Saft."
+      },
+      {
+        "id": "a1-04-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Einladung zum Essen",
+        "scenarioEn": "Invite Anna to a restaurant.",
+        "promptDe": "Laden Sie Anna ins Restaurant ein: Wann, wo und was gibt es?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-m2-p1",
+            "labelEn": "Restaurant",
+            "keywordsDe": [
+              "restaurant",
+              "lokal"
+            ]
+          },
+          {
+            "id": "a1-04-w-m2-p2",
+            "labelEn": "Time",
+            "keywordsDe": [
+              "freitag",
+              "samstag",
+              "uhr"
+            ]
+          },
+          {
+            "id": "a1-04-w-m2-p3",
+            "labelEn": "Food",
+            "keywordsDe": [
+              "essen",
+              "fisch",
+              "wein",
+              "pommes"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "also"
+        ],
+        "modelAnswerDe": "Hallo Anna! Wollen wir am Freitag um sieben Uhr in dem neuen Restaurant in unserer Straße essen? Die Speisekarte ist günstig, also können wir Fisch oder Salat bestellen und Wein trinken! Paul"
+      },
+      {
+        "id": "a1-04-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Einkauf organisieren",
+        "scenarioEn": "Ask Lukas to buy groceries.",
+        "promptDe": "Schreiben Sie an Lukas: Was soll er für das Essen morgen kaufen?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-m3-p1",
+            "labelEn": "Quantities",
+            "keywordsDe": [
+              "gramm",
+              "kilogramm",
+              "pfund",
+              "flasche",
+              "liter"
+            ]
+          },
+          {
+            "id": "a1-04-w-m3-p2",
+            "labelEn": "Food",
+            "keywordsDe": [
+              "kartoffel",
+              "kartoffeln",
+              "fleisch",
+              "obst",
+              "apfel",
+              "äpfel"
+            ]
+          },
+          {
+            "id": "a1-04-w-m3-p3",
+            "labelEn": "Polite",
+            "keywordsDe": [
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "denn"
+        ],
+        "modelAnswerDe": "Hallo Lukas! Bitte kauf heute ein Pfund Kartoffeln, zweihundert Gramm Fleisch, eine Flasche Öl und Salz ein, denn unsere Eltern kommen morgen zum Essen. Danke sehr! Maria"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-04-w-h1",
+        "tier": "hard",
+        "formatLabel": "Restaurant-Bericht",
+        "scenarioEn": "Write about eating out yesterday.",
+        "promptDe": "Erzählen Sie: Wo haben Sie gestern gegessen und was haben Sie bestellt?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-h1-p1",
+            "labelEn": "Past",
+            "keywordsDe": [
+              "gestern",
+              "war",
+              "waren"
+            ]
+          },
+          {
+            "id": "a1-04-w-h1-p2",
+            "labelEn": "Order",
+            "keywordsDe": [
+              "bestellt",
+              "gegessen",
+              "getrunken"
+            ]
+          },
+          {
+            "id": "a1-04-w-h1-p3",
+            "labelEn": "Bill",
+            "keywordsDe": [
+              "rechnung",
+              "euro"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "dann"
+        ],
+        "modelAnswerDe": "Gestern Abend war ich mit Paul im Restaurant. Am Anfang haben wir die Speisekarte gelesen, dann habe ich Hähnchen mit Pommes frites bestellt. Paul hat lieber Salat und Tomaten gegessen, aber die Rechnung war vierzig Euro."
+      },
+      {
+        "id": "a1-04-w-h2",
+        "tier": "hard",
+        "formatLabel": "Nachricht",
+        "scenarioEn": "Plan food and drinks for a party.",
+        "promptDe": "Schreiben Sie an Ihre Leute: Wer bringt Essen und Getränke mit?",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-h2-p1",
+            "labelEn": "Drinks",
+            "keywordsDe": [
+              "getränk",
+              "getränke",
+              "wasser",
+              "bier",
+              "wein",
+              "saft"
+            ]
+          },
+          {
+            "id": "a1-04-w-h2-p2",
+            "labelEn": "Food",
+            "keywordsDe": [
+              "brot",
+              "kuchen",
+              "obst",
+              "salat"
+            ]
+          },
+          {
+            "id": "a1-04-w-h2-p3",
+            "labelEn": "Invite",
+            "keywordsDe": [
+              "mitbringen",
+              "feiern",
+              "samstag"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "also",
+          "aber"
+        ],
+        "modelAnswerDe": "Hallo Leute! Am Samstag feiern wir zusammen in der Wohnung, also brauchen wir viele Lebensmittel und Getränke. Ich mache Salat und Kuchen, aber kann Max bitte Brot und zwei Flaschen Wein mitbringen? Danke!"
+      },
+      {
+        "id": "a1-04-w-h3",
+        "tier": "hard",
+        "formatLabel": "Frage",
+        "scenarioEn": "Ask a store about prices and quantities.",
+        "promptDe": "Schreiben Sie an ein Geschäft: Sie möchten viele Lebensmittel für einen Geburtstag kaufen.",
+        "requiredPoints": [
+          {
+            "id": "a1-04-w-h3-p1",
+            "labelEn": "Store",
+            "keywordsDe": [
+              "geschäft",
+              "laden"
+            ]
+          },
+          {
+            "id": "a1-04-w-h3-p2",
+            "labelEn": "Items",
+            "keywordsDe": [
+              "liter",
+              "kilogramm",
+              "flasche"
+            ]
+          },
+          {
+            "id": "a1-04-w-h3-p3",
+            "labelEn": "Price",
+            "keywordsDe": [
+              "angebot",
+              "preis",
+              "euro"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Hallo! Wir brauchen am Sonntag zehn Liter Wasser, fünf Kilogramm Obst und drei Pfund Schinken, denn zwanzig Leute kommen. Haben Sie ein Angebot für alles? Wie ist der Preis? Bitte antworten Sie schnell!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-04-s-e1",
+        "tier": "easy",
+        "formatLabel": "Bestellen",
+        "scenarioEn": "Order a meal and drink.",
+        "promptDe": "Bestellen Sie im Restaurant.",
+        "cueCards": [
+          "Speisekarte",
+          "Essen",
+          "Getränk"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Order",
+            "patternsDe": [
+              "möchte",
+              "nehme"
+            ]
+          },
+          {
+            "labelEn": "Food",
+            "patternsDe": [
+              "fisch",
+              "hähnchen",
+              "salat",
+              "reis"
+            ]
+          },
+          {
+            "labelEn": "Drink",
+            "patternsDe": [
+              "wasser",
+              "saft",
+              "bier"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Hallo! Ich möchte gern Hähnchen mit Reis und ein Glas Wasser bestellen, aber kein Bier.",
+        "partnerQuestionDe": "Möchten Sie auch einen Salat?"
+      },
+      {
+        "id": "a1-04-s-e2",
+        "tier": "easy",
+        "formatLabel": "Frühstück",
+        "scenarioEn": "Say what you eat for breakfast.",
+        "promptDe": "Was essen Sie am Morgen?",
+        "cueCards": [
+          "Brötchen / Brot",
+          "Ei / Butter",
+          "Kaffee / Tee"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Breakfast",
+            "patternsDe": [
+              "frühstück"
+            ]
+          },
+          {
+            "labelEn": "Eat",
+            "patternsDe": [
+              "brötchen",
+              "brot",
+              "ei",
+              "butter"
+            ]
+          },
+          {
+            "labelEn": "Drink",
+            "patternsDe": [
+              "kaffee",
+              "tee"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Ich frühstücke um acht Uhr. Ich esse Brötchen mit Butter und Schinken, und ich trinke Tee.",
+        "partnerQuestionDe": "Trinken Sie Kaffee mit Milch?"
+      },
+      {
+        "id": "a1-04-s-e3",
+        "tier": "easy",
+        "formatLabel": "Lieblingsessen",
+        "scenarioEn": "Talk about food you like.",
+        "promptDe": "Welches Obst und Gemüse mögen Sie?",
+        "cueCards": [
+          "Obst",
+          "Gemüse",
+          "mögen / lieber"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Fruit",
+            "patternsDe": [
+              "obst",
+              "apfel",
+              "banane",
+              "birne"
+            ]
+          },
+          {
+            "labelEn": "Veg",
+            "patternsDe": [
+              "gemüse",
+              "tomate",
+              "kartoffel"
+            ]
+          },
+          {
+            "labelEn": "Like",
+            "patternsDe": [
+              "mag",
+              "gern",
+              "lieber"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Ich mag Obst und Gemüse sehr. Ich esse gern Bananen und Tomaten, aber ich esse lieber Äpfel.",
+        "partnerQuestionDe": "Essen Sie auch gern Kuchen?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-04-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Rechnung bezahlen",
+        "scenarioEn": "Ask for the bill politely.",
+        "promptDe": "Sie möchten im Café zahlen.",
+        "cueCards": [
+          "Rechnung",
+          "bezahlen",
+          "bar"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Bill",
+            "patternsDe": [
+              "rechnung"
+            ]
+          },
+          {
+            "labelEn": "Pay",
+            "patternsDe": [
+              "bezahlen",
+              "zahlen",
+              "bar"
+            ]
+          },
+          {
+            "labelEn": "Coffee/Cake",
+            "patternsDe": [
+              "kaffee",
+              "kuchen",
+              "tee"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Entschuldigung, ich möchte jetzt zahlen! Können Sie mir bitte die Rechnung bringen? Ich hatte Kaffee und Kuchen, und ich bezahle bar.",
+        "partnerQuestionDe": "Hatten Sie auch eine Flasche Wasser?"
+      },
+      {
+        "id": "a1-04-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Lebensmittel einkaufen",
+        "scenarioEn": "Ask your partner what groceries to buy.",
+        "promptDe": "Planen Sie den Einkauf.",
+        "cueCards": [
+          "Pfund / Liter",
+          "Brot / Milch",
+          "Geschäft"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Measures",
+            "patternsDe": [
+              "pfund",
+              "liter",
+              "kilogramm",
+              "flasche"
+            ]
+          },
+          {
+            "labelEn": "Items",
+            "patternsDe": [
+              "brot",
+              "milch",
+              "butter"
+            ]
+          },
+          {
+            "labelEn": "Go",
+            "patternsDe": [
+              "einkaufen",
+              "laden",
+              "geschäft"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Wir müssen heute Lebensmittel einkaufen, aber wir haben wenig Zeit. Ich hole zwei Liter Milch und Brot, und du holst ein Pfund Butter.",
+        "partnerQuestionDe": "Brauchen wir auch Äpfel und Eier?"
+      },
+      {
+        "id": "a1-04-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Restaurant nehmen",
+        "scenarioEn": "Choose a restaurant together.",
+        "promptDe": "Welches Lokal nehmen Sie?",
+        "cueCards": [
+          "Lokal / Restaurant",
+          "Fisch / Fleisch",
+          "günstig"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Place",
+            "patternsDe": [
+              "lokal",
+              "restaurant"
+            ]
+          },
+          {
+            "labelEn": "Food",
+            "patternsDe": [
+              "fisch",
+              "fleisch",
+              "salat"
+            ]
+          },
+          {
+            "labelEn": "Reason",
+            "patternsDe": [
+              "denn",
+              "günstig",
+              "gut"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich möchte in das kleine Lokal am Platz gehen, denn dort ist der Fisch sehr gut und günstig. Aber mein Bruder isst lieber Fleisch.",
+        "partnerQuestionDe": "Hat das Restaurant auch Pommes frites?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-04-s-h1",
+        "tier": "hard",
+        "formatLabel": "Über gestern sprechen",
+        "scenarioEn": "Talk about a meal you had yesterday.",
+        "promptDe": "Was haben Sie gestern gegessen und getrunken?",
+        "cueCards": [
+          "gestern",
+          "Frühstück / Restaurant",
+          "Rechnung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past",
+            "patternsDe": [
+              "gestern",
+              "habe",
+              "war"
+            ]
+          },
+          {
+            "labelEn": "Food",
+            "patternsDe": [
+              "gegessen",
+              "getrunken",
+              "frühstück"
+            ]
+          },
+          {
+            "labelEn": "Details",
+            "patternsDe": [
+              "wein",
+              "fleisch",
+              "kuchen",
+              "rechnung"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Gestern bin ich um sieben Uhr aufgestanden und habe ein Frühstück mit Ei gegessen. Am Abend war ich im Restaurant und habe Fisch mit Kartoffeln und ein Glas Wein bestellt.",
+        "partnerQuestionDe": "Was haben Sie am Abend bezahlt?"
+      },
+      {
+        "id": "a1-04-s-h2",
+        "tier": "hard",
+        "formatLabel": "Essen vorbereiten",
+        "scenarioEn": "Divide food shopping for a celebration.",
+        "promptDe": "Wer kauft was für den Geburtstag am Samstag?",
+        "cueCards": [
+          "Getränke",
+          "Obst / Kuchen",
+          "Brötchen / Schinken"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Party",
+            "patternsDe": [
+              "samstag",
+              "feiern"
+            ]
+          },
+          {
+            "labelEn": "Drinks",
+            "patternsDe": [
+              "getränke",
+              "bier",
+              "saft",
+              "wasser"
+            ]
+          },
+          {
+            "labelEn": "Food",
+            "patternsDe": [
+              "kuchen",
+              "brötchen",
+              "schinken",
+              "salat"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Für unseren Geburtstag am Samstag möchte ich alle Getränke kaufen: Bier, Wein und Saft. Können Sie bitte Brot, Schinken und einen Salat mitbringen? Aber wir brauchen keinen Kuchen!",
+        "partnerQuestionDe": "Wie viele Flaschen Wasser brauchen wir?"
+      },
+      {
+        "id": "a1-04-s-h3",
+        "tier": "hard",
+        "formatLabel": "Im Café diskutieren",
+        "scenarioEn": "Discuss favorite drinks and food.",
+        "promptDe": "Sprechen Sie über Kaffee, Tee und Essen.",
+        "cueCards": [
+          "lieber",
+          "Kaffee / Tee",
+          "Kuchen / Obst"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Prefer",
+            "patternsDe": [
+              "lieber"
+            ]
+          },
+          {
+            "labelEn": "Compare",
+            "patternsDe": [
+              "kaffee",
+              "tee"
+            ]
+          },
+          {
+            "labelEn": "Food",
+            "patternsDe": [
+              "kuchen",
+              "obst",
+              "äpfel"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Ich trinke am Morgen immer Kaffee mit Milch, aber am Nachmittag trinke ich lieber Tee. Zu dem Tee esse ich gern Kuchen, und mein Bruder isst lieber Äpfel.",
+        "partnerQuestionDe": "Essen Sie auch gern Brötchen mit Butter?"
+      }
+    ]
+  }
+}

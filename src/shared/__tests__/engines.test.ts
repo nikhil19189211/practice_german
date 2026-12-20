@@ -1,144 +1,179 @@
 import { describe, expect, it } from "vitest";
-import { evaluateClozeWord, evaluateSpeaking, evaluateTranslation, evaluateWriting } from "../grading.ts";
+import {
+  evaluateActiveVocab,
+  evaluateClozeWord,
+  evaluateSpeaking,
+  evaluateTranslation,
+  evaluateWriting,
+} from "../grading.ts";
 import {
   buildProgressMap,
   computeLevelReadiness,
   getNextRecommendedStep,
+  getStagesForModule,
   getUnlockBlockerMessage,
   isLevelUnlocked,
   isModuleUnlocked,
   isTierUnlocked,
   isTopicUnlocked,
 } from "../progression.ts";
-import { MODULE_ORDER, PASS_THRESHOLD, TIER_ORDER, type ProgressRecord, type SpeakingTask, type TranslationItem, type WritingTask } from "../types.ts";
+import {
+  CEFR_LEVELS,
+  PASS_THRESHOLD,
+  type ProgressRecord,
+  type SpeakingTask,
+  type TranslationItem,
+  type WritingTask,
+} from "../types.ts";
 import { getTopicsForLevel } from "../curriculumManifest.ts";
 
-describe("Strict 85% Step-by-Step Progression Engine", () => {
-  it("starts with only A1, a1-01, vocab, and easy unlocked", () => {
+describe("Goethe Open-Level Concept -> Topic Progression Engine", () => {
+  it("opens all CEFR levels (A1–C2), each level's first concept, Vocab (Passive+Active), and Translation Easy by default", () => {
     const map = buildProgressMap([]);
-    expect(isLevelUnlocked(map, "A1")).toBe(true);
-    expect(isLevelUnlocked(map, "A2")).toBe(false);
-    expect(isLevelUnlocked(map, "C2")).toBe(false);
+    for (const lvl of CEFR_LEVELS) {
+      expect(isLevelUnlocked(map, lvl)).toBe(true);
+      const firstConceptId = `${lvl.toLowerCase()}-c1`;
+      expect(isTopicUnlocked(map, lvl, firstConceptId)).toBe(true);
+      expect(isTopicUnlocked(map, lvl, `${lvl.toLowerCase()}-c2`)).toBe(false);
 
-    expect(isTopicUnlocked(map, "A1", "a1-01")).toBe(true);
-    expect(isTopicUnlocked(map, "A1", "a1-02")).toBe(false);
+      expect(isModuleUnlocked(map, lvl, firstConceptId, "vocab")).toBe(true);
+      expect(isModuleUnlocked(map, lvl, firstConceptId, "translation")).toBe(true);
 
-    expect(isModuleUnlocked(map, "A1", "a1-01", "vocab")).toBe(true);
-    expect(isModuleUnlocked(map, "A1", "a1-01", "translation")).toBe(false);
-    expect(isModuleUnlocked(map, "A1", "a1-01", "reading")).toBe(false);
+      expect(isTierUnlocked(map, lvl, firstConceptId, "vocab", "passive")).toBe(true);
+      expect(isTierUnlocked(map, lvl, firstConceptId, "vocab", "active")).toBe(true);
 
-    expect(isTierUnlocked(map, "A1", "a1-01", "vocab", "easy")).toBe(true);
-    expect(isTierUnlocked(map, "A1", "a1-01", "vocab", "intermediate")).toBe(false);
-    expect(isTierUnlocked(map, "A1", "a1-01", "vocab", "hard")).toBe(false);
+      expect(isTierUnlocked(map, lvl, firstConceptId, "translation", "easy")).toBe(true);
+      expect(isTierUnlocked(map, lvl, firstConceptId, "translation", "intermediate")).toBe(false);
+      expect(isTierUnlocked(map, lvl, firstConceptId, "translation", "hard")).toBe(false);
+    }
   });
 
-  it("keeps intermediate locked when easy score is below 85%", () => {
+  it("keeps translation tiers sequential (easy -> intermediate -> hard)", () => {
     const records: ProgressRecord[] = [
       {
         level: "A1",
-        topicId: "a1-01",
-        moduleType: "vocab",
+        topicId: "a1-c1",
+        moduleType: "translation",
         tier: "easy",
-        bestScore: 84,
-        passed: false,
-        attempts: 1,
-        updatedAt: "2026-12-18T10:00:00Z",
-      },
-    ];
-    const map = buildProgressMap(records);
-    expect(isTierUnlocked(map, "A1", "a1-01", "vocab", "intermediate")).toBe(false);
-    expect(getUnlockBlockerMessage(map, "A1", "a1-01", "vocab", "intermediate")).toContain(
-      `${PASS_THRESHOLD}%`
-    );
-  });
-
-  it("unlocks intermediate at 85% and unlocks translation only after all 3 vocab tiers pass", () => {
-    const records: ProgressRecord[] = [
-      {
-        level: "A1",
-        topicId: "a1-01",
-        moduleType: "vocab",
-        tier: "easy",
-        bestScore: 85,
+        bestScore: 90,
         passed: true,
         attempts: 1,
-        updatedAt: "2026-12-18T10:00:00Z",
-      },
-      {
-        level: "A1",
-        topicId: "a1-01",
-        moduleType: "vocab",
-        tier: "intermediate",
-        bestScore: 88,
-        passed: true,
-        attempts: 1,
-        updatedAt: "2026-12-18T10:05:00Z",
+        updatedAt: "2026-12-19T10:00:00Z",
       },
     ];
     const map1 = buildProgressMap(records);
-    expect(isTierUnlocked(map1, "A1", "a1-01", "vocab", "hard")).toBe(true);
-    expect(isModuleUnlocked(map1, "A1", "a1-01", "translation")).toBe(false);
+    expect(isTierUnlocked(map1, "A1", "a1-c1", "translation", "intermediate")).toBe(true);
+    expect(isTierUnlocked(map1, "A1", "a1-c1", "translation", "hard")).toBe(false);
 
     records.push({
       level: "A1",
-      topicId: "a1-01",
-      moduleType: "vocab",
-      tier: "hard",
-      bestScore: 90,
+      topicId: "a1-c1",
+      moduleType: "translation",
+      tier: "intermediate",
+      bestScore: 88,
       passed: true,
       attempts: 1,
-      updatedAt: "2026-12-18T10:10:00Z",
+      updatedAt: "2026-12-19T10:05:00Z",
     });
     const map2 = buildProgressMap(records);
-    expect(isModuleUnlocked(map2, "A1", "a1-01", "translation")).toBe(true);
-    expect(getNextRecommendedStep(map2)).toMatchObject({
-      level: "A1",
-      topicId: "a1-01",
-      moduleType: "translation",
-      tier: "easy",
-    });
+    expect(isTierUnlocked(map2, "A1", "a1-c1", "translation", "hard")).toBe(true);
   });
 
-  it("unlocks A2 only after every A1 topic + A1 Capstone pass across all modules & tiers", () => {
-    const a1Topics = getTopicsForLevel("A1");
+  it("unlocks all 4 topic exam sections (Reading, Listening, Writing, Speaking) together once Vocab & Translation complete", () => {
+    const a1Units = getTopicsForLevel("A1");
     const records: ProgressRecord[] = [];
-    for (const topic of a1Topics) {
-      for (const mod of MODULE_ORDER) {
-        for (const tier of TIER_ORDER) {
-          if (topic.id === "a1-capstone" && mod === "speaking" && tier === "hard") {
-            continue; // Leave final step incomplete
-          }
+    for (const unit of a1Units.filter((u) => u.kind === "concept")) {
+      for (const mod of unit.modules) {
+        for (const stage of getStagesForModule(mod)) {
           records.push({
             level: "A1",
-            topicId: topic.id,
+            topicId: unit.id,
             moduleType: mod,
-            tier,
-            bestScore: 90,
+            tier: stage,
+            bestScore: 95,
             passed: true,
             attempts: 1,
-            updatedAt: "2026-12-18T10:00:00Z",
+            updatedAt: "2026-12-19T10:00:00Z",
           });
         }
       }
     }
 
-    const almostMap = buildProgressMap(records);
-    expect(isLevelUnlocked(almostMap, "A2")).toBe(false);
+    const beforeMap = buildProgressMap(records);
+    expect(isTopicUnlocked(beforeMap, "A1", "a1-01")).toBe(true);
+    expect(isModuleUnlocked(beforeMap, "A1", "a1-01", "vocab")).toBe(true);
+    expect(isModuleUnlocked(beforeMap, "A1", "a1-01", "translation")).toBe(true);
+    expect(isModuleUnlocked(beforeMap, "A1", "a1-01", "reading")).toBe(false);
+    expect(isModuleUnlocked(beforeMap, "A1", "a1-01", "speaking")).toBe(false);
 
+    // Complete vocab + translation of a1-01
+    for (const mod of ["vocab", "translation"] as const) {
+      for (const stage of getStagesForModule(mod)) {
+        records.push({
+          level: "A1",
+          topicId: "a1-01",
+          moduleType: mod,
+          tier: stage,
+          bestScore: 90,
+          passed: true,
+          attempts: 1,
+          updatedAt: "2026-12-19T10:00:00Z",
+        });
+      }
+    }
+
+    const afterMap = buildProgressMap(records);
+    expect(isModuleUnlocked(afterMap, "A1", "a1-01", "reading")).toBe(true);
+    expect(isModuleUnlocked(afterMap, "A1", "a1-01", "listening")).toBe(true);
+    expect(isModuleUnlocked(afterMap, "A1", "a1-01", "writing")).toBe(true);
+    expect(isModuleUnlocked(afterMap, "A1", "a1-01", "speaking")).toBe(true);
+
+    // Still requires 85% inside reading easy -> intermediate
     records.push({
       level: "A1",
-      topicId: "a1-capstone",
-      moduleType: "speaking",
-      tier: "hard",
-      bestScore: 86,
-      passed: true,
+      topicId: "a1-01",
+      moduleType: "reading",
+      tier: "easy",
+      bestScore: 84,
+      passed: false,
       attempts: 1,
-      updatedAt: "2026-12-18T10:00:00Z",
+      updatedAt: "2026-12-19T10:10:00Z",
     });
+    const gatedMap = buildProgressMap(records);
+    expect(isTierUnlocked(gatedMap, "A1", "a1-01", "reading", "intermediate")).toBe(false);
+    expect(getUnlockBlockerMessage(gatedMap, "A1", "a1-01", "reading", "intermediate")).toContain(
+      `${PASS_THRESHOLD}%`
+    );
+  });
+
+  it("computes level readiness and supports preferredLevel in getNextRecommendedStep", () => {
+    const a1Units = getTopicsForLevel("A1");
+    const records: ProgressRecord[] = [];
+    for (const unit of a1Units) {
+      for (const mod of unit.modules) {
+        for (const stage of getStagesForModule(mod)) {
+          records.push({
+            level: "A1",
+            topicId: unit.id,
+            moduleType: mod,
+            tier: stage,
+            bestScore: 90,
+            passed: true,
+            attempts: 1,
+            updatedAt: "2026-12-19T10:00:00Z",
+          });
+        }
+      }
+    }
+
     const fullA1Map = buildProgressMap(records);
-    expect(isLevelUnlocked(fullA1Map, "A2")).toBe(true);
-    expect(isTopicUnlocked(fullA1Map, "A2", "a2-01")).toBe(true);
     expect(computeLevelReadiness(fullA1Map, "A1").overallPct).toBe(100);
+    expect(getNextRecommendedStep(fullA1Map, "B1")).toMatchObject({
+      level: "B1",
+      topicId: "b1-c1",
+      moduleType: "vocab",
+      tier: "passive",
+    });
   });
 });
 
@@ -151,6 +186,16 @@ describe("German Grading & Rubric Engine", () => {
     grammarHint: "Capitalize München and use ü.",
     keyGrammarPoint: "Präsens + Umlaut",
   };
+
+  it("evaluates active vocab strictly with article (german.net style)", () => {
+    const noun = { article: "der" as const, word: "Tisch" };
+    expect(evaluateActiveVocab("der Tisch", noun).isCorrect).toBe(true);
+    expect(evaluateActiveVocab("Tisch", noun).isCorrect).toBe(false);
+    expect(evaluateActiveVocab("die Tisch", noun).diagnostic).toContain("wrong article");
+    expect(evaluateActiveVocab("der tisch", noun).diagnostic).toContain("capitalization");
+    expect(evaluateActiveVocab("das Cafe", { article: "das", word: "Café" }).isCorrect).toBe(true);
+    expect(evaluateActiveVocab("das cafe", { article: "das", word: "Café" }).isCorrect).toBe(false);
+  });
 
   it("validates exact German translation, capitalization, and umlauts", () => {
     expect(evaluateTranslation("Ich wohne in München", sampleTranslation).isCorrect).toBe(true);
@@ -173,6 +218,7 @@ describe("German Grading & Rubric Engine", () => {
 
   it("scores writing rubrics accurately and blocks repetition spam", () => {
     const task: WritingTask = {
+      id: "w1",
       tier: "easy",
       formatLabel: "Kurznachricht",
       scenarioEn: "Invite a friend to coffee",
@@ -198,6 +244,7 @@ describe("German Grading & Rubric Engine", () => {
 
   it("scores speaking transcripts against target cues", () => {
     const task: SpeakingTask = {
+      id: "s1",
       tier: "easy",
       formatLabel: "Sich vorstellen",
       scenarioEn: "Introduce yourself",

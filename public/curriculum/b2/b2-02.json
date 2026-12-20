@@ -1,0 +1,2193 @@
+{
+  "id": "b2-02",
+  "level": "B2",
+  "kind": "topic",
+  "order": 9,
+  "titleDe": "Wissenschaft, Forschung & Technik",
+  "titleEn": "Science, Research & Energy Transition",
+  "description": "Renewable grids, genetic research, space tech, and data ethics.",
+  "goetheFocus": "Participial attributes (die zunehmende Entwicklung) & connectors",
+  "vocab": [
+    {
+      "id": "b2-02-v1",
+      "article": "der",
+      "word": "Energieträger",
+      "plural": "die Energieträger",
+      "partOfSpeech": "Nomen",
+      "english": "energy source / energy carrier",
+      "exampleDe": "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.",
+      "exampleEn": "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+      "clozeDe": "Grüner Wasserstoff gilt in der Schwerindustrie als vielversprechender ___ der Zukunft.",
+      "clozeAnswer": "Energieträger"
+    },
+    {
+      "id": "b2-02-v2",
+      "article": "das",
+      "word": "Stromnetz",
+      "plural": "die Stromnetze",
+      "partOfSpeech": "Nomen",
+      "english": "power grid",
+      "exampleDe": "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+      "exampleEn": "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+      "clozeDe": "Intelligente Messsysteme helfen dabei, regionale ___ vor Überlastung zu schützen.",
+      "clozeAnswer": "Stromnetze"
+    },
+    {
+      "id": "b2-02-v3",
+      "article": "die",
+      "word": "Erkenntnis",
+      "plural": "die Erkenntnisse",
+      "partOfSpeech": "Nomen",
+      "english": "scientific finding / insight",
+      "exampleDe": "Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher.",
+      "exampleEn": "New findings from climate research demonstrate the rapid retreat of Alpine glaciers.",
+      "clozeDe": "Die internationale Studie liefert wichtige ___ für die Entwicklung hitzeresistenter Nutzpflanzen.",
+      "clozeAnswer": "Erkenntnisse"
+    },
+    {
+      "id": "b2-02-v4",
+      "article": "das",
+      "word": "Verfahren",
+      "plural": "die Verfahren",
+      "partOfSpeech": "Nomen",
+      "english": "procedure / method / process",
+      "exampleDe": "Das im Labor erprobte Verfahren ermöglicht eine deutlich präzisere Analyse genetischer Daten.",
+      "exampleEn": "The method tested in the laboratory enables a significantly more precise analysis of genetic data.",
+      "clozeDe": "Vor der Zulassung muss jedes neue technische ___ strenge Sicherheitsprüfungen durchlaufen.",
+      "clozeAnswer": "Verfahren"
+    },
+    {
+      "id": "b2-02-v5",
+      "article": "die",
+      "word": "Speichertechnologie",
+      "plural": "die Speichertechnologien",
+      "partOfSpeech": "Nomen",
+      "english": "storage technology",
+      "exampleDe": "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.",
+      "exampleEn": "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+      "clozeDe": "Forschungsteams arbeiten weltweit an günstigeren ___ für Lithium-freie Batterien.",
+      "clozeAnswer": "Speichertechnologien"
+    },
+    {
+      "id": "b2-02-v6",
+      "article": "",
+      "word": "erforschen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to research / investigate",
+      "exampleDe": "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.",
+      "exampleEn": "European institutes are jointly researching how space debris can be safely removed from orbit.",
+      "clozeDe": "Biologinnen wollen noch genauer ___, wie bestimmte Meeresorganismen CO2 langfristig binden.",
+      "clozeAnswer": "erforschen"
+    },
+    {
+      "id": "b2-02-v7",
+      "article": "",
+      "word": "umstritten",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "controversial / disputed",
+      "exampleDe": "Eingriffe in das Erbgut von Nutzpflanzen bleiben unter Verbraucherverbänden äußerst umstritten.",
+      "exampleEn": "Interventions in the genome of crop plants remain highly controversial among consumer associations.",
+      "clozeDe": "Die Speicherung sensibler Standortdaten in privaten Wolken ist datenschutzrechtlich sehr ___.",
+      "clozeAnswer": "umstritten"
+    },
+    {
+      "id": "b2-02-v8",
+      "article": "",
+      "word": "auf dem Prüfstand stehen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to be put to the test / under scrutiny",
+      "exampleDe": "Angesichts neuer Sicherheitslücken stehen viele etablierte Verschlüsselungsstandards auf dem Prüfstand.",
+      "exampleEn": "In view of new security vulnerabilities, many established encryption standards are under scrutiny.",
+      "clozeDe": "Nach den jüngsten Stromausfällen steht die Stabilität der regionalen Netze erneut auf dem ___.",
+      "clozeAnswer": "Prüfstand"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b2-02-tr-1",
+      "tier": "easy",
+      "english": "The growing demand for renewable energy requires better storage.",
+      "acceptedAnswers": [
+        "Der wachsende Bedarf an erneuerbarer Energie erfordert bessere Speicher.",
+        "Der zunehmende Bedarf an erneuerbarer Energie erfordert bessere Speicher.",
+        "Der steigende Bedarf an erneuerbaren Energien erfordert bessere Speicher."
+      ],
+      "grammarHint": "Use a Partizip I attribute before 'Bedarf' ('der wachsende / zunehmende Bedarf').",
+      "keyGrammarPoint": "Partizipialattribut (Partizip I)"
+    },
+    {
+      "id": "b2-02-tr-2",
+      "tier": "easy",
+      "english": "The already tested method lowers costs considerably.",
+      "acceptedAnswers": [
+        "Das bereits erprobte Verfahren senkt die Kosten erheblich.",
+        "Das bereits getestete Verfahren senkt die Kosten deutlich."
+      ],
+      "grammarHint": "Use Partizip II as a pre-nominal adjective ('das bereits erprobte Verfahren').",
+      "keyGrammarPoint": "Partizipialattribut (Partizip II)"
+    },
+    {
+      "id": "b2-02-tr-3",
+      "tier": "easy",
+      "english": "Solar cells are becoming more efficient, so that electricity prices fall.",
+      "acceptedAnswers": [
+        "Solarzellen werden effizienter, sodass die Strompreise sinken.",
+        "Solarzellen werden immer effizienter, sodass die Strompreise fallen."
+      ],
+      "grammarHint": "Connect the result clause with 'sodass' (verb at the end).",
+      "keyGrammarPoint": "Konsekutivsatz: sodass"
+    },
+    {
+      "id": "b2-02-tr-4",
+      "tier": "intermediate",
+      "english": "The data collected in the laboratory must be strictly protected.",
+      "acceptedAnswers": [
+        "Die im Labor erhobenen Daten müssen streng geschützt werden.",
+        "Die im Labor gesammelten Daten müssen streng geschützt werden.",
+        "Die im Labor gewonnenen Daten müssen streng geschützt werden."
+      ],
+      "grammarHint": "Place the prepositional phrase between article and Partizip II: 'Die im Labor gewonnenen Daten...'.",
+      "keyGrammarPoint": "Erweitertes Partizipialattribut (Partizip II)"
+    },
+    {
+      "id": "b2-02-tr-5",
+      "tier": "intermediate",
+      "english": "While solar energy is expanding rapidly, grid expansion lags behind.",
+      "acceptedAnswers": [
+        "Während die Solarenergie rasch ausgebaut wird, hinkt der Netzausbau hinterher.",
+        "Während sich die Solarenergie schnell verbreitet, bleibt der Netzausbau zurück."
+      ],
+      "grammarHint": "Use adversative 'während' to contrast two simultaneous developments.",
+      "keyGrammarPoint": "Adversativsatz: während"
+    },
+    {
+      "id": "b2-02-tr-6",
+      "tier": "intermediate",
+      "english": "Scientists researching climate change warn against further delays.",
+      "acceptedAnswers": [
+        "Den Klimawandel erforschende Wissenschaftler warnen vor weiteren Verzögerungen.",
+        "Wissenschaftler, die den Klimawandel erforschen, warnen vor weiteren Verzögerungen."
+      ],
+      "grammarHint": "Either use an extended Partizip I ('Den Klimawandel erforschende Wissenschaftler') or a relative clause.",
+      "keyGrammarPoint": "Erweitertes Partizip I / Relativsatz"
+    },
+    {
+      "id": "b2-02-tr-7",
+      "tier": "hard",
+      "english": "The procedure developed by German engineers reduces energy loss.",
+      "acceptedAnswers": [
+        "Das von deutschen Ingenieuren entwickelte Verfahren verringert den Energieverlust.",
+        "Das von deutschen Ingenieuren entwickelte Verfahren reduziert den Energieverlust."
+      ],
+      "grammarHint": "Build an extended Partizip II attribute: 'Das von deutschen Ingenieuren entwickelte Verfahren...'.",
+      "keyGrammarPoint": "Erweitertes Partizip II mit Passivagens"
+    },
+    {
+      "id": "b2-02-tr-8",
+      "tier": "hard",
+      "english": "Space debris poses a problem that is difficult to solve.",
+      "acceptedAnswers": [
+        "Weltraumschrott stellt ein schwer zu lösendes Problem dar.",
+        "Der Weltraumschrott bildet ein kaum zu lösendes Problem.",
+        "Weltraumschrott ist ein Problem, das schwer zu lösen ist."
+      ],
+      "grammarHint": "Use the gerundive participial attribute: 'ein schwer zu lösendes Problem'.",
+      "keyGrammarPoint": "Gerundiv: zu + Partizip I"
+    },
+    {
+      "id": "b2-02-tr-9",
+      "tier": "hard",
+      "english": "Genetic research is promising, insofar as clear ethical rules apply.",
+      "acceptedAnswers": [
+        "Genforschung ist vielversprechend, insofern als klare ethische Regeln gelten.",
+        "Die Genforschung ist vielversprechend, sofern klare ethische Regeln gelten."
+      ],
+      "grammarHint": "Use the restrictive connector 'insofern als' (or 'sofern') with verb-final order.",
+      "keyGrammarPoint": "Konnektor: insofern als"
+    },
+    {
+      "id": "b2-02-tr-10",
+      "tier": "easy",
+      "english": "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+      "acceptedAnswers": [
+        "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe."
+      ],
+      "grammarHint": "Use \"der Energieträger\" (Nomen).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v1"
+      ]
+    },
+    {
+      "id": "b2-02-tr-11",
+      "tier": "intermediate",
+      "english": "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+      "acceptedAnswers": [
+        "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden."
+      ],
+      "grammarHint": "Use \"das Stromnetz\" (Nomen).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v2"
+      ]
+    },
+    {
+      "id": "b2-02-tr-12",
+      "tier": "hard",
+      "english": "New findings from climate research demonstrate the rapid retreat of Alpine glaciers.",
+      "acceptedAnswers": [
+        "Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher."
+      ],
+      "grammarHint": "Use \"die Erkenntnis\" (Nomen).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v3"
+      ]
+    },
+    {
+      "id": "b2-02-tr-13",
+      "tier": "easy",
+      "english": "The method tested in the laboratory enables a significantly more precise analysis of genetic data.",
+      "acceptedAnswers": [
+        "Das im Labor erprobte Verfahren ermöglicht eine deutlich präzisere Analyse genetischer Daten."
+      ],
+      "grammarHint": "Use \"das Verfahren\" (Nomen).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v4"
+      ]
+    },
+    {
+      "id": "b2-02-tr-14",
+      "tier": "intermediate",
+      "english": "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+      "acceptedAnswers": [
+        "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern."
+      ],
+      "grammarHint": "Use \"die Speichertechnologie\" (Nomen).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v5"
+      ]
+    },
+    {
+      "id": "b2-02-tr-15",
+      "tier": "hard",
+      "english": "European institutes are jointly researching how space debris can be safely removed from orbit.",
+      "acceptedAnswers": [
+        "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt."
+      ],
+      "grammarHint": "Use \"erforschen\" (Verb).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v6"
+      ]
+    },
+    {
+      "id": "b2-02-tr-16",
+      "tier": "easy",
+      "english": "Interventions in the genome of crop plants remain highly controversial among consumer associations.",
+      "acceptedAnswers": [
+        "Eingriffe in das Erbgut von Nutzpflanzen bleiben unter Verbraucherverbänden äußerst umstritten."
+      ],
+      "grammarHint": "Use \"umstritten\" (Adjektiv).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v7"
+      ]
+    },
+    {
+      "id": "b2-02-tr-17",
+      "tier": "intermediate",
+      "english": "In view of new security vulnerabilities, many established encryption standards are under scrutiny.",
+      "acceptedAnswers": [
+        "Angesichts neuer Sicherheitslücken stehen viele etablierte Verschlüsselungsstandards auf dem Prüfstand."
+      ],
+      "grammarHint": "Use \"auf dem Prüfstand stehen\" (Ausdruck).",
+      "keyGrammarPoint": "Science, Research & Energy Transition",
+      "requiredVocabIds": [
+        "b2-02-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Wissenschaftsblog",
+        "title": "Wasserstoff und Batteriespeicher: Wie gelingt die Netzstabilität?",
+        "passage": "Wer heute über die Energiewende spricht, stößt rasch auf eine zentrale Frage: Was passiert an windstillen, bewölkten Wintertagen, wenn weder Windräder noch Solaranlagen genügend Strom liefern? Die Antwort liegt weniger in der Erzeugung selbst als in modernen Speichertechnologien. Großbatterien können bereits heute kurzfristige Schwankungen im Stromnetz innerhalb von Millisekunden ausgleichen und eignen sich hervorragend für den Tageszyklus. Für wochenlange Dunkelflauten reichen herkömmliche Akkus jedoch nicht aus, da sie zu teuer und zu schwer wären. Hier setzen Forschende auf grünen Wasserstoff, der mithilfe von überschüssigem Sommerstrom gewonnen wird. Dieses Gas lässt sich in unterirdischen Kavernen über Monate hinweg lagern und bei Bedarf wieder in Strom sowie Wärme umwandeln. Zwar geht bei der Umwandlung ein Teil der Energie verloren, doch als saisonale Reserve ist Wasserstoff derzeit kaum zu ersetzen.",
+        "questions": [
+          {
+            "id": "b2-02-r-easy-1",
+            "prompt": "Welches Hauptproblem der erneuerbaren Energien beschreibt der Text zu Beginn?",
+            "options": [
+              "Dass Windräder im Sommer zu viel Lärm verursachen.",
+              "Dass die Stromproduktion je nach Wetterlage stark schwankt.",
+              "Dass Solaranlagen in Deutschland generell zu wenig Fläche haben.",
+              "Dass alte Kraftwerke zu schnell abgeschaltet wurden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "an windstillen, bewölkten Wintertagen, wenn weder Windräder noch Solaranlagen genügend Strom liefern",
+            "explanation": "The article opens with the challenge of windless, cloudy winter days when wind and solar plants generate insufficient electricity."
+          },
+          {
+            "id": "b2-02-r-easy-2",
+            "prompt": "Wofür eignen sich Großbatterien laut dem Beitrag besonders gut?",
+            "options": [
+              "Für die saisonale Speicherung über ein ganzes Halbjahr.",
+              "Für den kurzfristigen Ausgleich innerhalb eines Tages.",
+              "Als Ersatz für unterirdische Gaskavernen.",
+              "Für den Transport von Strom über tausende Kilometer."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "können bereits heute kurzfristige Schwankungen im Stromnetz innerhalb von Millisekunden ausgleichen und eignen sich hervorragend für den Tageszyklus",
+            "explanation": "Large batteries excel at balancing short-term grid fluctuations and managing daily cycles."
+          },
+          {
+            "id": "b2-02-r-easy-3",
+            "prompt": "Warum sind klassische Akkus für längere Flauten im Winter ungeeignet?",
+            "options": [
+              "Sie verlieren im Winter ihre gesamte Ladung innerhalb einer Stunde.",
+              "Sie wären für wochenlange Zeiträume zu kostspielig und zu schwer.",
+              "Sie dürfen gesetzlich nicht neben Windparks stehen.",
+              "Sie können keinen Solarstrom aufnehmen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Für wochenlange Dunkelflauten reichen herkömmliche Akkus jedoch nicht aus, da sie zu teuer und zu schwer wären.",
+            "explanation": "Conventional batteries are too expensive and heavy for multi-week periods without sun or wind."
+          },
+          {
+            "id": "b2-02-r-easy-4",
+            "prompt": "Welchen Nachteil des grünen Wasserstoffs nennt der Autor?",
+            "options": [
+              "Man kann ihn nicht in unterirdischen Speichern lagern.",
+              "Er lässt sich nicht wieder in Wärme umwandeln.",
+              "Bei den Umwandlungsprozessen tritt ein Energieverlust auf.",
+              "Er kann nur aus fossilem Erdgas hergestellt werden."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Zwar geht bei der Umwandlung ein Teil der Energie verloren",
+            "explanation": "While hydrogen works well for seasonal storage, part of the energy is lost during conversion."
+          }
+        ],
+        "id": "b2-02-read-easy-1"
+      },
+      {
+        "id": "b2-02-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Wissenschaftsblog — Teil 2 (Kurznachricht)",
+        "title": "Wissenschaft, Forschung & Technik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wissenschaft, Forschung & Technik\" üben wir heute wichtige Wörter: der Energieträger, das Stromnetz, die Erkenntnis, das Verfahren. Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe. Außerdem sagt man oft: Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+        "questions": [
+          {
+            "id": "b2-02-read-easy-2-q1",
+            "prompt": "Which statement matches \"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\"?",
+            "options": [
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.",
+            "explanation": "\"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\" means \"Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.\"."
+          },
+          {
+            "id": "b2-02-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+            "explanation": "The second sentence states: \"To balance weather-related fluctuations, the national power grid urgently needs modernization.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-02-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Wissenschaftsblog — Teil 3 (Aushang / Hinweis)",
+        "title": "Wissenschaft, Forschung & Technik: Wichtige Information",
+        "passage": "Hinweis zu \"Wissenschaft, Forschung & Technik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern. Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt. Wichtige Begriffe hierfür sind die Speichertechnologie und erforschen und umstritten und auf dem Prüfstand stehen.",
+        "questions": [
+          {
+            "id": "b2-02-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "All appointments are canceled.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.",
+            "explanation": "\"Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.\" translates to \"Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.\"."
+          },
+          {
+            "id": "b2-02-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.",
+            "explanation": "\"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\" means \"European institutes are jointly researching how space debris can be safely removed from orbit.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 2 · Fachmagazin",
+        "title": "CRISPR und Gentechnik in der Landwirtschaft: Chancen gegen Dürren",
+        "passage": "Seit der Entwicklung präziser Genschere-Verfahren wie CRISPR diskutieren Agrarwissenschaftler und Umweltverbände so intensiv wie lange nicht mehr. Während klassische Züchtungsmethoden oft Jahrzehnte benötigen, um eine widerstandsfähige Weizensorte hervorzubringen, lässt sich das Erbgut mit modernen Verfahren gezielt an trockene Sommer anpassen. Dabei wird in vielen Fällen kein artfremdes Gen eingefügt; stattdessen schalten Forschende lediglich einzelne Gene ab, die den Wasserverbrauch erhöhen. Befürworter argumentieren, dass solche Pflanzen angesichts häufigerer Dürreperioden unverzichtbar seien, um Ernteausfälle und den Einsatz chemischer Pestizide zu verringern. Kritische Stimmen hingegen warnen vor unvorhersehbaren ökologischen Kettenreaktionen und verlangen eine verpflichtende Kennzeichnung auf jeder Verpackung. Zudem fürchten kleinere Saatguthersteller, dass teure Patente auf geneditierte Sorten die Marktmacht weniger Großkonzerne weiter zementieren könnten. Eine sachliche Regulierung müsste daher ökologische Sicherheit mit fairem Zugang für mittelständische Züchter verbinden.",
+        "questions": [
+          {
+            "id": "b2-02-r-intermediate-1",
+            "prompt": "Worin liegt laut Text der Vorteil von CRISPR gegenüber traditioneller Pflanzenzucht?",
+            "options": [
+              "Die Sorten brauchen überhaupt keinen Regen mehr.",
+              "Anpassungen an Trockenheit gelingen deutlich schneller und gezielter.",
+              "Es entstehen garantiert höhere Verkaufspreise für Landwirte.",
+              "Die Pflanzen wachsen unabhängig von der Bodenqualität."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Während klassische Züchtungsmethoden oft Jahrzehnte benötigen, um eine widerstandsfähige Weizensorte hervorzubringen, lässt sich das Erbgut mit modernen Verfahren gezielt an trockene Sommer anpassen.",
+            "explanation": "Unlike traditional breeding, which often takes decades, CRISPR allows targeted adaptation in far less time."
+          },
+          {
+            "id": "b2-02-r-intermediate-2",
+            "prompt": "Was unterscheidet viele moderne CRISPR-Eingriffe von älterer Gentechnik?",
+            "options": [
+              "Sie werden ausschließlich an Tierarten getestet.",
+              "Oft werden nur vorhandene Gene deaktiviert statt fremde Gene einzubauen.",
+              "Sie finden nicht im Labor, sondern direkt auf dem Acker statt.",
+              "Sie kommen völlig ohne wissenschaftliche Kontrolle aus."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Dabei wird in vielen Fällen kein artfremdes Gen eingefügt; stattdessen schalten Forschende lediglich einzelne Gene ab",
+            "explanation": "Often no foreign-species gene is inserted; researchers simply switch off specific existing genes."
+          },
+          {
+            "id": "b2-02-r-intermediate-3",
+            "prompt": "Welche wirtschaftliche Sorge äußern kleinere Saatgutbetriebe?",
+            "options": [
+              "Dass Konsumenten kein Brot mehr aus heimischem Weizen kaufen.",
+              "Dass Patente großen Konzernen noch mehr Marktmacht verschaffen.",
+              "Dass chemische Pestizide plötzlich teurer werden.",
+              "Dass landwirtschaftliche Universitäten schließen müssen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass teure Patente auf geneditierte Sorten die Marktmacht weniger Großkonzerne weiter zementieren könnten",
+            "explanation": "Smaller seed producers worry that expensive patents on gene-edited crops will strengthen large corporations' dominance."
+          },
+          {
+            "id": "b2-02-r-intermediate-4",
+            "prompt": "Was fordert das Fazit des Artikels von der Politik?",
+            "options": [
+              "Ein weltweites Verbot sämtlicher Patentrechte auf Pflanzen.",
+              "Die Abschaffung der Kennzeichnungspflicht in Supermärkten.",
+              "Eine Balance aus Umweltschutzregeln und fairen Chancen für kleinere Betriebe.",
+              "Den vollständigen Verzicht auf traditionelle Weizensorten."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Eine sachliche Regulierung müsste daher ökologische Sicherheit mit fairem Zugang für mittelständische Züchter verbinden.",
+            "explanation": "The article concludes that sensible regulation should combine ecological safety with fair access for SME breeders."
+          }
+        ],
+        "id": "b2-02-read-intermediate-1"
+      },
+      {
+        "id": "b2-02-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 2 · Fachmagazin — Teil 2 (Kurznachricht)",
+        "title": "Wissenschaft, Forschung & Technik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wissenschaft, Forschung & Technik\" üben wir heute wichtige Wörter: der Energieträger, das Stromnetz, die Erkenntnis, das Verfahren. Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe. Außerdem sagt man oft: Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+        "questions": [
+          {
+            "id": "b2-02-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\"?",
+            "options": [
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.",
+            "explanation": "\"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\" means \"Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.\"."
+          },
+          {
+            "id": "b2-02-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+            "explanation": "The second sentence states: \"To balance weather-related fluctuations, the national power grid urgently needs modernization.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-02-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 2 · Fachmagazin — Teil 3 (Aushang / Hinweis)",
+        "title": "Wissenschaft, Forschung & Technik: Wichtige Information",
+        "passage": "Hinweis zu \"Wissenschaft, Forschung & Technik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern. Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt. Wichtige Begriffe hierfür sind die Speichertechnologie und erforschen und umstritten und auf dem Prüfstand stehen.",
+        "questions": [
+          {
+            "id": "b2-02-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "All appointments are canceled.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.",
+            "explanation": "\"Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.\" translates to \"Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.\"."
+          },
+          {
+            "id": "b2-02-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.",
+            "explanation": "\"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\" means \"European institutes are jointly researching how space debris can be safely removed from orbit.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 4 · Ethik-Kommentar",
+        "title": "Satellitennetzwerke, Weltraumschrott und die Verantwortung der Raumfahrt",
+        "passage": "Mit jedem gestarteten Kommunikationssatelliten verdichtet sich im erdnahen Orbit ein unsichtbares Verkehrsnetz, das schnelles Internet bis in entlegene Bergregionen ermöglicht. Doch der rasante Ausbau privater Konstellationen hat eine Schattenseite, die zunehmend auf dem Prüfstand steht: Bereits winzige Lacksplitter oder ausgediente Raketenstufen bewegen sich mit gewaltiger Geschwindigkeit und gefährden aktive Raumstationen sowie Wetter- und Klimasatelliten. Bislang fehlen international verbindliche Regeln, wer nach Ablauf der Betriebsdauer für das kontrollierte Verglühen veralteter Geräte haftet. Hinzu kommt ein weiteres Dilemma: Je stärker wissenschaftliche und kommerzielle Projekte auf enorme Rechenzentren im All oder erdumspannende Sensorik setzen, desto mehr sensible Bewegungs- und Umweltdaten werden ohne transparente Kontrolle erhoben. Raumfahrtethiker plädieren daher dafür, den Orbit ähnlich wie internationale Gewässer als schützenswertes Gemeingut zu betrachten. Nur wenn Staaten verbindliche Entsorgungsfristen und klare Standards für die Datennutzung verabschieden, lässt sich verhindern, dass technologischer Fortschritt zu einer dauerhaften Blockade künftiger Forschung führt.",
+        "questions": [
+          {
+            "id": "b2-02-r-hard-1",
+            "prompt": "Warum stellen selbst winzige Trümmerteile im Orbit eine große Gefahr dar?",
+            "options": [
+              "Weil sie das Licht von Solaranlagen auf der Erde komplett blockieren.",
+              "Weil sie durch ihre extreme Geschwindigkeit aktive Satelliten beschädigen können.",
+              "Weil sie giftige Chemikalien in Bergregionen freisetzen.",
+              "Weil sie drahtlose Internetverbindungen absichtlich abhören."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bewegen sich mit gewaltiger Geschwindigkeit und gefährden aktive Raumstationen sowie Wetter- und Klimasatelliten",
+            "explanation": "Because debris moves at immense speeds, even tiny fragments endanger space stations and climate satellites."
+          },
+          {
+            "id": "b2-02-r-hard-2",
+            "prompt": "Welches rechtliche Defizit kritisiert der Kommentar?",
+            "options": [
+              "Dass private Unternehmen überhaupt keine Raketen starten dürfen.",
+              "Dass verbindliche internationale Haftungsregeln für ausgediente Satelliten fehlen.",
+              "Dass Wetterdienste zu wenig Geld für eigene Satelliten erhalten.",
+              "Dass Internetanbieter in Bergregionen zu hohe Preise verlangen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Bislang fehlen international verbindliche Regeln, wer nach Ablauf der Betriebsdauer für das kontrollierte Verglühen veralteter Geräte haftet.",
+            "explanation": "There are still no binding international rules establishing liability for de-orbiting decommissioned satellites."
+          },
+          {
+            "id": "b2-02-r-hard-3",
+            "prompt": "Welches zweite Problem neben dem Weltraumschrott wird erwähnt?",
+            "options": [
+              "Der enorme Stromverbrauch privater Haushalte.",
+              "Die intransparente Erhebung sensibler Daten durch globale Sensorik.",
+              "Der Mangel an qualifizierten Astronauten.",
+              "Die zu kurze Lebensdauer moderner Wetterstationen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "desto mehr sensible Bewegungs- und Umweltdaten werden ohne transparente Kontrolle erhoben",
+            "explanation": "The author highlights a data ethics dilemma: huge volumes of sensitive movement and environmental data are collected without transparent oversight."
+          },
+          {
+            "id": "b2-02-r-hard-4",
+            "prompt": "Welchen Lösungsansatz befürworten Raumfahrtethiker?",
+            "options": [
+              "Die Privatisierung des gesamten erdnahen Orbits.",
+              "Einen zehnjährigen Baustopp für alle neuen Kommunikationsnetze.",
+              "Die Anerkennung des Orbits als geschütztes Gemeingut mit klaren Regeln.",
+              "Die Verlagerung aller Forschungsinstitute ins Ausland."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "den Orbit ähnlich wie internationale Gewässer als schützenswertes Gemeingut zu betrachten",
+            "explanation": "Space ethicists urge treating Earth's orbit as a protected common good with enforceable disposal deadlines and data rules."
+          }
+        ],
+        "id": "b2-02-read-hard-1"
+      },
+      {
+        "id": "b2-02-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 4 · Ethik-Kommentar — Teil 2 (Kurznachricht)",
+        "title": "Wissenschaft, Forschung & Technik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wissenschaft, Forschung & Technik\" üben wir heute wichtige Wörter: der Energieträger, das Stromnetz, die Erkenntnis, das Verfahren. Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe. Außerdem sagt man oft: Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+        "questions": [
+          {
+            "id": "b2-02-read-hard-2-q1",
+            "prompt": "Which statement matches \"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\"?",
+            "options": [
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.",
+            "explanation": "\"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\" means \"Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.\"."
+          },
+          {
+            "id": "b2-02-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+            "explanation": "The second sentence states: \"To balance weather-related fluctuations, the national power grid urgently needs modernization.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-02-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 4 · Ethik-Kommentar — Teil 3 (Aushang / Hinweis)",
+        "title": "Wissenschaft, Forschung & Technik: Wichtige Information",
+        "passage": "Hinweis zu \"Wissenschaft, Forschung & Technik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern. Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt. Wichtige Begriffe hierfür sind die Speichertechnologie und erforschen und umstritten und auf dem Prüfstand stehen.",
+        "questions": [
+          {
+            "id": "b2-02-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "All appointments are canceled.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.",
+            "explanation": "\"Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.\" translates to \"Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.\"."
+          },
+          {
+            "id": "b2-02-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.",
+            "explanation": "\"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\" means \"European institutes are jointly researching how space debris can be safely removed from orbit.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Campus-Gespräch",
+        "title": "Ein Besuch im Energieforschungslabor",
+        "contextEn": "Two university students, Nina and Tobias, talk after visiting a campus laboratory developing battery storage.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Und, Tobias, wie fandest du die Führung durch das neue Speicherlabor heute Vormittag?",
+            "lineEn": "So, Tobias, what did you think of the tour of the new storage lab this morning?"
+          },
+          {
+            "speaker": "Tobias",
+            "gender": "male",
+            "lineDe": "Richtig spannend! Mich hat vor allem beeindruckt, dass das Team dort Natrium-Batterien testet, die komplett ohne teures Lithium auskommen.",
+            "lineEn": "Really exciting! What impressed me most was that the team there is testing sodium batteries that manage completely without expensive lithium."
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Ja, die Technik klingt vielversprechend, obwohl der Doktorand zugegeben hat, dass die Batterien noch deutlich größer sind als normale Akkus.",
+            "lineEn": "Yes, the technology sounds promising, although the doctoral student admitted that the batteries are still significantly larger than regular rechargeable cells."
+          },
+          {
+            "speaker": "Tobias",
+            "gender": "male",
+            "lineDe": "Für Elektroautos wäre das also noch nichts, aber als stationäre Speicher neben Windparks spielt das Gewicht ja kaum eine Rolle.",
+            "lineEn": "So it wouldn't work for electric cars yet, but as stationary storage next to wind farms, weight hardly plays a role."
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Genau, und deshalb sucht das Institut auch gerade Studierende der Elektrotechnik für ein bezahltes Sommerpraktikum.",
+            "lineEn": "Exactly, and that's why the institute is also currently looking for electrical engineering students for a paid summer internship."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-l-easy-1",
+            "prompt": "Was hat Tobias an den getesteten Batterien besonders beeindruckt?",
+            "options": [
+              "Dass sie doppelt so leicht wie herkömmliche Akkus sind.",
+              "Dass sie auf den Rohstoff Lithium vollständig verzichten.",
+              "Dass sie bereits in Serienautos eingebaut werden.",
+              "Dass man sie in nur zwei Minuten aufladen kann."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass das Team dort Natrium-Batterien testet, die komplett ohne teures Lithium auskommen",
+            "explanation": "Tobias was impressed that the sodium batteries work without expensive lithium."
+          },
+          {
+            "id": "b2-02-l-easy-2",
+            "prompt": "Welchen Nachteil der neuen Akkus hat der Doktorand erwähnt?",
+            "options": [
+              "Sie überhitzen bei kalten Temperaturen.",
+              "Sie sind bislang spürbar voluminöser als Standardakkus.",
+              "Sie lassen sich nicht mit Solarstrom kombinieren.",
+              "Sie kosten zehnmal mehr als Lithium-Batterien."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass die Batterien noch deutlich größer sind als normale Akkus",
+            "explanation": "Nina notes the doctoral student admitted the batteries are still considerably larger than conventional ones."
+          },
+          {
+            "id": "b2-02-l-easy-3",
+            "prompt": "Wo ließe sich diese Speichertechnologie laut Tobias schon sinnvoll nutzen?",
+            "options": [
+              "In leichten Sportwagen.",
+              "In Smartphones und Tablets.",
+              "Als fest installierte Speicheranlagen bei Windparks.",
+              "In Verkehrsflugzeugen für Kurzstrecken."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "als stationäre Speicher neben Windparks spielt das Gewicht ja kaum eine Rolle",
+            "explanation": "Tobias explains that size and weight barely matter for stationary storage units next to wind farms."
+          },
+          {
+            "id": "b2-02-l-easy-4",
+            "prompt": "Welche Möglichkeit erwähnt Nina zum Schluss?",
+            "options": [
+              "Eine weitere öffentliche Laborführung am Freitag.",
+              "Ein vergütetes Sommerpraktikum für Studierende.",
+              "Einen Wettbewerb für neue Forschungsanträge.",
+              "Eine Vorlesungsreihe über Raumfahrt."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sucht das Institut auch gerade Studierende der Elektrotechnik für ein bezahltes Sommerpraktikum",
+            "explanation": "Nina mentions that the institute is seeking electrical engineering students for a paid summer internship."
+          }
+        ],
+        "id": "b2-02-listen-easy-1"
+      },
+      {
+        "id": "b2-02-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Campus-Gespräch — Teil 2 (Gespräch)",
+        "title": "Wissenschaft, Forschung & Technik: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing Science, Research & Energy Transition.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.",
+            "lineEn": "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+            "lineEn": "To balance weather-related fluctuations, the national power grid urgently needs modernization."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\"."
+          },
+          {
+            "id": "b2-02-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-02-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Campus-Gespräch — Teil 3 (Ansage / Nachricht)",
+        "title": "Wissenschaft, Forschung & Technik: Sprachnachricht",
+        "contextEn": "Short audio message on Science, Research & Energy Transition.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.",
+            "lineEn": "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.",
+            "lineEn": "European institutes are jointly researching how space debris can be safely removed from orbit."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "The museum opens at midnight.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.\"."
+          },
+          {
+            "id": "b2-02-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "No food is allowed.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 3 · Experteninterview",
+        "title": "Künstliche Intelligenz in der Klimaforschung",
+        "contextEn": "A science journalist talks to meteorologist Dr. Stefan Kroll about how AI models improve weather and climate predictions.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Journalistin",
+            "gender": "female",
+            "lineDe": "Herr Dr. Kroll, klassische Wettermodelle brauchen gewaltige Supercomputer. Inwiefern verändert Künstliche Intelligenz Ihre tägliche Arbeit?",
+            "lineEn": "Dr. Kroll, classic weather models require massive supercomputers. To what extent does artificial intelligence change your daily work?"
+          },
+          {
+            "speaker": "Dr. Kroll",
+            "gender": "male",
+            "lineDe": "Früher dauerte eine zehntägige Berechnung mehrere Stunden. Mit trainierten KI-Modellen, die auf historischen Wetterdaten basieren, erhalten wir verlässliche Prognosen in wenigen Minuten.",
+            "lineEn": "Previously, a ten-day calculation took several hours. With trained AI models based on historical weather data, we get reliable forecasts in a few minutes."
+          },
+          {
+            "speaker": "Journalistin",
+            "gender": "female",
+            "lineDe": "Heißt das, physikalische Gleichungen werden bald überflüssig?",
+            "lineEn": "Does that mean physical equations will soon become redundant?"
+          },
+          {
+            "speaker": "Dr. Kroll",
+            "gender": "male",
+            "lineDe": "Keineswegs! Gerade bei extremen Unwettern, die es in den historischen Daten kaum gab, liefern reine KI-Systeme manchmal unplausible Werte.",
+            "lineEn": "Not at all! Especially during extreme storms that barely existed in historical data, pure AI systems sometimes deliver implausible values."
+          },
+          {
+            "speaker": "Journalistin",
+            "gender": "female",
+            "lineDe": "Und wie gehen Sie mit diesem Risiko um?",
+            "lineEn": "And how do you handle this risk?"
+          },
+          {
+            "speaker": "Dr. Kroll",
+            "gender": "male",
+            "lineDe": "Wir kombinieren beide Ansätze: Die KI liefert rasche Hinweise auf Gefahrenlagen, während klassische Physikmodelle und erfahrene Meteorologinnen die Ergebnisse kritisch prüfen.",
+            "lineEn": "We combine both approaches: AI provides rapid warnings of hazardous conditions, while classic physics models and experienced meteorologists critically verify the results."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-l-intermediate-1",
+            "prompt": "Welchen konkreten Vorteil bieten KI-Modelle bei Wetterberechnungen?",
+            "options": [
+              "Sie benötigen keinerlei historische Messdaten mehr.",
+              "Sie verkürzen die Rechenzeit von Stunden auf wenige Minuten.",
+              "Sie verhindern extreme Unwetter bereits im Vorfeld.",
+              "Sie machen Satellitenaufnahmen vollkommen unnötig."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "erhalten wir verlässliche Prognosen in wenigen Minuten",
+            "explanation": "Calculations that used to take hours now take only a few minutes with trained AI models."
+          },
+          {
+            "id": "b2-02-l-intermediate-2",
+            "prompt": "Wann stoßen reine KI-Wettermodelle laut Dr. Kroll an Grenzen?",
+            "options": [
+              "Bei normalen Sommerprognosen in Europa.",
+              "Bei außergewöhnlichen Extremereignissen ohne viele Vergleichsdaten.",
+              "Immer dann, wenn zu viele Supercomputer vernetzt sind.",
+              "Bei Prognosen für weniger als drei Tage."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Gerade bei extremen Unwettern, die es in den historischen Daten kaum gab, liefern reine KI-Systeme manchmal unplausible Werte.",
+            "explanation": "Pure AI systems struggle with rare extreme storms that lack precedent in historical training data."
+          },
+          {
+            "id": "b2-02-l-intermediate-3",
+            "prompt": "Wie beurteilt Dr. Kroll die Zukunft klassischer Physikmodelle?",
+            "options": [
+              "Sie werden innerhalb von fünf Jahren komplett abgeschaltet.",
+              "Sie bleiben als Kontrollinstanz unverzichtbar.",
+              "Sie sind nur noch für historische Analysen interessant.",
+              "Sie liefern langsamere, aber stets fehlerfreie Ergebnisse."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "während klassische Physikmodelle und erfahrene Meteorologinnen die Ergebnisse kritisch prüfen",
+            "explanation": "He states physical equations are not redundant at all; his team combines AI speed with physics models and human review."
+          },
+          {
+            "id": "b2-02-l-intermediate-4",
+            "prompt": "Welche Rolle spielen menschliche Fachleute in diesem System?",
+            "options": [
+              "Sie pflegen ausschließlich die Archive historischer Daten.",
+              "Sie kontrollieren die automatischen Prognosen kritisch.",
+              "Sie programmieren vor jedem Gewitter ein neues Modell.",
+              "Sie informieren nur noch Landwirte über Durchschnittswerte."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "erfahrene Meteorologinnen die Ergebnisse kritisch prüfen",
+            "explanation": "Experienced meteorologists verify the combined model outputs critically."
+          }
+        ],
+        "id": "b2-02-listen-intermediate-1"
+      },
+      {
+        "id": "b2-02-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 3 · Experteninterview — Teil 2 (Gespräch)",
+        "title": "Wissenschaft, Forschung & Technik: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing Science, Research & Energy Transition.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.",
+            "lineEn": "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+            "lineEn": "To balance weather-related fluctuations, the national power grid urgently needs modernization."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\"."
+          },
+          {
+            "id": "b2-02-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-02-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 3 · Experteninterview — Teil 3 (Ansage / Nachricht)",
+        "title": "Wissenschaft, Forschung & Technik: Sprachnachricht",
+        "contextEn": "Short audio message on Science, Research & Energy Transition.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.",
+            "lineEn": "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.",
+            "lineEn": "European institutes are jointly researching how space debris can be safely removed from orbit."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "The museum opens at midnight.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.\"."
+          },
+          {
+            "id": "b2-02-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "No food is allowed.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Wissenschaftsdebatte",
+        "title": "Datenschutz versus genetische Großforschung",
+        "contextEn": "Moderator Clara Frank leads a debate between bioethicist Dr. Lea Braun and genomics researcher Prof. Hendrik Voss.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Clara Frank",
+            "gender": "female",
+            "lineDe": "Herzlich willkommen! Herr Prof. Voss, warum klagen viele Forschungsteams in Europa über zu strenge Datenschutzauflagen?",
+            "lineEn": "Welcome! Prof. Voss, why do many research teams in Europe complain about overly strict data protection rules?"
+          },
+          {
+            "speaker": "Prof. Voss",
+            "gender": "male",
+            "lineDe": "Wenn wir seltene Erbkrankheiten heilen wollen, müssen wir Millionen pseudonymisierter Datensätze grenzüberschreitend auswerten dürfen. Lange Genehmigungsverfahren bremsen uns derzeit massiv aus.",
+            "lineEn": "If we want to cure rare genetic diseases, we must be allowed to evaluate millions of pseudonymized datasets across borders. Long approval procedures currently slow us down massively."
+          },
+          {
+            "speaker": "Dr. Braun",
+            "gender": "female",
+            "lineDe": "Verständlich, Herr Voss, dennoch bleibt das Erbgut der persönlichste Datensatz eines Menschen. Einmal geleakte genetische Daten lassen sich anders als ein Passwort niemals ändern.",
+            "lineEn": "Understandable, Mr. Voss, yet one's genome remains a person's most personal dataset. Once leaked, genetic data, unlike a password, can never be changed."
+          },
+          {
+            "speaker": "Prof. Voss",
+            "gender": "male",
+            "lineDe": "Da widerspreche ich nicht. Aber gerade öffentliche Forschungsverbünde arbeiten mit höchsten Sicherheitsstandards – im Gegensatz zu manch kommerziellem Gentest-Anbieter im Internet.",
+            "lineEn": "I do not disagree there. Yet public research consortia in particular work with the highest security standards—unlike some commercial DNA test providers on the internet."
+          },
+          {
+            "speaker": "Dr. Braun",
+            "gender": "female",
+            "lineDe": "Statt Schutzstandards abzubauen, bräuchten wir also einheitliche Treuhandstellen: Die Daten bleiben auf geschützten Servern, und Forschende senden nur ihre Analyseprogramme dorthin.",
+            "lineEn": "Instead of dismantling protection standards, we would therefore need uniform data trustees: the data remain on protected servers, and researchers only send their analysis programs there."
+          },
+          {
+            "speaker": "Clara Frank",
+            "gender": "female",
+            "lineDe": "Das klingt nach einer technischen Lösung, die sowohl die Privatsphäre wahrt als auch zügige Forschung ermöglicht.",
+            "lineEn": "That sounds like a technical solution that both safeguards privacy and enables swift research."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-l-hard-1",
+            "prompt": "Was behindert laut Prof. Voss aktuell die Erforschung seltener Erbkrankheiten?",
+            "options": [
+              "Der Mangel an freiwilligen Studienteilnehmern.",
+              "Zeitaufwendige Genehmigungen für den grenzüberschreitenden Datenaustausch.",
+              "Fehlende Rechenleistung an europäischen Kliniken.",
+              "Unzureichende Finanzierung durch öffentliche Stiftungen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Lange Genehmigungsverfahren bremsen uns derzeit massiv aus.",
+            "explanation": "Prof. Voss criticizes lengthy approval processes that slow cross-border analysis of pseudonymized genetic datasets."
+          },
+          {
+            "id": "b2-02-l-hard-2",
+            "prompt": "Welches Hauptargument führt Dr. Braun für besonders strengen Gendatenschutz an?",
+            "options": [
+              "Genetische Analysen führen oft zu medizinischen Fehldiagnosen.",
+              "Veröffentlichte Erbgutdaten sind unwiderruflich und nicht ersetzbar.",
+              "Patienten verstehen die Ergebnisse ohnehin nicht.",
+              "Versicherungen verlangen bereits heute Zugriff auf alle Studien."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Einmal geleakte genetische Daten lassen sich anders als ein Passwort niemals ändern.",
+            "explanation": "Dr. Braun stresses that unlike passwords, leaked genetic data can never be reset or revoked."
+          },
+          {
+            "id": "b2-02-l-hard-3",
+            "prompt": "Welchen Vergleich zieht Prof. Voss zu privaten Anbietern im Internet?",
+            "options": [
+              "Kommerzielle Anbieter forschen deutlich schneller als Universitäten.",
+              "Öffentliche Forschungsverbünde wenden oft strengere Sicherheitsregeln an.",
+              "Internet-Gentests sind gesetzlich vollständig verboten.",
+              "Privatfirmen teilen alle Daten kostenlos mit Krankenhäusern."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "gerade öffentliche Forschungsverbünde arbeiten mit höchsten Sicherheitsstandards – im Gegensatz zu manch kommerziellem Gentest-Anbieter",
+            "explanation": "He argues public research consortia uphold higher security standards than many commercial online DNA testing firms."
+          },
+          {
+            "id": "b2-02-l-hard-4",
+            "prompt": "Wie funktioniert das von Dr. Braun vorgeschlagene Treuhand-Modell?",
+            "options": [
+              "Alle Datensätze werden anonym auf öffentlichen Plattformen geteilt.",
+              "Die Daten verlassen geschützte Server nicht; stattdessen laufen die Programme dort.",
+              "Jeder Patient verwaltet seine Daten privat auf dem eigenen Smartphone.",
+              "Nur staatliche Behörden dürfen künftig Genforschung betreiben."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die Daten bleiben auf geschützten Servern, und Forschende senden nur ihre Analyseprogramme dorthin.",
+            "explanation": "Under Dr. Braun's trustee concept, sensitive data stay on secure servers while researchers send analysis code to the data."
+          }
+        ],
+        "id": "b2-02-listen-hard-1"
+      },
+      {
+        "id": "b2-02-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Wissenschaftsdebatte — Teil 2 (Gespräch)",
+        "title": "Wissenschaft, Forschung & Technik: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing Science, Research & Energy Transition.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.",
+            "lineEn": "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+            "lineEn": "To balance weather-related fluctuations, the national power grid urgently needs modernization."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Erneuerbare Energieträger wie Windkraft und Solarenergie ersetzen schrittweise fossile Brennstoffe.\"."
+          },
+          {
+            "id": "b2-02-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "To balance weather-related fluctuations, the national power grid urgently needs modernization.",
+              "Renewable energy sources such as wind power and solar energy are gradually replacing fossil fuels.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-02-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Wissenschaftsdebatte — Teil 3 (Ansage / Nachricht)",
+        "title": "Wissenschaft, Forschung & Technik: Sprachnachricht",
+        "contextEn": "Short audio message on Science, Research & Energy Transition.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.",
+            "lineEn": "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.",
+            "lineEn": "European institutes are jointly researching how space debris can be safely removed from orbit."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-02-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "The museum opens at midnight.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Ohne leistungsfähige Speichertechnologien lässt sich überschüssiger Solarstrom im Sommer kaum für den Winter sichern.\"."
+          },
+          {
+            "id": "b2-02-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Without high-capacity storage technologies, excess solar power in summer can hardly be saved for winter.",
+              "No food is allowed.",
+              "European institutes are jointly researching how space debris can be safely removed from orbit.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Europäische Institute erforschen gemeinsam, wie sich Weltraumschrott sicher aus der Umlaufbahn entfernen lässt.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag",
+        "scenarioEn": "In a local civic forum, citizens are discussing plans to build wind turbines and solar parks near your town.",
+        "promptDe": "Verfassen Sie einen Forumsbeitrag zum Thema 'Erneuerbare Energien vor der eigenen Haustür'. Erklären Sie die Notwendigkeit neuer Anlagen, gehen Sie auf mögliche Sorgen von Anwohnern ein und schlagen Sie Maßnahmen für mehr Akzeptanz vor.",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-easy-p1",
+            "labelEn": "Explain why local renewable infrastructure is needed",
+            "keywordsDe": [
+              "energiewende",
+              "klimaschutz",
+              "strom",
+              "erneuerbar",
+              "notwendig"
+            ]
+          },
+          {
+            "id": "b2-02-w-easy-p2",
+            "labelEn": "Address local residents' concerns",
+            "keywordsDe": [
+              "anwohner",
+              "sorge",
+              "landschaft",
+              "geräusch",
+              "kritik"
+            ]
+          },
+          {
+            "id": "b2-02-w-easy-p3",
+            "labelEn": "Suggest concrete steps for citizen acceptance",
+            "keywordsDe": [
+              "beteiligung",
+              "bürger",
+              "transparenz",
+              "gemeinde",
+              "dialog"
+            ]
+          }
+        ],
+        "minWords": 95,
+        "maxWords": 170,
+        "targetConnectors": [
+          "während",
+          "allerdings",
+          "deshalb",
+          "sodass"
+        ],
+        "modelAnswerDe": "Die Energiewende ist für den Klimaschutz absolut notwendig, denn ohne zusätzliche Windräder und Solarparks bleibt unsere künftige Stromversorgung unsicher. Während viele Menschen den ökologischen Ausbau abstrakt begrüßen, entstehen bei konkreten Bauprojekten vor Ort oft emotionale Konflikte. Allerdings sollte man die Sorgen der Anwohner ernst nehmen, wenn es um Lärm, Schattenwurf oder Eingriffe in das vertraute Landschaftsbild geht. Deshalb halte ich eine frühe Beteiligung der Bürger für entscheidend: Gemeinden sollten offene Dialogveranstaltungen anbieten und finanzielle Anteile für Einheimische ermöglichen, sodass Anwohnerinnen von sauberer Energie direkt profitieren. Auf diese Weise wächst die Akzeptanz für nachhaltige Technik in jeder Region deutlich schneller.",
+        "id": "b2-02-write-easy-1"
+      },
+      {
+        "id": "b2-02-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag — Aufgabe 2",
+        "scenarioEn": "In a local civic forum, citizens are discussing plans to build wind turbines and solar parks near your town. (Variation 2: include \"power grid\")",
+        "promptDe": "Verfassen Sie einen Forumsbeitrag zum Thema 'Erneuerbare Energien vor der eigenen Haustür'. Erklären Sie die Notwendigkeit neuer Anlagen, gehen Sie auf mögliche Sorgen von Anwohnern ein und schlagen Sie Maßnahmen für mehr Akzeptanz vor.\nZusatzpunkt: Verwenden Sie das Wort \"Stromnetz\" (power grid).",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-easy-p1",
+            "labelEn": "Explain why local renewable infrastructure is needed",
+            "keywordsDe": [
+              "energiewende",
+              "klimaschutz",
+              "strom",
+              "erneuerbar",
+              "notwendig"
+            ]
+          },
+          {
+            "id": "b2-02-w-easy-p2",
+            "labelEn": "Address local residents' concerns",
+            "keywordsDe": [
+              "anwohner",
+              "sorge",
+              "landschaft",
+              "geräusch",
+              "kritik"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Stromnetz\" (power grid) in context",
+            "keywordsDe": [
+              "stromnetz",
+              "energiewende",
+              "klimaschutz",
+              "strom",
+              "erneuerbar",
+              "notwendig"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "maxWords": 195,
+        "targetConnectors": [
+          "während",
+          "allerdings",
+          "deshalb",
+          "sodass"
+        ],
+        "modelAnswerDe": "Die Energiewende ist für den Klimaschutz absolut notwendig, denn ohne zusätzliche Windräder und Solarparks bleibt unsere künftige Stromversorgung unsicher. Während viele Menschen den ökologischen Ausbau abstrakt begrüßen, entstehen bei konkreten Bauprojekten vor Ort oft emotionale Konflikte. Allerdings sollte man die Sorgen der Anwohner ernst nehmen, wenn es um Lärm, Schattenwurf oder Eingriffe in das vertraute Landschaftsbild geht. Deshalb halte ich eine frühe Beteiligung der Bürger für entscheidend: Gemeinden sollten offene Dialogveranstaltungen anbieten und finanzielle Anteile für Einheimische ermöglichen, sodass Anwohnerinnen von sauberer Energie direkt profitieren. Auf diese Weise wächst die Akzeptanz für nachhaltige Technik in jeder Region deutlich schneller. Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden."
+      },
+      {
+        "id": "b2-02-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag — Aufgabe 3",
+        "scenarioEn": "In a local civic forum, citizens are discussing plans to build wind turbines and solar parks near your town. (Variation 3: include \"scientific finding / insight\")",
+        "promptDe": "Verfassen Sie einen Forumsbeitrag zum Thema 'Erneuerbare Energien vor der eigenen Haustür'. Erklären Sie die Notwendigkeit neuer Anlagen, gehen Sie auf mögliche Sorgen von Anwohnern ein und schlagen Sie Maßnahmen für mehr Akzeptanz vor.\nZusatzpunkt: Verwenden Sie das Wort \"Erkenntnis\" (scientific finding / insight).",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-easy-p1",
+            "labelEn": "Explain why local renewable infrastructure is needed",
+            "keywordsDe": [
+              "energiewende",
+              "klimaschutz",
+              "strom",
+              "erneuerbar",
+              "notwendig"
+            ]
+          },
+          {
+            "id": "b2-02-w-easy-p2",
+            "labelEn": "Address local residents' concerns",
+            "keywordsDe": [
+              "anwohner",
+              "sorge",
+              "landschaft",
+              "geräusch",
+              "kritik"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Erkenntnis\" (scientific finding / insight) in context",
+            "keywordsDe": [
+              "erkenntnis",
+              "energiewende",
+              "klimaschutz",
+              "strom",
+              "erneuerbar",
+              "notwendig"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "maxWords": 195,
+        "targetConnectors": [
+          "während",
+          "allerdings",
+          "deshalb",
+          "sodass"
+        ],
+        "modelAnswerDe": "Die Energiewende ist für den Klimaschutz absolut notwendig, denn ohne zusätzliche Windräder und Solarparks bleibt unsere künftige Stromversorgung unsicher. Während viele Menschen den ökologischen Ausbau abstrakt begrüßen, entstehen bei konkreten Bauprojekten vor Ort oft emotionale Konflikte. Allerdings sollte man die Sorgen der Anwohner ernst nehmen, wenn es um Lärm, Schattenwurf oder Eingriffe in das vertraute Landschaftsbild geht. Deshalb halte ich eine frühe Beteiligung der Bürger für entscheidend: Gemeinden sollten offene Dialogveranstaltungen anbieten und finanzielle Anteile für Einheimische ermöglichen, sodass Anwohnerinnen von sauberer Energie direkt profitieren. Auf diese Weise wächst die Akzeptanz für nachhaltige Technik in jeder Region deutlich schneller. Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 2 · Formelle Anfrage",
+        "scenarioEn": "Your municipal utility plans to install smart digital electricity meters in all apartments. Write a formal inquiry regarding data security and benefits.",
+        "promptDe": "Schreiben Sie eine formelle Nachricht an Ihre Stadtwerke zur geplanten Einführung intelligenter Stromzähler. Fragen Sie nach den konkreten Vorteilen für Haushalte, äußern Sie Bedenken zum Schutz persönlicher Verbrauchsdaten und bitten Sie um schriftliche Garantien.",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-intermediate-p1",
+            "labelEn": "Ask about practical benefits and cost transparency",
+            "keywordsDe": [
+              "vorteil",
+              "stromverbrauch",
+              "sparen",
+              "nutzen",
+              "transparent"
+            ]
+          },
+          {
+            "id": "b2-02-w-intermediate-p2",
+            "labelEn": "Express concern about personal data privacy",
+            "keywordsDe": [
+              "datenschutz",
+              "verbrauchsdaten",
+              "privatsphäre",
+              "bedenken",
+              "verschlüssel"
+            ]
+          },
+          {
+            "id": "b2-02-w-intermediate-p3",
+            "labelEn": "Request clear written information and opt-out/consent details",
+            "keywordsDe": [
+              "garantie",
+              "auskunft",
+              "schriftlich",
+              "bitte",
+              "erläutern"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 195,
+        "targetConnectors": [
+          "einerseits",
+          "jedoch",
+          "darüber hinaus",
+          "damit"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren der Stadtwerke, mit großem Interesse habe ich Ihr Informationsschreiben zur bevorstehenden Umstellung auf intelligente Stromzähler gelesen. Einerseits sehe ich den praktischen Nutzen moderner Messtechnik, sofern Haushalte ihren täglichen Stromverbrauch besser nachvollziehen, Spitzenlasten vermeiden und gezielt Energie sparen können. Jedoch bestehen bei vielen Mieterinnen erhebliche Bedenken hinsichtlich des Datenschutzes, da minutengenaue Verbrauchsdaten sensible Rückschlüsse auf Anwesenheit und persönliche Lebensgewohnheiten zulassen. Darüber hinaus ist für mich unklar, wie die übermittelten Signale verschlüsselt werden und welche externen Dienstleister im Rahmen der Wartung Zugriff erhalten. Bitte erläutern Sie uns daher schriftlich die konkreten Vorteile für Privathaushalte und senden Sie uns verbindliche Garantien zur Datensicherheit, damit alle Bewohnerinnen auf einer transparenten Grundlage entscheiden können. Für Ihre ausführliche Auskunft danke ich Ihnen und verbleibe mit freundlichen Grüßen.",
+        "id": "b2-02-write-intermediate-1"
+      },
+      {
+        "id": "b2-02-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 2 · Formelle Anfrage — Aufgabe 2",
+        "scenarioEn": "Your municipal utility plans to install smart digital electricity meters in all apartments. Write a formal inquiry regarding data security and benefits. (Variation 2: include \"power grid\")",
+        "promptDe": "Schreiben Sie eine formelle Nachricht an Ihre Stadtwerke zur geplanten Einführung intelligenter Stromzähler. Fragen Sie nach den konkreten Vorteilen für Haushalte, äußern Sie Bedenken zum Schutz persönlicher Verbrauchsdaten und bitten Sie um schriftliche Garantien.\nZusatzpunkt: Verwenden Sie das Wort \"Stromnetz\" (power grid).",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-intermediate-p1",
+            "labelEn": "Ask about practical benefits and cost transparency",
+            "keywordsDe": [
+              "vorteil",
+              "stromverbrauch",
+              "sparen",
+              "nutzen",
+              "transparent"
+            ]
+          },
+          {
+            "id": "b2-02-w-intermediate-p2",
+            "labelEn": "Express concern about personal data privacy",
+            "keywordsDe": [
+              "datenschutz",
+              "verbrauchsdaten",
+              "privatsphäre",
+              "bedenken",
+              "verschlüssel"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Stromnetz\" (power grid) in context",
+            "keywordsDe": [
+              "stromnetz",
+              "vorteil",
+              "stromverbrauch",
+              "sparen",
+              "nutzen",
+              "transparent"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "maxWords": 220,
+        "targetConnectors": [
+          "einerseits",
+          "jedoch",
+          "darüber hinaus",
+          "damit"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren der Stadtwerke, mit großem Interesse habe ich Ihr Informationsschreiben zur bevorstehenden Umstellung auf intelligente Stromzähler gelesen. Einerseits sehe ich den praktischen Nutzen moderner Messtechnik, sofern Haushalte ihren täglichen Stromverbrauch besser nachvollziehen, Spitzenlasten vermeiden und gezielt Energie sparen können. Jedoch bestehen bei vielen Mieterinnen erhebliche Bedenken hinsichtlich des Datenschutzes, da minutengenaue Verbrauchsdaten sensible Rückschlüsse auf Anwesenheit und persönliche Lebensgewohnheiten zulassen. Darüber hinaus ist für mich unklar, wie die übermittelten Signale verschlüsselt werden und welche externen Dienstleister im Rahmen der Wartung Zugriff erhalten. Bitte erläutern Sie uns daher schriftlich die konkreten Vorteile für Privathaushalte und senden Sie uns verbindliche Garantien zur Datensicherheit, damit alle Bewohnerinnen auf einer transparenten Grundlage entscheiden können. Für Ihre ausführliche Auskunft danke ich Ihnen und verbleibe mit freundlichen Grüßen. Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden."
+      },
+      {
+        "id": "b2-02-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 2 · Formelle Anfrage — Aufgabe 3",
+        "scenarioEn": "Your municipal utility plans to install smart digital electricity meters in all apartments. Write a formal inquiry regarding data security and benefits. (Variation 3: include \"scientific finding / insight\")",
+        "promptDe": "Schreiben Sie eine formelle Nachricht an Ihre Stadtwerke zur geplanten Einführung intelligenter Stromzähler. Fragen Sie nach den konkreten Vorteilen für Haushalte, äußern Sie Bedenken zum Schutz persönlicher Verbrauchsdaten und bitten Sie um schriftliche Garantien.\nZusatzpunkt: Verwenden Sie das Wort \"Erkenntnis\" (scientific finding / insight).",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-intermediate-p1",
+            "labelEn": "Ask about practical benefits and cost transparency",
+            "keywordsDe": [
+              "vorteil",
+              "stromverbrauch",
+              "sparen",
+              "nutzen",
+              "transparent"
+            ]
+          },
+          {
+            "id": "b2-02-w-intermediate-p2",
+            "labelEn": "Express concern about personal data privacy",
+            "keywordsDe": [
+              "datenschutz",
+              "verbrauchsdaten",
+              "privatsphäre",
+              "bedenken",
+              "verschlüssel"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Erkenntnis\" (scientific finding / insight) in context",
+            "keywordsDe": [
+              "erkenntnis",
+              "vorteil",
+              "stromverbrauch",
+              "sparen",
+              "nutzen",
+              "transparent"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "maxWords": 220,
+        "targetConnectors": [
+          "einerseits",
+          "jedoch",
+          "darüber hinaus",
+          "damit"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren der Stadtwerke, mit großem Interesse habe ich Ihr Informationsschreiben zur bevorstehenden Umstellung auf intelligente Stromzähler gelesen. Einerseits sehe ich den praktischen Nutzen moderner Messtechnik, sofern Haushalte ihren täglichen Stromverbrauch besser nachvollziehen, Spitzenlasten vermeiden und gezielt Energie sparen können. Jedoch bestehen bei vielen Mieterinnen erhebliche Bedenken hinsichtlich des Datenschutzes, da minutengenaue Verbrauchsdaten sensible Rückschlüsse auf Anwesenheit und persönliche Lebensgewohnheiten zulassen. Darüber hinaus ist für mich unklar, wie die übermittelten Signale verschlüsselt werden und welche externen Dienstleister im Rahmen der Wartung Zugriff erhalten. Bitte erläutern Sie uns daher schriftlich die konkreten Vorteile für Privathaushalte und senden Sie uns verbindliche Garantien zur Datensicherheit, damit alle Bewohnerinnen auf einer transparenten Grundlage entscheiden können. Für Ihre ausführliche Auskunft danke ich Ihnen und verbleibe mit freundlichen Grüßen. Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 1 · Argumentativer Leserbrief",
+        "scenarioEn": "A magazine published an article demanding unrestricted genetic editing in agriculture. Write a nuanced letter to the editor.",
+        "promptDe": "Schreiben Sie einen argumentativen Leserbrief zum Thema 'Gentechnik und ethische Grenzen der Forschung'. Würdigen Sie das Potenzial moderner Verfahren gegen Ernteausfälle, kritisieren Sie jedoch eine Deregulierung ohne unabhängige Kontrolle und fordern Sie Transparenz.",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-hard-p1",
+            "labelEn": "Acknowledge scientific potential against climate risks",
+            "keywordsDe": [
+              "potenzial",
+              "dürre",
+              "ernte",
+              "forschung",
+              "verfahren"
+            ]
+          },
+          {
+            "id": "b2-02-w-hard-p2",
+            "labelEn": "Critique unregulated deployment and corporate concentration",
+            "keywordsDe": [
+              "kontrolle",
+              "risiko",
+              "patent",
+              "konzern",
+              "unabhängig"
+            ]
+          },
+          {
+            "id": "b2-02-w-hard-p3",
+            "labelEn": "Call for mandatory labeling and ethical oversight",
+            "keywordsDe": [
+              "kennzeichnung",
+              "transparenz",
+              "ethik",
+              "verbraucher",
+              "prüf"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 220,
+        "targetConnectors": [
+          "wenngleich",
+          "hingegen",
+          "infolgedessen",
+          "sofern"
+        ],
+        "modelAnswerDe": "Sehr geehrte Redaktion, Ihr jüngster Beitrag zur modernen Pflanzenzucht greift eine hochaktuelle Zukunftsfrage auf, blendet aus meiner Sicht jedoch entscheidende gesellschaftliche und ökologische Konflikte vollständig aus. Wenngleich präzise Genschere-Verfahren tatsächlich großes Potenzial bieten, um widerstandsfähige Sorten gegen zunehmende Dürren sowie regionale Ernteausfälle zu entwickeln, darf dies keinesfalls als Freifahrtschein für eine vorschnelle Deregulierung dienen. Hingegen zeigen unabhängige ökologische Langzeitstudien deutlich, dass jedes neue Verfahren zunächst einer sorgfältigen wissenschaftlichen Prüfung bedarf, um unerwünschte Folgen für Insekten und ganze Ökosysteme auszuschließen. Infolgedessen bereitet es mir erhebliche Sorge, wenn strenge Genehmigungsschritte abgeschwächt werden und teure Patente die Marktmacht weniger Großkonzerne weiter stärken. Wissenschaftlicher Fortschritt verdient gesellschaftliches Vertrauen nur dann, sofern lückenlose Transparenz sowie eine eindeutige Kennzeichnung für Verbraucherinnen und Verbraucher jederzeit gewährleistet bleiben. Ein unabhängiger Ethikrat muss deshalb klare verbindliche Grenzen ziehen und die Ergebnisse regelmäßig öffentlich berichten.",
+        "id": "b2-02-write-hard-1"
+      },
+      {
+        "id": "b2-02-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 1 · Argumentativer Leserbrief — Aufgabe 2",
+        "scenarioEn": "A magazine published an article demanding unrestricted genetic editing in agriculture. Write a nuanced letter to the editor. (Variation 2: include \"power grid\")",
+        "promptDe": "Schreiben Sie einen argumentativen Leserbrief zum Thema 'Gentechnik und ethische Grenzen der Forschung'. Würdigen Sie das Potenzial moderner Verfahren gegen Ernteausfälle, kritisieren Sie jedoch eine Deregulierung ohne unabhängige Kontrolle und fordern Sie Transparenz.\nZusatzpunkt: Verwenden Sie das Wort \"Stromnetz\" (power grid).",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-hard-p1",
+            "labelEn": "Acknowledge scientific potential against climate risks",
+            "keywordsDe": [
+              "potenzial",
+              "dürre",
+              "ernte",
+              "forschung",
+              "verfahren"
+            ]
+          },
+          {
+            "id": "b2-02-w-hard-p2",
+            "labelEn": "Critique unregulated deployment and corporate concentration",
+            "keywordsDe": [
+              "kontrolle",
+              "risiko",
+              "patent",
+              "konzern",
+              "unabhängig"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Stromnetz\" (power grid) in context",
+            "keywordsDe": [
+              "stromnetz",
+              "potenzial",
+              "dürre",
+              "ernte",
+              "forschung",
+              "verfahren"
+            ]
+          }
+        ],
+        "minWords": 130,
+        "maxWords": 245,
+        "targetConnectors": [
+          "wenngleich",
+          "hingegen",
+          "infolgedessen",
+          "sofern"
+        ],
+        "modelAnswerDe": "Sehr geehrte Redaktion, Ihr jüngster Beitrag zur modernen Pflanzenzucht greift eine hochaktuelle Zukunftsfrage auf, blendet aus meiner Sicht jedoch entscheidende gesellschaftliche und ökologische Konflikte vollständig aus. Wenngleich präzise Genschere-Verfahren tatsächlich großes Potenzial bieten, um widerstandsfähige Sorten gegen zunehmende Dürren sowie regionale Ernteausfälle zu entwickeln, darf dies keinesfalls als Freifahrtschein für eine vorschnelle Deregulierung dienen. Hingegen zeigen unabhängige ökologische Langzeitstudien deutlich, dass jedes neue Verfahren zunächst einer sorgfältigen wissenschaftlichen Prüfung bedarf, um unerwünschte Folgen für Insekten und ganze Ökosysteme auszuschließen. Infolgedessen bereitet es mir erhebliche Sorge, wenn strenge Genehmigungsschritte abgeschwächt werden und teure Patente die Marktmacht weniger Großkonzerne weiter stärken. Wissenschaftlicher Fortschritt verdient gesellschaftliches Vertrauen nur dann, sofern lückenlose Transparenz sowie eine eindeutige Kennzeichnung für Verbraucherinnen und Verbraucher jederzeit gewährleistet bleiben. Ein unabhängiger Ethikrat muss deshalb klare verbindliche Grenzen ziehen und die Ergebnisse regelmäßig öffentlich berichten. Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden."
+      },
+      {
+        "id": "b2-02-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 1 · Argumentativer Leserbrief — Aufgabe 3",
+        "scenarioEn": "A magazine published an article demanding unrestricted genetic editing in agriculture. Write a nuanced letter to the editor. (Variation 3: include \"scientific finding / insight\")",
+        "promptDe": "Schreiben Sie einen argumentativen Leserbrief zum Thema 'Gentechnik und ethische Grenzen der Forschung'. Würdigen Sie das Potenzial moderner Verfahren gegen Ernteausfälle, kritisieren Sie jedoch eine Deregulierung ohne unabhängige Kontrolle und fordern Sie Transparenz.\nZusatzpunkt: Verwenden Sie das Wort \"Erkenntnis\" (scientific finding / insight).",
+        "requiredPoints": [
+          {
+            "id": "b2-02-w-hard-p1",
+            "labelEn": "Acknowledge scientific potential against climate risks",
+            "keywordsDe": [
+              "potenzial",
+              "dürre",
+              "ernte",
+              "forschung",
+              "verfahren"
+            ]
+          },
+          {
+            "id": "b2-02-w-hard-p2",
+            "labelEn": "Critique unregulated deployment and corporate concentration",
+            "keywordsDe": [
+              "kontrolle",
+              "risiko",
+              "patent",
+              "konzern",
+              "unabhängig"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Erkenntnis\" (scientific finding / insight) in context",
+            "keywordsDe": [
+              "erkenntnis",
+              "potenzial",
+              "dürre",
+              "ernte",
+              "forschung",
+              "verfahren"
+            ]
+          }
+        ],
+        "minWords": 130,
+        "maxWords": 245,
+        "targetConnectors": [
+          "wenngleich",
+          "hingegen",
+          "infolgedessen",
+          "sofern"
+        ],
+        "modelAnswerDe": "Sehr geehrte Redaktion, Ihr jüngster Beitrag zur modernen Pflanzenzucht greift eine hochaktuelle Zukunftsfrage auf, blendet aus meiner Sicht jedoch entscheidende gesellschaftliche und ökologische Konflikte vollständig aus. Wenngleich präzise Genschere-Verfahren tatsächlich großes Potenzial bieten, um widerstandsfähige Sorten gegen zunehmende Dürren sowie regionale Ernteausfälle zu entwickeln, darf dies keinesfalls als Freifahrtschein für eine vorschnelle Deregulierung dienen. Hingegen zeigen unabhängige ökologische Langzeitstudien deutlich, dass jedes neue Verfahren zunächst einer sorgfältigen wissenschaftlichen Prüfung bedarf, um unerwünschte Folgen für Insekten und ganze Ökosysteme auszuschließen. Infolgedessen bereitet es mir erhebliche Sorge, wenn strenge Genehmigungsschritte abgeschwächt werden und teure Patente die Marktmacht weniger Großkonzerne weiter stärken. Wissenschaftlicher Fortschritt verdient gesellschaftliches Vertrauen nur dann, sofern lückenlose Transparenz sowie eine eindeutige Kennzeichnung für Verbraucherinnen und Verbraucher jederzeit gewährleistet bleiben. Ein unabhängiger Ethikrat muss deshalb klare verbindliche Grenzen ziehen und die Ergebnisse regelmäßig öffentlich berichten. Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Present and compare energy storage options for the energy transition.",
+        "promptDe": "Halten Sie einen kurzen Vortrag zum Thema 'Speicherung erneuerbarer Energien'. Erklären Sie, warum Speicher benötigt werden, vergleichen Sie Batterien und Wasserstoff und ziehen Sie ein Fazit.",
+        "cueCards": [
+          "Warum Energiespeicher für Wind und Sonne nötig sind",
+          "Batterien und Wasserstoff im Vergleich",
+          "Ausblick auf die künftige Energieversorgung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explaining the core problem",
+            "patternsDe": [
+              "schwank",
+              "wind",
+              "sonne",
+              "problem",
+              "speicher"
+            ]
+          },
+          {
+            "labelEn": "Comparing two technologies",
+            "patternsDe": [
+              "batterie",
+              "wasserstoff",
+              "während",
+              "hingegen",
+              "im vergleich"
+            ]
+          },
+          {
+            "labelEn": "Concluding with outlook",
+            "patternsDe": [
+              "fazit",
+              "zusammenfassend",
+              "deshalb",
+              "zukunft",
+              "kombination"
+            ]
+          }
+        ],
+        "minWords": 75,
+        "modelTranscriptDe": "In meinem Kurzvortrag möchte ich erklären, warum moderne Speicher für erneuerbare Energien unverzichtbar sind. Zuerst hängt die Stromerzeugung aus Wind und Sonne stark vom Wetter ab, sodass Angebot und Nachfrage oft schwanken. Im Vergleich zwischen beiden Lösungen eignen sich große Batterien besonders für den schnellen Ausgleich am selben Tag, während grüner Wasserstoff als langfristige Reserve für den Winter dient. Außerdem geht bei Wasserstoff zwar etwas Energie verloren, aber wir können ihn gut in vorhandenen Speichern lagern. Zusammenfassend lässt sich sagen, dass deshalb nur eine intelligente Kombination beider Technologien unsere Stromnetze sicher macht.",
+        "partnerQuestionDe": "Wie ließe sich Ihrer Meinung nach der Bau großer Stromtrassen in der Bevölkerung besser vermitteln?",
+        "id": "b2-02-speak-easy-1"
+      },
+      {
+        "id": "b2-02-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag — Teil 2",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Present and compare energy storage options for the energy transition. (Part 2)",
+        "promptDe": "Halten Sie einen kurzen Vortrag zum Thema 'Speicherung erneuerbarer Energien'. Erklären Sie, warum Speicher benötigt werden, vergleichen Sie Batterien und Wasserstoff und ziehen Sie ein Fazit. Beziehen Sie auch \"Stromnetz\" (power grid) ein.",
+        "cueCards": [
+          "Warum Energiespeicher für Wind und Sonne nötig sind",
+          "Batterien und Wasserstoff im Vergleich",
+          "Ausblick auf die künftige Energieversorgung",
+          "Stromnetz"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explaining the core problem",
+            "patternsDe": [
+              "schwank",
+              "wind",
+              "sonne",
+              "problem",
+              "speicher"
+            ]
+          },
+          {
+            "labelEn": "Comparing two technologies",
+            "patternsDe": [
+              "batterie",
+              "wasserstoff",
+              "während",
+              "hingegen",
+              "im vergleich"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Stromnetz\" (power grid)",
+            "patternsDe": [
+              "stromnetz"
+            ]
+          }
+        ],
+        "minWords": 71,
+        "modelTranscriptDe": "In meinem Kurzvortrag möchte ich erklären, warum moderne Speicher für erneuerbare Energien unverzichtbar sind. Zuerst hängt die Stromerzeugung aus Wind und Sonne stark vom Wetter ab, sodass Angebot und Nachfrage oft schwanken. Im Vergleich zwischen beiden Lösungen eignen sich große Batterien besonders für den schnellen Ausgleich am selben Tag, während grüner Wasserstoff als langfristige Reserve für den Winter dient. Außerdem geht bei Wasserstoff zwar etwas Energie verloren, aber wir können ihn gut in vorhandenen Speichern lagern. Zusammenfassend lässt sich sagen, dass deshalb nur eine intelligente Kombination beider Technologien unsere Stromnetze sicher macht. Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+        "partnerQuestionDe": "Wie ließe sich Ihrer Meinung nach der Bau großer Stromtrassen in der Bevölkerung besser vermitteln?"
+      },
+      {
+        "id": "b2-02-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag — Teil 3",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Present and compare energy storage options for the energy transition. (Part 3)",
+        "promptDe": "Halten Sie einen kurzen Vortrag zum Thema 'Speicherung erneuerbarer Energien'. Erklären Sie, warum Speicher benötigt werden, vergleichen Sie Batterien und Wasserstoff und ziehen Sie ein Fazit. Beziehen Sie auch \"Erkenntnis\" (scientific finding / insight) ein.",
+        "cueCards": [
+          "Warum Energiespeicher für Wind und Sonne nötig sind",
+          "Batterien und Wasserstoff im Vergleich",
+          "Ausblick auf die künftige Energieversorgung",
+          "Erkenntnis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explaining the core problem",
+            "patternsDe": [
+              "schwank",
+              "wind",
+              "sonne",
+              "problem",
+              "speicher"
+            ]
+          },
+          {
+            "labelEn": "Comparing two technologies",
+            "patternsDe": [
+              "batterie",
+              "wasserstoff",
+              "während",
+              "hingegen",
+              "im vergleich"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Erkenntnis\" (scientific finding / insight)",
+            "patternsDe": [
+              "erkenntnis"
+            ]
+          }
+        ],
+        "minWords": 71,
+        "modelTranscriptDe": "In meinem Kurzvortrag möchte ich erklären, warum moderne Speicher für erneuerbare Energien unverzichtbar sind. Zuerst hängt die Stromerzeugung aus Wind und Sonne stark vom Wetter ab, sodass Angebot und Nachfrage oft schwanken. Im Vergleich zwischen beiden Lösungen eignen sich große Batterien besonders für den schnellen Ausgleich am selben Tag, während grüner Wasserstoff als langfristige Reserve für den Winter dient. Außerdem geht bei Wasserstoff zwar etwas Energie verloren, aber wir können ihn gut in vorhandenen Speichern lagern. Zusammenfassend lässt sich sagen, dass deshalb nur eine intelligente Kombination beider Technologien unsere Stromnetze sicher macht. Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher.",
+        "partnerQuestionDe": "Wie ließe sich Ihrer Meinung nach der Bau großer Stromtrassen in der Bevölkerung besser vermitteln?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Weigh the benefits and ethical risks of genetic research in agriculture and medicine.",
+        "promptDe": "Präsentieren Sie das Thema 'Gentechnik zwischen Fortschritt und Skepsis'. Nennen Sie Anwendungsfelder, wägen Sie medizinischen und landwirtschaftlichen Nutzen gegen Bedenken ab und formulieren Sie Bedingungen.",
+        "cueCards": [
+          "Aktuelle Anwendungsbereiche moderner Gentechnik",
+          "Chancen gegenüber ethischen Risiken abwägen",
+          "Klare Bedingungen für Forschung und Markt nennen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Naming applications",
+            "patternsDe": [
+              "medizin",
+              "landwirtschaft",
+              "krankheit",
+              "pflanze",
+              "anwendung"
+            ]
+          },
+          {
+            "labelEn": "Weighing risks and skepticism",
+            "patternsDe": [
+              "skepsis",
+              "bedenken",
+              "einerseits",
+              "andererseits",
+              "ethisch"
+            ]
+          },
+          {
+            "labelEn": "Setting clear conditions",
+            "patternsDe": [
+              "bedingung",
+              "kontrolle",
+              "kennzeichnung",
+              "transparenz",
+              "voraussetzung"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Heute möchte ich über ein sehr umstrittenes Thema sprechen: moderne Gentechnik in der Medizin und Landwirtschaft. Einerseits eröffnet die gezielte Veränderung des Erbguts großartige Chancen, um schwere Erbkrankheiten zu behandeln oder klimaresistente Pflanzen gegen Dürren zu züchten. Andererseits gibt es berechtigte ethische Bedenken, weil langfristige Folgen für die Umwelt schwer vorherzusagen sind und große Konzerne Patente monopolisieren könnten. Meiner Meinung nach sollten wir diese Forschung deshalb nicht pauschal ablehnen, aber an strenge Bedingungen knüpfen. Unabhängige Kontrollen, gesellschaftliche Transparenz und eine klare Kennzeichnung für Verbraucherinnen bleiben für mich eine unverzichtbare Voraussetzung.",
+        "partnerQuestionDe": "Würden Sie persönlich Lebensmittel aus geneditierten Pflanzen kaufen, wenn sie weniger Pestizide benötigen?",
+        "id": "b2-02-speak-intermediate-1"
+      },
+      {
+        "id": "b2-02-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag — Teil 2",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Weigh the benefits and ethical risks of genetic research in agriculture and medicine. (Part 2)",
+        "promptDe": "Präsentieren Sie das Thema 'Gentechnik zwischen Fortschritt und Skepsis'. Nennen Sie Anwendungsfelder, wägen Sie medizinischen und landwirtschaftlichen Nutzen gegen Bedenken ab und formulieren Sie Bedingungen. Beziehen Sie auch \"Stromnetz\" (power grid) ein.",
+        "cueCards": [
+          "Aktuelle Anwendungsbereiche moderner Gentechnik",
+          "Chancen gegenüber ethischen Risiken abwägen",
+          "Klare Bedingungen für Forschung und Markt nennen",
+          "Stromnetz"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Naming applications",
+            "patternsDe": [
+              "medizin",
+              "landwirtschaft",
+              "krankheit",
+              "pflanze",
+              "anwendung"
+            ]
+          },
+          {
+            "labelEn": "Weighing risks and skepticism",
+            "patternsDe": [
+              "skepsis",
+              "bedenken",
+              "einerseits",
+              "andererseits",
+              "ethisch"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Stromnetz\" (power grid)",
+            "patternsDe": [
+              "stromnetz"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Heute möchte ich über ein sehr umstrittenes Thema sprechen: moderne Gentechnik in der Medizin und Landwirtschaft. Einerseits eröffnet die gezielte Veränderung des Erbguts großartige Chancen, um schwere Erbkrankheiten zu behandeln oder klimaresistente Pflanzen gegen Dürren zu züchten. Andererseits gibt es berechtigte ethische Bedenken, weil langfristige Folgen für die Umwelt schwer vorherzusagen sind und große Konzerne Patente monopolisieren könnten. Meiner Meinung nach sollten wir diese Forschung deshalb nicht pauschal ablehnen, aber an strenge Bedingungen knüpfen. Unabhängige Kontrollen, gesellschaftliche Transparenz und eine klare Kennzeichnung für Verbraucherinnen bleiben für mich eine unverzichtbare Voraussetzung. Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+        "partnerQuestionDe": "Würden Sie persönlich Lebensmittel aus geneditierten Pflanzen kaufen, wenn sie weniger Pestizide benötigen?"
+      },
+      {
+        "id": "b2-02-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag — Teil 3",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Weigh the benefits and ethical risks of genetic research in agriculture and medicine. (Part 3)",
+        "promptDe": "Präsentieren Sie das Thema 'Gentechnik zwischen Fortschritt und Skepsis'. Nennen Sie Anwendungsfelder, wägen Sie medizinischen und landwirtschaftlichen Nutzen gegen Bedenken ab und formulieren Sie Bedingungen. Beziehen Sie auch \"Erkenntnis\" (scientific finding / insight) ein.",
+        "cueCards": [
+          "Aktuelle Anwendungsbereiche moderner Gentechnik",
+          "Chancen gegenüber ethischen Risiken abwägen",
+          "Klare Bedingungen für Forschung und Markt nennen",
+          "Erkenntnis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Naming applications",
+            "patternsDe": [
+              "medizin",
+              "landwirtschaft",
+              "krankheit",
+              "pflanze",
+              "anwendung"
+            ]
+          },
+          {
+            "labelEn": "Weighing risks and skepticism",
+            "patternsDe": [
+              "skepsis",
+              "bedenken",
+              "einerseits",
+              "andererseits",
+              "ethisch"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Erkenntnis\" (scientific finding / insight)",
+            "patternsDe": [
+              "erkenntnis"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Heute möchte ich über ein sehr umstrittenes Thema sprechen: moderne Gentechnik in der Medizin und Landwirtschaft. Einerseits eröffnet die gezielte Veränderung des Erbguts großartige Chancen, um schwere Erbkrankheiten zu behandeln oder klimaresistente Pflanzen gegen Dürren zu züchten. Andererseits gibt es berechtigte ethische Bedenken, weil langfristige Folgen für die Umwelt schwer vorherzusagen sind und große Konzerne Patente monopolisieren könnten. Meiner Meinung nach sollten wir diese Forschung deshalb nicht pauschal ablehnen, aber an strenge Bedingungen knüpfen. Unabhängige Kontrollen, gesellschaftliche Transparenz und eine klare Kennzeichnung für Verbraucherinnen bleiben für mich eine unverzichtbare Voraussetzung. Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher.",
+        "partnerQuestionDe": "Würden Sie persönlich Lebensmittel aus geneditierten Pflanzen kaufen, wenn sie weniger Pestizide benötigen?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Strukturierte Debatte",
+        "scenarioEn": "Goethe B2 Sprechen Teil 2: Debate whether high public budgets should fund space exploration while climate issues demand urgent resources on Earth.",
+        "promptDe": "Diskutieren Sie mit Ihrer Gesprächspartnerin die Frage: 'Sollte der Staat hohe Summen in die Raumfahrt investieren?' Wägen Sie wissenschaftlichen Nutzen gegen dringende Klimaprojekte auf der Erde ab.",
+        "cueCards": [
+          "Nutzen der Raumfahrt für Alltag und Klimaforschung",
+          "Kosten und Müllproblematik im Orbit kritisieren",
+          "Ausgewogene Prioritätensetzung vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlighting indirect benefits",
+            "patternsDe": [
+              "satellit",
+              "klimaforschung",
+              "alltag",
+              "technologie",
+              "nutzen"
+            ]
+          },
+          {
+            "labelEn": "Critiquing costs and waste",
+            "patternsDe": [
+              "milliarden",
+              "weltraumschrott",
+              "priorität",
+              "kritik",
+              "kosten"
+            ]
+          },
+          {
+            "labelEn": "Proposing balanced priorities",
+            "patternsDe": [
+              "ausgewogen",
+              "verbinden",
+              "kooperation",
+              "meiner meinung",
+              "sinnvoll"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Bei der Frage nach staatlichen Investitionen in die Raumfahrt vertrete ich eine differenzierte Position, weil ich sowohl große Chancen als auch klare Grenzen sehe. Zuerst wird oft vergessen, dass wir ohne Satelliten kaum präzise Daten für die Klimaforschung, die Katastrophenwarnung oder die Navigation im Alltag hätten. Dennoch halte ich Kritik an kostspieligen Prestigeprojekten für berechtigt, solange Milliarden auf der Erde für Bildung und Energiewende fehlen und gefährlicher Weltraumschrott unkontrolliert zunimmt. Meiner Meinung nach sollten wir deshalb keine reine Verzichtspolitik betreiben, sondern internationale Kooperationen stärken. Sinnvoll finde ich vor allem Projekte, die direkt der Umweltbeobachtung dienen und strenge Regeln zur Vermeidung von Müll im Orbit einhalten.",
+        "partnerQuestionDe": "Sollten private Weltraumfirmen finanziell für die Beseitigung von altem Satellitenschrott haften?",
+        "id": "b2-02-speak-hard-1"
+      },
+      {
+        "id": "b2-02-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Strukturierte Debatte — Teil 2",
+        "scenarioEn": "Goethe B2 Sprechen Teil 2: Debate whether high public budgets should fund space exploration while climate issues demand urgent resources on Earth. (Part 2)",
+        "promptDe": "Diskutieren Sie mit Ihrer Gesprächspartnerin die Frage: 'Sollte der Staat hohe Summen in die Raumfahrt investieren?' Wägen Sie wissenschaftlichen Nutzen gegen dringende Klimaprojekte auf der Erde ab. Beziehen Sie auch \"Stromnetz\" (power grid) ein.",
+        "cueCards": [
+          "Nutzen der Raumfahrt für Alltag und Klimaforschung",
+          "Kosten und Müllproblematik im Orbit kritisieren",
+          "Ausgewogene Prioritätensetzung vorschlagen",
+          "Stromnetz"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlighting indirect benefits",
+            "patternsDe": [
+              "satellit",
+              "klimaforschung",
+              "alltag",
+              "technologie",
+              "nutzen"
+            ]
+          },
+          {
+            "labelEn": "Critiquing costs and waste",
+            "patternsDe": [
+              "milliarden",
+              "weltraumschrott",
+              "priorität",
+              "kritik",
+              "kosten"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Stromnetz\" (power grid)",
+            "patternsDe": [
+              "stromnetz"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Bei der Frage nach staatlichen Investitionen in die Raumfahrt vertrete ich eine differenzierte Position, weil ich sowohl große Chancen als auch klare Grenzen sehe. Zuerst wird oft vergessen, dass wir ohne Satelliten kaum präzise Daten für die Klimaforschung, die Katastrophenwarnung oder die Navigation im Alltag hätten. Dennoch halte ich Kritik an kostspieligen Prestigeprojekten für berechtigt, solange Milliarden auf der Erde für Bildung und Energiewende fehlen und gefährlicher Weltraumschrott unkontrolliert zunimmt. Meiner Meinung nach sollten wir deshalb keine reine Verzichtspolitik betreiben, sondern internationale Kooperationen stärken. Sinnvoll finde ich vor allem Projekte, die direkt der Umweltbeobachtung dienen und strenge Regeln zur Vermeidung von Müll im Orbit einhalten. Um wetterbedingte Schwankungen auszugleichen, muss das nationale Stromnetz dringend modernisiert werden.",
+        "partnerQuestionDe": "Sollten private Weltraumfirmen finanziell für die Beseitigung von altem Satellitenschrott haften?"
+      },
+      {
+        "id": "b2-02-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Strukturierte Debatte — Teil 3",
+        "scenarioEn": "Goethe B2 Sprechen Teil 2: Debate whether high public budgets should fund space exploration while climate issues demand urgent resources on Earth. (Part 3)",
+        "promptDe": "Diskutieren Sie mit Ihrer Gesprächspartnerin die Frage: 'Sollte der Staat hohe Summen in die Raumfahrt investieren?' Wägen Sie wissenschaftlichen Nutzen gegen dringende Klimaprojekte auf der Erde ab. Beziehen Sie auch \"Erkenntnis\" (scientific finding / insight) ein.",
+        "cueCards": [
+          "Nutzen der Raumfahrt für Alltag und Klimaforschung",
+          "Kosten und Müllproblematik im Orbit kritisieren",
+          "Ausgewogene Prioritätensetzung vorschlagen",
+          "Erkenntnis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlighting indirect benefits",
+            "patternsDe": [
+              "satellit",
+              "klimaforschung",
+              "alltag",
+              "technologie",
+              "nutzen"
+            ]
+          },
+          {
+            "labelEn": "Critiquing costs and waste",
+            "patternsDe": [
+              "milliarden",
+              "weltraumschrott",
+              "priorität",
+              "kritik",
+              "kosten"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Erkenntnis\" (scientific finding / insight)",
+            "patternsDe": [
+              "erkenntnis"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Bei der Frage nach staatlichen Investitionen in die Raumfahrt vertrete ich eine differenzierte Position, weil ich sowohl große Chancen als auch klare Grenzen sehe. Zuerst wird oft vergessen, dass wir ohne Satelliten kaum präzise Daten für die Klimaforschung, die Katastrophenwarnung oder die Navigation im Alltag hätten. Dennoch halte ich Kritik an kostspieligen Prestigeprojekten für berechtigt, solange Milliarden auf der Erde für Bildung und Energiewende fehlen und gefährlicher Weltraumschrott unkontrolliert zunimmt. Meiner Meinung nach sollten wir deshalb keine reine Verzichtspolitik betreiben, sondern internationale Kooperationen stärken. Sinnvoll finde ich vor allem Projekte, die direkt der Umweltbeobachtung dienen und strenge Regeln zur Vermeidung von Müll im Orbit einhalten. Neue Erkenntnisse aus der Klimaforschung belegen den rasanten Rückgang alpiner Gletscher.",
+        "partnerQuestionDe": "Sollten private Weltraumfirmen finanziell für die Beseitigung von altem Satellitenschrott haften?"
+      }
+    ]
+  }
+}

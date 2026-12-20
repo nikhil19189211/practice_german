@@ -1,0 +1,3140 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "kind": "topic",
+  "order": 10,
+  "titleDe": "Wohnen & Haus",
+  "titleEn": "Housing, Rooms & Furniture",
+  "description": "Describing apartments, rooms, furniture, and basic rental ads.",
+  "goetheFocus": "Definite/indefinite articles (der/die/das, ein/eine) & negation (kein)",
+  "vocab": [
+    {
+      "id": "v-a1-02-001",
+      "article": "das",
+      "word": "Haus",
+      "plural": "die Häuser",
+      "partOfSpeech": "Nomen",
+      "english": "house",
+      "exampleDe": "Das Haus ist sehr wichtig.",
+      "exampleEn": "The house is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Haus"
+    },
+    {
+      "id": "v-a1-02-002",
+      "article": "die",
+      "word": "Wohnung",
+      "plural": "die Wohnungen",
+      "partOfSpeech": "Nomen",
+      "english": "apartment",
+      "exampleDe": "Wir sprechen über die Wohnung.",
+      "exampleEn": "We are talking about the apartment.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Wohnung"
+    },
+    {
+      "id": "v-a1-02-003",
+      "article": "das",
+      "word": "Apartment",
+      "plural": "die Apartments",
+      "partOfSpeech": "Nomen",
+      "english": "studio apartment",
+      "exampleDe": "Paul findet das Apartment gut.",
+      "exampleEn": "Paul thinks the studio apartment is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Apartment"
+    },
+    {
+      "id": "v-a1-02-004",
+      "article": "das",
+      "word": "Zimmer",
+      "plural": "die Zimmer",
+      "partOfSpeech": "Nomen",
+      "english": "room",
+      "exampleDe": "Ich habe ein Zimmer.",
+      "exampleEn": "I have room.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Zimmer"
+    },
+    {
+      "id": "v-a1-02-005",
+      "article": "der",
+      "word": "Raum",
+      "plural": "die Räume",
+      "partOfSpeech": "Nomen",
+      "english": "room / space",
+      "exampleDe": "Der Raum ist sehr wichtig.",
+      "exampleEn": "The room / space is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Raum"
+    },
+    {
+      "id": "v-a1-02-006",
+      "article": "die",
+      "word": "Küche",
+      "plural": "die Küchen",
+      "partOfSpeech": "Nomen",
+      "english": "kitchen",
+      "exampleDe": "Wir sprechen über die Küche.",
+      "exampleEn": "We are talking about the kitchen.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Küche"
+    },
+    {
+      "id": "v-a1-02-007",
+      "article": "das",
+      "word": "Bad",
+      "plural": "die Bäder",
+      "partOfSpeech": "Nomen",
+      "english": "bathroom / bath",
+      "exampleDe": "Paul findet das Bad gut.",
+      "exampleEn": "Paul thinks the bathroom / bath is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Bad"
+    },
+    {
+      "id": "v-a1-02-008",
+      "article": "die",
+      "word": "Dusche",
+      "plural": "die Duschen",
+      "partOfSpeech": "Nomen",
+      "english": "shower",
+      "exampleDe": "Ich habe eine Dusche.",
+      "exampleEn": "I have shower.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Dusche"
+    },
+    {
+      "id": "v-a1-02-009",
+      "article": "die",
+      "word": "Toilette",
+      "plural": "die Toiletten",
+      "partOfSpeech": "Nomen",
+      "english": "toilet",
+      "exampleDe": "Die Toilette ist sehr wichtig.",
+      "exampleEn": "The toilet is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Toilette"
+    },
+    {
+      "id": "v-a1-02-010",
+      "article": "der",
+      "word": "Balkon",
+      "plural": "die Balkone",
+      "partOfSpeech": "Nomen",
+      "english": "balcony",
+      "exampleDe": "Wir sprechen über den Balkon.",
+      "exampleEn": "We are talking about the balcony.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Balkon"
+    },
+    {
+      "id": "v-a1-02-011",
+      "article": "der",
+      "word": "Garten",
+      "plural": "die Gärten",
+      "partOfSpeech": "Nomen",
+      "english": "garden",
+      "exampleDe": "Paul findet den Garten gut.",
+      "exampleEn": "Paul thinks the garden is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Garten"
+    },
+    {
+      "id": "v-a1-02-012",
+      "article": "der",
+      "word": "Stock",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "floor / story",
+      "exampleDe": "Der Stock ist hier.",
+      "exampleEn": "The floor / story is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Stock"
+    },
+    {
+      "id": "v-a1-02-013",
+      "article": "die",
+      "word": "Treppe",
+      "plural": "die Treppen",
+      "partOfSpeech": "Nomen",
+      "english": "stairs",
+      "exampleDe": "Die Treppe ist sehr wichtig.",
+      "exampleEn": "The stairs is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Treppe"
+    },
+    {
+      "id": "v-a1-02-014",
+      "article": "der",
+      "word": "Aufzug",
+      "plural": "die Aufzüge",
+      "partOfSpeech": "Nomen",
+      "english": "elevator",
+      "exampleDe": "Wir sprechen über den Aufzug.",
+      "exampleEn": "We are talking about the elevator.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Aufzug"
+    },
+    {
+      "id": "v-a1-02-015",
+      "article": "der",
+      "word": "Eingang",
+      "plural": "die Eingänge",
+      "partOfSpeech": "Nomen",
+      "english": "entrance",
+      "exampleDe": "Paul findet den Eingang gut.",
+      "exampleEn": "Paul thinks the entrance is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Eingang"
+    },
+    {
+      "id": "v-a1-02-016",
+      "article": "der",
+      "word": "Ausgang",
+      "plural": "die Ausgänge",
+      "partOfSpeech": "Nomen",
+      "english": "exit",
+      "exampleDe": "Ich habe einen Ausgang.",
+      "exampleEn": "I have exit.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Ausgang"
+    },
+    {
+      "id": "v-a1-02-017",
+      "article": "die",
+      "word": "Möbel",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "furniture",
+      "exampleDe": "Die Möbel sind neu und schön.",
+      "exampleEn": "The furniture is new and nice.",
+      "clozeDe": "Die ___ sind neu und schön.",
+      "clozeAnswer": "Möbel"
+    },
+    {
+      "id": "v-a1-02-018",
+      "article": "der",
+      "word": "Tisch",
+      "plural": "die Tische",
+      "partOfSpeech": "Nomen",
+      "english": "table",
+      "exampleDe": "Wir sprechen über den Tisch.",
+      "exampleEn": "We are talking about the table.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Tisch"
+    },
+    {
+      "id": "v-a1-02-019",
+      "article": "das",
+      "word": "Bett",
+      "plural": "die Betten",
+      "partOfSpeech": "Nomen",
+      "english": "bed",
+      "exampleDe": "Paul findet das Bett gut.",
+      "exampleEn": "Paul thinks the bed is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Bett"
+    },
+    {
+      "id": "v-a1-02-020",
+      "article": "der",
+      "word": "Schrank",
+      "plural": "die Schränke",
+      "partOfSpeech": "Nomen",
+      "english": "wardrobe / cabinet",
+      "exampleDe": "Ich habe einen Schrank.",
+      "exampleEn": "I have wardrobe / cabinet.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Schrank"
+    },
+    {
+      "id": "v-a1-02-021",
+      "article": "das",
+      "word": "Sofa",
+      "plural": "die Sofas",
+      "partOfSpeech": "Nomen",
+      "english": "sofa",
+      "exampleDe": "Das Sofa ist sehr wichtig.",
+      "exampleEn": "The sofa is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Sofa"
+    },
+    {
+      "id": "v-a1-02-022",
+      "article": "der",
+      "word": "Herd",
+      "plural": "die Herde",
+      "partOfSpeech": "Nomen",
+      "english": "stove / cooker",
+      "exampleDe": "Wir sprechen über den Herd.",
+      "exampleEn": "We are talking about the stove / cooker.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Herd"
+    },
+    {
+      "id": "v-a1-02-023",
+      "article": "der",
+      "word": "Kühlschrank",
+      "plural": "die Kühlschränke",
+      "partOfSpeech": "Nomen",
+      "english": "refrigerator",
+      "exampleDe": "Paul findet den Kühlschrank gut.",
+      "exampleEn": "Paul thinks the refrigerator is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Kühlschrank"
+    },
+    {
+      "id": "v-a1-02-024",
+      "article": "die",
+      "word": "Maschine",
+      "plural": "die Maschinen",
+      "partOfSpeech": "Nomen",
+      "english": "machine",
+      "exampleDe": "Ich habe eine Maschine.",
+      "exampleEn": "I have machine.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Maschine"
+    },
+    {
+      "id": "v-a1-02-025",
+      "article": "das",
+      "word": "Licht",
+      "plural": "die Lichter",
+      "partOfSpeech": "Nomen",
+      "english": "light",
+      "exampleDe": "Das Licht ist sehr wichtig.",
+      "exampleEn": "The light is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Licht"
+    },
+    {
+      "id": "v-a1-02-026",
+      "article": "der",
+      "word": "Schlüssel",
+      "plural": "die Schlüssel",
+      "partOfSpeech": "Nomen",
+      "english": "key",
+      "exampleDe": "Wir sprechen über den Schlüssel.",
+      "exampleEn": "We are talking about the key.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Schlüssel"
+    },
+    {
+      "id": "v-a1-02-027",
+      "article": "die",
+      "word": "Miete",
+      "plural": "die Mieten",
+      "partOfSpeech": "Nomen",
+      "english": "rent",
+      "exampleDe": "Paul findet die Miete gut.",
+      "exampleEn": "Paul thinks the rent is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Miete"
+    },
+    {
+      "id": "v-a1-02-028",
+      "article": "",
+      "word": "mieten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to rent (as tenant)",
+      "exampleDe": "Wir mieten heute.",
+      "exampleEn": "We rent (as tenant) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "mieten"
+    },
+    {
+      "id": "v-a1-02-029",
+      "article": "",
+      "word": "vermieten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to rent out",
+      "exampleDe": "Paul und Anna vermieten oft.",
+      "exampleEn": "Paul and Anna often rent out.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "vermieten"
+    },
+    {
+      "id": "v-a1-02-030",
+      "article": "der",
+      "word": "Vermieter",
+      "plural": "die Vermieter",
+      "partOfSpeech": "Nomen",
+      "english": "landlord",
+      "exampleDe": "Wir besuchen den Vermieter.",
+      "exampleEn": "We are visiting the landlord.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Vermieter"
+    },
+    {
+      "id": "v-a1-02-031",
+      "article": "der",
+      "word": "Quadratmeter",
+      "plural": "die Quadratmeter",
+      "partOfSpeech": "Nomen",
+      "english": "square meter",
+      "exampleDe": "Paul findet den Quadratmeter gut.",
+      "exampleEn": "Paul thinks the square meter is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Quadratmeter"
+    },
+    {
+      "id": "v-a1-02-032",
+      "article": "",
+      "word": "hell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "bright",
+      "exampleDe": "Das Zimmer ist hell.",
+      "exampleEn": "The room is bright.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "hell"
+    },
+    {
+      "id": "v-a1-02-033",
+      "article": "",
+      "word": "ruhig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "quiet",
+      "exampleDe": "Das Zimmer ist ruhig.",
+      "exampleEn": "The room is quiet.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "ruhig"
+    },
+    {
+      "id": "v-a1-02-034",
+      "article": "",
+      "word": "breit",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "wide",
+      "exampleDe": "Das Zimmer ist breit.",
+      "exampleEn": "The room is wide.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "breit"
+    },
+    {
+      "id": "v-a1-02-035",
+      "article": "die",
+      "word": "Mitte",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "middle",
+      "exampleDe": "Paul findet die Mitte gut.",
+      "exampleEn": "Paul thinks the middle is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Mitte"
+    },
+    {
+      "id": "v-a1-02-036",
+      "article": "die",
+      "word": "Ecke",
+      "plural": "die Ecken",
+      "partOfSpeech": "Nomen",
+      "english": "corner",
+      "exampleDe": "Ich habe eine Ecke.",
+      "exampleEn": "I have corner.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Ecke"
+    },
+    {
+      "id": "v-a1-02-037",
+      "article": "das",
+      "word": "Geburtsjahr",
+      "plural": "die Geburtsjahre",
+      "partOfSpeech": "Nomen",
+      "english": "year of birth",
+      "exampleDe": "Das Geburtsjahr ist sehr wichtig.",
+      "exampleEn": "The year of birth is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Geburtsjahr"
+    },
+    {
+      "id": "v-a1-02-038",
+      "article": "der",
+      "word": "Geburtsort",
+      "plural": "die Geburtsorte",
+      "partOfSpeech": "Nomen",
+      "english": "place of birth",
+      "exampleDe": "Wir sprechen über den Geburtsort.",
+      "exampleEn": "We are talking about the place of birth.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Geburtsort"
+    },
+    {
+      "id": "v-a1-02-039",
+      "article": "der",
+      "word": "Geburtstag",
+      "plural": "die Geburtstage",
+      "partOfSpeech": "Nomen",
+      "english": "birthday",
+      "exampleDe": "Paul findet den Geburtstag gut.",
+      "exampleEn": "Paul thinks the birthday is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Geburtstag"
+    },
+    {
+      "id": "v-a1-02-040",
+      "article": "der",
+      "word": "Familienstand",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "marital status",
+      "exampleDe": "Der Familienstand ist hier.",
+      "exampleEn": "The marital status is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Familienstand"
+    },
+    {
+      "id": "v-a1-02-041",
+      "article": "",
+      "word": "ledig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "single / unmarried",
+      "exampleDe": "Das ist sehr ledig.",
+      "exampleEn": "That is very single / unmarried.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "ledig"
+    },
+    {
+      "id": "v-a1-02-042",
+      "article": "",
+      "word": "verheiratet",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "married",
+      "exampleDe": "Das Zimmer ist verheiratet.",
+      "exampleEn": "The room is married.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "verheiratet"
+    },
+    {
+      "id": "v-a1-02-043",
+      "article": "",
+      "word": "männlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "male",
+      "exampleDe": "Das Zimmer ist männlich.",
+      "exampleEn": "The room is male.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "männlich"
+    },
+    {
+      "id": "v-a1-02-044",
+      "article": "",
+      "word": "weiblich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "female",
+      "exampleDe": "Das Zimmer ist weiblich.",
+      "exampleEn": "The room is female.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "weiblich"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-02-t1",
+      "tier": "easy",
+      "english": "The apartment is bright.",
+      "acceptedAnswers": [
+        "Die Wohnung ist hell."
+      ],
+      "grammarHint": "'die Wohnung' = apartment.",
+      "keyGrammarPoint": "Vocab: Wohnung",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-037",
+        "v-a1-02-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t2",
+      "tier": "easy",
+      "english": "The house is quiet.",
+      "acceptedAnswers": [
+        "Das Haus ist ruhig."
+      ],
+      "grammarHint": "'das Haus' = house.",
+      "keyGrammarPoint": "Vocab: Haus",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-02-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t3",
+      "tier": "easy",
+      "english": "The room has a balcony.",
+      "acceptedAnswers": [
+        "Das Zimmer hat einen Balkon."
+      ],
+      "grammarHint": "Accusative masc: 'einen Balkon'.",
+      "keyGrammarPoint": "haben + Akk",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-02-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t4",
+      "tier": "easy",
+      "english": "The kitchen is big.",
+      "acceptedAnswers": [
+        "Die Küche ist groß."
+      ],
+      "grammarHint": "'die Küche' = kitchen.",
+      "keyGrammarPoint": "Vocab: Küche",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-006",
+        "v-a1-c1-037",
+        "v-a1-c8-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t5",
+      "tier": "easy",
+      "english": "The bath has a shower.",
+      "acceptedAnswers": [
+        "Das Bad hat eine Dusche."
+      ],
+      "grammarHint": "'eine Dusche' (fem. Akk).",
+      "keyGrammarPoint": "Vocab: Bad/Dusche",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-007",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-02-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t6",
+      "tier": "easy",
+      "english": "I need a key.",
+      "acceptedAnswers": [
+        "Ich brauche einen Schlüssel."
+      ],
+      "grammarHint": "'der Schlüssel' -> 'einen Schlüssel'.",
+      "keyGrammarPoint": "Akkusativ: Schlüssel",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-002",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t7",
+      "tier": "easy",
+      "english": "The table is in the room.",
+      "acceptedAnswers": [
+        "Der Tisch ist im Zimmer."
+      ],
+      "grammarHint": "'im' = in dem (Dativ).",
+      "keyGrammarPoint": "im + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-02-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t8",
+      "tier": "easy",
+      "english": "The bed is not small.",
+      "acceptedAnswers": [
+        "Das Bett ist nicht klein."
+      ],
+      "grammarHint": "'nicht' negates adjective.",
+      "keyGrammarPoint": "Negation: nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-019",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c8-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t9",
+      "tier": "easy",
+      "english": "We have no garden.",
+      "acceptedAnswers": [
+        "Wir haben keinen Garten."
+      ],
+      "grammarHint": "'der Garten' -> 'keinen Garten'.",
+      "keyGrammarPoint": "kein + Akk",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-02-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t10",
+      "tier": "easy",
+      "english": "The rent is high.",
+      "acceptedAnswers": [
+        "Die Miete ist hoch."
+      ],
+      "grammarHint": "'die Miete' = rent.",
+      "keyGrammarPoint": "Vocab: Miete",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-028",
+        "v-a1-c1-037",
+        "v-a1-c3-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t11",
+      "tier": "easy",
+      "english": "He is married.",
+      "acceptedAnswers": [
+        "Er ist verheiratet."
+      ],
+      "grammarHint": "'verheiratet' = married.",
+      "keyGrammarPoint": "Familienstand",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-037",
+        "v-a1-02-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t12",
+      "tier": "easy",
+      "english": "She is single.",
+      "acceptedAnswers": [
+        "Sie ist ledig."
+      ],
+      "grammarHint": "'ledig' = single/unmarried.",
+      "keyGrammarPoint": "ledig",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-02-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t13",
+      "tier": "intermediate",
+      "english": "Is the elevator in the entrance or at the exit?",
+      "acceptedAnswers": [
+        "Ist der Aufzug am Eingang oder am Ausgang?"
+      ],
+      "grammarHint": "Two-way prep 'an dem -> am' (Dat).",
+      "keyGrammarPoint": "am Eingang/Ausgang",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-014",
+        "v-a1-c6-002",
+        "v-a1-02-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t14",
+      "tier": "intermediate",
+      "english": "We want to rent an apartment with a balcony and a garden.",
+      "acceptedAnswers": [
+        "Wir möchten eine Wohnung mit Balkon und Garten mieten."
+      ],
+      "grammarHint": "'mieten' = rent; 'mit' + zero-article Dat.",
+      "keyGrammarPoint": "mieten + mit",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-004",
+        "v-a1-c5-002",
+        "v-a1-02-002",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t15",
+      "tier": "intermediate",
+      "english": "The landlord lives on the third floor.",
+      "acceptedAnswers": [
+        "Der Vermieter wohnt im dritten Stock."
+      ],
+      "grammarHint": "'der Stock' -> 'im dritten Stock'.",
+      "keyGrammarPoint": "Stock + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-030",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-01-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t16",
+      "tier": "intermediate",
+      "english": "Where is the toilet? Left in the corner!",
+      "acceptedAnswers": [
+        "Wo ist die Toilette? Links in der Ecke!"
+      ],
+      "grammarHint": "Location: 'in der Ecke' (Dat fem).",
+      "keyGrammarPoint": "in der Ecke",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-009",
+        "v-a1-c6-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t17",
+      "tier": "intermediate",
+      "english": "Put the sofa in the middle of the room! (sg. inf.)",
+      "acceptedAnswers": [
+        "Stell das Sofa in die Mitte!"
+      ],
+      "grammarHint": "'stellen in + Akk' for direction.",
+      "keyGrammarPoint": "stellen + Akk",
+      "requiredVocabIds": [
+        "v-a1-c2-029",
+        "v-a1-c5-001",
+        "v-a1-02-021",
+        "v-a1-c6-001",
+        "v-a1-02-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t18",
+      "tier": "intermediate",
+      "english": "In the kitchen stand a fridge and a stove.",
+      "acceptedAnswers": [
+        "In der Küche stehen ein Kühlschrank und ein Herd."
+      ],
+      "grammarHint": "Compound subject takes plural 'stehen'.",
+      "keyGrammarPoint": "Inversion + plural",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-02-006",
+        "v-a1-c2-026",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t19",
+      "tier": "intermediate",
+      "english": "Turn on the light, please! (formal)",
+      "acceptedAnswers": [
+        "Machen Sie bitte das Licht an!"
+      ],
+      "grammarHint": "Separable 'anmachen' splits.",
+      "keyGrammarPoint": "anmachen",
+      "requiredVocabIds": [
+        "v-a1-c1-042",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c5-001",
+        "v-a1-02-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t20",
+      "tier": "intermediate",
+      "english": "The apartment is seventy square meters and very wide.",
+      "acceptedAnswers": [
+        "Die Wohnung hat siebzig Quadratmeter und ist sehr breit."
+      ],
+      "grammarHint": "'Quadratmeter' stays singular after numbers.",
+      "keyGrammarPoint": "Quadratmeter",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-038",
+        "v-a1-01-027",
+        "v-a1-02-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t21",
+      "tier": "intermediate",
+      "english": "My birthday is tomorrow, so we celebrate in the garden.",
+      "acceptedAnswers": [
+        "Mein Geburtstag ist morgen, also feiern wir im Garten."
+      ],
+      "grammarHint": "'also' causes V2 inversion.",
+      "keyGrammarPoint": "Geburtstag + im Garten",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-02-039",
+        "v-a1-c1-037",
+        "v-a1-c7-018",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t22",
+      "tier": "intermediate",
+      "english": "What is your birthplace and what is your birth year? (sg. inf.)",
+      "acceptedAnswers": [
+        "Wo ist dein Geburtsort und was ist dein Geburtsjahr?"
+      ],
+      "grammarHint": "Use 'Geburtsort' and 'Geburtsjahr'.",
+      "keyGrammarPoint": "Geburtsort/jahr",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c1-008",
+        "v-a1-02-038",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t23",
+      "tier": "intermediate",
+      "english": "There are no furniture pieces in this room.",
+      "acceptedAnswers": [
+        "In diesem Raum sind keine Möbel."
+      ],
+      "grammarHint": "'Möbel' is always plural -> 'keine Möbel'.",
+      "keyGrammarPoint": "Plural: Möbel",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-011",
+        "v-a1-02-005",
+        "v-a1-c1-037",
+        "v-a1-c5-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t24",
+      "tier": "intermediate",
+      "english": "Why is the machine not working?",
+      "acceptedAnswers": [
+        "Warum geht die Maschine nicht?"
+      ],
+      "grammarHint": "'nicht' negates the verb at the end.",
+      "keyGrammarPoint": "W-Frage + nicht",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c1-041",
+        "v-a1-c5-001",
+        "v-a1-02-024",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t25",
+      "tier": "hard",
+      "english": "Yesterday we viewed an apartment on the fourth floor, but it had no elevator.",
+      "acceptedAnswers": [
+        "Gestern haben wir eine Wohnung im vierten Stock besichtigt, aber sie hatte keinen Aufzug."
+      ],
+      "grammarHint": "'besichtigen' (no ge-) + Präteritum 'hatte'.",
+      "keyGrammarPoint": "besichtigen + keinen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c5-002",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t26",
+      "tier": "hard",
+      "english": "My cupboard is very big, so we cannot put it in the corner.",
+      "acceptedAnswers": [
+        "Mein Schrank ist sehr groß, also können wir ihn nicht in die Ecke stellen."
+      ],
+      "grammarHint": "'ihn' (der Schrank) + directional 'in die Ecke'.",
+      "keyGrammarPoint": "ihn + in die Ecke",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-02-020",
+        "v-a1-c1-037",
+        "v-a1-c1-030",
+        "v-a1-c8-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t27",
+      "tier": "hard",
+      "english": "The landlord wants to rent out the apartment immediately, because he is moving.",
+      "acceptedAnswers": [
+        "Der Vermieter will die Wohnung sofort vermieten, denn er zieht um."
+      ],
+      "grammarHint": "Contrast 'mieten' vs 'vermieten' + 'umziehen'.",
+      "keyGrammarPoint": "vermieten + umziehen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-030",
+        "v-a1-c3-003",
+        "v-a1-02-002",
+        "v-a1-c7-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t28",
+      "tier": "hard",
+      "english": "Are you married or single? We are married and have two children.",
+      "acceptedAnswers": [
+        "Sind Sie verheiratet oder ledig? Wir sind verheiratet und haben zwei Kinder."
+      ],
+      "grammarHint": "Formal question + plural answer.",
+      "keyGrammarPoint": "Familienstand",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-02-042",
+        "v-a1-c7-003",
+        "v-a1-02-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t29",
+      "tier": "hard",
+      "english": "Earlier we had a house with a garden, but without a balcony.",
+      "acceptedAnswers": [
+        "Früher hatten wir ein Haus mit einem Garten, aber ohne Balkon."
+      ],
+      "grammarHint": "'hatten' + 'mit einem' (Dat).",
+      "keyGrammarPoint": "hatten + mit/ohne",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c4-019",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t30",
+      "tier": "hard",
+      "english": "Without an elevator we must take the stairs every day.",
+      "acceptedAnswers": [
+        "Ohne Aufzug müssen wir die Treppe nehmen."
+      ],
+      "grammarHint": "'ohne' in pos 1 -> verb pos 2.",
+      "keyGrammarPoint": "ohne + Treppe",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-02-014",
+        "v-a1-c3-002",
+        "v-a1-c1-005",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t31",
+      "tier": "hard",
+      "english": "Is the key on the table in the kitchen or in the cupboard?",
+      "acceptedAnswers": [
+        "Liegt der Schlüssel auf dem Tisch in der Küche oder im Schrank?"
+      ],
+      "grammarHint": "'liegen' takes dative for all locations.",
+      "keyGrammarPoint": "liegen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c2-025",
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-a1-c4-001",
+        "v-a1-02-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t32",
+      "tier": "hard",
+      "english": "Yesterday the fridge was broken, so Paul called the landlord immediately.",
+      "acceptedAnswers": [
+        "Gestern war der Kühlschrank kaputt, also hat Paul sofort den Vermieter angerufen."
+      ],
+      "grammarHint": "Präteritum 'war' + 'also' + Perfekt.",
+      "keyGrammarPoint": "war + angerufen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-023",
+        "v-a1-c8-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t33",
+      "tier": "hard",
+      "english": "Our apartment has three rooms, a bright kitchen, a small bath and a nice balcony.",
+      "acceptedAnswers": [
+        "Unsere Wohnung hat drei Zimmer, eine Küche, ein Bad und einen Balkon."
+      ],
+      "grammarHint": "Clean gender mix: die/eine, das/ein, der/einen.",
+      "keyGrammarPoint": "Accusative genders",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-02-002",
+        "v-a1-c1-038",
+        "v-a1-01-004",
+        "v-a1-02-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t34",
+      "tier": "hard",
+      "english": "On the form we write male or female.",
+      "acceptedAnswers": [
+        "Auf dem Bogen schreiben wir männlich oder weiblich."
+      ],
+      "grammarHint": "'männlich' / 'weiblich'.",
+      "keyGrammarPoint": "männlich / weiblich",
+      "requiredVocabIds": [
+        "v-a1-c4-001",
+        "v-a1-c5-001",
+        "v-a1-c2-033",
+        "v-a1-c2-009",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t35",
+      "tier": "hard",
+      "english": "Why is the room without light? Turn on the light, please!",
+      "acceptedAnswers": [
+        "Warum ist der Raum ohne Licht? Machen Sie bitte das Licht an!"
+      ],
+      "grammarHint": "W-question + imperative.",
+      "keyGrammarPoint": "anmachen",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-005",
+        "v-a1-c6-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-02-t36",
+      "tier": "hard",
+      "english": "Next Saturday we are renting an apartment with eighty square meters.",
+      "acceptedAnswers": [
+        "Nächsten Samstag mieten wir eine Wohnung mit achtzig Quadratmetern."
+      ],
+      "grammarHint": "'mieten' + 'mit achtzig Quadratmetern'.",
+      "keyGrammarPoint": "mieten + Quadratmeter",
+      "requiredVocabIds": [
+        "v-a1-c8-027",
+        "v-a1-c7-037",
+        "v-a1-02-028",
+        "v-a1-c1-005",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-02-r-e1",
+        "tier": "easy",
+        "formatLabel": "Anzeige",
+        "title": "Wohnung zu vermieten",
+        "passage": "Hallo! Ich vermiete eine Wohnung in Köln. Sie liegt im zweiten Stock und hat einen Aufzug. Sie hat drei Zimmer, eine Küche, ein Bad mit Dusche und einen Balkon. Alle Räume sind hell und ruhig. Die Wohnung hat siebzig Quadratmeter.",
+        "questions": [
+          {
+            "id": "a1-02-r-e1-q1",
+            "prompt": "Wo liegt die Wohnung?",
+            "options": [
+              "Im ersten Stock",
+              "Im zweiten Stock",
+              "Im dritten Stock",
+              "Im vierten Stock"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Sie liegt im zweiten Stock",
+            "explanation": "Second floor."
+          },
+          {
+            "id": "a1-02-r-e1-q2",
+            "prompt": "Wie viele Zimmer hat die Wohnung?",
+            "options": [
+              "Zwei",
+              "Drei",
+              "Vier",
+              "Fünf"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Sie hat drei Zimmer",
+            "explanation": "Three rooms."
+          },
+          {
+            "id": "a1-02-r-e1-q3",
+            "prompt": "Hat die Wohnung einen Aufzug?",
+            "options": [
+              "Ja",
+              "Nein",
+              "Nur eine Treppe",
+              "Nur im vierten Stock"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "und hat einen Aufzug.",
+            "explanation": "Yes, it has an elevator."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-r-e2",
+        "tier": "easy",
+        "formatLabel": "Nachricht",
+        "title": "Unsere neuen Möbel",
+        "passage": "Hallo Lisa! Unsere neuen Möbel sind heute angekommen! Der Schrank steht jetzt in der Ecke. Das Sofa ist breit und steht in der Mitte. In der Küche haben wir einen Herd und einen Kühlschrank. Wann besuchst du uns? Max",
+        "questions": [
+          {
+            "id": "a1-02-r-e2-q1",
+            "prompt": "Wo steht der Schrank?",
+            "options": [
+              "In der Mitte",
+              "In der Küche",
+              "In der Ecke",
+              "Auf dem Balkon"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Der Schrank steht jetzt in der Ecke.",
+            "explanation": "In the corner."
+          },
+          {
+            "id": "a1-02-r-e2-q2",
+            "prompt": "Wo stehen Herd und Kühlschrank?",
+            "options": [
+              "Im Bad",
+              "In der Küche",
+              "Im Garten",
+              "Am Eingang"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "In der Küche haben wir einen Herd und einen Kühlschrank.",
+            "explanation": "In the kitchen."
+          },
+          {
+            "id": "a1-02-r-e2-q3",
+            "prompt": "Wie ist das Sofa?",
+            "options": [
+              "Klein",
+              "Alt",
+              "Breit",
+              "Kaputt"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Das Sofa ist breit",
+            "explanation": "It is wide."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-r-e3",
+        "tier": "easy",
+        "formatLabel": "Bogen",
+        "title": "Name und Ort",
+        "passage": "Vorname: Maria. Familienname: Thomas. Geburtsort: Dresden. Geburtsjahr: 1998. Familienstand: ledig. Wohnung: Straße 12, dritter Stock, Eingang rechts. Schlüssel: beim Vermieter Paul.",
+        "questions": [
+          {
+            "id": "a1-02-r-e3-q1",
+            "prompt": "Wie ist der Familienstand von Maria?",
+            "options": [
+              "Verheiratet",
+              "Ledig",
+              "Alt",
+              "Jung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Familienstand: ledig.",
+            "explanation": "She is single."
+          },
+          {
+            "id": "a1-02-r-e3-q2",
+            "prompt": "Wo liegt die Wohnung?",
+            "options": [
+              "Im ersten Stock",
+              "Im zweiten Stock",
+              "Im dritten Stock",
+              "Am Ausgang"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dritter Stock, Eingang rechts.",
+            "explanation": "On the third floor."
+          },
+          {
+            "id": "a1-02-r-e3-q3",
+            "prompt": "Wer hat den Schlüssel?",
+            "options": [
+              "Maria",
+              "Anna",
+              "Der Vermieter Paul",
+              "Die Dame"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Schlüssel: beim Vermieter Paul.",
+            "explanation": "Landlord Paul has the key."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-02-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Wohnung besichtigen",
+        "passage": "Hallo Herr Karl! Ich möchte gern die Wohnung im vierten Stock besichtigen. Sie ist hell und ruhig, das ist sehr gut. Wann kann ich kommen? Am Freitag um halb fünf? Mit dem Aufzug bin ich schnell oben. Danke! Sara",
+        "questions": [
+          {
+            "id": "a1-02-r-m1-q1",
+            "prompt": "Was möchte Sara machen?",
+            "options": [
+              "Möbel verkaufen",
+              "Die Wohnung besichtigen",
+              "Einen Tisch kaufen",
+              "Im Garten arbeiten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Wohnung im vierten Stock besichtigen.",
+            "explanation": "View the apartment."
+          },
+          {
+            "id": "a1-02-r-m1-q2",
+            "prompt": "Wann möchte Sara kommen?",
+            "options": [
+              "Am Dienstag",
+              "Am Donnerstag",
+              "Am Freitag um halb fünf",
+              "Am Sonntag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Am Freitag um halb fünf?",
+            "explanation": "Friday at 4:30."
+          },
+          {
+            "id": "a1-02-r-m1-q3",
+            "prompt": "Wie kommt Sara nach oben?",
+            "options": [
+              "Mit dem Aufzug",
+              "Über die Treppe",
+              "Durch den Garten",
+              "Über den Balkon"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Mit dem Aufzug bin ich schnell oben.",
+            "explanation": "By elevator."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Notiz",
+        "title": "Reparatur im Haus",
+        "passage": "Achtung! Am Mittwoch von acht bis zwölf Uhr geht der Aufzug nicht, denn ein Mann repariert ihn. Bitte nehmen Sie die Treppe! Auch das Licht am Eingang bleibt bis Mittag aus. Danke! Der Vermieter",
+        "questions": [
+          {
+            "id": "a1-02-r-m2-q1",
+            "prompt": "Wann geht der Aufzug nicht?",
+            "options": [
+              "Am Dienstag",
+              "Am Mittwoch",
+              "Am Freitag",
+              "Am Samstag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Am Mittwoch von acht bis zwölf Uhr geht der Aufzug nicht",
+            "explanation": "Wednesday 8-12."
+          },
+          {
+            "id": "a1-02-r-m2-q2",
+            "prompt": "Was sollen die Leute nehmen?",
+            "options": [
+              "Den Ausgang",
+              "Den Balkon",
+              "Die Treppe",
+              "Den Schrank"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Bitte nehmen Sie die Treppe!",
+            "explanation": "Take the stairs."
+          },
+          {
+            "id": "a1-02-r-m2-q3",
+            "prompt": "Was bleibt bis Mittag aus?",
+            "options": [
+              "Die Maschine",
+              "Der Herd",
+              "Der Kühlschrank",
+              "Das Licht am Eingang"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Auch das Licht am Eingang bleibt bis Mittag aus.",
+            "explanation": "Entrance light."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch im Brief",
+        "title": "Mein Geburtstag",
+        "passage": "Hallo Jonas! Am Samstag ist mein Geburtstag! Wir feiern ab sechs Uhr im Garten vom Haus. Wir haben viel Platz, also komm gern! Wir grillen bis zehn Uhr, dann gehen wir in das Apartment. Lukas",
+        "questions": [
+          {
+            "id": "a1-02-r-m3-q1",
+            "prompt": "Wo feiern sie den Geburtstag?",
+            "options": [
+              "Am Schalter",
+              "In der Küche",
+              "Im Garten",
+              "Auf der Straße"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Wir feiern ab sechs Uhr im Garten",
+            "explanation": "In the garden."
+          },
+          {
+            "id": "a1-02-r-m3-q2",
+            "prompt": "Bis wann grillen sie?",
+            "options": [
+              "Bis acht Uhr",
+              "Bis neun Uhr",
+              "Bis zehn Uhr",
+              "Bis zwölf Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Wir grillen bis zehn Uhr",
+            "explanation": "Until 10 PM."
+          },
+          {
+            "id": "a1-02-r-m3-q3",
+            "prompt": "Was machen sie um zehn Uhr?",
+            "options": [
+              "Sie schlafen",
+              "Sie fahren nach Wien",
+              "Sie gehen in das Apartment",
+              "Sie kaufen Möbel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dann gehen wir in das Apartment.",
+            "explanation": "Go inside the apartment."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-02-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Die Wohnung von Paul",
+        "passage": "Früher war Paul ledig und hat in einem kleinen Zimmer gewohnt. Jetzt ist er verheiratet und hat mit Anna ein Haus gemietet. Das Haus hat fünf Räume, einen Garten und einen Balkon. Gestern sind alle Möbel angekommen, aber der Kühlschrank war leider kaputt.",
+        "questions": [
+          {
+            "id": "a1-02-r-h1-q1",
+            "prompt": "Wie hat Paul früher gewohnt?",
+            "options": [
+              "In einem großen Haus",
+              "In einem kleinen Zimmer",
+              "In einem Apartment",
+              "Im vierten Stock"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hat in einem kleinen Zimmer gewohnt.",
+            "explanation": "In a small room."
+          },
+          {
+            "id": "a1-02-r-h1-q2",
+            "prompt": "Was haben Paul und Anna jetzt gemietet?",
+            "options": [
+              "Ein Apartment",
+              "Ein Zimmer",
+              "Ein Haus",
+              "Einen Schrank"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Haus gemietet.",
+            "explanation": "They rented a house."
+          },
+          {
+            "id": "a1-02-r-h1-q3",
+            "prompt": "Was war gestern kaputt?",
+            "options": [
+              "Der Herd",
+              "Die Dusche",
+              "Das Licht",
+              "Der Kühlschrank"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "aber der Kühlschrank war leider kaputt.",
+            "explanation": "The fridge was broken."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-r-h2",
+        "tier": "hard",
+        "formatLabel": "Schild",
+        "title": "Haus und Garten",
+        "passage": "Willkommen im Haus! Bitte schließen Sie am Abend den Eingang und machen Sie das Licht auf der Treppe aus. Der Garten ist für alle Leute frei, aber das Grillen auf dem Balkon ist verboten. Bei einem Problem rufen Sie bitte den Vermieter an.",
+        "questions": [
+          {
+            "id": "a1-02-r-h2-q1",
+            "prompt": "Was soll man am Abend schließen?",
+            "options": [
+              "Das Bad",
+              "Die Küche",
+              "Den Eingang",
+              "Die Straße"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Bitte schließen Sie am Abend den Eingang",
+            "explanation": "Close the entrance."
+          },
+          {
+            "id": "a1-02-r-h2-q2",
+            "prompt": "Was ist auf dem Balkon verboten?",
+            "options": [
+              "Sitzen",
+              "Sprechen",
+              "Grillen",
+              "Lesen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "aber das Grillen auf dem Balkon ist verboten.",
+            "explanation": "Barbecuing on the balcony."
+          },
+          {
+            "id": "a1-02-r-h2-q3",
+            "prompt": "Wen soll man bei einem Problem anrufen?",
+            "options": [
+              "Die Polizei",
+              "Den Vermieter",
+              "Den Jungen",
+              "Den Schalter"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "rufen Sie bitte den Vermieter an.",
+            "explanation": "Call the landlord."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-r-h3",
+        "tier": "hard",
+        "formatLabel": "Bogen",
+        "title": "Zwei Wohnungen",
+        "passage": "Die erste Wohnung hat achtzig Quadratmeter, eine große Küche, aber keine Dusche und keinen Balkon. Die zweite Wohnung hat nur sechzig Quadratmeter, ist aber sehr ruhig und hell. Sie liegt im ersten Stock und hat einen Balkon.",
+        "questions": [
+          {
+            "id": "a1-02-r-h3-q1",
+            "prompt": "Was hat die erste Wohnung nicht?",
+            "options": [
+              "Die Küche",
+              "Der Platz",
+              "Dusche und Balkon",
+              "Die Möbel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "keine Dusche und keinen Balkon.",
+            "explanation": "No shower or balcony."
+          },
+          {
+            "id": "a1-02-r-h3-q2",
+            "prompt": "Wo liegt die zweite Wohnung?",
+            "options": [
+              "Im ersten Stock",
+              "Im zweiten Stock",
+              "Im dritten Stock",
+              "Im Dorf"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Sie liegt im ersten Stock",
+            "explanation": "First floor."
+          },
+          {
+            "id": "a1-02-r-h3-q3",
+            "prompt": "Wie viele Quadratmeter hat die erste Wohnung?",
+            "options": [
+              "Sechzig",
+              "Siebzig",
+              "Achtzig",
+              "Neunzig"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Die erste Wohnung hat achtzig Quadratmeter",
+            "explanation": "80 square meters."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-02-l-e1",
+        "tier": "easy",
+        "formatLabel": "Besichtigung",
+        "title": "Im neuen Zimmer",
+        "contextEn": "Two people look at an apartment.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Hier ist das Zimmer. Es ist hell und hat einen Balkon!",
+            "lineEn": "Here is the room. It is bright and has a balcony!"
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Wunderbar! Und wo ist die Küche?",
+            "lineEn": "Wonderful! And where is the kitchen?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Die Küche ist links, und das Bad ist in der Ecke.",
+            "lineEn": "The kitchen is on the left, and the bath is in the corner."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-e1-q1",
+            "prompt": "Wie ist das Zimmer?",
+            "options": [
+              "Klein und alt",
+              "Hell mit Balkon",
+              "Kaputt",
+              "Spät"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Es ist hell und hat einen Balkon!",
+            "explanation": "Bright with a balcony."
+          },
+          {
+            "id": "a1-02-l-e1-q2",
+            "prompt": "Wo ist das Bad?",
+            "options": [
+              "Rechts",
+              "Draußen",
+              "In der Ecke",
+              "Auf dem Balkon"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "das Bad ist in der Ecke.",
+            "explanation": "In the corner."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-l-e2",
+        "tier": "easy",
+        "formatLabel": "Telefonat",
+        "title": "Der Schlüssel",
+        "contextEn": "Tom asks Lisa about the key.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Hallo Lisa! Wo liegt mein Schlüssel?",
+            "lineEn": "Hello Lisa! Where is my key?"
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Er liegt auf dem Tisch in der Küche.",
+            "lineEn": "It is lying on the table in the kitchen."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-e2-q1",
+            "prompt": "Was sucht Tom?",
+            "options": [
+              "Sein Buch",
+              "Seinen Schlüssel",
+              "Sein Bett",
+              "Seinen Tisch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Wo liegt mein Schlüssel?",
+            "explanation": "His key."
+          },
+          {
+            "id": "a1-02-l-e2-q2",
+            "prompt": "Wo liegt der Schlüssel?",
+            "options": [
+              "Im Schrank",
+              "Auf dem Sofa",
+              "Auf dem Tisch in der Küche",
+              "Im Bad"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf dem Tisch in der Küche.",
+            "explanation": "On the kitchen table."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-l-e3",
+        "tier": "easy",
+        "formatLabel": "Bogen ausfüllen",
+        "title": "Am Schalter",
+        "contextEn": "Filling out a form.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Herr",
+            "gender": "male",
+            "lineDe": "Guten—Hallo! Sind Sie verheiratet?",
+            "lineEn": "Hello! Are you married?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Nein, ich bin ledig. Mein Geburtsort ist Basel und mein Geburtsjahr ist 1995.",
+            "lineEn": "No, I am single. My birthplace is Basel and my birth year is 1995."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-e3-q1",
+            "prompt": "Was ist ihr Familienstand?",
+            "options": [
+              "Verheiratet",
+              "Ledig",
+              "Jung",
+              "Alt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ich bin ledig.",
+            "explanation": "She is single."
+          },
+          {
+            "id": "a1-02-l-e3-q2",
+            "prompt": "Wo ist ihr Geburtsort?",
+            "options": [
+              "Berlin",
+              "Wien",
+              "Basel",
+              "Köln"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Mein Geburtsort ist Basel",
+            "explanation": "Basel."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-02-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Möbel planen",
+        "title": "Wohin kommt das Sofa?",
+        "contextEn": "Two roommates arrange furniture.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Wo stellen wir das Sofa? In die Ecke?",
+            "lineEn": "Where do we put the sofa? Into the corner?"
+          },
+          {
+            "speaker": "Eva",
+            "gender": "female",
+            "lineDe": "Nein, der Schrank kommt in die Ecke. Wir stellen das Sofa in die Mitte!",
+            "lineEn": "No, the cupboard goes into the corner. We are putting the sofa in the middle!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-m1-q1",
+            "prompt": "Was kommt in die Ecke?",
+            "options": [
+              "Das Sofa",
+              "Das Bett",
+              "Der Schrank",
+              "Der Tisch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "der Schrank kommt in die Ecke.",
+            "explanation": "The cupboard."
+          },
+          {
+            "id": "a1-02-l-m1-q2",
+            "prompt": "Wohin stellen sie das Sofa?",
+            "options": [
+              "In die Ecke",
+              "In die Mitte",
+              "In die Küche",
+              "Auf den Balkon"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Wir stellen das Sofa in die Mitte!",
+            "explanation": "Into the middle."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Problem in der Küche",
+        "title": "Die Maschine",
+        "contextEn": "Reporting a broken appliance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Entschuldigung, der Herd und die Maschine in der Küche gehen nicht.",
+            "lineEn": "Excuse me, the stove and the machine in the kitchen do not work."
+          },
+          {
+            "speaker": "Vermieter",
+            "gender": "male",
+            "lineDe": "Kein Problem! Ich komme am Donnerstag um neun Uhr und repariere alles.",
+            "lineEn": "No problem! I will come on Thursday at nine and repair everything."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-m2-q1",
+            "prompt": "Was geht in der Küche nicht?",
+            "options": [
+              "Nur das Licht",
+              "Nur der Kühlschrank",
+              "Der Herd und die Maschine",
+              "Die Dusche"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "der Herd und die Maschine in der Küche gehen nicht.",
+            "explanation": "Stove and machine."
+          },
+          {
+            "id": "a1-02-l-m2-q2",
+            "prompt": "Wann kommt der Vermieter?",
+            "options": [
+              "Am Dienstag",
+              "Am Mittwoch",
+              "Am Donnerstag um neun Uhr",
+              "Am Samstag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "am Donnerstag um neun Uhr",
+            "explanation": "Thursday at 9."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Wohnungssuche",
+        "title": "Miete und Stock",
+        "contextEn": "Discussing a rental.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Die Wohnung im ersten Stock hat fünfzig Quadratmeter. Die Miete ist nicht hoch.",
+            "lineEn": "The apartment on the first floor has fifty square meters. The rent is not high."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Hat sie auch einen Garten oder nur einen Balkon?",
+            "lineEn": "Does it also have a garden or only a balcony?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Sie hat nur einen Balkon, aber eine Toilette und eine Dusche.",
+            "lineEn": "It only has a balcony, but a toilet and a shower."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-m3-q1",
+            "prompt": "Wie groß ist die Wohnung?",
+            "options": [
+              "Vierzig Quadratmeter",
+              "Fünfzig Quadratmeter",
+              "Sechzig Quadratmeter",
+              "Siebzig Quadratmeter"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hat fünfzig Quadratmeter.",
+            "explanation": "50 sqm."
+          },
+          {
+            "id": "a1-02-l-m3-q2",
+            "prompt": "Was hat die Wohnung nicht?",
+            "options": [
+              "Einen Balkon",
+              "Eine Dusche",
+              "Einen Garten",
+              "Eine Toilette"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Sie hat nur einen Balkon",
+            "explanation": "No garden."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-02-l-h1",
+        "tier": "hard",
+        "formatLabel": "Rückblick",
+        "title": "Mein altes Dorf",
+        "contextEn": "Comparing two apartments.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Früher habe ich im Dorf gewohnt. Unser Haus hatte acht Zimmer, aber es war sehr alt.",
+            "lineEn": "Earlier I lived in the village. Our house had eight rooms, but it was very old."
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Und jetzt? Wohnst du jetzt im Apartment in Hamburg?",
+            "lineEn": "And now? Do you live in an apartment in Hamburg now?"
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Ja, ich wohne im zweiten Stock. Es hat leider keinen Aufzug, aber die Wohnung ist ruhig und hell.",
+            "lineEn": "Yes, I live on the second floor. Sadly there is no elevator, but the apartment is quiet and bright."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-h1-q1",
+            "prompt": "Wie war das Haus im Dorf?",
+            "options": [
+              "Neu und hell",
+              "Sehr alt mit acht Zimmern",
+              "Klein und ruhig",
+              "Kaputt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Unser Haus hatte acht Zimmer, aber es war sehr alt.",
+            "explanation": "Old with 8 rooms."
+          },
+          {
+            "id": "a1-02-l-h1-q2",
+            "prompt": "Was hat das Apartment nicht?",
+            "options": [
+              "Ein Balkon",
+              "Das Licht",
+              "Ein Aufzug",
+              "Ein Tisch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "hat leider keinen Aufzug",
+            "explanation": "No elevator."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-l-h2",
+        "tier": "hard",
+        "formatLabel": "Hausordnung",
+        "title": "Eingang und Ausgang",
+        "contextEn": "Instructions for a new tenant.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Vermieter",
+            "gender": "male",
+            "lineDe": "Willkommen! Der Eingang ist hier links, der Ausgang zum Garten ist hinten. Bitte stellen Sie keine Möbel auf die Treppe.",
+            "lineEn": "Welcome! The entrance is here on the left, the exit to the garden is in the back. Please do not put any furniture on the stairs."
+          },
+          {
+            "speaker": "Mieterin",
+            "gender": "female",
+            "lineDe": "Alles klar! Und wo ist mein Schlüssel?",
+            "lineEn": "All clear! And where is my key?"
+          },
+          {
+            "speaker": "Vermieter",
+            "gender": "male",
+            "lineDe": "Ihr Schlüssel liegt in der Küche auf dem Tisch.",
+            "lineEn": "Your key is on the kitchen table."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-h2-q1",
+            "prompt": "Wo ist der Ausgang zum Garten?",
+            "options": [
+              "Links",
+              "Rechts",
+              "Hinten",
+              "Oben"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "der Ausgang zum Garten ist hinten.",
+            "explanation": "In the back."
+          },
+          {
+            "id": "a1-02-l-h2-q2",
+            "prompt": "Was soll man nicht auf die Treppe stellen?",
+            "options": [
+              "Schlüssel",
+              "Möbel",
+              "Bücher",
+              "Zeitungen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "stellen Sie keine Möbel auf die Treppe.",
+            "explanation": "No furniture on the stairs."
+          }
+        ]
+      },
+      {
+        "id": "a1-02-l-h3",
+        "tier": "hard",
+        "formatLabel": "Party-Plan",
+        "title": "Geburtstag im Garten",
+        "contextEn": "Planning a birthday.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Mein Geburtstag ist am Sonntag! Möchtest du kommen? Wir essen in der Küche, dann gehen wir in den Garten.",
+            "lineEn": "My birthday is on Sunday! Would you like to come? We eat in the kitchen, then go into the garden."
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Gern! Muss ich einen Tisch mitbringen?",
+            "lineEn": "Gladly! Do I have to bring something?"
+          },
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Nein, wir haben alle Möbel. Komm einfach um vier Uhr!",
+            "lineEn": "No, we have all furniture. Just come at four o'clock!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-02-l-h3-q1",
+            "prompt": "Wann feiert Lena ihren Geburtstag?",
+            "options": [
+              "Am Samstag",
+              "Am Sonntag",
+              "Am Freitag",
+              "Am Mittwoch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Mein Geburtstag ist am Sonntag!",
+            "explanation": "On Sunday."
+          },
+          {
+            "id": "a1-02-l-h3-q2",
+            "prompt": "Muss Paul Möbel mitbringen?",
+            "options": [
+              "Ja, einen Tisch",
+              "Ja, ein Sofa",
+              "Nein, sie haben alle Möbel",
+              "Ja, einen Schrank"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Nein, wir haben alle Möbel.",
+            "explanation": "No, they have everything."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-02-w-e1",
+        "tier": "easy",
+        "formatLabel": "Kurze Beschreibung",
+        "scenarioEn": "Describe your apartment.",
+        "promptDe": "Schreiben Sie: Wie viele Zimmer hat Ihre Wohnung? Hat sie einen Balkon?",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-e1-p1",
+            "labelEn": "Rooms",
+            "keywordsDe": [
+              "zimmer"
+            ]
+          },
+          {
+            "id": "a1-02-w-e1-p2",
+            "labelEn": "Kitchen/Bath",
+            "keywordsDe": [
+              "küche",
+              "bad"
+            ]
+          },
+          {
+            "id": "a1-02-w-e1-p3",
+            "labelEn": "Balcony/Garden",
+            "keywordsDe": [
+              "balkon",
+              "garten"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "aber"
+        ],
+        "modelAnswerDe": "Meine Wohnung hat drei Zimmer, eine Küche und ein Bad mit Dusche. Sie ist ruhig, aber sie hat keinen Balkon."
+      },
+      {
+        "id": "a1-02-w-e2",
+        "tier": "easy",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Ask about an apartment.",
+        "promptDe": "Schreiben Sie an den Vermieter: Sie möchten die Wohnung mieten und fragen nach der Miete.",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-e2-p1",
+            "labelEn": "Rent verb",
+            "keywordsDe": [
+              "mieten"
+            ]
+          },
+          {
+            "id": "a1-02-w-e2-p2",
+            "labelEn": "Rent noun",
+            "keywordsDe": [
+              "miete"
+            ]
+          },
+          {
+            "id": "a1-02-w-e2-p3",
+            "labelEn": "Question",
+            "keywordsDe": [
+              "wann",
+              "wie",
+              "besichtigen"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "denn"
+        ],
+        "modelAnswerDe": "Hallo Herr Karl! Ich möchte die Wohnung mieten, denn sie ist hell. Wie ist die Miete und wann kann ich sie besichtigen? Paul"
+      },
+      {
+        "id": "a1-02-w-e3",
+        "tier": "easy",
+        "formatLabel": "Formular-Notiz",
+        "scenarioEn": "State personal details.",
+        "promptDe": "Schreiben Sie: Ihr Geburtsort, Geburtsjahr und Familienstand.",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-e3-p1",
+            "labelEn": "Birthplace",
+            "keywordsDe": [
+              "geburtsort"
+            ]
+          },
+          {
+            "id": "a1-02-w-e3-p2",
+            "labelEn": "Birth year",
+            "keywordsDe": [
+              "geburtsjahr"
+            ]
+          },
+          {
+            "id": "a1-02-w-e3-p3",
+            "labelEn": "Status",
+            "keywordsDe": [
+              "ledig",
+              "verheiratet"
+            ]
+          }
+        ],
+        "minWords": 15,
+        "maxWords": 38,
+        "targetConnectors": [
+          "und",
+          "jetzt"
+        ],
+        "modelAnswerDe": "Mein Geburtsort ist Dresden und mein Geburtsjahr ist 1995. Ich bin ledig, aber jetzt wohne ich in Berlin."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-02-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Arrange furniture in a room.",
+        "promptDe": "Schreiben Sie an Sara: Wo stehen das Bett, der Tisch und der Schrank?",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-m1-p1",
+            "labelEn": "Bed",
+            "keywordsDe": [
+              "bett"
+            ]
+          },
+          {
+            "id": "a1-02-w-m1-p2",
+            "labelEn": "Table",
+            "keywordsDe": [
+              "tisch"
+            ]
+          },
+          {
+            "id": "a1-02-w-m1-p3",
+            "labelEn": "Cupboard",
+            "keywordsDe": [
+              "schrank"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "dann"
+        ],
+        "modelAnswerDe": "Hallo Sara! Unser Zimmer ist groß, also stellen wir das Bett links und den Schrank in die Ecke. Der Tisch steht in der Mitte, aber in der Küche haben wir keinen Platz mehr. Max"
+      },
+      {
+        "id": "a1-02-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Nachricht an Vermieter",
+        "scenarioEn": "Report a problem in the apartment.",
+        "promptDe": "Schreiben Sie an den Vermieter: Der Kühlschrank oder das Licht ist kaputt.",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-m2-p1",
+            "labelEn": "Appliance",
+            "keywordsDe": [
+              "kühlschrank",
+              "herd",
+              "licht",
+              "aufzug"
+            ]
+          },
+          {
+            "id": "a1-02-w-m2-p2",
+            "labelEn": "Problem",
+            "keywordsDe": [
+              "kaputt",
+              "geht nicht"
+            ]
+          },
+          {
+            "id": "a1-02-w-m2-p3",
+            "labelEn": "Time",
+            "keywordsDe": [
+              "morgen",
+              "uhr"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "denn",
+          "also"
+        ],
+        "modelAnswerDe": "Hallo Herr Martin! Leider ist der Kühlschrank in unserer Küche kaputt, denn er geht nicht. Können Sie bitte morgen um zehn Uhr kommen? Der Schlüssel ist am Schalter. Danke! Anna"
+      },
+      {
+        "id": "a1-02-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Einladung",
+        "scenarioEn": "Invite friends to your birthday.",
+        "promptDe": "Laden Sie Ihre Leute zum Geburtstag ein: Wann und wo feiern Sie?",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-m3-p1",
+            "labelEn": "Birthday",
+            "keywordsDe": [
+              "geburtstag"
+            ]
+          },
+          {
+            "id": "a1-02-w-m3-p2",
+            "labelEn": "Time",
+            "keywordsDe": [
+              "samstag",
+              "uhr"
+            ]
+          },
+          {
+            "id": "a1-02-w-m3-p3",
+            "labelEn": "Place",
+            "keywordsDe": [
+              "garten",
+              "balkon",
+              "wohnung"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "also"
+        ],
+        "modelAnswerDe": "Hallo Leute! Am Samstag ist mein Geburtstag, also feiere ich ab sechs Uhr im Garten. Wir grillen zusammen, aber am Abend gehen wir in die Wohnung. Bis Samstag! Lukas"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-02-w-h1",
+        "tier": "hard",
+        "formatLabel": "Wohnungsanzeige",
+        "scenarioEn": "Write a rental ad.",
+        "promptDe": "Schreiben Sie über eine Wohnung: Quadratmeter, Stock und Zimmer.",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-h1-p1",
+            "labelEn": "Rent out",
+            "keywordsDe": [
+              "vermiete"
+            ]
+          },
+          {
+            "id": "a1-02-w-h1-p2",
+            "labelEn": "Size",
+            "keywordsDe": [
+              "quadratmeter"
+            ]
+          },
+          {
+            "id": "a1-02-w-h1-p3",
+            "labelEn": "Rooms",
+            "keywordsDe": [
+              "zimmer",
+              "küche",
+              "balkon"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn"
+        ],
+        "modelAnswerDe": "Ich vermiete ein Apartment mit sechzig Quadratmetern im dritten Stock. Es hat zwei Zimmer, eine Küche mit Kühlschrank und einen Balkon. Es hat keinen Aufzug, aber die Treppe ist breit und der Ort ist sehr ruhig."
+      },
+      {
+        "id": "a1-02-w-h2",
+        "tier": "hard",
+        "formatLabel": "Umzugsbericht",
+        "scenarioEn": "Write about moving.",
+        "promptDe": "Erzählen Sie: Wo haben Sie früher gewohnt und wie ist Ihr neues Haus?",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-h2-p1",
+            "labelEn": "Earlier",
+            "keywordsDe": [
+              "früher",
+              "gewohnt"
+            ]
+          },
+          {
+            "id": "a1-02-w-h2-p2",
+            "labelEn": "House",
+            "keywordsDe": [
+              "haus",
+              "garten"
+            ]
+          },
+          {
+            "id": "a1-02-w-h2-p3",
+            "labelEn": "Furniture",
+            "keywordsDe": [
+              "möbel",
+              "sofa",
+              "schrank"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "und",
+          "dann"
+        ],
+        "modelAnswerDe": "Früher habe ich in einem kleinen Apartment gewohnt, aber jetzt miete ich ein Haus mit Garten. Gestern sind wir umgezogen und haben alle Möbel gebracht. Das Sofa steht in der Mitte, dann stellen wir den Schrank in die Ecke."
+      },
+      {
+        "id": "a1-02-w-h3",
+        "tier": "hard",
+        "formatLabel": "Nachricht",
+        "scenarioEn": "Explain an appointment to look at an apartment.",
+        "promptDe": "Schreiben Sie: Sie möchten am Freitag die Wohnung besichtigen.",
+        "requiredPoints": [
+          {
+            "id": "a1-02-w-h3-p1",
+            "labelEn": "View",
+            "keywordsDe": [
+              "besichtigen"
+            ]
+          },
+          {
+            "id": "a1-02-w-h3-p2",
+            "labelEn": "Day/Time",
+            "keywordsDe": [
+              "freitag",
+              "uhr"
+            ]
+          },
+          {
+            "id": "a1-02-w-h3-p3",
+            "labelEn": "Details",
+            "keywordsDe": [
+              "hell",
+              "ruhig",
+              "miete"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Hallo Frau Peter! Ich möchte am Freitag um halb fünf die Wohnung besichtigen, denn sie hat achtzig Quadratmeter und ist sehr ruhig. Ich bin verheiratet und habe ein Kind, also brauchen wir viel Platz. Wie ist die Miete? Tom"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-02-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wohnung vorstellen",
+        "scenarioEn": "Describe your rooms.",
+        "promptDe": "Sprechen Sie über Ihre Wohnung.",
+        "cueCards": [
+          "Zimmer",
+          "Küche / Bad",
+          "Balkon"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Apartment",
+            "patternsDe": [
+              "wohnung",
+              "zimmer"
+            ]
+          },
+          {
+            "labelEn": "Kitchen/bath",
+            "patternsDe": [
+              "küche",
+              "bad"
+            ]
+          },
+          {
+            "labelEn": "Balcony",
+            "patternsDe": [
+              "balkon"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Meine Wohnung hat zwei Zimmer, eine Küche und ein Bad. Ich habe auch einen Balkon, aber keinen Garten.",
+        "partnerQuestionDe": "Wie groß ist Ihre Wohnung?"
+      },
+      {
+        "id": "a1-02-s-e2",
+        "tier": "easy",
+        "formatLabel": "Personalien",
+        "scenarioEn": "State your birthplace and status.",
+        "promptDe": "Sagen Sie Ihren Geburtsort und Ihren Familienstand.",
+        "cueCards": [
+          "Geburtsort",
+          "Geburtsjahr",
+          "ledig / verheiratet"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Birthplace",
+            "patternsDe": [
+              "geburtsort"
+            ]
+          },
+          {
+            "labelEn": "Year",
+            "patternsDe": [
+              "geburtsjahr"
+            ]
+          },
+          {
+            "labelEn": "Status",
+            "patternsDe": [
+              "ledig",
+              "verheiratet"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Mein Geburtsort ist München, und mein Geburtsjahr ist 1996. Ich bin ledig, aber ich wohne nicht allein.",
+        "partnerQuestionDe": "Sind Sie verheiratet oder ledig?"
+      },
+      {
+        "id": "a1-02-s-e3",
+        "tier": "easy",
+        "formatLabel": "Möbel",
+        "scenarioEn": "Name three pieces of furniture.",
+        "promptDe": "Welche Möbel haben Sie im Zimmer?",
+        "cueCards": [
+          "Tisch",
+          "Bett",
+          "Schrank"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Table",
+            "patternsDe": [
+              "tisch"
+            ]
+          },
+          {
+            "labelEn": "Bed",
+            "patternsDe": [
+              "bett"
+            ]
+          },
+          {
+            "labelEn": "Cupboard",
+            "patternsDe": [
+              "schrank"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Ich habe ein Bett, einen Tisch und einen Schrank. Das Zimmer ist ruhig und hell, aber es ist klein.",
+        "partnerQuestionDe": "Haben Sie auch ein Sofa?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-02-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Fragen zur Wohnung",
+        "scenarioEn": "Ask the landlord 3 questions.",
+        "promptDe": "Fragen Sie den Vermieter nach der Wohnung.",
+        "cueCards": [
+          "Miete?",
+          "Quadratmeter?",
+          "Aufzug?"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Rent",
+            "patternsDe": [
+              "miete"
+            ]
+          },
+          {
+            "labelEn": "Size",
+            "patternsDe": [
+              "quadratmeter"
+            ]
+          },
+          {
+            "labelEn": "Elevator/Floor",
+            "patternsDe": [
+              "aufzug",
+              "stock"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Hallo! Ich möchte die Wohnung mieten. Wie ist die Miete und wie viele Quadratmeter hat sie? Und hat das Haus einen Aufzug?",
+        "partnerQuestionDe": "Die Wohnung hat sechzig Quadratmeter im zweiten Stock."
+      },
+      {
+        "id": "a1-02-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Problem erklären",
+        "scenarioEn": "Tell your roommate about a broken appliance.",
+        "promptDe": "Sprechen Sie über das Problem in der Küche.",
+        "cueCards": [
+          "Herd / Kühlschrank",
+          "kaputt",
+          "Vermieter anrufen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Kitchen",
+            "patternsDe": [
+              "küche",
+              "kühlschrank",
+              "herd"
+            ]
+          },
+          {
+            "labelEn": "Broken",
+            "patternsDe": [
+              "kaputt"
+            ]
+          },
+          {
+            "labelEn": "Call",
+            "patternsDe": [
+              "anrufen",
+              "vermieter"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Entschuldigung, aber unser Kühlschrank ist kaputt und das Licht in der Küche geht nicht. Ich möchte jetzt den Vermieter anrufen, aber er arbeitet bis fünf Uhr.",
+        "partnerQuestionDe": "Hast du den Vermieter schon angerufen?"
+      },
+      {
+        "id": "a1-02-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Wohnung vergleichen",
+        "scenarioEn": "Say why you like an apartment.",
+        "promptDe": "Warum finden Sie die Wohnung gut?",
+        "cueCards": [
+          "hell / ruhig",
+          "Balkon",
+          "Ecke / Mitte"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Adjectives",
+            "patternsDe": [
+              "hell",
+              "ruhig"
+            ]
+          },
+          {
+            "labelEn": "Balcony",
+            "patternsDe": [
+              "balkon"
+            ]
+          },
+          {
+            "labelEn": "Rooms",
+            "patternsDe": [
+              "zimmer",
+              "küche"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich finde diese Wohnung wunderbar, denn alle Zimmer sind hell und ruhig. Ich möchte auf dem Balkon sitzen, aber in der Küche brauche ich einen neuen Herd.",
+        "partnerQuestionDe": "Hat die Wohnung auch einen Garten?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-02-s-h1",
+        "tier": "hard",
+        "formatLabel": "Umzug planen",
+        "scenarioEn": "Plan moving furniture together.",
+        "promptDe": "Planen Sie: Wohin kommen die Möbel?",
+        "cueCards": [
+          "Sofa",
+          "Schrank",
+          "Kühlschrank"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Sofa",
+            "patternsDe": [
+              "sofa"
+            ]
+          },
+          {
+            "labelEn": "Cupboard",
+            "patternsDe": [
+              "schrank"
+            ]
+          },
+          {
+            "labelEn": "Position",
+            "patternsDe": [
+              "mitte",
+              "ecke",
+              "küche"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Morgen bringen wir alle Möbel in das Haus. Ich möchte das Sofa in die Mitte stellen, aber der Schrank kommt in die Ecke. Wir müssen auch den Kühlschrank in die Küche bringen!",
+        "partnerQuestionDe": "Wohin stellen wir den Tisch?"
+      },
+      {
+        "id": "a1-02-s-h2",
+        "tier": "hard",
+        "formatLabel": "Erfahrung erzählen",
+        "scenarioEn": "Talk about your old vs new home.",
+        "promptDe": "Erzählen Sie von Ihrem Haus früher und heute.",
+        "cueCards": [
+          "früher",
+          "Apartment",
+          "Garten"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past",
+            "patternsDe": [
+              "früher",
+              "gewohnt"
+            ]
+          },
+          {
+            "labelEn": "Now",
+            "patternsDe": [
+              "jetzt",
+              "haus",
+              "apartment"
+            ]
+          },
+          {
+            "labelEn": "Feature",
+            "patternsDe": [
+              "garten",
+              "balkon"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Früher habe ich in einem Dorf gewohnt, aber die Wohnung war alt und hatte keine Dusche. Jetzt wohne ich in Hamburg im ersten Stock, und unser Apartment hat einen Balkon.",
+        "partnerQuestionDe": "Ist Ihr Apartment ruhig?"
+      },
+      {
+        "id": "a1-02-s-h3",
+        "tier": "hard",
+        "formatLabel": "Geburtstag organisieren",
+        "scenarioEn": "Organize a birthday party at home.",
+        "promptDe": "Planen Sie Ihren Geburtstag in der Wohnung.",
+        "cueCards": [
+          "Geburtstag",
+          "einladen",
+          "Garten / Balkon"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Birthday",
+            "patternsDe": [
+              "geburtstag"
+            ]
+          },
+          {
+            "labelEn": "Invite",
+            "patternsDe": [
+              "einladen",
+              "leute"
+            ]
+          },
+          {
+            "labelEn": "Room/Garden",
+            "patternsDe": [
+              "garten",
+              "wohnung",
+              "küche"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Am Samstag feiere ich meinen Geburtstag, und ich möchte zehn Leute einladen. Wir sind im Garten, aber am Abend gehen wir in die Wohnung und grillen nicht mehr.",
+        "partnerQuestionDe": "Wann kommen die Leute am Samstag?"
+      }
+    ]
+  }
+}

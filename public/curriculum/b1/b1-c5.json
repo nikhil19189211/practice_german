@@ -1,0 +1,5443 @@
+{
+  "id": "b1-c5",
+  "level": "B1",
+  "kind": "concept",
+  "order": 5,
+  "titleDe": "Konzept 5: Passiv (Vorgangspassiv)",
+  "titleEn": "Passive Voice",
+  "description": "werden + Partizip II in present and simple past, plus passive with modal verbs.",
+  "goetheFocus": "wird/wurde + Partizip II & modal + Partizip II + werden",
+  "vocab": [
+    {
+      "id": "v-b1-c5-001",
+      "article": "",
+      "word": "passiv",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "passive",
+      "exampleDe": "Das ist sehr passiv.",
+      "exampleEn": "That is very passive.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "passiv"
+    },
+    {
+      "id": "v-b1-c5-002",
+      "article": "",
+      "word": "akzeptieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to accept",
+      "exampleDe": "Paul und Anna akzeptieren oft.",
+      "exampleEn": "Paul and Anna often accept.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "akzeptieren"
+    },
+    {
+      "id": "v-b1-c5-003",
+      "article": "",
+      "word": "anerkennen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to recognize / accredit",
+      "exampleDe": "Ich erkenne heute an.",
+      "exampleEn": "I recognize / accredit today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "erkenne"
+    },
+    {
+      "id": "v-b1-c5-004",
+      "article": "",
+      "word": "genehmigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to approve / grant",
+      "exampleDe": "Wir genehmigen heute.",
+      "exampleEn": "We approve / grant today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "genehmigen"
+    },
+    {
+      "id": "v-b1-c5-005",
+      "article": "",
+      "word": "bestrafen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to punish",
+      "exampleDe": "Paul und Anna bestrafen oft.",
+      "exampleEn": "Paul and Anna often punish.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "bestrafen"
+    },
+    {
+      "id": "v-b1-c5-006",
+      "article": "",
+      "word": "verurteilen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sentence / condemn",
+      "exampleDe": "Ich verurteile gern.",
+      "exampleEn": "I like to sentence / condemn.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verurteile"
+    },
+    {
+      "id": "v-b1-c5-007",
+      "article": "",
+      "word": "verhaften",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to arrest",
+      "exampleDe": "Wir verhaften heute.",
+      "exampleEn": "We arrest today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "verhaften"
+    },
+    {
+      "id": "v-b1-c5-008",
+      "article": "",
+      "word": "festnehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to detain / arrest",
+      "exampleDe": "Ich nehme heute fest.",
+      "exampleEn": "I detain / arrest today.",
+      "clozeDe": "Ich ___ heute fest.",
+      "clozeAnswer": "nehme"
+    },
+    {
+      "id": "v-b1-c5-009",
+      "article": "",
+      "word": "beschädigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to damage",
+      "exampleDe": "Ich beschädige gern.",
+      "exampleEn": "I like to damage.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "beschädige"
+    },
+    {
+      "id": "v-b1-c5-010",
+      "article": "",
+      "word": "zerstören",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to destroy",
+      "exampleDe": "Wir zerstören heute.",
+      "exampleEn": "We destroy today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "zerstören"
+    },
+    {
+      "id": "v-b1-c5-011",
+      "article": "",
+      "word": "verschmutzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pollute / dirty",
+      "exampleDe": "Paul und Anna verschmutzen oft.",
+      "exampleEn": "Paul and Anna often pollute / dirty.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verschmutzen"
+    },
+    {
+      "id": "v-b1-c5-012",
+      "article": "",
+      "word": "entsorgen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to dispose of",
+      "exampleDe": "Ich entsorge gern.",
+      "exampleEn": "I like to dispose of.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "entsorge"
+    },
+    {
+      "id": "v-b1-c5-013",
+      "article": "",
+      "word": "löschen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to delete / extinguish",
+      "exampleDe": "Wir löschen heute.",
+      "exampleEn": "We delete / extinguish today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "löschen"
+    },
+    {
+      "id": "v-b1-c5-014",
+      "article": "",
+      "word": "ersetzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to replace / reimburse",
+      "exampleDe": "Paul und Anna ersetzen oft.",
+      "exampleEn": "Paul and Anna often replace / reimburse.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "ersetzen"
+    },
+    {
+      "id": "v-b1-c5-015",
+      "article": "",
+      "word": "verändern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to alter / change",
+      "exampleDe": "Ich verändere gern.",
+      "exampleEn": "I like to alter / change.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verändere"
+    },
+    {
+      "id": "v-b1-c5-016",
+      "article": "",
+      "word": "vergrößern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to enlarge / expand",
+      "exampleDe": "Wir vergrößern heute.",
+      "exampleEn": "We enlarge / expand today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "vergrößern"
+    },
+    {
+      "id": "v-b1-c5-017",
+      "article": "",
+      "word": "verlängern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to extend / renew",
+      "exampleDe": "Paul und Anna verlängern oft.",
+      "exampleEn": "Paul and Anna often extend / renew.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verlängern"
+    },
+    {
+      "id": "v-b1-c5-018",
+      "article": "",
+      "word": "reduzieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to reduce",
+      "exampleDe": "Ich reduziere gern.",
+      "exampleEn": "I like to reduce.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "reduziere"
+    },
+    {
+      "id": "v-b1-c5-019",
+      "article": "",
+      "word": "erhöhen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to increase / raise",
+      "exampleDe": "Wir erhöhen heute.",
+      "exampleEn": "We increase / raise today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "erhöhen"
+    },
+    {
+      "id": "v-b1-c5-020",
+      "article": "",
+      "word": "verteilen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to distribute",
+      "exampleDe": "Paul und Anna verteilen oft.",
+      "exampleEn": "Paul and Anna often distribute.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verteilen"
+    },
+    {
+      "id": "v-b1-c5-021",
+      "article": "",
+      "word": "veröffentlichen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to publish",
+      "exampleDe": "Ich veröffentliche gern.",
+      "exampleEn": "I like to publish.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "veröffentliche"
+    },
+    {
+      "id": "v-b1-c5-022",
+      "article": "",
+      "word": "übertragen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to broadcast / transfer",
+      "exampleDe": "Wir übertragen heute.",
+      "exampleEn": "We broadcast / transfer today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "übertragen"
+    },
+    {
+      "id": "v-b1-c5-023",
+      "article": "",
+      "word": "bekannt geben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to announce",
+      "exampleDe": "Wir geben das Ergebnis bekannt.",
+      "exampleEn": "We announce the result.",
+      "clozeDe": "Wir geben das Ergebnis ___.",
+      "clozeAnswer": "bekannt"
+    },
+    {
+      "id": "v-b1-c5-024",
+      "article": "",
+      "word": "ankündigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to announce (in advance)",
+      "exampleDe": "Ich kündige heute an.",
+      "exampleEn": "I announce (in advance) today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "kündige"
+    },
+    {
+      "id": "v-b1-c5-025",
+      "article": "",
+      "word": "mitteilen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to inform / notify",
+      "exampleDe": "Ich teile heute mit.",
+      "exampleEn": "I inform / notify today.",
+      "clozeDe": "Ich ___ heute mit.",
+      "clozeAnswer": "teile"
+    },
+    {
+      "id": "v-b1-c5-026",
+      "article": "",
+      "word": "ausstellen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to issue / exhibit",
+      "exampleDe": "Ich stelle heute aus.",
+      "exampleEn": "I issue / exhibit today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "stelle"
+    },
+    {
+      "id": "v-b1-c5-027",
+      "article": "",
+      "word": "ausdrucken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to print out",
+      "exampleDe": "Ich drucke heute aus.",
+      "exampleEn": "I print out today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "drucke"
+    },
+    {
+      "id": "v-b1-c5-028",
+      "article": "",
+      "word": "produzieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to produce",
+      "exampleDe": "Wir produzieren heute.",
+      "exampleEn": "We produce today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "produzieren"
+    },
+    {
+      "id": "v-b1-c5-029",
+      "article": "",
+      "word": "einrichten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to furnish / set up",
+      "exampleDe": "Ich richte heute ein.",
+      "exampleEn": "I furnish / set up today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "richte"
+    },
+    {
+      "id": "v-b1-c5-030",
+      "article": "",
+      "word": "einführen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to introduce / import",
+      "exampleDe": "Ich führe heute ein.",
+      "exampleEn": "I introduce / import today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "führe"
+    },
+    {
+      "id": "v-b1-c5-031",
+      "article": "",
+      "word": "einsetzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to deploy / commit",
+      "exampleDe": "Ich setze heute ein.",
+      "exampleEn": "I deploy / commit today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "setze"
+    },
+    {
+      "id": "v-b1-c5-032",
+      "article": "",
+      "word": "gründen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to found / establish",
+      "exampleDe": "Paul und Anna gründen oft.",
+      "exampleEn": "Paul and Anna often found / establish.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "gründen"
+    },
+    {
+      "id": "v-b1-c5-033",
+      "article": "",
+      "word": "fördern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to promote / fund",
+      "exampleDe": "Ich fördere gern.",
+      "exampleEn": "I like to promote / fund.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "fördere"
+    },
+    {
+      "id": "v-b1-c5-034",
+      "article": "",
+      "word": "schützen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to protect",
+      "exampleDe": "Wir schützen heute.",
+      "exampleEn": "We protect today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "schützen"
+    },
+    {
+      "id": "v-b1-c5-035",
+      "article": "",
+      "word": "retten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to rescue / save",
+      "exampleDe": "Paul und Anna retten oft.",
+      "exampleEn": "Paul and Anna often rescue / save.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "retten"
+    },
+    {
+      "id": "v-b1-c5-036",
+      "article": "",
+      "word": "pflegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to care for / maintain",
+      "exampleDe": "Ich pflege gern.",
+      "exampleEn": "I like to care for / maintain.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "pflege"
+    },
+    {
+      "id": "v-b1-c5-037",
+      "article": "",
+      "word": "betreuen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to look after / supervise",
+      "exampleDe": "Wir betreuen heute.",
+      "exampleEn": "We look after / supervise today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "betreuen"
+    },
+    {
+      "id": "v-b1-c5-038",
+      "article": "",
+      "word": "behandeln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to treat",
+      "exampleDe": "Paul und Anna behandeln oft.",
+      "exampleEn": "Paul and Anna often treat.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "behandeln"
+    },
+    {
+      "id": "v-b1-c5-039",
+      "article": "",
+      "word": "operieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to operate (surgery)",
+      "exampleDe": "Ich operiere gern.",
+      "exampleEn": "I like to operate (surgery).",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "operiere"
+    },
+    {
+      "id": "v-b1-c5-040",
+      "article": "",
+      "word": "verpflichtet",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "obligated",
+      "exampleDe": "Es ist verpflichtet.",
+      "exampleEn": "It is obligated.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "verpflichtet"
+    },
+    {
+      "id": "v-b1-c5-041",
+      "article": "",
+      "word": "untersagt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "prohibited",
+      "exampleDe": "Das ist sehr untersagt.",
+      "exampleEn": "That is very prohibited.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "untersagt"
+    },
+    {
+      "id": "v-b1-c5-042",
+      "article": "",
+      "word": "unterlassen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to refrain from",
+      "exampleDe": "Ich unterlasse gern.",
+      "exampleEn": "I like to refrain from.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "unterlasse"
+    },
+    {
+      "id": "v-b1-c5-043",
+      "article": "",
+      "word": "verbieten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to forbid",
+      "exampleDe": "Wir verbieten heute.",
+      "exampleEn": "We forbid today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "verbieten"
+    },
+    {
+      "id": "v-b1-c5-044",
+      "article": "",
+      "word": "verpflegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to cater / provide food",
+      "exampleDe": "Paul und Anna verpflegen oft.",
+      "exampleEn": "Paul and Anna often cater / provide food.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verpflegen"
+    },
+    {
+      "id": "v-b1-c5-045",
+      "article": "",
+      "word": "verpacken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to package / wrap",
+      "exampleDe": "Ich verpacke gern.",
+      "exampleEn": "I like to package / wrap.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verpacke"
+    },
+    {
+      "id": "v-b1-c5-046",
+      "article": "",
+      "word": "zubereiten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to prepare (food)",
+      "exampleDe": "Ich bereite heute zu.",
+      "exampleEn": "I prepare (food) today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "bereite"
+    },
+    {
+      "id": "v-b1-c5-047",
+      "article": "",
+      "word": "mischen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to mix",
+      "exampleDe": "Paul und Anna mischen oft.",
+      "exampleEn": "Paul and Anna often mix.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "mischen"
+    },
+    {
+      "id": "v-b1-c5-048",
+      "article": "",
+      "word": "ordnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to arrange / sort",
+      "exampleDe": "Ich ordne gern.",
+      "exampleEn": "I like to arrange / sort.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "ordne"
+    },
+    {
+      "id": "v-b1-c5-049",
+      "article": "die",
+      "word": "Änderung",
+      "plural": "die Änderungen",
+      "partOfSpeech": "Nomen",
+      "english": "change / modification",
+      "exampleDe": "Die Änderung ist sehr wichtig.",
+      "exampleEn": "The change / modification is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Änderung"
+    },
+    {
+      "id": "v-b1-c5-050",
+      "article": "",
+      "word": "angeben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to state / specify",
+      "exampleDe": "Ich gebe heute an.",
+      "exampleEn": "I state / specify today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "gebe"
+    },
+    {
+      "id": "v-b1-c5-051",
+      "article": "die",
+      "word": "Angabe",
+      "plural": "die Angaben",
+      "partOfSpeech": "Nomen",
+      "english": "piece of information / detail",
+      "exampleDe": "Paul findet die Angabe gut.",
+      "exampleEn": "Paul thinks the piece of information / detail is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Angabe"
+    },
+    {
+      "id": "v-b1-c5-052",
+      "article": "die",
+      "word": "Anlage",
+      "plural": "die Anlagen",
+      "partOfSpeech": "Nomen",
+      "english": "attachment / facility / stereo",
+      "exampleDe": "Ich habe eine Anlage.",
+      "exampleEn": "I have attachment / facility / stereo.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Anlage"
+    },
+    {
+      "id": "v-b1-c5-053",
+      "article": "",
+      "word": "anschaffen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to acquire / buy",
+      "exampleDe": "Ich schaffe heute an.",
+      "exampleEn": "I acquire / buy today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "schaffe"
+    },
+    {
+      "id": "v-b1-c5-054",
+      "article": "",
+      "word": "anzeigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to report to police / display",
+      "exampleDe": "Ich zeige heute an.",
+      "exampleEn": "I report police / display today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "zeige"
+    },
+    {
+      "id": "v-b1-c5-055",
+      "article": "der",
+      "word": "Ärger",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "trouble / anger",
+      "exampleDe": "Paul findet den Ärger gut.",
+      "exampleEn": "Paul thinks the trouble / anger is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Ärger"
+    },
+    {
+      "id": "v-b1-c5-056",
+      "article": "",
+      "word": "ärgerlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "annoying",
+      "exampleDe": "Das ist sehr ärgerlich.",
+      "exampleEn": "That is very annoying.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "ärgerlich"
+    },
+    {
+      "id": "v-b1-c5-057",
+      "article": "die",
+      "word": "Bedingung",
+      "plural": "die Bedingungen",
+      "partOfSpeech": "Nomen",
+      "english": "condition / requirement",
+      "exampleDe": "Die Bedingung ist sehr wichtig.",
+      "exampleEn": "The condition / requirement is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Bedingung"
+    },
+    {
+      "id": "v-b1-c5-058",
+      "article": "die",
+      "word": "Begründung",
+      "plural": "die Begründungen",
+      "partOfSpeech": "Nomen",
+      "english": "justification / reason",
+      "exampleDe": "Wir sprechen über die Begründung.",
+      "exampleEn": "We are talking about the justification / reason.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Begründung"
+    },
+    {
+      "id": "v-b1-c5-059",
+      "article": "die",
+      "word": "Darstellung",
+      "plural": "die Darstellungen",
+      "partOfSpeech": "Nomen",
+      "english": "presentation / depiction",
+      "exampleDe": "Paul findet die Darstellung gut.",
+      "exampleEn": "Paul thinks the presentation / depiction is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Darstellung"
+    },
+    {
+      "id": "v-b1-c5-060",
+      "article": "der",
+      "word": "Gedanke",
+      "plural": "die Gedanken",
+      "partOfSpeech": "Nomen",
+      "english": "thought",
+      "exampleDe": "Ich habe einen Gedanke.",
+      "exampleEn": "I have thought.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Gedanke"
+    },
+    {
+      "id": "v-b1-c5-061",
+      "article": "die",
+      "word": "Eile",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "hurry / rush",
+      "exampleDe": "Die Eile ist sehr wichtig.",
+      "exampleEn": "The hurry / rush is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Eile"
+    },
+    {
+      "id": "v-b1-c5-062",
+      "article": "der",
+      "word": "Einfall",
+      "plural": "die Einfälle",
+      "partOfSpeech": "Nomen",
+      "english": "bright idea",
+      "exampleDe": "Wir sprechen über den Einfall.",
+      "exampleEn": "We are talking about the bright idea.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Einfall"
+    },
+    {
+      "id": "v-b1-c5-063",
+      "article": "die",
+      "word": "Einführung",
+      "plural": "die Einführungen",
+      "partOfSpeech": "Nomen",
+      "english": "introduction",
+      "exampleDe": "Paul findet die Einführung gut.",
+      "exampleEn": "Paul thinks the introduction is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Einführung"
+    },
+    {
+      "id": "v-b1-c5-064",
+      "article": "der",
+      "word": "Empfang",
+      "plural": "die Empfänge",
+      "partOfSpeech": "Nomen",
+      "english": "reception / signal",
+      "exampleDe": "Ich habe einen Empfang.",
+      "exampleEn": "I have reception / signal.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Empfang"
+    },
+    {
+      "id": "v-b1-c5-065",
+      "article": "die",
+      "word": "Empfehlung",
+      "plural": "die Empfehlungen",
+      "partOfSpeech": "Nomen",
+      "english": "recommendation",
+      "exampleDe": "Die Empfehlung ist sehr wichtig.",
+      "exampleEn": "The recommendation is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Empfehlung"
+    },
+    {
+      "id": "v-b1-c5-066",
+      "article": "die",
+      "word": "Erfindung",
+      "plural": "die Erfindungen",
+      "partOfSpeech": "Nomen",
+      "english": "invention",
+      "exampleDe": "Wir sprechen über die Erfindung.",
+      "exampleEn": "We are talking about the invention.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Erfindung"
+    },
+    {
+      "id": "v-b1-c5-067",
+      "article": "die",
+      "word": "Erinnerung",
+      "plural": "die Erinnerungen",
+      "partOfSpeech": "Nomen",
+      "english": "memory",
+      "exampleDe": "Paul findet die Erinnerung gut.",
+      "exampleEn": "Paul thinks the memory is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Erinnerung"
+    },
+    {
+      "id": "v-b1-c5-068",
+      "article": "die",
+      "word": "Erklärung",
+      "plural": "die Erklärungen",
+      "partOfSpeech": "Nomen",
+      "english": "explanation",
+      "exampleDe": "Ich habe eine Erklärung.",
+      "exampleEn": "I have explanation.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Erklärung"
+    },
+    {
+      "id": "v-b1-c5-069",
+      "article": "die",
+      "word": "Eröffnung",
+      "plural": "die Eröffnungen",
+      "partOfSpeech": "Nomen",
+      "english": "opening",
+      "exampleDe": "Die Eröffnung ist sehr wichtig.",
+      "exampleEn": "The opening is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Eröffnung"
+    },
+    {
+      "id": "v-b1-c5-070",
+      "article": "der",
+      "word": "Faktor",
+      "plural": "die Faktoren",
+      "partOfSpeech": "Nomen",
+      "english": "factor",
+      "exampleDe": "Wir sprechen über den Faktor.",
+      "exampleEn": "We are talking about the factor.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Faktor"
+    },
+    {
+      "id": "v-b1-c5-071",
+      "article": "der",
+      "word": "Fall",
+      "plural": "die Fälle",
+      "partOfSpeech": "Nomen",
+      "english": "case / fall",
+      "exampleDe": "Paul findet den Fall gut.",
+      "exampleEn": "Paul thinks the case / fall is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Fall"
+    },
+    {
+      "id": "v-b1-c5-072",
+      "article": "die",
+      "word": "Fläche",
+      "plural": "die Flächen",
+      "partOfSpeech": "Nomen",
+      "english": "area / surface",
+      "exampleDe": "Ich habe eine Fläche.",
+      "exampleEn": "I have area / surface.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Fläche"
+    },
+    {
+      "id": "v-b1-c5-073",
+      "article": "die",
+      "word": "Förderung",
+      "plural": "die Förderungen",
+      "partOfSpeech": "Nomen",
+      "english": "funding / promotion",
+      "exampleDe": "Die Förderung ist sehr wichtig.",
+      "exampleEn": "The funding / promotion is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Förderung"
+    },
+    {
+      "id": "v-b1-c5-074",
+      "article": "die",
+      "word": "Form",
+      "plural": "die Formen",
+      "partOfSpeech": "Nomen",
+      "english": "form / shape",
+      "exampleDe": "Wir sprechen über die Form.",
+      "exampleEn": "We are talking about the form / shape.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Form"
+    },
+    {
+      "id": "v-b1-c5-075",
+      "article": "die",
+      "word": "Fortsetzung",
+      "plural": "die Fortsetzungen",
+      "partOfSpeech": "Nomen",
+      "english": "continuation / sequel",
+      "exampleDe": "Paul findet die Fortsetzung gut.",
+      "exampleEn": "Paul thinks the continuation / sequel is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Fortsetzung"
+    },
+    {
+      "id": "v-b1-c5-076",
+      "article": "die",
+      "word": "Freude",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "joy / pleasure",
+      "exampleDe": "Die Freude ist hier.",
+      "exampleEn": "The joy / pleasure is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Freude"
+    },
+    {
+      "id": "v-b1-c5-077",
+      "article": "die",
+      "word": "Geduld",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "patience",
+      "exampleDe": "Die Geduld ist sehr wichtig.",
+      "exampleEn": "The patience is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Geduld"
+    },
+    {
+      "id": "v-b1-c5-078",
+      "article": "das",
+      "word": "Gefühl",
+      "plural": "die Gefühle",
+      "partOfSpeech": "Nomen",
+      "english": "feeling",
+      "exampleDe": "Wir sprechen über das Gefühl.",
+      "exampleEn": "We are talking about the feeling.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Gefühl"
+    },
+    {
+      "id": "v-b1-c5-079",
+      "article": "der",
+      "word": "Gegner",
+      "plural": "die Gegner",
+      "partOfSpeech": "Nomen",
+      "english": "opponent",
+      "exampleDe": "Der Gegner wohnt in Berlin.",
+      "exampleEn": "The opponent lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Gegner"
+    },
+    {
+      "id": "v-b1-c5-080",
+      "article": "der",
+      "word": "Gegenstand",
+      "plural": "die Gegenstände",
+      "partOfSpeech": "Nomen",
+      "english": "object / item",
+      "exampleDe": "Ich habe einen Gegenstand.",
+      "exampleEn": "I have object / item.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Gegenstand"
+    },
+    {
+      "id": "v-b1-c5-081",
+      "article": "das",
+      "word": "Gewissen",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "conscience",
+      "exampleDe": "Das Gewissen ist sehr wichtig.",
+      "exampleEn": "The conscience is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Gewissen"
+    },
+    {
+      "id": "v-b1-c5-082",
+      "article": "die",
+      "word": "Hälfte",
+      "plural": "die Hälften",
+      "partOfSpeech": "Nomen",
+      "english": "half",
+      "exampleDe": "Wir sprechen über die Hälfte.",
+      "exampleEn": "We are talking about the half.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Hälfte"
+    },
+    {
+      "id": "v-b1-c5-083",
+      "article": "der",
+      "word": "Held",
+      "plural": "die Helden",
+      "partOfSpeech": "Nomen",
+      "english": "hero",
+      "exampleDe": "Der Held hilft mir heute.",
+      "exampleEn": "The hero is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Held"
+    },
+    {
+      "id": "v-b1-c5-084",
+      "article": "die",
+      "word": "Herausforderung",
+      "plural": "die Herausforderungen",
+      "partOfSpeech": "Nomen",
+      "english": "challenge",
+      "exampleDe": "Ich habe eine Herausforderung.",
+      "exampleEn": "I have challenge.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Herausforderung"
+    },
+    {
+      "id": "v-b1-c5-085",
+      "article": "der",
+      "word": "Hinweis",
+      "plural": "die Hinweise",
+      "partOfSpeech": "Nomen",
+      "english": "hint / clue / notice",
+      "exampleDe": "Der Hinweis ist sehr wichtig.",
+      "exampleEn": "The hint / clue / notice is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Hinweis"
+    },
+    {
+      "id": "v-b1-c5-086",
+      "article": "der",
+      "word": "Humor",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "humor",
+      "exampleDe": "Wir sprechen über den Humor.",
+      "exampleEn": "We are talking about the humor.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Humor"
+    },
+    {
+      "id": "v-b1-c5-087",
+      "article": "der",
+      "word": "Inhalt",
+      "plural": "die Inhalte",
+      "partOfSpeech": "Nomen",
+      "english": "content",
+      "exampleDe": "Paul findet den Inhalt gut.",
+      "exampleEn": "Paul thinks the content is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Inhalt"
+    },
+    {
+      "id": "v-b1-c5-088",
+      "article": "der",
+      "word": "Kampf",
+      "plural": "die Kämpfe",
+      "partOfSpeech": "Nomen",
+      "english": "fight / struggle",
+      "exampleDe": "Ich habe einen Kampf.",
+      "exampleEn": "I have fight / struggle.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Kampf"
+    },
+    {
+      "id": "v-b1-c5-089",
+      "article": "der",
+      "word": "Kandidat",
+      "plural": "die Kandidaten",
+      "partOfSpeech": "Nomen",
+      "english": "candidate",
+      "exampleDe": "Der Kandidat hilft mir heute.",
+      "exampleEn": "The candidate is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Kandidat"
+    },
+    {
+      "id": "v-b1-c5-090",
+      "article": "die",
+      "word": "Kontrolle",
+      "plural": "die Kontrollen",
+      "partOfSpeech": "Nomen",
+      "english": "check / inspection",
+      "exampleDe": "Wir sprechen über die Kontrolle.",
+      "exampleEn": "We are talking about the check / inspection.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Kontrolle"
+    },
+    {
+      "id": "v-b1-c5-091",
+      "article": "die",
+      "word": "Kraft",
+      "plural": "die Kräfte",
+      "partOfSpeech": "Nomen",
+      "english": "strength / power",
+      "exampleDe": "Paul findet die Kraft gut.",
+      "exampleEn": "Paul thinks the strength / power is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Kraft"
+    },
+    {
+      "id": "v-b1-c5-092",
+      "article": "die",
+      "word": "Krise",
+      "plural": "die Krisen",
+      "partOfSpeech": "Nomen",
+      "english": "crisis",
+      "exampleDe": "Ich habe eine Krise.",
+      "exampleEn": "I have crisis.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Krise"
+    },
+    {
+      "id": "v-b1-c5-093",
+      "article": "der",
+      "word": "Mangel",
+      "plural": "die Mängel",
+      "partOfSpeech": "Nomen",
+      "english": "shortage / defect",
+      "exampleDe": "Der Mangel ist sehr wichtig.",
+      "exampleEn": "The shortage / defect is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Mangel"
+    },
+    {
+      "id": "v-b1-c5-094",
+      "article": "der",
+      "word": "Mut",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "courage",
+      "exampleDe": "Wir sprechen über den Mut.",
+      "exampleEn": "We are talking about the courage.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Mut"
+    },
+    {
+      "id": "v-b1-c5-095",
+      "article": "die",
+      "word": "Reaktion",
+      "plural": "die Reaktionen",
+      "partOfSpeech": "Nomen",
+      "english": "reaction",
+      "exampleDe": "Paul findet die Reaktion gut.",
+      "exampleEn": "Paul thinks the reaction is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Reaktion"
+    },
+    {
+      "id": "v-b1-c5-096",
+      "article": "die",
+      "word": "Rede",
+      "plural": "die Reden",
+      "partOfSpeech": "Nomen",
+      "english": "speech",
+      "exampleDe": "Ich habe eine Rede.",
+      "exampleEn": "I have speech.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Rede"
+    },
+    {
+      "id": "v-b1-c5-097",
+      "article": "die",
+      "word": "Rolle",
+      "plural": "die Rollen",
+      "partOfSpeech": "Nomen",
+      "english": "role",
+      "exampleDe": "Die Rolle ist sehr wichtig.",
+      "exampleEn": "The role is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Rolle"
+    },
+    {
+      "id": "v-b1-c5-098",
+      "article": "die",
+      "word": "Runde",
+      "plural": "die Runden",
+      "partOfSpeech": "Nomen",
+      "english": "round / lap / circle",
+      "exampleDe": "Wir sprechen über die Runde.",
+      "exampleEn": "We are talking about the round / lap / circle.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Runde"
+    },
+    {
+      "id": "v-b1-c5-099",
+      "article": "der",
+      "word": "Schreck",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "fright / shock",
+      "exampleDe": "Paul findet den Schreck gut.",
+      "exampleEn": "Paul thinks the fright / shock is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Schreck"
+    },
+    {
+      "id": "v-b1-c5-100",
+      "article": "der",
+      "word": "Schritt",
+      "plural": "die Schritte",
+      "partOfSpeech": "Nomen",
+      "english": "step",
+      "exampleDe": "Ich habe einen Schritt.",
+      "exampleEn": "I have step.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Schritt"
+    },
+    {
+      "id": "v-b1-c5-101",
+      "article": "die",
+      "word": "Schuld",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "blame / guilt",
+      "exampleDe": "Die Schuld ist sehr wichtig.",
+      "exampleEn": "The blame / guilt is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Schuld"
+    },
+    {
+      "id": "v-b1-c5-102",
+      "article": "die",
+      "word": "Schwierigkeit",
+      "plural": "die Schwierigkeiten",
+      "partOfSpeech": "Nomen",
+      "english": "difficulty",
+      "exampleDe": "Wir sprechen über die Schwierigkeit.",
+      "exampleEn": "We are talking about the difficulty.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Schwierigkeit"
+    },
+    {
+      "id": "v-b1-c5-103",
+      "article": "die",
+      "word": "Stimme",
+      "plural": "die Stimmen",
+      "partOfSpeech": "Nomen",
+      "english": "voice / vote",
+      "exampleDe": "Paul findet die Stimme gut.",
+      "exampleEn": "Paul thinks the voice / vote is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Stimme"
+    },
+    {
+      "id": "v-b1-c5-104",
+      "article": "die",
+      "word": "Tat",
+      "plural": "die Taten",
+      "partOfSpeech": "Nomen",
+      "english": "deed / act",
+      "exampleDe": "Ich habe eine Tat.",
+      "exampleEn": "I have deed / act.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Tat"
+    },
+    {
+      "id": "v-b1-c5-105",
+      "article": "die",
+      "word": "Voraussetzung",
+      "plural": "die Voraussetzungen",
+      "partOfSpeech": "Nomen",
+      "english": "prerequisite / condition",
+      "exampleDe": "Die Voraussetzung ist sehr wichtig.",
+      "exampleEn": "The prerequisite / condition is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Voraussetzung"
+    },
+    {
+      "id": "v-b1-c5-106",
+      "article": "die",
+      "word": "Vorbereitung",
+      "plural": "die Vorbereitungen",
+      "partOfSpeech": "Nomen",
+      "english": "preparation",
+      "exampleDe": "Wir sprechen über die Vorbereitung.",
+      "exampleEn": "We are talking about the preparation.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Vorbereitung"
+    },
+    {
+      "id": "v-b1-c5-107",
+      "article": "der",
+      "word": "Vorwurf",
+      "plural": "die Vorwürfe",
+      "partOfSpeech": "Nomen",
+      "english": "reproach / blame",
+      "exampleDe": "Paul findet den Vorwurf gut.",
+      "exampleEn": "Paul thinks the reproach / blame is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Vorwurf"
+    },
+    {
+      "id": "v-b1-c5-108",
+      "article": "die",
+      "word": "Anzahl",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "number / quantity",
+      "exampleDe": "Die Anzahl ist hier.",
+      "exampleEn": "The number / quantity is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Anzahl"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-c5-t1",
+      "tier": "easy",
+      "english": "The letter is written.",
+      "acceptedAnswers": [
+        "Der Brief wird geschrieben."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'schreiben'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c2-001",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t2",
+      "tier": "easy",
+      "english": "The letter was written.",
+      "acceptedAnswers": [
+        "Der Brief wurde geschrieben."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'schreiben'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c2-001",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t3",
+      "tier": "easy",
+      "english": "Is the letter written?",
+      "acceptedAnswers": [
+        "Wird der Brief geschrieben?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t4",
+      "tier": "easy",
+      "english": "The apartment is cleaned.",
+      "acceptedAnswers": [
+        "Die Wohnung wird geputzt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'putzen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c2-001",
+        "v-a2-02-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t5",
+      "tier": "easy",
+      "english": "The apartment was cleaned.",
+      "acceptedAnswers": [
+        "Die Wohnung wurde geputzt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'putzen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c2-001",
+        "v-a2-02-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t6",
+      "tier": "easy",
+      "english": "Is the apartment cleaned?",
+      "acceptedAnswers": [
+        "Wird die Wohnung geputzt?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a2-02-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t7",
+      "tier": "easy",
+      "english": "The house is built.",
+      "acceptedAnswers": [
+        "Das Haus wird gebaut."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'bauen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c2-001",
+        "v-a2-02-003"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t8",
+      "tier": "easy",
+      "english": "The house was built.",
+      "acceptedAnswers": [
+        "Das Haus wurde gebaut."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'bauen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c2-001",
+        "v-a2-02-003"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t9",
+      "tier": "easy",
+      "english": "Is the house built?",
+      "acceptedAnswers": [
+        "Wird das Haus gebaut?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a2-02-003"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t10",
+      "tier": "easy",
+      "english": "The car is repaired.",
+      "acceptedAnswers": [
+        "Das Auto wird repariert."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'reparieren'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c2-001",
+        "v-a1-c2-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t11",
+      "tier": "easy",
+      "english": "The car was repaired.",
+      "acceptedAnswers": [
+        "Das Auto wurde repariert."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'reparieren'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c2-001",
+        "v-a1-c2-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t12",
+      "tier": "easy",
+      "english": "Is the car repaired?",
+      "acceptedAnswers": [
+        "Wird das Auto repariert?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c2-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t13",
+      "tier": "easy",
+      "english": "The room is tidied up.",
+      "acceptedAnswers": [
+        "Das Zimmer wird aufgeräumt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'aufräumen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c2-001",
+        "v-a2-c2-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t14",
+      "tier": "easy",
+      "english": "The room was tidied up.",
+      "acceptedAnswers": [
+        "Das Zimmer wurde aufgeräumt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'aufräumen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c2-001",
+        "v-a2-c2-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t15",
+      "tier": "easy",
+      "english": "The problem is discussed.",
+      "acceptedAnswers": [
+        "Das Problem wird diskutiert."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'diskutieren'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a1-c2-001",
+        "v-a2-c1-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t16",
+      "tier": "easy",
+      "english": "The problem was discussed.",
+      "acceptedAnswers": [
+        "Das Problem wurde diskutiert."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'diskutieren'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a1-c2-001",
+        "v-a2-c1-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t17",
+      "tier": "easy",
+      "english": "Is the problem discussed?",
+      "acceptedAnswers": [
+        "Wird das Problem diskutiert?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a2-c1-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t18",
+      "tier": "easy",
+      "english": "The email is deleted.",
+      "acceptedAnswers": [
+        "Die E-Mail wird gelöscht."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'löschen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c2-001",
+        "v-b1-c5-013"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t19",
+      "tier": "easy",
+      "english": "The email was deleted.",
+      "acceptedAnswers": [
+        "Die E-Mail wurde gelöscht."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'löschen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c2-001",
+        "v-b1-c5-013"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t20",
+      "tier": "easy",
+      "english": "Is the email deleted?",
+      "acceptedAnswers": [
+        "Wird die E-Mail gelöscht?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-b1-c5-013"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t21",
+      "tier": "easy",
+      "english": "The bridge is destroyed.",
+      "acceptedAnswers": [
+        "Die Brücke wird zerstört."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'zerstören'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-a1-c2-001",
+        "v-b1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t22",
+      "tier": "easy",
+      "english": "The bridge was destroyed.",
+      "acceptedAnswers": [
+        "Die Brücke wurde zerstört."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'zerstören'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-a1-c2-001",
+        "v-b1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t23",
+      "tier": "easy",
+      "english": "Is the bridge destroyed?",
+      "acceptedAnswers": [
+        "Wird die Brücke zerstört?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-b1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t24",
+      "tier": "easy",
+      "english": "The trash is disposed of.",
+      "acceptedAnswers": [
+        "Der Müll wird entsorgt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'entsorgen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-016",
+        "v-a1-c2-001",
+        "v-b1-c5-012"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t25",
+      "tier": "easy",
+      "english": "The trash was disposed of.",
+      "acceptedAnswers": [
+        "Der Müll wurde entsorgt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'entsorgen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-016",
+        "v-a1-c2-001",
+        "v-b1-c5-012"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t26",
+      "tier": "easy",
+      "english": "The book is printed out.",
+      "acceptedAnswers": [
+        "Das Buch wird ausgedruckt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'ausdrucken'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-001",
+        "v-b1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t27",
+      "tier": "easy",
+      "english": "The book was printed out.",
+      "acceptedAnswers": [
+        "Das Buch wurde ausgedruckt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'ausdrucken'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-001",
+        "v-b1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t28",
+      "tier": "easy",
+      "english": "The plan is changed.",
+      "acceptedAnswers": [
+        "Der Plan wird verändert."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'verändern'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c2-001",
+        "v-b1-c5-015"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t29",
+      "tier": "easy",
+      "english": "The plan was changed.",
+      "acceptedAnswers": [
+        "Der Plan wurde verändert."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'verändern'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c2-001",
+        "v-b1-c5-015"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t30",
+      "tier": "easy",
+      "english": "Is the plan changed?",
+      "acceptedAnswers": [
+        "Wird der Plan verändert?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-b1-c5-015"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t31",
+      "tier": "easy",
+      "english": "The price is increased.",
+      "acceptedAnswers": [
+        "Der Preis wird erhöht."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'erhöhen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-c2-001",
+        "v-b1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t32",
+      "tier": "easy",
+      "english": "The price was increased.",
+      "acceptedAnswers": [
+        "Der Preis wurde erhöht."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'erhöhen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-c2-001",
+        "v-b1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t33",
+      "tier": "easy",
+      "english": "Is the price increased?",
+      "acceptedAnswers": [
+        "Wird der Preis erhöht?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-b1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t34",
+      "tier": "easy",
+      "english": "The rent is reduced.",
+      "acceptedAnswers": [
+        "Die Miete wird reduziert."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'reduzieren'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-a1-c2-001",
+        "v-b1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t35",
+      "tier": "easy",
+      "english": "The rent was reduced.",
+      "acceptedAnswers": [
+        "Die Miete wurde reduziert."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'reduzieren'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-a1-c2-001",
+        "v-b1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t36",
+      "tier": "easy",
+      "english": "Is the rent reduced?",
+      "acceptedAnswers": [
+        "Wird die Miete reduziert?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-b1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t37",
+      "tier": "easy",
+      "english": "The news is published.",
+      "acceptedAnswers": [
+        "Die Nachricht wird veröffentlicht."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'veröffentlichen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-a1-c2-001",
+        "v-b1-c5-021"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t38",
+      "tier": "easy",
+      "english": "The news was published.",
+      "acceptedAnswers": [
+        "Die Nachricht wurde veröffentlicht."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'veröffentlichen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-a1-c2-001",
+        "v-b1-c5-021"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t39",
+      "tier": "easy",
+      "english": "Is the news published?",
+      "acceptedAnswers": [
+        "Wird die Nachricht veröffentlicht?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-b1-c5-021"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t40",
+      "tier": "easy",
+      "english": "The program is introduced.",
+      "acceptedAnswers": [
+        "Das Programm wird eingeführt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'einführen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-a1-c2-001",
+        "v-b1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t41",
+      "tier": "easy",
+      "english": "The program was introduced.",
+      "acceptedAnswers": [
+        "Das Programm wurde eingeführt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'einführen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-a1-c2-001",
+        "v-b1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t42",
+      "tier": "easy",
+      "english": "Is the program introduced?",
+      "acceptedAnswers": [
+        "Wird das Programm eingeführt?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-b1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t43",
+      "tier": "easy",
+      "english": "The ticket is checked.",
+      "acceptedAnswers": [
+        "Die Fahrkarte wird kontrolliert."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'kontrollieren'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c2-001",
+        "v-a2-10-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t44",
+      "tier": "easy",
+      "english": "The ticket was checked.",
+      "acceptedAnswers": [
+        "Die Fahrkarte wurde kontrolliert."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'kontrollieren'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c2-001",
+        "v-a2-10-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t45",
+      "tier": "easy",
+      "english": "Is the ticket checked?",
+      "acceptedAnswers": [
+        "Wird die Fahrkarte kontrolliert?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a2-10-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t46",
+      "tier": "easy",
+      "english": "The key is replaced.",
+      "acceptedAnswers": [
+        "Der Schlüssel wird ersetzt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'ersetzen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-a1-c2-001",
+        "v-b1-c5-014"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t47",
+      "tier": "easy",
+      "english": "The key was replaced.",
+      "acceptedAnswers": [
+        "Der Schlüssel wurde ersetzt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'ersetzen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-a1-c2-001",
+        "v-b1-c5-014"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t48",
+      "tier": "easy",
+      "english": "Is the key replaced?",
+      "acceptedAnswers": [
+        "Wird der Schlüssel ersetzt?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-b1-c5-014"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t49",
+      "tier": "easy",
+      "english": "The window is opened.",
+      "acceptedAnswers": [
+        "Das Fenster wird geöffnet."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'öffnen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c2-001",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t50",
+      "tier": "easy",
+      "english": "The window was opened.",
+      "acceptedAnswers": [
+        "Das Fenster wurde geöffnet."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'öffnen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c2-001",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t51",
+      "tier": "easy",
+      "english": "Is the window opened?",
+      "acceptedAnswers": [
+        "Wird das Fenster geöffnet?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t52",
+      "tier": "easy",
+      "english": "The exam is announced.",
+      "acceptedAnswers": [
+        "Die Prüfung wird angekündigt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'ankündigen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c2-001",
+        "v-b1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t53",
+      "tier": "easy",
+      "english": "The exam was announced.",
+      "acceptedAnswers": [
+        "Die Prüfung wurde angekündigt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'ankündigen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c2-001",
+        "v-b1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t54",
+      "tier": "easy",
+      "english": "Is the exam announced?",
+      "acceptedAnswers": [
+        "Wird die Prüfung angekündigt?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-b1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t55",
+      "tier": "easy",
+      "english": "The picture is exhibited.",
+      "acceptedAnswers": [
+        "Das Bild wird ausgestellt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'ausstellen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-06-036",
+        "v-a1-c2-001",
+        "v-b1-c5-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t56",
+      "tier": "easy",
+      "english": "The picture was exhibited.",
+      "acceptedAnswers": [
+        "Das Bild wurde ausgestellt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'ausstellen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-06-036",
+        "v-a1-c2-001",
+        "v-b1-c5-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t57",
+      "tier": "easy",
+      "english": "Is the picture exhibited?",
+      "acceptedAnswers": [
+        "Wird das Bild ausgestellt?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-06-036",
+        "v-b1-c5-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t58",
+      "tier": "easy",
+      "english": "The water is polluted.",
+      "acceptedAnswers": [
+        "Das Wasser wird verschmutzt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'verschmutzen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-027",
+        "v-a1-c2-001",
+        "v-b1-c5-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t59",
+      "tier": "easy",
+      "english": "The water was polluted.",
+      "acceptedAnswers": [
+        "Das Wasser wurde verschmutzt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'verschmutzen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-027",
+        "v-a1-c2-001",
+        "v-b1-c5-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t60",
+      "tier": "easy",
+      "english": "Is the water polluted?",
+      "acceptedAnswers": [
+        "Wird das Wasser verschmutzt?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-04-027",
+        "v-b1-c5-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t61",
+      "tier": "easy",
+      "english": "The bike is damaged.",
+      "acceptedAnswers": [
+        "Das Fahrrad wird beschädigt."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'beschädigen'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-040",
+        "v-a1-c2-001",
+        "v-b1-c5-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t62",
+      "tier": "easy",
+      "english": "The bike was damaged.",
+      "acceptedAnswers": [
+        "Das Fahrrad wurde beschädigt."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'beschädigen'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-040",
+        "v-a1-c2-001",
+        "v-b1-c5-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t63",
+      "tier": "easy",
+      "english": "Is the bike damaged?",
+      "acceptedAnswers": [
+        "Wird das Fahrrad beschädigt?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-07-040",
+        "v-b1-c5-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t64",
+      "tier": "easy",
+      "english": "The passport is checked.",
+      "acceptedAnswers": [
+        "Der Pass wird kontrolliert."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'kontrollieren'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-015",
+        "v-a1-c2-001",
+        "v-a2-10-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t65",
+      "tier": "easy",
+      "english": "The passport was checked.",
+      "acceptedAnswers": [
+        "Der Pass wurde kontrolliert."
+      ],
+      "grammarHint": "Past passive (Präteritum) = wurde/wurden + Partizip II of 'kontrollieren'.",
+      "keyGrammarPoint": "Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-015",
+        "v-a1-c2-001",
+        "v-a2-10-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t66",
+      "tier": "easy",
+      "english": "Is the passport checked?",
+      "acceptedAnswers": [
+        "Wird der Pass kontrolliert?"
+      ],
+      "grammarHint": "Passive question puts 'wird' in pos 1 and Partizip II at the end.",
+      "keyGrammarPoint": "Passiv question",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-07-015",
+        "v-a2-10-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t67",
+      "tier": "easy",
+      "english": "The food is delivered.",
+      "acceptedAnswers": [
+        "Das Essen wird geliefert."
+      ],
+      "grammarHint": "Present passive = werden ('wird/werden') + Partizip II of 'liefern'.",
+      "keyGrammarPoint": "Passiv Präsens",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-005",
+        "v-a1-c2-001",
+        "v-a2-c1-007"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t68",
+      "tier": "intermediate",
+      "english": "The letter can be written.",
+      "acceptedAnswers": [
+        "Der Brief kann geschrieben werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c3-001",
+        "v-a1-c2-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t69",
+      "tier": "intermediate",
+      "english": "The letter must be written.",
+      "acceptedAnswers": [
+        "Der Brief muss geschrieben werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c3-002",
+        "v-a1-c2-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t70",
+      "tier": "intermediate",
+      "english": "The letter has been written.",
+      "acceptedAnswers": [
+        "Der Brief ist geschrieben worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c1-037",
+        "v-a1-c2-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t71",
+      "tier": "intermediate",
+      "english": "The apartment can be cleaned.",
+      "acceptedAnswers": [
+        "Die Wohnung kann geputzt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c3-001",
+        "v-a2-02-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t72",
+      "tier": "intermediate",
+      "english": "The apartment must be cleaned.",
+      "acceptedAnswers": [
+        "Die Wohnung muss geputzt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c3-002",
+        "v-a2-02-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t73",
+      "tier": "intermediate",
+      "english": "The apartment has been cleaned.",
+      "acceptedAnswers": [
+        "Die Wohnung ist geputzt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-037",
+        "v-a2-02-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t74",
+      "tier": "intermediate",
+      "english": "The house can be built.",
+      "acceptedAnswers": [
+        "Das Haus kann gebaut werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c3-001",
+        "v-a2-02-003",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t75",
+      "tier": "intermediate",
+      "english": "The house must be built.",
+      "acceptedAnswers": [
+        "Das Haus muss gebaut werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c3-002",
+        "v-a2-02-003",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t76",
+      "tier": "intermediate",
+      "english": "The house has been built.",
+      "acceptedAnswers": [
+        "Das Haus ist gebaut worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a2-02-003",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t77",
+      "tier": "intermediate",
+      "english": "The car can be repaired.",
+      "acceptedAnswers": [
+        "Das Auto kann repariert werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c3-001",
+        "v-a1-c2-042",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t78",
+      "tier": "intermediate",
+      "english": "The car must be repaired.",
+      "acceptedAnswers": [
+        "Das Auto muss repariert werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c3-002",
+        "v-a1-c2-042",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t79",
+      "tier": "intermediate",
+      "english": "The car has been repaired.",
+      "acceptedAnswers": [
+        "Das Auto ist repariert worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c1-037",
+        "v-a1-c2-042",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t80",
+      "tier": "intermediate",
+      "english": "The room can be tidied up.",
+      "acceptedAnswers": [
+        "Das Zimmer kann aufgeräumt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c3-001",
+        "v-a2-c2-011",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t81",
+      "tier": "intermediate",
+      "english": "The room must be tidied up.",
+      "acceptedAnswers": [
+        "Das Zimmer muss aufgeräumt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c3-002",
+        "v-a2-c2-011",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t82",
+      "tier": "intermediate",
+      "english": "The room has been tidied up.",
+      "acceptedAnswers": [
+        "Das Zimmer ist aufgeräumt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-037",
+        "v-a2-c2-011",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t83",
+      "tier": "intermediate",
+      "english": "The problem can be discussed.",
+      "acceptedAnswers": [
+        "Das Problem kann diskutiert werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a1-c3-001",
+        "v-a2-c1-026",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t84",
+      "tier": "intermediate",
+      "english": "The problem must be discussed.",
+      "acceptedAnswers": [
+        "Das Problem muss diskutiert werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a1-c3-002",
+        "v-a2-c1-026",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t85",
+      "tier": "intermediate",
+      "english": "The problem has been discussed.",
+      "acceptedAnswers": [
+        "Das Problem ist diskutiert worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a1-c1-037",
+        "v-a2-c1-026",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t86",
+      "tier": "intermediate",
+      "english": "The email can be deleted.",
+      "acceptedAnswers": [
+        "Die E-Mail kann gelöscht werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c3-001",
+        "v-b1-c5-013",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t87",
+      "tier": "intermediate",
+      "english": "The email must be deleted.",
+      "acceptedAnswers": [
+        "Die E-Mail muss gelöscht werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c3-002",
+        "v-b1-c5-013",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t88",
+      "tier": "intermediate",
+      "english": "The email has been deleted.",
+      "acceptedAnswers": [
+        "Die E-Mail ist gelöscht worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c1-037",
+        "v-b1-c5-013",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t89",
+      "tier": "intermediate",
+      "english": "The bridge can be destroyed.",
+      "acceptedAnswers": [
+        "Die Brücke kann zerstört werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-a1-c3-001",
+        "v-b1-c5-010",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t90",
+      "tier": "intermediate",
+      "english": "The bridge must be destroyed.",
+      "acceptedAnswers": [
+        "Die Brücke muss zerstört werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-a1-c3-002",
+        "v-b1-c5-010",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t91",
+      "tier": "intermediate",
+      "english": "The bridge has been destroyed.",
+      "acceptedAnswers": [
+        "Die Brücke ist zerstört worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-a1-c1-037",
+        "v-b1-c5-010",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t92",
+      "tier": "intermediate",
+      "english": "The trash can be disposed of.",
+      "acceptedAnswers": [
+        "Der Müll kann entsorgt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-016",
+        "v-a1-c3-001",
+        "v-b1-c5-012",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t93",
+      "tier": "intermediate",
+      "english": "The trash must be disposed of.",
+      "acceptedAnswers": [
+        "Der Müll muss entsorgt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-016",
+        "v-a1-c3-002",
+        "v-b1-c5-012",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t94",
+      "tier": "intermediate",
+      "english": "The trash has been disposed of.",
+      "acceptedAnswers": [
+        "Der Müll ist entsorgt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-016",
+        "v-a1-c1-037",
+        "v-b1-c5-012",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t95",
+      "tier": "intermediate",
+      "english": "The book can be printed out.",
+      "acceptedAnswers": [
+        "Das Buch kann ausgedruckt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c3-001",
+        "v-b1-c5-027",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t96",
+      "tier": "intermediate",
+      "english": "The book must be printed out.",
+      "acceptedAnswers": [
+        "Das Buch muss ausgedruckt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c3-002",
+        "v-b1-c5-027",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t97",
+      "tier": "intermediate",
+      "english": "The book has been printed out.",
+      "acceptedAnswers": [
+        "Das Buch ist ausgedruckt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-b1-c5-027",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t98",
+      "tier": "intermediate",
+      "english": "The plan can be changed.",
+      "acceptedAnswers": [
+        "Der Plan kann verändert werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c3-001",
+        "v-b1-c5-015",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t99",
+      "tier": "intermediate",
+      "english": "The plan must be changed.",
+      "acceptedAnswers": [
+        "Der Plan muss verändert werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c3-002",
+        "v-b1-c5-015",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t100",
+      "tier": "intermediate",
+      "english": "The plan has been changed.",
+      "acceptedAnswers": [
+        "Der Plan ist verändert worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c1-037",
+        "v-b1-c5-015",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t101",
+      "tier": "intermediate",
+      "english": "The price can be increased.",
+      "acceptedAnswers": [
+        "Der Preis kann erhöht werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-c3-001",
+        "v-b1-c5-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t102",
+      "tier": "intermediate",
+      "english": "The price must be increased.",
+      "acceptedAnswers": [
+        "Der Preis muss erhöht werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-c3-002",
+        "v-b1-c5-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t103",
+      "tier": "intermediate",
+      "english": "The price has been increased.",
+      "acceptedAnswers": [
+        "Der Preis ist erhöht worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-c1-037",
+        "v-b1-c5-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t104",
+      "tier": "intermediate",
+      "english": "The rent can be reduced.",
+      "acceptedAnswers": [
+        "Die Miete kann reduziert werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-a1-c3-001",
+        "v-b1-c5-018",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t105",
+      "tier": "intermediate",
+      "english": "The rent must be reduced.",
+      "acceptedAnswers": [
+        "Die Miete muss reduziert werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-a1-c3-002",
+        "v-b1-c5-018",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t106",
+      "tier": "intermediate",
+      "english": "The rent has been reduced.",
+      "acceptedAnswers": [
+        "Die Miete ist reduziert worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-a1-c1-037",
+        "v-b1-c5-018",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t107",
+      "tier": "intermediate",
+      "english": "The news can be published.",
+      "acceptedAnswers": [
+        "Die Nachricht kann veröffentlicht werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-a1-c3-001",
+        "v-b1-c5-021",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t108",
+      "tier": "intermediate",
+      "english": "The news must be published.",
+      "acceptedAnswers": [
+        "Die Nachricht muss veröffentlicht werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-a1-c3-002",
+        "v-b1-c5-021",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t109",
+      "tier": "intermediate",
+      "english": "The news has been published.",
+      "acceptedAnswers": [
+        "Die Nachricht ist veröffentlicht worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-a1-c1-037",
+        "v-b1-c5-021",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t110",
+      "tier": "intermediate",
+      "english": "The program can be introduced.",
+      "acceptedAnswers": [
+        "Das Programm kann eingeführt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-a1-c3-001",
+        "v-b1-c5-030",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t111",
+      "tier": "intermediate",
+      "english": "The program must be introduced.",
+      "acceptedAnswers": [
+        "Das Programm muss eingeführt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-a1-c3-002",
+        "v-b1-c5-030",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t112",
+      "tier": "intermediate",
+      "english": "The program has been introduced.",
+      "acceptedAnswers": [
+        "Das Programm ist eingeführt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-a1-c1-037",
+        "v-b1-c5-030",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t113",
+      "tier": "intermediate",
+      "english": "The ticket can be checked.",
+      "acceptedAnswers": [
+        "Die Fahrkarte kann kontrolliert werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-001",
+        "v-a2-10-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t114",
+      "tier": "intermediate",
+      "english": "The ticket must be checked.",
+      "acceptedAnswers": [
+        "Die Fahrkarte muss kontrolliert werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-002",
+        "v-a2-10-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t115",
+      "tier": "intermediate",
+      "english": "The ticket has been checked.",
+      "acceptedAnswers": [
+        "Die Fahrkarte ist kontrolliert worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c1-037",
+        "v-a2-10-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t116",
+      "tier": "intermediate",
+      "english": "The key can be replaced.",
+      "acceptedAnswers": [
+        "Der Schlüssel kann ersetzt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-a1-c3-001",
+        "v-b1-c5-014",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t117",
+      "tier": "intermediate",
+      "english": "The key must be replaced.",
+      "acceptedAnswers": [
+        "Der Schlüssel muss ersetzt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-a1-c3-002",
+        "v-b1-c5-014",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t118",
+      "tier": "intermediate",
+      "english": "The key has been replaced.",
+      "acceptedAnswers": [
+        "Der Schlüssel ist ersetzt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-a1-c1-037",
+        "v-b1-c5-014",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t119",
+      "tier": "intermediate",
+      "english": "The window can be opened.",
+      "acceptedAnswers": [
+        "Das Fenster kann geöffnet werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c3-001",
+        "v-a1-c3-032",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t120",
+      "tier": "intermediate",
+      "english": "The window must be opened.",
+      "acceptedAnswers": [
+        "Das Fenster muss geöffnet werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c3-002",
+        "v-a1-c3-032",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t121",
+      "tier": "intermediate",
+      "english": "The window has been opened.",
+      "acceptedAnswers": [
+        "Das Fenster ist geöffnet worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c1-037",
+        "v-a1-c3-032",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t122",
+      "tier": "intermediate",
+      "english": "The exam can be announced.",
+      "acceptedAnswers": [
+        "Die Prüfung kann angekündigt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c3-001",
+        "v-b1-c5-024",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t123",
+      "tier": "intermediate",
+      "english": "The exam must be announced.",
+      "acceptedAnswers": [
+        "Die Prüfung muss angekündigt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c3-002",
+        "v-b1-c5-024",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t124",
+      "tier": "intermediate",
+      "english": "The exam has been announced.",
+      "acceptedAnswers": [
+        "Die Prüfung ist angekündigt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c1-037",
+        "v-b1-c5-024",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t125",
+      "tier": "intermediate",
+      "english": "The picture can be exhibited.",
+      "acceptedAnswers": [
+        "Das Bild kann ausgestellt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-06-036",
+        "v-a1-c3-001",
+        "v-b1-c5-026",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t126",
+      "tier": "intermediate",
+      "english": "The picture must be exhibited.",
+      "acceptedAnswers": [
+        "Das Bild muss ausgestellt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-06-036",
+        "v-a1-c3-002",
+        "v-b1-c5-026",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t127",
+      "tier": "intermediate",
+      "english": "The picture has been exhibited.",
+      "acceptedAnswers": [
+        "Das Bild ist ausgestellt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-06-036",
+        "v-a1-c1-037",
+        "v-b1-c5-026",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t128",
+      "tier": "intermediate",
+      "english": "The water can be polluted.",
+      "acceptedAnswers": [
+        "Das Wasser kann verschmutzt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-027",
+        "v-a1-c3-001",
+        "v-b1-c5-011",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t129",
+      "tier": "intermediate",
+      "english": "The water must be polluted.",
+      "acceptedAnswers": [
+        "Das Wasser muss verschmutzt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-027",
+        "v-a1-c3-002",
+        "v-b1-c5-011",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t130",
+      "tier": "intermediate",
+      "english": "The water has been polluted.",
+      "acceptedAnswers": [
+        "Das Wasser ist verschmutzt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-04-027",
+        "v-a1-c1-037",
+        "v-b1-c5-011",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t131",
+      "tier": "intermediate",
+      "english": "The bike can be damaged.",
+      "acceptedAnswers": [
+        "Das Fahrrad kann beschädigt werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-040",
+        "v-a1-c3-001",
+        "v-b1-c5-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t132",
+      "tier": "intermediate",
+      "english": "The bike must be damaged.",
+      "acceptedAnswers": [
+        "Das Fahrrad muss beschädigt werden."
+      ],
+      "grammarHint": "Modal passive: 'muss + Partizip II + werden'.",
+      "keyGrammarPoint": "Modal + Passiv (muss)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-040",
+        "v-a1-c3-002",
+        "v-b1-c5-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t133",
+      "tier": "intermediate",
+      "english": "The bike has been damaged.",
+      "acceptedAnswers": [
+        "Das Fahrrad ist beschädigt worden."
+      ],
+      "grammarHint": "Perfekt passive ALWAYS uses 'worden' (NOT 'geworden'!).",
+      "keyGrammarPoint": "Passiv Perfekt (worden)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-040",
+        "v-a1-c1-037",
+        "v-b1-c5-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t134",
+      "tier": "intermediate",
+      "english": "The passport can be checked.",
+      "acceptedAnswers": [
+        "Der Pass kann kontrolliert werden."
+      ],
+      "grammarHint": "Modal + Passive puts 'Partizip II + werden' at the end!",
+      "keyGrammarPoint": "Modal + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-015",
+        "v-a1-c3-001",
+        "v-a2-10-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t135",
+      "tier": "hard",
+      "english": "The door could not be opened yesterday.",
+      "acceptedAnswers": [
+        "Die Tür konnte gestern nicht geöffnet werden."
+      ],
+      "grammarHint": "Modal past passive: 'konnte ... geöffnet werden'.",
+      "keyGrammarPoint": "Modal Präteritum + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-010",
+        "v-a1-c3-001",
+        "v-a1-c8-001",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t136",
+      "tier": "hard",
+      "english": "The book had to be printed out immediately.",
+      "acceptedAnswers": [
+        "Das Buch musste sofort ausgedruckt werden."
+      ],
+      "grammarHint": "'musste ... ausgedruckt werden'.",
+      "keyGrammarPoint": "musste + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c3-002",
+        "v-a1-c7-020",
+        "v-b1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t137",
+      "tier": "hard",
+      "english": "The company announced that new plans will be introduced.",
+      "acceptedAnswers": [
+        "Die Firma kündigte an, dass neue Pläne eingeführt werden."
+      ],
+      "grammarHint": "In a subordinate passive clause, 'werden' sits at the very end!",
+      "keyGrammarPoint": "Nebensatz + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-005",
+        "v-b1-c5-024",
+        "v-b1-c5-054",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t138",
+      "tier": "hard",
+      "english": "It was announced by the city that the street will be closed.",
+      "acceptedAnswers": [
+        "Von der Stadt wurde bekannt gegeben, dass die Straße geschlossen wird."
+      ],
+      "grammarHint": "Impersonal passive in pos 1 + 'dass' passive.",
+      "keyGrammarPoint": "Unpersönliches Passiv",
+      "requiredVocabIds": [
+        "v-a1-c6-008",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c2-001",
+        "v-b1-c5-023"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t139",
+      "tier": "hard",
+      "english": "Because the bridge had been damaged, it had to be repaired.",
+      "acceptedAnswers": [
+        "Weil die Brücke beschädigt worden war, musste sie repariert werden."
+      ],
+      "grammarHint": "Plusquamperfekt passive ('beschädigt worden war') + modal passive.",
+      "keyGrammarPoint": "Plusquamperfekt Passiv",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-b1-c5-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t140",
+      "tier": "hard",
+      "english": "In this room smoking is not allowed (it is not smoked).",
+      "acceptedAnswers": [
+        "In diesem Zimmer wird nicht geraucht."
+      ],
+      "grammarHint": "Subjectless (impersonal) passive uses 3rd sg 'wird'.",
+      "keyGrammarPoint": "Unpersönliches Passiv",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-011",
+        "v-a1-02-004",
+        "v-a1-c2-001",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t141",
+      "tier": "hard",
+      "english": "Here much is discussed, until a decision is made.",
+      "acceptedAnswers": [
+        "Hier wird viel diskutiert, bis eine Entscheidung getroffen wird."
+      ],
+      "grammarHint": "Impersonal passive + 'bis' passive.",
+      "keyGrammarPoint": "Unpersönliches Passiv",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c2-001",
+        "v-a1-c7-016",
+        "v-a2-c1-026",
+        "v-a1-c6-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t142",
+      "tier": "hard",
+      "english": "This problem can easily be explained.",
+      "acceptedAnswers": [
+        "Dieses Problem lässt sich leicht erklären."
+      ],
+      "grammarHint": "'sich lassen + Inf' replaces passive with 'können'.",
+      "keyGrammarPoint": "Passiv-Ersatz: sich lassen",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-c2-031",
+        "v-a2-c4-036",
+        "v-a1-c1-012",
+        "v-a1-c8-021"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t143",
+      "tier": "hard",
+      "english": "He thinks that the letter is written.",
+      "acceptedAnswers": [
+        "Er glaubt, dass der Brief geschrieben wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-10-003"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t144",
+      "tier": "hard",
+      "english": "Because the letter was written, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil der Brief geschrieben wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c2-009",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t145",
+      "tier": "hard",
+      "english": "The letter had to be written yesterday.",
+      "acceptedAnswers": [
+        "Der Brief musste gestern geschrieben werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t146",
+      "tier": "hard",
+      "english": "He thinks that the apartment is cleaned.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die Wohnung geputzt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t147",
+      "tier": "hard",
+      "english": "Because the apartment was cleaned, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil die Wohnung geputzt wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a2-02-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t148",
+      "tier": "hard",
+      "english": "The apartment had to be cleaned yesterday.",
+      "acceptedAnswers": [
+        "Die Wohnung musste gestern geputzt werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a2-02-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t149",
+      "tier": "hard",
+      "english": "He thinks that the house is built.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Haus gebaut wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t150",
+      "tier": "hard",
+      "english": "Because the house was built, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil das Haus gebaut wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a2-02-003",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t151",
+      "tier": "hard",
+      "english": "The house had to be built yesterday.",
+      "acceptedAnswers": [
+        "Das Haus musste gestern gebaut werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a2-02-003"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t152",
+      "tier": "hard",
+      "english": "He thinks that the car is repaired.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Auto repariert wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t153",
+      "tier": "hard",
+      "english": "Because the car was repaired, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil das Auto repariert wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c2-042",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t154",
+      "tier": "hard",
+      "english": "The car had to be repaired yesterday.",
+      "acceptedAnswers": [
+        "Das Auto musste gestern repariert werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-036",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a1-c2-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t155",
+      "tier": "hard",
+      "english": "He thinks that the room is tidied up.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Zimmer aufgeräumt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-02-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t156",
+      "tier": "hard",
+      "english": "Because the room was tidied up, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil das Zimmer aufgeräumt wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c2-011",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t157",
+      "tier": "hard",
+      "english": "The room had to be tidied up yesterday.",
+      "acceptedAnswers": [
+        "Das Zimmer musste gestern aufgeräumt werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a2-c2-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t158",
+      "tier": "hard",
+      "english": "He thinks that the problem is discussed.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Problem diskutiert wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-c2-031"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t159",
+      "tier": "hard",
+      "english": "Because the problem was discussed, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil das Problem diskutiert wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a2-c1-026",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t160",
+      "tier": "hard",
+      "english": "The problem had to be discussed yesterday.",
+      "acceptedAnswers": [
+        "Das Problem musste gestern diskutiert werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c2-031",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a2-c1-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t161",
+      "tier": "hard",
+      "english": "He thinks that the email is deleted.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die E-Mail gelöscht wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-10-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t162",
+      "tier": "hard",
+      "english": "Because the email was deleted, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil die E-Mail gelöscht wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-b1-c5-013",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t163",
+      "tier": "hard",
+      "english": "The email had to be deleted yesterday.",
+      "acceptedAnswers": [
+        "Die E-Mail musste gestern gelöscht werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-013"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t164",
+      "tier": "hard",
+      "english": "He thinks that the bridge is destroyed.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die Brücke zerstört wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a2-07-032"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t165",
+      "tier": "hard",
+      "english": "Because the bridge was destroyed, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil die Brücke zerstört wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-b1-c5-010",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t166",
+      "tier": "hard",
+      "english": "The bridge had to be destroyed yesterday.",
+      "acceptedAnswers": [
+        "Die Brücke musste gestern zerstört werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-07-032",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t167",
+      "tier": "hard",
+      "english": "He thinks that the trash is disposed of.",
+      "acceptedAnswers": [
+        "Er glaubt, dass der Müll entsorgt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a2-02-016"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t168",
+      "tier": "hard",
+      "english": "Because the trash was disposed of, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil der Müll entsorgt wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-02-016",
+        "v-b1-c5-012",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t169",
+      "tier": "hard",
+      "english": "The trash had to be disposed of yesterday.",
+      "acceptedAnswers": [
+        "Der Müll musste gestern entsorgt werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-016",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-012"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t170",
+      "tier": "hard",
+      "english": "He thinks that the book is printed out.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Buch ausgedruckt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t171",
+      "tier": "hard",
+      "english": "Because the book was printed out, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil das Buch ausgedruckt wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-b1-c5-027",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t172",
+      "tier": "hard",
+      "english": "The book had to be printed out yesterday.",
+      "acceptedAnswers": [
+        "Das Buch musste gestern ausgedruckt werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t173",
+      "tier": "hard",
+      "english": "He thinks that the plan is changed.",
+      "acceptedAnswers": [
+        "Er glaubt, dass der Plan verändert wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-c5-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t174",
+      "tier": "hard",
+      "english": "Because the plan was changed, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil der Plan verändert wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-b1-c5-015",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t175",
+      "tier": "hard",
+      "english": "The plan had to be changed yesterday.",
+      "acceptedAnswers": [
+        "Der Plan musste gestern verändert werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-015"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t176",
+      "tier": "hard",
+      "english": "He thinks that the price is increased.",
+      "acceptedAnswers": [
+        "Er glaubt, dass der Preis erhöht wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-03-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t177",
+      "tier": "hard",
+      "english": "Because the price was increased, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil der Preis erhöht wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-b1-c5-019",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t178",
+      "tier": "hard",
+      "english": "The price had to be increased yesterday.",
+      "acceptedAnswers": [
+        "Der Preis musste gestern erhöht werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t179",
+      "tier": "hard",
+      "english": "He thinks that the rent is reduced.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die Miete reduziert wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-02-027"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t180",
+      "tier": "hard",
+      "english": "Because the rent was reduced, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil die Miete reduziert wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-b1-c5-018",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t181",
+      "tier": "hard",
+      "english": "The rent had to be reduced yesterday.",
+      "acceptedAnswers": [
+        "Die Miete musste gestern reduziert werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-027",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t182",
+      "tier": "hard",
+      "english": "He thinks that the news is published.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die Nachricht veröffentlicht wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a2-06-023"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t183",
+      "tier": "hard",
+      "english": "Because the news was published, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil die Nachricht veröffentlicht wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-b1-c5-021",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t184",
+      "tier": "hard",
+      "english": "The news had to be published yesterday.",
+      "acceptedAnswers": [
+        "Die Nachricht musste gestern veröffentlicht werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-023",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-021"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t185",
+      "tier": "hard",
+      "english": "He thinks that the program is introduced.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Programm eingeführt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a2-06-021"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t186",
+      "tier": "hard",
+      "english": "Because the program was introduced, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil das Programm eingeführt wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-b1-c5-030",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t187",
+      "tier": "hard",
+      "english": "The program had to be introduced yesterday.",
+      "acceptedAnswers": [
+        "Das Programm musste gestern eingeführt werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-06-021",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t188",
+      "tier": "hard",
+      "english": "He thinks that the ticket is checked.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die Fahrkarte kontrolliert wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t189",
+      "tier": "hard",
+      "english": "Because the ticket was checked, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil die Fahrkarte kontrolliert wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a2-10-025",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t190",
+      "tier": "hard",
+      "english": "The ticket had to be checked yesterday.",
+      "acceptedAnswers": [
+        "Die Fahrkarte musste gestern kontrolliert werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a2-10-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t191",
+      "tier": "hard",
+      "english": "He thinks that the key is replaced.",
+      "acceptedAnswers": [
+        "Er glaubt, dass der Schlüssel ersetzt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t192",
+      "tier": "hard",
+      "english": "Because the key was replaced, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil der Schlüssel ersetzt wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-b1-c5-014",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t193",
+      "tier": "hard",
+      "english": "The key had to be replaced yesterday.",
+      "acceptedAnswers": [
+        "Der Schlüssel musste gestern ersetzt werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-014"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t194",
+      "tier": "hard",
+      "english": "He thinks that the window is opened.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Fenster geöffnet wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a2-02-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t195",
+      "tier": "hard",
+      "english": "Because the window was opened, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil das Fenster geöffnet wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c3-032",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t196",
+      "tier": "hard",
+      "english": "The window had to be opened yesterday.",
+      "acceptedAnswers": [
+        "Das Fenster musste gestern geöffnet werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-011",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t197",
+      "tier": "hard",
+      "english": "He thinks that the exam is announced.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die Prüfung angekündigt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-05-025"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t198",
+      "tier": "hard",
+      "english": "Because the exam was announced, everyone was satisfied.",
+      "acceptedAnswers": [
+        "Weil die Prüfung angekündigt wurde, waren alle zufrieden."
+      ],
+      "grammarHint": "'weil'-clause moves 'wurde/wurden' to the end.",
+      "keyGrammarPoint": "weil + Passiv Präteritum",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-b1-c5-024",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t199",
+      "tier": "hard",
+      "english": "The exam had to be announced yesterday.",
+      "acceptedAnswers": [
+        "Die Prüfung musste gestern angekündigt werden."
+      ],
+      "grammarHint": "Modal past passive: 'musste/mussten + ... + werden'.",
+      "keyGrammarPoint": "Modal Prät + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c3-002",
+        "v-a1-c8-001",
+        "v-b1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    },
+    {
+      "id": "b1-c5-t200",
+      "tier": "hard",
+      "english": "He thinks that the picture is exhibited.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Bild ausgestellt wird."
+      ],
+      "grammarHint": "In a 'dass'-clause, finite 'wird/werden' moves to the end after Partizip II.",
+      "keyGrammarPoint": "dass + Passiv",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-06-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "b1-c5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2128 @@
+{
+  "id": "c2-04",
+  "level": "C2",
+  "kind": "topic",
+  "order": 8,
+  "titleDe": "Wissenschaftstheorie & Medizinethik",
+  "titleEn": "Philosophy of Science & Medical Ethics",
+  "description": "Paradigm shifts, clinical autonomy, and reproducibility crises.",
+  "goetheFocus": "High-register synthesis & hedging of empirical claims",
+  "vocab": [
+    {
+      "id": "c2-04-v1",
+      "article": "der",
+      "word": "Paradigmenwechsel",
+      "plural": "die Paradigmenwechsel",
+      "partOfSpeech": "Nomen",
+      "english": "paradigm shift",
+      "exampleDe": "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.",
+      "exampleEn": "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+      "clozeDe": "Sobald unerklärliche Anomalien das alte Modell sprengen, bahnt sich in der Forschung ein ___ an.",
+      "clozeAnswer": "Paradigmenwechsel"
+    },
+    {
+      "id": "c2-04-v2",
+      "article": "der",
+      "word": "Heilversuch",
+      "plural": "die Heilversuche",
+      "partOfSpeech": "Nomen",
+      "english": "experimental clinical therapy / compassionate-use attempt",
+      "exampleDe": "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+      "exampleEn": "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+      "clozeDe": "Mangels zugelassener Alternativen genehmigte die Ethikkommission ausnahmsweise einen klinischen ___.",
+      "clozeAnswer": "Heilversuch"
+    },
+    {
+      "id": "c2-04-v3",
+      "article": "die",
+      "word": "Falsifikation",
+      "plural": "die Falsifikationen",
+      "partOfSpeech": "Nomen",
+      "english": "falsification / empirical refutation",
+      "exampleDe": "Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation.",
+      "exampleEn": "According to Karl Popper, what counts is not mere confirmation of a theory, but the possibility of its falsification.",
+      "clozeDe": "Eine Hypothese, die gegen jede denkbare ___ immunisiert wird, verlässt den Boden der Wissenschaft.",
+      "clozeAnswer": "Falsifikation"
+    },
+    {
+      "id": "c2-04-v4",
+      "article": "der",
+      "word": "Zielkonflikt",
+      "plural": "die Zielkonflikte",
+      "partOfSpeech": "Nomen",
+      "english": "conflict of objectives / ethical trade-off",
+      "exampleDe": "Zwischen schneller Arzneimittelzulassung und lückenloser Langzeitprüfung besteht ein klassischer Zielkonflikt.",
+      "exampleEn": "A classic conflict of objectives exists between rapid drug approval and thorough long-term testing.",
+      "clozeDe": "In der Intensivmedizin entsteht bisweilen ein schmerzhafter ___ zwischen Lebensverlängerung und Lebensqualität.",
+      "clozeAnswer": "Zielkonflikt"
+    },
+    {
+      "id": "c2-04-v5",
+      "article": "die",
+      "word": "Einwilligung",
+      "plural": "die Einwilligungen",
+      "partOfSpeech": "Nomen",
+      "english": "informed consent",
+      "exampleDe": "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.",
+      "exampleEn": "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+      "clozeDe": "Ohne schriftlich dokumentierte ___ darf die klinische Studie nicht begonnen werden.",
+      "clozeAnswer": "Einwilligung"
+    },
+    {
+      "id": "c2-04-v6",
+      "article": "",
+      "word": "untermauern",
+      "plural": "-",
+      "partOfSpeech": "Verb",
+      "english": "to substantiate / corroborate with evidence",
+      "exampleDe": "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.",
+      "exampleEn": "The new long-term data corroborate the supposition that early prevention is more effective.",
+      "clozeDe": "Eine weitere Kontrollgruppe soll die vorläufigen Laborergebnisse statistisch ___.",
+      "clozeAnswer": "untermauern"
+    },
+    {
+      "id": "c2-04-v7",
+      "article": "",
+      "word": "aussagekräftig",
+      "plural": "-",
+      "partOfSpeech": "Adjektiv",
+      "english": "conclusive / statistically telling",
+      "exampleDe": "Aufgrund der geringen Fallzahl erwies sich die Pilotstudie als methodisch wenig aussagekräftig.",
+      "exampleEn": "Due to the small sample size, the pilot study proved methodologically inconclusive.",
+      "clozeDe": "Ohne verblindete Kontrollgruppe bleiben die publizierten Wirkungszahlen kaum ___.",
+      "clozeAnswer": "aussagekräftig"
+    },
+    {
+      "id": "c2-04-v8",
+      "article": "",
+      "word": "auf tönernen Füßen",
+      "plural": "-",
+      "partOfSpeech": "Ausdruck",
+      "english": "on shaky / fragile foundations",
+      "exampleDe": "Lassen sich die Ausgangsdaten nicht replizieren, steht die vielzitierte Hypothese auf tönernen Füßen.",
+      "exampleEn": "If the baseline data cannot be replicated, the widely cited hypothesis stands on feet of clay.",
+      "clozeDe": "Ohne unabhängige Bestätigung durch Zweitstudien steht diese kühne Theorie ___.",
+      "clozeAnswer": "auf tönernen Füßen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c2-04-t1",
+      "tier": "easy",
+      "english": "Without independent replication, the findings can hardly be considered conclusive.",
+      "acceptedAnswers": [
+        "Ohne unabhängige Replikation dürften die Befunde kaum als aussagekräftig gelten.",
+        "Ohne eine unabhängige Replikation können die Ergebnisse kaum als aussagekräftig gelten."
+      ],
+      "grammarHint": "Use epistemic 'dürfte/dürften' + 'kaum' to hedge scientific reliability cleanly.",
+      "keyGrammarPoint": "Epistemic hedging ('dürften kaum')"
+    },
+    {
+      "id": "c2-04-t2",
+      "tier": "easy",
+      "english": "Although the experimental therapy offers hope, it may be initiated only with informed consent.",
+      "acceptedAnswers": [
+        "Obgleich der Heilversuch Hoffnung weckt, darf er nur nach aufgeklärter Einwilligung begonnen werden.",
+        "Wenngleich der Heilversuch Hoffnung macht, darf er lediglich mit aufgeklärter Einwilligung eingeleitet werden."
+      ],
+      "grammarHint": "Combine 'obgleich'/'wenngleich' with passive modal 'darf ... begonnen werden'.",
+      "keyGrammarPoint": "Concessive clause + modal passive"
+    },
+    {
+      "id": "c2-04-t3",
+      "tier": "easy",
+      "english": "The anomalies observed in the laboratory eventually prompted a paradigm shift.",
+      "acceptedAnswers": [
+        "Die im Labor beobachteten Anomalien lösten schließlich einen Paradigmenwechsel aus.",
+        "Die im Labor festgestellten Anomalien führten letztlich zu einem Paradigmenwechsel."
+      ],
+      "grammarHint": "Place 'im Labor beobachteten' between the definite article and 'Anomalien'.",
+      "keyGrammarPoint": "Pre-nominal participial attribute"
+    },
+    {
+      "id": "c2-04-t4",
+      "tier": "intermediate",
+      "english": "The bioethicist warned that patient autonomy risked being eroded by opaque algorithmic recommendations.",
+      "acceptedAnswers": [
+        "Die Bioethikerin warnte, die Patientenautonomie drohe durch undurchsichtige algorithmische Empfehlungen ausgehöhlt zu werden.",
+        "Die Bioethikerin warnte, die Patientenautonomie laufe Gefahr, durch intransparente algorithmische Empfehlungen untergraben zu werden.",
+        "Der Bioethiker warnte davor, dass die Patientenautonomie durch undurchsichtige algorithmische Empfehlungen ausgehöhlt zu werden drohe."
+      ],
+      "grammarHint": "Use Konjunktiv I ('drohe') with passive infinitive ('ausgehöhlt zu werden').",
+      "keyGrammarPoint": "Konjunktiv I + passive infinitive construction"
+    },
+    {
+      "id": "c2-04-t5",
+      "tier": "intermediate",
+      "english": "Whether the correlation observed in the study actually reflects causation remains to be seen.",
+      "acceptedAnswers": [
+        "Inwieweit die in der Studie beobachtete Korrelation tatsächlich eine Kausalität widerspiegelt, bleibt abzuwarten.",
+        "Ob die in der Untersuchung festgestellte Korrelation wirklich auf Kausalität beruht, bleibt vorerst dahingestellt."
+      ],
+      "grammarHint": "Front an 'Inwieweit'/'Ob' clause + 'bleiben + zu + Infinitiv' ('bleibt abzuwarten').",
+      "keyGrammarPoint": "Embedded 'inwieweit' clause + 'bleiben + zu-Infinitiv'"
+    },
+    {
+      "id": "c2-04-t6",
+      "tier": "intermediate",
+      "english": "Null results are seldom published, even though they would be crucial for correcting false leads.",
+      "acceptedAnswers": [
+        "Nullbefunde werden selten publiziert, wenngleich sie für die Korrektur falscher Fährten entscheidend wären.",
+        "Negativergebnisse werden nur selten veröffentlicht, obgleich sie zur Berichtigung von Irrwegen unerlässlich wären."
+      ],
+      "grammarHint": "Pair passive present with a Konjunktiv II concessive clause ('wenngleich ... wären').",
+      "keyGrammarPoint": "Concessive clause with Konjunktiv II"
+    },
+    {
+      "id": "c2-04-t7",
+      "tier": "hard",
+      "english": "Should empirical reproducibility erode further, public trust in clinical recommendations would suffer lasting damage.",
+      "acceptedAnswers": [
+        "Sollte die empirische Reproduzierbarkeit weiter schwinden, nähme das öffentliche Vertrauen in klinische Empfehlungen nachhaltigen Schaden.",
+        "Würde die empirische Reproduzierbarkeit noch weiter abnehmen, so erlitte das Vertrauen der Öffentlichkeit in klinische Empfehlungen bleibenden Schaden."
+      ],
+      "grammarHint": "Use V1 'Sollte ...' conditional paired with synthetic Konjunktiv II ('nähme' / 'erlitte').",
+      "keyGrammarPoint": "V1 'Sollte'-conditional + Konjunktiv II"
+    },
+    {
+      "id": "c2-04-t8",
+      "tier": "hard",
+      "english": "Far from rendering ethical deliberation superfluous, technological precision renders conflicts of objectives all the more acute.",
+      "acceptedAnswers": [
+        "Weit davon entfernt, ethische Abwägung überflüssig zu machen, verschärft technische Präzision bestehende Zielkonflikte erst recht.",
+        "Statt ethische Erwägungen entbehrlich zu machen, spitzt technologische Präzision solche Zielkonflikte vielmehr weiter zu."
+      ],
+      "grammarHint": "Use the elevated participial opener 'Weit davon entfernt, ... zu machen'.",
+      "keyGrammarPoint": "Pre-posed participial contrast ('Weit davon entfernt, ... zu')"
+    },
+    {
+      "id": "c2-04-t9",
+      "tier": "hard",
+      "english": "One can scarcely speak of genuine consent unless the patient has understood both the uncertainty of prognosis and the available alternatives.",
+      "acceptedAnswers": [
+        "Von einer echten Einwilligung lässt sich wohl kaum sprechen, es sei denn, der Patient hat sowohl die Ungewissheit der Prognose als auch mögliche Alternativen verstanden.",
+        "Von wahrer Einwilligung kann schwerlich die Rede sein, sofern die Patientin nicht neben der Ungewissheit der Prognose auch die verfügbaren Alternativen erfasst hat."
+      ],
+      "grammarHint": "Combine 'wohl kaum' / 'schwerlich' with 'es sei denn' or 'sofern ... nicht' + 'sowohl ... als auch'.",
+      "keyGrammarPoint": "Hedged negation + 'es sei denn' + double connector"
+    },
+    {
+      "id": "c2-04-tr-10",
+      "tier": "easy",
+      "english": "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+      "acceptedAnswers": [
+        "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus."
+      ],
+      "grammarHint": "Use \"der Paradigmenwechsel\" (Nomen).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v1"
+      ]
+    },
+    {
+      "id": "c2-04-tr-11",
+      "tier": "intermediate",
+      "english": "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+      "acceptedAnswers": [
+        "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen."
+      ],
+      "grammarHint": "Use \"der Heilversuch\" (Nomen).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v2"
+      ]
+    },
+    {
+      "id": "c2-04-tr-12",
+      "tier": "hard",
+      "english": "According to Karl Popper, what counts is not mere confirmation of a theory, but the possibility of its falsification.",
+      "acceptedAnswers": [
+        "Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation."
+      ],
+      "grammarHint": "Use \"die Falsifikation\" (Nomen).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v3"
+      ]
+    },
+    {
+      "id": "c2-04-tr-13",
+      "tier": "easy",
+      "english": "A classic conflict of objectives exists between rapid drug approval and thorough long-term testing.",
+      "acceptedAnswers": [
+        "Zwischen schneller Arzneimittelzulassung und lückenloser Langzeitprüfung besteht ein klassischer Zielkonflikt."
+      ],
+      "grammarHint": "Use \"der Zielkonflikt\" (Nomen).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v4"
+      ]
+    },
+    {
+      "id": "c2-04-tr-14",
+      "tier": "intermediate",
+      "english": "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+      "acceptedAnswers": [
+        "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus."
+      ],
+      "grammarHint": "Use \"die Einwilligung\" (Nomen).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v5"
+      ]
+    },
+    {
+      "id": "c2-04-tr-15",
+      "tier": "hard",
+      "english": "The new long-term data corroborate the supposition that early prevention is more effective.",
+      "acceptedAnswers": [
+        "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist."
+      ],
+      "grammarHint": "Use \"untermauern\" (Verb).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v6"
+      ]
+    },
+    {
+      "id": "c2-04-tr-16",
+      "tier": "easy",
+      "english": "Due to the small sample size, the pilot study proved methodologically inconclusive.",
+      "acceptedAnswers": [
+        "Aufgrund der geringen Fallzahl erwies sich die Pilotstudie als methodisch wenig aussagekräftig."
+      ],
+      "grammarHint": "Use \"aussagekräftig\" (Adjektiv).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v7"
+      ]
+    },
+    {
+      "id": "c2-04-tr-17",
+      "tier": "intermediate",
+      "english": "If the baseline data cannot be replicated, the widely cited hypothesis stands on feet of clay.",
+      "acceptedAnswers": [
+        "Lassen sich die Ausgangsdaten nicht replizieren, steht die vielzitierte Hypothese auf tönernen Füßen."
+      ],
+      "grammarHint": "Use \"auf tönernen Füßen\" (Ausdruck).",
+      "keyGrammarPoint": "Philosophy of Science & Medical Ethics",
+      "requiredVocabIds": [
+        "c2-04-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsjournalismus",
+        "title": "Die Stille um das gescheiterte Experiment",
+        "passage": "Wer einen Blick in renommierte Fachzeitschriften wirft, könnte leicht dem Eindruck erliegen, wissenschaftliche Forschung verlaufe als ununterbrochene Abfolge spektakulärer Durchbrüche. Tatsächlich spiegelt diese glänzende Oberfläche jedoch ein systematisches Auswahlproblem wider, das unter dem Begriff des Publikationsbias bekannt ist: Studien mit statistisch auffälligen Effekten finden rasch Aufnahme, während methodisch saubere Untersuchungen ohne Befund — sogenannte Nullresultate — in digitalen Schubladen verstauben. Für die gesamte Wissensgemeinschaft zeitigt diese Asymmetrie gravierende Folgen. Zum einen verschwenden Forschungsgruppen wertvolle Ressourcen, indem sie unbemerkt dieselben Sackgassen abermals beschreiten, die anderswo längst als unergiebig erkannt wurden. Zum anderen entsteht eine verzerrte Evidenzlage, auf deren Grundlage selbst sorgfältige Metaanalysen die Wirksamkeit einer Therapie systematisch überschätzen. Erst die verpflichtende Vorab-Registrierung klinischer Studien sowie eigene Journale für negative Befunde vermögen diesem Fehlanreiz entgegenzuwirken — vorausgesetzt, Förderinstitutionen honorieren künftig nicht länger allein den glitzernden Treffer, sondern ebenso die redliche Widerlegung.",
+        "questions": [
+          {
+            "id": "c2-04-r-easy-q1",
+            "prompt": "Worin besteht laut Artikel der sogenannte Publikationsbias?",
+            "options": [
+              "Zeitschriften lehnen Studien aus wirtschaftlich schwächeren Ländern ab.",
+              "Spektakuläre Befunde werden bevorzugt gedruckt, während ergebnislose Studien unpubliziert bleiben.",
+              "Fachartikel erscheinen zu häufig ohne vorherige Begutachtung.",
+              "Forschende zitieren ausschließlich ihre eigenen älteren Aufsätze."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Studien mit statistisch auffälligen Effekten finden rasch Aufnahme, während methodisch saubere Untersuchungen ohne Befund — sogenannte Nullresultate — in digitalen Schubladen verstauben.",
+            "explanation": "Publication bias favors flashy statistically significant results while sidelining clean null-result studies."
+          },
+          {
+            "id": "c2-04-r-easy-q2",
+            "prompt": "Welche doppelte Konsequenz zieht der Text aus dem Verschweigen von Nullresultaten?",
+            "options": [
+              "Sinkende Studiengebühren und verzögerte Patentanmeldungen",
+              "Unnötige Doppelarbeit in Sackgassen sowie eine Überschätzung von Therapieeffekten",
+              "Verlust von Laborpersonal und steigende Druckkosten",
+              "Zunehmende Konkurrenz zwischen medizinischen Fakultäten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "indem sie unbemerkt dieselben Sackgassen abermals beschreiten, die anderswo längst als unergiebig erkannt wurden. Zum anderen entsteht eine verzerrte Evidenzlage, auf deren Grundlage selbst sorgfältige Metaanalysen die Wirksamkeit einer Therapie systematisch überschätzen.",
+            "explanation": "Teams repeat dead ends unknowingly, and meta-analyses systematically overestimate efficacy."
+          },
+          {
+            "id": "c2-04-r-easy-q3",
+            "prompt": "Welches strukturelle Mittel zur Abhilfe nennt der vorletzte Gedanke des Textes?",
+            "options": [
+              "Die strikte Geheimhaltung laufender klinischer Versuche",
+              "Verbindliche Vorab-Registrierung und eigene Publikationsorte für negative Befunde",
+              "Die Abschaffung statistischer Metaanalysen in der Medizin",
+              "Eine Kürzung staatlicher Forschungsförderung bei Misserfolgen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Erst die verpflichtende Vorab-Registrierung klinischer Studien sowie eigene Journale für negative Befunde vermögen diesem Fehlanreiz entgegenzuwirken",
+            "explanation": "Pre-registration and dedicated venues for negative results help counteract selective publishing."
+          },
+          {
+            "id": "c2-04-r-easy-q4",
+            "prompt": "Was muss sich laut Schlusssatz an der Förderpraxis ändern, damit Reformen greifen?",
+            "options": [
+              "Nur noch Großprojekte sollten finanzielle Unterstützung erhalten.",
+              "Förderer müssten auch die saubere Widerlegung einer Annahme anerkennen.",
+              "Publikationen sollten erst nach zehn Jahren veröffentlicht werden.",
+              "Klinische Studien sollten ausschließlich privat finanziert werden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "vorausgesetzt, Förderinstitutionen honorieren künftig nicht länger allein den glitzernden Treffer, sondern ebenso die redliche Widerlegung.",
+            "explanation": "Incentives only shift if funders reward honest falsification/refutation alongside positive hits."
+          }
+        ],
+        "id": "c2-04-read-easy-1"
+      },
+      {
+        "id": "c2-04-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsjournalismus — Teil 2 (Kurznachricht)",
+        "title": "Wissenschaftstheorie & Medizinethik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wissenschaftstheorie & Medizinethik\" üben wir heute wichtige Wörter: der Paradigmenwechsel, der Heilversuch, die Falsifikation, der Zielkonflikt. Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus. Außerdem sagt man oft: Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+        "questions": [
+          {
+            "id": "c2-04-read-easy-2-q1",
+            "prompt": "Which statement matches \"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\"?",
+            "options": [
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.",
+            "explanation": "\"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\" means \"The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.\"."
+          },
+          {
+            "id": "c2-04-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+            "explanation": "The second sentence states: \"For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-04-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsjournalismus — Teil 3 (Aushang / Hinweis)",
+        "title": "Wissenschaftstheorie & Medizinethik: Wichtige Information",
+        "passage": "Hinweis zu \"Wissenschaftstheorie & Medizinethik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus. Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist. Wichtige Begriffe hierfür sind die Einwilligung und untermauern und aussagekräftig und auf tönernen Füßen.",
+        "questions": [
+          {
+            "id": "c2-04-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "All appointments are canceled.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.",
+            "explanation": "\"Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.\" translates to \"Every medical intervention presupposes the free and clearly informed consent of the person concerned.\"."
+          },
+          {
+            "id": "c2-04-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.",
+            "explanation": "\"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\" means \"The new long-term data corroborate the supposition that early prevention is more effective.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Wissenschaftstheoretischer Essay",
+        "title": "Wie Paradigmen fallen — und warum Lehrbücher das verbergen",
+        "passage": "Wer Wissenschaft allein anhand gängiger Lehrbücher kennenlernt, gewinnt unweigerlich das Bild eines stetigen, beinahe geradlinigen Zuwachses an gesichertem Wissen. Thomas Kuhn hat dieses harmonische Narrativ nachhaltig erschüttert, indem er zwischen Phasen „normaler Wissenschaft“ und seltenen wissenschaftlichen Revolutionen unterschied. Innerhalb eines etablierten Paradigmas lösen Forschende keineswegs Grundsatzfragen, sondern feilen wie Rätsellöser an Detailproblemen innerhalb eines vorausgesetzten Weltbildes. Selbst störende Anomalien führen keineswegs sofort zur Preisgabe der Leitmethode — oft werden sie zunächst durch Hilfshypothesen abgefangen oder an den Rand geschoben. Erst wenn sich Widersprüche derart verdichten, dass das bisherige Erklärungsgerüst unter seinem eigenen Gewicht nachgibt, öffnet sich das Feld für einen Paradigmenwechsel. Bemerkenswert bleibt indes, was danach geschieht: Neu verfasste Lehrbücher schreiben die Geschichte rückblickend so um, als hätten alle Vorläufer zwangsläufig auf das neue Modell hingearbeitet — und tilgen damit genau jene produktiven Irrwege, ohne die das Neue nie gedacht worden wäre.",
+        "questions": [
+          {
+            "id": "c2-04-r-intermediate-q1",
+            "prompt": "Welches Bild von Wissenschaft vermitteln traditionelle Lehrbücher laut Eingangsthese?",
+            "options": [
+              "Das eines chaotischen Kampfes unvereinbarer Weltanschauungen",
+              "Das eines kontinuierlichen, nahezu linearen Wissenszuwachses",
+              "Das eines wiederholten Scheiterns an unlösbaren Paradoxien",
+              "Das einer reinen Zufallssammlung von Einzelerfindungen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "gewinnt unweigerlich das Bild eines stetigen, beinahe geradlinigen Zuwachses an gesichertem Wissen.",
+            "explanation": "Textbooks portray science as steady, almost linear accumulation of settled knowledge."
+          },
+          {
+            "id": "c2-04-r-intermediate-q2",
+            "prompt": "Wie geht ‚normale Wissenschaft‘ nach Kuhn zunächst mit widerspenstigen Anomalien um?",
+            "options": [
+              "Sie verwirft beim ersten Widerspruch sofort das gesamte Paradigma.",
+              "Sie federt Störungen durch Zusatzannahmen ab oder blendet sie vorerst aus.",
+              "Sie überträgt die Klärung ausschließlich auf philosophische Fakultäten.",
+              "Sie bricht alle weiteren Messreihen ab."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "oft werden sie zunächst durch Hilfshypothesen abgefangen oder an den Rand geschoben.",
+            "explanation": "Normal science shields its core framework via auxiliary hypotheses or temporary marginalization of anomalies."
+          },
+          {
+            "id": "c2-04-r-intermediate-q3",
+            "prompt": "Wann tritt tatsächlich ein wissenschaftlicher Paradigmenwechsel ein?",
+            "options": [
+              "Wenn politische Behörden ein neues Lehrbuch anordnen",
+              "Wenn gehäufte Ungereimtheiten die Tragfähigkeit des alten Rahmens überfordern",
+              "Sobald ein einzelner Fachaufsatz eine neue Terminologie vorschlägt",
+              "Alle dreißig Jahre mit dem Generationenwechsel an Universitäten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Erst wenn sich Widersprüche derart verdichten, dass das bisherige Erklärungsgerüst unter seinem eigenen Gewicht nachgibt, öffnet sich das Feld für einen Paradigmenwechsel.",
+            "explanation": "Accumulating anomalies eventually collapse the explanatory capacity of the established framework."
+          },
+          {
+            "id": "c2-04-r-intermediate-q4",
+            "prompt": "Welche verzerrende Wirkung schreibt der Schlusssatz späteren Lehrbüchern zu?",
+            "options": [
+              "Sie erklären historische Irrtümer ausführlicher als aktuelle Befunde.",
+              "Sie glätten Umwege rückblickend zu einer scheinbar zwangsläufigen Vorgeschichte.",
+              "Sie verschweigen die Namen berühmter Revolutionäre der Forschung.",
+              "Sie ersetzen empirische Beispiele durch rein mathematische Formeln."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "schreiben die Geschichte rückblickend so um, als hätten alle Vorläufer zwangsläufig auf das neue Modell hingearbeitet — und tilgen damit genau jene produktiven Irrwege",
+            "explanation": "Post-revolution textbooks retroactively rewrite history as linear inevitability, erasing productive detours."
+          }
+        ],
+        "id": "c2-04-read-intermediate-1"
+      },
+      {
+        "id": "c2-04-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Wissenschaftstheoretischer Essay — Teil 2 (Kurznachricht)",
+        "title": "Wissenschaftstheorie & Medizinethik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wissenschaftstheorie & Medizinethik\" üben wir heute wichtige Wörter: der Paradigmenwechsel, der Heilversuch, die Falsifikation, der Zielkonflikt. Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus. Außerdem sagt man oft: Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+        "questions": [
+          {
+            "id": "c2-04-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\"?",
+            "options": [
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.",
+            "explanation": "\"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\" means \"The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.\"."
+          },
+          {
+            "id": "c2-04-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+            "explanation": "The second sentence states: \"For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-04-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Wissenschaftstheoretischer Essay — Teil 3 (Aushang / Hinweis)",
+        "title": "Wissenschaftstheorie & Medizinethik: Wichtige Information",
+        "passage": "Hinweis zu \"Wissenschaftstheorie & Medizinethik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus. Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist. Wichtige Begriffe hierfür sind die Einwilligung und untermauern und aussagekräftig und auf tönernen Füßen.",
+        "questions": [
+          {
+            "id": "c2-04-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "All appointments are canceled.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.",
+            "explanation": "\"Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.\" translates to \"Every medical intervention presupposes the free and clearly informed consent of the person concerned.\"."
+          },
+          {
+            "id": "c2-04-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.",
+            "explanation": "\"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\" means \"The new long-term data corroborate the supposition that early prevention is more effective.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Medizinethische Grundsatzanalyse",
+        "title": "Zwischen Lebensschutz und Selbstbestimmung: Das Dilemma prädiktiver Diagnostik",
+        "passage": "Je genauer genomische Testverfahren statistische Krankheitswahrscheinlichkeiten Jahrzehnte vor einem möglichen Ausbruch beziffern können, desto schärfer treten medizinethische Zielkonflikte zutage, auf die das überkommene Ideal väterlicher Fürsorge keine hinreichende Antwort mehr weiß. Gewiss eröffnet prädiktives Wissen wertvolle Spielräume für frühe Prävention; zugleich jedoch verwandelt eine abstrakte Risikoziffer einen beschwerdefreien Menschen unter der Hand in einen „noch nicht Erkrankten“ unter lebenslanger Beobachtung. Dem Recht auf Wissen tritt daher zwingend ein ebenso gewichtiges Recht auf Nichtwissen zur Seite — insbesondere dort, wo keinerlei heilende Therapie zur Verfügung steht und die nackte Prognose bloß schicksalhafte Ohnmacht zementiert. Hinzu gesellt sich eine vertrackte familiäre Verflechtung: Da genetische Befunde notwendig Auskunft über blutsverwandte Angehörige mittransportieren, kollidiert die streng individuelle ärztliche Schweigepflicht bisweilen mit dem Schutzbedürfnis unwissender Dritter. Eine verantwortliche Medizinethik wird solche Spannungen schwerlich durch starre Gebote auflösen; vielmehr verlangt sie nach Beratungskulturen, die statistische Wahrscheinlichkeit vor Missdeutung als Schicksalsspruch bewahren und Autonomie auch als Befugnis zur bewussten Verweigerung von Auskunft achten.",
+        "questions": [
+          {
+            "id": "c2-04-r-hard-q1",
+            "prompt": "Welche psychologisch-kulturelle Verschiebung bewirkt laut Text die Mitteilung langfristiger Risikowerte?",
+            "options": [
+              "Gesunde Menschen werden faktisch zu dauerhaft überwachten potenziellen Patienten.",
+              "Krankenhäuser verzichten zunehmend auf klinische Vorsorgeuntersuchungen.",
+              "Ärztliches Personal übernimmt wieder eine rein autoritäre Rolle.",
+              "Therapien für seltene Leiden verlieren staatliche Zuschüsse."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "verwandelt eine abstrakte Risikoziffer einen beschwerdefreien Menschen unter der Hand in einen „noch nicht Erkrankten“ unter lebenslanger Beobachtung.",
+            "explanation": "Predictive risk numbers subtly turn symptom-free people into lifelong monitored 'patients-in-waiting'."
+          },
+          {
+            "id": "c2-04-r-hard-q2",
+            "prompt": "Wann gewinnt laut Passage das ‚Recht auf Nichtwissen‘ besonderes ethisches Gewicht?",
+            "options": [
+              "Bei kostengünstigen Routineuntersuchungen im Kindesalter",
+              "Wenn für die vorausgesagte Erkrankung keine wirksame Heilbehandlung existiert",
+              "Sobald Versicherungsgesellschaften allgemeine Statistiken veröffentlichen",
+              "Wenn Familienangehörige ausdrücklich gegen klinische Forschung stimmen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "insbesondere dort, wo keinerlei heilende Therapie zur Verfügung steht und die nackte Prognose bloß schicksalhafte Ohnmacht zementiert.",
+            "explanation": "The right not to know becomes paramount when no curative treatment exists and bare prognosis only breeds helplessness."
+          },
+          {
+            "id": "c2-04-r-hard-q3",
+            "prompt": "Welcher normative Konflikt entsteht speziell aus dem familiären Charakter genetischer Daten?",
+            "options": [
+              "Die individuelle ärztliche Schweigepflicht kann mit dem Informationsinteresse Verwandter zusammenstoßen.",
+              "Angehörige erhalten automatisch vollen Zugriff auf sämtliche Krankenakten.",
+              "Genetische Tests verlieren bei Verwandten ersten Grades ihre statistische Gültigkeit.",
+              "Forschungslabore müssen sämtliche Datensätze öffentlich archivieren."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "kollidiert die streng individuelle ärztliche Schweigepflicht bisweilen mit dem Schutzbedürfnis unwissender Dritter.",
+            "explanation": "Because genetic data implicates blood relatives, individual confidentiality can clash with third-party protective interests."
+          },
+          {
+            "id": "c2-04-r-hard-q4",
+            "prompt": "Welches Leitprinzip empfiehlt der Schlusssatz für ärztliche Beratung?",
+            "options": [
+              "Verpflichtende Durchführung sämtlicher verfügbarer Gentests bei Erwachsenen",
+              "Aufklärung über statistische Grenzen und Achtung einer bewussten Informationsverweigerung",
+              "Aufhebung der ärztlichen Schweigepflicht innerhalb von Großfamilien",
+              "Übersetzung aller Wahrscheinlichkeiten in eindeutige Ja-Nein-Diagnosen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die statistische Wahrscheinlichkeit vor Missdeutung als Schicksalsspruch bewahren und Autonomie auch als Befugnis zur bewussten Verweigerung von Auskunft achten.",
+            "explanation": "Counseling must prevent conflating probabilities with destiny while honoring autonomous refusal of diagnostic knowledge."
+          }
+        ],
+        "id": "c2-04-read-hard-1"
+      },
+      {
+        "id": "c2-04-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Medizinethische Grundsatzanalyse — Teil 2 (Kurznachricht)",
+        "title": "Wissenschaftstheorie & Medizinethik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wissenschaftstheorie & Medizinethik\" üben wir heute wichtige Wörter: der Paradigmenwechsel, der Heilversuch, die Falsifikation, der Zielkonflikt. Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus. Außerdem sagt man oft: Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+        "questions": [
+          {
+            "id": "c2-04-read-hard-2-q1",
+            "prompt": "Which statement matches \"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\"?",
+            "options": [
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.",
+            "explanation": "\"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\" means \"The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.\"."
+          },
+          {
+            "id": "c2-04-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+            "explanation": "The second sentence states: \"For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-04-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Medizinethische Grundsatzanalyse — Teil 3 (Aushang / Hinweis)",
+        "title": "Wissenschaftstheorie & Medizinethik: Wichtige Information",
+        "passage": "Hinweis zu \"Wissenschaftstheorie & Medizinethik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus. Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist. Wichtige Begriffe hierfür sind die Einwilligung und untermauern und aussagekräftig und auf tönernen Füßen.",
+        "questions": [
+          {
+            "id": "c2-04-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "All appointments are canceled.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.",
+            "explanation": "\"Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.\" translates to \"Every medical intervention presupposes the free and clearly informed consent of the person concerned.\"."
+          },
+          {
+            "id": "c2-04-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.",
+            "explanation": "\"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\" means \"The new long-term data corroborate the supposition that early prevention is more effective.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsmagazin (Radio)",
+        "title": "Krise der Reproduzierbarkeit — Alarmzeichen oder Selbstheilung?",
+        "contextEn": "A science journalist interviews a metascience researcher about whether failed replication studies signify scientific decay or healthy rigor.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Journalistin (Katja Sommer)",
+            "gender": "female",
+            "lineDe": "Herr Professor Lindner, Schlagzeilen über angeblich nicht wiederholbare Experimente nähren beim Publikum Zweifel an der Forschung insgesamt. Steckt die Wissenschaft in einer Vertrauenskrise?",
+            "lineEn": "Professor Lindner, headlines about supposedly unrepeatable experiments feed public doubt about research overall. Is science in a crisis of trust?"
+          },
+          {
+            "speaker": "Metawissenschaftler (Prof. Jens Lindner)",
+            "gender": "male",
+            "lineDe": "Man muss das nüchtern lesen, Frau Sommer: Dass wir systematisch nachprüfen und Misserfolge öffentlich diskutieren, ist kein Verfallszeichen, sondern Ausdruck funktionierender Selbstkorrektur.",
+            "lineEn": "One must read that soberly, Ms. Sommer: that we systematically check and publicly discuss failures is not a sign of decay, but an expression of functioning self-correction."
+          },
+          {
+            "speaker": "Journalistin (Katja Sommer)",
+            "gender": "female",
+            "lineDe": "Aber räumen Sie nicht ein, dass der harte Konkurrenzdruck um Publikationen unsaubere Schnellschüsse begünstigt hat?",
+            "lineEn": "Yet wouldn't you concede that fierce competition for publications has encouraged sloppy rush jobs?"
+          },
+          {
+            "speaker": "Metawissenschaftler (Prof. Jens Lindner)",
+            "gender": "male",
+            "lineDe": "Allerdings — und genau da setzen Reformen wie offene Rohdaten und vorregistrierte Auswertungspläne an. Wer behauptet, eine Korrektur entwerte die Wissenschaft, verwechselt Forschung mit unfehlbarer Offenbarung.",
+            "lineEn": "Indeed—and that is precisely where reforms like open raw data and pre-registered analysis plans step in. Anyone claiming correction devalues science confuses research with infallible revelation."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-l-easy-q1",
+            "prompt": "Wie deutet Prof. Lindner die öffentliche Diskussion um fehlgeschlagene Replikationen?",
+            "options": [
+              "Als Beleg für den endgültigen Niedergang akademischer Standards",
+              "Als Anzeichen einer gesunden wissenschaftlichen Selbstkontrolle",
+              "Als rein mediale Übertreibung ohne sachliche Grundlage",
+              "Als Folge unzureichender Laborausstattung an Hochschulen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Dass wir systematisch nachprüfen und Misserfolge öffentlich diskutieren, ist kein Verfallszeichen, sondern Ausdruck funktionierender Selbstkorrektur.",
+            "explanation": "Lindner frames open verification and debate over failed replications as proof of self-correction."
+          },
+          {
+            "id": "c2-04-l-easy-q2",
+            "prompt": "Welches strukturelle Problem räumt Lindner auf Nachfrage von Katja Sommer ein?",
+            "options": [
+              "Fehlende finanzielle Mittel für öffentliche Bibliotheken",
+              "Den Veröffentlichungsdruck, der vorschnelle Studien förderte",
+              "Zu lange Begutachtungszeiten in medizinischen Journalen",
+              "Mangelndes Interesse der Öffentlichkeit an Wissenschaftsmagazinen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "und genau da setzen Reformen wie offene Rohdaten und vorregistrierte Auswertungspläne an.",
+            "explanation": "He concedes ('Allerdings') that competitive publishing pressure encouraged rushed, messy work, prompting open-data reforms."
+          },
+          {
+            "id": "c2-04-l-easy-q3",
+            "prompt": "Welche konkreten Gegenmaßnahmen nennt Lindner im letzten Turn?",
+            "options": [
+              "Höhere Veröffentlichungshonorare und kürzere Aufsätze",
+              "Zugängliche Rohdaten und vorher festgelegte Analysepläne",
+              "Verbot von Vorabdrucken im Internet",
+              "Streichung statistischer Signifikanztests"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wie offene Rohdaten und vorregistrierte Auswertungspläne",
+            "explanation": "He points specifically to open raw data and pre-registered analysis plans."
+          },
+          {
+            "id": "c2-04-l-easy-q4",
+            "prompt": "Welche Fehlvorstellung wirft er abschließend jenen vor, die Korrekturen als Schwäche auslegen?",
+            "options": [
+              "Sie erwarteten von der Wissenschaft dogmatische Unfehlbarkeit.",
+              "Sie überschätzten die Rolle technischer Messgeräte.",
+              "Sie verwechselten Grundlagenforschung mit Wirtschaftspolitik.",
+              "Sie ignorierten historische Paradigmenwechsel."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Wer behauptet, eine Korrektur entwerte die Wissenschaft, verwechselt Forschung mit unfehlbarer Offenbarung.",
+            "explanation": "Seeing self-correction as failure mistakes fallible research for infallible dogma."
+          }
+        ],
+        "id": "c2-04-listen-easy-1"
+      },
+      {
+        "id": "c2-04-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsmagazin (Radio) — Teil 2 (Gespräch)",
+        "title": "Wissenschaftstheorie & Medizinethik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Philosophy of Science & Medical Ethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.",
+            "lineEn": "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+            "lineEn": "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\"."
+          },
+          {
+            "id": "c2-04-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-04-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsmagazin (Radio) — Teil 3 (Ansage / Nachricht)",
+        "title": "Wissenschaftstheorie & Medizinethik: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy of Science & Medical Ethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.",
+            "lineEn": "Every medical intervention presupposes the free and clearly informed consent of the person concerned."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.",
+            "lineEn": "The new long-term data corroborate the supposition that early prevention is more effective."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "The museum opens at midnight.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.\"."
+          },
+          {
+            "id": "c2-04-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "No food is allowed.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Klinisches Ethikkolloquium",
+        "title": "Algorithmische Diagnosehilfe und ärztliche Verantwortung",
+        "contextEn": "A chief physician and a medical ethicist debate accountability when clinical AI systems recommend counterintuitive treatments.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Chefärztin (Dr. Eva Richter)",
+            "gender": "female",
+            "lineDe": "Nehmen wir einen konkreten Fall: Ein KI-System erkennt auf dem CT-Bild ein subtiles Muster, das ich zunächst übersehen hätte. Wenn es nachweislich weniger Fehler macht — darf ich seine Warnung überhaupt ignorieren?",
+            "lineEn": "Take a concrete case: an AI system spots a subtle pattern on a CT scan that I would initially have missed. If it demonstrably makes fewer errors—am I even permitted to ignore its warning?"
+          },
+          {
+            "speaker": "Medizinethiker (Prof. Lukas Weber)",
+            "gender": "male",
+            "lineDe": "Ignorieren natürlich nicht, Frau Richter; wohl aber prüfen! Sobald Ärztinnen aus Angst vor Haftung blind jeder Maschinenempfehlung folgen, verkümmert klinische Urteilskraft zur reinen Abnick-Instanz.",
+            "lineEn": "Ignore it, of course not, Dr. Richter; yet verify it! Once physicians blindly follow every machine recommendation out of liability fear, clinical judgment atrophies into a mere rubber stamp."
+          },
+          {
+            "speaker": "Chefärztin (Dr. Eva Richter)",
+            "gender": "female",
+            "lineDe": "Klingt im Seminarraum überzeugend — im hektischen Nachtdienst hingegen steht man unter enormem Entscheidungsdruck und wird schwerlich ein neuronales Netz nachrechnen können.",
+            "lineEn": "Sounds convincing in the seminar room—on a hectic night shift, however, you face immense decision pressure and can scarcely recalculate a neural network."
+          },
+          {
+            "speaker": "Medizinethiker (Prof. Lukas Weber)",
+            "gender": "male",
+            "lineDe": "Deshalb muss das System seine Verdachtsmomente bildlich nachvollziehbar markieren, statt bloße Zahlen auszuspucken. Verantwortung lässt sich ja nicht an Software delegieren, die vor Gericht keine Rechenschaft ablegen kann.",
+            "lineEn": "That's why the system must visually highlight its grounds for suspicion intelligibly, rather than spitting out bare numbers. Responsibility cannot, after all, be delegated to software that cannot answer in court."
+          },
+          {
+            "speaker": "Chefärztin (Dr. Eva Richter)",
+            "gender": "female",
+            "lineDe": "Da treffen sich unsere Perspektiven: Assistenzsysteme ja, Black-Box-Orakel nein — und die letzte Entscheidung muss beim Gespräch mit der Patientin bleiben.",
+            "lineEn": "There our perspectives converge: assistance systems yes, black-box oracles no—and the final decision must remain in conversation with the patient."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-l-intermediate-q1",
+            "prompt": "Welches moralische Risiko fürchtet Prof. Weber bei übermäßigem Vertrauen in klinische KI?",
+            "options": [
+              "Die vollständige Ablehnung digitaler Bildgebungsverfahren durch Kliniken",
+              "Den Verlust eigenständiger ärztlicher Urteilskraft aus Haftungsangst",
+              "Einen drastischen Rückgang der Patientenzahlen in Notaufnahmen",
+              "Hohe Lizenzkosten für staatliche Krankenhäuser"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Sobald Ärztinnen aus Angst vor Haftung blind jeder Maschinenempfehlung folgen, verkümmert klinische Urteilskraft zur reinen Abnick-Instanz.",
+            "explanation": "Weber warns that defensive compliance out of liability fear reduces physicians to rubber-stamping automated outputs."
+          },
+          {
+            "id": "c2-04-l-intermediate-q2",
+            "prompt": "Weshalb kritisiert Dr. Richter zunächst Webers Forderung nach individueller Überprüfung?",
+            "options": [
+              "Sie hält menschliche Ärztinnen grundsätzlich für fehlerfreier als Software.",
+              "Unter akutem Zeitdruck im Klinikalltag lassen sich komplexe Modelle kaum nachprüfen.",
+              "Sie bestreitet jede juristische Haftung für Fehldiagnosen.",
+              "Sie fordert das vollständige Verbot bildgebender Diagnosehilfen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im hektischen Nachtdienst hingegen steht man unter enormem Entscheidungsdruck und wird schwerlich ein neuronales Netz nachrechnen können.",
+            "explanation": "Richter points to real-world emergency time pressure and algorithmic complexity."
+          },
+          {
+            "id": "c2-04-l-intermediate-q3",
+            "prompt": "Welche technische Anforderung stellt Prof. Weber, damit menschliche Verantwortung gewahrt bleibt?",
+            "options": [
+              "Die Systeme müssen ausschließlich ältere Patientendaten auswerten.",
+              "Die Software muss ihre Verdachtspunkte visuell und nachvollziehbar ausweisen.",
+              "Alle Diagnosen sollen vollautomatisch an Krankenkassen gemeldet werden.",
+              "Programme dürfen nur von externen Juristen bedient werden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Deshalb muss das System seine Verdachtsmomente bildlich nachvollziehbar markieren, statt bloße Zahlen auszuspucken.",
+            "explanation": "Explainable visual saliency cues enable physicians to verify rather than blindly accept recommendations."
+          },
+          {
+            "id": "c2-04-l-intermediate-q4",
+            "prompt": "Worauf einigen sich beide Gesprächspartner im Schlussbeitrag?",
+            "options": [
+              "Auf den Einsatz nachvollziehbarer Assistenz bei Erhalt gemeinsamer menschlicher Entscheidung",
+              "Auf ein fünfjähriges Moratorium für jede klinische Software",
+              "Auf die Übertragung der Endentscheidung an Krankenhausverwaltungen",
+              "Auf den Verzicht auf mündliche Patientenaufklärung bei klaren Messwerten"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Assistenzsysteme ja, Black-Box-Orakel nein — und die letzte Entscheidung muss beim Gespräch mit der Patientin bleiben.",
+            "explanation": "Both endorse transparent assistive tools while keeping final judgment anchored in the doctor-patient dialogue."
+          }
+        ],
+        "id": "c2-04-listen-intermediate-1"
+      },
+      {
+        "id": "c2-04-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Klinisches Ethikkolloquium — Teil 2 (Gespräch)",
+        "title": "Wissenschaftstheorie & Medizinethik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Philosophy of Science & Medical Ethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.",
+            "lineEn": "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+            "lineEn": "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\"."
+          },
+          {
+            "id": "c2-04-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-04-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Klinisches Ethikkolloquium — Teil 3 (Ansage / Nachricht)",
+        "title": "Wissenschaftstheorie & Medizinethik: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy of Science & Medical Ethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.",
+            "lineEn": "Every medical intervention presupposes the free and clearly informed consent of the person concerned."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.",
+            "lineEn": "The new long-term data corroborate the supposition that early prevention is more effective."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "The museum opens at midnight.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.\"."
+          },
+          {
+            "id": "c2-04-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "No food is allowed.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Wissenschaftsphilosophische Kontroverse",
+        "title": "Ist Fortschritt bloße Problemlösung oder Wahrheitsannäherung?",
+        "contextEn": "Two philosophers of science spar over scientific realism versus instrumentalism during a radio symposium.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Realist (Prof. Georg Hartmann)",
+            "gender": "male",
+            "lineDe": "Ohne die Annahme, dass unsere reifen Theorien reale Strukturen der Welt zumindest annähernd treffen, bliebe der geradezu wunderbare technische Erfolg moderner Vorhersagen ein bloßer Zufall.",
+            "lineEn": "Without the assumption that our mature theories at least approximately hit real structures of the world, the positively miraculous technical success of modern predictions would remain a sheer coincidence."
+          },
+          {
+            "speaker": "Instrumentalistin (Dr. Clara Stern)",
+            "gender": "female",
+            "lineDe": "Dieses berühmte ‚Kein-Wunder-Argument‘ klingt bestechend, Herr Hartmann — nur übersieht es, dass in der Geschichte wiederholt empirisch hoch erfolgreiche Theorien wie die Wärmestofflehre sich später als schlicht falsch erwiesen.",
+            "lineEn": "That famous 'no-miracles argument' sounds seductive, Mr. Hartmann—only it overlooks that throughout history empirically highly successful theories like caloric theory later proved flatly false."
+          },
+          {
+            "speaker": "Realist (Prof. Georg Hartmann)",
+            "gender": "male",
+            "lineDe": "Ein alter Hut der Pessimistischen Induktion! Doch beim Sturz früherer Modelle blieben eben jene mathematischen Relationen erhalten, die ihren Erfolg überhaupt erst trugen — nur ihre ontologische Einkleidung wechselte.",
+            "lineEn": "An old chestnut of pessimistic induction! Yet when earlier models fell, precisely those mathematical relations that carried their success in the first place remained intact—only their ontological dress changed."
+          },
+          {
+            "speaker": "Instrumentalistin (Dr. Clara Stern)",
+            "gender": "female",
+            "lineDe": "Wenn Sie Ihren Realismus auf abstrakte mathematische Relationen zurückschrauben, nähern wir uns plötzlich erstaunlich weit an: Dann dient eine Theorie primär als präzises Werkzeug zur Ordnung von Phänomenen, ganz gleich, welches metaphysische Etikett man ihr aufklebt.",
+            "lineEn": "If you pare your realism down to abstract mathematical relations, we suddenly converge remarkably closely: then a theory serves primarily as a precise tool for ordering phenomena, regardless of which metaphysical label one sticks on it."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-l-hard-q1",
+            "prompt": "Worauf stützt Prof. Hartmann zu Beginn sein Plädoyer für den wissenschaftlichen Realismus?",
+            "options": [
+              "Auf die unmittelbare Anschaulichkeit alltäglicher Sinneserfahrung",
+              "Auf die Erklärungsbedürftigkeit dauerhaft erfolgreicher Vorhersagen",
+              "Auf die Ablehnung mathematischer Modelle in der Physik",
+              "Auf die Unveränderlichkeit historischer Naturgesetze seit der Antike"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bliebe der geradezu wunderbare technische Erfolg moderner Vorhersagen ein bloßer Zufall.",
+            "explanation": "Hartmann invokes the 'no-miracles argument': predictive success would be inexplicable if theories didn't latch onto reality."
+          },
+          {
+            "id": "c2-04-l-hard-q2",
+            "prompt": "Welches historische Gegenbeispiel führt Dr. Stern gegen dieses Argument ins Feld?",
+            "options": [
+              "Die antike Atomlehre ohne experimentelle Basis",
+              "Einst empirisch fruchtbare, später aber verworfene Modelle wie die Wärmestofflehre",
+              "Moderne Statistikverfahren aus der Medizinethik",
+              "Die Ersetzung der Geometrie durch reine Logik"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass in der Geschichte wiederholt empirisch hoch erfolgreiche Theorien wie die Wärmestofflehre sich später als schlicht falsch erwiesen.",
+            "explanation": "Stern counters with pessimistic induction, citing successful past theories like caloric that turned out false."
+          },
+          {
+            "id": "c2-04-l-hard-q3",
+            "prompt": "Wie verteidigt Prof. Hartmann seine Position gegen den historischen Verweis?",
+            "options": [
+              "Er behauptet, ältere Theorien seien überhaupt nie empirisch erfolgreich gewesen.",
+              "Er trennt beständige mathematische Strukturbeziehungen von austauschbaren Deutungsbildern.",
+              "Er räumt ein, dass heutige Theorien bald restlos verschwinden werden.",
+              "Er bestreitet die Existenz wissenschaftlicher Revolutionen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "blieben eben jene mathematischen Relationen erhalten, die ihren Erfolg überhaupt erst trugen — nur ihre ontologische Einkleidung wechselte.",
+            "explanation": "He retreats to structural realism: mathematical relations survive across paradigm shifts even when ontological metaphors change."
+          },
+          {
+            "id": "c2-04-l-hard-q4",
+            "prompt": "Welche ironische Annäherung konstatiert Dr. Stern im Schlussbeitrag?",
+            "options": [
+              "Beide Positionen träfen sich, sobald Realismus nur noch strukturelle Ordnungswerkzeuge beansprucht.",
+              "Hartmann habe den Instrumentalismus stillschweigend widerlegt.",
+              "Beide hielten mathematische Formeln für erkenntnistheoretisch wertlos.",
+              "Metaphysische Etiketten seien für Experimente zwingend erforderlich."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Wenn Sie Ihren Realismus auf abstrakte mathematische Relationen zurückschrauben, nähern wir uns plötzlich erstaunlich weit an",
+            "explanation": "She wryly notes that pared-down structural realism looks practically indistinguishable from sophisticated instrumentalism."
+          }
+        ],
+        "id": "c2-04-listen-hard-1"
+      },
+      {
+        "id": "c2-04-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Wissenschaftsphilosophische Kontroverse — Teil 2 (Gespräch)",
+        "title": "Wissenschaftstheorie & Medizinethik: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Philosophy of Science & Medical Ethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.",
+            "lineEn": "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+            "lineEn": "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Die Entdeckung mikrobieller Erreger löste in der Medizin des neunzehnten Jahrhunderts einen grundlegenden Paradigmenwechsel aus.\"."
+          },
+          {
+            "id": "c2-04-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "For patients who have exhausted standard therapies, an experimental treatment attempt is considered only after strict risk disclosure.",
+              "The discovery of microbial pathogens triggered a fundamental paradigm shift in nineteenth-century medicine.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-04-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Wissenschaftsphilosophische Kontroverse — Teil 3 (Ansage / Nachricht)",
+        "title": "Wissenschaftstheorie & Medizinethik: Sprachnachricht",
+        "contextEn": "Short audio message on Philosophy of Science & Medical Ethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.",
+            "lineEn": "Every medical intervention presupposes the free and clearly informed consent of the person concerned."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.",
+            "lineEn": "The new long-term data corroborate the supposition that early prevention is more effective."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-04-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "The museum opens at midnight.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Jede medizinische Intervention setzt die freie und verständlich aufgeklärte Einwilligung der betroffenen Person voraus.\"."
+          },
+          {
+            "id": "c2-04-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Every medical intervention presupposes the free and clearly informed consent of the person concerned.",
+              "No food is allowed.",
+              "The new long-term data corroborate the supposition that early prevention is more effective.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Die neuen Langzeitdaten untermauern die Vermutung, dass frühzeitige Prävention wirksamer ist.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsethische Stellungnahme",
+        "scenarioEn": "Write a C2 position essay on why null results must be published to safeguard clinical evidence.",
+        "promptDe": "Erörtern Sie, weshalb eine offene Publikationskultur auch für negative Studienergebnisse (Nullbefunde) unverzichtbar ist. Gehen Sie auf Folgen selektiver Veröffentlichung, Fehlanreize im Wissenschaftsbetrieb sowie Reformvorschläge ein.",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-easy-p1",
+            "labelEn": "Explain distortion of medical/scientific evidence",
+            "keywordsDe": [
+              "verzerr",
+              "evidenz",
+              "metaanalyse",
+              "nullbefund",
+              "aussagekräftig"
+            ]
+          },
+          {
+            "id": "c2-04-w-easy-p2",
+            "labelEn": "Identify career & publication incentives",
+            "keywordsDe": [
+              "fehlanreiz",
+              "konkurrenz",
+              "druck",
+              "karriere",
+              "zeitschrift"
+            ]
+          },
+          {
+            "id": "c2-04-w-easy-p3",
+            "labelEn": "Propose structural reforms (pre-registration, open data)",
+            "keywordsDe": [
+              "registrier",
+              "rohdaten",
+              "reform",
+              "förder",
+              "transparenz"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 225,
+        "targetConnectors": [
+          "obgleich",
+          "infolgedessen",
+          "vielmehr",
+          "vorausgesetzt"
+        ],
+        "modelAnswerDe": "In der empirischen Forschung geraten Studien ohne signifikanten Effekt allzu oft in Vergessenheit, obgleich gerade solche Nullbefunde für ein verlässliches wissenschaftliches Gesamtbild unentbehrlich sind. Wo Fachzeitschriften nahezu ausschließlich spektakuläre Durchbrüche drucken, entsteht eine systematisch verzerrte Evidenzlage: Metaanalysen überschätzen die Wirksamkeit neuer Verfahren, während andere Arbeitsgruppen kostbare Mittel in längst widerlegte Hypothesen investieren. Infolgedessen bleibt mancher scheinbar glänzende Befund wenig aussagekräftig und steht methodisch auf tönernen Füßen. Die Ursache liegt jedoch weniger in individuellem Versagen als in strukturellen Fehlanreizen eines Wettbewerbs, der reine Publikationszahlen höher gewichtet als saubere Falsifikation. Vielmehr bedarf es veränderter Spielregeln, um redliche Forschung zu schützen. Sinnvoll erscheinen insbesondere eine verbindliche Vorab-Registrierung von Studiendesigns sowie offene Archive für vollständige Rohdaten, vorausgesetzt, Förderinstitutionen erkennen negative Ergebnisse künftig ausdrücklich als vollwertigen Erkenntnisgewinn an. Erst wenn auch das ehrliche Scheitern einer Hypothese wissenschaftliches Ansehen einbringt, stärkt die Forschung ihre gesellschaftliche Glaubwürdigkeit nachhaltig.",
+        "id": "c2-04-write-easy-1"
+      },
+      {
+        "id": "c2-04-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsethische Stellungnahme — Aufgabe 2",
+        "scenarioEn": "Write a C2 position essay on why null results must be published to safeguard clinical evidence. (Variation 2: include \"experimental clinical therapy / compassionate-use attempt\")",
+        "promptDe": "Erörtern Sie, weshalb eine offene Publikationskultur auch für negative Studienergebnisse (Nullbefunde) unverzichtbar ist. Gehen Sie auf Folgen selektiver Veröffentlichung, Fehlanreize im Wissenschaftsbetrieb sowie Reformvorschläge ein.\nZusatzpunkt: Verwenden Sie das Wort \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt).",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-easy-p1",
+            "labelEn": "Explain distortion of medical/scientific evidence",
+            "keywordsDe": [
+              "verzerr",
+              "evidenz",
+              "metaanalyse",
+              "nullbefund",
+              "aussagekräftig"
+            ]
+          },
+          {
+            "id": "c2-04-w-easy-p2",
+            "labelEn": "Identify career & publication incentives",
+            "keywordsDe": [
+              "fehlanreiz",
+              "konkurrenz",
+              "druck",
+              "karriere",
+              "zeitschrift"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt) in context",
+            "keywordsDe": [
+              "heilversuch",
+              "verzerr",
+              "evidenz",
+              "metaanalyse",
+              "nullbefund",
+              "aussagekräftig"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 250,
+        "targetConnectors": [
+          "obgleich",
+          "infolgedessen",
+          "vielmehr",
+          "vorausgesetzt"
+        ],
+        "modelAnswerDe": "In der empirischen Forschung geraten Studien ohne signifikanten Effekt allzu oft in Vergessenheit, obgleich gerade solche Nullbefunde für ein verlässliches wissenschaftliches Gesamtbild unentbehrlich sind. Wo Fachzeitschriften nahezu ausschließlich spektakuläre Durchbrüche drucken, entsteht eine systematisch verzerrte Evidenzlage: Metaanalysen überschätzen die Wirksamkeit neuer Verfahren, während andere Arbeitsgruppen kostbare Mittel in längst widerlegte Hypothesen investieren. Infolgedessen bleibt mancher scheinbar glänzende Befund wenig aussagekräftig und steht methodisch auf tönernen Füßen. Die Ursache liegt jedoch weniger in individuellem Versagen als in strukturellen Fehlanreizen eines Wettbewerbs, der reine Publikationszahlen höher gewichtet als saubere Falsifikation. Vielmehr bedarf es veränderter Spielregeln, um redliche Forschung zu schützen. Sinnvoll erscheinen insbesondere eine verbindliche Vorab-Registrierung von Studiendesigns sowie offene Archive für vollständige Rohdaten, vorausgesetzt, Förderinstitutionen erkennen negative Ergebnisse künftig ausdrücklich als vollwertigen Erkenntnisgewinn an. Erst wenn auch das ehrliche Scheitern einer Hypothese wissenschaftliches Ansehen einbringt, stärkt die Forschung ihre gesellschaftliche Glaubwürdigkeit nachhaltig. Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen."
+      },
+      {
+        "id": "c2-04-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Wissenschaftsethische Stellungnahme — Aufgabe 3",
+        "scenarioEn": "Write a C2 position essay on why null results must be published to safeguard clinical evidence. (Variation 3: include \"falsification / empirical refutation\")",
+        "promptDe": "Erörtern Sie, weshalb eine offene Publikationskultur auch für negative Studienergebnisse (Nullbefunde) unverzichtbar ist. Gehen Sie auf Folgen selektiver Veröffentlichung, Fehlanreize im Wissenschaftsbetrieb sowie Reformvorschläge ein.\nZusatzpunkt: Verwenden Sie das Wort \"Falsifikation\" (falsification / empirical refutation).",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-easy-p1",
+            "labelEn": "Explain distortion of medical/scientific evidence",
+            "keywordsDe": [
+              "verzerr",
+              "evidenz",
+              "metaanalyse",
+              "nullbefund",
+              "aussagekräftig"
+            ]
+          },
+          {
+            "id": "c2-04-w-easy-p2",
+            "labelEn": "Identify career & publication incentives",
+            "keywordsDe": [
+              "fehlanreiz",
+              "konkurrenz",
+              "druck",
+              "karriere",
+              "zeitschrift"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Falsifikation\" (falsification / empirical refutation) in context",
+            "keywordsDe": [
+              "falsifikation",
+              "verzerr",
+              "evidenz",
+              "metaanalyse",
+              "nullbefund",
+              "aussagekräftig"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 250,
+        "targetConnectors": [
+          "obgleich",
+          "infolgedessen",
+          "vielmehr",
+          "vorausgesetzt"
+        ],
+        "modelAnswerDe": "In der empirischen Forschung geraten Studien ohne signifikanten Effekt allzu oft in Vergessenheit, obgleich gerade solche Nullbefunde für ein verlässliches wissenschaftliches Gesamtbild unentbehrlich sind. Wo Fachzeitschriften nahezu ausschließlich spektakuläre Durchbrüche drucken, entsteht eine systematisch verzerrte Evidenzlage: Metaanalysen überschätzen die Wirksamkeit neuer Verfahren, während andere Arbeitsgruppen kostbare Mittel in längst widerlegte Hypothesen investieren. Infolgedessen bleibt mancher scheinbar glänzende Befund wenig aussagekräftig und steht methodisch auf tönernen Füßen. Die Ursache liegt jedoch weniger in individuellem Versagen als in strukturellen Fehlanreizen eines Wettbewerbs, der reine Publikationszahlen höher gewichtet als saubere Falsifikation. Vielmehr bedarf es veränderter Spielregeln, um redliche Forschung zu schützen. Sinnvoll erscheinen insbesondere eine verbindliche Vorab-Registrierung von Studiendesigns sowie offene Archive für vollständige Rohdaten, vorausgesetzt, Förderinstitutionen erkennen negative Ergebnisse künftig ausdrücklich als vollwertigen Erkenntnisgewinn an. Erst wenn auch das ehrliche Scheitern einer Hypothese wissenschaftliches Ansehen einbringt, stärkt die Forschung ihre gesellschaftliche Glaubwürdigkeit nachhaltig. Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Stilistische Reformulierung (Medizinethik)",
+        "scenarioEn": "Transform informal clinical reflections on experimental treatments into nuanced C2 bioethical prose.",
+        "promptDe": "Formulieren Sie folgende Alltagsnotizen in einen differenzierten medizinethischen Kommentar um: (1) Schwerkranke Patienten wollen oft jeden neuen Versuch wagen, auch wenn kaum Daten vorliegen; (2) Ärzte dürfen falsche Hoffnungen nicht ausnutzen; (3) eine ehrliche Aufklärung schützt die Freiheit des Patienten.",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-int-p1",
+            "labelEn": "Address desperation & experimental compassionate use",
+            "keywordsDe": [
+              "heilversuch",
+              "hoffnung",
+              "datenlage",
+              "verzweifl",
+              "ungewiss"
+            ]
+          },
+          {
+            "id": "c2-04-w-int-p2",
+            "labelEn": "Highlight physician duty against false promises",
+            "keywordsDe": [
+              "versprechen",
+              "fürsorge",
+              "verantwortung",
+              "schaden",
+              "redlich"
+            ]
+          },
+          {
+            "id": "c2-04-w-int-p3",
+            "labelEn": "Anchor informed consent & patient autonomy",
+            "keywordsDe": [
+              "einwilligung",
+              "autonomie",
+              "aufklärung",
+              "selbstbestimmung",
+              "zielkonflikt"
+            ]
+          }
+        ],
+        "minWords": 160,
+        "maxWords": 250,
+        "targetConnectors": [
+          "wenngleich",
+          "gleichwohl",
+          "keineswegs",
+          "vielmehr"
+        ],
+        "modelAnswerDe": "Bei lebensbedrohlichen Erkrankungen ohne etablierte Heilungsaussicht entsteht im klinischen Alltag ein besonders sensibler Zielkonflikt zwischen menschlicher Hoffnung und wissenschaftlicher Nüchternheit. Wenngleich schwerkranke Patientinnen und Patienten verständlicherweise nach jedem experimentellen Heilversuch greifen möchten, selbst wenn die bislang vorliegende Datenlage noch lückenhaft und vorläufig bleibt, entbindet diese Notlage Ärztinnen und Ärzte keineswegs von ihrer strengen Pflicht zur redlichen Risikoabwägung. Medizinische Fürsorge darf sich nicht darin erschöpfen, unerfüllbare Heilsversprechen zu nähren oder erhebliche Nebenwirkungen aus falsch verstandener Schonung stillschweigend auszublenden. Gleichwohl wäre ein bevormundendes Verbot jedes individuellen Versuchs kaum mit dem Respekt vor persönlicher Lebensplanung und schwerem Leidensdruck vereinbar. Vielmehr bewährt sich ärztliche Verantwortung in einer ungeschönten, verständlichen Aufklärung, die mögliche Chancen, Risiken und Ungewissheiten präzise benennt, ohne Mut zu nehmen oder falsche Sicherheit zu wecken. Erst auf dieser Grundlage gewinnt die aufgeklärte Einwilligung ihre volle ethische Kraft: Sie achtet die Autonomie des leidenden Menschen gerade dadurch, dass sie ihn zu einer eigenständigen Entscheidung im Angesicht begrenzter Gewissheit befähigt.",
+        "id": "c2-04-write-intermediate-1"
+      },
+      {
+        "id": "c2-04-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Stilistische Reformulierung (Medizinethik) — Aufgabe 2",
+        "scenarioEn": "Transform informal clinical reflections on experimental treatments into nuanced C2 bioethical prose. (Variation 2: include \"experimental clinical therapy / compassionate-use attempt\")",
+        "promptDe": "Formulieren Sie folgende Alltagsnotizen in einen differenzierten medizinethischen Kommentar um: (1) Schwerkranke Patienten wollen oft jeden neuen Versuch wagen, auch wenn kaum Daten vorliegen; (2) Ärzte dürfen falsche Hoffnungen nicht ausnutzen; (3) eine ehrliche Aufklärung schützt die Freiheit des Patienten.\nZusatzpunkt: Verwenden Sie das Wort \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt).",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-int-p1",
+            "labelEn": "Address desperation & experimental compassionate use",
+            "keywordsDe": [
+              "heilversuch",
+              "hoffnung",
+              "datenlage",
+              "verzweifl",
+              "ungewiss"
+            ]
+          },
+          {
+            "id": "c2-04-w-int-p2",
+            "labelEn": "Highlight physician duty against false promises",
+            "keywordsDe": [
+              "versprechen",
+              "fürsorge",
+              "verantwortung",
+              "schaden",
+              "redlich"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt) in context",
+            "keywordsDe": [
+              "heilversuch",
+              "heilversuch",
+              "hoffnung",
+              "datenlage",
+              "verzweifl",
+              "ungewiss"
+            ]
+          }
+        ],
+        "minWords": 155,
+        "maxWords": 275,
+        "targetConnectors": [
+          "wenngleich",
+          "gleichwohl",
+          "keineswegs",
+          "vielmehr"
+        ],
+        "modelAnswerDe": "Bei lebensbedrohlichen Erkrankungen ohne etablierte Heilungsaussicht entsteht im klinischen Alltag ein besonders sensibler Zielkonflikt zwischen menschlicher Hoffnung und wissenschaftlicher Nüchternheit. Wenngleich schwerkranke Patientinnen und Patienten verständlicherweise nach jedem experimentellen Heilversuch greifen möchten, selbst wenn die bislang vorliegende Datenlage noch lückenhaft und vorläufig bleibt, entbindet diese Notlage Ärztinnen und Ärzte keineswegs von ihrer strengen Pflicht zur redlichen Risikoabwägung. Medizinische Fürsorge darf sich nicht darin erschöpfen, unerfüllbare Heilsversprechen zu nähren oder erhebliche Nebenwirkungen aus falsch verstandener Schonung stillschweigend auszublenden. Gleichwohl wäre ein bevormundendes Verbot jedes individuellen Versuchs kaum mit dem Respekt vor persönlicher Lebensplanung und schwerem Leidensdruck vereinbar. Vielmehr bewährt sich ärztliche Verantwortung in einer ungeschönten, verständlichen Aufklärung, die mögliche Chancen, Risiken und Ungewissheiten präzise benennt, ohne Mut zu nehmen oder falsche Sicherheit zu wecken. Erst auf dieser Grundlage gewinnt die aufgeklärte Einwilligung ihre volle ethische Kraft: Sie achtet die Autonomie des leidenden Menschen gerade dadurch, dass sie ihn zu einer eigenständigen Entscheidung im Angesicht begrenzter Gewissheit befähigt. Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen."
+      },
+      {
+        "id": "c2-04-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Stilistische Reformulierung (Medizinethik) — Aufgabe 3",
+        "scenarioEn": "Transform informal clinical reflections on experimental treatments into nuanced C2 bioethical prose. (Variation 3: include \"falsification / empirical refutation\")",
+        "promptDe": "Formulieren Sie folgende Alltagsnotizen in einen differenzierten medizinethischen Kommentar um: (1) Schwerkranke Patienten wollen oft jeden neuen Versuch wagen, auch wenn kaum Daten vorliegen; (2) Ärzte dürfen falsche Hoffnungen nicht ausnutzen; (3) eine ehrliche Aufklärung schützt die Freiheit des Patienten.\nZusatzpunkt: Verwenden Sie das Wort \"Falsifikation\" (falsification / empirical refutation).",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-int-p1",
+            "labelEn": "Address desperation & experimental compassionate use",
+            "keywordsDe": [
+              "heilversuch",
+              "hoffnung",
+              "datenlage",
+              "verzweifl",
+              "ungewiss"
+            ]
+          },
+          {
+            "id": "c2-04-w-int-p2",
+            "labelEn": "Highlight physician duty against false promises",
+            "keywordsDe": [
+              "versprechen",
+              "fürsorge",
+              "verantwortung",
+              "schaden",
+              "redlich"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Falsifikation\" (falsification / empirical refutation) in context",
+            "keywordsDe": [
+              "falsifikation",
+              "heilversuch",
+              "hoffnung",
+              "datenlage",
+              "verzweifl",
+              "ungewiss"
+            ]
+          }
+        ],
+        "minWords": 155,
+        "maxWords": 275,
+        "targetConnectors": [
+          "wenngleich",
+          "gleichwohl",
+          "keineswegs",
+          "vielmehr"
+        ],
+        "modelAnswerDe": "Bei lebensbedrohlichen Erkrankungen ohne etablierte Heilungsaussicht entsteht im klinischen Alltag ein besonders sensibler Zielkonflikt zwischen menschlicher Hoffnung und wissenschaftlicher Nüchternheit. Wenngleich schwerkranke Patientinnen und Patienten verständlicherweise nach jedem experimentellen Heilversuch greifen möchten, selbst wenn die bislang vorliegende Datenlage noch lückenhaft und vorläufig bleibt, entbindet diese Notlage Ärztinnen und Ärzte keineswegs von ihrer strengen Pflicht zur redlichen Risikoabwägung. Medizinische Fürsorge darf sich nicht darin erschöpfen, unerfüllbare Heilsversprechen zu nähren oder erhebliche Nebenwirkungen aus falsch verstandener Schonung stillschweigend auszublenden. Gleichwohl wäre ein bevormundendes Verbot jedes individuellen Versuchs kaum mit dem Respekt vor persönlicher Lebensplanung und schwerem Leidensdruck vereinbar. Vielmehr bewährt sich ärztliche Verantwortung in einer ungeschönten, verständlichen Aufklärung, die mögliche Chancen, Risiken und Ungewissheiten präzise benennt, ohne Mut zu nehmen oder falsche Sicherheit zu wecken. Erst auf dieser Grundlage gewinnt die aufgeklärte Einwilligung ihre volle ethische Kraft: Sie achtet die Autonomie des leidenden Menschen gerade dadurch, dass sie ihn zu einer eigenständigen Entscheidung im Angesicht begrenzter Gewissheit befähigt. Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Wissenschafts- und Ethiksynthese",
+        "scenarioEn": "Author an advanced C2 essay assessing whether predictive genetic diagnostics enrich autonomy or create new pressures to conform.",
+        "promptDe": "Verfassen Sie eine tiefgehende Erörterung zu der Frage, ob prädiktive Gendiagnostik die individuelle Selbstbestimmung stärkt oder vielmehr einen subtilen sozialen Zwang zum Wissen-Müssen erzeugt.",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-hard-p1",
+            "labelEn": "Assess preventive empowerment through predictive data",
+            "keywordsDe": [
+              "prävention",
+              "früherkennung",
+              "handlungsspielraum",
+              "risiko",
+              "diagnos"
+            ]
+          },
+          {
+            "id": "c2-04-w-hard-p2",
+            "labelEn": "Examine psychological burden & societal pressure",
+            "keywordsDe": [
+              "nichtwissen",
+              "druck",
+              "zwang",
+              "belastung",
+              "schicksal"
+            ]
+          },
+          {
+            "id": "c2-04-w-hard-p3",
+            "labelEn": "Address third-party / family implications & safeguards",
+            "keywordsDe": [
+              "angehörig",
+              "schweigepflicht",
+              "beratung",
+              "wahrscheinlichkeit",
+              "schutz"
+            ]
+          }
+        ],
+        "minWords": 190,
+        "maxWords": 285,
+        "targetConnectors": [
+          "einerseits",
+          "indes",
+          "insofern",
+          "gleichwohl",
+          "mithin"
+        ],
+        "modelAnswerDe": "Die raschen Fortschritte prädiktiver Gendiagnostik konfrontieren moderne Gesellschaften mit einer zwiespältigen Verheißung, die weit über medizinische Technik hinausreicht. Einerseits erweitert die frühzeitige Kenntnis statistischer Erkrankungsrisiken den persönlichen Handlungsspielraum erheblich, sofern wirksame Maßnahmen der Prävention, Lebensstilanpassung oder gezielten Früherkennung bereitstehen. Indes verlagert sich unter der Hand nicht selten die moralische Erwartung an den Einzelnen: Was technisch ermittelbar ist, erscheint rasch als stillschweigende Pflicht zur Vorsorge, wodurch das gleichermaßen schutzwürdige Recht auf Nichtwissen unter subtilen gesellschaftlichen und versicherungsrechtlichen Druck gerät. Besonders problematisch wird diese Entwicklung dort, wo hohe Wahrscheinlichkeitswerte auf bislang unheilbare Leiden verweisen und beschwerdefreie Menschen psychologisch dauerhaft zu potenziellen Patienten abstempeln. Gleichwohl greift die Debatte deutlich zu kurz, beschränkt sie sich allein auf die getestete Einzelperson, denn genetische Befunde berühren unvermeidlich auch blutsverwandte Angehörige und stellen die klassische ärztliche Schweigepflicht vor heikle ethische Abwägungen. Insofern stärkt diagnostische Präzision keineswegs automatisch jene Autonomie, die sie zu fördern vorgibt. Mithin bedarf es klarer gesetzlicher Diskriminierungsverbote sowie einer qualifizierten genetischen Beratung, die statistische Risiken behutsam einordnet, statt sie als unentrinnbares Schicksal zu verkünden, und die bewusste Weigerung, alles über die eigene Zukunft wissen zu wollen, vorbehaltlos achtet.",
+        "id": "c2-04-write-hard-1"
+      },
+      {
+        "id": "c2-04-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Wissenschafts- und Ethiksynthese — Aufgabe 2",
+        "scenarioEn": "Author an advanced C2 essay assessing whether predictive genetic diagnostics enrich autonomy or create new pressures to conform. (Variation 2: include \"experimental clinical therapy / compassionate-use attempt\")",
+        "promptDe": "Verfassen Sie eine tiefgehende Erörterung zu der Frage, ob prädiktive Gendiagnostik die individuelle Selbstbestimmung stärkt oder vielmehr einen subtilen sozialen Zwang zum Wissen-Müssen erzeugt.\nZusatzpunkt: Verwenden Sie das Wort \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt).",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-hard-p1",
+            "labelEn": "Assess preventive empowerment through predictive data",
+            "keywordsDe": [
+              "prävention",
+              "früherkennung",
+              "handlungsspielraum",
+              "risiko",
+              "diagnos"
+            ]
+          },
+          {
+            "id": "c2-04-w-hard-p2",
+            "labelEn": "Examine psychological burden & societal pressure",
+            "keywordsDe": [
+              "nichtwissen",
+              "druck",
+              "zwang",
+              "belastung",
+              "schicksal"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt) in context",
+            "keywordsDe": [
+              "heilversuch",
+              "prävention",
+              "früherkennung",
+              "handlungsspielraum",
+              "risiko",
+              "diagnos"
+            ]
+          }
+        ],
+        "minWords": 185,
+        "maxWords": 310,
+        "targetConnectors": [
+          "einerseits",
+          "indes",
+          "insofern",
+          "gleichwohl",
+          "mithin"
+        ],
+        "modelAnswerDe": "Die raschen Fortschritte prädiktiver Gendiagnostik konfrontieren moderne Gesellschaften mit einer zwiespältigen Verheißung, die weit über medizinische Technik hinausreicht. Einerseits erweitert die frühzeitige Kenntnis statistischer Erkrankungsrisiken den persönlichen Handlungsspielraum erheblich, sofern wirksame Maßnahmen der Prävention, Lebensstilanpassung oder gezielten Früherkennung bereitstehen. Indes verlagert sich unter der Hand nicht selten die moralische Erwartung an den Einzelnen: Was technisch ermittelbar ist, erscheint rasch als stillschweigende Pflicht zur Vorsorge, wodurch das gleichermaßen schutzwürdige Recht auf Nichtwissen unter subtilen gesellschaftlichen und versicherungsrechtlichen Druck gerät. Besonders problematisch wird diese Entwicklung dort, wo hohe Wahrscheinlichkeitswerte auf bislang unheilbare Leiden verweisen und beschwerdefreie Menschen psychologisch dauerhaft zu potenziellen Patienten abstempeln. Gleichwohl greift die Debatte deutlich zu kurz, beschränkt sie sich allein auf die getestete Einzelperson, denn genetische Befunde berühren unvermeidlich auch blutsverwandte Angehörige und stellen die klassische ärztliche Schweigepflicht vor heikle ethische Abwägungen. Insofern stärkt diagnostische Präzision keineswegs automatisch jene Autonomie, die sie zu fördern vorgibt. Mithin bedarf es klarer gesetzlicher Diskriminierungsverbote sowie einer qualifizierten genetischen Beratung, die statistische Risiken behutsam einordnet, statt sie als unentrinnbares Schicksal zu verkünden, und die bewusste Weigerung, alles über die eigene Zukunft wissen zu wollen, vorbehaltlos achtet. Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen."
+      },
+      {
+        "id": "c2-04-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Wissenschafts- und Ethiksynthese — Aufgabe 3",
+        "scenarioEn": "Author an advanced C2 essay assessing whether predictive genetic diagnostics enrich autonomy or create new pressures to conform. (Variation 3: include \"falsification / empirical refutation\")",
+        "promptDe": "Verfassen Sie eine tiefgehende Erörterung zu der Frage, ob prädiktive Gendiagnostik die individuelle Selbstbestimmung stärkt oder vielmehr einen subtilen sozialen Zwang zum Wissen-Müssen erzeugt.\nZusatzpunkt: Verwenden Sie das Wort \"Falsifikation\" (falsification / empirical refutation).",
+        "requiredPoints": [
+          {
+            "id": "c2-04-w-hard-p1",
+            "labelEn": "Assess preventive empowerment through predictive data",
+            "keywordsDe": [
+              "prävention",
+              "früherkennung",
+              "handlungsspielraum",
+              "risiko",
+              "diagnos"
+            ]
+          },
+          {
+            "id": "c2-04-w-hard-p2",
+            "labelEn": "Examine psychological burden & societal pressure",
+            "keywordsDe": [
+              "nichtwissen",
+              "druck",
+              "zwang",
+              "belastung",
+              "schicksal"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Falsifikation\" (falsification / empirical refutation) in context",
+            "keywordsDe": [
+              "falsifikation",
+              "prävention",
+              "früherkennung",
+              "handlungsspielraum",
+              "risiko",
+              "diagnos"
+            ]
+          }
+        ],
+        "minWords": 185,
+        "maxWords": 310,
+        "targetConnectors": [
+          "einerseits",
+          "indes",
+          "insofern",
+          "gleichwohl",
+          "mithin"
+        ],
+        "modelAnswerDe": "Die raschen Fortschritte prädiktiver Gendiagnostik konfrontieren moderne Gesellschaften mit einer zwiespältigen Verheißung, die weit über medizinische Technik hinausreicht. Einerseits erweitert die frühzeitige Kenntnis statistischer Erkrankungsrisiken den persönlichen Handlungsspielraum erheblich, sofern wirksame Maßnahmen der Prävention, Lebensstilanpassung oder gezielten Früherkennung bereitstehen. Indes verlagert sich unter der Hand nicht selten die moralische Erwartung an den Einzelnen: Was technisch ermittelbar ist, erscheint rasch als stillschweigende Pflicht zur Vorsorge, wodurch das gleichermaßen schutzwürdige Recht auf Nichtwissen unter subtilen gesellschaftlichen und versicherungsrechtlichen Druck gerät. Besonders problematisch wird diese Entwicklung dort, wo hohe Wahrscheinlichkeitswerte auf bislang unheilbare Leiden verweisen und beschwerdefreie Menschen psychologisch dauerhaft zu potenziellen Patienten abstempeln. Gleichwohl greift die Debatte deutlich zu kurz, beschränkt sie sich allein auf die getestete Einzelperson, denn genetische Befunde berühren unvermeidlich auch blutsverwandte Angehörige und stellen die klassische ärztliche Schweigepflicht vor heikle ethische Abwägungen. Insofern stärkt diagnostische Präzision keineswegs automatisch jene Autonomie, die sie zu fördern vorgibt. Mithin bedarf es klarer gesetzlicher Diskriminierungsverbote sowie einer qualifizierten genetischen Beratung, die statistische Risiken behutsam einordnet, statt sie als unentrinnbares Schicksal zu verkünden, und die bewusste Weigerung, alles über die eigene Zukunft wissen zu wollen, vorbehaltlos achtet. Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Forschungsethik",
+        "scenarioEn": "Present a C2 talk on how the reproducibility crisis can strengthen rather than weaken scientific credibility.",
+        "promptDe": "Sprechen Sie in einem strukturierten Kurzvortrag darüber, welche Lehren der Wissenschaftsbetrieb aus der Reproduzierbarkeitskrise ziehen sollte und wie das Vertrauen der Öffentlichkeit bewahrt werden kann.",
+        "cueCards": [
+          "Ursachen mangelnder Replizierbarkeit (Publikationsdruck, kleine Stichproben)",
+          "Reformansätze wie Vorab-Registrierung und offene Daten",
+          "Kommunikation von Unsicherheit gegenüber der breiten Öffentlichkeit"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Framing the issue constructively",
+            "patternsDe": [
+              "auf den ersten blick mag",
+              "bei nüchterner betrachtung zeigt sich",
+              "entscheidend scheint hierbei"
+            ]
+          },
+          {
+            "labelEn": "Explaining structural causes",
+            "patternsDe": [
+              "verantwortlich dafür ist nicht zuletzt",
+              "hinzu kommt der umstand",
+              "dadurch entsteht ein anreiz"
+            ]
+          },
+          {
+            "labelEn": "Communication takeaway",
+            "patternsDe": [
+              "gegenüber der öffentlichkeit gilt",
+              "deshalb sollten wir",
+              "unterm strich stärkt"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "Auf den ersten Blick mag die sogenannte Reproduzierbarkeitskrise wie ein schwerer Rückschlag für das Ansehen der Forschung wirken. Bei nüchterner Betrachtung zeigt sich jedoch, dass gerade die offene Debatte über nicht wiederholbare Befunde die Selbstheilungskraft der Wissenschaft belegt. Verantwortlich dafür ist nicht zuletzt ein überhitzter Wettbewerb um Fördergelder und Prestigesignale, wodurch ein Anreiz entsteht, unfertige oder zu kleine Studien vorschnell zu publizieren. Hinzu kommt der Umstand, dass ergebnislose Untersuchungen oft ungedruckt bleiben. Deshalb sollten wir Verfahren wie die Vorab-Registrierung von Hypothesen und den freien Zugang zu Rohdaten zum Standard erheben. Gegenüber der Öffentlichkeit gilt zudem, dass vorläufiges Wissen und spätere Korrekturen kein Versagen darstellen, sondern den Normalfall redlicher Erkenntnissuche bilden. Unterm Strich stärkt diese Transparenz das Vertrauen weit nachhaltiger als jede künstlich geglättete Erfolgsgeschichte.",
+        "partnerQuestionDe": "Fürchten Sie nicht, dass noch mehr Transparenz über gescheiterte Studien in den Medien vor allem von Wissenschaftsskeptikern ausgeschlachtet wird?",
+        "id": "c2-04-speak-easy-1"
+      },
+      {
+        "id": "c2-04-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Forschungsethik — Teil 2",
+        "scenarioEn": "Present a C2 talk on how the reproducibility crisis can strengthen rather than weaken scientific credibility. (Part 2)",
+        "promptDe": "Sprechen Sie in einem strukturierten Kurzvortrag darüber, welche Lehren der Wissenschaftsbetrieb aus der Reproduzierbarkeitskrise ziehen sollte und wie das Vertrauen der Öffentlichkeit bewahrt werden kann. Beziehen Sie auch \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt) ein.",
+        "cueCards": [
+          "Ursachen mangelnder Replizierbarkeit (Publikationsdruck, kleine Stichproben)",
+          "Reformansätze wie Vorab-Registrierung und offene Daten",
+          "Kommunikation von Unsicherheit gegenüber der breiten Öffentlichkeit",
+          "Heilversuch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Framing the issue constructively",
+            "patternsDe": [
+              "auf den ersten blick mag",
+              "bei nüchterner betrachtung zeigt sich",
+              "entscheidend scheint hierbei"
+            ]
+          },
+          {
+            "labelEn": "Explaining structural causes",
+            "patternsDe": [
+              "verantwortlich dafür ist nicht zuletzt",
+              "hinzu kommt der umstand",
+              "dadurch entsteht ein anreiz"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt)",
+            "patternsDe": [
+              "heilversuch"
+            ]
+          }
+        ],
+        "minWords": 106,
+        "modelTranscriptDe": "Auf den ersten Blick mag die sogenannte Reproduzierbarkeitskrise wie ein schwerer Rückschlag für das Ansehen der Forschung wirken. Bei nüchterner Betrachtung zeigt sich jedoch, dass gerade die offene Debatte über nicht wiederholbare Befunde die Selbstheilungskraft der Wissenschaft belegt. Verantwortlich dafür ist nicht zuletzt ein überhitzter Wettbewerb um Fördergelder und Prestigesignale, wodurch ein Anreiz entsteht, unfertige oder zu kleine Studien vorschnell zu publizieren. Hinzu kommt der Umstand, dass ergebnislose Untersuchungen oft ungedruckt bleiben. Deshalb sollten wir Verfahren wie die Vorab-Registrierung von Hypothesen und den freien Zugang zu Rohdaten zum Standard erheben. Gegenüber der Öffentlichkeit gilt zudem, dass vorläufiges Wissen und spätere Korrekturen kein Versagen darstellen, sondern den Normalfall redlicher Erkenntnissuche bilden. Unterm Strich stärkt diese Transparenz das Vertrauen weit nachhaltiger als jede künstlich geglättete Erfolgsgeschichte. Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+        "partnerQuestionDe": "Fürchten Sie nicht, dass noch mehr Transparenz über gescheiterte Studien in den Medien vor allem von Wissenschaftsskeptikern ausgeschlachtet wird?"
+      },
+      {
+        "id": "c2-04-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Forschungsethik — Teil 3",
+        "scenarioEn": "Present a C2 talk on how the reproducibility crisis can strengthen rather than weaken scientific credibility. (Part 3)",
+        "promptDe": "Sprechen Sie in einem strukturierten Kurzvortrag darüber, welche Lehren der Wissenschaftsbetrieb aus der Reproduzierbarkeitskrise ziehen sollte und wie das Vertrauen der Öffentlichkeit bewahrt werden kann. Beziehen Sie auch \"Falsifikation\" (falsification / empirical refutation) ein.",
+        "cueCards": [
+          "Ursachen mangelnder Replizierbarkeit (Publikationsdruck, kleine Stichproben)",
+          "Reformansätze wie Vorab-Registrierung und offene Daten",
+          "Kommunikation von Unsicherheit gegenüber der breiten Öffentlichkeit",
+          "Falsifikation"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Framing the issue constructively",
+            "patternsDe": [
+              "auf den ersten blick mag",
+              "bei nüchterner betrachtung zeigt sich",
+              "entscheidend scheint hierbei"
+            ]
+          },
+          {
+            "labelEn": "Explaining structural causes",
+            "patternsDe": [
+              "verantwortlich dafür ist nicht zuletzt",
+              "hinzu kommt der umstand",
+              "dadurch entsteht ein anreiz"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Falsifikation\" (falsification / empirical refutation)",
+            "patternsDe": [
+              "falsifikation"
+            ]
+          }
+        ],
+        "minWords": 106,
+        "modelTranscriptDe": "Auf den ersten Blick mag die sogenannte Reproduzierbarkeitskrise wie ein schwerer Rückschlag für das Ansehen der Forschung wirken. Bei nüchterner Betrachtung zeigt sich jedoch, dass gerade die offene Debatte über nicht wiederholbare Befunde die Selbstheilungskraft der Wissenschaft belegt. Verantwortlich dafür ist nicht zuletzt ein überhitzter Wettbewerb um Fördergelder und Prestigesignale, wodurch ein Anreiz entsteht, unfertige oder zu kleine Studien vorschnell zu publizieren. Hinzu kommt der Umstand, dass ergebnislose Untersuchungen oft ungedruckt bleiben. Deshalb sollten wir Verfahren wie die Vorab-Registrierung von Hypothesen und den freien Zugang zu Rohdaten zum Standard erheben. Gegenüber der Öffentlichkeit gilt zudem, dass vorläufiges Wissen und spätere Korrekturen kein Versagen darstellen, sondern den Normalfall redlicher Erkenntnissuche bilden. Unterm Strich stärkt diese Transparenz das Vertrauen weit nachhaltiger als jede künstlich geglättete Erfolgsgeschichte. Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation.",
+        "partnerQuestionDe": "Fürchten Sie nicht, dass noch mehr Transparenz über gescheiterte Studien in den Medien vor allem von Wissenschaftsskeptikern ausgeschlachtet wird?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Fachgespräch — Klinische KI",
+        "scenarioEn": "Deliver a C2 analysis on balancing algorithmic diagnostic tools with human clinical empathy and responsibility.",
+        "promptDe": "Beurteilen Sie in einem strukturierten Redebeitrag den Einsatz KI-gestützter Diagnosesysteme im Krankenhaus. Beleuchten Sie Chancen für die Patientensicherheit, Haftungsfragen und die Unersetzlichkeit ärztlicher Kommunikation.",
+        "cueCards": [
+          "Erhöhung diagnostischer Treffsicherheit und Entlastung bei Routinebildern",
+          "Risiko blinder Technikgläubigkeit (Automation Bias) und unklarer Verantwortung",
+          "Bedeutung erklärbarer Systeme und des persönlichen Arzt-Patienten-Gesprächs"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Weighing clinical benefit",
+            "patternsDe": [
+              "zweifellos bieten solche systeme",
+              "gerade bei der auswertung",
+              "dennoch wäre es leichtfertig"
+            ]
+          },
+          {
+            "labelEn": "Identifying ethical tension",
+            "patternsDe": [
+              "ein zentrales problem liegt darin",
+              "wer übernimmt die verantwortung",
+              "solange ein modell"
+            ]
+          },
+          {
+            "labelEn": "Proposing integration standard",
+            "patternsDe": [
+              "als richtschnur sollte gelten",
+              "somit bleibt",
+              "letzten endes entscheidet"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "modelTranscriptDe": "Zweifellos bieten solche Systeme enorme Chancen, gerade bei der Auswertung großer Bilddatenmengen im klinischen Alltag, weil sie subtile Anomalien rasch markieren können. Dennoch wäre es leichtfertig, menschliche Urteilskraft durch reine Statistik ersetzen zu wollen. Ein zentrales Problem liegt darin, dass Personal unter Zeitdruck leicht in blinde Routine verfällt und algorithmische Hinweise nicht mehr kritisch prüft. Solange ein Modell eine Black Box bleibt, lässt sich kaum begründen, wer im Schadensfall eigentlich die Verantwortung trägt. Als Richtschnur sollte gelten, dass Software stets nur nachvollziehbare Hinweise liefern darf, während Anamnese, Kontextabwägung und mitfühlende Beratung fest in menschlicher Hand bleiben. Außerdem hängen Heilungsprozesse oft entscheidend vom Vertrauen zwischen Patientin und behandelndem Team ab. Letzten Endes entscheidet also die gelungene Verbindung aus digitaler Präzision und ärztlicher Gesprächskultur über gute Medizin.",
+        "partnerQuestionDe": "Wie soll ein Arzt künftig aber eine Abweichung von einer KI-Empfehlung vor Gericht rechtfertigen, wenn die Software statistisch gesehen eine höhere Trefferquote besitzt?",
+        "id": "c2-04-speak-intermediate-1"
+      },
+      {
+        "id": "c2-04-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Fachgespräch — Klinische KI — Teil 2",
+        "scenarioEn": "Deliver a C2 analysis on balancing algorithmic diagnostic tools with human clinical empathy and responsibility. (Part 2)",
+        "promptDe": "Beurteilen Sie in einem strukturierten Redebeitrag den Einsatz KI-gestützter Diagnosesysteme im Krankenhaus. Beleuchten Sie Chancen für die Patientensicherheit, Haftungsfragen und die Unersetzlichkeit ärztlicher Kommunikation. Beziehen Sie auch \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt) ein.",
+        "cueCards": [
+          "Erhöhung diagnostischer Treffsicherheit und Entlastung bei Routinebildern",
+          "Risiko blinder Technikgläubigkeit (Automation Bias) und unklarer Verantwortung",
+          "Bedeutung erklärbarer Systeme und des persönlichen Arzt-Patienten-Gesprächs",
+          "Heilversuch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Weighing clinical benefit",
+            "patternsDe": [
+              "zweifellos bieten solche systeme",
+              "gerade bei der auswertung",
+              "dennoch wäre es leichtfertig"
+            ]
+          },
+          {
+            "labelEn": "Identifying ethical tension",
+            "patternsDe": [
+              "ein zentrales problem liegt darin",
+              "wer übernimmt die verantwortung",
+              "solange ein modell"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt)",
+            "patternsDe": [
+              "heilversuch"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Zweifellos bieten solche Systeme enorme Chancen, gerade bei der Auswertung großer Bilddatenmengen im klinischen Alltag, weil sie subtile Anomalien rasch markieren können. Dennoch wäre es leichtfertig, menschliche Urteilskraft durch reine Statistik ersetzen zu wollen. Ein zentrales Problem liegt darin, dass Personal unter Zeitdruck leicht in blinde Routine verfällt und algorithmische Hinweise nicht mehr kritisch prüft. Solange ein Modell eine Black Box bleibt, lässt sich kaum begründen, wer im Schadensfall eigentlich die Verantwortung trägt. Als Richtschnur sollte gelten, dass Software stets nur nachvollziehbare Hinweise liefern darf, während Anamnese, Kontextabwägung und mitfühlende Beratung fest in menschlicher Hand bleiben. Außerdem hängen Heilungsprozesse oft entscheidend vom Vertrauen zwischen Patientin und behandelndem Team ab. Letzten Endes entscheidet also die gelungene Verbindung aus digitaler Präzision und ärztlicher Gesprächskultur über gute Medizin. Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+        "partnerQuestionDe": "Wie soll ein Arzt künftig aber eine Abweichung von einer KI-Empfehlung vor Gericht rechtfertigen, wenn die Software statistisch gesehen eine höhere Trefferquote besitzt?"
+      },
+      {
+        "id": "c2-04-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Fachgespräch — Klinische KI — Teil 3",
+        "scenarioEn": "Deliver a C2 analysis on balancing algorithmic diagnostic tools with human clinical empathy and responsibility. (Part 3)",
+        "promptDe": "Beurteilen Sie in einem strukturierten Redebeitrag den Einsatz KI-gestützter Diagnosesysteme im Krankenhaus. Beleuchten Sie Chancen für die Patientensicherheit, Haftungsfragen und die Unersetzlichkeit ärztlicher Kommunikation. Beziehen Sie auch \"Falsifikation\" (falsification / empirical refutation) ein.",
+        "cueCards": [
+          "Erhöhung diagnostischer Treffsicherheit und Entlastung bei Routinebildern",
+          "Risiko blinder Technikgläubigkeit (Automation Bias) und unklarer Verantwortung",
+          "Bedeutung erklärbarer Systeme und des persönlichen Arzt-Patienten-Gesprächs",
+          "Falsifikation"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Weighing clinical benefit",
+            "patternsDe": [
+              "zweifellos bieten solche systeme",
+              "gerade bei der auswertung",
+              "dennoch wäre es leichtfertig"
+            ]
+          },
+          {
+            "labelEn": "Identifying ethical tension",
+            "patternsDe": [
+              "ein zentrales problem liegt darin",
+              "wer übernimmt die verantwortung",
+              "solange ein modell"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Falsifikation\" (falsification / empirical refutation)",
+            "patternsDe": [
+              "falsifikation"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Zweifellos bieten solche Systeme enorme Chancen, gerade bei der Auswertung großer Bilddatenmengen im klinischen Alltag, weil sie subtile Anomalien rasch markieren können. Dennoch wäre es leichtfertig, menschliche Urteilskraft durch reine Statistik ersetzen zu wollen. Ein zentrales Problem liegt darin, dass Personal unter Zeitdruck leicht in blinde Routine verfällt und algorithmische Hinweise nicht mehr kritisch prüft. Solange ein Modell eine Black Box bleibt, lässt sich kaum begründen, wer im Schadensfall eigentlich die Verantwortung trägt. Als Richtschnur sollte gelten, dass Software stets nur nachvollziehbare Hinweise liefern darf, während Anamnese, Kontextabwägung und mitfühlende Beratung fest in menschlicher Hand bleiben. Außerdem hängen Heilungsprozesse oft entscheidend vom Vertrauen zwischen Patientin und behandelndem Team ab. Letzten Endes entscheidet also die gelungene Verbindung aus digitaler Präzision und ärztlicher Gesprächskultur über gute Medizin. Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation.",
+        "partnerQuestionDe": "Wie soll ein Arzt künftig aber eine Abweichung von einer KI-Empfehlung vor Gericht rechtfertigen, wenn die Software statistisch gesehen eine höhere Trefferquote besitzt?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Debatte — Wissenschaft & Ethik",
+        "scenarioEn": "Counter in a rigorous C2 debate the thesis that ethics committees merely slow down vital biomedical breakthroughs.",
+        "promptDe": "Entkräften Sie das Argument: ‚Strenge Ethikkommissionen und langwierige Aufklärungsauflagen bremsen den medizinischen Fortschritt unnötig aus und kosten dadurch indirekt Menschenleben.‘",
+        "cueCards": [
+          "Prüfung der verführerischen utilitaristischen Gegenrechnung",
+          "Schutz vor irreversiblen Schäden, Ausbeutung und Vertrauensverlust in klinische Studien",
+          "Unterscheidung zwischen überflüssiger Bürokratie und unverzichtbarer ethischer Kontrolle"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dissecting the utilitarian claim",
+            "patternsDe": [
+              "auf den ersten blick erscheint dieses argument",
+              "doch diese scheinbar pragmatische rechnung",
+              "sie übersieht nämlich"
+            ]
+          },
+          {
+            "labelEn": "Establishing ethical necessity",
+            "patternsDe": [
+              "gerade die geschichte der medizin zeigt",
+              "ohne verbindliche prüfung",
+              "mehr noch: das vertrauen"
+            ]
+          },
+          {
+            "labelEn": "Nuanced reform conclusion",
+            "patternsDe": [
+              "selbstverständlich lassen sich verfahren",
+              "nicht der verzicht auf ethik",
+              "unterm strich sichert"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "modelTranscriptDe": "Auf den ersten Blick erscheint dieses Argument bestechend dringlich, doch diese scheinbar pragmatische Rechnung führt ethisch in die Irre. Sie übersieht nämlich, dass medizinischer Fortschritt niemals auf Kosten elementarer Menschenrechte oder verletzlicher Versuchspersonen erzwungen werden darf. Gerade die Geschichte der Medizin zeigt schmerzlich, welche moralischen Abgründe drohen, wenn vermeintliche Nützlichkeit über die aufgeklärte Einwilligung des Einzelnen gestellt wird. Ohne verbindliche Prüfung durch unabhängige Gremien riskieren wir überhastete Heilversuche mit nicht wiedergutzumachenden Folgeschäden für Betroffene. Mehr noch: Das Vertrauen der Bevölkerung in Impfstoffe und klinische Studien beruht maßgeblich darauf, dass Sicherheitsstandards nicht leichtfertig aus Zeitdruck aufgeweicht werden. Selbstverständlich lassen sich Verfahren digital beschleunigen und unnötige Doppelprüfungen abbauen, aber nicht der Verzicht auf Ethik beschleunigt heilsame Forschung, sondern klug organisierte Verlässlichkeit. Unterm Strich sichert sorgfältige ethische Kontrolle also genau jene gesellschaftliche Akzeptanz, auf die künftige Innovationen angewiesen sind.",
+        "partnerQuestionDe": "Gilt diese strenge Zurückhaltung auch dann, wenn eine akute Pandemie oder eine unheilbare tödliche Krankheit buchstäblich keinen Aufschub von mehreren Monaten duldet?",
+        "id": "c2-04-speak-hard-1"
+      },
+      {
+        "id": "c2-04-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Debatte — Wissenschaft & Ethik — Teil 2",
+        "scenarioEn": "Counter in a rigorous C2 debate the thesis that ethics committees merely slow down vital biomedical breakthroughs. (Part 2)",
+        "promptDe": "Entkräften Sie das Argument: ‚Strenge Ethikkommissionen und langwierige Aufklärungsauflagen bremsen den medizinischen Fortschritt unnötig aus und kosten dadurch indirekt Menschenleben.‘ Beziehen Sie auch \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt) ein.",
+        "cueCards": [
+          "Prüfung der verführerischen utilitaristischen Gegenrechnung",
+          "Schutz vor irreversiblen Schäden, Ausbeutung und Vertrauensverlust in klinische Studien",
+          "Unterscheidung zwischen überflüssiger Bürokratie und unverzichtbarer ethischer Kontrolle",
+          "Heilversuch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dissecting the utilitarian claim",
+            "patternsDe": [
+              "auf den ersten blick erscheint dieses argument",
+              "doch diese scheinbar pragmatische rechnung",
+              "sie übersieht nämlich"
+            ]
+          },
+          {
+            "labelEn": "Establishing ethical necessity",
+            "patternsDe": [
+              "gerade die geschichte der medizin zeigt",
+              "ohne verbindliche prüfung",
+              "mehr noch: das vertrauen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Heilversuch\" (experimental clinical therapy / compassionate-use attempt)",
+            "patternsDe": [
+              "heilversuch"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "Auf den ersten Blick erscheint dieses Argument bestechend dringlich, doch diese scheinbar pragmatische Rechnung führt ethisch in die Irre. Sie übersieht nämlich, dass medizinischer Fortschritt niemals auf Kosten elementarer Menschenrechte oder verletzlicher Versuchspersonen erzwungen werden darf. Gerade die Geschichte der Medizin zeigt schmerzlich, welche moralischen Abgründe drohen, wenn vermeintliche Nützlichkeit über die aufgeklärte Einwilligung des Einzelnen gestellt wird. Ohne verbindliche Prüfung durch unabhängige Gremien riskieren wir überhastete Heilversuche mit nicht wiedergutzumachenden Folgeschäden für Betroffene. Mehr noch: Das Vertrauen der Bevölkerung in Impfstoffe und klinische Studien beruht maßgeblich darauf, dass Sicherheitsstandards nicht leichtfertig aus Zeitdruck aufgeweicht werden. Selbstverständlich lassen sich Verfahren digital beschleunigen und unnötige Doppelprüfungen abbauen, aber nicht der Verzicht auf Ethik beschleunigt heilsame Forschung, sondern klug organisierte Verlässlichkeit. Unterm Strich sichert sorgfältige ethische Kontrolle also genau jene gesellschaftliche Akzeptanz, auf die künftige Innovationen angewiesen sind. Bei austherapierten Patienten wird ein individueller Heilversuch nur nach strenger Risikoaufklärung erwogen.",
+        "partnerQuestionDe": "Gilt diese strenge Zurückhaltung auch dann, wenn eine akute Pandemie oder eine unheilbare tödliche Krankheit buchstäblich keinen Aufschub von mehreren Monaten duldet?"
+      },
+      {
+        "id": "c2-04-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Debatte — Wissenschaft & Ethik — Teil 3",
+        "scenarioEn": "Counter in a rigorous C2 debate the thesis that ethics committees merely slow down vital biomedical breakthroughs. (Part 3)",
+        "promptDe": "Entkräften Sie das Argument: ‚Strenge Ethikkommissionen und langwierige Aufklärungsauflagen bremsen den medizinischen Fortschritt unnötig aus und kosten dadurch indirekt Menschenleben.‘ Beziehen Sie auch \"Falsifikation\" (falsification / empirical refutation) ein.",
+        "cueCards": [
+          "Prüfung der verführerischen utilitaristischen Gegenrechnung",
+          "Schutz vor irreversiblen Schäden, Ausbeutung und Vertrauensverlust in klinische Studien",
+          "Unterscheidung zwischen überflüssiger Bürokratie und unverzichtbarer ethischer Kontrolle",
+          "Falsifikation"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Dissecting the utilitarian claim",
+            "patternsDe": [
+              "auf den ersten blick erscheint dieses argument",
+              "doch diese scheinbar pragmatische rechnung",
+              "sie übersieht nämlich"
+            ]
+          },
+          {
+            "labelEn": "Establishing ethical necessity",
+            "patternsDe": [
+              "gerade die geschichte der medizin zeigt",
+              "ohne verbindliche prüfung",
+              "mehr noch: das vertrauen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Falsifikation\" (falsification / empirical refutation)",
+            "patternsDe": [
+              "falsifikation"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "Auf den ersten Blick erscheint dieses Argument bestechend dringlich, doch diese scheinbar pragmatische Rechnung führt ethisch in die Irre. Sie übersieht nämlich, dass medizinischer Fortschritt niemals auf Kosten elementarer Menschenrechte oder verletzlicher Versuchspersonen erzwungen werden darf. Gerade die Geschichte der Medizin zeigt schmerzlich, welche moralischen Abgründe drohen, wenn vermeintliche Nützlichkeit über die aufgeklärte Einwilligung des Einzelnen gestellt wird. Ohne verbindliche Prüfung durch unabhängige Gremien riskieren wir überhastete Heilversuche mit nicht wiedergutzumachenden Folgeschäden für Betroffene. Mehr noch: Das Vertrauen der Bevölkerung in Impfstoffe und klinische Studien beruht maßgeblich darauf, dass Sicherheitsstandards nicht leichtfertig aus Zeitdruck aufgeweicht werden. Selbstverständlich lassen sich Verfahren digital beschleunigen und unnötige Doppelprüfungen abbauen, aber nicht der Verzicht auf Ethik beschleunigt heilsame Forschung, sondern klug organisierte Verlässlichkeit. Unterm Strich sichert sorgfältige ethische Kontrolle also genau jene gesellschaftliche Akzeptanz, auf die künftige Innovationen angewiesen sind. Nach Karl Popper zählt nicht die bloße Bestätigung einer Theorie, sondern die Möglichkeit ihrer Falsifikation.",
+        "partnerQuestionDe": "Gilt diese strenge Zurückhaltung auch dann, wenn eine akute Pandemie oder eine unheilbare tödliche Krankheit buchstäblich keinen Aufschub von mehreren Monaten duldet?"
+      }
+    ]
+  }
+}

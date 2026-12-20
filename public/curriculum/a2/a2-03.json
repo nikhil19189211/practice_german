@@ -1,0 +1,2581 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "kind": "topic",
+  "order": 10,
+  "titleDe": "Einkaufen, Dienstleistungen & Reklamation",
+  "titleEn": "Shopping, Services & Complaints",
+  "description": "Exchanging defective items, comparing products, and receipts.",
+  "goetheFocus": "Comparative & superlative adjectives, 'weil' subordinate clauses",
+  "vocab": [
+    {
+      "id": "v-a2-03-001",
+      "article": "das",
+      "word": "Einkaufszentrum",
+      "plural": "die Einkaufszentren",
+      "partOfSpeech": "Nomen",
+      "english": "shopping mall",
+      "exampleDe": "Das Einkaufszentrum ist sehr wichtig.",
+      "exampleEn": "The shopping mall is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Einkaufszentrum"
+    },
+    {
+      "id": "v-a2-03-002",
+      "article": "das",
+      "word": "Kaufhaus",
+      "plural": "die Kaufhäuser",
+      "partOfSpeech": "Nomen",
+      "english": "department store",
+      "exampleDe": "Wir sprechen über das Kaufhaus.",
+      "exampleEn": "We are talking about the department store.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Kaufhaus"
+    },
+    {
+      "id": "v-a2-03-003",
+      "article": "der",
+      "word": "Supermarkt",
+      "plural": "die Supermärkte",
+      "partOfSpeech": "Nomen",
+      "english": "supermarket",
+      "exampleDe": "Paul findet den Supermarkt gut.",
+      "exampleEn": "Paul thinks the supermarket is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Supermarkt"
+    },
+    {
+      "id": "v-a2-03-004",
+      "article": "der",
+      "word": "Markt",
+      "plural": "die Märkte",
+      "partOfSpeech": "Nomen",
+      "english": "market",
+      "exampleDe": "Ich habe einen Markt.",
+      "exampleEn": "I have market.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Markt"
+    },
+    {
+      "id": "v-a2-03-005",
+      "article": "der",
+      "word": "Flohmarkt",
+      "plural": "die Flohmärkte",
+      "partOfSpeech": "Nomen",
+      "english": "flea market",
+      "exampleDe": "Der Flohmarkt ist sehr wichtig.",
+      "exampleEn": "The flea market is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Flohmarkt"
+    },
+    {
+      "id": "v-a2-03-006",
+      "article": "das",
+      "word": "Ding",
+      "plural": "die Dinge",
+      "partOfSpeech": "Nomen",
+      "english": "thing / object",
+      "exampleDe": "Wir sprechen über das Ding.",
+      "exampleEn": "We are talking about the thing / object.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Ding"
+    },
+    {
+      "id": "v-a2-03-007",
+      "article": "die",
+      "word": "Sache",
+      "plural": "die Sachen",
+      "partOfSpeech": "Nomen",
+      "english": "thing / stuff",
+      "exampleDe": "Paul findet die Sache gut.",
+      "exampleEn": "Paul thinks the thing / stuff is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Sache"
+    },
+    {
+      "id": "v-a2-03-008",
+      "article": "das",
+      "word": "Produkt",
+      "plural": "die Produkte",
+      "partOfSpeech": "Nomen",
+      "english": "product",
+      "exampleDe": "Ich habe ein Produkt.",
+      "exampleEn": "I have product.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Produkt"
+    },
+    {
+      "id": "v-a2-03-009",
+      "article": "die",
+      "word": "Qualität",
+      "plural": "die Qualitäten",
+      "partOfSpeech": "Nomen",
+      "english": "quality",
+      "exampleDe": "Die Qualität ist sehr wichtig.",
+      "exampleEn": "The quality is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Qualität"
+    },
+    {
+      "id": "v-a2-03-010",
+      "article": "das",
+      "word": "Gerät",
+      "plural": "die Geräte",
+      "partOfSpeech": "Nomen",
+      "english": "device / appliance",
+      "exampleDe": "Wir sprechen über das Gerät.",
+      "exampleEn": "We are talking about the device / appliance.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Gerät"
+    },
+    {
+      "id": "v-a2-03-011",
+      "article": "",
+      "word": "herstellen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to manufacture / produce",
+      "exampleDe": "Ich stelle heute her.",
+      "exampleEn": "I manufacture / produce today.",
+      "clozeDe": "Ich ___ heute her.",
+      "clozeAnswer": "stelle"
+    },
+    {
+      "id": "v-a2-03-012",
+      "article": "",
+      "word": "preiswert",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "good value / reasonably priced",
+      "exampleDe": "Diese Idee ist preiswert.",
+      "exampleEn": "This idea is good value / reasonably priced.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "preiswert"
+    },
+    {
+      "id": "v-a2-03-013",
+      "article": "",
+      "word": "sparen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to save (money)",
+      "exampleDe": "Wir sparen heute.",
+      "exampleEn": "We save (money) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "sparen"
+    },
+    {
+      "id": "v-a2-03-014",
+      "article": "",
+      "word": "ausgeben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to spend (money)",
+      "exampleDe": "Ich gebe heute aus.",
+      "exampleEn": "I spend (money) today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "gebe"
+    },
+    {
+      "id": "v-a2-03-015",
+      "article": "",
+      "word": "wechseln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to exchange / change",
+      "exampleDe": "Wir wechseln gut.",
+      "exampleEn": "We exchange / change well.",
+      "clozeDe": "Wir ___ gut.",
+      "clozeAnswer": "wechseln"
+    },
+    {
+      "id": "v-a2-03-016",
+      "article": "",
+      "word": "tauschen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to swap / trade",
+      "exampleDe": "Wir tauschen heute.",
+      "exampleEn": "We swap / trade today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "tauschen"
+    },
+    {
+      "id": "v-a2-03-017",
+      "article": "",
+      "word": "austauschen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to exchange / replace",
+      "exampleDe": "Ich tausche heute aus.",
+      "exampleEn": "I exchange / replace today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "tausche"
+    },
+    {
+      "id": "v-a2-03-018",
+      "article": "",
+      "word": "probieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to try / sample",
+      "exampleDe": "Ich probiere gern.",
+      "exampleEn": "I like to try / sample.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "probiere"
+    },
+    {
+      "id": "v-a2-03-019",
+      "article": "",
+      "word": "sammeln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to collect",
+      "exampleDe": "Wir sammeln heute.",
+      "exampleEn": "We collect today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "sammeln"
+    },
+    {
+      "id": "v-a2-03-020",
+      "article": "der",
+      "word": "Service",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "service",
+      "exampleDe": "Der Service ist hier.",
+      "exampleEn": "The service is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Service"
+    },
+    {
+      "id": "v-a2-03-021",
+      "article": "die",
+      "word": "Reinigung",
+      "plural": "die Reinigungen",
+      "partOfSpeech": "Nomen",
+      "english": "dry cleaner / cleaning",
+      "exampleDe": "Die Reinigung ist sehr wichtig.",
+      "exampleEn": "The dry cleaner / cleaning is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Reinigung"
+    },
+    {
+      "id": "v-a2-03-022",
+      "article": "die",
+      "word": "Werkstatt",
+      "plural": "die Werkstätten",
+      "partOfSpeech": "Nomen",
+      "english": "repair shop / workshop",
+      "exampleDe": "Wir sprechen über die Werkstatt.",
+      "exampleEn": "We are talking about the repair shop / workshop.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Werkstatt"
+    },
+    {
+      "id": "v-a2-03-023",
+      "article": "das",
+      "word": "Parfüm",
+      "plural": "die Parfüms",
+      "partOfSpeech": "Nomen",
+      "english": "perfume",
+      "exampleDe": "Paul findet das Parfüm gut.",
+      "exampleEn": "Paul thinks the perfume is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Parfüm"
+    },
+    {
+      "id": "v-a2-03-024",
+      "article": "die",
+      "word": "Kosmetik",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "cosmetics",
+      "exampleDe": "Die Kosmetik ist hier.",
+      "exampleEn": "The cosmetics is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Kosmetik"
+    },
+    {
+      "id": "v-a2-03-025",
+      "article": "die",
+      "word": "Seife",
+      "plural": "die Seifen",
+      "partOfSpeech": "Nomen",
+      "english": "soap",
+      "exampleDe": "Die Seife ist sehr wichtig.",
+      "exampleEn": "The soap is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Seife"
+    },
+    {
+      "id": "v-a2-03-026",
+      "article": "das",
+      "word": "Handtuch",
+      "plural": "die Handtücher",
+      "partOfSpeech": "Nomen",
+      "english": "towel",
+      "exampleDe": "Wir sprechen über das Handtuch.",
+      "exampleEn": "We are talking about the towel.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Handtuch"
+    },
+    {
+      "id": "v-a2-03-027",
+      "article": "die",
+      "word": "Schere",
+      "plural": "die Scheren",
+      "partOfSpeech": "Nomen",
+      "english": "scissors",
+      "exampleDe": "Paul findet die Schere gut.",
+      "exampleEn": "Paul thinks the scissors is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Schere"
+    },
+    {
+      "id": "v-a2-03-028",
+      "article": "die",
+      "word": "Menge",
+      "plural": "die Mengen",
+      "partOfSpeech": "Nomen",
+      "english": "amount / crowd",
+      "exampleDe": "Ich habe eine Menge.",
+      "exampleEn": "I have amount / crowd.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Menge"
+    },
+    {
+      "id": "v-a2-03-029",
+      "article": "der",
+      "word": "Rest",
+      "plural": "die Reste",
+      "partOfSpeech": "Nomen",
+      "english": "rest / remainder",
+      "exampleDe": "Der Rest ist sehr wichtig.",
+      "exampleEn": "The rest / remainder is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Rest"
+    },
+    {
+      "id": "v-a2-03-030",
+      "article": "das",
+      "word": "Stück",
+      "plural": "die Stücke",
+      "partOfSpeech": "Nomen",
+      "english": "piece",
+      "exampleDe": "Wir sprechen über das Stück.",
+      "exampleEn": "We are talking about the piece.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Stück"
+    },
+    {
+      "id": "v-a2-03-031",
+      "article": "die",
+      "word": "Krankenschwester",
+      "plural": "die Krankenschwestern",
+      "partOfSpeech": "Nomen",
+      "english": "female nurse",
+      "exampleDe": "Die Krankenschwester wohnt in Berlin.",
+      "exampleEn": "The female nurse lives in Berlin.",
+      "clozeDe": "Die ___ wohnt in Berlin.",
+      "clozeAnswer": "Krankenschwester"
+    },
+    {
+      "id": "v-a2-03-032",
+      "article": "der",
+      "word": "Mechaniker",
+      "plural": "die Mechaniker",
+      "partOfSpeech": "Nomen",
+      "english": "mechanic",
+      "exampleDe": "Der Mechaniker hilft mir heute.",
+      "exampleEn": "The mechanic is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Mechaniker"
+    },
+    {
+      "id": "v-a2-03-033",
+      "article": "der",
+      "word": "Polizist",
+      "plural": "die Polizisten",
+      "partOfSpeech": "Nomen",
+      "english": "police officer",
+      "exampleDe": "Wir besuchen den Polizist.",
+      "exampleEn": "We are visiting the police officer.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Polizist"
+    },
+    {
+      "id": "v-a2-03-034",
+      "article": "der",
+      "word": "Rentner",
+      "plural": "die Rentner",
+      "partOfSpeech": "Nomen",
+      "english": "retiree / pensioner",
+      "exampleDe": "Der Rentner wohnt in Berlin.",
+      "exampleEn": "The retiree / pensioner lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Rentner"
+    },
+    {
+      "id": "v-a2-03-035",
+      "article": "der",
+      "word": "Techniker",
+      "plural": "die Techniker",
+      "partOfSpeech": "Nomen",
+      "english": "technician",
+      "exampleDe": "Der Techniker hilft mir heute.",
+      "exampleEn": "The technician is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Techniker"
+    },
+    {
+      "id": "v-a2-03-036",
+      "article": "der",
+      "word": "Babysitter",
+      "plural": "die Babysitter",
+      "partOfSpeech": "Nomen",
+      "english": "babysitter",
+      "exampleDe": "Wir besuchen den Babysitter.",
+      "exampleEn": "We are visiting the babysitter.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Babysitter"
+    },
+    {
+      "id": "v-a2-03-037",
+      "article": "das",
+      "word": "Klavier",
+      "plural": "die Klaviere",
+      "partOfSpeech": "Nomen",
+      "english": "piano",
+      "exampleDe": "Das Klavier ist sehr wichtig.",
+      "exampleEn": "The piano is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Klavier"
+    },
+    {
+      "id": "v-a2-03-038",
+      "article": "",
+      "word": "singen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sing",
+      "exampleDe": "Paul und Anna singen oft.",
+      "exampleEn": "Paul and Anna often sing.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "singen"
+    },
+    {
+      "id": "v-a2-03-039",
+      "article": "das",
+      "word": "Konzert",
+      "plural": "die Konzerte",
+      "partOfSpeech": "Nomen",
+      "english": "concert",
+      "exampleDe": "Paul findet das Konzert gut.",
+      "exampleEn": "Paul thinks the concert is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Konzert"
+    },
+    {
+      "id": "v-a2-03-040",
+      "article": "das",
+      "word": "Festival",
+      "plural": "die Festivals",
+      "partOfSpeech": "Nomen",
+      "english": "festival",
+      "exampleDe": "Ich habe ein Festival.",
+      "exampleEn": "I have festival.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Festival"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-03-t1",
+      "tier": "easy",
+      "english": "Let us go to the shopping center.",
+      "acceptedAnswers": [
+        "Gehen wir ins Einkaufszentrum!"
+      ],
+      "grammarHint": "'ins' = in das Einkaufszentrum.",
+      "keyGrammarPoint": "Einkaufszentrum",
+      "requiredVocabIds": [
+        "v-a1-c1-041",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a2-03-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t2",
+      "tier": "easy",
+      "english": "At the flea market things are very good value.",
+      "acceptedAnswers": [
+        "Auf dem Flohmarkt sind die Sachen sehr preiswert."
+      ],
+      "grammarHint": "'preiswert' = good value.",
+      "keyGrammarPoint": "Flohmarkt + preiswert",
+      "requiredVocabIds": [
+        "v-a1-c4-001",
+        "v-a1-c5-001",
+        "v-a2-03-005",
+        "v-a1-c1-037",
+        "v-a2-03-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t3",
+      "tier": "easy",
+      "english": "This device has good quality.",
+      "acceptedAnswers": [
+        "Dieses Gerät hat eine gute Qualität."
+      ],
+      "grammarHint": "Feminine accusative 'eine gute Qualität'.",
+      "keyGrammarPoint": "Gerät + Qualität",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a2-03-010",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t4",
+      "tier": "easy",
+      "english": "Can I swap this product?",
+      "acceptedAnswers": [
+        "Kann ich dieses Produkt tauschen?"
+      ],
+      "grammarHint": "'tauschen' = to swap/exchange.",
+      "keyGrammarPoint": "tauschen",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c5-011",
+        "v-a2-03-008",
+        "v-a2-03-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t5",
+      "tier": "easy",
+      "english": "I have to buy soap and a towel.",
+      "acceptedAnswers": [
+        "Ich muss Seife und ein Handtuch kaufen."
+      ],
+      "grammarHint": "'Seife', 'Handtuch'.",
+      "keyGrammarPoint": "Seife + Handtuch",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-002",
+        "v-a2-03-025",
+        "v-a1-c7-001",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t6",
+      "tier": "easy",
+      "english": "The mechanic is repairing our car in the workshop.",
+      "acceptedAnswers": [
+        "Der Mechaniker repariert unser Auto in der Werkstatt."
+      ],
+      "grammarHint": "'Mechaniker', 'Werkstatt'.",
+      "keyGrammarPoint": "Mechaniker + Werkstatt",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-03-032",
+        "v-a1-c2-042",
+        "v-a1-c1-005",
+        "v-a1-07-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t7",
+      "tier": "intermediate",
+      "english": "If we save money, we do not spend so much at the department store.",
+      "acceptedAnswers": [
+        "Wenn wir Geld sparen, geben wir im Kaufhaus nicht so viel aus."
+      ],
+      "grammarHint": "'sparen' vs 'ausgeben' (splits).",
+      "keyGrammarPoint": "sparen + ausgeben",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-10-009",
+        "v-a2-03-013",
+        "v-a2-03-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t8",
+      "tier": "intermediate",
+      "english": "At the market you can try many things.",
+      "acceptedAnswers": [
+        "Auf dem Markt kann man viele Dinge probieren."
+      ],
+      "grammarHint": "'probieren' = to try.",
+      "keyGrammarPoint": "Markt + probieren",
+      "requiredVocabIds": [
+        "v-a1-c4-001",
+        "v-a1-c5-001",
+        "v-a2-03-004",
+        "v-a1-c3-001",
+        "v-a1-c1-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t9",
+      "tier": "intermediate",
+      "english": "My brother collects old stamps, and sometimes he exchanges them.",
+      "acceptedAnswers": [
+        "Mein Bruder sammelt alte Briefmarken, und manchmal tauscht er sie aus."
+      ],
+      "grammarHint": "'austauschen' splits.",
+      "keyGrammarPoint": "sammeln + austauschen",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-042",
+        "v-a2-03-019",
+        "v-a1-c8-012",
+        "v-a1-10-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t10",
+      "tier": "intermediate",
+      "english": "Where can I change my money here?",
+      "acceptedAnswers": [
+        "Wo kann ich hier mein Geld wechseln?"
+      ],
+      "grammarHint": "'wechseln' = to exchange/change.",
+      "keyGrammarPoint": "wechseln",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c6-023",
+        "v-a1-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t11",
+      "tier": "intermediate",
+      "english": "The nurse and the police officer met at the supermarket.",
+      "acceptedAnswers": [
+        "Die Krankenschwester und der Polizist haben sich im Supermarkt getroffen."
+      ],
+      "grammarHint": "Accusative/reflexive 'sich treffen'.",
+      "keyGrammarPoint": "Supermarkt + Berufe",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-03-031",
+        "v-a1-c7-001",
+        "v-a2-03-033",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t12",
+      "tier": "intermediate",
+      "english": "She plays the piano at the concert and sings very well.",
+      "acceptedAnswers": [
+        "Sie spielt auf dem Konzert Klavier und spielt sehr gut."
+      ],
+      "grammarHint": "'Klavier spielen', 'singen'.",
+      "keyGrammarPoint": "Klavier + Konzert",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-06-005",
+        "v-a1-c4-001",
+        "v-a1-c5-001",
+        "v-a2-03-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t13",
+      "tier": "hard",
+      "english": "Because the device did not work properly, the technician checked it in the workshop.",
+      "acceptedAnswers": [
+        "Weil das Gerät kaputt war, hat der Techniker es in der Werkstatt geprüft."
+      ],
+      "grammarHint": "'weil' + Perfekt + 'prüfen'.",
+      "keyGrammarPoint": "Techniker + weil",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-03-010",
+        "v-a1-c8-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t14",
+      "tier": "hard",
+      "english": "The pensioner asked the babysitter if he could bring the rest from the dry cleaner.",
+      "acceptedAnswers": [
+        "Der Rentner hat den Babysitter gefragt, wie er den Rest aus der Reinigung holen kann."
+      ],
+      "grammarHint": "Indirect 'ob' question.",
+      "keyGrammarPoint": "Rentner + Reinigung",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-03-034",
+        "v-a1-c1-038",
+        "v-a2-03-036",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t15",
+      "tier": "hard",
+      "english": "In our city they produce modern cosmetics and perfume, and they are popular everywhere.",
+      "acceptedAnswers": [
+        "In unserer Stadt stellt man moderne Kosmetik und Parfüm her, und sie sind überall beliebt."
+      ],
+      "grammarHint": "'herstellen' splits in V2.",
+      "keyGrammarPoint": "herstellen + beliebt",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-009",
+        "v-a1-c5-038",
+        "v-a2-03-011",
+        "v-a1-c1-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t16",
+      "tier": "hard",
+      "english": "Would you like to try this piece of soap, because it smells so wonderful?",
+      "acceptedAnswers": [
+        "Möchten Sie dieses Stück Seife probieren, weil es so wunderbar riecht?"
+      ],
+      "grammarHint": "'ein Stück Seife'.",
+      "keyGrammarPoint": "Stück + probieren",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c1-003",
+        "v-a1-c5-011",
+        "v-a2-03-030",
+        "v-a2-03-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t17",
+      "tier": "hard",
+      "english": "You must not take scissors in your small bag onto the plane! (formal)",
+      "acceptedAnswers": [
+        "Sie dürfen keine Schere in Ihrer kleinen Tasche in das Flugzeug mitnehmen!"
+      ],
+      "grammarHint": "Modal negation 'dürfen kein'.",
+      "keyGrammarPoint": "Schere + mitnehmen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-006",
+        "v-a1-c5-003",
+        "v-a2-03-027",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-03-t18",
+      "tier": "hard",
+      "english": "When the festival takes place on Saturday, many fans sing together.",
+      "acceptedAnswers": [
+        "Wenn das Festival am Samstag stattfindet, spielen viele Fans zusammen."
+      ],
+      "grammarHint": "'stattfinden' stays together at end of 'wenn'-clause.",
+      "keyGrammarPoint": "Festival + wenn",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-a2-03-040",
+        "v-a1-c6-002",
+        "v-a1-c7-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-03-r-e1",
+        "tier": "easy",
+        "formatLabel": "Anzeige",
+        "title": "Großer Flohmarkt am Sonntag!",
+        "passage": "Kommen Sie am Sonntag von neun bis fünfzehn Uhr auf den Flohmarkt vor dem Einkaufszentrum! Viele Leute verkaufen alte Bücher, Bilder, Kleidung und preiswerte Geräte. Manche Leute tauschen auch gern kleine Dinge aus!",
+        "questions": [
+          {
+            "id": "a2-03-r-e1-q1",
+            "prompt": "Wann ist der Flohmarkt?",
+            "options": [
+              "Am Samstag",
+              "Am Sonntag von neun bis fünfzehn Uhr",
+              "Am Freitag",
+              "Jeden Tag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "am Sonntag von neun bis fünfzehn Uhr",
+            "explanation": "Sunday 9-15."
+          },
+          {
+            "id": "a2-03-r-e1-q2",
+            "prompt": "Wo findet der Flohmarkt statt?",
+            "options": [
+              "Im Kaufhaus",
+              "Im Supermarkt",
+              "Vor dem Einkaufszentrum",
+              "In der Werkstatt"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "vor dem Einkaufszentrum!",
+            "explanation": "In front of shopping center."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-r-e2",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Reinigung und Service",
+        "passage": "Schneller Service für Ihre Kleidung: Wir putzen Ihre Jacke oder Kleidung in einem Tag! Unser Laden neben dem Markt ist von Montag bis Samstag geöffnet. Am Mittwoch sparen Sie zehn Prozent!",
+        "questions": [
+          {
+            "id": "a2-03-r-e2-q1",
+            "prompt": "Wo liegt die Reinigung?",
+            "options": [
+              "Im Bahnhof",
+              "Neben dem Markt",
+              "In der Werkstatt",
+              "Im Museum"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "neben dem Markt",
+            "explanation": "Next to the market."
+          },
+          {
+            "id": "a2-03-r-e2-q2",
+            "prompt": "Wann spart man zehn Prozent?",
+            "options": [
+              "Am Montag",
+              "Am Mittwoch",
+              "Am Freitag",
+              "Am Samstag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Am Mittwoch sparen Sie zehn Prozent!",
+            "explanation": "Wednesday."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-r-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Für den Urlaub",
+        "passage": "Lieber Max! Gehst du heute noch ins Kaufhaus? Wir brauchen dringend Seife, zwei große Handtücher, ein gutes Parfüm für Mama und eine kleine Schere für die Reise. Das Geld habe ich auf den Tisch gelegt! Danke, Lisa",
+        "questions": [
+          {
+            "id": "a2-03-r-e3-q1",
+            "prompt": "Was soll Max für Mama kaufen?",
+            "options": [
+              "Seife",
+              "Eine Schere",
+              "Ein gutes Parfüm",
+              "Handtücher"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein gutes Parfüm für Mama",
+            "explanation": "Perfume for Mom."
+          },
+          {
+            "id": "a2-03-r-e3-q2",
+            "prompt": "Wo liegt das Geld?",
+            "options": [
+              "In der Tasche",
+              "Im Schrank",
+              "Auf dem Tisch",
+              "In der Küche"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf den Tisch gelegt!",
+            "explanation": "On the table."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-03-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Problem mit einem neuen Gerät",
+        "passage": "Sehr geehrte Damen und Herren, gestern habe ich in Ihrem Kaufhaus eine neue Maschine gekauft. Aber zu Hause habe ich gemerkt, dass die Qualität leider schlecht ist: Das Gerät macht kein warmes Wasser und bleibt immer kalt! Deshalb möchte ich es heute tauschen und gegen ein anderes Produkt tauschen.",
+        "questions": [
+          {
+            "id": "a2-03-r-m1-q1",
+            "prompt": "Was hat die Person gestern gekauft?",
+            "options": [
+              "Einen Drucker",
+              "Eine Maschine",
+              "Ein Fahrrad",
+              "Ein Klavier"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine neue Maschine gekauft.",
+            "explanation": "Coffee machine."
+          },
+          {
+            "id": "a2-03-r-m1-q2",
+            "prompt": "Was möchte die Person heute machen?",
+            "options": [
+              "Geld sparen",
+              "Einen Techniker rufen",
+              "Das Gerät gegen ein anderes Produkt tauschen",
+              "In den Supermarkt gehen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "gegen ein anderes Produkt tauschen.",
+            "explanation": "Exchange for another product."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Arbeit in der Werkstatt",
+        "passage": "Paul arbeitet seit fünf Jahren als Mechaniker in einer großen Werkstatt. Jeden Tag prüft er Autos, und ein Techniker hilft ihm bei modernen Problemen. Viele Kunden sind Rentner oder Eltern, die jeden Tag zur Arbeit fahren müssen. Wenn ein Auto schnell wieder fährt, bedanken sich alle sehr freundlich!",
+        "questions": [
+          {
+            "id": "a2-03-r-m2-q1",
+            "prompt": "Wer hilft Paul bei Problemen?",
+            "options": [
+              "Ein Polizist",
+              "Ein Techniker",
+              "Ein Lehrer",
+              "Ein Arzt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein Techniker hilft ihm",
+            "explanation": "A technician."
+          },
+          {
+            "id": "a2-03-r-m2-q2",
+            "prompt": "Wie lange arbeitet Paul schon dort?",
+            "options": [
+              "Seit zwei Jahren",
+              "Seit drei Jahren",
+              "Seit fünf Jahren",
+              "Seit zehn Jahren"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "seit fünf Jahren",
+            "explanation": "5 years."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Plakat",
+        "title": "Sommer-Festival im Garten",
+        "passage": "Herzlich willkommen beim Festival am Wochenende! Am Samstag um sechzehn Uhr spielt eine Gruppe Klavier, und viele Kinder spielen schöne Spiele. Der Service am Eingang verkauft kalte Getränke und Obst. Am Sonntag findet der große Markt mit guter Kosmetik und Sachen für das Haus statt.",
+        "questions": [
+          {
+            "id": "a2-03-r-m3-q1",
+            "prompt": "Was kann man am Samstag um sechzehn Uhr hören?",
+            "options": [
+              "Einen Autor",
+              "Klavier und Spiele von Kindern",
+              "Nur Lieder aus dem CD",
+              "Einen Polizisten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Klavier, und viele Kinder spielen schöne Spiele.",
+            "explanation": "Piano and children singing."
+          },
+          {
+            "id": "a2-03-r-m3-q2",
+            "prompt": "Was gibt es am Eingang zu kaufen?",
+            "options": [
+              "Kleidung",
+              "Schuhe",
+              "Kalte Getränke und Obst",
+              "Bücher"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "verkauft kalte Getränke und Obst.",
+            "explanation": "Drinks and fruit."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-03-r-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Sparen oder ausgeben?",
+        "passage": "Viele Leute fragen sich, wie sie jeden Tag Geld sparen können. Auf dem Flohmarkt findet man oft preiswerte Möbel und schöne Sachen für die Wohnung, ohne viel auszugeben! Natürlich hat ein teures Produkt im Kaufhaus manchmal eine bessere Qualität, besonders bei Geräten für die Küche. Aber wenn man zuerst vergleicht und nur kauft, was wirklich notwendig ist, bleibt am Ende mehr Geld!",
+        "questions": [
+          {
+            "id": "a2-03-r-h1-q1",
+            "prompt": "Wo findet man oft preiswerte Möbel und Sachen?",
+            "options": [
+              "Nur im Supermarkt",
+              "Auf dem Flohmarkt",
+              "In der Reinigung",
+              "Bei der Bank"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Auf dem Flohmarkt findet man oft preiswerte Möbel",
+            "explanation": "Flea market."
+          },
+          {
+            "id": "a2-03-r-h1-q2",
+            "prompt": "Wann haben Produkte im Kaufhaus oft bessere Qualität?",
+            "options": [
+              "Bei Blumen",
+              "Bei Geräten für die Küche",
+              "Bei Obst",
+              "Bei Zeitungen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "besonders bei Geräten für die Küche.",
+            "explanation": "Kitchen devices."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Hilfe am Wochenende",
+        "passage": "Liebe Anna! Du weißt doch, dass ich als Krankenschwester oft auch am Samstag arbeiten muss. Deshalb suche ich dringend einen guten Babysitter für meine kleine Tochter. Kennst du vielleicht eine nette Person? Sie soll ab zehn Uhr bei uns bleiben, ein bisschen mit dem Kind spielen und ihm am Mittag ein kleines Stück Kuchen geben. Mein Mann kommt schon um vierzehn Uhr wieder, also dauert es nur vier Stunden! Deine Maria",
+        "questions": [
+          {
+            "id": "a2-03-r-h2-q1",
+            "prompt": "Was ist von Maria Beruf?",
+            "options": [
+              "Polizist",
+              "Krankenschwester",
+              "Verkäufer",
+              "Lehrer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "als Krankenschwester",
+            "explanation": "Nurse."
+          },
+          {
+            "id": "a2-03-r-h2-q2",
+            "prompt": "Wie viele Stunden braucht sie Hilfe?",
+            "options": [
+              "Zwei Stunden",
+              "Drei Stunden",
+              "Vier Stunden",
+              "Sechs Stunden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dauert es nur vier Stunden!",
+            "explanation": "4 hours."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-r-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Ein neues Leben für alte Sachen",
+        "passage": "In unserer Stadt gibt es ein interessantes Geschäft: Dort werden alte Dinge gesammelt, geputzt und wieder verkauft! Manche Leute bringen eine alte Lampe, einen Stuhl oder sogar ein Klavier vorbei, weil sie das Stück nicht mehr brauchen. Ein Mechaniker und zwei Freiwillige prüfen die Qualität und reparieren kleine Fehler. So muss man nichts in den Müll tun, und junge Familien können preiswerte Sachen kaufen!",
+        "questions": [
+          {
+            "id": "a2-03-r-h3-q1",
+            "prompt": "Was wird in dem Geschäft gemacht?",
+            "options": [
+              "Nur neue Geräte hergestellt",
+              "Alte Dinge gesammelt, geputzt und verkauft",
+              "Autos repariert",
+              "Essen gekocht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "alte Dinge gesammelt, geputzt und wieder verkauft!",
+            "explanation": "Collected, cleaned, resold."
+          },
+          {
+            "id": "a2-03-r-h3-q2",
+            "prompt": "Wer prüft die Qualität der Sachen?",
+            "options": [
+              "Ein Polizist",
+              "Ein Mechaniker und zwei Freiwillige",
+              "Ein Rentner",
+              "Ein Arzt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ein Mechaniker und zwei Freiwillige prüfen die Qualität",
+            "explanation": "Mechanic and volunteers."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-03-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Geschäft",
+        "title": "In der Reinigung",
+        "contextEn": "Dropping off clothes.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Guten Tag! Können Sie diese Jacke sauber machen? Sie ist vorn leider ganz schmutzig.",
+            "lineEn": "Can you clean this jacket?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Ja, natürlich! Das kostet acht Euro. Am Donnerstag ab zehn Uhr können Sie sie wieder abholen.",
+            "lineEn": "8 euros, ready Thursday 10:00."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-e1-q1",
+            "prompt": "Was kostet der Service?",
+            "options": [
+              "Fünf Euro",
+              "Acht Euro",
+              "Zehn Euro",
+              "Zwölf Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Das kostet acht Euro.",
+            "explanation": "8 euros."
+          },
+          {
+            "id": "a2-03-l-e1-q2",
+            "prompt": "Wann ist die Jacke fertig?",
+            "options": [
+              "Am Dienstag",
+              "Am Mittwoch",
+              "Am Donnerstag",
+              "Am Freitag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Am Donnerstag ab zehn Uhr",
+            "explanation": "Thursday."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Auf dem Markt",
+        "contextEn": "Buying fruit and trying products.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Verkäufer",
+            "gender": "male",
+            "lineDe": "Guten Tag! Möchten Sie diese roten Äpfel probieren? Sie sind heute besonders preiswert!",
+            "lineEn": "Try these apples, good value today!"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "gern! die schmecken toll! Geben Sie mir bitte zwei Kilogramm.",
+            "lineEn": "Taste great, 2 kilos please."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-e2-q1",
+            "prompt": "Was verkauft der Mann?",
+            "options": [
+              "Bananen",
+              "Rote Äpfel",
+              "Tomaten",
+              "Kartoffeln"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "diese roten Äpfel",
+            "explanation": "Red apples."
+          },
+          {
+            "id": "a2-03-l-e2-q2",
+            "prompt": "Wie viel kauft die Frau?",
+            "options": [
+              "Ein Kilogramm",
+              "Zwei Kilogramm",
+              "Drei Kilogramm",
+              "Ein Pfund"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwei Kilogramm.",
+            "explanation": "2 kilos."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-l-e3",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Ein Konzert am Samstag",
+        "contextEn": "Talking about a concert.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Gehst du am Samstag zum Konzert ins Einkaufszentrum?",
+            "lineEn": "Going to concert Saturday?"
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Ja! Meine Freund spielt dort, und ihr Bruder spielt Klavier. Komm doch auch mit!",
+            "lineEn": "Friend sings, brother plays piano."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-e3-q1",
+            "prompt": "Wo findet das Konzert statt?",
+            "options": [
+              "Im Garten",
+              "Im Museum",
+              "Im Einkaufszentrum",
+              "Im Club"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ins Einkaufszentrum?",
+            "explanation": "Shopping center."
+          },
+          {
+            "id": "a2-03-l-e3-q2",
+            "prompt": "Was macht der Bruder von ihrer Freund?",
+            "options": [
+              "Er tanzt",
+              "Er spielt Klavier",
+              "Er malt",
+              "Er verkauft Karten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "spielt Klavier.",
+            "explanation": "Plays piano."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-03-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "In der Werkstatt",
+        "title": "Auto kaputt",
+        "contextEn": "At the car repair shop.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag! Mein Auto ist beim Fahren ganz komisch und laut!",
+            "lineEn": "My car sounds weird."
+          },
+          {
+            "speaker": "Mechaniker",
+            "gender": "male",
+            "lineDe": "Lassen Sie das Auto hier in der Werkstatt! Unser Techniker prüft gleich alles. Um siebzehn Uhr rufe ich Sie an und sage Ihnen, was es kostet.",
+            "lineEn": "Leave it here, technician will check, call at 17:00."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-m1-q1",
+            "prompt": "Wer prüft das Auto?",
+            "options": [
+              "Ein Polizist",
+              "Ein Rentner",
+              "Ein Techniker",
+              "Ein Arzt"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Unser Techniker prüft gleich alles.",
+            "explanation": "Technician."
+          },
+          {
+            "id": "a2-03-l-m1-q2",
+            "prompt": "Wann ruft der Mechaniker an?",
+            "options": [
+              "Um fünfzehn Uhr",
+              "Um sechzehn Uhr",
+              "Um siebzehn Uhr",
+              "Morgen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Um siebzehn Uhr",
+            "explanation": "17:00."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Im Kaufhaus tauschen",
+        "contextEn": "Exchanging an item.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Entschuldigung! Ich habe gestern dieses Gerät gekauft, aber zu Hause habe ich gemerkt, dass ein Teil fehlt. Kann ich es tauschen?",
+            "lineEn": "Missing part, can I exchange?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Natürlich, tut mir sehr leid! Zeigen Sie mir die Rechnung, dann gebe ich Ihnen sofort ein neues Gerät!",
+            "lineEn": "Sorry, yes I'll give you a new one."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-m2-q1",
+            "prompt": "Warum möchte der Mann das Gerät tauschen?",
+            "options": [
+              "Es ist zu teuer",
+              "Ein Teil fehlt",
+              "Die Farbe ist falsch",
+              "Es ist zu groß"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass ein Teil fehlt.",
+            "explanation": "A part is missing."
+          },
+          {
+            "id": "a2-03-l-m2-q2",
+            "prompt": "Was macht die Frau?",
+            "options": [
+              "Sie sagt nein",
+              "Sie gibt ihm sofort ein neues Gerät",
+              "Sie schickt ihn zur Post",
+              "Sie ruft den Chef"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sofort ein neues Gerät!",
+            "explanation": "Gives a new device."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Sammeln als Hobby",
+        "contextEn": "Talking about collecting things.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Du hast so viele alte Uhren und Postkarten, Opa! Kaufst du die alle?",
+            "lineEn": "Do you buy all those?"
+          },
+          {
+            "speaker": "Opa",
+            "gender": "male",
+            "lineDe": "Nein, ich sammle schon seit dreißig Jahren, und im Verein tauschen wir viele Sachen zusammen aus! Man muss also nicht viel Geld ausgeben.",
+            "lineEn": "Collect for 30 years, swap in club."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-m3-q1",
+            "prompt": "Wie lange sammelt Opa schon?",
+            "options": [
+              "Seit zehn Jahren",
+              "Seit zwanzig Jahren",
+              "Seit dreißig Jahren",
+              "Seit fünf Jahren"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "seit dreißig Jahren",
+            "explanation": "30 years."
+          },
+          {
+            "id": "a2-03-l-m3-q2",
+            "prompt": "Was macht Opa mit den Sachen im Verein?",
+            "options": [
+              "Er verkauft sie teuer",
+              "Er tauscht viele Sachen aus",
+              "Er legt sie weg",
+              "Er putzt sie"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "tauschen wir viele Sachen zusammen aus!",
+            "explanation": "Swaps them."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-03-l-h1",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Geld wechseln und sparen",
+        "contextEn": "Comparing shopping habits.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Ich war heute im neuen Einkaufszentrum und habe zweihundert Euro ausgegeben!",
+            "lineEn": "Spent 200 euros!"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Zweihundert Euro?! Was hast du denn alles gekauft? Ich vergleiche immer zuerst die Preise im Supermarkt und auf dem Markt. Wenn ein Produkt nicht wirklich notwendig ist, spare ich mein Geld lieber für den nächsten Urlaub!",
+            "lineEn": "Compares prices, saves unless necessary."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-h1-q1",
+            "prompt": "Wie viel Geld hat Tim ausgegeben?",
+            "options": [
+              "Hundert Euro",
+              "Zweihundert Euro",
+              "Fünfzig Euro",
+              "Dreißig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zweihundert Euro ausgegeben!",
+            "explanation": "200 euros."
+          },
+          {
+            "id": "a2-03-l-h1-q2",
+            "prompt": "Für was spart Sara ihr Geld lieber?",
+            "options": [
+              "Für ein Auto",
+              "Für Kosmetik",
+              "Für den nächsten Urlaub",
+              "Für ein Klavier"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für den nächsten Urlaub!",
+            "explanation": "Next vacation."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-l-h2",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Kosmetik und Qualität",
+        "contextEn": "Choosing gifts in a shop.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Sieh, dieses Parfüm und die Kosmetik hier sehen sehr schön aus, aber die Menge in der Flasche ist wirklich klein!",
+            "lineEn": "Nice perfume, small amount."
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Das ist wahr, aber die Firma stellt alles hier im Land her, und die Qualität ist super! Außerdem brauchen wir kein billiges Produkt, wenn es ein Geschenk für unsere Mama ist.",
+            "lineEn": "Made locally, great quality, gift for Mom."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-h2-q1",
+            "prompt": "Was findet Anna an dem Parfüm schade?",
+            "options": [
+              "Der Parfüm ist schlecht",
+              "Die Menge in der Flasche ist klein",
+              "Die Farbe ist hässlich",
+              "Es ist kaputt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Menge in der Flasche ist wirklich klein!",
+            "explanation": "Small quantity."
+          },
+          {
+            "id": "a2-03-l-h2-q2",
+            "prompt": "Für wen kaufen sie das Geschenk?",
+            "options": [
+              "Für Oma",
+              "Für die Schwester",
+              "Für ihre Mama",
+              "Für die Lehrer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Geschenk für unsere Mama",
+            "explanation": "For their Mom."
+          }
+        ]
+      },
+      {
+        "id": "a2-03-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Wer passt auf das Kind auf?",
+        "contextEn": "Arranging a babysitter.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Unser normaler Babysitter ist heute leider erkältet. Was machen wir denn jetzt? Um neunzehn Uhr beginnt das Konzert!",
+            "lineEn": "Babysitter has a cold, concert at 19:00."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Kein Problem! Unser Nachbar, der nette Rentner von unten, hat gestern gesagt, dass er gern hilft. Ich rufe ihn sofort an und frage, wie er heute Abend Zeit hat!",
+            "lineEn": "Friendly pensioner neighbor offered to help."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-03-l-h3-q1",
+            "prompt": "Warum kann der normale Babysitter heute nicht kommen?",
+            "options": [
+              "Er hat Urlaub",
+              "Er arbeitet",
+              "Er ist erkältet",
+              "Er ist auf einer Feier"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ist heute leider erkältet.",
+            "explanation": "Has a cold."
+          },
+          {
+            "id": "a2-03-l-h3-q2",
+            "prompt": "Wen möchte der Mann sofort anrufen?",
+            "options": [
+              "Einen Polizisten",
+              "Den Nachbarn von unten",
+              "Seinen Bruder",
+              "Die Krankenschwester"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Unser Nachbar, der nette Rentner von unten",
+            "explanation": "Neighbor downstairs."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-03-w-e1",
+        "tier": "easy",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Ask a workshop about repairing a broken device or bike.",
+        "promptDe": "Ihr Gerät oder Fahrrad ist kaputt. Schreiben Sie an die Werkstatt: Was ist das Problem? Wann können Sie es bringen?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-e1-p1",
+            "labelEn": "Describe broken item",
+            "keywordsDe": [
+              "gerät",
+              "fahrrad",
+              "auto",
+              "werkstatt",
+              "kaputt"
+            ]
+          },
+          {
+            "id": "a2-03-w-e1-p2",
+            "labelEn": "Ask about repair/cost",
+            "keywordsDe": [
+              "reparieren",
+              "kostet",
+              "wann",
+              "mechaniker",
+              "techniker"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Guten Tag! Mein Fahrrad ist leider kaputt, weil ein Teil fehlt. Kann Ihr Mechaniker es in der Werkstatt reparieren? Ich möchte wissen, was das kostet und wann ich es bringen kann! Vielen Dank, Max."
+      },
+      {
+        "id": "a2-03-w-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend about a bargain at the flea market.",
+        "promptDe": "Sie waren auf dem Flohmarkt. Schreiben Sie an Lisa: Was haben Sie gekauft? War es preiswert?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-e2-p1",
+            "labelEn": "Mention flea market & item",
+            "keywordsDe": [
+              "flohmarkt",
+              "preiswert",
+              "gekauft",
+              "sachen",
+              "ding"
+            ]
+          },
+          {
+            "id": "a2-03-w-e2-p2",
+            "labelEn": "Mention quality or price",
+            "keywordsDe": [
+              "qualität",
+              "euro",
+              "billig",
+              "sparen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "aber"
+        ],
+        "modelAnswerDe": "Liebe Lisa! Gestern war ich auf dem großen Flohmarkt und habe eine alte Lampe sehr preiswert gekauft! Sie hat nur zwölf Euro gekostet, und die Qualität ist noch super. So konnte ich viel Geld sparen! Viele Grüße, Tim."
+      },
+      {
+        "id": "a2-03-w-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Ask a friend to buy toiletries before a trip.",
+        "promptDe": "Schreiben Sie eine kurze Bitte an Ihren Partner: Was soll er im Kaufhaus kaufen (Seife, Handtuch, Parfüm)?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-e3-p1",
+            "labelEn": "List toiletries",
+            "keywordsDe": [
+              "seife",
+              "handtuch",
+              "parfüm",
+              "kosmetik",
+              "schere"
+            ]
+          },
+          {
+            "id": "a2-03-w-e3-p2",
+            "labelEn": "Mention shop & time",
+            "keywordsDe": [
+              "kaufhaus",
+              "supermarkt",
+              "einkaufszentrum",
+              "uhr"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "weil",
+          "noch"
+        ],
+        "modelAnswerDe": "Hallo Paul! Gehst du vor achtzehn Uhr noch in das Einkaufszentrum? Bitte kauf dort zwei große Handtücher, gute Seife und eine kleine Schere für unseren Urlaub, weil wir morgen früh fliegen! Danke, Sara."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-03-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Reklamation",
+        "scenarioEn": "Complain to a shop about a defective product.",
+        "promptDe": "Sie haben im Kaufhaus ein Produkt gekauft, aber es geht nicht. Schreiben Sie an den Service: Was ist kaputt? Was möchten Sie (tauschen oder Geld)?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-m1-p1",
+            "labelEn": "State product & defect",
+            "keywordsDe": [
+              "produkt",
+              "gerät",
+              "kaufhaus",
+              "qualität",
+              "kaputt"
+            ]
+          },
+          {
+            "id": "a2-03-w-m1-p2",
+            "labelEn": "Request exchange/service",
+            "keywordsDe": [
+              "tauschen",
+              "service",
+              "geld",
+              "rechnung"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "aber"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Am Montag habe ich in Ihrem Kaufhaus ein neues Gerät gekauft. Leider habe ich zu Hause gesehen, dass die Qualität nicht gut ist und es nicht geht! Deshalb möchte ich morgen zu Ihrem Service kommen und das Produkt tauschen. Ich bringe die Rechnung natürlich mit!"
+      },
+      {
+        "id": "a2-03-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write a short invitation to a concert or festival.",
+        "promptDe": "Am Samstag gibt es ein Konzert oder Festival. Laden Sie Lukas ein: Wer spielt? Was kostet es? Wo treffen Sie sich?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-m2-p1",
+            "labelEn": "Describe event & music",
+            "keywordsDe": [
+              "konzert",
+              "festival",
+              "klavier",
+              "singen",
+              "gruppe"
+            ]
+          },
+          {
+            "id": "a2-03-w-m2-p2",
+            "labelEn": "Give details & invite",
+            "keywordsDe": [
+              "samstag",
+              "uhr",
+              "eintritt",
+              "einladen"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "außerdem",
+          "und",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Lieber Lukas! Am Samstag findet im Garten ein tolles Festival statt! Um neunzehn Uhr spielt eine berühmte Gruppe Klavier und viele bekannte Sänger spielen zusammen. Außerdem ist der Eintritt für Studenten sehr preiswert. Willst du mitkommen? Deshalb schreibe ich dir heute! Viele Grüße, Nina."
+      },
+      {
+        "id": "a2-03-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about how you save money when shopping.",
+        "promptDe": "Sparen beim Einkaufen: Wo kaufen Sie lieber ein (Markt, Supermarkt, Kaufhaus)? Was machen Sie?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-m3-p1",
+            "labelEn": "Mention shopping places",
+            "keywordsDe": [
+              "markt",
+              "supermarkt",
+              "kaufhaus",
+              "flohmarkt"
+            ]
+          },
+          {
+            "id": "a2-03-w-m3-p2",
+            "labelEn": "Explain saving strategy",
+            "keywordsDe": [
+              "sparen",
+              "ausgeben",
+              "preiswert",
+              "qualität",
+              "vergleichen"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "aber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Wenn ich meine Lebensmittel kaufe, gehe ich zuerst auf den Markt, weil das Obst dort oft preiswert und gut ist. Im Supermarkt vergleiche ich immer die Preise, denn so gebe ich nicht zu viel Geld aus! Bei großen Geräten bezahle ich aber lieber etwas mehr, wenn die Qualität wirklich gut ist."
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-03-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Look for a reliable babysitter or neighbor to help in the house.",
+        "promptDe": "Sie suchen jemand für Ihr Kind. Schreiben Sie eine Anzeige: Wer sind Sie? Was muss die Person machen?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-h1-p1",
+            "labelEn": "Describe role & hours",
+            "keywordsDe": [
+              "babysitter",
+              "kind",
+              "stunden",
+              "samstag",
+              "spielen"
+            ]
+          },
+          {
+            "id": "a2-03-w-h1-p2",
+            "labelEn": "Describe ideal person",
+            "keywordsDe": [
+              "freundlich",
+              "nett",
+              "rentner",
+              "student",
+              "pünktlich"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem",
+          "wenn"
+        ],
+        "modelAnswerDe": "Liebe Nachbarn! Ich arbeite als Krankenschwester, deshalb habe ich am Wochenende manchmal Arbeit. Ich suche einen freundlichen Babysitter oder einen netten Rentner, der am Samstag vier Stunden auf meine kleine Tochter aufpasst. Es ist wichtig, dass die Person pünktlich ist und gern mit ihr spielt oder singt. Wenn Sie Interesse haben, rufen Sie mich bitte an!"
+      },
+      {
+        "id": "a2-03-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Discuss hobbies like collecting and swapping things.",
+        "promptDe": "Viele Leute sammeln Dinge. Schreiben Sie Ihre Meinung: Was sammeln die Leute? Warum macht Tauschen Spaß?",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-h2-p1",
+            "labelEn": "Mention collecting & swapping",
+            "keywordsDe": [
+              "sammeln",
+              "tauschen",
+              "austauschen",
+              "dinge",
+              "sachen"
+            ]
+          },
+          {
+            "id": "a2-03-w-h2-p2",
+            "labelEn": "Give opinion & reasons",
+            "keywordsDe": [
+              "spaß",
+              "hobby",
+              "interessant",
+              "weil",
+              "dass"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "außerdem",
+          "aber"
+        ],
+        "modelAnswerDe": "Ich finde es sehr interessant, dass viele Leute alte Sachen wie Briefmarken, Postkarten oder Bücher sammeln! Wenn man dabei in einem Verein ist, kann man die Dinge mit anderen Leuten austauschen und lernt schnell neue Freunde kennen. Außerdem muss man nicht immer viel Geld ausgeben, und das macht wirklich viel Spaß!"
+      },
+      {
+        "id": "a2-03-w-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "scenarioEn": "Explain a problem at the dry cleaner or shop to the manager.",
+        "promptDe": "Die Reinigung hat Ihre Jacke nicht richtig geputzt oder ein Teil fehlt. Schreiben Sie eine freundliche E-Mail.",
+        "requiredPoints": [
+          {
+            "id": "a2-03-w-h3-p1",
+            "labelEn": "Explain problem clearly",
+            "keywordsDe": [
+              "reinigung",
+              "jacke",
+              "schmutzig",
+              "sauber",
+              "service",
+              "leider"
+            ]
+          },
+          {
+            "id": "a2-03-w-h3-p2",
+            "labelEn": "Ask for solution",
+            "keywordsDe": [
+              "tauschen",
+              "noch einmal",
+              "geld",
+              "kostenlos",
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "als",
+          "weil",
+          "dass",
+          "deshalb",
+          "aber"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Als ich gestern meine Jacke aus Ihrer Reinigung geholt habe, habe ich sofort gesehen, dass sie hinten noch schmutzig ist! Ich bin schon lange ein Kunde bei Ihrem Service, aber mit dieser Qualität bin ich leider nicht zufrieden. Deshalb bitte ich Sie, dass Sie die Jacke noch einmal kostenlos sauber putzen!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-03-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about shopping in a department store or supermarket.",
+        "promptDe": "Sprechen Sie über das Thema 'Im Kaufhaus und Supermarkt'.",
+        "cueCards": [
+          "Kaufhaus",
+          "Supermarkt",
+          "preiswert",
+          "Qualität"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention shop",
+            "patternsDe": [
+              "kaufhaus",
+              "supermarkt",
+              "markt",
+              "einkaufszentrum"
+            ]
+          },
+          {
+            "labelEn": "Mention price/quality",
+            "patternsDe": [
+              "preiswert",
+              "qualität",
+              "sparen",
+              "billig"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich kaufe jede Woche im Supermarkt ein, weil die Lebensmittel dort preiswert sind und gute Qualität haben.",
+        "partnerQuestionDe": "Was kaufen Sie lieber auf dem Markt?"
+      },
+      {
+        "id": "a2-03-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about music and concerts.",
+        "promptDe": "Sprechen Sie über 'Klavier, spielen und Konzert'.",
+        "cueCards": [
+          "Klavier",
+          "singen",
+          "Konzert",
+          "Festival"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention music",
+            "patternsDe": [
+              "klavier",
+              "singen",
+              "konzert",
+              "festival"
+            ]
+          },
+          {
+            "labelEn": "Give feeling",
+            "patternsDe": [
+              "spaß",
+              "toll",
+              "gern",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich spiele ein bisschen Klavier, und am Wochenende gehe ich gern auf ein Konzert oder Festival.",
+        "partnerQuestionDe": "Welche Spiele spielen Sie am liebsten?"
+      },
+      {
+        "id": "a2-03-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a salesperson to exchange a broken item.",
+        "promptDe": "Ihr neues Gerät geht nicht. Bitten Sie den Verkäufer um Hilfe.",
+        "cueCards": [
+          "Gerät",
+          "tauschen",
+          "Service",
+          "kaputt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explain problem",
+            "patternsDe": [
+              "gerät",
+              "produkt",
+              "kaputt",
+              "geht"
+            ]
+          },
+          {
+            "labelEn": "Ask to swap",
+            "patternsDe": [
+              "tauschen",
+              "bitte",
+              "neues"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Entschuldigung! Mein neues Gerät ist leider kaputt. Kann ich dieses Produkt bitte beim Service tauschen?",
+        "partnerQuestionDe": "Haben Sie die Rechnung dabei?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-03-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare shopping at a flea market vs. department store.",
+        "promptDe": "Kaufen Sie lieber auf dem Flohmarkt oder im Kaufhaus?",
+        "cueCards": [
+          "Flohmarkt",
+          "Kaufhaus",
+          "preiswert",
+          "Qualität"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare venues",
+            "patternsDe": [
+              "flohmarkt",
+              "kaufhaus"
+            ]
+          },
+          {
+            "labelEn": "Explain preference",
+            "patternsDe": [
+              "preiswert",
+              "qualität",
+              "sparen",
+              "weil",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Auf dem Flohmarkt findet man oft tolle und preiswerte Sachen, aber im Kaufhaus bekommt man beim Service bessere Qualität. Deshalb kaufe ich Kleidung oft auf dem Flohmarkt, aber ein neues Gerät lieber im Geschäft!",
+        "partnerQuestionDe": "Waren Sie schon einmal auf einem großen Flohmarkt?"
+      },
+      {
+        "id": "a2-03-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Talk with a mechanic about your broken car.",
+        "promptDe": "Ihr Auto fährt nicht. Sprechen Sie mit dem Mechaniker in der Werkstatt.",
+        "cueCards": [
+          "Werkstatt",
+          "Mechaniker",
+          "Techniker",
+          "kostet"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explain issue",
+            "patternsDe": [
+              "auto",
+              "werkstatt",
+              "kaputt",
+              "prüfen"
+            ]
+          },
+          {
+            "labelEn": "Ask about cost/time",
+            "patternsDe": [
+              "mechaniker",
+              "techniker",
+              "kostet",
+              "wann",
+              "fertig"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Guten Tag! Mein Auto ist heute Morgen nicht mehr gefahren, deshalb habe ich es in die Werkstatt gebracht! Könnte ein Techniker es prüfen und mir sagen, was die Reparatur kostet?",
+        "partnerQuestionDe": "Wann kann ich mein Auto wieder abholen?"
+      },
+      {
+        "id": "a2-03-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "How can people save money in daily life?",
+        "promptDe": "Was ist der beste Weg, um im Leben Geld zu sparen?",
+        "cueCards": [
+          "sparen",
+          "ausgeben",
+          "Flohmarkt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give saving tip",
+            "patternsDe": [
+              "sparen",
+              "ausgeben",
+              "preiswert",
+              "vergleichen"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "deshalb",
+              "wenn",
+              "man"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Meiner Meinung nach kann man viel sparen, wenn man vor dem Kauf die Preise vergleicht! Außerdem sollte man alte Dinge tauschen oder auf dem Flohmarkt kaufen, ohne immer teure Produkte zu nehmen.",
+        "partnerQuestionDe": "Für welche Dinge geben Sie gern mehr Geld aus?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-03-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a great festival or concert you attended.",
+        "promptDe": "Erzählen Sie: Wann waren Sie auf einem Konzert oder Festival? Wer hat gespielt? Wie hat es Ihnen gefallen?",
+        "cueCards": [
+          "Konzert",
+          "Festival",
+          "singen",
+          "toll"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past narrative in Perfekt",
+            "patternsDe": [
+              "gewesen",
+              "gespielt",
+              "gesungen",
+              "gefallen"
+            ]
+          },
+          {
+            "labelEn": "Use A2 connectors",
+            "patternsDe": [
+              "weil",
+              "außerdem",
+              "zuerst",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Letzten Sommer war ich mit Freunden auf einem großen Festival! Zuerst hat ein Musiker wunderbar Klavier gespielt, und später haben alle Leute laut zusammen gesungen! Außerdem war das Essen dort sehr preiswert. Es hat mir total gut gefallen, deshalb gehe ich nächstes Jahr wieder hin!",
+        "partnerQuestionDe": "Welchen bekannten Sänger möchten Sie einmal im Konzert sehen?"
+      },
+      {
+        "id": "a2-03-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Arrange chores and errands for the weekend.",
+        "promptDe": "Planen Sie den Samstag: Wer geht in den Supermarkt, wer zur Reinigung, und wer bringt das Auto in die Werkstatt?",
+        "cueCards": [
+          "Supermarkt",
+          "Reinigung",
+          "Werkstatt",
+          "tauschen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Assign errands",
+            "patternsDe": [
+              "supermarkt",
+              "reinigung",
+              "werkstatt",
+              "geld wechseln?"
+            ]
+          },
+          {
+            "labelEn": "Structure logically",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "weil",
+              "könnten",
+              "ich"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Am Samstag haben wir viel zu tun! Zuerst bringe ich das Auto zum Mechaniker in die Werkstatt, und außerdem hole ich meine Jacke aus der Reinigung. Könntest du in den Supermarkt gehen und Seife und Obst kaufen, weil wir keine Zeit verlieren dürfen?",
+        "partnerQuestionDe": "Treffen wir uns um zwölf Uhr im Einkaufszentrum zum Essen?"
+      },
+      {
+        "id": "a2-03-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss quality vs. low price when buying devices.",
+        "promptDe": "Billig kaufen oder mehr für Qualität ausgeben? Was denken Sie?",
+        "cueCards": [
+          "Qualität",
+          "Gerät",
+          "preiswert",
+          "ausgeben"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Weigh quality vs price",
+            "patternsDe": [
+              "qualität",
+              "gerät",
+              "preiswert",
+              "ausgeben",
+              "sparen"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "dass",
+              "aber",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich glaube, dass billige Geräte oft schnell kaputt gehen und man dann zweimal bezahlt! Deshalb gebe ich bei großen Sachen lieber mehr Geld für gute Qualität aus, weil sie viele Jahre halten.",
+        "partnerQuestionDe": "Welches Gerät benutzen Sie zu Hause jeden Tag?"
+      }
+    ]
+  }
+}

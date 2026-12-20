@@ -1,0 +1,4625 @@
+{
+  "id": "a2-c5",
+  "level": "A2",
+  "kind": "concept",
+  "order": 5,
+  "titleDe": "Konzept 5: Komparativ & Superlativ",
+  "titleEn": "Comparisons (als / wie)",
+  "description": "Comparative and superlative forms (schneller, am schnellsten) with als and wie.",
+  "goetheFocus": "so ... wie, -er + als, am ...-sten & irregular comparisons",
+  "vocab": [
+    {
+      "id": "v-a2-c5-001",
+      "article": "",
+      "word": "als",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "than / when / as",
+      "exampleDe": "Wir arbeiten als in Berlin.",
+      "exampleEn": "We work (than / when / as) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "als"
+    },
+    {
+      "id": "v-a2-c5-002",
+      "article": "",
+      "word": "anders",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "different / differently",
+      "exampleDe": "Wir arbeiten anders in Berlin.",
+      "exampleEn": "We work (different / differently) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "anders"
+    },
+    {
+      "id": "v-a2-c5-003",
+      "article": "das",
+      "word": "Gegenteil",
+      "plural": "die Gegenteile",
+      "partOfSpeech": "Nomen",
+      "english": "opposite",
+      "exampleDe": "Paul findet das Gegenteil gut.",
+      "exampleEn": "Paul thinks the opposite is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Gegenteil"
+    },
+    {
+      "id": "v-a2-c5-004",
+      "article": "der",
+      "word": "Unterschied",
+      "plural": "die Unterschiede",
+      "partOfSpeech": "Nomen",
+      "english": "difference",
+      "exampleDe": "Ich habe einen Unterschied.",
+      "exampleEn": "I have difference.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Unterschied"
+    },
+    {
+      "id": "v-a2-c5-005",
+      "article": "",
+      "word": "vergleichen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to compare",
+      "exampleDe": "Paul und Anna vergleichen oft.",
+      "exampleEn": "Paul and Anna often compare.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "vergleichen"
+    },
+    {
+      "id": "v-a2-c5-006",
+      "article": "",
+      "word": "verschieden",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "different / various",
+      "exampleDe": "Das ist sehr verschieden.",
+      "exampleEn": "That is very different / various.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "verschieden"
+    },
+    {
+      "id": "v-a2-c5-007",
+      "article": "",
+      "word": "ganz",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "whole / quite",
+      "exampleDe": "Mein Freund ist ganz.",
+      "exampleEn": "My friend is whole / quite.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "ganz"
+    },
+    {
+      "id": "v-a2-c5-008",
+      "article": "",
+      "word": "genau",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "exact / exactly",
+      "exampleDe": "Mein Freund ist genau.",
+      "exampleEn": "My friend is exact / exactly.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "genau"
+    },
+    {
+      "id": "v-a2-c5-009",
+      "article": "",
+      "word": "genug",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "enough",
+      "exampleDe": "Wir arbeiten genug in Berlin.",
+      "exampleEn": "We work (enough) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "genug"
+    },
+    {
+      "id": "v-a2-c5-010",
+      "article": "",
+      "word": "fast",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "almost",
+      "exampleDe": "Wir arbeiten fast in Berlin.",
+      "exampleEn": "We work (almost) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "fast"
+    },
+    {
+      "id": "v-a2-c5-011",
+      "article": "",
+      "word": "mindestens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at least",
+      "exampleDe": "Wir arbeiten mindestens in Berlin.",
+      "exampleEn": "We work (at least) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "mindestens"
+    },
+    {
+      "id": "v-a2-c5-012",
+      "article": "",
+      "word": "wenigstens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at least (consolation)",
+      "exampleDe": "Wir arbeiten wenigstens in Berlin.",
+      "exampleEn": "We work (at least (consolation)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "wenigstens"
+    },
+    {
+      "id": "v-a2-c5-013",
+      "article": "",
+      "word": "besonders",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "especially",
+      "exampleDe": "Wir arbeiten besonders in Berlin.",
+      "exampleEn": "We work (especially) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "besonders"
+    },
+    {
+      "id": "v-a2-c5-014",
+      "article": "",
+      "word": "sogar",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "even",
+      "exampleDe": "Wir arbeiten sogar in Berlin.",
+      "exampleEn": "We work (even) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "sogar"
+    },
+    {
+      "id": "v-a2-c5-015",
+      "article": "",
+      "word": "total",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "totally",
+      "exampleDe": "Es ist total.",
+      "exampleEn": "It is totally.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "total"
+    },
+    {
+      "id": "v-a2-c5-016",
+      "article": "",
+      "word": "super",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "super / great",
+      "exampleDe": "Das ist sehr super.",
+      "exampleEn": "That is very super / great.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "super"
+    },
+    {
+      "id": "v-a2-c5-017",
+      "article": "",
+      "word": "toll",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "great / terrific",
+      "exampleDe": "Mein Freund ist toll.",
+      "exampleEn": "My friend is great / terrific.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "toll"
+    },
+    {
+      "id": "v-a2-c5-018",
+      "article": "",
+      "word": "fantastisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "fantastic",
+      "exampleDe": "Mein Freund ist fantastisch.",
+      "exampleEn": "My friend is fantastic.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "fantastisch"
+    },
+    {
+      "id": "v-a2-c5-019",
+      "article": "",
+      "word": "stark",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "strong",
+      "exampleDe": "Das Zimmer ist stark.",
+      "exampleEn": "The room is strong.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "stark"
+    },
+    {
+      "id": "v-a2-c5-020",
+      "article": "",
+      "word": "schwach",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "weak",
+      "exampleDe": "Es ist schwach.",
+      "exampleEn": "It is weak.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "schwach"
+    },
+    {
+      "id": "v-a2-c5-021",
+      "article": "",
+      "word": "hart",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "hard",
+      "exampleDe": "Das ist sehr hart.",
+      "exampleEn": "That is very hard.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "hart"
+    },
+    {
+      "id": "v-a2-c5-022",
+      "article": "",
+      "word": "weich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "soft",
+      "exampleDe": "Mein Freund ist weich.",
+      "exampleEn": "My friend is soft.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "weich"
+    },
+    {
+      "id": "v-a2-c5-023",
+      "article": "",
+      "word": "dick",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "thick / fat",
+      "exampleDe": "Mein Freund ist dick.",
+      "exampleEn": "My friend is thick / fat.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "dick"
+    },
+    {
+      "id": "v-a2-c5-024",
+      "article": "",
+      "word": "dünn",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "thin",
+      "exampleDe": "Das Zimmer ist dünn.",
+      "exampleEn": "The room is thin.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "dünn"
+    },
+    {
+      "id": "v-a2-c5-025",
+      "article": "",
+      "word": "tief",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "deep",
+      "exampleDe": "Es ist tief.",
+      "exampleEn": "It is deep.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "tief"
+    },
+    {
+      "id": "v-a2-c5-026",
+      "article": "",
+      "word": "voll",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "full",
+      "exampleDe": "Das ist sehr voll.",
+      "exampleEn": "That is very full.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "voll"
+    },
+    {
+      "id": "v-a2-c5-027",
+      "article": "",
+      "word": "leer",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "empty",
+      "exampleDe": "Mein Freund ist leer.",
+      "exampleEn": "My friend is empty.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "leer"
+    },
+    {
+      "id": "v-a2-c5-028",
+      "article": "",
+      "word": "rund",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "round / approximately",
+      "exampleDe": "Mein Freund ist rund.",
+      "exampleEn": "My friend is round / approximately.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "rund"
+    },
+    {
+      "id": "v-a2-c5-029",
+      "article": "",
+      "word": "eng",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "tight / narrow",
+      "exampleDe": "Das Zimmer ist eng.",
+      "exampleEn": "The room is tight / narrow.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "eng"
+    },
+    {
+      "id": "v-a2-c5-030",
+      "article": "",
+      "word": "bunt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "colorful",
+      "exampleDe": "Es ist bunt.",
+      "exampleEn": "It is colorful.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "bunt"
+    },
+    {
+      "id": "v-a2-c5-031",
+      "article": "",
+      "word": "verpassen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to miss (train/chance)",
+      "exampleDe": "Wir verpassen heute.",
+      "exampleEn": "We miss (train/chance) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "verpassen"
+    },
+    {
+      "id": "v-a2-c5-032",
+      "article": "",
+      "word": "erreichen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to reach / catch",
+      "exampleDe": "Paul und Anna erreichen oft.",
+      "exampleEn": "Paul and Anna often reach / catch.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "erreichen"
+    },
+    {
+      "id": "v-a2-c5-033",
+      "article": "",
+      "word": "bewölkt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "cloudy",
+      "exampleDe": "Mein Freund ist bewölkt.",
+      "exampleEn": "My friend is cloudy.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "bewölkt"
+    },
+    {
+      "id": "v-a2-c5-034",
+      "article": "das",
+      "word": "Gewitter",
+      "plural": "die Gewitter",
+      "partOfSpeech": "Nomen",
+      "english": "thunderstorm",
+      "exampleDe": "Wir sprechen über das Gewitter.",
+      "exampleEn": "We are talking about the thunderstorm.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Gewitter"
+    },
+    {
+      "id": "v-a2-c5-035",
+      "article": "der",
+      "word": "Schnee",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "snow",
+      "exampleDe": "Paul findet den Schnee gut.",
+      "exampleEn": "Paul thinks the snow is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Schnee"
+    },
+    {
+      "id": "v-a2-c5-036",
+      "article": "",
+      "word": "schneien",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to snow",
+      "exampleDe": "Ich schneie gern.",
+      "exampleEn": "I like to snow.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schneie"
+    },
+    {
+      "id": "v-a2-c5-037",
+      "article": "der",
+      "word": "Schirm",
+      "plural": "die Schirme",
+      "partOfSpeech": "Nomen",
+      "english": "umbrella",
+      "exampleDe": "Der Schirm ist sehr wichtig.",
+      "exampleEn": "The umbrella is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Schirm"
+    },
+    {
+      "id": "v-a2-c5-038",
+      "article": "",
+      "word": "sonnig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "sunny",
+      "exampleDe": "Mein Freund ist sonnig.",
+      "exampleEn": "My friend is sunny.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "sonnig"
+    },
+    {
+      "id": "v-a2-c5-039",
+      "article": "",
+      "word": "windig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "windy",
+      "exampleDe": "Das Zimmer ist windig.",
+      "exampleEn": "The room is windy.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "windig"
+    },
+    {
+      "id": "v-a2-c5-040",
+      "article": "",
+      "word": "neblig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "foggy",
+      "exampleDe": "Es ist neblig.",
+      "exampleEn": "It is foggy.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "neblig"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-c5-t1",
+      "tier": "easy",
+      "english": "Paul is faster than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist schneller als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'schneller als'.",
+      "keyGrammarPoint": "Komparativ: schneller als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t2",
+      "tier": "easy",
+      "english": "Anna is as fast as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so schnell wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-019",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t3",
+      "tier": "easy",
+      "english": "Berlin is the fastest.",
+      "acceptedAnswers": [
+        "Berlin ist am schnellsten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am schnellsten'.",
+      "keyGrammarPoint": "Superlativ: am schnellsten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t4",
+      "tier": "easy",
+      "english": "This house is faster than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist schneller als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'schneller als'.",
+      "keyGrammarPoint": "Komparativ: schneller als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t5",
+      "tier": "easy",
+      "english": "Summer is faster than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist schneller als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'schneller als'.",
+      "keyGrammarPoint": "Komparativ: schneller",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t6",
+      "tier": "easy",
+      "english": "Paul is slower than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist langsamer als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'langsamer als'.",
+      "keyGrammarPoint": "Komparativ: langsamer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t7",
+      "tier": "easy",
+      "english": "Anna is as slow as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so langsam wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-020",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t8",
+      "tier": "easy",
+      "english": "Berlin is the slowest.",
+      "acceptedAnswers": [
+        "Berlin ist am langsamsten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am langsamsten'.",
+      "keyGrammarPoint": "Superlativ: am langsamsten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t9",
+      "tier": "easy",
+      "english": "This house is slower than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist langsamer als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'langsamer als'.",
+      "keyGrammarPoint": "Komparativ: langsamer als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t10",
+      "tier": "easy",
+      "english": "Summer is slower than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist langsamer als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'langsamer als'.",
+      "keyGrammarPoint": "Komparativ: langsamer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t11",
+      "tier": "easy",
+      "english": "Paul is bigger than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist größer als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'größer als'.",
+      "keyGrammarPoint": "Komparativ: größer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t12",
+      "tier": "easy",
+      "english": "Anna is as big as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so groß wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-014",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t13",
+      "tier": "easy",
+      "english": "Berlin is the biggest.",
+      "acceptedAnswers": [
+        "Berlin ist am größten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am größten'.",
+      "keyGrammarPoint": "Superlativ: am größten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-014"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t14",
+      "tier": "easy",
+      "english": "This house is bigger than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist größer als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'größer als'.",
+      "keyGrammarPoint": "Komparativ: größer als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t15",
+      "tier": "easy",
+      "english": "Summer is bigger than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist größer als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'größer als'.",
+      "keyGrammarPoint": "Komparativ: größer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t16",
+      "tier": "easy",
+      "english": "Paul is smaller than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist kleiner als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'kleiner als'.",
+      "keyGrammarPoint": "Komparativ: kleiner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-015",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t17",
+      "tier": "easy",
+      "english": "Anna is as small as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so klein wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-015",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t18",
+      "tier": "easy",
+      "english": "Berlin is the smallest.",
+      "acceptedAnswers": [
+        "Berlin ist am kleinsten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am kleinsten'.",
+      "keyGrammarPoint": "Superlativ: am kleinsten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t19",
+      "tier": "easy",
+      "english": "This house is smaller than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist kleiner als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'kleiner als'.",
+      "keyGrammarPoint": "Komparativ: kleiner als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-015",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t20",
+      "tier": "easy",
+      "english": "Summer is smaller than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist kleiner als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'kleiner als'.",
+      "keyGrammarPoint": "Komparativ: kleiner",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-015",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t21",
+      "tier": "easy",
+      "english": "Paul is older than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist älter als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'älter als'.",
+      "keyGrammarPoint": "Komparativ: älter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-012",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t22",
+      "tier": "easy",
+      "english": "Anna is as old as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so alt wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-012",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t23",
+      "tier": "easy",
+      "english": "Berlin is the oldest.",
+      "acceptedAnswers": [
+        "Berlin ist am ältesten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am ältesten'.",
+      "keyGrammarPoint": "Superlativ: am ältesten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-012"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t24",
+      "tier": "easy",
+      "english": "This house is older than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist älter als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'älter als'.",
+      "keyGrammarPoint": "Komparativ: älter als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-012",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t25",
+      "tier": "easy",
+      "english": "Summer is older than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist älter als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'älter als'.",
+      "keyGrammarPoint": "Komparativ: älter",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-012",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t26",
+      "tier": "easy",
+      "english": "Paul is younger than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist jünger als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'jünger als'.",
+      "keyGrammarPoint": "Komparativ: jünger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t27",
+      "tier": "easy",
+      "english": "Anna is as young as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so jung wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-013",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t28",
+      "tier": "easy",
+      "english": "Berlin is the youngest.",
+      "acceptedAnswers": [
+        "Berlin ist am jüngsten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am jüngsten'.",
+      "keyGrammarPoint": "Superlativ: am jüngsten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t29",
+      "tier": "easy",
+      "english": "This house is younger than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist jünger als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'jünger als'.",
+      "keyGrammarPoint": "Komparativ: jünger als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t30",
+      "tier": "easy",
+      "english": "Summer is younger than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist jünger als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'jünger als'.",
+      "keyGrammarPoint": "Komparativ: jünger",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t31",
+      "tier": "easy",
+      "english": "Paul is warmer than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist wärmer als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'wärmer als'.",
+      "keyGrammarPoint": "Komparativ: wärmer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a2-c3-034",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t32",
+      "tier": "easy",
+      "english": "Anna is as warm as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so warm wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a2-c3-034",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t33",
+      "tier": "easy",
+      "english": "Berlin is the warmest.",
+      "acceptedAnswers": [
+        "Berlin ist am wärmsten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am wärmsten'.",
+      "keyGrammarPoint": "Superlativ: am wärmsten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a2-c3-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t34",
+      "tier": "easy",
+      "english": "This house is warmer than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist wärmer als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'wärmer als'.",
+      "keyGrammarPoint": "Komparativ: wärmer als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a2-c3-034",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t35",
+      "tier": "easy",
+      "english": "Summer is warmer than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist wärmer als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'wärmer als'.",
+      "keyGrammarPoint": "Komparativ: wärmer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a2-c3-034",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t36",
+      "tier": "easy",
+      "english": "Paul is colder than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist kälter als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'kälter als'.",
+      "keyGrammarPoint": "Komparativ: kälter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a2-c3-036",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t37",
+      "tier": "easy",
+      "english": "Anna is as cold as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so kalt wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a2-c3-036",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t38",
+      "tier": "easy",
+      "english": "Berlin is the coldest.",
+      "acceptedAnswers": [
+        "Berlin ist am kältesten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am kältesten'.",
+      "keyGrammarPoint": "Superlativ: am kältesten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a2-c3-036"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t39",
+      "tier": "easy",
+      "english": "This house is colder than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist kälter als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'kälter als'.",
+      "keyGrammarPoint": "Komparativ: kälter als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a2-c3-036",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t40",
+      "tier": "easy",
+      "english": "Summer is colder than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist kälter als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'kälter als'.",
+      "keyGrammarPoint": "Komparativ: kälter",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a2-c3-036",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t41",
+      "tier": "easy",
+      "english": "Paul is longer than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist länger als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'länger als'.",
+      "keyGrammarPoint": "Komparativ: länger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-016",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t42",
+      "tier": "easy",
+      "english": "Anna is as long as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so lang wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-016",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t43",
+      "tier": "easy",
+      "english": "Berlin is the longest.",
+      "acceptedAnswers": [
+        "Berlin ist am längsten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am längsten'.",
+      "keyGrammarPoint": "Superlativ: am längsten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t44",
+      "tier": "easy",
+      "english": "This house is longer than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist länger als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'länger als'.",
+      "keyGrammarPoint": "Komparativ: länger als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-016",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t45",
+      "tier": "easy",
+      "english": "Summer is longer than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist länger als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'länger als'.",
+      "keyGrammarPoint": "Komparativ: länger",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-016",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t46",
+      "tier": "easy",
+      "english": "Paul is shorter than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist kürzer als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'kürzer als'.",
+      "keyGrammarPoint": "Komparativ: kürzer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-018",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t47",
+      "tier": "easy",
+      "english": "Anna is as short as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so kurz wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a1-c8-018",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t48",
+      "tier": "easy",
+      "english": "Berlin is the shortest.",
+      "acceptedAnswers": [
+        "Berlin ist am kürzesten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am kürzesten'.",
+      "keyGrammarPoint": "Superlativ: am kürzesten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t49",
+      "tier": "easy",
+      "english": "This house is shorter than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist kürzer als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'kürzer als'.",
+      "keyGrammarPoint": "Komparativ: kürzer als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c8-018",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t50",
+      "tier": "easy",
+      "english": "Summer is shorter than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist kürzer als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'kürzer als'.",
+      "keyGrammarPoint": "Komparativ: kürzer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a1-c8-018",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t51",
+      "tier": "easy",
+      "english": "Paul is stronger than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist stärker als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'stärker als'.",
+      "keyGrammarPoint": "Komparativ: stärker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a2-c5-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t52",
+      "tier": "easy",
+      "english": "Anna is as strong as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so stark wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a2-c5-019",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t53",
+      "tier": "easy",
+      "english": "Berlin is the strongest.",
+      "acceptedAnswers": [
+        "Berlin ist am stärksten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am stärksten'.",
+      "keyGrammarPoint": "Superlativ: am stärksten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a2-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t54",
+      "tier": "easy",
+      "english": "This house is stronger than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist stärker als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'stärker als'.",
+      "keyGrammarPoint": "Komparativ: stärker als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a2-c5-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t55",
+      "tier": "easy",
+      "english": "Summer is stronger than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist stärker als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'stärker als'.",
+      "keyGrammarPoint": "Komparativ: stärker",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a2-c5-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t56",
+      "tier": "easy",
+      "english": "Paul is weaker than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist schwächer als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'schwächer als'.",
+      "keyGrammarPoint": "Komparativ: schwächer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a2-c5-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t57",
+      "tier": "easy",
+      "english": "Anna is as weak as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so schwach wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a2-c5-020",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t58",
+      "tier": "easy",
+      "english": "Berlin is the weakest.",
+      "acceptedAnswers": [
+        "Berlin ist am schwächsten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am schwächsten'.",
+      "keyGrammarPoint": "Superlativ: am schwächsten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a2-c5-020"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t59",
+      "tier": "easy",
+      "english": "This house is weaker than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist schwächer als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'schwächer als'.",
+      "keyGrammarPoint": "Komparativ: schwächer als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a2-c5-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t60",
+      "tier": "easy",
+      "english": "Summer is weaker than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist schwächer als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'schwächer als'.",
+      "keyGrammarPoint": "Komparativ: schwächer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a2-c5-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t61",
+      "tier": "easy",
+      "english": "Paul is thicker than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist dicker als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'dicker als'.",
+      "keyGrammarPoint": "Komparativ: dicker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a2-c5-023",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t62",
+      "tier": "easy",
+      "english": "Anna is as thick as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so dick wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a2-c5-023",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t63",
+      "tier": "easy",
+      "english": "Berlin is the thickest.",
+      "acceptedAnswers": [
+        "Berlin ist am dicksten."
+      ],
+      "grammarHint": "Predicative superlative uses 'am ...-sten': 'am dicksten'.",
+      "keyGrammarPoint": "Superlativ: am dicksten",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a2-c5-023"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t64",
+      "tier": "easy",
+      "english": "This house is thicker than the hotel.",
+      "acceptedAnswers": [
+        "Dieses Haus ist dicker als das Hotel."
+      ],
+      "grammarHint": "Compare two things with 'dicker als'.",
+      "keyGrammarPoint": "Komparativ: dicker als",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a2-c5-023",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t65",
+      "tier": "easy",
+      "english": "Summer is thicker than winter.",
+      "acceptedAnswers": [
+        "Der Sommer ist dicker als der Winter."
+      ],
+      "grammarHint": "Comparative with seasons: 'dicker als'.",
+      "keyGrammarPoint": "Komparativ: dicker",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-09-010",
+        "v-a1-c1-037",
+        "v-a2-c5-023",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t66",
+      "tier": "easy",
+      "english": "Paul is thinner than Lukas.",
+      "acceptedAnswers": [
+        "Paul ist dünner als Lukas."
+      ],
+      "grammarHint": "Comparative uses '-er' + 'als': 'dünner als'.",
+      "keyGrammarPoint": "Komparativ: dünner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a2-c5-024",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t67",
+      "tier": "easy",
+      "english": "Anna is as thin as Lisa.",
+      "acceptedAnswers": [
+        "Anna ist so dünn wie Lisa."
+      ],
+      "grammarHint": "Equal comparisons use 'so ... wie'.",
+      "keyGrammarPoint": "Positiv: so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c7-032",
+        "v-a2-c5-024",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t68",
+      "tier": "intermediate",
+      "english": "Is the table faster than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch schneller als das Bett?"
+      ],
+      "grammarHint": "Use 'schneller als' in comparison questions.",
+      "keyGrammarPoint": "Question: schneller als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t69",
+      "tier": "intermediate",
+      "english": "Is the table slower than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch langsamer als das Bett?"
+      ],
+      "grammarHint": "Use 'langsamer als' in comparison questions.",
+      "keyGrammarPoint": "Question: langsamer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t70",
+      "tier": "intermediate",
+      "english": "Is the table bigger than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch größer als das Bett?"
+      ],
+      "grammarHint": "Use 'größer als' in comparison questions.",
+      "keyGrammarPoint": "Question: größer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t71",
+      "tier": "intermediate",
+      "english": "Is the table smaller than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch kleiner als das Bett?"
+      ],
+      "grammarHint": "Use 'kleiner als' in comparison questions.",
+      "keyGrammarPoint": "Question: kleiner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-015",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t72",
+      "tier": "intermediate",
+      "english": "Is the table older than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch älter als das Bett?"
+      ],
+      "grammarHint": "Use 'älter als' in comparison questions.",
+      "keyGrammarPoint": "Question: älter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-012",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t73",
+      "tier": "intermediate",
+      "english": "Is the table younger than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch jünger als das Bett?"
+      ],
+      "grammarHint": "Use 'jünger als' in comparison questions.",
+      "keyGrammarPoint": "Question: jünger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t74",
+      "tier": "intermediate",
+      "english": "Is the table warmer than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch wärmer als das Bett?"
+      ],
+      "grammarHint": "Use 'wärmer als' in comparison questions.",
+      "keyGrammarPoint": "Question: wärmer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a2-c3-034",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t75",
+      "tier": "intermediate",
+      "english": "Is the table colder than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch kälter als das Bett?"
+      ],
+      "grammarHint": "Use 'kälter als' in comparison questions.",
+      "keyGrammarPoint": "Question: kälter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a2-c3-036",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t76",
+      "tier": "intermediate",
+      "english": "Is the table longer than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch länger als das Bett?"
+      ],
+      "grammarHint": "Use 'länger als' in comparison questions.",
+      "keyGrammarPoint": "Question: länger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-016",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t77",
+      "tier": "intermediate",
+      "english": "Is the table shorter than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch kürzer als das Bett?"
+      ],
+      "grammarHint": "Use 'kürzer als' in comparison questions.",
+      "keyGrammarPoint": "Question: kürzer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c8-018",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t78",
+      "tier": "intermediate",
+      "english": "Is the table stronger than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch stärker als das Bett?"
+      ],
+      "grammarHint": "Use 'stärker als' in comparison questions.",
+      "keyGrammarPoint": "Question: stärker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a2-c5-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t79",
+      "tier": "intermediate",
+      "english": "Is the table weaker than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch schwächer als das Bett?"
+      ],
+      "grammarHint": "Use 'schwächer als' in comparison questions.",
+      "keyGrammarPoint": "Question: schwächer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a2-c5-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t80",
+      "tier": "intermediate",
+      "english": "Is the table thicker than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch dicker als das Bett?"
+      ],
+      "grammarHint": "Use 'dicker als' in comparison questions.",
+      "keyGrammarPoint": "Question: dicker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a2-c5-023",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t81",
+      "tier": "intermediate",
+      "english": "Is the table thinner than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch dünner als das Bett?"
+      ],
+      "grammarHint": "Use 'dünner als' in comparison questions.",
+      "keyGrammarPoint": "Question: dünner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a2-c5-024",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t82",
+      "tier": "intermediate",
+      "english": "Is the table deeper than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch tiefer als das Bett?"
+      ],
+      "grammarHint": "Use 'tiefer als' in comparison questions.",
+      "keyGrammarPoint": "Question: tiefer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a2-c5-025",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t83",
+      "tier": "intermediate",
+      "english": "Is the table cheaper than the bed?",
+      "acceptedAnswers": [
+        "Ist der Tisch billiger als das Bett?"
+      ],
+      "grammarHint": "Use 'billiger als' in comparison questions.",
+      "keyGrammarPoint": "Question: billiger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-03-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t84",
+      "tier": "intermediate",
+      "english": "Is the jacket faster than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke schneller als der Schuh?"
+      ],
+      "grammarHint": "Use 'schneller als' in comparison questions.",
+      "keyGrammarPoint": "Question: schneller als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t85",
+      "tier": "intermediate",
+      "english": "Is the jacket slower than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke langsamer als der Schuh?"
+      ],
+      "grammarHint": "Use 'langsamer als' in comparison questions.",
+      "keyGrammarPoint": "Question: langsamer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t86",
+      "tier": "intermediate",
+      "english": "Is the jacket bigger than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke größer als der Schuh?"
+      ],
+      "grammarHint": "Use 'größer als' in comparison questions.",
+      "keyGrammarPoint": "Question: größer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t87",
+      "tier": "intermediate",
+      "english": "Is the jacket smaller than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke kleiner als der Schuh?"
+      ],
+      "grammarHint": "Use 'kleiner als' in comparison questions.",
+      "keyGrammarPoint": "Question: kleiner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-015",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t88",
+      "tier": "intermediate",
+      "english": "Is the jacket older than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke älter als der Schuh?"
+      ],
+      "grammarHint": "Use 'älter als' in comparison questions.",
+      "keyGrammarPoint": "Question: älter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-012",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t89",
+      "tier": "intermediate",
+      "english": "Is the jacket younger than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke jünger als der Schuh?"
+      ],
+      "grammarHint": "Use 'jünger als' in comparison questions.",
+      "keyGrammarPoint": "Question: jünger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t90",
+      "tier": "intermediate",
+      "english": "Is the jacket warmer than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke wärmer als der Schuh?"
+      ],
+      "grammarHint": "Use 'wärmer als' in comparison questions.",
+      "keyGrammarPoint": "Question: wärmer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a2-c3-034",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t91",
+      "tier": "intermediate",
+      "english": "Is the jacket colder than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke kälter als der Schuh?"
+      ],
+      "grammarHint": "Use 'kälter als' in comparison questions.",
+      "keyGrammarPoint": "Question: kälter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a2-c3-036",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t92",
+      "tier": "intermediate",
+      "english": "Is the jacket longer than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke länger als der Schuh?"
+      ],
+      "grammarHint": "Use 'länger als' in comparison questions.",
+      "keyGrammarPoint": "Question: länger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-016",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t93",
+      "tier": "intermediate",
+      "english": "Is the jacket shorter than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke kürzer als der Schuh?"
+      ],
+      "grammarHint": "Use 'kürzer als' in comparison questions.",
+      "keyGrammarPoint": "Question: kürzer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c8-018",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t94",
+      "tier": "intermediate",
+      "english": "Is the jacket stronger than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke stärker als der Schuh?"
+      ],
+      "grammarHint": "Use 'stärker als' in comparison questions.",
+      "keyGrammarPoint": "Question: stärker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a2-c5-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t95",
+      "tier": "intermediate",
+      "english": "Is the jacket weaker than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke schwächer als der Schuh?"
+      ],
+      "grammarHint": "Use 'schwächer als' in comparison questions.",
+      "keyGrammarPoint": "Question: schwächer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a2-c5-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t96",
+      "tier": "intermediate",
+      "english": "Is the jacket thicker than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke dicker als der Schuh?"
+      ],
+      "grammarHint": "Use 'dicker als' in comparison questions.",
+      "keyGrammarPoint": "Question: dicker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a2-c5-023",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t97",
+      "tier": "intermediate",
+      "english": "Is the jacket thinner than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke dünner als der Schuh?"
+      ],
+      "grammarHint": "Use 'dünner als' in comparison questions.",
+      "keyGrammarPoint": "Question: dünner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a2-c5-024",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t98",
+      "tier": "intermediate",
+      "english": "Is the jacket deeper than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke tiefer als der Schuh?"
+      ],
+      "grammarHint": "Use 'tiefer als' in comparison questions.",
+      "keyGrammarPoint": "Question: tiefer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a2-c5-025",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t99",
+      "tier": "intermediate",
+      "english": "Is the jacket cheaper than the shoe?",
+      "acceptedAnswers": [
+        "Ist die Jacke billiger als der Schuh?"
+      ],
+      "grammarHint": "Use 'billiger als' in comparison questions.",
+      "keyGrammarPoint": "Question: billiger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-03-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t100",
+      "tier": "intermediate",
+      "english": "Is the train faster than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug schneller als der Bus?"
+      ],
+      "grammarHint": "Use 'schneller als' in comparison questions.",
+      "keyGrammarPoint": "Question: schneller als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t101",
+      "tier": "intermediate",
+      "english": "Is the train slower than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug langsamer als der Bus?"
+      ],
+      "grammarHint": "Use 'langsamer als' in comparison questions.",
+      "keyGrammarPoint": "Question: langsamer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t102",
+      "tier": "intermediate",
+      "english": "Is the train bigger than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug größer als der Bus?"
+      ],
+      "grammarHint": "Use 'größer als' in comparison questions.",
+      "keyGrammarPoint": "Question: größer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t103",
+      "tier": "intermediate",
+      "english": "Is the train smaller than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug kleiner als der Bus?"
+      ],
+      "grammarHint": "Use 'kleiner als' in comparison questions.",
+      "keyGrammarPoint": "Question: kleiner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-015",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t104",
+      "tier": "intermediate",
+      "english": "Is the train older than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug älter als der Bus?"
+      ],
+      "grammarHint": "Use 'älter als' in comparison questions.",
+      "keyGrammarPoint": "Question: älter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-012",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t105",
+      "tier": "intermediate",
+      "english": "Is the train younger than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug jünger als der Bus?"
+      ],
+      "grammarHint": "Use 'jünger als' in comparison questions.",
+      "keyGrammarPoint": "Question: jünger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t106",
+      "tier": "intermediate",
+      "english": "Is the train warmer than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug wärmer als der Bus?"
+      ],
+      "grammarHint": "Use 'wärmer als' in comparison questions.",
+      "keyGrammarPoint": "Question: wärmer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a2-c3-034",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t107",
+      "tier": "intermediate",
+      "english": "Is the train colder than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug kälter als der Bus?"
+      ],
+      "grammarHint": "Use 'kälter als' in comparison questions.",
+      "keyGrammarPoint": "Question: kälter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a2-c3-036",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t108",
+      "tier": "intermediate",
+      "english": "Is the train longer than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug länger als der Bus?"
+      ],
+      "grammarHint": "Use 'länger als' in comparison questions.",
+      "keyGrammarPoint": "Question: länger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-016",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t109",
+      "tier": "intermediate",
+      "english": "Is the train shorter than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug kürzer als der Bus?"
+      ],
+      "grammarHint": "Use 'kürzer als' in comparison questions.",
+      "keyGrammarPoint": "Question: kürzer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c8-018",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t110",
+      "tier": "intermediate",
+      "english": "Is the train stronger than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug stärker als der Bus?"
+      ],
+      "grammarHint": "Use 'stärker als' in comparison questions.",
+      "keyGrammarPoint": "Question: stärker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a2-c5-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t111",
+      "tier": "intermediate",
+      "english": "Is the train weaker than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug schwächer als der Bus?"
+      ],
+      "grammarHint": "Use 'schwächer als' in comparison questions.",
+      "keyGrammarPoint": "Question: schwächer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a2-c5-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t112",
+      "tier": "intermediate",
+      "english": "Is the train thicker than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug dicker als der Bus?"
+      ],
+      "grammarHint": "Use 'dicker als' in comparison questions.",
+      "keyGrammarPoint": "Question: dicker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a2-c5-023",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t113",
+      "tier": "intermediate",
+      "english": "Is the train thinner than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug dünner als der Bus?"
+      ],
+      "grammarHint": "Use 'dünner als' in comparison questions.",
+      "keyGrammarPoint": "Question: dünner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a2-c5-024",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t114",
+      "tier": "intermediate",
+      "english": "Is the train deeper than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug tiefer als der Bus?"
+      ],
+      "grammarHint": "Use 'tiefer als' in comparison questions.",
+      "keyGrammarPoint": "Question: tiefer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a2-c5-025",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t115",
+      "tier": "intermediate",
+      "english": "Is the train cheaper than the bus?",
+      "acceptedAnswers": [
+        "Ist der Zug billiger als der Bus?"
+      ],
+      "grammarHint": "Use 'billiger als' in comparison questions.",
+      "keyGrammarPoint": "Question: billiger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-03-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t116",
+      "tier": "intermediate",
+      "english": "Is the room faster than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer schneller als die Küche?"
+      ],
+      "grammarHint": "Use 'schneller als' in comparison questions.",
+      "keyGrammarPoint": "Question: schneller als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t117",
+      "tier": "intermediate",
+      "english": "Is the room slower than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer langsamer als die Küche?"
+      ],
+      "grammarHint": "Use 'langsamer als' in comparison questions.",
+      "keyGrammarPoint": "Question: langsamer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t118",
+      "tier": "intermediate",
+      "english": "Is the room bigger than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer größer als die Küche?"
+      ],
+      "grammarHint": "Use 'größer als' in comparison questions.",
+      "keyGrammarPoint": "Question: größer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t119",
+      "tier": "intermediate",
+      "english": "Is the room smaller than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer kleiner als die Küche?"
+      ],
+      "grammarHint": "Use 'kleiner als' in comparison questions.",
+      "keyGrammarPoint": "Question: kleiner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-015",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t120",
+      "tier": "intermediate",
+      "english": "Is the room older than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer älter als die Küche?"
+      ],
+      "grammarHint": "Use 'älter als' in comparison questions.",
+      "keyGrammarPoint": "Question: älter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-012",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t121",
+      "tier": "intermediate",
+      "english": "Is the room younger than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer jünger als die Küche?"
+      ],
+      "grammarHint": "Use 'jünger als' in comparison questions.",
+      "keyGrammarPoint": "Question: jünger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t122",
+      "tier": "intermediate",
+      "english": "Is the room warmer than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer wärmer als die Küche?"
+      ],
+      "grammarHint": "Use 'wärmer als' in comparison questions.",
+      "keyGrammarPoint": "Question: wärmer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c3-034",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t123",
+      "tier": "intermediate",
+      "english": "Is the room colder than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer kälter als die Küche?"
+      ],
+      "grammarHint": "Use 'kälter als' in comparison questions.",
+      "keyGrammarPoint": "Question: kälter als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c3-036",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t124",
+      "tier": "intermediate",
+      "english": "Is the room longer than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer länger als die Küche?"
+      ],
+      "grammarHint": "Use 'länger als' in comparison questions.",
+      "keyGrammarPoint": "Question: länger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-016",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t125",
+      "tier": "intermediate",
+      "english": "Is the room shorter than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer kürzer als die Küche?"
+      ],
+      "grammarHint": "Use 'kürzer als' in comparison questions.",
+      "keyGrammarPoint": "Question: kürzer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c8-018",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t126",
+      "tier": "intermediate",
+      "english": "Is the room stronger than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer stärker als die Küche?"
+      ],
+      "grammarHint": "Use 'stärker als' in comparison questions.",
+      "keyGrammarPoint": "Question: stärker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c5-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t127",
+      "tier": "intermediate",
+      "english": "Is the room weaker than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer schwächer als die Küche?"
+      ],
+      "grammarHint": "Use 'schwächer als' in comparison questions.",
+      "keyGrammarPoint": "Question: schwächer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c5-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t128",
+      "tier": "intermediate",
+      "english": "Is the room thicker than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer dicker als die Küche?"
+      ],
+      "grammarHint": "Use 'dicker als' in comparison questions.",
+      "keyGrammarPoint": "Question: dicker als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c5-023",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t129",
+      "tier": "intermediate",
+      "english": "Is the room thinner than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer dünner als die Küche?"
+      ],
+      "grammarHint": "Use 'dünner als' in comparison questions.",
+      "keyGrammarPoint": "Question: dünner als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c5-024",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t130",
+      "tier": "intermediate",
+      "english": "Is the room deeper than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer tiefer als die Küche?"
+      ],
+      "grammarHint": "Use 'tiefer als' in comparison questions.",
+      "keyGrammarPoint": "Question: tiefer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a2-c5-025",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t131",
+      "tier": "intermediate",
+      "english": "Is the room cheaper than the kitchen?",
+      "acceptedAnswers": [
+        "Ist das Zimmer billiger als die Küche?"
+      ],
+      "grammarHint": "Use 'billiger als' in comparison questions.",
+      "keyGrammarPoint": "Question: billiger als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-03-013",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t132",
+      "tier": "intermediate",
+      "english": "Is the bag faster than the suitcase?",
+      "acceptedAnswers": [
+        "Ist die Tasche schneller als der Koffer?"
+      ],
+      "grammarHint": "Use 'schneller als' in comparison questions.",
+      "keyGrammarPoint": "Question: schneller als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c8-019",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t133",
+      "tier": "intermediate",
+      "english": "Is the bag slower than the suitcase?",
+      "acceptedAnswers": [
+        "Ist die Tasche langsamer als der Koffer?"
+      ],
+      "grammarHint": "Use 'langsamer als' in comparison questions.",
+      "keyGrammarPoint": "Question: langsamer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c8-020",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t134",
+      "tier": "intermediate",
+      "english": "Is the bag bigger than the suitcase?",
+      "acceptedAnswers": [
+        "Ist die Tasche größer als der Koffer?"
+      ],
+      "grammarHint": "Use 'größer als' in comparison questions.",
+      "keyGrammarPoint": "Question: größer als",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c8-014",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t135",
+      "tier": "hard",
+      "english": "Let us compare the prices: the bike is much cheaper than the car.",
+      "acceptedAnswers": [
+        "Vergleichen wir die Preise: das Fahrrad ist viel billiger als das Auto."
+      ],
+      "grammarHint": "'viel' intensifies comparatives ('viel billiger').",
+      "keyGrammarPoint": "viel + Komparativ",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c1-005",
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-07-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t136",
+      "tier": "hard",
+      "english": "What is the difference between a hotel and an apartment?",
+      "acceptedAnswers": [
+        "Was ist der Unterschied zwischen einem Hotel und einer Wohnung?"
+      ],
+      "grammarHint": "'der Unterschied zwischen + Dat'.",
+      "keyGrammarPoint": "Unterschied zwischen",
+      "requiredVocabIds": [
+        "v-a1-c7-008",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c6-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t137",
+      "tier": "hard",
+      "english": "Hard is the opposite of soft, cold is the opposite of warm.",
+      "acceptedAnswers": [
+        "Hart ist das Gegenteil von weich, kalt ist das Gegenteil von warm."
+      ],
+      "grammarHint": "'das Gegenteil von + Dat'.",
+      "keyGrammarPoint": "Gegenteil von",
+      "requiredVocabIds": [
+        "v-a2-c5-021",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a2-c5-003",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t138",
+      "tier": "hard",
+      "english": "The two rooms are completely different, even the beds are different.",
+      "acceptedAnswers": [
+        "Alle Zimmer sind total verschieden, sogar die Betten sind anders."
+      ],
+      "grammarHint": "'verschieden' vs 'anders'; 'sogar' = even.",
+      "keyGrammarPoint": "verschieden / sogar",
+      "requiredVocabIds": [
+        "v-a1-c5-013",
+        "v-a1-02-004",
+        "v-a1-c1-037",
+        "v-a2-c5-015",
+        "v-a2-c5-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t139",
+      "tier": "hard",
+      "english": "I need at least two hours, at least on Monday.",
+      "acceptedAnswers": [
+        "Ich brauche mindestens zwei Stunden, wenigstens am Montag."
+      ],
+      "grammarHint": "'mindestens' (minimum) vs 'wenigstens' (at least).",
+      "keyGrammarPoint": "mindestens / wenigstens",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a2-c5-011",
+        "v-a1-01-003",
+        "v-a1-05-039"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t140",
+      "tier": "hard",
+      "english": "Today it is almost as warm as yesterday, especially in the afternoon.",
+      "acceptedAnswers": [
+        "Heute ist es fast so warm wie gestern, besonders am Nachmittag."
+      ],
+      "grammarHint": "'fast so ... wie' + 'besonders'.",
+      "keyGrammarPoint": "fast so ... wie",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a1-c1-004",
+        "v-a2-c5-010",
+        "v-a1-c7-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t141",
+      "tier": "hard",
+      "english": "The room is big enough for us, and the price is super!",
+      "acceptedAnswers": [
+        "Das Zimmer ist groß genug für uns, und der Preis ist super!"
+      ],
+      "grammarHint": "'genug' always stands AFTER the adjective.",
+      "keyGrammarPoint": "Adjektiv + genug",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a2-c5-009"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t142",
+      "tier": "hard",
+      "english": "He speaks even faster than the teacher.",
+      "acceptedAnswers": [
+        "Er spricht sogar noch schneller als der Lehrer."
+      ],
+      "grammarHint": "'noch' adds 'even more' to comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-004",
+        "v-a2-c5-014",
+        "v-a1-c7-027",
+        "v-a1-c8-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t143",
+      "tier": "hard",
+      "english": "Exactly! That is the exact opposite.",
+      "acceptedAnswers": [
+        "Genau! Das ist genau das Gegenteil."
+      ],
+      "grammarHint": "'genau' = exact / exactly.",
+      "keyGrammarPoint": "genau",
+      "requiredVocabIds": [
+        "v-a2-c5-008",
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a2-c5-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t144",
+      "tier": "hard",
+      "english": "Anna finds the table even faster than the bed, and the bed is cheaper.",
+      "acceptedAnswers": [
+        "Anna findet der Tisch noch schneller als das Bett, und das Bett ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c7-027",
+        "v-a1-c8-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t145",
+      "tier": "hard",
+      "english": "Anna compares both: the table is faster than the bed, especially today.",
+      "acceptedAnswers": [
+        "Anna vergleicht beide: der Tisch ist schneller als das Bett, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t146",
+      "tier": "hard",
+      "english": "For Anna, the table is better than the bed, because it is newer.",
+      "acceptedAnswers": [
+        "Für Anna ist der Tisch besser als das Bett, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t147",
+      "tier": "hard",
+      "english": "Today Anna stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Anna fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t148",
+      "tier": "hard",
+      "english": "Even Anna says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Anna sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t149",
+      "tier": "hard",
+      "english": "The difference is big: the table is cheap enough, the bed is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: der Tisch ist billig genug, das Bett ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-02-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t150",
+      "tier": "hard",
+      "english": "Anna runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Anna läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t151",
+      "tier": "hard",
+      "english": "Paul finds the jacket even slower than the shoe, and the shoe is cheaper.",
+      "acceptedAnswers": [
+        "Paul findet die Jacke noch langsamer als der Schuh, und der Schuh ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c7-027",
+        "v-a1-c8-020"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t152",
+      "tier": "hard",
+      "english": "Paul compares both: the jacket is slower than the shoe, especially today.",
+      "acceptedAnswers": [
+        "Paul vergleicht beide: die Jacke ist langsamer als der Schuh, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t153",
+      "tier": "hard",
+      "english": "For Paul, the jacket is better than the shoe, because it is newer.",
+      "acceptedAnswers": [
+        "Für Paul ist die Jacke besser als der Schuh, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t154",
+      "tier": "hard",
+      "english": "Today Paul stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Paul fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t155",
+      "tier": "hard",
+      "english": "Even Paul says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Paul sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t156",
+      "tier": "hard",
+      "english": "The difference is big: the jacket is cheap enough, the shoe is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: die Jacke ist billig genug, der Schuh ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-03-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t157",
+      "tier": "hard",
+      "english": "Paul runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Paul läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t158",
+      "tier": "hard",
+      "english": "Lisa finds the train even bigger than the bus, and the bus is cheaper.",
+      "acceptedAnswers": [
+        "Lisa findet der Zug noch größer als der Bus, und der Bus ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c7-027",
+        "v-a1-c8-014"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t159",
+      "tier": "hard",
+      "english": "Lisa compares both: the train is bigger than the bus, especially today.",
+      "acceptedAnswers": [
+        "Lisa vergleicht beide: der Zug ist größer als der Bus, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t160",
+      "tier": "hard",
+      "english": "For Lisa, the train is better than the bus, because it is newer.",
+      "acceptedAnswers": [
+        "Für Lisa ist der Zug besser als der Bus, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t161",
+      "tier": "hard",
+      "english": "Today Lisa stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Lisa fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t162",
+      "tier": "hard",
+      "english": "Even Lisa says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Lisa sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t163",
+      "tier": "hard",
+      "english": "The difference is big: the train is cheap enough, the bus is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: der Zug ist billig genug, der Bus ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-07-020"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t164",
+      "tier": "hard",
+      "english": "Lisa runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Lisa läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t165",
+      "tier": "hard",
+      "english": "Lukas finds the room even smaller than the kitchen, and the kitchen is cheaper.",
+      "acceptedAnswers": [
+        "Lukas findet das Zimmer noch kleiner als die Küche, und die Küche ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c7-027",
+        "v-a1-c8-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t166",
+      "tier": "hard",
+      "english": "Lukas compares both: the room is smaller than the kitchen, especially today.",
+      "acceptedAnswers": [
+        "Lukas vergleicht beide: das Zimmer ist kleiner als die Küche, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t167",
+      "tier": "hard",
+      "english": "For Lukas, the room is better than the kitchen, because it is newer.",
+      "acceptedAnswers": [
+        "Für Lukas ist das Zimmer besser als die Küche, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t168",
+      "tier": "hard",
+      "english": "Today Lukas stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Lukas fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t169",
+      "tier": "hard",
+      "english": "Even Lukas says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Lukas sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t170",
+      "tier": "hard",
+      "english": "The difference is big: the room is cheap enough, the kitchen is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: das Zimmer ist billig genug, die Küche ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-02-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t171",
+      "tier": "hard",
+      "english": "Lukas runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Lukas läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t172",
+      "tier": "hard",
+      "english": "Sara finds the bag even older than the suitcase, and the suitcase is cheaper.",
+      "acceptedAnswers": [
+        "Sara findet die Tasche noch älter als der Koffer, und der Koffer ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c7-027",
+        "v-a1-c8-012"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t173",
+      "tier": "hard",
+      "english": "Sara compares both: the bag is older than the suitcase, especially today.",
+      "acceptedAnswers": [
+        "Sara vergleicht beide: die Tasche ist älter als der Koffer, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t174",
+      "tier": "hard",
+      "english": "For Sara, the bag is better than the suitcase, because it is newer.",
+      "acceptedAnswers": [
+        "Für Sara ist die Tasche besser als der Koffer, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t175",
+      "tier": "hard",
+      "english": "Today Sara stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Sara fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t176",
+      "tier": "hard",
+      "english": "Even Sara says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Sara sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t177",
+      "tier": "hard",
+      "english": "The difference is big: the bag is cheap enough, the suitcase is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: die Tasche ist billig genug, der Koffer ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t178",
+      "tier": "hard",
+      "english": "Sara runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Sara läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t179",
+      "tier": "hard",
+      "english": "Tom finds the apple even younger than the banana, and the banana is cheaper.",
+      "acceptedAnswers": [
+        "Tom findet der Apfel noch jünger als die Banane, und die Banane ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-04-020",
+        "v-a1-c7-027",
+        "v-a1-c8-013"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t180",
+      "tier": "hard",
+      "english": "Tom compares both: the apple is younger than the banana, especially today.",
+      "acceptedAnswers": [
+        "Tom vergleicht beide: der Apfel ist jünger als die Banane, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-04-020",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t181",
+      "tier": "hard",
+      "english": "For Tom, the apple is better than the banana, because it is newer.",
+      "acceptedAnswers": [
+        "Für Tom ist der Apfel besser als die Banane, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-04-020",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t182",
+      "tier": "hard",
+      "english": "Today Tom stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Tom fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t183",
+      "tier": "hard",
+      "english": "Even Tom says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Tom sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t184",
+      "tier": "hard",
+      "english": "The difference is big: the apple is cheap enough, the banana is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: der Apfel ist billig genug, die Banane ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-04-020"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t185",
+      "tier": "hard",
+      "english": "Tom runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Tom läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t186",
+      "tier": "hard",
+      "english": "Eva finds the apartment even warmer than the house, and the house is cheaper.",
+      "acceptedAnswers": [
+        "Eva findet die Wohnung noch wärmer als das Haus, und das Haus ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c7-027",
+        "v-a2-c3-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t187",
+      "tier": "hard",
+      "english": "Eva compares both: the apartment is warmer than the house, especially today.",
+      "acceptedAnswers": [
+        "Eva vergleicht beide: die Wohnung ist wärmer als das Haus, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t188",
+      "tier": "hard",
+      "english": "For Eva, the apartment is better than the house, because it is newer.",
+      "acceptedAnswers": [
+        "Für Eva ist die Wohnung besser als das Haus, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t189",
+      "tier": "hard",
+      "english": "Today Eva stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Eva fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t190",
+      "tier": "hard",
+      "english": "Even Eva says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Eva sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t191",
+      "tier": "hard",
+      "english": "The difference is big: the apartment is cheap enough, the house is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: die Wohnung ist billig genug, das Haus ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t192",
+      "tier": "hard",
+      "english": "Eva runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Eva läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t193",
+      "tier": "hard",
+      "english": "Max finds the sofa even colder than the cupboard, and the cupboard is cheaper.",
+      "acceptedAnswers": [
+        "Max findet das Sofa noch kälter als der Schrank, und der Schrank ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-02-021",
+        "v-a1-c7-027",
+        "v-a2-c3-036"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t194",
+      "tier": "hard",
+      "english": "Max compares both: the sofa is colder than the cupboard, especially today.",
+      "acceptedAnswers": [
+        "Max vergleicht beide: das Sofa ist kälter als der Schrank, besonders heute."
+      ],
+      "grammarHint": "'vergleichen' + comparative + 'besonders'.",
+      "keyGrammarPoint": "vergleichen + als",
+      "requiredVocabIds": [
+        "v-a2-c5-005",
+        "v-a1-c5-015",
+        "v-a1-c5-001",
+        "v-a1-02-021",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t195",
+      "tier": "hard",
+      "english": "For Max, the sofa is better than the cupboard, because it is newer.",
+      "acceptedAnswers": [
+        "Für Max ist das Sofa besser als der Schrank, denn alles ist neuer."
+      ],
+      "grammarHint": "Compare with irregular 'besser als'.",
+      "keyGrammarPoint": "besser als",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-021",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t196",
+      "tier": "hard",
+      "english": "Today Max stayed almost as long as Paul, at least three hours.",
+      "acceptedAnswers": [
+        "Heute ist Max fast so lange geblieben wie Paul, mindestens drei Stunden."
+      ],
+      "grammarHint": "'fast so lange ... wie' + 'mindestens'.",
+      "keyGrammarPoint": "so ... wie + mindestens",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-037",
+        "v-a2-c5-010",
+        "v-a1-c7-032",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t197",
+      "tier": "hard",
+      "english": "Even Max says that the second hotel is better, it is simply fantastic!",
+      "acceptedAnswers": [
+        "Sogar Max sagt, das zweite Hotel ist besser, es ist einfach fantastisch!"
+      ],
+      "grammarHint": "'sogar' + irregular comparative 'besser'.",
+      "keyGrammarPoint": "sogar + besser",
+      "requiredVocabIds": [
+        "v-a2-c5-014",
+        "v-a1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-01-037",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t198",
+      "tier": "hard",
+      "english": "The difference is big: the sofa is cheap enough, the cupboard is too expensive.",
+      "acceptedAnswers": [
+        "Der Unterschied ist groß: das Sofa ist billig genug, der Schrank ist zu teuer."
+      ],
+      "grammarHint": "'genug' after adjective vs 'zu' before adjective.",
+      "keyGrammarPoint": "genug vs zu",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c5-004",
+        "v-a1-c1-037",
+        "v-a1-c8-014",
+        "v-a1-02-021"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t199",
+      "tier": "hard",
+      "english": "Max runs faster than Tom, but Lisa runs the fastest!",
+      "acceptedAnswers": [
+        "Max läuft schneller als Tom, aber Lisa läuft am schnellsten!"
+      ],
+      "grammarHint": "Contrast comparative and superlative in one sentence.",
+      "keyGrammarPoint": "Komparativ + Superlativ",
+      "requiredVocabIds": [
+        "v-a1-c2-023",
+        "v-a1-c8-019",
+        "v-a2-c5-001",
+        "v-a1-c7-002",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    },
+    {
+      "id": "a2-c5-t200",
+      "tier": "hard",
+      "english": "Nina finds the table even longer than the bed, and the bed is cheaper.",
+      "acceptedAnswers": [
+        "Nina findet der Tisch noch länger als das Bett, und das Bett ist billiger."
+      ],
+      "grammarHint": "Use 'noch' + comparative.",
+      "keyGrammarPoint": "noch + Komparativ",
+      "requiredVocabIds": [
+        "v-a1-c2-014",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c7-027",
+        "v-a1-c8-016"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5"
+      ]
+    }
+  ]
+}

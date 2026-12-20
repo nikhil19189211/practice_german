@@ -1,0 +1,1816 @@
+{
+  "id": "a1-capstone",
+  "level": "A1",
+  "kind": "capstone",
+  "order": 19,
+  "titleDe": "Goethe A1 Prüfungssimulation",
+  "titleEn": "A1 Capstone Mock Exam",
+  "description": "Full Start Deutsch 1 synthesis across all skills to unlock A2.",
+  "goetheFocus": "Integrated A1 exam mastery (≥ 85% unlocks A2)",
+  "isCapstone": true,
+  "vocab": [],
+  "translations": [
+    {
+      "id": "a1-capstone-t1",
+      "tier": "easy",
+      "english": "Good morning! My name is Lukas and I come from Germany.",
+      "acceptedAnswers": [
+        "Guten Morgen! Ich heiße Lukas und komme aus Deutschland."
+      ],
+      "grammarHint": "Standard A1 self-introduction.",
+      "keyGrammarPoint": "Intro + aus",
+      "requiredVocabIds": [
+        "v-a1-c1-031",
+        "v-a1-c7-018",
+        "v-a1-c1-001",
+        "v-a1-c1-039",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t2",
+      "tier": "easy",
+      "english": "Today the sun is shining, so we ride our bikes to the lake.",
+      "acceptedAnswers": [
+        "Heute scheint die Sonne, also fahren wir mit dem Fahrrad zum See."
+      ],
+      "grammarHint": "'also' triggers inversion; 'mit dem' dative.",
+      "keyGrammarPoint": "V2 + Fahrrad + See",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-09-003",
+        "v-a1-c5-001",
+        "v-a1-09-002",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t3",
+      "tier": "easy",
+      "english": "At half past twelve we eat fish and salad at the restaurant.",
+      "acceptedAnswers": [
+        "Um halb eins essen wir im Restaurant Fisch und Salat."
+      ],
+      "grammarHint": "'halb eins' = 12:30.",
+      "keyGrammarPoint": "Time + Restaurant",
+      "requiredVocabIds": [
+        "v-a1-c4-028",
+        "v-a1-01-040",
+        "v-a1-c5-002",
+        "v-a1-c2-005",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t4",
+      "tier": "easy",
+      "english": "Please fill out this form and sign at the bottom! (formal)",
+      "acceptedAnswers": [
+        "Füllen Sie bitte dieses Formular aus und unterschreiben Sie unten!"
+      ],
+      "grammarHint": "'ausfüllen' splits, 'unterschreiben' does not.",
+      "keyGrammarPoint": "Imperative: Formular",
+      "requiredVocabIds": [
+        "v-a1-c4-016",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c5-011",
+        "v-a1-10-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t5",
+      "tier": "intermediate",
+      "english": "Yesterday I bought a ticket at the station and traveled to Hamburg by train.",
+      "acceptedAnswers": [
+        "Gestern habe ich am Bahnhof eine Fahrkarte gekauft und bin mit dem Zug nach Hamburg gefahren."
+      ],
+      "grammarHint": "Coordinated Perfekt with 'haben' and 'sein'.",
+      "keyGrammarPoint": "Perfekt haben/sein",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c6-002",
+        "v-a1-07-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t6",
+      "tier": "intermediate",
+      "english": "My friend cannot come to the cinema today because his head hurts.",
+      "acceptedAnswers": [
+        "Mein Freund kann heute nicht ins Kino kommen, denn sein Kopf tut weh."
+      ],
+      "grammarHint": "Modal bracket + 'denn' + separable 'weh tun'.",
+      "keyGrammarPoint": "Modal + denn + weh tun",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-06-013",
+        "v-a1-c3-001",
+        "v-a1-c7-017",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t7",
+      "tier": "intermediate",
+      "english": "In the apartment there are three rooms, a kitchen, and a balcony.",
+      "acceptedAnswers": [
+        "In der Wohnung gibt es drei Zimmer, eine Küche und einen Balkon."
+      ],
+      "grammarHint": "'es gibt' takes accusative.",
+      "keyGrammarPoint": "Wohnung + es gibt",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t8",
+      "tier": "intermediate",
+      "english": "At the post office you buy stamps and write the postal code on the letter.",
+      "acceptedAnswers": [
+        "Bei der Post kaufen Sie Briefmarken und schreiben die Postleitzahl auf den Brief."
+      ],
+      "grammarHint": "'auf den Brief' = accusative direction.",
+      "keyGrammarPoint": "Post + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-005",
+        "v-a1-c5-001",
+        "v-a1-10-001",
+        "v-a1-c3-022",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t9",
+      "tier": "hard",
+      "english": "In July our family flies to Vienna for a week and stays in the city at a hotel.",
+      "acceptedAnswers": [
+        "Im Juli fliegt unsere Familie für eine Woche nach Wien und übernachtet in der Stadt in einem Hotel."
+      ],
+      "grammarHint": "'für + Akk', 'nach + city', 'in der Stadt'.",
+      "keyGrammarPoint": "Reise + V2",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-019",
+        "v-a1-c4-007",
+        "v-a1-c5-009",
+        "v-a1-03-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t10",
+      "tier": "hard",
+      "english": "After work we often go swimming at the pool or cook vegetables with rice at home.",
+      "acceptedAnswers": [
+        "Nach der Arbeit gehen wir oft ins Schwimmbad schwimmen oder kochen zu Hause Gemüse mit Reis."
+      ],
+      "grammarHint": "'nach der Arbeit' (dative fem.).",
+      "keyGrammarPoint": "Freizeit + Kochen",
+      "requiredVocabIds": [
+        "v-a1-c6-007",
+        "v-a1-c5-001",
+        "v-a1-c2-019",
+        "v-a1-c1-041",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t11",
+      "tier": "hard",
+      "english": "Can you please transfer two hundred euros to my account by Friday? (formal)",
+      "acceptedAnswers": [
+        "Können Sie bitte bis Freitag zweihundert Euro auf mein Konto überweisen?"
+      ],
+      "grammarHint": "Polite modal request with deadline 'bis Freitag'.",
+      "keyGrammarPoint": "Bank + Modal",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c6-018",
+        "v-a1-c8-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-capstone-t12",
+      "tier": "hard",
+      "english": "In autumn my grandparents visited us, and we all drank coffee and laughed in the garden.",
+      "acceptedAnswers": [
+        "Im Herbst haben uns meine Großeltern besucht, und wir haben alle im Garten Kaffee getrunken und gelacht."
+      ],
+      "grammarHint": "Coordinated Perfekt clauses.",
+      "keyGrammarPoint": "Familie + Perfekt",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-011",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-capstone-r-e1",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Bäckerei und Café",
+        "passage": "Bäckerei am Bahnhof: Wir haben jeden Tag von sechs Uhr bis achtzehn Uhr geöffnet! Bei uns bekommen Sie Brot, Brötchen, Kuchen, Kaffee und Tee. Am Sonntag kostet ein Frühstück mit zwei Brötchen, Butter, Ei und Kaffee nur sechs Euro!",
+        "questions": [
+          {
+            "id": "a1-capstone-r-e1-q1",
+            "prompt": "Wann schließt die Bäckerei?",
+            "options": [
+              "Um sechzehn Uhr",
+              "Um siebzehn Uhr",
+              "Um achtzehn Uhr",
+              "Um zwanzig Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis achtzehn Uhr geöffnet!",
+            "explanation": "18:00."
+          },
+          {
+            "id": "a1-capstone-r-e1-q2",
+            "prompt": "Was kostet das Frühstück am Sonntag?",
+            "options": [
+              "Vier Euro",
+              "Fünf Euro",
+              "Sechs Euro",
+              "Acht Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nur sechs Euro!",
+            "explanation": "6 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Einladung am Wochenende",
+        "passage": "Liebe Freunde! Nächsten Samstag um sechzehn Uhr mache ich eine Party in meiner Wohnung in der Straße am Garten acht. Wir essen Salat, trinken Saft oder Bier und hören Lieder. Bitte bringt keinen Kuchen mit, denn meine Mutter kauft zwei Kuchen! Viele Grüße, Tim",
+        "questions": [
+          {
+            "id": "a1-capstone-r-e2-q1",
+            "prompt": "Wo ist die Party?",
+            "options": [
+              "Im Restaurant",
+              "Im Garten",
+              "In der Wohnung",
+              "Im Schwimmbad"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "in meiner Wohnung",
+            "explanation": "In Tim's apartment."
+          },
+          {
+            "id": "a1-capstone-r-e2-q2",
+            "prompt": "Was sollen die Freunde nicht mitbringen?",
+            "options": [
+              "Getränke",
+              "CDs",
+              "Kuchen",
+              "Glück"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Bitte bringt keinen Kuchen mit",
+            "explanation": "No cake."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-r-e3",
+        "tier": "easy",
+        "formatLabel": "Durchsage",
+        "title": "Zug am Gleis",
+        "passage": "Achtung am Gleis sechs: Der Zug nach Berlin fährt in fünf Minuten um zehn Uhr fünfzehn ab. Bitte gehen Sie sofort in den Zug und nehmen Sie alle Koffer und Taschen mit. Die Reise dauert drei Stunden.",
+        "questions": [
+          {
+            "id": "a1-capstone-r-e3-q1",
+            "prompt": "Wohin fährt der Zug?",
+            "options": [
+              "Nach Hamburg",
+              "Nach München",
+              "Nach Berlin",
+              "Nach Köln"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Der Zug nach Berlin",
+            "explanation": "To Berlin."
+          },
+          {
+            "id": "a1-capstone-r-e3-q2",
+            "prompt": "Wie lange dauert die Reise?",
+            "options": [
+              "Eine Stunde",
+              "Zwei Stunden",
+              "Drei Stunden",
+              "Vier Stunden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dauert drei Stunden.",
+            "explanation": "3 hours."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-capstone-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "title": "Krank im Urlaub",
+        "passage": "Lieber Paul! Leider ist mein Urlaub in Hamburg heute nicht so schön. Seit gestern habe ich Fieber, und mein Kopf und mein Bauch tun weh. Am Morgen war ich in einer Praxis beim Arzt. Jetzt muss ich drei Tage im Hotel bleiben und viel Tee trinken. Am Freitag nehme ich den Zug nach Hause. Viele Grüße, Anna",
+        "questions": [
+          {
+            "id": "a1-capstone-r-m1-q1",
+            "prompt": "Wo war Anna heute Morgen?",
+            "options": [
+              "Im Kino",
+              "Beim Arzt in der Praxis",
+              "Am Bahnhof",
+              "Im Geschäft"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in einer Praxis beim Arzt.",
+            "explanation": "At the doctor's."
+          },
+          {
+            "id": "a1-capstone-r-m1-q2",
+            "prompt": "Wie fährt Anna am Freitag nach Hause?",
+            "options": [
+              "Mit dem Auto",
+              "Mit dem Bus",
+              "Mit dem Zug",
+              "Mit dem Flugzeug"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nehme ich den Zug nach Hause.",
+            "explanation": "By train."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Anzeige",
+        "title": "Stelle im Reisebüro",
+        "passage": "Unser Reisebüro in der Stadt sucht eine Frau oder einen Mann für den Laden! Sie arbeiten dreißig Stunden von Montag bis Freitag und verdienen gut. Sie sprechen sehr gut Deutsch, schreiben gern E-Mails am Computer und mögen Kunden. Schicken Sie Ihre Anmeldung bis dreißig Mai mit der Post oder mit E-Mail!",
+        "questions": [
+          {
+            "id": "a1-capstone-r-m2-q1",
+            "prompt": "Wie viele Stunden arbeitet man dort?",
+            "options": [
+              "Zwanzig Stunden",
+              "Dreißig Stunden",
+              "Vierzig Stunden",
+              "Fünfzig Stunden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dreißig Stunden von Montag bis Freitag",
+            "explanation": "30 hours."
+          },
+          {
+            "id": "a1-capstone-r-m2-q2",
+            "prompt": "Bis wann kann man die Anmeldung schicken?",
+            "options": [
+              "Bis eins Mai",
+              "Bis zehn Mai",
+              "Bis dreißig Mai",
+              "Bis Juni"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis dreißig Mai",
+            "explanation": "Until May 30."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "title": "Neue Wohnung",
+        "passage": "Liebe Oma! Seit einer Woche wohne ich in meinem Apartment im vierten Stock. Es gibt hier einen Aufzug, also muss ich die Koffer nicht über die Treppe nehmen! Das Zimmer ist hell und ruhig, und vom Balkon sehe ich viele Bäume. Nächsten Sonntag kommst du bitte zum Kaffee! Dein Lukas",
+        "questions": [
+          {
+            "id": "a1-capstone-r-m3-q1",
+            "prompt": "In welchem Stock ist das Apartment?",
+            "options": [
+              "Im ersten Stock",
+              "Im zweiten Stock",
+              "Im dritten Stock",
+              "Im vierten Stock"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "im vierten Stock.",
+            "explanation": "4th floor."
+          },
+          {
+            "id": "a1-capstone-r-m3-q2",
+            "prompt": "Was sieht Lukas vom Balkon?",
+            "options": [
+              "Viele Autos",
+              "Den Bahnhof",
+              "Viele Bäume",
+              "Das Meer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "vom Balkon sehe ich viele Bäume.",
+            "explanation": "Many trees."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-capstone-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Ein Tag in unserer Stadt",
+        "passage": "Am Samstag war das Wetter im Mai wunderbar: Die Sonne hat geschienen, und es waren zwanzig Grad! Am Vormittag bin ich mit meinem Bruder und meinem Hund zwei Stunden an den See gefahren. Zu Mittag haben wir im Restaurant am Wasser Fisch mit Kartoffeln gegessen, und alles hat gut geschmeckt. Am Nachmittag sind wir noch ins Kino gegangen und haben einen lustigen Film gesehen.",
+        "questions": [
+          {
+            "id": "a1-capstone-r-h1-q1",
+            "prompt": "Mit wem war der Mann am Vormittag am See?",
+            "options": [
+              "Mit seinen Eltern",
+              "Mit seinem Bruder und seinem Hund",
+              "Mit seiner Schwester",
+              "Allein"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mit meinem Bruder und meinem Hund",
+            "explanation": "Brother and dog."
+          },
+          {
+            "id": "a1-capstone-r-h1-q2",
+            "prompt": "Was haben sie am Nachmittag gemacht?",
+            "options": [
+              "Sie haben Fußball gespielt",
+              "Sie haben geschlafen",
+              "Sie sind ins Kino gegangen",
+              "Sie haben eingekauft"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "sind wir noch ins Kino gegangen",
+            "explanation": "Went to the cinema."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Prüfung im Kurs",
+        "passage": "Liebe Frau Peter! Vielen Dank für Ihre E-Mail über die Prüfung im Juni. Bitte füllen Sie das Formular für die Anmeldung richtig aus und schreiben Sie das Datum und Ihre Unterschrift. Für den Test müssen Sie auch Ihren Ausweis mitbringen und achtzig Euro bis zehn Mai auf das Konto von unserer Schule überweisen. Bei Fragen rufen Sie uns bitte unter der Vorwahl null drei null an! Viele Grüße, Ihre Schule",
+        "questions": [
+          {
+            "id": "a1-capstone-r-h2-q1",
+            "prompt": "Bis wann muss Frau Peter die achtzig Euro überweisen?",
+            "options": [
+              "Bis eins Mai",
+              "Bis zehn Mai",
+              "Bis zwanzig Mai",
+              "Bis Juni"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bis zehn Mai",
+            "explanation": "Until May 10."
+          },
+          {
+            "id": "a1-capstone-r-h2-q2",
+            "prompt": "Was muss Frau Peter zum Test mitbringen?",
+            "options": [
+              "Einen Drucker",
+              "Ihren Ausweis",
+              "Einen Brief",
+              "Ihre Kreditkarte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ihren Ausweis mitbringen",
+            "explanation": "ID card."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-r-h3",
+        "tier": "hard",
+        "formatLabel": "Schild",
+        "title": "Freizeit am Sonntag",
+        "passage": "Herzlich willkommen am Sonntag im Haus der Stadt! Von zehn Uhr bis zwölf Uhr spielen Kinder und Jugendliche Fußball im Garten. Um dreizehn Uhr gibt es für alle Familien Essen und Getränke. Ab fünfzehn Uhr können die Gäste zwanzig schöne Fotos und Bilder sehen oder eine CD mit Liedern aus vielen Ländern auf der Welt hören. Der Eintritt ist für Kinder frei, Erwachsene zahlen fünf Euro.",
+        "questions": [
+          {
+            "id": "a1-capstone-r-h3-q1",
+            "prompt": "Wann spielen die Kinder Fußball?",
+            "options": [
+              "Von zehn bis zwölf Uhr",
+              "Um dreizehn Uhr",
+              "Ab fünfzehn Uhr",
+              "Am Abend"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Von zehn Uhr bis zwölf Uhr spielen Kinder",
+            "explanation": "10:00-12:00."
+          },
+          {
+            "id": "a1-capstone-r-h3-q2",
+            "prompt": "Wie viel zahlen Erwachsene?",
+            "options": [
+              "Nichts",
+              "Drei Euro",
+              "Fünf Euro",
+              "Zehn Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Erwachsene zahlen fünf Euro.",
+            "explanation": "5 euros."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-capstone-l-e1",
+        "tier": "easy",
+        "formatLabel": "Am Telefon",
+        "title": "Termin beim Arzt",
+        "contextEn": "Phone call to doctor.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Praxis Doktor Tom, guten Tag! Was kann ich für Sie tun?",
+            "lineEn": "Doctor's office, how can I help?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Hallo! Mein Arm tut seit gestern weh. Wann kann ich heute für einen Termin kommen?",
+            "lineEn": "Arm hurts, when can I come?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-e1-q1",
+            "prompt": "Was tut dem Mann weh?",
+            "options": [
+              "Der Fuß",
+              "Der Kopf",
+              "Der Arm",
+              "Der Bauch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Mein Arm tut seit gestern weh.",
+            "explanation": "Arm."
+          },
+          {
+            "id": "a1-capstone-l-e1-q2",
+            "prompt": "Was braucht der Mann?",
+            "options": [
+              "Einen Kurs",
+              "Einen Termin beim Arzt",
+              "Eine Fahrkarte",
+              "Ein Zimmer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einen Termin kommen?",
+            "explanation": "Doctor appointment."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-l-e2",
+        "tier": "easy",
+        "formatLabel": "Im Laden",
+        "title": "Kleidung kaufen",
+        "contextEn": "Buying a jacket in a shop.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Entschuldigung, haben Sie diese Jacke auch in Blau? Schwarz mag ich nicht so gern.",
+            "lineEn": "Do you have this jacket in blue?"
+          },
+          {
+            "speaker": "Verkäufer",
+            "gender": "female",
+            "lineDe": "Ja! In Größe vierzig kostet die blaue Jacke fünfzig Euro. Zahlen Sie bar oder mit Kreditkarte?",
+            "lineEn": "Size 40, 50 euros, cash or card?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-e2-q1",
+            "prompt": "Welche Farbe möchte der Kunde?",
+            "options": [
+              "Schwarz",
+              "Rot",
+              "Blau",
+              "Grau"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auch in Blau?",
+            "explanation": "Blue."
+          },
+          {
+            "id": "a1-capstone-l-e2-q2",
+            "prompt": "Was kostet die Jacke?",
+            "options": [
+              "Dreißig Euro",
+              "Vierzig Euro",
+              "Fünfzig Euro",
+              "Sechzig Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "kostet die blaue Jacke fünfzig Euro.",
+            "explanation": "50 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-l-e3",
+        "tier": "easy",
+        "formatLabel": "Durchsage",
+        "title": "Im Geschäft",
+        "contextEn": "Shop announcement.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Liebe Kunden!",
+            "lineEn": "Shoes 20% off on 2nd floor."
+          },
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Heute haben wir im zweiten Stock ein gutes Angebot: Alle Schuhe sind zwanzig Prozent billiger! Die Kasse im ersten Stock ist heute bis zwanzig Uhr geöffnet.",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-e3-q1",
+            "prompt": "Was ist heute zwanzig Prozent billiger?",
+            "options": [
+              "Alle Taschen",
+              "Alle Jacken",
+              "Alle Schuhe",
+              "Alle Bücher"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Alle Schuhe sind zwanzig Prozent billiger!",
+            "explanation": "Shoes."
+          },
+          {
+            "id": "a1-capstone-l-e3-q2",
+            "prompt": "Bis wann ist die Kasse geöffnet?",
+            "options": [
+              "Bis achtzehn Uhr",
+              "Bis neunzehn Uhr",
+              "Bis zwanzig Uhr",
+              "Bis einundzwanzig Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis zwanzig Uhr geöffnet.",
+            "explanation": "20:00."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-capstone-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Hotel am Bahnhof",
+        "contextEn": "Checking hotel room details.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Guten Abend! Ich habe ein Einzelzimmer mit Bad und Frühstück genommen. Mein Name ist Lisa Peter.",
+            "lineEn": "Booked single room with bath & breakfast."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Willkommen im Hotel! Zimmer einundzwanzig ist im zweiten Stock rechts. Frühstück gibt es von sieben bis zehn Uhr unten im Restaurant.",
+            "lineEn": "Room 21, 2nd floor right, breakfast 7-10."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-m1-q1",
+            "prompt": "In welchem Stock ist das Zimmer?",
+            "options": [
+              "Im ersten Stock",
+              "Im zweiten Stock",
+              "Im dritten Stock",
+              "Im vierten Stock"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im zweiten Stock rechts.",
+            "explanation": "2nd floor."
+          },
+          {
+            "id": "a1-capstone-l-m1-q2",
+            "prompt": "Wann gibt es Frühstück?",
+            "options": [
+              "Von sechs bis neun",
+              "Von sieben bis zehn Uhr",
+              "Von acht bis elf",
+              "Immer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "von sieben bis zehn Uhr",
+            "explanation": "7:00-10:00."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Anruf",
+        "title": "Party am Freitag",
+        "contextEn": "Checking party preparations.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Hallo Sara! Ich rufe von der Post aus an. Die Einladungen sind alle weg! Was kaufen wir jetzt für das Essen?",
+            "lineEn": "Calling from post office, what food to buy?"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Bring bitte aus der Bäckerei zwei Brote und drei Flaschen Saft und Wasser mit! Ich koche heute Abend schon Salat und Hähnchen.",
+            "lineEn": "Buy 2 breads, juice, water."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-m2-q1",
+            "prompt": "Woher ruft Max an?",
+            "options": [
+              "Von der Bank",
+              "Von der Post",
+              "Vom Bahnhof",
+              "Aus dem Kino"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "von der Post aus an.",
+            "explanation": "Post office."
+          },
+          {
+            "id": "a1-capstone-l-m2-q2",
+            "prompt": "Was kocht Sara heute Abend?",
+            "options": [
+              "Fisch und Reis",
+              "Salat und Hähnchen",
+              "Kartoffeln und Fleisch",
+              "Kuchen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Salat und Hähnchen.",
+            "explanation": "Salad and chicken."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Wetter und Reise",
+        "contextEn": "Discussing weather and flight.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Morgen am Morgen um sechs Uhr fliegen wir nach Wien! Hast du schon deinen Koffer und deinen Pass?",
+            "lineEn": "Flying tomorrow 6:00, packed?"
+          },
+          {
+            "speaker": "Laura",
+            "gender": "female",
+            "lineDe": "Ja, alles steht schon am Eingang! Aber im Norden regnet es hier gerade bei acht Grad. In Wien scheint die Sonne, also habe ich Kleidung und gute Schuhe mit!",
+            "lineEn": "Rain here 8 deg, sun in Vienna."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-m3-q1",
+            "prompt": "Wann ist der Abflug nach Wien?",
+            "options": [
+              "Heute Abend",
+              "Morgen um sechs Uhr",
+              "Morgen um acht Uhr",
+              "Am Sonntag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "um sechs Uhr",
+            "explanation": "Tomorrow 6:00."
+          },
+          {
+            "id": "a1-capstone-l-m3-q2",
+            "prompt": "Wie ist das Wetter gerade hier im Norden?",
+            "options": [
+              "Mit Sonne",
+              "Es regnet bei acht Grad",
+              "Zwanzig Grad",
+              "Sehr schön"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "regnet es hier gerade bei acht Grad.",
+            "explanation": "Raining, 8 degrees."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-capstone-l-h1",
+        "tier": "hard",
+        "formatLabel": "Ansage",
+        "title": "Am Flughafen Frankfurt",
+        "contextEn": "Airport departure update.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Achtung, liebe Gäste für das Flugzeug nach Wien! Der Abflug ist heute um dreizehn Uhr zehn.",
+            "lineEn": "Flight to Vienna delayed to 13:10."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Bitte gehen Sie um zwölf Uhr dreißig zu Ausgang neun und bringen Sie dort Ihren Pass und Ihr Ticket. Im Lokal bekommen Sie gern Kaffee und Kuchen.",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-h1-q1",
+            "prompt": "Um wie viel Uhr ist jetzt der Abflug nach Wien?",
+            "options": [
+              "Um zwölf Uhr",
+              "Um zwölf Uhr dreißig",
+              "Um dreizehn Uhr zehn",
+              "Um vierzehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "um dreizehn Uhr zehn.",
+            "explanation": "13:10."
+          },
+          {
+            "id": "a1-capstone-l-h1-q2",
+            "prompt": "Was müssen die Gäste an Ausgang neun haben?",
+            "options": [
+              "Nur die Kreditkarte",
+              "Nur Geld",
+              "Pass und Ticket",
+              "Den Koffer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ihren Pass und Ihr Ticket.",
+            "explanation": "Passport and ticket."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Wohnung suchen",
+        "contextEn": "Two friends compare two apartments.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Wie hat dir die Wohnung in der Stadt gefallen, Lukas?",
+            "lineEn": "How did you like the apartment?"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Die zwei Zimmer waren hell und der Balkon war groß, aber die Miete ist viel zu teuer! Und an der Straße war es auch sehr laut. Ich sehe morgen noch ein Apartment im ruhigen Westen an.",
+            "lineEn": "Nice rooms/balcony, too expensive and loud."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-h2-q1",
+            "prompt": "Wie viele Zimmer hatte die Wohnung?",
+            "options": [
+              "Eins",
+              "Zwei",
+              "Drei",
+              "Vier"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die zwei Zimmer",
+            "explanation": "Two rooms."
+          },
+          {
+            "id": "a1-capstone-l-h2-q2",
+            "prompt": "Warum nimmt Lukas die Wohnung nicht?",
+            "options": [
+              "Sie hat keinen Balkon",
+              "Die Miete ist zu teuer und es ist laut",
+              "Sie ist zu klein",
+              "Es gibt keine Küche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Miete ist viel zu teuer! Und an der Straße war es auch sehr laut.",
+            "explanation": "Too expensive and loud."
+          }
+        ]
+      },
+      {
+        "id": "a1-capstone-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Kurs und Arbeit",
+        "contextEn": "Discussing work and German class.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Machst du noch den Kurs am Abend, Max?",
+            "lineEn": "Still taking evening German class?"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Ja, jeden Dienstag und Donnerstag von achtzehn bis zwanzig Uhr! Seit ich besser Deutsch spreche, verstehe ich die Kollegen in meiner Firma viel besser. Nächste Woche mache ich die erste Prüfung!",
+            "lineEn": "Tue/Thu 18-20, exam next week."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-capstone-l-h3-q1",
+            "prompt": "Wann hat Max den Kurs?",
+            "options": [
+              "Montag und Mittwoch",
+              "Dienstag und Donnerstag",
+              "Freitag und Samstag",
+              "Jeden Tag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Dienstag und Donnerstag",
+            "explanation": "Tue & Thu."
+          },
+          {
+            "id": "a1-capstone-l-h3-q2",
+            "prompt": "Was macht Max nächste Woche?",
+            "options": [
+              "Er fährt in Urlaub",
+              "Er macht die erste Prüfung",
+              "Er sucht eine Wohnung",
+              "Er kauft ein Auto"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mache ich die erste Prüfung!",
+            "explanation": "First exam."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-capstone-w-e1",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Write a short introduction to a new pen pal in Germany.",
+        "promptDe": "Schreiben Sie an Ihren neuen Freund in Berlin: Wie heißen Sie? Woher kommen Sie? Was sind Ihre Hobbys?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-e1-p1",
+            "labelEn": "Give name & origin",
+            "keywordsDe": [
+              "heiße",
+              "name",
+              "komme aus",
+              "wohne"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-e1-p2",
+            "labelEn": "Name hobby",
+            "keywordsDe": [
+              "hobby",
+              "fußball",
+              "schwimmen",
+              "rad"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "in"
+        ],
+        "modelAnswerDe": "Hallo Lukas! Mein Name ist Tim und ich komme aus Bremen, aber jetzt wohne ich in München. Mein Hobby ist Sport, und am Samstag fahre ich gern Rad oder gehe ins Schwimmbad! Viele Grüße!"
+      },
+      {
+        "id": "a1-capstone-w-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Ask a friend to meet at a café tomorrow.",
+        "promptDe": "Sie möchten sich mit Anna treffen. Schreiben Sie einen kurzen Text: Wann? Wo? Was wollen Sie dort trinken?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-e2-p1",
+            "labelEn": "Suggest cafe/time",
+            "keywordsDe": [
+              "café",
+              "uhr",
+              "morgen",
+              "treffen"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-e2-p2",
+            "labelEn": "Mention drink/food",
+            "keywordsDe": [
+              "kaffee",
+              "tee",
+              "kuchen",
+              "saft"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 32,
+        "targetConnectors": [
+          "und",
+          "um"
+        ],
+        "modelAnswerDe": "Liebe Anna! Hast du morgen um fünfzehn Uhr Zeit? Ich möchte dich gern im Café am Bahnhof treffen! Wir können zusammen einen Kaffee trinken und Kuchen essen. Bis morgen!"
+      },
+      {
+        "id": "a1-capstone-w-e3",
+        "tier": "easy",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Send a short hotel request for three days.",
+        "promptDe": "Schreiben Sie an ein Hotel: Was für ein Zimmer möchten Sie? Für wie viele Tage?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-e3-p1",
+            "labelEn": "State room type",
+            "keywordsDe": [
+              "einzelzimmer",
+              "doppelzimmer",
+              "zimmer"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-e3-p2",
+            "labelEn": "State days & breakfast",
+            "keywordsDe": [
+              "tage",
+              "frühstück",
+              "halbpension",
+              "preis"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 32,
+        "targetConnectors": [
+          "und",
+          "für",
+          "mit"
+        ],
+        "modelAnswerDe": "Guten Tag! Ich möchte gern ein Doppelzimmer mit Dusche und Balkon für drei Tage im August nehmen. Bitte geben Sie mir auch ein Frühstück und sagen Sie mir den Preis. Danke, Paul!"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-capstone-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to a friend to cancel a cinema visit because you are ill.",
+        "promptDe": "Sie wollen heute ins Kino, aber Sie sind krank. Schreiben Sie an Max: Was fehlt Ihnen? Wann möchten Sie den Film zusammen sehen?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-m1-p1",
+            "labelEn": "Apologize & explain illness",
+            "keywordsDe": [
+              "leider",
+              "krank",
+              "fieber",
+              "kopf",
+              "weh"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-m1-p2",
+            "labelEn": "Propose new day for cinema",
+            "keywordsDe": [
+              "kino",
+              "film",
+              "samstag",
+              "sonntag",
+              "nächste"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Lieber Max! Entschuldigung, aber ich kann heute nicht ins Kino kommen, denn ich bin krank und habe Fieber! Mein Kopf tut sehr weh, also bleibe ich im Bett. Können wir den lustigen Film am nächsten Samstag zusammen sehen? Viele Grüße, Anna."
+      },
+      {
+        "id": "a1-capstone-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to a travel agency asking about a trip by train to Vienna.",
+        "promptDe": "Sie wollen Urlaub in Wien machen. Schreiben Sie an das Reisebüro: Wie lange wollen Sie fahren? Fragen Sie nach Hotel, Zug und Preis.",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-m2-p1",
+            "labelEn": "Mention Vienna & travel",
+            "keywordsDe": [
+              "wien",
+              "urlaub",
+              "zug",
+              "bahn",
+              "hotel"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-m2-p2",
+            "labelEn": "Ask about ticket/price",
+            "keywordsDe": [
+              "fahrkarte",
+              "preis",
+              "kostet",
+              "halbpension"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "oder",
+          "wie"
+        ],
+        "modelAnswerDe": "Liebe Damen und Herren! Ich möchte im Juli fünf Tage Urlaub in Wien machen und mit dem Zug fahren. Was kostet eine Fahrkarte mit einem ruhigen Einzelzimmer im Hotel? Gibt es dort auch Halbpension, oder nur Frühstück? Vielen Dank für eine Auskunft!"
+      },
+      {
+        "id": "a1-capstone-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "scenarioEn": "Write about your new apartment and invite your sister.",
+        "promptDe": "Sie haben eine neue Wohnung. Schreiben Sie an Ihre Schwester: Wie viele Zimmer gibt es? Wie ist die Küche? Wann soll sie kommen?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-m3-p1",
+            "labelEn": "Describe apartment",
+            "keywordsDe": [
+              "wohnung",
+              "zimmer",
+              "küche",
+              "balkon",
+              "hell"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-m3-p2",
+            "labelEn": "Invite sister",
+            "keywordsDe": [
+              "ein",
+              "komm",
+              "sonntag",
+              "samstag",
+              "kuchen"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn"
+        ],
+        "modelAnswerDe": "Liebe Maria! Ich wohne jetzt in meiner Wohnung im zweiten Stock! Es gibt hier zwei Zimmer, eine kleine Küche mit Herd und einen Balkon. Die Wohnung ist hell, aber noch ohne Schrank und Sofa. Komm am Sonntag zu mir, denn wir können Kaffee trinken und die Möbel planen!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-capstone-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write a formal email to cancel a course registration and ask about your bank account.",
+        "promptDe": "Sie können nicht zum Kurs kommen. Schreiben Sie an die Schule: Warum können Sie nicht kommen? Was haben Sie schon überwiesen?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-h1-p1",
+            "labelEn": "Refer to registration",
+            "keywordsDe": [
+              "anmeldung",
+              "kurs",
+              "formular",
+              "termin"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-h1-p2",
+            "labelEn": "Explain reason & bank transfer",
+            "keywordsDe": [
+              "arbeit",
+              "krank",
+              "überwiesen",
+              "konto",
+              "geld",
+              "euro"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "leider",
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Liebe Damen und Herren! Im Mai habe ich das Formular für die Anmeldung zum Kurs geschickt und hundert Euro auf Ihr Konto überwiesen. Leider muss ich jetzt für meine Arbeit im Ausland bleiben, also kann ich nicht zum Unterricht kommen. Bitte geben Sie mir eine Auskunft für mein Geld! Danke!"
+      },
+      {
+        "id": "a1-capstone-w-h2",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about a memorable holiday weekend with family or friends.",
+        "promptDe": "Schreiben Sie über ein Wochenende im Sommer: Wohin sind Sie gefahren? Wie war das Wetter? Was haben Sie gegessen und gemacht?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-h2-p1",
+            "labelEn": "Trip & weather in Perfekt",
+            "keywordsDe": [
+              "gefahren",
+              "sonne",
+              "grad",
+              "wetter",
+              "meer",
+              "see"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-h2-p2",
+            "labelEn": "Food & activities",
+            "keywordsDe": [
+              "geschwommen",
+              "gegessen",
+              "gekocht",
+              "geschmeckt",
+              "gefallen"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "dann",
+          "denn",
+          "aber"
+        ],
+        "modelAnswerDe": "Im August bin ich mit meiner Familie und meinem Hund für drei Tage an den See gefahren. Das Wetter war wunderbar, denn die Sonne hat geschienen und es waren zwanzig Grad. Jeden Tag sind wir im Wasser geschwommen, und abends haben wir Fisch mit Kartoffeln gekocht. Das Wochenende hat uns allen sehr gut gefallen!"
+      },
+      {
+        "id": "a1-capstone-w-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "scenarioEn": "Compare living in the city vs. living in a village.",
+        "promptDe": "Stadt oder Dorf? Schreiben Sie einen Text: Was ist in der Stadt gut? Was gefällt Ihnen im Dorf?",
+        "requiredPoints": [
+          {
+            "id": "a1-capstone-w-h3-p1",
+            "labelEn": "Compare city conveniences",
+            "keywordsDe": [
+              "stadt",
+              "arbeit",
+              "kino",
+              "bus",
+              "laden",
+              "geschäft"
+            ]
+          },
+          {
+            "id": "a1-capstone-w-h3-p2",
+            "labelEn": "Compare village life",
+            "keywordsDe": [
+              "dorf",
+              "leise",
+              "ruhig",
+              "bäume",
+              "garten",
+              "miete"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "oder",
+          "und"
+        ],
+        "modelAnswerDe": "In einer großen Stadt findet man leicht eine gute Arbeit, und man hat viele Geschäfte, Kinos und viele Busse. Aber die Miete für eine Wohnung ist oft teuer, und die Autos auf der Straße sind laut! In einem Dorf ist es ruhig und leise mit Bäumen und einem Garten. Ich wohne lieber auf dem Land und fahre mit dem Zug zur Arbeit!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-capstone-s-e1",
+        "tier": "easy",
+        "formatLabel": "Vorstellung",
+        "scenarioEn": "Introduce yourself in a Start Deutsch 1 exam.",
+        "promptDe": "Stellen Sie sich vor: Name, Alter, Land, Ort, Sprachen, Beruf, Hobby.",
+        "cueCards": [
+          "Name",
+          "Land",
+          "Sprache",
+          "Hobby"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give name/age/country",
+            "patternsDe": [
+              "heiße",
+              "name",
+              "jahre",
+              "komme aus",
+              "wohne"
+            ]
+          },
+          {
+            "labelEn": "Give language/hobby",
+            "patternsDe": [
+              "sprache",
+              "deutsch",
+              "hobby",
+              "sport"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Guten Tag! Ich heiße Anna, bin zwanzig Jahre alt und komme aus Deutschland. Jetzt wohne ich in Berlin, spreche Deutsch und arbeite in einer Firma. Mein Hobby ist Sport!",
+        "partnerQuestionDe": "Wie ist bitte Ihr Familienname?"
+      },
+      {
+        "id": "a1-capstone-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about buying food at a shop.",
+        "promptDe": "Sprechen Sie über das Thema 'Lebensmittel kaufen'.",
+        "cueCards": [
+          "Geschäft",
+          "Obst",
+          "Brot",
+          "Preis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention shop & food",
+            "patternsDe": [
+              "geschäft",
+              "laden",
+              "bäckerei",
+              "obst",
+              "brot"
+            ]
+          },
+          {
+            "labelEn": "Mention paying/price",
+            "patternsDe": [
+              "preis",
+              "euro",
+              "kasse",
+              "billig",
+              "kreditkarte"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich gehe jeden Samstag in den Laden und kaufe Obst, Gemüse und Brot. An der Kasse zahle ich bar oder mit Kreditkarte.",
+        "partnerQuestionDe": "Was kaufen Sie am liebsten im Geschäft?"
+      },
+      {
+        "id": "a1-capstone-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a partner for the time and train platform.",
+        "promptDe": "Sie sind am Bahnhof. Bitten Sie Ihren Partner um Auskunft.",
+        "cueCards": [
+          "Bahnhof",
+          "Zug",
+          "Gleis",
+          "Uhr"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask politely",
+            "patternsDe": [
+              "entschuldigung",
+              "bitte",
+              "auskunft"
+            ]
+          },
+          {
+            "labelEn": "Ask about train/time",
+            "patternsDe": [
+              "zug",
+              "gleis",
+              "uhr",
+              "abfahrt"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Entschuldigung! Auf welchem Gleis fährt bitte der Zug nach Köln ab, und wie spät ist es jetzt? Ich brauche bitte eine kurze Auskunft!",
+        "partnerQuestionDe": "Haben Sie schon eine Fahrkarte gekauft?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-capstone-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Ask and answer about daily routine and work.",
+        "promptDe": "Wann stehen Sie auf, wann arbeiten Sie und was machen Sie am Abend?",
+        "cueCards": [
+          "aufstehen",
+          "Arbeit",
+          "Pause",
+          "Feierabend"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "State morning/work",
+            "patternsDe": [
+              "auf",
+              "uhr",
+              "arbeit",
+              "firma"
+            ]
+          },
+          {
+            "labelEn": "State evening",
+            "patternsDe": [
+              "feierabend",
+              "abend",
+              "kochen",
+              "fernsehen",
+              "schlafen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Am Montag stehe ich um sieben Uhr auf, und um acht Uhr dreißig beginne ich in der Firma. Um zwölf Uhr machen wir Pause, und am Abend nach Feierabend koche ich zu Hause oder lese ein Buch.",
+        "partnerQuestionDe": "Wie lange arbeiten Sie jeden Tag?"
+      },
+      {
+        "id": "a1-capstone-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Make an appointment at a bank by phone.",
+        "promptDe": "Sie brauchen ein Konto und rufen bei einer Bank an.",
+        "cueCards": [
+          "Bank",
+          "Konto",
+          "Termin",
+          "Ausweis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask for appointment",
+            "patternsDe": [
+              "bank",
+              "konto",
+              "termin"
+            ]
+          },
+          {
+            "labelEn": "Ask about documents",
+            "patternsDe": [
+              "ausweis",
+              "papiere",
+              "formular",
+              "unterschrift"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Guten Tag! Ich möchte gern ein Konto bei Ihrer Bank machen und brauche einen Termin für ein Gespräch. Soll ich meinen Ausweis und meine Anmeldung mitbringen?",
+        "partnerQuestionDe": "Haben Sie am Mittwoch um zehn Uhr Zeit?"
+      },
+      {
+        "id": "a1-capstone-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Compare living in a house vs. an apartment.",
+        "promptDe": "Wohnen Sie lieber in einem Haus mit Garten oder in einer Wohnung in der Stadt?",
+        "cueCards": [
+          "Haus",
+          "Wohnung",
+          "Garten",
+          "Miete"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare house & flat",
+            "patternsDe": [
+              "haus",
+              "wohnung",
+              "garten",
+              "balkon"
+            ]
+          },
+          {
+            "labelEn": "Give reason",
+            "patternsDe": [
+              "miete",
+              "ruhig",
+              "stadt",
+              "familie",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Ich wohne sehr gern in einer Wohnung mit einem Balkon, aber für eine Familie mit Kindern und einem Hund ist ein Haus mit Garten viel besser!",
+        "partnerQuestionDe": "Wie viele Zimmer hat Ihre Wohnung?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-capstone-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a full travel weekend using Perfekt.",
+        "promptDe": "Erzählen Sie von Ihrer letzten Reise: Wohin, mit wem, wie gefahren, wie war das Hotel und das Wetter?",
+        "cueCards": [
+          "Reise",
+          "Zug",
+          "Hotel",
+          "Wetter"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past verbs in Perfekt",
+            "patternsDe": [
+              "gefahren",
+              "geflogen",
+              "übernachtet",
+              "gesehen",
+              "gegessen"
+            ]
+          },
+          {
+            "labelEn": "Cover weather/stay",
+            "patternsDe": [
+              "hotel",
+              "wetter",
+              "sonne",
+              "regen",
+              "gefallen"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Im Mai bin ich mit meiner Familie nach Wien gefahren. Im Zug haben wir viel gelacht und Kaffee getrunken. Unser Hotel war sehr ruhig, und die Sonne hat jeden Tag geschienen! Die Stadt hat uns sehr gut gefallen.",
+        "partnerQuestionDe": "Wann fahren Sie bald in den Urlaub?"
+      },
+      {
+        "id": "a1-capstone-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan a joint birthday party and divide all tasks.",
+        "promptDe": "Ihr Freund hat Geburtstag. Planen Sie zusammen: Ort, Essen, Getränke, Lieder und Geschenk.",
+        "cueCards": [
+          "Geburtstag",
+          "Party",
+          "Essen",
+          "Geschenk"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Set date/place",
+            "patternsDe": [
+              "samstag",
+              "freitag",
+              "wohnung",
+              "garten",
+              "uhr"
+            ]
+          },
+          {
+            "labelEn": "Divide food/music/gift",
+            "patternsDe": [
+              "kuchen",
+              "getränke",
+              "lieder",
+              "geschenk",
+              "kaufen"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Ich möchte am Samstag in meinem Garten die Party machen, und wir fangen um achtzehn Uhr an! Ich kaufe Fleisch, Salat und Getränke, aber kannst du bitte den Kuchen in der Bäckerei holen und zwei CDs mit Lieder mitbringen?",
+        "partnerQuestionDe": "Welches Geschenk kaufen wir zusammen für ihn?"
+      },
+      {
+        "id": "a1-capstone-s-h3",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Discuss learning German and daily communication.",
+        "promptDe": "Wie lernen Sie am besten Deutsch: im Kurs, mit Filmen oder beim Sprechen mit Freunden?",
+        "cueCards": [
+          "Deutsch",
+          "Kurs",
+          "Sprache",
+          "lernen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Discuss methods",
+            "patternsDe": [
+              "deutsch",
+              "kurs",
+              "film",
+              "lernen",
+              "sprechen"
+            ]
+          },
+          {
+            "labelEn": "Give balanced view",
+            "patternsDe": [
+              "aber",
+              "denn",
+              "ich",
+              "am besten"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Im Kurs lernen wir viele Wörter und schreiben Texte, und der Lehrer erklärt die Fehler gut. Aber am besten lernt man eine Sprache beim Sprechen mit Freunden oder im Laden, denn da braucht man Deutsch jeden Tag!",
+        "partnerQuestionDe": "Was machen Sie nach dem Kurs am liebsten?"
+      }
+    ]
+  }
+}

@@ -1,23 +1,36 @@
 import {
   CEFR_LEVELS,
-  MODULE_ORDER,
   PASS_THRESHOLD,
   TIER_ORDER,
+  VOCAB_MODES,
   type CefrLevel,
-  type DifficultyTier,
+  type ModuleStage,
   type ModuleType,
   type ProgressRecord,
+  type TopicManifest,
   type UserProfile,
 } from "./types.ts";
 import { getTopicsForLevel, getTopicById, LEVEL_INFO } from "./curriculumManifest.ts";
 
 export type ProgressMap = Map<string, ProgressRecord>;
 
+export function getModulesForUnit(unit: Pick<TopicManifest, "modules">): readonly ModuleType[] {
+  return unit.modules;
+}
+
+export function getStagesForModule(moduleType: ModuleType): readonly ModuleStage[] {
+  return moduleType === "vocab" ? VOCAB_MODES : TIER_ORDER;
+}
+
+export function isMasteryQueueModule(moduleType: ModuleType): boolean {
+  return moduleType === "vocab" || moduleType === "translation";
+}
+
 export function makeProgressKey(
   level: CefrLevel,
   topicId: string,
   moduleType: ModuleType,
-  tier: DifficultyTier
+  tier: ModuleStage
 ): string {
   return `${level}:${topicId}:${moduleType}:${tier}`;
 }
@@ -35,10 +48,12 @@ export function isTierPassed(
   level: CefrLevel,
   topicId: string,
   moduleType: ModuleType,
-  tier: DifficultyTier
+  tier: ModuleStage
 ): boolean {
   const rec = map.get(makeProgressKey(level, topicId, moduleType, tier));
-  return Boolean(rec && rec.passed && rec.bestScore >= PASS_THRESHOLD);
+  if (!rec || !rec.passed) return false;
+  if (isMasteryQueueModule(moduleType)) return true;
+  return rec.bestScore >= PASS_THRESHOLD;
 }
 
 export function isModuleCompleted(
@@ -47,11 +62,17 @@ export function isModuleCompleted(
   topicId: string,
   moduleType: ModuleType
 ): boolean {
-  return TIER_ORDER.every((tier) => isTierPassed(map, level, topicId, moduleType, tier));
+  const unit = getTopicById(topicId);
+  if (!unit || !unit.modules.includes(moduleType)) return true;
+  return getStagesForModule(moduleType).every((stage) =>
+    isTierPassed(map, level, topicId, moduleType, stage)
+  );
 }
 
 export function isTopicCompleted(map: ProgressMap, level: CefrLevel, topicId: string): boolean {
-  return MODULE_ORDER.every((mod) => isModuleCompleted(map, level, topicId, mod));
+  const unit = getTopicById(topicId);
+  if (!unit) return false;
+  return unit.modules.every((mod) => isModuleCompleted(map, level, topicId, mod));
 }
 
 export function isLevelCompleted(map: ProgressMap, level: CefrLevel): boolean {
@@ -59,11 +80,12 @@ export function isLevelCompleted(map: ProgressMap, level: CefrLevel): boolean {
   return topics.length > 0 && topics.every((t) => isTopicCompleted(map, level, t.id));
 }
 
-export function isLevelUnlocked(map: ProgressMap, level: CefrLevel): boolean {
-  const idx = CEFR_LEVELS.indexOf(level);
-  if (idx <= 0) return true;
-  const previousLevel = CEFR_LEVELS[idx - 1];
-  return isLevelCompleted(map, previousLevel);
+/**
+ * Every CEFR level (A1..C2) is directly accessible so learners can start at
+ * any level's first concept without being forced through earlier levels.
+ */
+export function isLevelUnlocked(_map: ProgressMap, level: CefrLevel): boolean {
+  return CEFR_LEVELS.includes(level);
 }
 
 export function isTopicUnlocked(map: ProgressMap, level: CefrLevel, topicId: string): boolean {
@@ -76,83 +98,121 @@ export function isTopicUnlocked(map: ProgressMap, level: CefrLevel, topicId: str
   return isTopicCompleted(map, level, previousTopic.id);
 }
 
+/**
+ * Within any unlocked unit:
+ * - Vocab & Sentence Translation are open by default.
+ * - All 4 exam pillars (Reading, Listening, Writing, Speaking) unlock together
+ *   once both Vocab (if present) and Sentence Translation are completed.
+ */
 export function isModuleUnlocked(
   map: ProgressMap,
   level: CefrLevel,
   topicId: string,
   moduleType: ModuleType
 ): boolean {
+  const unit = getTopicById(topicId);
+  if (!unit || !unit.modules.includes(moduleType)) return false;
   if (!isTopicUnlocked(map, level, topicId)) return false;
-  const modIdx = MODULE_ORDER.indexOf(moduleType);
-  if (modIdx <= 0) return true;
-  const previousMod = MODULE_ORDER[modIdx - 1];
-  return isModuleCompleted(map, level, topicId, previousMod);
+
+  if (moduleType === "vocab" || moduleType === "translation") {
+    return true;
+  }
+
+  const vocabDone = !unit.modules.includes("vocab") || isModuleCompleted(map, level, topicId, "vocab");
+  const transDone =
+    !unit.modules.includes("translation") ||
+    isModuleCompleted(map, level, topicId, "translation");
+  return vocabDone && transDone;
 }
 
+/**
+ * Within Vocab: both Passive and Active are open by default.
+ * Within Translation and the 4 exam sections: Easy -> Intermediate -> Hard remain sequential.
+ */
 export function isTierUnlocked(
   map: ProgressMap,
   level: CefrLevel,
   topicId: string,
   moduleType: ModuleType,
-  tier: DifficultyTier
+  tier: ModuleStage
 ): boolean {
+  const stages = getStagesForModule(moduleType);
+  if (!stages.includes(tier)) return false;
   if (!isModuleUnlocked(map, level, topicId, moduleType)) return false;
-  const tierIdx = TIER_ORDER.indexOf(tier);
+
+  if (moduleType === "vocab") {
+    return true;
+  }
+
+  const tierIdx = stages.indexOf(tier);
   if (tierIdx <= 0) return true;
-  const previousTier = TIER_ORDER[tierIdx - 1];
+  const previousTier = stages[tierIdx - 1];
   return isTierPassed(map, level, topicId, moduleType, previousTier);
 }
 
 export const MODULE_LABELS: Record<ModuleType, { de: string; en: string }> = {
   vocab: { de: "Wortschatz", en: "Vocabulary" },
-  translation: { de: "Übersetzung", en: "EN → DE Translation" },
+  translation: { de: "Übersetzung", en: "Sentence Translation" },
   reading: { de: "Lesen", en: "Reading" },
   listening: { de: "Hören", en: "Listening" },
   writing: { de: "Schreiben", en: "Writing" },
   speaking: { de: "Sprechen", en: "Speaking" },
 };
 
-export const TIER_LABELS: Record<DifficultyTier, { de: string; en: string }> = {
+export const STAGE_LABELS: Record<ModuleStage, { de: string; en: string }> = {
+  passive: { de: "Passiv (Auswahl)", en: "Passive (MCQ)" },
+  active: { de: "Aktiv (Schreiben)", en: "Active (Type w/ Article)" },
   easy: { de: "Leicht", en: "Easy" },
   intermediate: { de: "Mittel", en: "Intermediate" },
   hard: { de: "Schwer", en: "Hard" },
 };
+
+export const TIER_LABELS = STAGE_LABELS;
 
 export function getUnlockBlockerMessage(
   map: ProgressMap,
   level: CefrLevel,
   topicId?: string,
   moduleType?: ModuleType,
-  tier?: DifficultyTier
+  tier?: ModuleStage
 ): string | null {
   if (!isLevelUnlocked(map, level)) {
-    const idx = CEFR_LEVELS.indexOf(level);
-    const prev = CEFR_LEVELS[idx - 1];
-    return `Locked: Complete all ${prev} topics and the ${prev} Capstone (${LEVEL_INFO[prev].title}) with ≥ ${PASS_THRESHOLD}% first.`;
+    return `Level ${level} is unavailable.`;
   }
 
   if (!topicId) return null;
   const topics = getTopicsForLevel(level);
   const topicIdx = topics.findIndex((t) => t.id === topicId);
-  if (topicIdx < 0) return "Topic not found.";
+  if (topicIdx < 0) return "Unit not found.";
+  const unit = topics[topicIdx];
 
   if (!isTopicUnlocked(map, level, topicId)) {
     const prevTopic = topics[topicIdx - 1];
-    return `Locked: Complete "${prevTopic.titleDe}" (all 6 modules at ≥ ${PASS_THRESHOLD}%) to unlock this topic.`;
+    return `Locked: Complete "${prevTopic.titleDe}" first to unlock this ${unit.kind}.`;
   }
 
   if (!moduleType) return null;
+  if (!unit.modules.includes(moduleType)) {
+    return `${MODULE_LABELS[moduleType].en} is not part of this ${unit.kind}.`;
+  }
+
   if (!isModuleUnlocked(map, level, topicId, moduleType)) {
-    const modIdx = MODULE_ORDER.indexOf(moduleType);
-    const prevMod = MODULE_ORDER[modIdx - 1];
-    return `Locked: Finish ${MODULE_LABELS[prevMod].de} (${MODULE_LABELS[prevMod].en}) across Easy, Intermediate & Hard with ≥ ${PASS_THRESHOLD}% first.`;
+    return `Locked: Complete both ${MODULE_LABELS.vocab.de} (Passive & Active) and ${MODULE_LABELS.translation.de} (Easy, Intermediate & Hard) to unlock Reading, Listening, Writing, and Speaking.`;
   }
 
   if (!tier) return null;
+  const stages = getStagesForModule(moduleType);
+  if (!stages.includes(tier)) {
+    return `Stage "${tier}" is not valid for ${MODULE_LABELS[moduleType].en}.`;
+  }
+
   if (!isTierUnlocked(map, level, topicId, moduleType, tier)) {
-    const tierIdx = TIER_ORDER.indexOf(tier);
-    const prevTier = TIER_ORDER[tierIdx - 1];
-    return `Locked: Score ≥ ${PASS_THRESHOLD}% on ${TIER_LABELS[prevTier].en} (${TIER_LABELS[prevTier].de}) first.`;
+    const tierIdx = stages.indexOf(tier);
+    const prevTier = stages[tierIdx - 1];
+    if (isMasteryQueueModule(moduleType)) {
+      return `Locked: Master all items in ${STAGE_LABELS[prevTier].en} (${STAGE_LABELS[prevTier].de}) first.`;
+    }
+    return `Locked: Score ≥ ${PASS_THRESHOLD}% on ${STAGE_LABELS[prevTier].en} (${STAGE_LABELS[prevTier].de}) first.`;
   }
 
   return null;
@@ -162,25 +222,32 @@ export interface NextStepPointer {
   level: CefrLevel;
   topicId: string;
   moduleType: ModuleType;
-  tier: DifficultyTier;
+  tier: ModuleStage;
   topicTitleDe: string;
 }
 
-export function getNextRecommendedStep(map: ProgressMap): NextStepPointer {
-  for (const level of CEFR_LEVELS) {
+export function getNextRecommendedStep(
+  map: ProgressMap,
+  preferredLevel?: CefrLevel
+): NextStepPointer {
+  const orderedLevels = preferredLevel
+    ? [preferredLevel, ...CEFR_LEVELS.filter((l) => l !== preferredLevel)]
+    : [...CEFR_LEVELS];
+
+  for (const level of orderedLevels) {
     if (!isLevelUnlocked(map, level)) continue;
     const topics = getTopicsForLevel(level);
     for (const topic of topics) {
       if (!isTopicUnlocked(map, level, topic.id)) continue;
-      for (const mod of MODULE_ORDER) {
+      for (const mod of topic.modules) {
         if (!isModuleUnlocked(map, level, topic.id, mod)) continue;
-        for (const tier of TIER_ORDER) {
-          if (!isTierPassed(map, level, topic.id, mod, tier)) {
+        for (const stage of getStagesForModule(mod)) {
+          if (!isTierPassed(map, level, topic.id, mod, stage)) {
             return {
               level,
               topicId: topic.id,
               moduleType: mod,
-              tier,
+              tier: stage,
               topicTitleDe: topic.titleDe,
             };
           }
@@ -209,31 +276,35 @@ export interface LevelReadiness {
 
 export function computeLevelReadiness(map: ProgressMap, level: CefrLevel): LevelReadiness {
   const topics = getTopicsForLevel(level);
-  const totalTiersPerMod = topics.length * TIER_ORDER.length;
 
-  const byModule = {
+  const byModule: Record<ModuleType, number> = {
     vocab: 0,
     translation: 0,
     reading: 0,
     listening: 0,
     writing: 0,
     speaking: 0,
-  } satisfies Record<ModuleType, number>;
+  };
 
   let passedAll = 0;
-  const totalAll = topics.length * MODULE_ORDER.length * TIER_ORDER.length;
+  let totalAll = 0;
 
-  for (const mod of MODULE_ORDER) {
+  for (const mod of Object.keys(byModule) as ModuleType[]) {
     let passedMod = 0;
+    let totalMod = 0;
+    const stages = getStagesForModule(mod);
     for (const topic of topics) {
-      for (const tier of TIER_ORDER) {
-        if (isTierPassed(map, level, topic.id, mod, tier)) {
+      if (!topic.modules.includes(mod)) continue;
+      for (const stage of stages) {
+        totalMod += 1;
+        totalAll += 1;
+        if (isTierPassed(map, level, topic.id, mod, stage)) {
           passedMod += 1;
           passedAll += 1;
         }
       }
     }
-    byModule[mod] = totalTiersPerMod === 0 ? 0 : Math.round((passedMod / totalTiersPerMod) * 100);
+    byModule[mod] = totalMod === 0 ? 0 : Math.round((passedMod / totalMod) * 100);
   }
 
   const completedTopics = topics.filter((t) => isTopicCompleted(map, level, t.id)).length;
@@ -278,7 +349,7 @@ export function computeUnlockedBadgeIds(
 
   for (const level of CEFR_LEVELS) {
     const topics = getTopicsForLevel(level);
-    if (topics.some((t) => isTopicCompleted(map, level, t.id))) {
+    if (topics.some((t) => t.kind === "topic" && isTopicCompleted(map, level, t.id))) {
       earned.add("topic-master");
     }
     if (isLevelCompleted(map, level)) {
@@ -288,3 +359,9 @@ export function computeUnlockedBadgeIds(
 
   return Array.from(earned);
 }
+
+export function isFirstConceptOfAnyLevel(topicId: string): boolean {
+  return CEFR_LEVELS.some((lvl) => `${lvl.toLowerCase()}-c1` === topicId);
+}
+
+export { LEVEL_INFO };

@@ -2,6 +2,7 @@ import {
   PASS_THRESHOLD,
   type SpeakingTask,
   type TranslationItem,
+  type VocabEntry,
   type WritingTask,
 } from "./types.ts";
 
@@ -22,6 +23,11 @@ export function normalizeGermanWhitespaceAndPunctuation(input: string): string {
     .replace(/\s+/g, " ")
     .replace(/[.!?]+$/g, "")
     .trim();
+}
+
+/** Normalizes non-German acute accents (`é -> e`, `É -> E`) because German keypads omit `é`. */
+function foldNonGermanAccents(input: string): string {
+  return input.replace(/é/g, "e").replace(/É/g, "E");
 }
 
 /** Replaces German umlauts/ß with ASCII base letters only for diagnostic comparison. */
@@ -63,7 +69,7 @@ export function evaluateTranslation(userInput: string, item: TranslationItem): T
 
   for (const candidate of item.acceptedAnswers) {
     const cleanedCandidate = normalizeGermanWhitespaceAndPunctuation(candidate);
-    if (cleanedUser === cleanedCandidate) {
+    if (foldNonGermanAccents(cleanedUser) === foldNonGermanAccents(cleanedCandidate)) {
       return {
         isCorrect: true,
         diagnostic: "Perfekt! Exact German spelling, case, and word order.",
@@ -76,7 +82,10 @@ export function evaluateTranslation(userInput: string, item: TranslationItem): T
   // Check if only capitalization differs (e.g. lowercase noun)
   for (const candidate of item.acceptedAnswers) {
     const cleanedCandidate = normalizeGermanWhitespaceAndPunctuation(candidate);
-    if (cleanedUser.toLowerCase() === cleanedCandidate.toLowerCase()) {
+    if (
+      foldNonGermanAccents(cleanedUser).toLowerCase() ===
+      foldNonGermanAccents(cleanedCandidate).toLowerCase()
+    ) {
       return {
         isCorrect: false,
         diagnostic:
@@ -91,10 +100,10 @@ export function evaluateTranslation(userInput: string, item: TranslationItem): T
   for (const candidate of item.acceptedAnswers) {
     const cleanedCandidate = normalizeGermanWhitespaceAndPunctuation(candidate);
     if (
-      foldGermanDiacritics(cleanedUser).toLowerCase() ===
-        foldGermanDiacritics(cleanedCandidate).toLowerCase() ||
-      foldAsciiDigraphs(cleanedUser).toLowerCase() ===
-        foldAsciiDigraphs(cleanedCandidate).toLowerCase()
+      foldGermanDiacritics(foldNonGermanAccents(cleanedUser)).toLowerCase() ===
+        foldGermanDiacritics(foldNonGermanAccents(cleanedCandidate)).toLowerCase() ||
+      foldAsciiDigraphs(foldNonGermanAccents(cleanedUser)).toLowerCase() ===
+        foldAsciiDigraphs(foldNonGermanAccents(cleanedCandidate)).toLowerCase()
     ) {
       return {
         isCorrect: false,
@@ -141,6 +150,83 @@ export function evaluateClozeWord(userInput: string, expectedWord: string): {
   return {
     isCorrect: false,
     diagnostic: `Correct word: "${expected}"`,
+  };
+}
+
+export function evaluateActiveVocab(
+  userInput: string,
+  entry: Pick<VocabEntry, "article" | "word">
+): {
+  isCorrect: boolean;
+  expected: string;
+  diagnostic: string;
+} {
+  const expected = entry.article ? `${entry.article} ${entry.word}` : entry.word;
+  const cleaned = userInput.trim().replace(/\s+/g, " ").replace(/[.!?,;:]+$/g, "");
+
+  if (!cleaned) {
+    return {
+      isCorrect: false,
+      expected,
+      diagnostic: `Please type the German answer${entry.article ? " with article (der/die/das)" : ""}.`,
+    };
+  }
+
+  if (foldNonGermanAccents(cleaned) === foldNonGermanAccents(expected)) {
+    return { isCorrect: true, expected, diagnostic: "Richtig! Exact match." };
+  }
+
+  if (
+    entry.article &&
+    foldNonGermanAccents(cleaned).toLowerCase() === foldNonGermanAccents(entry.word).toLowerCase()
+  ) {
+    return {
+      isCorrect: false,
+      expected,
+      diagnostic: `Include the article (der / die / das)! Expected: "${expected}"`,
+    };
+  }
+
+  const parts = cleaned.split(" ");
+  if (
+    entry.article &&
+    parts.length >= 2 &&
+    ["der", "die", "das"].includes(parts[0].toLowerCase()) &&
+    foldNonGermanAccents(parts.slice(1).join(" ")) === foldNonGermanAccents(entry.word) &&
+    parts[0].toLowerCase() !== entry.article
+  ) {
+    return {
+      isCorrect: false,
+      expected,
+      diagnostic: `Right word, wrong article! Expected "${expected}" (not "${parts[0]}").`,
+    };
+  }
+
+  if (foldNonGermanAccents(cleaned).toLowerCase() === foldNonGermanAccents(expected).toLowerCase()) {
+    return {
+      isCorrect: false,
+      expected,
+      diagnostic: `Watch German capitalization: "${expected}"`,
+    };
+  }
+
+  if (
+    foldGermanDiacritics(foldNonGermanAccents(cleaned)).toLowerCase() ===
+      foldGermanDiacritics(foldNonGermanAccents(expected)).toLowerCase() ||
+    foldAsciiDigraphs(foldNonGermanAccents(cleaned)).toLowerCase() ===
+      foldAsciiDigraphs(foldNonGermanAccents(expected)).toLowerCase()
+  ) {
+    return {
+      isCorrect: false,
+      expected,
+      diagnostic: `Watch umlaut / ß spelling: "${expected}"`,
+    };
+  }
+
+  return {
+    isCorrect: false,
+    expected,
+    diagnostic: `Correct answer: "${expected}"`,
   };
 }
 

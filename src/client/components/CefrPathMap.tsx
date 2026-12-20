@@ -1,6 +1,7 @@
 import { useState } from "react";
 import {
   Award,
+  BookOpenCheck,
   CheckCircle2,
   Download,
   Lock,
@@ -14,13 +15,16 @@ import {
   buildProgressMap,
   computeLevelReadiness,
   getNextRecommendedStep,
+  getStagesForModule,
   getUnlockBlockerMessage,
+  isFirstConceptOfAnyLevel,
   isLevelCompleted,
   isLevelUnlocked,
+  isTierPassed,
   isTopicCompleted,
   isTopicUnlocked,
   MODULE_LABELS,
-  TIER_LABELS,
+  STAGE_LABELS,
 } from "../../shared/progression.ts";
 import {
   CEFR_LEVELS,
@@ -51,10 +55,17 @@ export function CefrPathMap({
 }: CefrPathMapProps) {
   const [blockerAlert, setBlockerAlert] = useState<string | null>(null);
   const progressMap = buildProgressMap(snapshot.progress);
-  const nextStep = getNextRecommendedStep(progressMap);
+  const nextStep = getNextRecommendedStep(progressMap, selectedLevel);
   const levelInfo = LEVEL_INFO[selectedLevel];
   const topics = getTopicsForLevel(selectedLevel);
   const readiness = computeLevelReadiness(progressMap, selectedLevel);
+
+  const learnedInLevel = snapshot.learnedVocab.filter(
+    (v) => v.level === selectedLevel && (v.passiveLearned || v.activeLearned)
+  ).length;
+  const totalLearned = snapshot.learnedVocab.filter(
+    (v) => v.passiveLearned || v.activeLearned
+  ).length;
 
   const handleLevelClick = (level: CefrLevel) => {
     const blocker = getUnlockBlockerMessage(progressMap, level);
@@ -67,8 +78,10 @@ export function CefrPathMap({
   };
 
   const handleTopicClick = (topicId: string) => {
-    if (snapshot.user.isGuest && (selectedLevel !== "A1" || topicId !== "a1-01")) {
-      onOpenAuth("Sign in or create a free account to continue beyond A1 Topic 1 and store your A1–C2 progress in Cloudflare D1.");
+    if (snapshot.user.isGuest && !isFirstConceptOfAnyLevel(topicId)) {
+      onOpenAuth(
+        "Sign in or create a free account to unlock Concept 2 and all Topics across A1–C2 in Cloudflare D1."
+      );
       return;
     }
     const blocker = getUnlockBlockerMessage(progressMap, selectedLevel, topicId);
@@ -100,19 +113,21 @@ export function CefrPathMap({
           <div className="max-w-2xl space-y-2.5">
             <div className="inline-flex items-center gap-2 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold tracking-wide text-indigo-100 backdrop-blur-xs">
               <Sparkles className="h-3.5 w-3.5" />
-              <span>Strict Goethe Mastery Path • {PASS_THRESHOLD}% Minimum Pass Gate</span>
+              <span>
+                Strict Goethe Mastery Path • Learned Vocab: {totalLearned} / 16,000+ • {PASS_THRESHOLD}% Exam Gate
+              </span>
             </div>
             <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
-              Next Recommended Step: {nextStep.level} — {nextStep.topicTitleDe}
+              Next Step: {nextStep.level} — {nextStep.topicTitleDe}
             </h1>
             <p className="text-sm text-indigo-100/90 sm:text-base">
               Active target:{" "}
               <strong className="font-semibold text-white">
                 {MODULE_LABELS[nextStep.moduleType].de} ({MODULE_LABELS[nextStep.moduleType].en})
               </strong>{" "}
-              • Tier{" "}
+              •{" "}
               <strong className="font-semibold text-white">
-                {TIER_LABELS[nextStep.tier].de} ({TIER_LABELS[nextStep.tier].en})
+                {STAGE_LABELS[nextStep.tier].en} ({STAGE_LABELS[nextStep.tier].de})
               </strong>
             </p>
           </div>
@@ -130,7 +145,9 @@ export function CefrPathMap({
               <button
                 type="button"
                 onClick={() =>
-                  onOpenAuth("Save your Topic 1 streak & unlock all 46 Goethe topics from A1 to C2.")
+                  onOpenAuth(
+                    "Save your Concept 1 streak & unlock all A1–C2 concepts and Goethe topics."
+                  )
                 }
                 className="rounded-2xl border border-white/25 bg-white/10 px-4 py-3.5 text-sm font-semibold text-white backdrop-blur-xs transition hover:bg-white/20"
               >
@@ -180,7 +197,10 @@ export function CefrPathMap({
                 <div className="mt-1 truncate text-xs font-medium text-slate-600 dark:text-slate-400">
                   {LEVEL_INFO[level].title}
                 </div>
-                <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+                <div className="mt-0.5 font-mono text-[10px] text-slate-500 dark:text-slate-400">
+                  {LEVEL_INFO[level].targetCumulativeVocab.toLocaleString()} words
+                </div>
+                <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
                   <div
                     className={`h-full rounded-full transition-all ${
                       completed ? "bg-emerald-500" : "bg-indigo-600"
@@ -214,9 +234,8 @@ export function CefrPathMap({
         </div>
       )}
 
-      {/* Main Split: Topic Path + Readiness & Achievements */}
+      {/* Main Split: Concepts + Topics Path + Readiness & Achievements */}
       <div className="grid gap-6 lg:grid-cols-3">
-        {/* Topic Step-by-Step Path */}
         <div className="space-y-4 lg:col-span-2">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
             <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4 dark:border-slate-800">
@@ -230,12 +249,18 @@ export function CefrPathMap({
                   </h2>
                 </div>
                 <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-                  {levelInfo.subtitle} • {readiness.completedTopics}/{readiness.totalTopics} topics completed
+                  {levelInfo.subtitle} • {readiness.completedTopics}/{readiness.totalTopics} units completed
                 </p>
               </div>
-              <span className="rounded-xl bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
-                {levelInfo.passingRule}
-              </span>
+              <div className="flex flex-col items-end gap-1">
+                <span className="rounded-xl bg-slate-100 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                  {levelInfo.passingRule}
+                </span>
+                <span className="inline-flex items-center gap-1 font-mono text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
+                  <BookOpenCheck className="h-3.5 w-3.5" />
+                  {selectedLevel} Vocab Learned: {learnedInLevel} / {levelInfo.targetNewVocab}
+                </span>
+              </div>
             </div>
 
             <div className="mt-5 space-y-3">
@@ -243,14 +268,21 @@ export function CefrPathMap({
                 const unlocked = isTopicUnlocked(progressMap, selectedLevel, topic.id);
                 const completed = isTopicCompleted(progressMap, selectedLevel, topic.id);
                 const requiresAccount =
-                  snapshot.user.isGuest && (selectedLevel !== "A1" || topic.id !== "a1-01");
+                  snapshot.user.isGuest && !isFirstConceptOfAnyLevel(topic.id);
                 const isNext = nextStep.topicId === topic.id;
 
-                // Count passed module tiers for this topic (6 modules * 3 tiers = 18)
-                const passedTiers = snapshot.progress.filter(
-                  (p) => p.topicId === topic.id && p.passed
-                ).length;
-                const topicPct = Math.round((passedTiers / 18) * 100);
+                let totalStages = 0;
+                let passedStages = 0;
+                for (const mod of topic.modules) {
+                  for (const st of getStagesForModule(mod)) {
+                    totalStages += 1;
+                    if (isTierPassed(progressMap, selectedLevel, topic.id, mod, st)) {
+                      passedStages += 1;
+                    }
+                  }
+                }
+                const topicPct =
+                  totalStages === 0 ? 0 : Math.round((passedStages / totalStages) * 100);
 
                 return (
                   <button
@@ -272,7 +304,9 @@ export function CefrPathMap({
                         completed
                           ? "bg-emerald-600 text-white"
                           : unlocked && !requiresAccount
-                            ? "bg-indigo-600 text-white"
+                            ? topic.kind === "concept"
+                              ? "bg-sky-600 text-white"
+                              : "bg-indigo-600 text-white"
                             : "bg-slate-200 text-slate-500 dark:bg-slate-800 dark:text-slate-400"
                       }`}
                     >
@@ -288,14 +322,24 @@ export function CefrPathMap({
                     <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <div className="flex flex-wrap items-center gap-2">
+                          <span
+                            className={`rounded-md px-2 py-0.5 text-[10px] font-bold uppercase ${
+                              topic.kind === "concept"
+                                ? "bg-sky-100 text-sky-800 dark:bg-sky-950/60 dark:text-sky-300"
+                                : topic.kind === "capstone"
+                                  ? "bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300"
+                                  : "bg-indigo-100 text-indigo-800 dark:bg-indigo-950/60 dark:text-indigo-300"
+                            }`}
+                          >
+                            {topic.kind === "concept"
+                              ? "CONCEPT • 2 MODULES"
+                              : topic.kind === "capstone"
+                                ? "CAPSTONE EXAM"
+                                : "TOPIC • 6 MODULES"}
+                          </span>
                           <h3 className="text-base font-bold text-slate-900 dark:text-white">
                             {topic.titleDe}
                           </h3>
-                          {topic.isCapstone && (
-                            <span className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800 dark:bg-amber-900/50 dark:text-amber-300">
-                              CAPSTONE EXAM
-                            </span>
-                          )}
                           {isNext && (
                             <span className="rounded-md bg-indigo-600 px-2 py-0.5 text-[11px] font-bold text-white">
                               ACTIVE STEP
@@ -308,15 +352,20 @@ export function CefrPathMap({
                           )}
                         </div>
                         <span className="font-mono text-xs font-semibold text-slate-500 dark:text-slate-400">
-                          {passedTiers}/18 tiers ({topicPct}%)
+                          {passedStages}/{totalStages} stages ({topicPct}%)
                         </span>
                       </div>
 
                       <div className="mt-0.5 text-xs font-medium text-slate-600 dark:text-slate-400">
                         {topic.titleEn} — {topic.description}
                       </div>
-                      <div className="mt-1.5 text-[11px] font-medium text-indigo-700 dark:text-indigo-400">
-                        Goethe Focus: {topic.goetheFocus}
+                      <div className="mt-1.5 flex flex-wrap items-center gap-3 text-[11px] font-medium text-indigo-700 dark:text-indigo-400">
+                        <span>Goethe Focus: {topic.goetheFocus}</span>
+                        {topic.vocabCount > 0 && (
+                          <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                            {topic.vocabCount} vocab words
+                          </span>
+                        )}
                       </div>
                     </div>
                   </button>
@@ -333,7 +382,7 @@ export function CefrPathMap({
               {selectedLevel} Goethe Readiness Breakdown
             </h3>
             <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-              All 6 pillars across every topic in {selectedLevel}
+              All 6 pillars across concepts & topics in {selectedLevel}
             </p>
             <div className="mt-4 space-y-3">
               {MODULE_ORDER.map((mod) => {

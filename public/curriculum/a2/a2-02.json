@@ -1,0 +1,2598 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "kind": "topic",
+  "order": 9,
+  "titleDe": "Wohnen, Umzug & Nachbarschaft",
+  "titleEn": "Moving House & Neighborhood",
+  "description": "Viewing apartments, reporting issues to landlords, and neighbors.",
+  "goetheFocus": "Two-way prepositions (Wechselpräpositionen: wo vs wohin)",
+  "vocab": [
+    {
+      "id": "v-a2-02-001",
+      "article": "der",
+      "word": "Umzug",
+      "plural": "die Umzüge",
+      "partOfSpeech": "Nomen",
+      "english": "move (house move)",
+      "exampleDe": "Der Umzug ist sehr wichtig.",
+      "exampleEn": "The move (house move) is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Umzug"
+    },
+    {
+      "id": "v-a2-02-002",
+      "article": "",
+      "word": "einziehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to move in",
+      "exampleDe": "Ich ziehe heute ein.",
+      "exampleEn": "I move in today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "ziehe"
+    },
+    {
+      "id": "v-a2-02-003",
+      "article": "",
+      "word": "bauen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to build",
+      "exampleDe": "Ich baue gern.",
+      "exampleEn": "I like to build.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "baue"
+    },
+    {
+      "id": "v-a2-02-004",
+      "article": "",
+      "word": "renovieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to renovate",
+      "exampleDe": "Wir renovieren heute.",
+      "exampleEn": "We renovate today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "renovieren"
+    },
+    {
+      "id": "v-a2-02-005",
+      "article": "das",
+      "word": "Stockwerk",
+      "plural": "die Stockwerke",
+      "partOfSpeech": "Nomen",
+      "english": "floor / story (Stockwerk)",
+      "exampleDe": "Das Stockwerk ist sehr wichtig.",
+      "exampleEn": "The floor / story (Stockwerk) is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Stockwerk"
+    },
+    {
+      "id": "v-a2-02-006",
+      "article": "das",
+      "word": "Erdgeschoss",
+      "plural": "die Erdgeschosse",
+      "partOfSpeech": "Nomen",
+      "english": "ground floor",
+      "exampleDe": "Wir sprechen über das Erdgeschoss.",
+      "exampleEn": "We are talking about the ground floor.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Erdgeschoss"
+    },
+    {
+      "id": "v-a2-02-007",
+      "article": "der",
+      "word": "Keller",
+      "plural": "die Keller",
+      "partOfSpeech": "Nomen",
+      "english": "basement / cellar",
+      "exampleDe": "Paul findet den Keller gut.",
+      "exampleEn": "Paul thinks the basement / cellar is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Keller"
+    },
+    {
+      "id": "v-a2-02-008",
+      "article": "das",
+      "word": "Wohnzimmer",
+      "plural": "die Wohnzimmer",
+      "partOfSpeech": "Nomen",
+      "english": "living room",
+      "exampleDe": "Ich habe ein Wohnzimmer.",
+      "exampleEn": "I have living room.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Wohnzimmer"
+    },
+    {
+      "id": "v-a2-02-009",
+      "article": "das",
+      "word": "Schlafzimmer",
+      "plural": "die Schlafzimmer",
+      "partOfSpeech": "Nomen",
+      "english": "bedroom",
+      "exampleDe": "Das Schlafzimmer ist sehr wichtig.",
+      "exampleEn": "The bedroom is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Schlafzimmer"
+    },
+    {
+      "id": "v-a2-02-010",
+      "article": "die",
+      "word": "Tür",
+      "plural": "die Türen",
+      "partOfSpeech": "Nomen",
+      "english": "door",
+      "exampleDe": "Wir sprechen über die Tür.",
+      "exampleEn": "We are talking about the door.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Tür"
+    },
+    {
+      "id": "v-a2-02-011",
+      "article": "das",
+      "word": "Fenster",
+      "plural": "die Fenster",
+      "partOfSpeech": "Nomen",
+      "english": "window",
+      "exampleDe": "Paul findet das Fenster gut.",
+      "exampleEn": "Paul thinks the window is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Fenster"
+    },
+    {
+      "id": "v-a2-02-012",
+      "article": "das",
+      "word": "Schloss",
+      "plural": "die Schlösser",
+      "partOfSpeech": "Nomen",
+      "english": "lock / palace",
+      "exampleDe": "Ich habe ein Schloss.",
+      "exampleEn": "I have lock / palace.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Schloss"
+    },
+    {
+      "id": "v-a2-02-013",
+      "article": "der",
+      "word": "Stuhl",
+      "plural": "die Stühle",
+      "partOfSpeech": "Nomen",
+      "english": "chair",
+      "exampleDe": "Der Stuhl ist sehr wichtig.",
+      "exampleEn": "The chair is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Stuhl"
+    },
+    {
+      "id": "v-a2-02-014",
+      "article": "die",
+      "word": "Lampe",
+      "plural": "die Lampen",
+      "partOfSpeech": "Nomen",
+      "english": "lamp",
+      "exampleDe": "Wir sprechen über die Lampe.",
+      "exampleEn": "We are talking about the lamp.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Lampe"
+    },
+    {
+      "id": "v-a2-02-015",
+      "article": "die",
+      "word": "Heizung",
+      "plural": "die Heizungen",
+      "partOfSpeech": "Nomen",
+      "english": "heating",
+      "exampleDe": "Paul findet die Heizung gut.",
+      "exampleEn": "Paul thinks the heating is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Heizung"
+    },
+    {
+      "id": "v-a2-02-016",
+      "article": "der",
+      "word": "Müll",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "trash / garbage",
+      "exampleDe": "Der Müll ist hier.",
+      "exampleEn": "The trash / garbage is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Müll"
+    },
+    {
+      "id": "v-a2-02-017",
+      "article": "die",
+      "word": "Pflanze",
+      "plural": "die Pflanzen",
+      "partOfSpeech": "Nomen",
+      "english": "plant",
+      "exampleDe": "Die Pflanze ist sehr wichtig.",
+      "exampleEn": "The plant is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Pflanze"
+    },
+    {
+      "id": "v-a2-02-018",
+      "article": "der",
+      "word": "Haushalt",
+      "plural": "die Haushalte",
+      "partOfSpeech": "Nomen",
+      "english": "household",
+      "exampleDe": "Wir sprechen über den Haushalt.",
+      "exampleEn": "We are talking about the household.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Haushalt"
+    },
+    {
+      "id": "v-a2-02-019",
+      "article": "",
+      "word": "putzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to clean",
+      "exampleDe": "Wir putzen heute.",
+      "exampleEn": "We clean today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "putzen"
+    },
+    {
+      "id": "v-a2-02-020",
+      "article": "",
+      "word": "sauber",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "clean",
+      "exampleDe": "Es ist sauber.",
+      "exampleEn": "It is clean.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "sauber"
+    },
+    {
+      "id": "v-a2-02-021",
+      "article": "",
+      "word": "schmutzig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "dirty",
+      "exampleDe": "Das ist sehr schmutzig.",
+      "exampleEn": "That is very dirty.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "schmutzig"
+    },
+    {
+      "id": "v-a2-02-022",
+      "article": "",
+      "word": "offen",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "open (state)",
+      "exampleDe": "Diese Idee ist offen.",
+      "exampleEn": "This idea is open (state).",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "offen"
+    },
+    {
+      "id": "v-a2-02-023",
+      "article": "",
+      "word": "dunkel",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "dark",
+      "exampleDe": "Mein Freund ist dunkel.",
+      "exampleEn": "My friend is dark.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "dunkel"
+    },
+    {
+      "id": "v-a2-02-024",
+      "article": "die",
+      "word": "Garage",
+      "plural": "die Garagen",
+      "partOfSpeech": "Nomen",
+      "english": "garage",
+      "exampleDe": "Ich habe eine Garage.",
+      "exampleEn": "I have garage.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Garage"
+    },
+    {
+      "id": "v-a2-02-025",
+      "article": "die",
+      "word": "Baustelle",
+      "plural": "die Baustellen",
+      "partOfSpeech": "Nomen",
+      "english": "construction site",
+      "exampleDe": "Die Baustelle ist sehr wichtig.",
+      "exampleEn": "The construction site is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Baustelle"
+    },
+    {
+      "id": "v-a2-02-026",
+      "article": "die",
+      "word": "Ruhe",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "quiet / peace",
+      "exampleDe": "Wir sprechen über die Ruhe.",
+      "exampleEn": "We are talking about the quiet / peace.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Ruhe"
+    },
+    {
+      "id": "v-a2-02-027",
+      "article": "die",
+      "word": "Katze",
+      "plural": "die Katzen",
+      "partOfSpeech": "Nomen",
+      "english": "cat",
+      "exampleDe": "Paul findet die Katze gut.",
+      "exampleEn": "Paul thinks the cat is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Katze"
+    },
+    {
+      "id": "v-a2-02-028",
+      "article": "das",
+      "word": "Tier",
+      "plural": "die Tiere",
+      "partOfSpeech": "Nomen",
+      "english": "animal / pet",
+      "exampleDe": "Ich habe ein Tier.",
+      "exampleEn": "I have animal / pet.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Tier"
+    },
+    {
+      "id": "v-a2-02-029",
+      "article": "der",
+      "word": "Vogel",
+      "plural": "die Vögel",
+      "partOfSpeech": "Nomen",
+      "english": "bird",
+      "exampleDe": "Der Vogel ist sehr wichtig.",
+      "exampleEn": "The bird is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Vogel"
+    },
+    {
+      "id": "v-a2-02-030",
+      "article": "der",
+      "word": "Club",
+      "plural": "die Clubs",
+      "partOfSpeech": "Nomen",
+      "english": "club / nightclub",
+      "exampleDe": "Wir sprechen über den Club.",
+      "exampleEn": "We are talking about the club / nightclub.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Club"
+    },
+    {
+      "id": "v-a2-02-031",
+      "article": "das",
+      "word": "Theater",
+      "plural": "die Theater",
+      "partOfSpeech": "Nomen",
+      "english": "theater",
+      "exampleDe": "Paul findet das Theater gut.",
+      "exampleEn": "Paul thinks the theater is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Theater"
+    },
+    {
+      "id": "v-a2-02-032",
+      "article": "die",
+      "word": "Veranstaltung",
+      "plural": "die Veranstaltungen",
+      "partOfSpeech": "Nomen",
+      "english": "event",
+      "exampleDe": "Ich habe eine Veranstaltung.",
+      "exampleEn": "I have event.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Veranstaltung"
+    },
+    {
+      "id": "v-a2-02-033",
+      "article": "die",
+      "word": "Ausstellung",
+      "plural": "die Ausstellungen",
+      "partOfSpeech": "Nomen",
+      "english": "exhibition",
+      "exampleDe": "Die Ausstellung ist sehr wichtig.",
+      "exampleEn": "The exhibition is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Ausstellung"
+    },
+    {
+      "id": "v-a2-02-034",
+      "article": "die",
+      "word": "Messe",
+      "plural": "die Messen",
+      "partOfSpeech": "Nomen",
+      "english": "trade fair / expo",
+      "exampleDe": "Wir sprechen über die Messe.",
+      "exampleEn": "We are talking about the trade fair / expo.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Messe"
+    },
+    {
+      "id": "v-a2-02-035",
+      "article": "das",
+      "word": "Museum",
+      "plural": "die Museen",
+      "partOfSpeech": "Nomen",
+      "english": "museum",
+      "exampleDe": "Paul findet das Museum gut.",
+      "exampleEn": "Paul thinks the museum is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Museum"
+    },
+    {
+      "id": "v-a2-02-036",
+      "article": "die",
+      "word": "Kultur",
+      "plural": "die Kulturen",
+      "partOfSpeech": "Nomen",
+      "english": "culture",
+      "exampleDe": "Ich habe eine Kultur.",
+      "exampleEn": "I have culture.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Kultur"
+    },
+    {
+      "id": "v-a2-02-037",
+      "article": "die",
+      "word": "Kirche",
+      "plural": "die Kirchen",
+      "partOfSpeech": "Nomen",
+      "english": "church",
+      "exampleDe": "Die Kirche ist sehr wichtig.",
+      "exampleEn": "The church is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Kirche"
+    },
+    {
+      "id": "v-a2-02-038",
+      "article": "der",
+      "word": "Zirkus",
+      "plural": "die Zirkusse",
+      "partOfSpeech": "Nomen",
+      "english": "circus",
+      "exampleDe": "Wir sprechen über den Zirkus.",
+      "exampleEn": "We are talking about the circus.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Zirkus"
+    },
+    {
+      "id": "v-a2-02-039",
+      "article": "der",
+      "word": "Zoo",
+      "plural": "die Zoos",
+      "partOfSpeech": "Nomen",
+      "english": "zoo",
+      "exampleDe": "Paul findet den Zoo gut.",
+      "exampleEn": "Paul thinks the zoo is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Zoo"
+    },
+    {
+      "id": "v-a2-02-040",
+      "article": "der",
+      "word": "Autor",
+      "plural": "die Autoren",
+      "partOfSpeech": "Nomen",
+      "english": "author",
+      "exampleDe": "Der Autor wohnt in Berlin.",
+      "exampleEn": "The author lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Autor"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-02-t1",
+      "tier": "easy",
+      "english": "We are moving in on the ground floor.",
+      "acceptedAnswers": [
+        "Wir ziehen im Erdgeschoss ein."
+      ],
+      "grammarHint": "'einziehen' splits; 'das Erdgeschoss'.",
+      "keyGrammarPoint": "einziehen + Erdgeschoss",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-02-002",
+        "v-a1-c6-001",
+        "v-a2-02-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t2",
+      "tier": "easy",
+      "english": "The living room is brighter than the basement.",
+      "acceptedAnswers": [
+        "Das Wohnzimmer ist heller als der Keller."
+      ],
+      "grammarHint": "Comparative + 'als'.",
+      "keyGrammarPoint": "Wohnzimmer + Keller",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-008",
+        "v-a1-c1-037",
+        "v-a1-02-032",
+        "v-a2-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t3",
+      "tier": "easy",
+      "english": "Please open the door and the window! (formal)",
+      "acceptedAnswers": [
+        "Machen Sie bitte die Tür und das Fenster auf!"
+      ],
+      "grammarHint": "'aufmachen' splits at end.",
+      "keyGrammarPoint": "aufmachen",
+      "requiredVocabIds": [
+        "v-a1-c1-042",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c5-001",
+        "v-a2-02-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t4",
+      "tier": "easy",
+      "english": "Our lamp hangs over the chair.",
+      "acceptedAnswers": [
+        "Unsere Lampe hängt über dem Stuhl."
+      ],
+      "grammarHint": "Location with 'über + Dative'.",
+      "keyGrammarPoint": "hängen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a2-02-014",
+        "v-a2-c2-009",
+        "v-a1-c6-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t5",
+      "tier": "easy",
+      "english": "Is the kitchen clean or dirty?",
+      "acceptedAnswers": [
+        "Ist die Küche sauber oder schmutzig?"
+      ],
+      "grammarHint": "Predicate adjectives.",
+      "keyGrammarPoint": "sauber/schmutzig",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-006",
+        "v-a2-02-020",
+        "v-a1-c7-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t6",
+      "tier": "easy",
+      "english": "My cat is sleeping in the bedroom.",
+      "acceptedAnswers": [
+        "Meine Katze schläft im Schlafzimmer."
+      ],
+      "grammarHint": "Stem change a -> ä: schläft.",
+      "keyGrammarPoint": "Katze + Schlafzimmer",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a2-02-027",
+        "v-a1-c2-022",
+        "v-a1-c6-001",
+        "v-a2-02-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t7",
+      "tier": "intermediate",
+      "english": "We must tidy up the household and put the rubbish outside.",
+      "acceptedAnswers": [
+        "Wir müssen den Haushalt aufräumen und den Müll nach draußen bringen."
+      ],
+      "grammarHint": "'aufräumen' + 'Müll'.",
+      "keyGrammarPoint": "Haushalt + Müll",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c5-001",
+        "v-a2-02-018",
+        "v-a2-c2-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t8",
+      "tier": "intermediate",
+      "english": "Because of the construction site, it is not quiet on the street.",
+      "acceptedAnswers": [
+        "Wegen der Baustelle ist es auf der Straße nicht ruhig."
+      ],
+      "grammarHint": "'wegen' + dative/genitive.",
+      "keyGrammarPoint": "wegen + Baustelle",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a2-02-025",
+        "v-a1-c1-037",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t9",
+      "tier": "intermediate",
+      "english": "The heating in our apartment is unfortunately broken, so it is very dark and cold.",
+      "acceptedAnswers": [
+        "Die Heizung in unserer Wohnung ist leider kaputt, deshalb ist es sehr dunkel und kalt."
+      ],
+      "grammarHint": "'Heizung', 'dunkel', 'kalt'.",
+      "keyGrammarPoint": "Heizung + deshalb",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-015",
+        "v-a1-c6-001",
+        "v-a1-c5-009",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t10",
+      "tier": "intermediate",
+      "english": "Before the move we painted and renovated the second floor.",
+      "acceptedAnswers": [
+        "Vor dem Umzug haben wir das zweite Stockwerk renoviert."
+      ],
+      "grammarHint": "'renovieren' has no 'ge-'.",
+      "keyGrammarPoint": "Umzug + renovieren",
+      "requiredVocabIds": [
+        "v-a1-c4-027",
+        "v-a1-c5-001",
+        "v-a2-02-001",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t11",
+      "tier": "intermediate",
+      "english": "Did you close the lock on the garage?",
+      "acceptedAnswers": [
+        "Hast du das Schloss an der Garage zugemacht?"
+      ],
+      "grammarHint": "'das Schloss', 'zumachen'.",
+      "keyGrammarPoint": "Schloss + Garage",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a2-02-012",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t12",
+      "tier": "intermediate",
+      "english": "At the theater and museum there is an interesting exhibition.",
+      "acceptedAnswers": [
+        "Im Theater und im Museum gibt es eine interessante Ausstellung."
+      ],
+      "grammarHint": "'Ausstellung' = exhibition.",
+      "keyGrammarPoint": "Museum + Ausstellung",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a2-02-031",
+        "v-a1-c7-001",
+        "v-a2-02-035",
+        "v-a1-c2-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t13",
+      "tier": "hard",
+      "english": "Our neighbor has a little bird and two plants on the balcony next to the church.",
+      "acceptedAnswers": [
+        "Unser Nachbar hat einen kleinen Vogel und zwei Pflanzen auf dem Balkon neben der Kirche."
+      ],
+      "grammarHint": "'neben + Dative' for location.",
+      "keyGrammarPoint": "Pflanze + neben",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-01-010",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c8-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t14",
+      "tier": "hard",
+      "english": "When we entered the dark cellar, we saw that the window was still open.",
+      "acceptedAnswers": [
+        "Als wir in den dunklen Keller gegangen sind, haben wir gesehen, dass das Fenster noch offen war."
+      ],
+      "grammarHint": "'als' + 'dass' verb-final.",
+      "keyGrammarPoint": "Keller + offen",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a2-02-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t15",
+      "tier": "hard",
+      "english": "Do you know whether the zoo or the circus opens earlier on Sunday?",
+      "acceptedAnswers": [
+        "Weißt du, wie der Zoo oder der Zirkus am Sonntag früher aufmacht?"
+      ],
+      "grammarHint": "Indirect question with 'ob'.",
+      "keyGrammarPoint": "wie + Zoo/Zirkus",
+      "requiredVocabIds": [
+        "v-a1-c2-015",
+        "v-a1-c1-008",
+        "v-a1-c7-015",
+        "v-a1-c5-001",
+        "v-a2-02-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t16",
+      "tier": "hard",
+      "english": "The author gave a lecture at the cultural event in the club yesterday.",
+      "acceptedAnswers": [
+        "Der Autor hat gestern bei der Veranstaltung für Kultur im Club gesprochen."
+      ],
+      "grammarHint": "'Veranstaltung', 'Autor', 'Club'.",
+      "keyGrammarPoint": "Veranstaltung + Autor",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-02-040",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c6-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t17",
+      "tier": "hard",
+      "english": "Please put the green plant beside the sofa, because there is more light there! (formal)",
+      "acceptedAnswers": [
+        "Stellen Sie bitte die grüne Pflanze neben das Sofa, weil es dort mehr Licht gibt!"
+      ],
+      "grammarHint": "'neben das Sofa' (accusative direction).",
+      "keyGrammarPoint": "Wechselpräp + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c2-029",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c5-001",
+        "v-a1-03-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-02-t18",
+      "tier": "hard",
+      "english": "My brother is building a new house, because the old apartment had too little peace.",
+      "acceptedAnswers": [
+        "Mein Bruder baut ein neues Haus, weil die alte Wohnung zu wenig Ruhe hatte."
+      ],
+      "grammarHint": "'bauen', 'Ruhe', 'weil'.",
+      "keyGrammarPoint": "bauen + Ruhe",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-042",
+        "v-a2-02-003",
+        "v-a2-02-002",
+        "v-a1-c8-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-02-r-e1",
+        "tier": "easy",
+        "formatLabel": "Anzeige",
+        "title": "Helle Wohnung im Erdgeschoss",
+        "passage": "Schöne Wohnung im Erdgeschoss zu vermieten! Sie hat ein großes Wohnzimmer, ein Schlafzimmer, eine Küche und ein Bad. Alle Fenster sind groß, also ist es nie dunkel. Eine Garage gehört auch zur Wohnung. Die Heizung ist neu!",
+        "questions": [
+          {
+            "id": "a2-02-r-e1-q1",
+            "prompt": "Wo liegt die Wohnung?",
+            "options": [
+              "Im ersten Stock",
+              "Im dritten Stock",
+              "Im Erdgeschoss",
+              "Im Keller"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im Erdgeschoss",
+            "explanation": "Ground floor."
+          },
+          {
+            "id": "a2-02-r-e1-q2",
+            "prompt": "Was gehört auch zur Wohnung?",
+            "options": [
+              "Ein Garten",
+              "Eine Garage",
+              "Ein Zirkus",
+              "Ein Aufzug"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Eine Garage gehört auch zur Wohnung.",
+            "explanation": "A garage."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Bitte aufräumen!",
+        "passage": "Lieber Tom! Heute Nachmittag kommt der Vermieter in unsere Wohnung. Bitte mach alle Fenster auf, putz die Küche sauber und bring den Müll weg! Ich hole unsere Katze vom Arzt ab. Bis sechzehn Uhr! Lena",
+        "questions": [
+          {
+            "id": "a2-02-r-e2-q1",
+            "prompt": "Wer kommt heute Nachmittag?",
+            "options": [
+              "Die Nachbar",
+              "Der Vermieter",
+              "Ein Autor",
+              "Der Vater"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kommt der Vermieter",
+            "explanation": "Landlord."
+          },
+          {
+            "id": "a2-02-r-e2-q2",
+            "prompt": "Was soll Tom sauber putzen?",
+            "options": [
+              "Den Keller",
+              "Die Garage",
+              "Die Küche",
+              "Den Balkon"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "putz die Küche sauber",
+            "explanation": "Kitchen."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-r-e3",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Museum für Kultur",
+        "passage": "Willkommen im Museum für Kultur! Unsere neue Ausstellung über alte Häuser und Möbel ist von Dienstag bis Sonntag von zehn bis achtzehn Uhr offen. Am Freitag kostet der Eintritt nichts! Tiere dürfen leider nicht ins Haus.",
+        "questions": [
+          {
+            "id": "a2-02-r-e3-q1",
+            "prompt": "Wann ist der Eintritt kostenlos?",
+            "options": [
+              "Am Dienstag",
+              "Am Freitag",
+              "Am Samstag",
+              "Am Sonntag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Am Freitag kostet der Eintritt nichts!",
+            "explanation": "Friday."
+          },
+          {
+            "id": "a2-02-r-e3-q2",
+            "prompt": "Was darf nicht ins Museum?",
+            "options": [
+              "Kinder",
+              "Tiere",
+              "Taschen",
+              "Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Tiere dürfen leider nicht ins Haus.",
+            "explanation": "Animals."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-02-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Nach dem Umzug",
+        "passage": "Liebe Sara! Unser Umzug ist endlich fertig! Wir wohnen jetzt im dritten Stockwerk und haben viel Platz. Gestern haben mein Partner und ich die Zimmer renoviert und alle Lampen gehängt. Im Wohnzimmer stehen schon ein schöner Tisch und vier bequeme Stühle. Nur im Keller liegen noch ein paar Koffer. Wann besuchst du uns?",
+        "questions": [
+          {
+            "id": "a2-02-r-m1-q1",
+            "prompt": "In welchem Stockwerk wohnen sie jetzt?",
+            "options": [
+              "Im Erdgeschoss",
+              "Im ersten Stockwerk",
+              "Im zweiten Stockwerk",
+              "Im dritten Stockwerk"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "im dritten Stockwerk",
+            "explanation": "3rd floor."
+          },
+          {
+            "id": "a2-02-r-m1-q2",
+            "prompt": "Was liegt noch im Keller?",
+            "options": [
+              "Die Lampen",
+              "Die Stühle",
+              "Ein paar Koffer",
+              "Die Pflanzen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im Keller liegen noch ein paar Koffer.",
+            "explanation": "A few suitcases."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Notiz",
+        "title": "Probleme im Haus",
+        "passage": "Lieber Herr Karl, leider müssen wir uns über die Baustelle nebenan beschweren. Seit einer Woche ist es ab sieben Uhr sehr laut, und durch die offenen Fenster wird hier alles schnell schmutzig! Außerdem geht das Schloss an der Tür zum Garten nicht richtig. Können Sie jemand schicken? Familie Paul",
+        "questions": [
+          {
+            "id": "a2-02-r-m2-q1",
+            "prompt": "Warum ist es seit einer Woche sehr laut?",
+            "options": [
+              "Wegen dem Club",
+              "Wegen der Baustelle nebenan",
+              "Wegen der Katze",
+              "Wegen den Kindern"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Baustelle nebenan",
+            "explanation": "Construction site next door."
+          },
+          {
+            "id": "a2-02-r-m2-q2",
+            "prompt": "Was geht nicht richtig?",
+            "options": [
+              "Die Heizung",
+              "Die Lampe",
+              "Das Schloss an der Tür",
+              "Das Fenster"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "das Schloss an der Tür",
+            "explanation": "Lock on the door."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Prospekt",
+        "title": "Kultur am Wochenende",
+        "passage": "Was machen wir am Sonntag? Besuchen Sie mit der Familie unseren großen Zoo und sehen Sie viele Tiere und bunte Vögel! Am Nachmittag gibt es auf der Messe eine kleine Veranstaltung mit Spielen, oder gehen Sie um achtzehn Uhr ins Theater. Für junge Leute öffnet am Abend auch der bekannte Club neben der Kirche.",
+        "questions": [
+          {
+            "id": "a2-02-r-m3-q1",
+            "prompt": "Was kann man im Zoo sehen?",
+            "options": [
+              "Alte Autos",
+              "Viele Tiere und bunte Vögel",
+              "Bücher",
+              "Lampen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "viele Tiere und bunte Vögel!",
+            "explanation": "Animals and birds."
+          },
+          {
+            "id": "a2-02-r-m3-q2",
+            "prompt": "Wann beginnt das Theater?",
+            "options": [
+              "Um sechzehn Uhr",
+              "Um siebzehn Uhr",
+              "Um achtzehn Uhr",
+              "Um zwanzig Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "um achtzehn Uhr ins Theater.",
+            "explanation": "18:00."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-02-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Ruhe auf dem Land",
+        "passage": "Früher hat Lukas mitten in der Stadt gewohnt. Aber dort gab es immer eine Baustelle, viele Autos und wenig Ruhe. Deshalb hat er vor zwei Jahren ein kleines Haus auf dem Dorf gebaut! Jetzt steht sein Haus zwischen vielen grünen Pflanzen und Bäumen. Morgens hört er die Vögel draußen, und seine Katze schläft zufrieden vor der warmen Heizung. Er sagt, dass er nie wieder umziehen möchte.",
+        "questions": [
+          {
+            "id": "a2-02-r-h1-q1",
+            "prompt": "Warum hat Lukas ein Haus auf dem Dorf gebaut?",
+            "options": [
+              "Es gab keinen Club",
+              "In der Stadt gab es eine Baustelle und wenig Ruhe",
+              "Seine Wohnung war zu groß",
+              "Er wollte in den Zoo"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine Baustelle, viele Autos und wenig Ruhe. Deshalb",
+            "explanation": "Too noisy in city."
+          },
+          {
+            "id": "a2-02-r-h1-q2",
+            "prompt": "Was hört er morgens?",
+            "options": [
+              "Viele Autos",
+              "Den Zirkus",
+              "Die Vögel draußen",
+              "Die Baustelle"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "hört er die Vögel draußen",
+            "explanation": "Birds singing."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Haushalt zusammen machen",
+        "passage": "Lieber Max! Weil du heute später aus der Firma kommst, habe ich schon den ganzen Haushalt gemacht. Ich habe das Wohnzimmer aufgeräumt, alle Tische geputzt und die schönen Pflanzen ans Fenster gestellt. Aber bitte denk darauf, dass die Garage noch offen ist! Mach bitte das Schloss zu, wenn du mit dem Auto nach Hause kommst. Dann können wir uns bequem auf das Sofa setzen! Deine Nina",
+        "questions": [
+          {
+            "id": "a2-02-r-h2-q1",
+            "prompt": "Warum hat Nina den Haushalt schon gemacht?",
+            "options": [
+              "Sie hat Urlaub",
+              "Max kommt später aus der Firma",
+              "Die Eltern kommen",
+              "Es ist Sonntag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Weil du heute später aus der Firma kommst",
+            "explanation": "Max is coming late."
+          },
+          {
+            "id": "a2-02-r-h2-q2",
+            "prompt": "Was soll Max machen, wenn er nach Hause kommt?",
+            "options": [
+              "Die Pflanzen sehen",
+              "Das Schloss an der Garage zumachen",
+              "Kochen",
+              "Den Müll suchen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das Schloss zu, wenn du mit dem Auto",
+            "explanation": "Lock the garage."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-r-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Abend im Theater",
+        "passage": "Am Donnerstag lädt unsere Stadt zu einer besonderen Veranstaltung ein: Ein bekannter Autor aus Österreich liest im kleinen Theater aus seinem neuen Buch! Nach dem Lesen diskutiert er mit den Gästen über alte und moderne Häuser und über das Leben in der Stadt. Der Eintritt kostet zehn Euro, aber Jugendliche zahlen nur fünf Euro. Alle Türen machen um neunzehn Uhr dreißig auf.",
+        "questions": [
+          {
+            "id": "a2-02-r-h3-q1",
+            "prompt": "Wer liest am Donnerstag im Theater?",
+            "options": [
+              "Ein Musiker",
+              "Ein Schauspieler",
+              "Ein bekannter Autor aus Österreich",
+              "Der Vermieter"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ein bekannter Autor aus Österreich",
+            "explanation": "Author from Austria."
+          },
+          {
+            "id": "a2-02-r-h3-q2",
+            "prompt": "Wann machen die Türen auf?",
+            "options": [
+              "Um achtzehn Uhr",
+              "Um neunzehn Uhr",
+              "Um neunzehn Uhr dreißig",
+              "Um zwanzig Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "um neunzehn Uhr dreißig auf.",
+            "explanation": "19:30."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-02-l-e1",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Zimmer ansehen",
+        "contextEn": "Viewing an apartment.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Vermieter",
+            "gender": "male",
+            "lineDe": "Hier ist das Schlafzimmer. Es ist sehr ruhig, weil das Fenster zum Garten geht.",
+            "lineEn": "Quiet bedroom facing garden."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Toll! Und ist im Keller auch Platz für mein Fahrrad?",
+            "lineEn": "Space in cellar for bike?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-e1-q1",
+            "prompt": "Wohin geht das Fenster vom Schlafzimmer?",
+            "options": [
+              "Auf die Baustelle",
+              "Auf die Straße",
+              "Zum Garten",
+              "Zur Kirche"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "das Fenster zum Garten geht.",
+            "explanation": "To the garden."
+          },
+          {
+            "id": "a2-02-l-e1-q2",
+            "prompt": "Was möchte die Frau in den Keller stellen?",
+            "options": [
+              "Eine Lampe",
+              "Ihr Fahrrad",
+              "Einen Schrank",
+              "Ihre Katze"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Platz für mein Fahrrad?",
+            "explanation": "Bicycle."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-l-e2",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Wohin am Wochenende?",
+        "contextEn": "Choosing an outing.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Gehen wir am Samstag in den Zirkus oder lieber in das neue Museum?",
+            "lineEn": "Circus or museum?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "In den Zirkus! Dort gibt es lustige Tiere und bunte Vögel. Dann trinken wir einen Kaffee neben der Kirche.",
+            "lineEn": "Circus with animals and birds."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-e2-q1",
+            "prompt": "Wohin gehen Tim und Anna am Samstag?",
+            "options": [
+              "Ins Theater",
+              "In den Zoo",
+              "In den Zirkus",
+              "Auf die Messe"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "In den Zirkus!",
+            "explanation": "Circus."
+          },
+          {
+            "id": "a2-02-l-e2-q2",
+            "prompt": "Wo trinken sie dann einen Kaffee?",
+            "options": [
+              "Am Bahnhof",
+              "Neben der Kirche",
+              "Im Club",
+              "Im Haus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "neben der Kirche.",
+            "explanation": "Next to the church."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-l-e3",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Im Haushalt helfen",
+        "contextEn": "Dividing chores at home.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Papa",
+            "gender": "male",
+            "lineDe": "Lukas, räumst du bitte dein Wohnzimmer auf? Die Bücher liegen überall auf den Stühlen!",
+            "lineEn": "Tidy living room."
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Ja, sofort! Und soll ich dann noch den Müll vor die Tür bringen?",
+            "lineEn": "And take out rubbish?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-e3-q1",
+            "prompt": "Wo liegen die Bücher?",
+            "options": [
+              "Im Bett",
+              "Auf dem Tisch",
+              "Auf den Stühlen",
+              "Im Keller"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf den Stühlen!",
+            "explanation": "On the chairs."
+          },
+          {
+            "id": "a2-02-l-e3-q2",
+            "prompt": "Was will Lukas dann machen?",
+            "options": [
+              "Schlafen",
+              "Den Müll vor die Tür bringen",
+              "Das Fenster putzen",
+              "Spielen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "den Müll vor die Tür bringen?",
+            "explanation": "Take out rubbish."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-02-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Anruf",
+        "title": "Heizung kaputt",
+        "contextEn": "Reporting a broken heater.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Guten Tag, Herr Karl! In meinem Erdgeschoss geht die Heizung seit gestern nicht mehr. Es ist total kalt in den Zimmern!",
+            "lineEn": "Heater broken since yesterday."
+          },
+          {
+            "speaker": "Karl",
+            "gender": "male",
+            "lineDe": "das tut mir leid! Ich schicke heute Nachmittag um fünfzehn Uhr einen Mann für die Reparatur. Bitte machen Sie ihm die Tür auf!",
+            "lineEn": "Sending repairman at 15:00."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-m1-q1",
+            "prompt": "Was geht seit gestern nicht?",
+            "options": [
+              "Die Lampe",
+              "Das Schloss",
+              "Die Heizung",
+              "Das Fenster"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "geht die Heizung seit gestern nicht mehr.",
+            "explanation": "Heating."
+          },
+          {
+            "id": "a2-02-l-m1-q2",
+            "prompt": "Wann kommt der Mann für die Reparatur?",
+            "options": [
+              "Um dreizehn Uhr",
+              "Um vierzehn Uhr",
+              "Um fünfzehn Uhr",
+              "Morgen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "um fünfzehn Uhr",
+            "explanation": "15:00."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Vor dem Umzug",
+        "contextEn": "Planning renovation before moving in.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Wann können wir in die neue Wohnung im zweiten Stockwerk einziehen?",
+            "lineEn": "When can we move in?"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Erst müssen wir noch zwei Tage renovieren und alle Fenster sauber putzen, denn vorher waren dort lange Leute von der Baustelle.",
+            "lineEn": "Renovate and clean windows for two days first."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-m2-q1",
+            "prompt": "Wie viele Tage müssen sie noch renovieren?",
+            "options": [
+              "Einen Tag",
+              "Zwei Tage",
+              "Drei Tage",
+              "Eine Woche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwei Tage renovieren",
+            "explanation": "Two days."
+          },
+          {
+            "id": "a2-02-l-m2-q2",
+            "prompt": "Was müssen sie sauber putzen?",
+            "options": [
+              "Den Keller",
+              "Die Garage",
+              "Alle Fenster",
+              "Die Stühle"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "alle Fenster sauber putzen",
+            "explanation": "Windows."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Ansage",
+        "title": "Veranstaltung am Abend",
+        "contextEn": "Cultural center announcement.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Liebe Gäste!",
+            "lineEn": "Exhibition closes at 18:00, theater at 20:00."
+          },
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Unsere Ausstellung über moderne Kultur schließt heute um achtzehn Uhr. Um zwanzig Uhr beginnt nebenan im Theater ein spannendes Spiel mit bekannten Schauspielern!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-m3-q1",
+            "prompt": "Wann schließt die Ausstellung?",
+            "options": [
+              "Um siebzehn Uhr",
+              "Um achtzehn Uhr",
+              "Um neunzehn Uhr",
+              "Um zwanzig Uhr"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "um achtzehn Uhr.",
+            "explanation": "18:00."
+          },
+          {
+            "id": "a2-02-l-m3-q2",
+            "prompt": "Was beginnt um zwanzig Uhr nebenan im Theater?",
+            "options": [
+              "Ein Film",
+              "Eine Messe",
+              "Ein spannendes Spiel mit Schauspielern",
+              "Ein Zirkus"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein spannendes Spiel mit bekannten Schauspielern!",
+            "explanation": "Play with actors."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-02-l-h1",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Eine Katze in der Wohnung?",
+        "contextEn": "Debating getting a cat.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Ich wünsche mir so sehr eine kleine Katze für unsere Wohnung, Paul!",
+            "lineEn": "I want a cat."
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Aber Nina, wir wohnen im dritten Stock und haben keinen Garten! Außerdem muss jemand im Haushalt alles noch öfter sauber putzen, und im Urlaub brauchen wir jemand für das Tier.",
+            "lineEn": "3rd floor, no garden, cleaning, vacation care."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-h1-q1",
+            "prompt": "Warum möchte Paul lieber keine Katze?",
+            "options": [
+              "Er mag keine Tiere",
+              "Sie wohnen im dritten Stock ohne Garten",
+              "Katzen sind zu laut",
+              "Sie haben keine Zeit für Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wohnen im dritten Stock und haben keinen Garten!",
+            "explanation": "3rd floor, no garden."
+          },
+          {
+            "id": "a2-02-l-h1-q2",
+            "prompt": "Was braucht man nach Paul im Urlaub?",
+            "options": [
+              "Mehr Geld",
+              "Ein größeres Auto",
+              "Jemand für das Tier",
+              "Eine Garage"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "jemand für das Tier.",
+            "explanation": "Someone to care for the pet."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-l-h2",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Haus bauen oder Wohnung mieten?",
+        "contextEn": "Comparing building a house vs renting.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Wollt ihr wirklich auf dem Dorf ein Haus bauen, Sara?",
+            "lineEn": "Really build a house in village?"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Ja! In der Stadt hören wir jeden Morgen die laute Baustelle, und die Garage ist zu eng für unser Auto. Auf dem Land haben wir Ruhe, einen großen Garten für unsere Pflanzen und viel Licht im ganzen Haus!",
+            "lineEn": "Tired of noise/tiny garage; want peace, garden, light."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-h2-q1",
+            "prompt": "Was stört Sara in der Stadt?",
+            "options": [
+              "Die Schule",
+              "Die laute Baustelle und die enge Garage",
+              "Die Nachbarn",
+              "Die Kirche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die laute Baustelle, und die Garage ist zu eng",
+            "explanation": "Construction noise & tight garage."
+          },
+          {
+            "id": "a2-02-l-h2-q2",
+            "prompt": "Was möchten sie auf dem Land haben?",
+            "options": [
+              "Einen Club",
+              "Ruhe, einen Garten und viel Licht",
+              "Ein Museum",
+              "Ein Haus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ruhe, einen großen Garten für unsere Pflanzen und viel Licht",
+            "explanation": "Peace, garden, light."
+          }
+        ]
+      },
+      {
+        "id": "a2-02-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Wo ist mein Schlüssel?",
+        "contextEn": "Lost key panic before leaving.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Nein, mein Schlüssel für das Schloss ist weg! Hast du ihn gesehen?",
+            "lineEn": "Key missing!"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Sieh, er hängt nicht an der Tür, aber liegt neben der weißen Lampe auf dem Tisch im Wohnzimmer! Mach die Tür schnell zu, unser Bus fährt in fünf Minuten!",
+            "lineEn": "It's next to the white lamp on the living room table."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-02-l-h3-q1",
+            "prompt": "Wo liegt der Schlüssel?",
+            "options": [
+              "Im Keller",
+              "In der Küche",
+              "Neben der weißen Lampe auf dem Tisch",
+              "In der Garage"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "neben der weißen Lampe auf dem Tisch im Wohnzimmer!",
+            "explanation": "Next to white lamp on table."
+          },
+          {
+            "id": "a2-02-l-h3-q2",
+            "prompt": "Wann fährt ihr Bus?",
+            "options": [
+              "In zwei Minuten",
+              "In fünf Minuten",
+              "In zehn Minuten",
+              "In einer Stunde"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in fünf Minuten!",
+            "explanation": "In 5 minutes."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-02-w-e1",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Invite a friend to see your newly moved-in apartment.",
+        "promptDe": "Sie sind eingezogen! Schreiben Sie an Paul: Wie ist die Wohnung (Zimmer, Fenster, Erdgeschoss/Stockwerk)? Wann soll er kommen?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-e1-p1",
+            "labelEn": "Mention moving in & rooms",
+            "keywordsDe": [
+              "eingezogen",
+              "wohnung",
+              "wohnzimmer",
+              "schlafzimmer",
+              "erdgeschoss",
+              "stockwerk"
+            ]
+          },
+          {
+            "id": "a2-02-w-e1-p2",
+            "labelEn": "Invite friend",
+            "keywordsDe": [
+              "komm",
+              "samstag",
+              "sonntag",
+              "uhr",
+              "kaffee"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "weil",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Hallo Paul! Wir sind endlich in unsere neue Wohnung im Erdgeschoss eingezogen! Das Wohnzimmer ist groß und hell, weil es drei Fenster hat. Komm doch am Samstag um fünfzehn Uhr vorbei, dann zeige ich dir alle Zimmer! Bis bald, Tim."
+      },
+      {
+        "id": "a2-02-w-e2",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to your landlord about a broken lamp or window.",
+        "promptDe": "In Ihrer Wohnung ist ein Fenster oder eine Heizung kaputt. Schreiben Sie an den Vermieter: Was ist das Problem? Wann sind Sie zu Hause?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-e2-p1",
+            "labelEn": "Describe problem",
+            "keywordsDe": [
+              "heizung",
+              "fenster",
+              "schloss",
+              "lampe",
+              "kaputt"
+            ]
+          },
+          {
+            "id": "a2-02-w-e2-p2",
+            "labelEn": "Say when at home",
+            "keywordsDe": [
+              "uhr",
+              "morgen",
+              "abend",
+              "zu hause"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Sehr geehrter Herr Karl! Leider habe ich ein Problem in meiner Wohnung: Die Heizung im Wohnzimmer geht nicht, deshalb ist es sehr kalt! Außerdem schließt das Fenster nicht gut. Ich bin morgen ab siebzehn Uhr zu Hause. Vielen Dank! Anna Peter."
+      },
+      {
+        "id": "a2-02-w-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend about a weekend trip to a museum or zoo.",
+        "promptDe": "Sie waren im Museum, Theater oder Zoo. Schreiben Sie kurz: Wo waren Sie? Was haben Sie gesehen?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-e3-p1",
+            "labelEn": "Name cultural/animal place",
+            "keywordsDe": [
+              "museum",
+              "theater",
+              "zoo",
+              "zirkus",
+              "ausstellung"
+            ]
+          },
+          {
+            "id": "a2-02-w-e3-p2",
+            "labelEn": "Describe what you saw",
+            "keywordsDe": [
+              "tiere",
+              "vögel",
+              "bilder",
+              "interessant",
+              "toll"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "weil",
+          "besonders"
+        ],
+        "modelAnswerDe": "Liebe Nina! Am Sonntag war ich mit meiner Familie im Zoo und habe viele Tiere und bunte Vögel gesehen! Besonders toll war die Ausstellung über alte Häuser nebenan im Museum, weil sie sehr interessant war. Gehen wir nächste Woche zusammen? Viele Grüße, Lukas."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-02-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask friends to help you move and renovate.",
+        "promptDe": "Nächstes Wochenende ziehen Sie um. Schreiben Sie an Ihre Freunde: Wann ist der Umzug? Was muss man machen (Möbel, putzen, renovieren)?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-m1-p1",
+            "labelEn": "Mention move date",
+            "keywordsDe": [
+              "umzug",
+              "samstag",
+              "sonntag",
+              "uhr"
+            ]
+          },
+          {
+            "id": "a2-02-w-m1-p2",
+            "labelEn": "List tasks",
+            "keywordsDe": [
+              "möbel",
+              "keller",
+              "putzen",
+              "renovieren",
+              "lampen",
+              "helfen"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "außerdem",
+          "deshalb",
+          "und"
+        ],
+        "modelAnswerDe": "Liebe Freunde! Am nächsten Samstag ist endlich unser Umzug in das neue Haus! Wir fangen um neun Uhr an, weil wir viele Möbel vom Keller in das Wohnzimmer tragen müssen. Außerdem müssen wir die Küche sauber putzen und zwei Lampen hängen. Deshalb freue ich mich sehr, wenn ihr kommt! Dann gibt es Essen und Getränke!"
+      },
+      {
+        "id": "a2-02-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Complain politely about a dirty hallway or noisy construction site.",
+        "promptDe": "Vor dem Haus ist eine Baustelle, oder im Haus ist es schmutzig. Schreiben Sie dem Vermieter: Was stört Sie? Was soll passieren?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-m2-p1",
+            "labelEn": "State complaint",
+            "keywordsDe": [
+              "baustelle",
+              "schmutzig",
+              "müll",
+              "laut",
+              "ruhe",
+              "stört"
+            ]
+          },
+          {
+            "id": "a2-02-w-m2-p2",
+            "labelEn": "Ask for action",
+            "keywordsDe": [
+              "sauber",
+              "putzen",
+              "aufräumen",
+              "bitte",
+              "danke"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "aber"
+        ],
+        "modelAnswerDe": "Sehr geehrter Herr Paul! Ich muss Ihnen leider schreiben, dass der Eingang und die Treppe seit einer Woche sehr schmutzig sind. Vor der Tür liegt viel Müll, und wegen der Baustelle haben wir am Morgen wenig Ruhe. Bitte lassen Sie das Haus bald sauber putzen, weil die Situation für alle Nachbarn schlimm ist!"
+      },
+      {
+        "id": "a2-02-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about how your family shares household chores.",
+        "promptDe": "Wer macht bei Ihnen den Haushalt? Schreiben Sie: Wer räumt auf, wer putzt und wer kümmert sich um Tiere oder Pflanzen?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-m3-p1",
+            "labelEn": "Mention chores",
+            "keywordsDe": [
+              "haushalt",
+              "aufräumen",
+              "putzen",
+              "müll",
+              "sauber"
+            ]
+          },
+          {
+            "id": "a2-02-w-m3-p2",
+            "labelEn": "Mention pets/plants",
+            "keywordsDe": [
+              "pflanze",
+              "pflanzen",
+              "katze",
+              "vogel",
+              "kochen"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "wenn",
+          "deshalb",
+          "meistens"
+        ],
+        "modelAnswerDe": "In unserem Haushalt hilft jeder mit, weil wir alle arbeiten oder lernen. Am Samstag räumt meine Schwester das Wohnzimmer auf, und ich putze das Bad sauber. Mein Bruder bringt den Müll weg, und Mama kümmert sich um die grünen Pflanzen und unsere Katze. Wenn alles sauber ist, trinken wir zusammen Kaffee!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-02-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Describe a finished move from a city apartment to a house with a garden.",
+        "promptDe": "Sie sind von der Stadt in ein Haus gezogen. Schreiben Sie an einen Freund: Wie war der alte Ort, und was gefällt Ihnen am neuen Haus besonders?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-h1-p1",
+            "labelEn": "Compare old vs new",
+            "keywordsDe": [
+              "umzug",
+              "wohnung",
+              "haus",
+              "stadt",
+              "dorf",
+              "stockwerk",
+              "erdgeschoss"
+            ]
+          },
+          {
+            "id": "a2-02-w-h1-p2",
+            "labelEn": "Detail rooms & garden",
+            "keywordsDe": [
+              "wohnzimmer",
+              "keller",
+              "garage",
+              "garten",
+              "ruhe",
+              "hell"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "als",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Lieber Tom! Vor zwei Wochen war unser Umzug, und ich muss dir sagen, dass ich mich hier total froh fühle! Früher war unsere Wohnung im vierten Stockwerk sehr eng und dunkel, und die Garage war zu klein. Jetzt haben wir im Erdgeschoss ein helles Wohnzimmer, einen großen Keller und viel Ruhe. Außerdem sitzen wir abends oft im Garten unter den Pflanzen!"
+      },
+      {
+        "id": "a2-02-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Write a review of a museum exhibition or theater play for a course.",
+        "promptDe": "Sie haben ein Museum oder ein Theater besucht. Schreiben Sie für Ihren Kurs: Was haben Sie gesehen? Wie war es?",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-h2-p1",
+            "labelEn": "Mention venue & event",
+            "keywordsDe": [
+              "museum",
+              "theater",
+              "ausstellung",
+              "veranstaltung",
+              "kultur"
+            ]
+          },
+          {
+            "id": "a2-02-w-h2-p2",
+            "labelEn": "Evaluate with connectors",
+            "keywordsDe": [
+              "weil",
+              "dass",
+              "interessant",
+              "spannend",
+              "empfehlen"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "besonders",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Am letzten Sonntag habe ich im neuen Museum eine Ausstellung über alte Städte in Europa besucht. Besonders spannend fand ich, dass man alte Möbel, bunte Bilder und kleine Häuser ganz aus der Nähe sehen konnte! Nach dem Besuch war ich im Club neben der Kirche und habe mit einem Autor gesprochen. Ich empfehle diese Veranstaltung allen, weil man dort viel über Kultur lernt!"
+      },
+      {
+        "id": "a2-02-w-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "scenarioEn": "Answer a friend who wants to renovate an old house alone.",
+        "promptDe": "Ihr Freund will ein altes Haus renovieren. Schreiben Sie ihm: Was ist schwierig? Welche Hilfe braucht man? Machen Sie einen Vorschlag.",
+        "requiredPoints": [
+          {
+            "id": "a2-02-w-h3-p1",
+            "labelEn": "Mention renovating & challenges",
+            "keywordsDe": [
+              "renovieren",
+              "bauen",
+              "heizung",
+              "fenster",
+              "schloss",
+              "schwierig"
+            ]
+          },
+          {
+            "id": "a2-02-w-h3-p2",
+            "labelEn": "Offer help / advice",
+            "keywordsDe": [
+              "helfen",
+              "vorschlag",
+              "freunde",
+              "wochenende",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "dass",
+          "deshalb",
+          "aber"
+        ],
+        "modelAnswerDe": "Lieber Max! Ich finde es toll, dass du das alte Haus renovieren möchtest, aber allein wird die Arbeit sehr schwierig sein! Wenn die Heizung und die alten Fenster kaputt sind, brauchst du sicher gute Hilfe. Deshalb ist mein Vorschlag: Lade am Samstag ein paar Freunde ein! Ich komme gern und helfe dir mit den Lampen und den Stühlen im Wohnzimmer!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-02-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Describe your living room and kitchen.",
+        "promptDe": "Sprechen Sie über Ihr Wohnzimmer und Ihren Haushalt.",
+        "cueCards": [
+          "Wohnzimmer",
+          "Stuhl",
+          "Lampe",
+          "sauber"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name rooms/furniture",
+            "patternsDe": [
+              "wohnzimmer",
+              "schlafzimmer",
+              "stuhl",
+              "lampe",
+              "fenster"
+            ]
+          },
+          {
+            "labelEn": "Describe state",
+            "patternsDe": [
+              "sauber",
+              "hell",
+              "schön",
+              "ruhig"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Mein Wohnzimmer ist hell, und über dem Tisch hängt eine schöne Lampe. Ich halte die Küche immer sauber.",
+        "partnerQuestionDe": "Welche Möbel stehen in Ihrem Wohnzimmer?"
+      },
+      {
+        "id": "a2-02-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about pets you like.",
+        "promptDe": "Sprechen Sie über Tiere zu Hause.",
+        "cueCards": [
+          "Tier",
+          "Katze",
+          "Vogel",
+          "Hund"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name animals",
+            "patternsDe": [
+              "tier",
+              "katze",
+              "vogel",
+              "hund"
+            ]
+          },
+          {
+            "labelEn": "Express feeling",
+            "patternsDe": [
+              "mag",
+              "lieb",
+              "weil",
+              "klein",
+              "bunt"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich mag Tiere sehr, und am liebsten mag ich eine Katze oder einen bunten Vogel in der Wohnung.",
+        "partnerQuestionDe": "Haben Sie ein Tier zu Hause?"
+      },
+      {
+        "id": "a2-02-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a roommate to open the window and help clean.",
+        "promptDe": "Im Zimmer ist es warm und schmutzig. Bitten Sie Ihren Partner um Hilfe.",
+        "cueCards": [
+          "Fenster",
+          "aufmachen",
+          "Müll",
+          "putzen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Make request",
+            "patternsDe": [
+              "kannst du",
+              "bitte",
+              "aufmachen",
+              "putzen"
+            ]
+          },
+          {
+            "labelEn": "Mention item",
+            "patternsDe": [
+              "fenster",
+              "tür",
+              "müll",
+              "küche"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Es ist hier sehr warm! Kannst du bitte das Fenster aufmachen und mir beim Putzen in der Küche helfen?",
+        "partnerQuestionDe": "Soll ich auch den Müll nach draußen bringen?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-02-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare visiting a museum vs. going to the theater.",
+        "promptDe": "Gehen Sie lieber ins Museum oder ins Theater? Warum?",
+        "cueCards": [
+          "Museum",
+          "Theater",
+          "Ausstellung",
+          "Kultur"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare venues",
+            "patternsDe": [
+              "museum",
+              "theater",
+              "ausstellung",
+              "kultur"
+            ]
+          },
+          {
+            "labelEn": "Give reason",
+            "patternsDe": [
+              "weil",
+              "interessant",
+              "spannend",
+              "lieber"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Ich gehe sehr gern ins Museum, weil eine gute Ausstellung über Kultur oft super interessant ist! Aber am Abend finde ich das Theater auch spannend.",
+        "partnerQuestionDe": "Waren Sie schon einmal in einem großen Zirkus?"
+      },
+      {
+        "id": "a2-02-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Plan moving day with a friend.",
+        "promptDe": "Sie ziehen nächsten Samstag um. Planen Sie mit Ihrem Freund, wer was macht.",
+        "cueCards": [
+          "Umzug",
+          "Erdgeschoss",
+          "renovieren",
+          "Keller"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention move/tasks",
+            "patternsDe": [
+              "umzug",
+              "renovieren",
+              "putzen",
+              "einziehen",
+              "keller"
+            ]
+          },
+          {
+            "labelEn": "Assign roles",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "ich",
+              "du",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Zuerst müssen wir am Samstag alle Koffer aus dem Keller in die neue Wohnung im Erdgeschoss tragen! Außerdem müssen wir das Bad noch schnell sauber putzen, weil wir am Abend einziehen wollen.",
+        "partnerQuestionDe": "Um wie viel Uhr fangen wir mit dem Umzug an?"
+      },
+      {
+        "id": "a2-02-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Talk about noise and peace in a neighborhood.",
+        "promptDe": "Was stört Sie im Haus oder auf der Straße?",
+        "cueCards": [
+          "Baustelle",
+          "Ruhe",
+          "laut",
+          "Nachbar"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identify disturbance",
+            "patternsDe": [
+              "baustelle",
+              "laut",
+              "schmutzig",
+              "stört"
+            ]
+          },
+          {
+            "labelEn": "State preference",
+            "patternsDe": [
+              "ruhe",
+              "leise",
+              "deshalb",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Mich stört eine laute Baustelle direkt vor dem Fenster sehr, weil man dann keine Ruhe hat! Deshalb finde ich eine Wohnung zum Garten viel besser.",
+        "partnerQuestionDe": "Ist es bei Ihnen am Abend ruhig?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-02-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a move or renovating a room.",
+        "promptDe": "Erzählen Sie: Wann sind Sie umgezogen oder haben ein Zimmer renoviert? Was war schwer, und wie sieht es jetzt aus?",
+        "cueCards": [
+          "Umzug",
+          "renovieren",
+          "Wohnzimmer",
+          "froh"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past process in Perfekt",
+            "patternsDe": [
+              "umgezogen",
+              "renoviert",
+              "geputzt",
+              "aufgeräumt"
+            ]
+          },
+          {
+            "labelEn": "Outcome & feelings",
+            "patternsDe": [
+              "hell",
+              "sauber",
+              "froh",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Vor einem Jahr bin ich in eine Wohnung im zweiten Stockwerk umgezogen. Zuerst mussten wir viel renovieren und alle Fenster putzen, weil alles sehr schmutzig war! Aber jetzt ist mein Wohnzimmer hell und bequem, und deshalb bin ich sehr froh.",
+        "partnerQuestionDe": "Wie viele Zimmer hat Ihre neue Wohnung?"
+      },
+      {
+        "id": "a2-02-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan a cultural weekend in your city.",
+        "promptDe": "Planen Sie mit Ihrem Partner das Wochenende: Museum, Zoo oder Club am Abend?",
+        "cueCards": [
+          "Museum",
+          "Zoo",
+          "Theater",
+          "Club"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Propose 2+ activities",
+            "patternsDe": [
+              "museum",
+              "zoo",
+              "theater",
+              "club",
+              "ausstellung"
+            ]
+          },
+          {
+            "labelEn": "Structure plan",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "weil",
+              "deshalb",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich möchte am Samstag zuerst in den Zoo gehen, weil das Wetter sonnig ist und wir die bunten Vögel sehen können! Außerdem könnten wir am Abend ins Theater gehen, denn dann öffnet gleich nebenan ein toller Club!",
+        "partnerQuestionDe": "Was machen wir, wenn es am Samstag regnet?"
+      },
+      {
+        "id": "a2-02-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss keeping pets in city apartments.",
+        "promptDe": "Sind Tiere wie Katzen oder Hunde in kleinen Wohnungen gut? Sagen Sie Ihre Meinung.",
+        "cueCards": [
+          "Tier",
+          "Katze",
+          "Wohnung",
+          "Garten"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give balanced view",
+            "patternsDe": [
+              "tier",
+              "katze",
+              "wohnung",
+              "garten",
+              "haushalt"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "aber",
+              "deshalb",
+              "außerdem"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich meine, dass eine Katze in einer Wohnung schön ist, weil man sich nicht so allein fühlt. Aber für große Hunde braucht man eigentlich einen Garten, und außerdem muss man den Haushalt öfter sauber putzen!",
+        "partnerQuestionDe": "Welche Tiere sehen Sie gern im Zoo?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2056 @@
+{
+  "id": "c1-capstone",
+  "level": "C1",
+  "kind": "capstone",
+  "order": 12,
+  "titleDe": "Goethe C1 Prüfungssimulation",
+  "titleEn": "C1 Capstone Mock Exam",
+  "description": "Full C1 academic synthesis & structured debate exam.",
+  "goetheFocus": "Integrated C1 exam mastery (≥ 85% unlocks C2)",
+  "isCapstone": true,
+  "vocab": [],
+  "translations": [
+    {
+      "id": "c1-capstone-tr-e1",
+      "tier": "easy",
+      "english": "As a result of overlapping crises, governments are forced to weigh short-term relief against long-term reforms.",
+      "acceptedAnswers": [
+        "Infolge überlappender Krisen sind Regierungen gezwungen, kurzfristige Entlastungen gegen langfristige Reformen abzuwägen.",
+        "Aufgrund sich überlappender Krisen sehen sich Regierungen gezwungen, kurzfristige Entlastung gegen langfristige Reformen abzuwägen."
+      ],
+      "grammarHint": "Use 'infolge + Genitiv' for formal causal nominalization and 'abwägen gegen'.",
+      "keyGrammarPoint": "Causal nominalization ('infolge + Genitiv')"
+    },
+    {
+      "id": "c1-capstone-tr-e2",
+      "tier": "easy",
+      "english": "Public trust is likely to erode whenever expert recommendations are presented without transparent caveats.",
+      "acceptedAnswers": [
+        "Das öffentliche Vertrauen dürfte erodieren, sobald Expertenempfehlungen ohne transparente Vorbehalte präsentiert werden.",
+        "Öffentliches Vertrauen dürfte schwinden, wenn Empfehlungen von Fachleuten ohne transparente Einschränkungen dargestellt werden."
+      ],
+      "grammarHint": "Use epistemic 'dürfte' combined with a passive subordinate clause.",
+      "keyGrammarPoint": "Epistemic 'dürfte' + formal passive"
+    },
+    {
+      "id": "c1-capstone-tr-e3",
+      "tier": "easy",
+      "english": "The committee's statement, whose laconic tone surprised observers, called for immediate regulatory action.",
+      "acceptedAnswers": [
+        "Die Erklärung des Ausschusses, deren lakonischer Tonfall Beobachter überraschte, forderte sofortiges regulatorisches Handeln.",
+        "Die Stellungnahme des Gremiums, deren lakonischer Ton Beobachter überraschte, verlangte umgehendes Handeln des Gesetzgebers."
+      ],
+      "grammarHint": "Match the feminine genitive relative pronoun 'deren' to 'die Erklärung / die Stellungnahme'.",
+      "keyGrammarPoint": "Genitive relative clause ('deren')"
+    },
+    {
+      "id": "c1-capstone-tr-i1",
+      "tier": "intermediate",
+      "english": "The report emphasizes that technological efficiency could neither replace democratic legitimacy nor resolve distributional conflicts.",
+      "acceptedAnswers": [
+        "Der Bericht betont, technische Effizienz könne weder demokratische Legitimation ersetzen noch Verteilungskonflikte lösen.",
+        "Der Bericht hebt hervor, dass technologische Effizienz weder demokratische Legitimation ersetzen noch Verteilungskonflikte lösen könne."
+      ],
+      "grammarHint": "Use Konjunktiv I ('könne') paired with the two-part negation 'weder ... noch'.",
+      "keyGrammarPoint": "Konjunktiv I + 'weder ... noch'"
+    },
+    {
+      "id": "c1-capstone-tr-i2",
+      "tier": "intermediate",
+      "english": "The infrastructure projects delayed by years of licensing disputes are now hitting municipal budgets all the harder.",
+      "acceptedAnswers": [
+        "Die durch jahrelange Genehmigungsstreitigkeiten verzögerten Infrastrukturprojekte schlagen nun in kommunalen Haushalten umso härter zu Buche.",
+        "Die durch jahrelange Genehmigungsverfahren verzögerten Infrastrukturprojekte belasten nun die kommunalen Haushalte umso stärker."
+      ],
+      "grammarHint": "Embed the causal agent inside an extended Partizip II attribute before 'Infrastrukturprojekte'.",
+      "keyGrammarPoint": "Extended Partizip II attribute + comparative 'umso'"
+    },
+    {
+      "id": "c1-capstone-tr-i3",
+      "tier": "intermediate",
+      "english": "Admittedly, digital platforms facilitate civic participation; nonetheless, algorithmic polarization threatens shared public debate.",
+      "acceptedAnswers": [
+        "Zwar erleichtern digitale Plattformen bürgerschaftliche Teilhabe; gleichwohl gefährdet algorithmische Polarisierung eine gemeinsame öffentliche Debatte.",
+        "Digitalplattformen erleichtern zwar zivilgesellschaftliche Teilhabe, gleichwohl bedroht algorithmische Polarisierung die gemeinsame Öffentlichkeit."
+      ],
+      "grammarHint": "Balance two halves of a discursive claim using 'zwar ...; gleichwohl ...'.",
+      "keyGrammarPoint": "Nuanced concession ('zwar ... gleichwohl')"
+    },
+    {
+      "id": "c1-capstone-tr-h1",
+      "tier": "hard",
+      "english": "Were democracies to neglect local journalism and civic education, even strict platform laws would scarcely halt public alienation.",
+      "acceptedAnswers": [
+        "Vernachlässigten Demokratien Lokaljournalismus und politische Bildung, dürften selbst strenge Plattformgesetze die öffentliche Entfremdung kaum aufhalten.",
+        "Würden Demokratien den Lokaljournalismus und die politische Bildung vernachlässigen, könnten selbst scharfe Plattformgesetze die Entfremdung kaum stoppen."
+      ],
+      "grammarHint": "Use a V1 Konjunktiv II conditional without 'wenn' and nuanced 'selbst + noun'.",
+      "keyGrammarPoint": "V1 conditional + Konjunktiv II synthesis"
+    },
+    {
+      "id": "c1-capstone-tr-h2",
+      "tier": "hard",
+      "english": "Regardless of short-term cyclical fluctuations, the transition driven by climate litigation and demographic change remains irreversible.",
+      "acceptedAnswers": [
+        "Ungeachtet kurzfristiger konjunktureller Schwankungen bleibt der durch Klimaklagen und demografischen Wandel vorangetriebene Umbau unumkehrbar.",
+        "Dessen ungeachtet bleibt der durch Klimaklagen und demografischen Wandel ausgelöste Wandel trotz kurzfristiger Konjunkturschwankungen unumkehrbar."
+      ],
+      "grammarHint": "Combine 'ungeachtet + Genitiv' with a complex extended Partizip II attribute ('der durch ... vorangetriebene Umbau').",
+      "keyGrammarPoint": "Nominal concession + nested Partizip II attribute"
+    },
+    {
+      "id": "c1-capstone-tr-h3",
+      "tier": "hard",
+      "english": "Even though empirical evidence can guide political compromises, it ought never to relieve parliaments of their duty to weigh conflicting values.",
+      "acceptedAnswers": [
+        "Wenngleich empirische Evidenz politische Kompromisse leiten kann, dürfte sie Parlamente doch niemals von der Pflicht entbinden, widerstreitende Werte abzuwägen.",
+        "So sehr empirische Erkenntnisse politische Kompromisse orientieren mögen, dürfen sie Parlamente dennoch nie von der Pflicht befreien, konkurrierende Werte abzuwägen."
+      ],
+      "grammarHint": "Use 'wenngleich' (or 'so sehr ... auch mögen') paired with modal particle 'doch' and an extended infinitive clause.",
+      "keyGrammarPoint": "Integrated C1 concession + modal particle + infinitive clause"
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 1",
+        "title": "Wissenschaftsjournalismus zwischen Zuspitzung und differenzierter Einordnung",
+        "passage": "In Zeiten komplexer Krisen – von neuen KI-Modellen bis zu wirtschaftlichen Umbrüchen – erwarten Bürgerinnen und Bürger von Fachmedien rasche Orientierung. Gleichzeitig geraten Redaktionen unter massiven Klickdruck, der vorläufige Studienresultate oft zu endgültigen Sensationen zuspitzt. Aus Sicht seriöser Wissenschaftskommunikation birgt diese Vereinfachung jedoch ein erhebliches Glaubwürdigkeitsrisiko: Muss ein voreilig als Durchbruch gefeierter Befund wenige Monate später durch Folgedaten relativiert werden, entsteht beim Publikum rasch der Eindruck beliebiger Expertenmeinungen. Hochwertiger Journalismus zeichnet sich hingegen dadurch aus, Unsicherheiten offen zu benennen, Stichprobengrößen einzuordnen und konkurrierende Deutungen fair nebeneinanderzustellen. Zwar fordern differenzierte Berichte vom Leser mehr Geduld als zugespitzte Schlagzeilen, doch dürfte genau diese Transparenz langfristig die einzige verlässliche Grundlage sein, um gesellschaftliches Vertrauen in evidenzbasierte Debatten zu bewahren.",
+        "questions": [
+          {
+            "id": "c1-capstone-rd-e1",
+            "prompt": "What risk arises when newsrooms turn preliminary findings into sensational headlines?",
+            "options": [
+              "Later revisions make audiences perceive scientific expertise as arbitrary.",
+              "Universities stop publishing academic studies.",
+              "Click counts immediately drop to zero.",
+              "Journalists lose access to public libraries."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Muss ein voreilig als Durchbruch gefeierter Befund wenige Monate später durch Folgedaten relativiert werden, entsteht beim Publikum rasch der Eindruck beliebiger Expertenmeinungen.",
+            "explanation": "Overstated preliminary claims damage credibility when subsequent data qualifies them."
+          },
+          {
+            "id": "c1-capstone-rd-e2",
+            "prompt": "Which journalistic practices characterize high-quality science reporting?",
+            "options": [
+              "Hiding sample sizes to improve readability",
+              "Stating uncertainties openly, contextualizing sample sizes, and presenting rival interpretations fairly",
+              "Publishing only consensus results older than ten years",
+              "Replacing expert interviews with anonymous polls"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Hochwertiger Journalismus zeichnet sich hingegen dadurch aus, Unsicherheiten offen zu benennen, Stichprobengrößen einzuordnen und konkurrierende Deutungen fair nebeneinanderzustellen.",
+            "explanation": "Quality reporting makes methodological limits and scientific debate transparent."
+          },
+          {
+            "id": "c1-capstone-rd-e3",
+            "prompt": "What drawback of nuanced journalism does the author acknowledge?",
+            "options": [
+              "It violates press privacy statutes.",
+              "It prevents experts from revising hypotheses.",
+              "It demands greater reader patience than sensational headlines.",
+              "It cannot be published digitally."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Zwar fordern differenzierte Berichte vom Leser mehr Geduld als zugespitzte Schlagzeilen",
+            "explanation": "Nuanced contextualization requires more reader engagement than punchy clicks."
+          },
+          {
+            "id": "c1-capstone-rd-e4",
+            "prompt": "Why does the author still insist on transparency about uncertainty?",
+            "options": [
+              "Because print newspapers depend on longer articles",
+              "Because politicians forbid short headlines",
+              "Because algorithms reward technical footnotes",
+              "Because transparency is the sole durable basis for public trust in evidence-based debate"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "doch dürfte genau diese Transparenz langfristig die einzige verlässliche Grundlage sein, um gesellschaftliches Vertrauen in evidenzbasierte Debatten zu bewahren.",
+            "explanation": "Honesty about limits protects institutional credibility over the long run."
+          }
+        ],
+        "id": "c1-capstone-read-easy-1"
+      },
+      {
+        "id": "c1-capstone-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 1 — Teil 2 (Kurznachricht)",
+        "title": "Goethe C1 Prüfungssimulation: Praxisnotiz",
+        "passage": "In Zeiten komplexer Krisen – von neuen KI-Modellen bis zu wirtschaftlichen Umbrüchen – erwarten Bürgerinnen und Bürger von Fachmedien rasche Orientierung. Gleichzeitig geraten Redaktionen unter massiven Klickdruck, der vorläufige Studienresultate oft zu endgültigen Sensationen zuspitzt. Aus Sicht seriöser Wissenschaftskommunikation birgt diese Vereinfachung jedoch ein erhebliches Glaubwürdigkeitsrisiko: Muss ein voreilig als Durchbruch gefeierter Befund wenige Monate später durch Folgedaten relativiert werden, entsteht beim Publikum rasch der Eindruck beliebiger Expertenmeinungen. Hochwertiger Journalismus zeichnet sich hingegen dadurch aus, Unsicherheiten offen zu benennen, Stichprobengrößen einzuordnen und konkurrierende Deutungen fair nebeneinanderzustellen. Zwar fordern differenzierte Berichte vom Leser mehr Geduld als zugespitzte Schlagzeilen, doch dürfte genau diese Transparenz langfristig die einzige verlässliche Grundlage sein, um gesellschaftliches Vertrauen in evidenzbasierte Debatten zu bewahren.",
+        "questions": [
+          {
+            "id": "c1-capstone-read-easy-2-q1",
+            "prompt": "What risk arises when newsrooms turn preliminary findings into sensational headlines?",
+            "options": [
+              "Later revisions make audiences perceive scientific expertise as arbitrary.",
+              "Universities stop publishing academic studies.",
+              "Click counts immediately drop to zero.",
+              "Journalists lose access to public libraries."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Muss ein voreilig als Durchbruch gefeierter Befund wenige Monate später durch Folgedaten relativiert werden, entsteht beim Publikum rasch der Eindruck beliebiger Expertenmeinungen.",
+            "explanation": "Overstated preliminary claims damage credibility when subsequent data qualifies them."
+          },
+          {
+            "id": "c1-capstone-read-easy-2-q2",
+            "prompt": "Which journalistic practices characterize high-quality science reporting?",
+            "options": [
+              "Hiding sample sizes to improve readability",
+              "Stating uncertainties openly, contextualizing sample sizes, and presenting rival interpretations fairly",
+              "Publishing only consensus results older than ten years",
+              "Replacing expert interviews with anonymous polls"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Hochwertiger Journalismus zeichnet sich hingegen dadurch aus, Unsicherheiten offen zu benennen, Stichprobengrößen einzuordnen und konkurrierende Deutungen fair nebeneinanderzustellen.",
+            "explanation": "Quality reporting makes methodological limits and scientific debate transparent."
+          }
+        ]
+      },
+      {
+        "id": "c1-capstone-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 1 — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe C1 Prüfungssimulation: Wichtige Information",
+        "passage": "In Zeiten komplexer Krisen – von neuen KI-Modellen bis zu wirtschaftlichen Umbrüchen – erwarten Bürgerinnen und Bürger von Fachmedien rasche Orientierung. Gleichzeitig geraten Redaktionen unter massiven Klickdruck, der vorläufige Studienresultate oft zu endgültigen Sensationen zuspitzt. Aus Sicht seriöser Wissenschaftskommunikation birgt diese Vereinfachung jedoch ein erhebliches Glaubwürdigkeitsrisiko: Muss ein voreilig als Durchbruch gefeierter Befund wenige Monate später durch Folgedaten relativiert werden, entsteht beim Publikum rasch der Eindruck beliebiger Expertenmeinungen. Hochwertiger Journalismus zeichnet sich hingegen dadurch aus, Unsicherheiten offen zu benennen, Stichprobengrößen einzuordnen und konkurrierende Deutungen fair nebeneinanderzustellen. Zwar fordern differenzierte Berichte vom Leser mehr Geduld als zugespitzte Schlagzeilen, doch dürfte genau diese Transparenz langfristig die einzige verlässliche Grundlage sein, um gesellschaftliches Vertrauen in evidenzbasierte Debatten zu bewahren.",
+        "questions": [
+          {
+            "id": "c1-capstone-read-easy-3-q1",
+            "prompt": "What drawback of nuanced journalism does the author acknowledge?",
+            "options": [
+              "It violates press privacy statutes.",
+              "It prevents experts from revising hypotheses.",
+              "It demands greater reader patience than sensational headlines.",
+              "It cannot be published digitally."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Zwar fordern differenzierte Berichte vom Leser mehr Geduld als zugespitzte Schlagzeilen",
+            "explanation": "Nuanced contextualization requires more reader engagement than punchy clicks."
+          },
+          {
+            "id": "c1-capstone-read-easy-3-q2",
+            "prompt": "Why does the author still insist on transparency about uncertainty?",
+            "options": [
+              "Because print newspapers depend on longer articles",
+              "Because politicians forbid short headlines",
+              "Because algorithms reward technical footnotes",
+              "Because transparency is the sole durable basis for public trust in evidence-based debate"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "doch dürfte genau diese Transparenz langfristig die einzige verlässliche Grundlage sein, um gesellschaftliches Vertrauen in evidenzbasierte Debatten zu bewahren.",
+            "explanation": "Honesty about limits protects institutional credibility over the long run."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 2",
+        "title": "Technologischer Fortschritt, Klimaziele und soziale Gerechtigkeit im Dreieck der Transformation",
+        "passage": "Kaum ein politisches Projekt lässt sich heute isoliert betrachten: Dekarbonisierung, algorithmische Automatisierung und internationale Rohstoffkonkurrenz greifen unmittelbar ineinander. Werden etwa veraltete Industrieanlagen durch hochautomatisierte, klimaneutrale Fertigungsstraßen ersetzt, sinken zwar die Emissionen spürbar, doch verschieben sich gleichzeitig Qualifikationsanforderungen und regionale Beschäftigungschancen. Ohne gezielte Weiterbildungsprogramme und soziale Ausgleichsmechanismen wächst in betroffenen Industrieregionen die Sorge vor sozialem Abstieg – ein Nährboden, auf dem demokratische Reformbereitschaft schwindet. Ökonomen warnen deshalb vor einer rein technokratischen Sichtweise, die Transformation allein über CO2-Preise oder Effizienzkennzahlen steuern möchte. Ebenso wenig überzeugen jedoch strukturkonservative Bremsmanöver, die überholte Geschäftsmodelle dauerhaft subventionieren und den unvermeidlichen Strukturwandel bloß verteuern. Tragfähige Zukunftspolitik verlangt eine bewusste Synthese: Sie koppelt verlässliche ökologische Leitplanken mit frühzeitiger Qualifizierung der Belegschaften und transparenter Beteiligung vor Ort, sodass wirtschaftliche Erneuerung nicht als Verlust, sondern als gemeinsame Perspektive erlebt wird.",
+        "questions": [
+          {
+            "id": "c1-capstone-rd-i1",
+            "prompt": "What double effect can replacing old factories with automated green plants produce?",
+            "options": [
+              "Emissions fall noticeably while skill demands and regional employment prospects shift.",
+              "Emissions double while wages increase uniformly.",
+              "Raw-material competition disappears altogether.",
+              "Workers avoid needing any further vocational training."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "sinken zwar die Emissionen spürbar, doch verschieben sich gleichzeitig Qualifikationsanforderungen und regionale Beschäftigungschancen.",
+            "explanation": "Decarbonization and automation intersect with social and regional labor disruptions."
+          },
+          {
+            "id": "c1-capstone-rd-i2",
+            "prompt": "What political consequence threatens if transition omits training and social compensation?",
+            "options": [
+              "Export companies voluntarily relocate overseas.",
+              "Fear of downward mobility erodes public readiness for democratic reform.",
+              "Central banks lower interest rates permanently.",
+              "Carbon prices lose legal validity in courts."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wächst in betroffenen Industrieregionen die Sorge vor sozialem Abstieg – ein Nährboden, auf dem demokratische Reformbereitschaft schwindet.",
+            "explanation": "Perceived social insecurity weakens support for structural climate reforms."
+          },
+          {
+            "id": "c1-capstone-rd-i3",
+            "prompt": "Why does the passage reject purely defensive subsidies for outdated business models?",
+            "options": [
+              "They eliminate all regional jobs overnight.",
+              "They encourage excessive automation in care professions.",
+              "They merely make inevitable structural change more expensive without halting it.",
+              "They violate municipal zoning plans."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "die überholte Geschäftsmodelle dauerhaft subventionieren und den unvermeidlichen Strukturwandel bloß verteuern.",
+            "explanation": "Propping up obsolete structures delays adaptation at high fiscal cost."
+          },
+          {
+            "id": "c1-capstone-rd-i4",
+            "prompt": "What synthesis characterizes sustainable transition policy according to the conclusion?",
+            "options": [
+              "Steering exclusively via carbon prices and efficiency metrics",
+              "Freezing industrial change until international consensus is unanimous",
+              "Replacing local participation with federal decrees",
+              "Pairing reliable ecological guardrails with proactive workforce upskilling and local participation"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Sie koppelt verlässliche ökologische Leitplanken mit frühzeitiger Qualifizierung der Belegschaften und transparenter Beteiligung vor Ort",
+            "explanation": "Combining ecological clarity, worker training, and civic voice makes renewal socially legitimate."
+          }
+        ],
+        "id": "c1-capstone-read-intermediate-1"
+      },
+      {
+        "id": "c1-capstone-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 2 — Teil 2 (Kurznachricht)",
+        "title": "Goethe C1 Prüfungssimulation: Praxisnotiz",
+        "passage": "Kaum ein politisches Projekt lässt sich heute isoliert betrachten: Dekarbonisierung, algorithmische Automatisierung und internationale Rohstoffkonkurrenz greifen unmittelbar ineinander. Werden etwa veraltete Industrieanlagen durch hochautomatisierte, klimaneutrale Fertigungsstraßen ersetzt, sinken zwar die Emissionen spürbar, doch verschieben sich gleichzeitig Qualifikationsanforderungen und regionale Beschäftigungschancen. Ohne gezielte Weiterbildungsprogramme und soziale Ausgleichsmechanismen wächst in betroffenen Industrieregionen die Sorge vor sozialem Abstieg – ein Nährboden, auf dem demokratische Reformbereitschaft schwindet. Ökonomen warnen deshalb vor einer rein technokratischen Sichtweise, die Transformation allein über CO2-Preise oder Effizienzkennzahlen steuern möchte. Ebenso wenig überzeugen jedoch strukturkonservative Bremsmanöver, die überholte Geschäftsmodelle dauerhaft subventionieren und den unvermeidlichen Strukturwandel bloß verteuern. Tragfähige Zukunftspolitik verlangt eine bewusste Synthese: Sie koppelt verlässliche ökologische Leitplanken mit frühzeitiger Qualifizierung der Belegschaften und transparenter Beteiligung vor Ort, sodass wirtschaftliche Erneuerung nicht als Verlust, sondern als gemeinsame Perspektive erlebt wird.",
+        "questions": [
+          {
+            "id": "c1-capstone-read-intermediate-2-q1",
+            "prompt": "What double effect can replacing old factories with automated green plants produce?",
+            "options": [
+              "Emissions fall noticeably while skill demands and regional employment prospects shift.",
+              "Emissions double while wages increase uniformly.",
+              "Raw-material competition disappears altogether.",
+              "Workers avoid needing any further vocational training."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "sinken zwar die Emissionen spürbar, doch verschieben sich gleichzeitig Qualifikationsanforderungen und regionale Beschäftigungschancen.",
+            "explanation": "Decarbonization and automation intersect with social and regional labor disruptions."
+          },
+          {
+            "id": "c1-capstone-read-intermediate-2-q2",
+            "prompt": "What political consequence threatens if transition omits training and social compensation?",
+            "options": [
+              "Export companies voluntarily relocate overseas.",
+              "Fear of downward mobility erodes public readiness for democratic reform.",
+              "Central banks lower interest rates permanently.",
+              "Carbon prices lose legal validity in courts."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wächst in betroffenen Industrieregionen die Sorge vor sozialem Abstieg – ein Nährboden, auf dem demokratische Reformbereitschaft schwindet.",
+            "explanation": "Perceived social insecurity weakens support for structural climate reforms."
+          }
+        ]
+      },
+      {
+        "id": "c1-capstone-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 2 — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe C1 Prüfungssimulation: Wichtige Information",
+        "passage": "Kaum ein politisches Projekt lässt sich heute isoliert betrachten: Dekarbonisierung, algorithmische Automatisierung und internationale Rohstoffkonkurrenz greifen unmittelbar ineinander. Werden etwa veraltete Industrieanlagen durch hochautomatisierte, klimaneutrale Fertigungsstraßen ersetzt, sinken zwar die Emissionen spürbar, doch verschieben sich gleichzeitig Qualifikationsanforderungen und regionale Beschäftigungschancen. Ohne gezielte Weiterbildungsprogramme und soziale Ausgleichsmechanismen wächst in betroffenen Industrieregionen die Sorge vor sozialem Abstieg – ein Nährboden, auf dem demokratische Reformbereitschaft schwindet. Ökonomen warnen deshalb vor einer rein technokratischen Sichtweise, die Transformation allein über CO2-Preise oder Effizienzkennzahlen steuern möchte. Ebenso wenig überzeugen jedoch strukturkonservative Bremsmanöver, die überholte Geschäftsmodelle dauerhaft subventionieren und den unvermeidlichen Strukturwandel bloß verteuern. Tragfähige Zukunftspolitik verlangt eine bewusste Synthese: Sie koppelt verlässliche ökologische Leitplanken mit frühzeitiger Qualifizierung der Belegschaften und transparenter Beteiligung vor Ort, sodass wirtschaftliche Erneuerung nicht als Verlust, sondern als gemeinsame Perspektive erlebt wird.",
+        "questions": [
+          {
+            "id": "c1-capstone-read-intermediate-3-q1",
+            "prompt": "Why does the passage reject purely defensive subsidies for outdated business models?",
+            "options": [
+              "They eliminate all regional jobs overnight.",
+              "They encourage excessive automation in care professions.",
+              "They merely make inevitable structural change more expensive without halting it.",
+              "They violate municipal zoning plans."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "die überholte Geschäftsmodelle dauerhaft subventionieren und den unvermeidlichen Strukturwandel bloß verteuern.",
+            "explanation": "Propping up obsolete structures delays adaptation at high fiscal cost."
+          },
+          {
+            "id": "c1-capstone-read-intermediate-3-q2",
+            "prompt": "What synthesis characterizes sustainable transition policy according to the conclusion?",
+            "options": [
+              "Steering exclusively via carbon prices and efficiency metrics",
+              "Freezing industrial change until international consensus is unanimous",
+              "Replacing local participation with federal decrees",
+              "Pairing reliable ecological guardrails with proactive workforce upskilling and local participation"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Sie koppelt verlässliche ökologische Leitplanken mit frühzeitiger Qualifizierung der Belegschaften und transparenter Beteiligung vor Ort",
+            "explanation": "Combining ecological clarity, worker training, and civic voice makes renewal socially legitimate."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 3",
+        "title": "Demokratische Handlungsfähigkeit im Jahrhundert überlappender Krisen",
+        "passage": "Politikwissenschaftler beobachten gegenwärtig eine paradoxe Gleichzeitigkeit: Während globale Herausforderungen wie Klimawandel, KI-Regulierung und geopolitische Lieferrisiken rasche, länderübergreifende Entscheidungen verlangen, wirken demokratische Verfahren vielerorts erschöpft und polarisiert. Aus dieser Diagnose ziehen manche Theoretiker den vorschnellen Schluss, parlamentarische Kompromisssuche sei der Komplexität des einundzwanzigsten Jahrhunderts nicht mehr gewachsen; effiziente Expertenstäbe oder automatisierte Steuerungssysteme müssten langwierige Debatten ablösen. Ein solcher Technokratismus verkennt allerdings, woraus politische Entscheidungen überhaupt ihre Stabilität beziehen. Werden tiefgreifende Einschnitte ohne öffentliche Rechtfertigung und ohne Einspruchsrechte unabhängiger Gerichte verordnet, mag ein Beschluss zwar schneller auf dem Papier stehen, stößt bei der Umsetzung jedoch auf erbitterten Widerstand und verliert jede Bindungskraft. Umgekehrt darf demokratische Beteiligung nicht in endlose Vetospiralen münden, die überfällige Infrastrukturprojekte jahrelang blockieren. Erfolgreiche Reformstaaten verbinden daher gestraffte, digital transparente Verwaltungsverfahren mit echten bürgerschaftlichen Konsultationen und unantastbarem Grundrechtsschutz – denn Legitimität und Effizienz bilden letztlich keinen Gegensatz, sondern bedingen einander.",
+        "questions": [
+          {
+            "id": "c1-capstone-rd-h1",
+            "prompt": "What paradox do political scientists currently observe?",
+            "options": [
+              "Overlapping global crises demand swift cross-border decisions while democratic processes often appear exhausted and polarized.",
+              "Citizens reject rapid solutions whenever economic growth is high.",
+              "Experts refuse to advise parliamentary committees on AI.",
+              "Constitutional courts have banned cross-border trade agreements."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Während globale Herausforderungen wie Klimawandel, KI-Regulierung und geopolitische Lieferrisiken rasche, länderübergreifende Entscheidungen verlangen, wirken demokratische Verfahren vielerorts erschöpft und polarisiert.",
+            "explanation": "There is a mismatch between urgent systemic challenges and strained deliberative capacity."
+          },
+          {
+            "id": "c1-capstone-rd-h2",
+            "prompt": "Why does the author reject replacing parliamentary debate with technocratic expert rule?",
+            "options": [
+              "Experts are always slower than local municipalities.",
+              "Imposing drastic policies without public justification and judicial recourse breeds fierce resistance and weakens compliance.",
+              "Automated software cannot calculate economic budgets.",
+              "Technocratic committees cost more than nationwide referenda."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Werden tiefgreifende Einschnitte ohne öffentliche Rechtfertigung und ohne Einspruchsrechte unabhängiger Gerichte verordnet, mag ein Beschluss zwar schneller auf dem Papier stehen, stößt bei der Umsetzung jedoch auf erbitterten Widerstand und verliert jede Bindungskraft.",
+            "explanation": "Speed on paper fails in practice without democratic legitimacy and legal recourse."
+          },
+          {
+            "id": "c1-capstone-rd-h3",
+            "prompt": "What opposite extreme does the author criticize regarding participation?",
+            "options": [
+              "Holding municipal elections every four years",
+              "Publishing draft laws in plain language",
+              "Endless veto loops that stall overdue infrastructure projects for years",
+              "Empowering independent constitutional courts"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Umgekehrt darf demokratische Beteiligung nicht in endlose Vetospiralen münden, die überfällige Infrastrukturprojekte jahrelang blockieren.",
+            "explanation": "Dysfunctional procedural gridlock undermines democratic effectiveness as well."
+          },
+          {
+            "id": "c1-capstone-rd-h4",
+            "prompt": "What relationship between legitimacy and efficiency concludes the essay?",
+            "options": [
+              "Efficiency must permanently override fundamental rights.",
+              "Legitimacy exists only in small non-industrial states.",
+              "Public consultations replace administrative law.",
+              "Legitimacy and efficiency are mutually dependent rather than opposites."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "denn Legitimität und Effizienz bilden letztlich keinen Gegensatz, sondern bedingen einander.",
+            "explanation": "Streamlined transparent execution, citizen input, and rule-of-law safeguards reinforce each other."
+          }
+        ],
+        "id": "c1-capstone-read-hard-1"
+      },
+      {
+        "id": "c1-capstone-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 3 — Teil 2 (Kurznachricht)",
+        "title": "Goethe C1 Prüfungssimulation: Praxisnotiz",
+        "passage": "Politikwissenschaftler beobachten gegenwärtig eine paradoxe Gleichzeitigkeit: Während globale Herausforderungen wie Klimawandel, KI-Regulierung und geopolitische Lieferrisiken rasche, länderübergreifende Entscheidungen verlangen, wirken demokratische Verfahren vielerorts erschöpft und polarisiert. Aus dieser Diagnose ziehen manche Theoretiker den vorschnellen Schluss, parlamentarische Kompromisssuche sei der Komplexität des einundzwanzigsten Jahrhunderts nicht mehr gewachsen; effiziente Expertenstäbe oder automatisierte Steuerungssysteme müssten langwierige Debatten ablösen. Ein solcher Technokratismus verkennt allerdings, woraus politische Entscheidungen überhaupt ihre Stabilität beziehen. Werden tiefgreifende Einschnitte ohne öffentliche Rechtfertigung und ohne Einspruchsrechte unabhängiger Gerichte verordnet, mag ein Beschluss zwar schneller auf dem Papier stehen, stößt bei der Umsetzung jedoch auf erbitterten Widerstand und verliert jede Bindungskraft. Umgekehrt darf demokratische Beteiligung nicht in endlose Vetospiralen münden, die überfällige Infrastrukturprojekte jahrelang blockieren. Erfolgreiche Reformstaaten verbinden daher gestraffte, digital transparente Verwaltungsverfahren mit echten bürgerschaftlichen Konsultationen und unantastbarem Grundrechtsschutz – denn Legitimität und Effizienz bilden letztlich keinen Gegensatz, sondern bedingen einander.",
+        "questions": [
+          {
+            "id": "c1-capstone-read-hard-2-q1",
+            "prompt": "What paradox do political scientists currently observe?",
+            "options": [
+              "Overlapping global crises demand swift cross-border decisions while democratic processes often appear exhausted and polarized.",
+              "Citizens reject rapid solutions whenever economic growth is high.",
+              "Experts refuse to advise parliamentary committees on AI.",
+              "Constitutional courts have banned cross-border trade agreements."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Während globale Herausforderungen wie Klimawandel, KI-Regulierung und geopolitische Lieferrisiken rasche, länderübergreifende Entscheidungen verlangen, wirken demokratische Verfahren vielerorts erschöpft und polarisiert.",
+            "explanation": "There is a mismatch between urgent systemic challenges and strained deliberative capacity."
+          },
+          {
+            "id": "c1-capstone-read-hard-2-q2",
+            "prompt": "Why does the author reject replacing parliamentary debate with technocratic expert rule?",
+            "options": [
+              "Experts are always slower than local municipalities.",
+              "Imposing drastic policies without public justification and judicial recourse breeds fierce resistance and weakens compliance.",
+              "Automated software cannot calculate economic budgets.",
+              "Technocratic committees cost more than nationwide referenda."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Werden tiefgreifende Einschnitte ohne öffentliche Rechtfertigung und ohne Einspruchsrechte unabhängiger Gerichte verordnet, mag ein Beschluss zwar schneller auf dem Papier stehen, stößt bei der Umsetzung jedoch auf erbitterten Widerstand und verliert jede Bindungskraft.",
+            "explanation": "Speed on paper fails in practice without democratic legitimacy and legal recourse."
+          }
+        ]
+      },
+      {
+        "id": "c1-capstone-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Lesen Teil 3 — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe C1 Prüfungssimulation: Wichtige Information",
+        "passage": "Politikwissenschaftler beobachten gegenwärtig eine paradoxe Gleichzeitigkeit: Während globale Herausforderungen wie Klimawandel, KI-Regulierung und geopolitische Lieferrisiken rasche, länderübergreifende Entscheidungen verlangen, wirken demokratische Verfahren vielerorts erschöpft und polarisiert. Aus dieser Diagnose ziehen manche Theoretiker den vorschnellen Schluss, parlamentarische Kompromisssuche sei der Komplexität des einundzwanzigsten Jahrhunderts nicht mehr gewachsen; effiziente Expertenstäbe oder automatisierte Steuerungssysteme müssten langwierige Debatten ablösen. Ein solcher Technokratismus verkennt allerdings, woraus politische Entscheidungen überhaupt ihre Stabilität beziehen. Werden tiefgreifende Einschnitte ohne öffentliche Rechtfertigung und ohne Einspruchsrechte unabhängiger Gerichte verordnet, mag ein Beschluss zwar schneller auf dem Papier stehen, stößt bei der Umsetzung jedoch auf erbitterten Widerstand und verliert jede Bindungskraft. Umgekehrt darf demokratische Beteiligung nicht in endlose Vetospiralen münden, die überfällige Infrastrukturprojekte jahrelang blockieren. Erfolgreiche Reformstaaten verbinden daher gestraffte, digital transparente Verwaltungsverfahren mit echten bürgerschaftlichen Konsultationen und unantastbarem Grundrechtsschutz – denn Legitimität und Effizienz bilden letztlich keinen Gegensatz, sondern bedingen einander.",
+        "questions": [
+          {
+            "id": "c1-capstone-read-hard-3-q1",
+            "prompt": "What opposite extreme does the author criticize regarding participation?",
+            "options": [
+              "Holding municipal elections every four years",
+              "Publishing draft laws in plain language",
+              "Endless veto loops that stall overdue infrastructure projects for years",
+              "Empowering independent constitutional courts"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Umgekehrt darf demokratische Beteiligung nicht in endlose Vetospiralen münden, die überfällige Infrastrukturprojekte jahrelang blockieren.",
+            "explanation": "Dysfunctional procedural gridlock undermines democratic effectiveness as well."
+          },
+          {
+            "id": "c1-capstone-read-hard-3-q2",
+            "prompt": "What relationship between legitimacy and efficiency concludes the essay?",
+            "options": [
+              "Efficiency must permanently override fundamental rights.",
+              "Legitimacy exists only in small non-industrial states.",
+              "Public consultations replace administrative law.",
+              "Legitimacy and efficiency are mutually dependent rather than opposites."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "denn Legitimität und Effizienz bilden letztlich keinen Gegensatz, sondern bedingen einander.",
+            "explanation": "Streamlined transparent execution, citizen input, and rule-of-law safeguards reinforce each other."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 1",
+        "title": "Forschungstransfer zwischen Universität und Gesellschaft",
+        "contextEn": "Moderator Laura Engel speaks with university rector Prof. Dr. Bastian Frey about making academic research accessible without oversimplifying.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Herr Professor Frey, viele Hochschulen richten eigene Transferzentren ein. Erwartet die Politik inzwischen, dass jede Grundlagenforschung sofort wirtschaftlich verwertbar ist?",
+            "lineEn": "Professor Frey, many universities are setting up their own transfer centers. Do politicians now expect every piece of basic research to be immediately commercially exploitable?"
+          },
+          {
+            "speaker": "Prof. Dr. Bastian Frey",
+            "gender": "male",
+            "lineDe": "Diese Erwartung wäre fatal, Frau Engel. Grundlagenforschung verfolgt offene Fragen ohne garantierten Markterfolg – gerade daraus entstehen langfristig die größten Durchbrüche.",
+            "lineEn": "That expectation would be fatal, Ms. Engel. Basic research pursues open questions without guaranteed market success—precisely from that emerge the greatest breakthroughs in the long run."
+          },
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Worin liegt dann der Sinn solcher Transferzentren für die breite Öffentlichkeit?",
+            "lineEn": "Where, then, lies the purpose of such transfer centers for the broader public?"
+          },
+          {
+            "speaker": "Prof. Dr. Bastian Frey",
+            "gender": "male",
+            "lineDe": "Sie bauen Brücken: Einerseits helfen sie Ausgründungen beim Schutz von Patenten, andererseits erklären Wissenschaftlerinnen in Bürgerforen verständlich, welche Grenzen ihre Studien haben.",
+            "lineEn": "They build bridges: on one hand they help spin-offs protect patents, on the other hand scientists explain intelligibly in citizen forums what limits their studies have."
+          },
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Guter Transfer bedeutet also nicht PR-Glanz, sondern ehrlichen Dialog über Chancen und Unsicherheiten.",
+            "lineEn": "Good transfer therefore does not mean PR gloss, but an honest dialogue about opportunities and uncertainties."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-ls-e1",
+            "prompt": "Why does Prof. Frey warn against demanding immediate market applicability from basic research?",
+            "options": [
+              "Pursuing open questions without guaranteed profit produces the biggest long-term breakthroughs.",
+              "Universities lack legal departments to sign contracts.",
+              "Companies dislike collaborating with public universities.",
+              "Basic research requires no public funding."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Grundlagenforschung verfolgt offene Fragen ohne garantierten Markterfolg – gerade daraus entstehen langfristig die größten Durchbrüche.",
+            "explanation": "Short-term commercial pressure would stifle foundational discoveries."
+          },
+          {
+            "id": "c1-capstone-ls-e2",
+            "prompt": "What dual role do transfer centers serve according to Prof. Frey?",
+            "options": [
+              "Replacing academic journals and grading student exams",
+              "Supporting spin-off patent protection and communicating study limits in public forums",
+              "Banning corporate research funding on campus",
+              "Setting national energy prices directly"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Einerseits helfen sie Ausgründungen beim Schutz von Patenten, andererseits erklären Wissenschaftlerinnen in Bürgerforen verständlich, welche Grenzen ihre Studien haben.",
+            "explanation": "Transfer encompasses both entrepreneurial spin-off support and honest civic dialogue."
+          },
+          {
+            "id": "c1-capstone-ls-e3",
+            "prompt": "What should scientists explicitly share in citizen forums?",
+            "options": [
+              "Confidential university salary scales",
+              "Sensationalized headlines",
+              "The methodological limits of their studies",
+              "Stock-market tips for graduates"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "welche Grenzen ihre Studien haben.",
+            "explanation": "Communicating study boundaries fosters realistic public understanding."
+          },
+          {
+            "id": "c1-capstone-ls-e4",
+            "prompt": "How does Laura Engel summarize effective knowledge transfer?",
+            "options": [
+              "Polished public-relations campaigns",
+              "Mandatory patent licensing for every lecture",
+              "Restricting research topics to engineering",
+              "Honest dialogue about opportunities and uncertainties rather than PR gloss"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Guter Transfer bedeutet also nicht PR-Glanz, sondern ehrlichen Dialog über Chancen und Unsicherheiten.",
+            "explanation": "Credible transfer prioritizes candor over marketing polish."
+          }
+        ],
+        "id": "c1-capstone-listen-easy-1"
+      },
+      {
+        "id": "c1-capstone-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 1 — Teil 2 (Gespräch)",
+        "title": "Goethe C1 Prüfungssimulation: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing C1 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Herr Professor Frey, viele Hochschulen richten eigene Transferzentren ein. Erwartet die Politik inzwischen, dass jede Grundlagenforschung sofort wirtschaftlich verwertbar ist?",
+            "lineEn": "Professor Frey, many universities are setting up their own transfer centers. Do politicians now expect every piece of basic research to be immediately commercially exploitable?"
+          },
+          {
+            "speaker": "Prof. Dr. Bastian Frey",
+            "gender": "male",
+            "lineDe": "Diese Erwartung wäre fatal, Frau Engel. Grundlagenforschung verfolgt offene Fragen ohne garantierten Markterfolg – gerade daraus entstehen langfristig die größten Durchbrüche.",
+            "lineEn": "That expectation would be fatal, Ms. Engel. Basic research pursues open questions without guaranteed market success—precisely from that emerge the greatest breakthroughs in the long run."
+          },
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Worin liegt dann der Sinn solcher Transferzentren für die breite Öffentlichkeit?",
+            "lineEn": "Where, then, lies the purpose of such transfer centers for the broader public?"
+          },
+          {
+            "speaker": "Prof. Dr. Bastian Frey",
+            "gender": "male",
+            "lineDe": "Sie bauen Brücken: Einerseits helfen sie Ausgründungen beim Schutz von Patenten, andererseits erklären Wissenschaftlerinnen in Bürgerforen verständlich, welche Grenzen ihre Studien haben.",
+            "lineEn": "They build bridges: on one hand they help spin-offs protect patents, on the other hand scientists explain intelligibly in citizen forums what limits their studies have."
+          },
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Guter Transfer bedeutet also nicht PR-Glanz, sondern ehrlichen Dialog über Chancen und Unsicherheiten.",
+            "lineEn": "Good transfer therefore does not mean PR gloss, but an honest dialogue about opportunities and uncertainties."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-listen-easy-2-q1",
+            "prompt": "Why does Prof. Frey warn against demanding immediate market applicability from basic research?",
+            "options": [
+              "Pursuing open questions without guaranteed profit produces the biggest long-term breakthroughs.",
+              "Universities lack legal departments to sign contracts.",
+              "Companies dislike collaborating with public universities.",
+              "Basic research requires no public funding."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Grundlagenforschung verfolgt offene Fragen ohne garantierten Markterfolg – gerade daraus entstehen langfristig die größten Durchbrüche.",
+            "explanation": "Short-term commercial pressure would stifle foundational discoveries."
+          },
+          {
+            "id": "c1-capstone-listen-easy-2-q2",
+            "prompt": "What dual role do transfer centers serve according to Prof. Frey?",
+            "options": [
+              "Replacing academic journals and grading student exams",
+              "Supporting spin-off patent protection and communicating study limits in public forums",
+              "Banning corporate research funding on campus",
+              "Setting national energy prices directly"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Einerseits helfen sie Ausgründungen beim Schutz von Patenten, andererseits erklären Wissenschaftlerinnen in Bürgerforen verständlich, welche Grenzen ihre Studien haben.",
+            "explanation": "Transfer encompasses both entrepreneurial spin-off support and honest civic dialogue."
+          }
+        ]
+      },
+      {
+        "id": "c1-capstone-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 1 — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe C1 Prüfungssimulation: Sprachnachricht",
+        "contextEn": "Short audio message on C1 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Herr Professor Frey, viele Hochschulen richten eigene Transferzentren ein. Erwartet die Politik inzwischen, dass jede Grundlagenforschung sofort wirtschaftlich verwertbar ist?",
+            "lineEn": "Professor Frey, many universities are setting up their own transfer centers. Do politicians now expect every piece of basic research to be immediately commercially exploitable?"
+          },
+          {
+            "speaker": "Prof. Dr. Bastian Frey",
+            "gender": "male",
+            "lineDe": "Diese Erwartung wäre fatal, Frau Engel. Grundlagenforschung verfolgt offene Fragen ohne garantierten Markterfolg – gerade daraus entstehen langfristig die größten Durchbrüche.",
+            "lineEn": "That expectation would be fatal, Ms. Engel. Basic research pursues open questions without guaranteed market success—precisely from that emerge the greatest breakthroughs in the long run."
+          },
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Worin liegt dann der Sinn solcher Transferzentren für die breite Öffentlichkeit?",
+            "lineEn": "Where, then, lies the purpose of such transfer centers for the broader public?"
+          },
+          {
+            "speaker": "Prof. Dr. Bastian Frey",
+            "gender": "male",
+            "lineDe": "Sie bauen Brücken: Einerseits helfen sie Ausgründungen beim Schutz von Patenten, andererseits erklären Wissenschaftlerinnen in Bürgerforen verständlich, welche Grenzen ihre Studien haben.",
+            "lineEn": "They build bridges: on one hand they help spin-offs protect patents, on the other hand scientists explain intelligibly in citizen forums what limits their studies have."
+          },
+          {
+            "speaker": "Laura Engel",
+            "gender": "female",
+            "lineDe": "Guter Transfer bedeutet also nicht PR-Glanz, sondern ehrlichen Dialog über Chancen und Unsicherheiten.",
+            "lineEn": "Good transfer therefore does not mean PR gloss, but an honest dialogue about opportunities and uncertainties."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-listen-easy-3-q1",
+            "prompt": "What should scientists explicitly share in citizen forums?",
+            "options": [
+              "Confidential university salary scales",
+              "Sensationalized headlines",
+              "The methodological limits of their studies",
+              "Stock-market tips for graduates"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "welche Grenzen ihre Studien haben.",
+            "explanation": "Communicating study boundaries fosters realistic public understanding."
+          },
+          {
+            "id": "c1-capstone-listen-easy-3-q2",
+            "prompt": "How does Laura Engel summarize effective knowledge transfer?",
+            "options": [
+              "Polished public-relations campaigns",
+              "Mandatory patent licensing for every lecture",
+              "Restricting research topics to engineering",
+              "Honest dialogue about opportunities and uncertainties rather than PR gloss"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Guter Transfer bedeutet also nicht PR-Glanz, sondern ehrlichen Dialog über Chancen und Unsicherheiten.",
+            "explanation": "Credible transfer prioritizes candor over marketing polish."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 2",
+        "title": "Soziale Akzeptanz in der wirtschaftlichen Transformation",
+        "contextEn": "Moderator Eva Kunz debates socially balanced green transition policies with sociologist Dr. Hannah Schäfer and economist Dr. Moritz Lange.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Eva Kunz",
+            "gender": "female",
+            "lineDe": "Herr Dr. Lange, viele Ökonomen bezeichnen einen einheitlichen CO2-Preis als effizientestes Instrument für Klimaneutralität. Warum stößt er in der Bevölkerung oft auf Widerstand?",
+            "lineEn": "Dr. Lange, many economists call a uniform carbon price the most efficient instrument for climate neutrality. Why does it often encounter resistance among the population?"
+          },
+          {
+            "speaker": "Dr. Moritz Lange",
+            "gender": "male",
+            "lineDe": "Weil Lenkungspreise ohne Ausgleich einkommensschwache Haushalte prozentual weit härter treffen als wohlhabende – etwa beim Heizen oder Pendeln auf dem Land.",
+            "lineEn": "Because steering prices without compensation hit low-income households far harder in percentage terms than wealthy ones—for instance with heating or rural commuting."
+          },
+          {
+            "speaker": "Dr. Hannah Schäfer",
+            "gender": "female",
+            "lineDe": "Hinzu kommt das Gefühl mangelnder Alternativen: Verlangt man teurere Mobilität, bevor verlässliche Busverbindungen existieren, wirkt Klimapolitik wie bloße Bestrafung.",
+            "lineEn": "Added to that is the feeling of lacking alternatives: if one demands costlier mobility before reliable bus connections exist, climate policy feels like mere punishment."
+          },
+          {
+            "speaker": "Eva Kunz",
+            "gender": "female",
+            "lineDe": "Wie ließe sich diese Spaltung zwischen ökologischer Dringlichkeit und sozialer Fairness denn praktisch überbrücken?",
+            "lineEn": "How could this rift between ecological urgency and social fairness be bridged in practice?"
+          },
+          {
+            "speaker": "Dr. Moritz Lange",
+            "gender": "male",
+            "lineDe": "Indem Einnahmen aus der Bepreisung direkt als Klimageld pro Kopf zurückfließen – wer sparsam lebt, profitiert dann finanziell sogar spürbar.",
+            "lineEn": "By returning pricing revenues directly as a per-capita climate dividend—whoever lives frugally then even benefits noticeably financially."
+          },
+          {
+            "speaker": "Dr. Hannah Schäfer",
+            "gender": "female",
+            "lineDe": "Und indem gleichzeitig gezielt in öffentlichen Nahverkehr und berufliche Weiterbildung investiert wird, damit niemand mit veralteten Strukturen alleingelassen wird.",
+            "lineEn": "And by simultaneously investing specifically in public transit and vocational upskilling so nobody is left alone with outdated structures."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-ls-i1",
+            "prompt": "Why do uncompensated carbon prices trigger public backlash according to Dr. Lange?",
+            "options": [
+              "They take a much higher share of low-income households' budgets for essentials like heating and commuting.",
+              "Wealthy households are legally exempt from carbon pricing.",
+              "Economists disagree on whether carbon prices reduce emissions.",
+              "Energy companies refuse to print invoices clearly."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Weil Lenkungspreise ohne Ausgleich einkommensschwache Haushalte prozentual weit härter treffen als wohlhabende – etwa beim Heizen oder Pendeln auf dem Land.",
+            "explanation": "Regressive percentage impact hits lower-income commuters and renters hardest."
+          },
+          {
+            "id": "c1-capstone-ls-i2",
+            "prompt": "What psychological/practical factor does Dr. Schäfer add?",
+            "options": [
+              "Citizens want higher fuel taxes in cities.",
+              "Raising driving costs before reliable buses exist makes policy feel punitive.",
+              "Rural residents never use public transit when available.",
+              "Vocational schools refuse to teach green skills."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Verlangt man teurere Mobilität, bevor verlässliche Busverbindungen existieren, wirkt Klimapolitik wie bloße Bestrafung.",
+            "explanation": "Without practical alternatives, price signals feel coercive rather than empowering."
+          },
+          {
+            "id": "c1-capstone-ls-i3",
+            "prompt": "How does Dr. Lange propose making carbon pricing socially fair?",
+            "options": [
+              "By exempting industrial exporters permanently",
+              "By freezing energy prices across all sectors",
+              "By rebating carbon revenues directly as an equal per-capita climate dividend",
+              "By abolishing taxes on diesel fuel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Indem Einnahmen aus der Bepreisung direkt als Klimageld pro Kopf zurückfließen – wer sparsam lebt, profitiert dann finanziell sogar spürbar.",
+            "explanation": "A per-capita rebate turns carbon pricing progressive for lower-emission households."
+          },
+          {
+            "id": "c1-capstone-ls-i4",
+            "prompt": "What complementary investments does Dr. Schäfer call essential?",
+            "options": [
+              "Expanding urban parking garages",
+              "Subsidizing fossil-fuel heating indefinitely",
+              "Shortening school semesters",
+              "Investing in public transit and workforce upskilling"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "indem gleichzeitig gezielt in öffentlichen Nahverkehr und berufliche Weiterbildung investiert wird",
+            "explanation": "Infrastructure alternatives and retraining prevent workers and rural regions from being stranded."
+          }
+        ],
+        "id": "c1-capstone-listen-intermediate-1"
+      },
+      {
+        "id": "c1-capstone-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 2 — Teil 2 (Gespräch)",
+        "title": "Goethe C1 Prüfungssimulation: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing C1 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Eva Kunz",
+            "gender": "female",
+            "lineDe": "Herr Dr. Lange, viele Ökonomen bezeichnen einen einheitlichen CO2-Preis als effizientestes Instrument für Klimaneutralität. Warum stößt er in der Bevölkerung oft auf Widerstand?",
+            "lineEn": "Dr. Lange, many economists call a uniform carbon price the most efficient instrument for climate neutrality. Why does it often encounter resistance among the population?"
+          },
+          {
+            "speaker": "Dr. Moritz Lange",
+            "gender": "male",
+            "lineDe": "Weil Lenkungspreise ohne Ausgleich einkommensschwache Haushalte prozentual weit härter treffen als wohlhabende – etwa beim Heizen oder Pendeln auf dem Land.",
+            "lineEn": "Because steering prices without compensation hit low-income households far harder in percentage terms than wealthy ones—for instance with heating or rural commuting."
+          },
+          {
+            "speaker": "Dr. Hannah Schäfer",
+            "gender": "female",
+            "lineDe": "Hinzu kommt das Gefühl mangelnder Alternativen: Verlangt man teurere Mobilität, bevor verlässliche Busverbindungen existieren, wirkt Klimapolitik wie bloße Bestrafung.",
+            "lineEn": "Added to that is the feeling of lacking alternatives: if one demands costlier mobility before reliable bus connections exist, climate policy feels like mere punishment."
+          },
+          {
+            "speaker": "Eva Kunz",
+            "gender": "female",
+            "lineDe": "Wie ließe sich diese Spaltung zwischen ökologischer Dringlichkeit und sozialer Fairness denn praktisch überbrücken?",
+            "lineEn": "How could this rift between ecological urgency and social fairness be bridged in practice?"
+          },
+          {
+            "speaker": "Dr. Moritz Lange",
+            "gender": "male",
+            "lineDe": "Indem Einnahmen aus der Bepreisung direkt als Klimageld pro Kopf zurückfließen – wer sparsam lebt, profitiert dann finanziell sogar spürbar.",
+            "lineEn": "By returning pricing revenues directly as a per-capita climate dividend—whoever lives frugally then even benefits noticeably financially."
+          },
+          {
+            "speaker": "Dr. Hannah Schäfer",
+            "gender": "female",
+            "lineDe": "Und indem gleichzeitig gezielt in öffentlichen Nahverkehr und berufliche Weiterbildung investiert wird, damit niemand mit veralteten Strukturen alleingelassen wird.",
+            "lineEn": "And by simultaneously investing specifically in public transit and vocational upskilling so nobody is left alone with outdated structures."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-listen-intermediate-2-q1",
+            "prompt": "Why do uncompensated carbon prices trigger public backlash according to Dr. Lange?",
+            "options": [
+              "They take a much higher share of low-income households' budgets for essentials like heating and commuting.",
+              "Wealthy households are legally exempt from carbon pricing.",
+              "Economists disagree on whether carbon prices reduce emissions.",
+              "Energy companies refuse to print invoices clearly."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Weil Lenkungspreise ohne Ausgleich einkommensschwache Haushalte prozentual weit härter treffen als wohlhabende – etwa beim Heizen oder Pendeln auf dem Land.",
+            "explanation": "Regressive percentage impact hits lower-income commuters and renters hardest."
+          },
+          {
+            "id": "c1-capstone-listen-intermediate-2-q2",
+            "prompt": "What psychological/practical factor does Dr. Schäfer add?",
+            "options": [
+              "Citizens want higher fuel taxes in cities.",
+              "Raising driving costs before reliable buses exist makes policy feel punitive.",
+              "Rural residents never use public transit when available.",
+              "Vocational schools refuse to teach green skills."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Verlangt man teurere Mobilität, bevor verlässliche Busverbindungen existieren, wirkt Klimapolitik wie bloße Bestrafung.",
+            "explanation": "Without practical alternatives, price signals feel coercive rather than empowering."
+          }
+        ]
+      },
+      {
+        "id": "c1-capstone-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 2 — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe C1 Prüfungssimulation: Sprachnachricht",
+        "contextEn": "Short audio message on C1 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Eva Kunz",
+            "gender": "female",
+            "lineDe": "Herr Dr. Lange, viele Ökonomen bezeichnen einen einheitlichen CO2-Preis als effizientestes Instrument für Klimaneutralität. Warum stößt er in der Bevölkerung oft auf Widerstand?",
+            "lineEn": "Dr. Lange, many economists call a uniform carbon price the most efficient instrument for climate neutrality. Why does it often encounter resistance among the population?"
+          },
+          {
+            "speaker": "Dr. Moritz Lange",
+            "gender": "male",
+            "lineDe": "Weil Lenkungspreise ohne Ausgleich einkommensschwache Haushalte prozentual weit härter treffen als wohlhabende – etwa beim Heizen oder Pendeln auf dem Land.",
+            "lineEn": "Because steering prices without compensation hit low-income households far harder in percentage terms than wealthy ones—for instance with heating or rural commuting."
+          },
+          {
+            "speaker": "Dr. Hannah Schäfer",
+            "gender": "female",
+            "lineDe": "Hinzu kommt das Gefühl mangelnder Alternativen: Verlangt man teurere Mobilität, bevor verlässliche Busverbindungen existieren, wirkt Klimapolitik wie bloße Bestrafung.",
+            "lineEn": "Added to that is the feeling of lacking alternatives: if one demands costlier mobility before reliable bus connections exist, climate policy feels like mere punishment."
+          },
+          {
+            "speaker": "Eva Kunz",
+            "gender": "female",
+            "lineDe": "Wie ließe sich diese Spaltung zwischen ökologischer Dringlichkeit und sozialer Fairness denn praktisch überbrücken?",
+            "lineEn": "How could this rift between ecological urgency and social fairness be bridged in practice?"
+          },
+          {
+            "speaker": "Dr. Moritz Lange",
+            "gender": "male",
+            "lineDe": "Indem Einnahmen aus der Bepreisung direkt als Klimageld pro Kopf zurückfließen – wer sparsam lebt, profitiert dann finanziell sogar spürbar.",
+            "lineEn": "By returning pricing revenues directly as a per-capita climate dividend—whoever lives frugally then even benefits noticeably financially."
+          },
+          {
+            "speaker": "Dr. Hannah Schäfer",
+            "gender": "female",
+            "lineDe": "Und indem gleichzeitig gezielt in öffentlichen Nahverkehr und berufliche Weiterbildung investiert wird, damit niemand mit veralteten Strukturen alleingelassen wird.",
+            "lineEn": "And by simultaneously investing specifically in public transit and vocational upskilling so nobody is left alone with outdated structures."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-listen-intermediate-3-q1",
+            "prompt": "How does Dr. Lange propose making carbon pricing socially fair?",
+            "options": [
+              "By exempting industrial exporters permanently",
+              "By freezing energy prices across all sectors",
+              "By rebating carbon revenues directly as an equal per-capita climate dividend",
+              "By abolishing taxes on diesel fuel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Indem Einnahmen aus der Bepreisung direkt als Klimageld pro Kopf zurückfließen – wer sparsam lebt, profitiert dann finanziell sogar spürbar.",
+            "explanation": "A per-capita rebate turns carbon pricing progressive for lower-emission households."
+          },
+          {
+            "id": "c1-capstone-listen-intermediate-3-q2",
+            "prompt": "What complementary investments does Dr. Schäfer call essential?",
+            "options": [
+              "Expanding urban parking garages",
+              "Subsidizing fossil-fuel heating indefinitely",
+              "Shortening school semesters",
+              "Investing in public transit and workforce upskilling"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "indem gleichzeitig gezielt in öffentlichen Nahverkehr und berufliche Weiterbildung investiert wird",
+            "explanation": "Infrastructure alternatives and retraining prevent workers and rural regions from being stranded."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 3",
+        "title": "Überforderte Institutionen oder anpassungsfähige Demokratien?",
+        "contextEn": "Constitutional scholar Prof. Dr. Sibylle Kramer engages in a critical Q&A with doctoral candidate Lukas Reuter after a keynote lecture.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Meine These lautet: Nicht die Langsamkeit demokratischer Beratung gefährdet unsere Zukunft, sondern die Illusion, man könne politische Konflikte durch technokratische Dekrete umgehen.",
+            "lineEn": "My thesis is this: it is not the slowness of democratic deliberation that endangers our future, but the illusion that one can bypass political conflicts through technocratic decrees."
+          },
+          {
+            "speaker": "Lukas Reuter",
+            "gender": "male",
+            "lineDe": "Frau Professorin, halten Sie nicht umgekehrt ein gewisses Maß an beschleunigter Entscheidungsmacht für geboten, wenn Genehmigungen für Stromtrassen heute fast ein Jahrzehnt verschlingen?",
+            "lineEn": "Professor, do you not conversely consider a certain degree of accelerated decision-making authority necessary when permits for power lines today consume nearly a decade?"
+          },
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Unbedingt – zwischen demokratischer Legitimation und bürokratischer Schwerfälligkeit verläuft ein scharfer Trennstrich. Überlange Aktenläufe entstehen oft nicht durch zu viel Demokratie, sondern durch veraltete Behördenprozesse.",
+            "lineEn": "Absolutely—a sharp dividing line runs between democratic legitimacy and bureaucratic sluggishness. Overlong administrative timelines often arise not from too much democracy, but from outdated agency processes."
+          },
+          {
+            "speaker": "Lukas Reuter",
+            "gender": "male",
+            "lineDe": "Wie sieht dann eine Reform aus, die gleichzeitig zügiges Bauen ermöglicht und dennoch faire Einspruchsrechte schützt?",
+            "lineEn": "What, then, does a reform look like that simultaneously enables rapid construction while still protecting fair appeal rights?"
+          },
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Erstens durch frühzeitige digitale Bürgerbeteiligung vor dem eigentlichen Baurecht, zweitens durch spezialisierte Gerichtssenate mit straffen Fristen – sodass Rechtsschutz rasch geklärt wird, statt Vorhaben endlos aufzuschieben.",
+            "lineEn": "First through early digital citizen participation prior to formal building approval, and second through specialized judicial chambers with tight deadlines—so legal protection is clarified quickly instead of delaying projects endlessly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-ls-h1",
+            "prompt": "What core thesis does Prof. Kramer present in her opening statement?",
+            "options": [
+              "Trying to bypass political conflict via technocratic decrees threatens the future more than democratic deliberation.",
+              "Democratic debate is too slow for modern industrial policy.",
+              "Experts should replace parliaments in energy licensing.",
+              "Public participation always stops infrastructure investment."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nicht die Langsamkeit demokratischer Beratung gefährdet unsere Zukunft, sondern die Illusion, man könne politische Konflikte durch technokratische Dekrete umgehen.",
+            "explanation": "Bypassing democratic justification undermines durable public acceptance."
+          },
+          {
+            "id": "c1-capstone-ls-h2",
+            "prompt": "Which concrete bottleneck does Lukas Reuter raise as a counter-challenge?",
+            "options": [
+              "Excessive court fines on grid operators",
+              "Ten-year permitting delays for essential power transmission lines",
+              "Low voter turnout in municipal referenda",
+              "Lack of engineering graduates"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wenn Genehmigungen für Stromtrassen heute fast ein Jahrzehnt verschlingen?",
+            "explanation": "He points to severe licensing delays stalling green infrastructure."
+          },
+          {
+            "id": "c1-capstone-ls-h3",
+            "prompt": "How does Prof. Kramer diagnose the root cause of multi-year licensing delays?",
+            "options": [
+              "Too many citizens attend town-hall meetings.",
+              "Constitutional rights forbid infrastructure upgrades.",
+              "Outdated administrative workflows rather than excessive democracy cause most delays.",
+              "Energy companies purposely delay their own lines."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Überlange Aktenläufe entstehen oft nicht durch zu viel Demokratie, sondern durch veraltete Behördenprozesse.",
+            "explanation": "She separates bureaucratic inefficiency from democratic participation."
+          },
+          {
+            "id": "c1-capstone-ls-h4",
+            "prompt": "Which two-part reform does Prof. Kramer recommend?",
+            "options": [
+              "Abolishing public hearings and banning environmental lawsuits",
+              "Transferring court jurisdiction to private arbitration panels",
+              "Extending permit windows to fifteen years",
+              "Early digital citizen participation paired with specialized court chambers under strict deadlines"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Erstens durch frühzeitige digitale Bürgerbeteiligung vor dem eigentlichen Baurecht, zweitens durch spezialisierte Gerichtssenate mit straffen Fristen",
+            "explanation": "Front-loaded dialogue and fast, specialized judicial review deliver both speed and rule-of-law fairness."
+          }
+        ],
+        "id": "c1-capstone-listen-hard-1"
+      },
+      {
+        "id": "c1-capstone-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 3 — Teil 2 (Gespräch)",
+        "title": "Goethe C1 Prüfungssimulation: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing C1 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Meine These lautet: Nicht die Langsamkeit demokratischer Beratung gefährdet unsere Zukunft, sondern die Illusion, man könne politische Konflikte durch technokratische Dekrete umgehen.",
+            "lineEn": "My thesis is this: it is not the slowness of democratic deliberation that endangers our future, but the illusion that one can bypass political conflicts through technocratic decrees."
+          },
+          {
+            "speaker": "Lukas Reuter",
+            "gender": "male",
+            "lineDe": "Frau Professorin, halten Sie nicht umgekehrt ein gewisses Maß an beschleunigter Entscheidungsmacht für geboten, wenn Genehmigungen für Stromtrassen heute fast ein Jahrzehnt verschlingen?",
+            "lineEn": "Professor, do you not conversely consider a certain degree of accelerated decision-making authority necessary when permits for power lines today consume nearly a decade?"
+          },
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Unbedingt – zwischen demokratischer Legitimation und bürokratischer Schwerfälligkeit verläuft ein scharfer Trennstrich. Überlange Aktenläufe entstehen oft nicht durch zu viel Demokratie, sondern durch veraltete Behördenprozesse.",
+            "lineEn": "Absolutely—a sharp dividing line runs between democratic legitimacy and bureaucratic sluggishness. Overlong administrative timelines often arise not from too much democracy, but from outdated agency processes."
+          },
+          {
+            "speaker": "Lukas Reuter",
+            "gender": "male",
+            "lineDe": "Wie sieht dann eine Reform aus, die gleichzeitig zügiges Bauen ermöglicht und dennoch faire Einspruchsrechte schützt?",
+            "lineEn": "What, then, does a reform look like that simultaneously enables rapid construction while still protecting fair appeal rights?"
+          },
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Erstens durch frühzeitige digitale Bürgerbeteiligung vor dem eigentlichen Baurecht, zweitens durch spezialisierte Gerichtssenate mit straffen Fristen – sodass Rechtsschutz rasch geklärt wird, statt Vorhaben endlos aufzuschieben.",
+            "lineEn": "First through early digital citizen participation prior to formal building approval, and second through specialized judicial chambers with tight deadlines—so legal protection is clarified quickly instead of delaying projects endlessly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-listen-hard-2-q1",
+            "prompt": "What core thesis does Prof. Kramer present in her opening statement?",
+            "options": [
+              "Trying to bypass political conflict via technocratic decrees threatens the future more than democratic deliberation.",
+              "Democratic debate is too slow for modern industrial policy.",
+              "Experts should replace parliaments in energy licensing.",
+              "Public participation always stops infrastructure investment."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nicht die Langsamkeit demokratischer Beratung gefährdet unsere Zukunft, sondern die Illusion, man könne politische Konflikte durch technokratische Dekrete umgehen.",
+            "explanation": "Bypassing democratic justification undermines durable public acceptance."
+          },
+          {
+            "id": "c1-capstone-listen-hard-2-q2",
+            "prompt": "Which concrete bottleneck does Lukas Reuter raise as a counter-challenge?",
+            "options": [
+              "Excessive court fines on grid operators",
+              "Ten-year permitting delays for essential power transmission lines",
+              "Low voter turnout in municipal referenda",
+              "Lack of engineering graduates"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wenn Genehmigungen für Stromtrassen heute fast ein Jahrzehnt verschlingen?",
+            "explanation": "He points to severe licensing delays stalling green infrastructure."
+          }
+        ]
+      },
+      {
+        "id": "c1-capstone-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Hören Teil 3 — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe C1 Prüfungssimulation: Sprachnachricht",
+        "contextEn": "Short audio message on C1 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Meine These lautet: Nicht die Langsamkeit demokratischer Beratung gefährdet unsere Zukunft, sondern die Illusion, man könne politische Konflikte durch technokratische Dekrete umgehen.",
+            "lineEn": "My thesis is this: it is not the slowness of democratic deliberation that endangers our future, but the illusion that one can bypass political conflicts through technocratic decrees."
+          },
+          {
+            "speaker": "Lukas Reuter",
+            "gender": "male",
+            "lineDe": "Frau Professorin, halten Sie nicht umgekehrt ein gewisses Maß an beschleunigter Entscheidungsmacht für geboten, wenn Genehmigungen für Stromtrassen heute fast ein Jahrzehnt verschlingen?",
+            "lineEn": "Professor, do you not conversely consider a certain degree of accelerated decision-making authority necessary when permits for power lines today consume nearly a decade?"
+          },
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Unbedingt – zwischen demokratischer Legitimation und bürokratischer Schwerfälligkeit verläuft ein scharfer Trennstrich. Überlange Aktenläufe entstehen oft nicht durch zu viel Demokratie, sondern durch veraltete Behördenprozesse.",
+            "lineEn": "Absolutely—a sharp dividing line runs between democratic legitimacy and bureaucratic sluggishness. Overlong administrative timelines often arise not from too much democracy, but from outdated agency processes."
+          },
+          {
+            "speaker": "Lukas Reuter",
+            "gender": "male",
+            "lineDe": "Wie sieht dann eine Reform aus, die gleichzeitig zügiges Bauen ermöglicht und dennoch faire Einspruchsrechte schützt?",
+            "lineEn": "What, then, does a reform look like that simultaneously enables rapid construction while still protecting fair appeal rights?"
+          },
+          {
+            "speaker": "Prof. Dr. Sibylle Kramer",
+            "gender": "female",
+            "lineDe": "Erstens durch frühzeitige digitale Bürgerbeteiligung vor dem eigentlichen Baurecht, zweitens durch spezialisierte Gerichtssenate mit straffen Fristen – sodass Rechtsschutz rasch geklärt wird, statt Vorhaben endlos aufzuschieben.",
+            "lineEn": "First through early digital citizen participation prior to formal building approval, and second through specialized judicial chambers with tight deadlines—so legal protection is clarified quickly instead of delaying projects endlessly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-capstone-listen-hard-3-q1",
+            "prompt": "How does Prof. Kramer diagnose the root cause of multi-year licensing delays?",
+            "options": [
+              "Too many citizens attend town-hall meetings.",
+              "Constitutional rights forbid infrastructure upgrades.",
+              "Outdated administrative workflows rather than excessive democracy cause most delays.",
+              "Energy companies purposely delay their own lines."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Überlange Aktenläufe entstehen oft nicht durch zu viel Demokratie, sondern durch veraltete Behördenprozesse.",
+            "explanation": "She separates bureaucratic inefficiency from democratic participation."
+          },
+          {
+            "id": "c1-capstone-listen-hard-3-q2",
+            "prompt": "Which two-part reform does Prof. Kramer recommend?",
+            "options": [
+              "Abolishing public hearings and banning environmental lawsuits",
+              "Transferring court jurisdiction to private arbitration panels",
+              "Extending permit windows to fifteen years",
+              "Early digital citizen participation paired with specialized court chambers under strict deadlines"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Erstens durch frühzeitige digitale Bürgerbeteiligung vor dem eigentlichen Baurecht, zweitens durch spezialisierte Gerichtssenate mit straffen Fristen",
+            "explanation": "Front-loaded dialogue and fast, specialized judicial review deliver both speed and rule-of-law fairness."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben (Quellensynthese)",
+        "scenarioEn": "Synthesize expert guidelines on transparent science communication without overstating preliminary studies.",
+        "promptDe": "Fassen Sie zusammen, weshalb reißerische Schlagzeilen über vorläufige Studien dem Vertrauen in Wissenschaft schaden, und erörtern Sie, wie Journalismus und Forschung redlich kommunizieren sollten.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-e-p1",
+            "labelEn": "Explain harm of sensationalizing preliminary research",
+            "keywordsDe": [
+              "schlagzeile",
+              "vorläufig",
+              "relativieren",
+              "glaubwürdigkeit"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-e-p2",
+            "labelEn": "Highlight transparent reporting of limits & competing views",
+            "keywordsDe": [
+              "unsicherheiten",
+              "grenzen",
+              "stichprobe",
+              "perspektive"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-e-p3",
+            "labelEn": "Evaluate long-term payoff for public trust",
+            "keywordsDe": [
+              "vertrauen",
+              "dialog",
+              "evidenz",
+              "außer frage"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "maxWords": 200,
+        "targetConnectors": [
+          "einerseits",
+          "hingegen",
+          "zwar",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "In komplexen gesellschaftlichen Krisen dürfte die Qualität der Wissenschaftskommunikation für das öffentliche Vertrauen in Politik und Forschung außer Frage stehen. Einerseits stehen Redaktionen im digitalen Wettbewerb unter erheblichem Aufmerksamkeitsdruck, weshalb vorläufige Studienergebnisse häufig zu vermeintlichen wissenschaftlichen Durchbrüchen zugespitzt werden. Müssen solche voreilig gefeierten Befunde wenig später durch genauere Folgedaten relativiert werden, leidet jedoch die Glaubwürdigkeit empirischer Forschung insgesamt. Seriöser Journalismus hingegen ordnet Stichprobengrößen nüchtern ein, benennt methodische Grenzen offen und beleuchtet konkurrierende Deutungen konsequent aus mehr als einer Perspektive. Zwar verlangen derart differenzierte Berichte den Leserinnen mehr Geduld ab als knappe Schlagzeilen, doch stärkt genau diese intellektuelle Ehrlichkeit den sachlichen Dialog zwischen Wissenschaft und breiter Öffentlichkeit. Demzufolge sollten Hochschulen wie Medienhäuser verbleibende Unsicherheiten nicht kaschieren, sondern als normalen Bestandteil fortschreitender Evidenz transparent und verständlich erklären.",
+        "id": "c1-capstone-write-easy-1"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben (Quellensynthese)",
+        "scenarioEn": "Synthesize expert guidelines on transparent science communication without overstating preliminary studies.",
+        "promptDe": "Fassen Sie zusammen, weshalb reißerische Schlagzeilen über vorläufige Studien dem Vertrauen in Wissenschaft schaden, und erörtern Sie, wie Journalismus und Forschung redlich kommunizieren sollten.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-e-p1",
+            "labelEn": "Explain harm of sensationalizing preliminary research",
+            "keywordsDe": [
+              "schlagzeile",
+              "vorläufig",
+              "relativieren",
+              "glaubwürdigkeit"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-e-p2",
+            "labelEn": "Highlight transparent reporting of limits & competing views",
+            "keywordsDe": [
+              "unsicherheiten",
+              "grenzen",
+              "stichprobe",
+              "perspektive"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-e-p3",
+            "labelEn": "Evaluate long-term payoff for public trust",
+            "keywordsDe": [
+              "vertrauen",
+              "dialog",
+              "evidenz",
+              "außer frage"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "maxWords": 200,
+        "targetConnectors": [
+          "einerseits",
+          "hingegen",
+          "zwar",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "In komplexen gesellschaftlichen Krisen dürfte die Qualität der Wissenschaftskommunikation für das öffentliche Vertrauen in Politik und Forschung außer Frage stehen. Einerseits stehen Redaktionen im digitalen Wettbewerb unter erheblichem Aufmerksamkeitsdruck, weshalb vorläufige Studienergebnisse häufig zu vermeintlichen wissenschaftlichen Durchbrüchen zugespitzt werden. Müssen solche voreilig gefeierten Befunde wenig später durch genauere Folgedaten relativiert werden, leidet jedoch die Glaubwürdigkeit empirischer Forschung insgesamt. Seriöser Journalismus hingegen ordnet Stichprobengrößen nüchtern ein, benennt methodische Grenzen offen und beleuchtet konkurrierende Deutungen konsequent aus mehr als einer Perspektive. Zwar verlangen derart differenzierte Berichte den Leserinnen mehr Geduld ab als knappe Schlagzeilen, doch stärkt genau diese intellektuelle Ehrlichkeit den sachlichen Dialog zwischen Wissenschaft und breiter Öffentlichkeit. Demzufolge sollten Hochschulen wie Medienhäuser verbleibende Unsicherheiten nicht kaschieren, sondern als normalen Bestandteil fortschreitender Evidenz transparent und verständlich erklären.",
+        "id": "c1-capstone-write-easy-2"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben (Quellensynthese)",
+        "scenarioEn": "Synthesize expert guidelines on transparent science communication without overstating preliminary studies.",
+        "promptDe": "Fassen Sie zusammen, weshalb reißerische Schlagzeilen über vorläufige Studien dem Vertrauen in Wissenschaft schaden, und erörtern Sie, wie Journalismus und Forschung redlich kommunizieren sollten.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-e-p1",
+            "labelEn": "Explain harm of sensationalizing preliminary research",
+            "keywordsDe": [
+              "schlagzeile",
+              "vorläufig",
+              "relativieren",
+              "glaubwürdigkeit"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-e-p2",
+            "labelEn": "Highlight transparent reporting of limits & competing views",
+            "keywordsDe": [
+              "unsicherheiten",
+              "grenzen",
+              "stichprobe",
+              "perspektive"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-e-p3",
+            "labelEn": "Evaluate long-term payoff for public trust",
+            "keywordsDe": [
+              "vertrauen",
+              "dialog",
+              "evidenz",
+              "außer frage"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "maxWords": 200,
+        "targetConnectors": [
+          "einerseits",
+          "hingegen",
+          "zwar",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "In komplexen gesellschaftlichen Krisen dürfte die Qualität der Wissenschaftskommunikation für das öffentliche Vertrauen in Politik und Forschung außer Frage stehen. Einerseits stehen Redaktionen im digitalen Wettbewerb unter erheblichem Aufmerksamkeitsdruck, weshalb vorläufige Studienergebnisse häufig zu vermeintlichen wissenschaftlichen Durchbrüchen zugespitzt werden. Müssen solche voreilig gefeierten Befunde wenig später durch genauere Folgedaten relativiert werden, leidet jedoch die Glaubwürdigkeit empirischer Forschung insgesamt. Seriöser Journalismus hingegen ordnet Stichprobengrößen nüchtern ein, benennt methodische Grenzen offen und beleuchtet konkurrierende Deutungen konsequent aus mehr als einer Perspektive. Zwar verlangen derart differenzierte Berichte den Leserinnen mehr Geduld ab als knappe Schlagzeilen, doch stärkt genau diese intellektuelle Ehrlichkeit den sachlichen Dialog zwischen Wissenschaft und breiter Öffentlichkeit. Demzufolge sollten Hochschulen wie Medienhäuser verbleibende Unsicherheiten nicht kaschieren, sondern als normalen Bestandteil fortschreitender Evidenz transparent und verständlich erklären.",
+        "id": "c1-capstone-write-easy-3"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben (Diskursbeitrag)",
+        "scenarioEn": "Write a cohesive Goethe C1 discursive essay evaluating how ecological transformation can succeed without losing social cohesion.",
+        "promptDe": "Klimapolitische Maßnahmen wie ein steigender CO2-Preis werden oft als ökologisch notwendig, aber sozial ungerecht kritisiert. Erörtern Sie diesen Zielkonflikt und skizzieren Sie ein tragfähiges Gesamtkonzept.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-i-p1",
+            "labelEn": "Analyze regressive burden on low-income & rural households",
+            "keywordsDe": [
+              "co2-preis",
+              "haushalte",
+              "einkommensschwach",
+              "pendel",
+              "heizen"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-i-p2",
+            "labelEn": "Contrast technocratic pricing with social compensation & alternatives",
+            "keywordsDe": [
+              "klimageld",
+              "nahverkehr",
+              "weiterbildung",
+              "ausgleich"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-i-p3",
+            "labelEn": "Synthesize ecological goals with democratic legitimacy",
+            "keywordsDe": [
+              "synthese",
+              "legitimieren",
+              "konsens",
+              "akzeptanz"
+            ]
+          }
+        ],
+        "minWords": 150,
+        "maxWords": 235,
+        "targetConnectors": [
+          "wenngleich",
+          "andernfalls",
+          "demgegenüber",
+          "folglich"
+        ],
+        "modelAnswerDe": "Der Umbau zu einer klimaneutralen Wirtschaft berührt unmittelbar grundlegende Fragen sozialer Gerechtigkeit und demokratischer Akzeptanz. Wenngleich Ökonomen einen verlässlichen, schrittweise steigenden CO2-Preis zu Recht als wirksames und kosteneffizientes Lenkungsinstrument empfehlen, löst eine ungedämpfte Verteuerung von Heizen und täglicher Mobilität bei einkommensschwachen Haushalten sowie Pendlern auf dem Land berechtigte Sorgen vor spürbarem sozialem Abstieg aus. Steigen die Lebenshaltungskosten, bevor bezahlbarer öffentlicher Nahverkehr in der Fläche verfügbar ist, wirkt Umweltpolitik rasch wie bloße Bestrafung; andernfalls bricht ein breiter gesellschaftlicher Konsens innerhalb kurzer Zeit weg. Demgegenüber lässt sich das ökologische Postulat keinesfalls durch dauerhafte Subventionen veralteter Verbrennungstechniken umgehen, da dies den unvermeidlichen Strukturwandel bloß verteuert. Eine überzeugende politische Synthese koppelt Lenkungspreise deshalb zwingend an einen direkten sozialen Ausgleich über ein pro Kopf gezahltes Klimageld sowie an massive Investitionen in Schienenverkehr und berufliche Weiterbildung. Folglich lassen sich tiefgreifende Reformen nur dann dauerhaft legitimieren, wenn ökologische Dringlichkeit und soziale Verlässlichkeit konsequent Hand in Hand gehen.",
+        "id": "c1-capstone-write-intermediate-1"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben (Diskursbeitrag)",
+        "scenarioEn": "Write a cohesive Goethe C1 discursive essay evaluating how ecological transformation can succeed without losing social cohesion.",
+        "promptDe": "Klimapolitische Maßnahmen wie ein steigender CO2-Preis werden oft als ökologisch notwendig, aber sozial ungerecht kritisiert. Erörtern Sie diesen Zielkonflikt und skizzieren Sie ein tragfähiges Gesamtkonzept.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-i-p1",
+            "labelEn": "Analyze regressive burden on low-income & rural households",
+            "keywordsDe": [
+              "co2-preis",
+              "haushalte",
+              "einkommensschwach",
+              "pendel",
+              "heizen"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-i-p2",
+            "labelEn": "Contrast technocratic pricing with social compensation & alternatives",
+            "keywordsDe": [
+              "klimageld",
+              "nahverkehr",
+              "weiterbildung",
+              "ausgleich"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-i-p3",
+            "labelEn": "Synthesize ecological goals with democratic legitimacy",
+            "keywordsDe": [
+              "synthese",
+              "legitimieren",
+              "konsens",
+              "akzeptanz"
+            ]
+          }
+        ],
+        "minWords": 150,
+        "maxWords": 235,
+        "targetConnectors": [
+          "wenngleich",
+          "andernfalls",
+          "demgegenüber",
+          "folglich"
+        ],
+        "modelAnswerDe": "Der Umbau zu einer klimaneutralen Wirtschaft berührt unmittelbar grundlegende Fragen sozialer Gerechtigkeit und demokratischer Akzeptanz. Wenngleich Ökonomen einen verlässlichen, schrittweise steigenden CO2-Preis zu Recht als wirksames und kosteneffizientes Lenkungsinstrument empfehlen, löst eine ungedämpfte Verteuerung von Heizen und täglicher Mobilität bei einkommensschwachen Haushalten sowie Pendlern auf dem Land berechtigte Sorgen vor spürbarem sozialem Abstieg aus. Steigen die Lebenshaltungskosten, bevor bezahlbarer öffentlicher Nahverkehr in der Fläche verfügbar ist, wirkt Umweltpolitik rasch wie bloße Bestrafung; andernfalls bricht ein breiter gesellschaftlicher Konsens innerhalb kurzer Zeit weg. Demgegenüber lässt sich das ökologische Postulat keinesfalls durch dauerhafte Subventionen veralteter Verbrennungstechniken umgehen, da dies den unvermeidlichen Strukturwandel bloß verteuert. Eine überzeugende politische Synthese koppelt Lenkungspreise deshalb zwingend an einen direkten sozialen Ausgleich über ein pro Kopf gezahltes Klimageld sowie an massive Investitionen in Schienenverkehr und berufliche Weiterbildung. Folglich lassen sich tiefgreifende Reformen nur dann dauerhaft legitimieren, wenn ökologische Dringlichkeit und soziale Verlässlichkeit konsequent Hand in Hand gehen.",
+        "id": "c1-capstone-write-intermediate-2"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben (Diskursbeitrag)",
+        "scenarioEn": "Write a cohesive Goethe C1 discursive essay evaluating how ecological transformation can succeed without losing social cohesion.",
+        "promptDe": "Klimapolitische Maßnahmen wie ein steigender CO2-Preis werden oft als ökologisch notwendig, aber sozial ungerecht kritisiert. Erörtern Sie diesen Zielkonflikt und skizzieren Sie ein tragfähiges Gesamtkonzept.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-i-p1",
+            "labelEn": "Analyze regressive burden on low-income & rural households",
+            "keywordsDe": [
+              "co2-preis",
+              "haushalte",
+              "einkommensschwach",
+              "pendel",
+              "heizen"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-i-p2",
+            "labelEn": "Contrast technocratic pricing with social compensation & alternatives",
+            "keywordsDe": [
+              "klimageld",
+              "nahverkehr",
+              "weiterbildung",
+              "ausgleich"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-i-p3",
+            "labelEn": "Synthesize ecological goals with democratic legitimacy",
+            "keywordsDe": [
+              "synthese",
+              "legitimieren",
+              "konsens",
+              "akzeptanz"
+            ]
+          }
+        ],
+        "minWords": 150,
+        "maxWords": 235,
+        "targetConnectors": [
+          "wenngleich",
+          "andernfalls",
+          "demgegenüber",
+          "folglich"
+        ],
+        "modelAnswerDe": "Der Umbau zu einer klimaneutralen Wirtschaft berührt unmittelbar grundlegende Fragen sozialer Gerechtigkeit und demokratischer Akzeptanz. Wenngleich Ökonomen einen verlässlichen, schrittweise steigenden CO2-Preis zu Recht als wirksames und kosteneffizientes Lenkungsinstrument empfehlen, löst eine ungedämpfte Verteuerung von Heizen und täglicher Mobilität bei einkommensschwachen Haushalten sowie Pendlern auf dem Land berechtigte Sorgen vor spürbarem sozialem Abstieg aus. Steigen die Lebenshaltungskosten, bevor bezahlbarer öffentlicher Nahverkehr in der Fläche verfügbar ist, wirkt Umweltpolitik rasch wie bloße Bestrafung; andernfalls bricht ein breiter gesellschaftlicher Konsens innerhalb kurzer Zeit weg. Demgegenüber lässt sich das ökologische Postulat keinesfalls durch dauerhafte Subventionen veralteter Verbrennungstechniken umgehen, da dies den unvermeidlichen Strukturwandel bloß verteuert. Eine überzeugende politische Synthese koppelt Lenkungspreise deshalb zwingend an einen direkten sozialen Ausgleich über ein pro Kopf gezahltes Klimageld sowie an massive Investitionen in Schienenverkehr und berufliche Weiterbildung. Folglich lassen sich tiefgreifende Reformen nur dann dauerhaft legitimieren, wenn ökologische Dringlichkeit und soziale Verlässlichkeit konsequent Hand in Hand gehen.",
+        "id": "c1-capstone-write-intermediate-3"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben Teil 2 (Vollprüfung)",
+        "scenarioEn": "Author a full Goethe C1 exam synthesis integrating institutional speed, constitutional rule-of-law safeguards, and civic participation in crisis governance.",
+        "promptDe": "Angesichts überlappender Krisen fordern einige Stimmen stärkere Expertenvollmachten auf Kosten langwieriger parlamentarischer Verfahren, während andere vor technokratischer Entmündigung warnen. Entwickeln Sie aus beiden Positionen eine begründete Synthese für eine handlungsfähige Demokratie.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-h-p1",
+            "labelEn": "Weigh urgency of crisis decisions against technocratic overreach",
+            "keywordsDe": [
+              "technokrat",
+              "krisen",
+              "legitimieren",
+              "widerstand",
+              "rechtfertigung"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-h-p2",
+            "labelEn": "Distinguish bureaucratic inefficiency from democratic safeguards",
+            "keywordsDe": [
+              "bürokrat",
+              "genehmigung",
+              "gewaltenteilung",
+              "veto"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-h-p3",
+            "labelEn": "Articulate integrated C1 institutional reform synthesis",
+            "keywordsDe": [
+              "synthese",
+              "gerichte",
+              "beteiligung",
+              "postulat",
+              "konsens"
+            ]
+          }
+        ],
+        "minWords": 175,
+        "maxWords": 260,
+        "targetConnectors": [
+          "während",
+          "nichtsdestoweniger",
+          "hingegen",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Die Frage, ob demokratische Institutionen mit der hohen Geschwindigkeit moderner Doppelkrisen noch Schritt halten können, steht gegenwärtig im Zentrum verfassungs- und staatspolitischer Debatten. Während Befürworter gestraffter Exekutivvollmachten eindringlich darauf verweisen, dass Klimawandel, Energiewende, KI-Aufsicht und geopolitische Lieferrisiken keinen jahrelangen Aufschub mehr duldeten, warnen Verfassungsrechtlerinnen zu Recht vor einer verhängnisvollen technokratischen Illusion. Würden tiefgreifende wirtschaftliche und soziale Einschnitte ohne öffentliche Rechtfertigung und parlamentarischen Konsens von oben verordnet, blieben Beschlüsse zwar auf dem Papier effizient, stießen bei der praktischen Umsetzung jedoch auf erbitterten gesellschaftlichen Widerstand und ließen sich demokratisch kaum dauerhaft legitimieren. Nichtsdestoweniger darf berechtigte Kritik an veralteten Behördenprozessen und endlosen Vetospiralen bei wichtigen Infrastrukturprojekten nicht leichtfertig abgetan werden. Das entscheidende Postulat liegt hingegen in einer sauberen Trennung zwischen bürokratischer Schwerfälligkeit und rechtsstaatlicher Kontrolle: Nicht parlamentarische Beratung oder unabhängige Gerichte bremsen überfällige Reformen aus, sondern analoge Aktenläufe, zersplitterte Zuständigkeiten und mangelnde politische Priorisierung. Demzufolge gelingt eine zukunftsfähige Synthese dort, wo digitale Verwaltungsverfahren, frühzeitige bürgerschaftliche Beteiligung und zügig entscheidende Fachgerichte mit verbindlichen Fristen zusammenwirken – damit demokratische Freiheit und staatliche Handlungsfähigkeit einander wechselseitig stärken.",
+        "id": "c1-capstone-write-hard-1"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben Teil 2 (Vollprüfung)",
+        "scenarioEn": "Author a full Goethe C1 exam synthesis integrating institutional speed, constitutional rule-of-law safeguards, and civic participation in crisis governance.",
+        "promptDe": "Angesichts überlappender Krisen fordern einige Stimmen stärkere Expertenvollmachten auf Kosten langwieriger parlamentarischer Verfahren, während andere vor technokratischer Entmündigung warnen. Entwickeln Sie aus beiden Positionen eine begründete Synthese für eine handlungsfähige Demokratie.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-h-p1",
+            "labelEn": "Weigh urgency of crisis decisions against technocratic overreach",
+            "keywordsDe": [
+              "technokrat",
+              "krisen",
+              "legitimieren",
+              "widerstand",
+              "rechtfertigung"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-h-p2",
+            "labelEn": "Distinguish bureaucratic inefficiency from democratic safeguards",
+            "keywordsDe": [
+              "bürokrat",
+              "genehmigung",
+              "gewaltenteilung",
+              "veto"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-h-p3",
+            "labelEn": "Articulate integrated C1 institutional reform synthesis",
+            "keywordsDe": [
+              "synthese",
+              "gerichte",
+              "beteiligung",
+              "postulat",
+              "konsens"
+            ]
+          }
+        ],
+        "minWords": 175,
+        "maxWords": 260,
+        "targetConnectors": [
+          "während",
+          "nichtsdestoweniger",
+          "hingegen",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Die Frage, ob demokratische Institutionen mit der hohen Geschwindigkeit moderner Doppelkrisen noch Schritt halten können, steht gegenwärtig im Zentrum verfassungs- und staatspolitischer Debatten. Während Befürworter gestraffter Exekutivvollmachten eindringlich darauf verweisen, dass Klimawandel, Energiewende, KI-Aufsicht und geopolitische Lieferrisiken keinen jahrelangen Aufschub mehr duldeten, warnen Verfassungsrechtlerinnen zu Recht vor einer verhängnisvollen technokratischen Illusion. Würden tiefgreifende wirtschaftliche und soziale Einschnitte ohne öffentliche Rechtfertigung und parlamentarischen Konsens von oben verordnet, blieben Beschlüsse zwar auf dem Papier effizient, stießen bei der praktischen Umsetzung jedoch auf erbitterten gesellschaftlichen Widerstand und ließen sich demokratisch kaum dauerhaft legitimieren. Nichtsdestoweniger darf berechtigte Kritik an veralteten Behördenprozessen und endlosen Vetospiralen bei wichtigen Infrastrukturprojekten nicht leichtfertig abgetan werden. Das entscheidende Postulat liegt hingegen in einer sauberen Trennung zwischen bürokratischer Schwerfälligkeit und rechtsstaatlicher Kontrolle: Nicht parlamentarische Beratung oder unabhängige Gerichte bremsen überfällige Reformen aus, sondern analoge Aktenläufe, zersplitterte Zuständigkeiten und mangelnde politische Priorisierung. Demzufolge gelingt eine zukunftsfähige Synthese dort, wo digitale Verwaltungsverfahren, frühzeitige bürgerschaftliche Beteiligung und zügig entscheidende Fachgerichte mit verbindlichen Fristen zusammenwirken – damit demokratische Freiheit und staatliche Handlungsfähigkeit einander wechselseitig stärken.",
+        "id": "c1-capstone-write-hard-2"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Schreiben Teil 2 (Vollprüfung)",
+        "scenarioEn": "Author a full Goethe C1 exam synthesis integrating institutional speed, constitutional rule-of-law safeguards, and civic participation in crisis governance.",
+        "promptDe": "Angesichts überlappender Krisen fordern einige Stimmen stärkere Expertenvollmachten auf Kosten langwieriger parlamentarischer Verfahren, während andere vor technokratischer Entmündigung warnen. Entwickeln Sie aus beiden Positionen eine begründete Synthese für eine handlungsfähige Demokratie.",
+        "requiredPoints": [
+          {
+            "id": "c1-capstone-wr-h-p1",
+            "labelEn": "Weigh urgency of crisis decisions against technocratic overreach",
+            "keywordsDe": [
+              "technokrat",
+              "krisen",
+              "legitimieren",
+              "widerstand",
+              "rechtfertigung"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-h-p2",
+            "labelEn": "Distinguish bureaucratic inefficiency from democratic safeguards",
+            "keywordsDe": [
+              "bürokrat",
+              "genehmigung",
+              "gewaltenteilung",
+              "veto"
+            ]
+          },
+          {
+            "id": "c1-capstone-wr-h-p3",
+            "labelEn": "Articulate integrated C1 institutional reform synthesis",
+            "keywordsDe": [
+              "synthese",
+              "gerichte",
+              "beteiligung",
+              "postulat",
+              "konsens"
+            ]
+          }
+        ],
+        "minWords": 175,
+        "maxWords": 260,
+        "targetConnectors": [
+          "während",
+          "nichtsdestoweniger",
+          "hingegen",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Die Frage, ob demokratische Institutionen mit der hohen Geschwindigkeit moderner Doppelkrisen noch Schritt halten können, steht gegenwärtig im Zentrum verfassungs- und staatspolitischer Debatten. Während Befürworter gestraffter Exekutivvollmachten eindringlich darauf verweisen, dass Klimawandel, Energiewende, KI-Aufsicht und geopolitische Lieferrisiken keinen jahrelangen Aufschub mehr duldeten, warnen Verfassungsrechtlerinnen zu Recht vor einer verhängnisvollen technokratischen Illusion. Würden tiefgreifende wirtschaftliche und soziale Einschnitte ohne öffentliche Rechtfertigung und parlamentarischen Konsens von oben verordnet, blieben Beschlüsse zwar auf dem Papier effizient, stießen bei der praktischen Umsetzung jedoch auf erbitterten gesellschaftlichen Widerstand und ließen sich demokratisch kaum dauerhaft legitimieren. Nichtsdestoweniger darf berechtigte Kritik an veralteten Behördenprozessen und endlosen Vetospiralen bei wichtigen Infrastrukturprojekten nicht leichtfertig abgetan werden. Das entscheidende Postulat liegt hingegen in einer sauberen Trennung zwischen bürokratischer Schwerfälligkeit und rechtsstaatlicher Kontrolle: Nicht parlamentarische Beratung oder unabhängige Gerichte bremsen überfällige Reformen aus, sondern analoge Aktenläufe, zersplitterte Zuständigkeiten und mangelnde politische Priorisierung. Demzufolge gelingt eine zukunftsfähige Synthese dort, wo digitale Verwaltungsverfahren, frühzeitige bürgerschaftliche Beteiligung und zügig entscheidende Fachgerichte mit verbindlichen Fristen zusammenwirken – damit demokratische Freiheit und staatliche Handlungsfähigkeit einander wechselseitig stärken.",
+        "id": "c1-capstone-write-hard-3"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Sprechen Teil 1",
+        "scenarioEn": "Deliver an exam-ready C1 short presentation evaluating how public trust in science can be strengthened.",
+        "promptDe": "Präsentieren Sie, warum transparente Wissenschaftskommunikation für eine informierte Öffentlichkeit unverzichtbar ist, und benennen Sie konkrete Qualitätskriterien.",
+        "cueCards": [
+          "Erwartungen der Gesellschaft an schnelle Antworten einordnen",
+          "Risiken zugespitzter Medienberichte aufzeigen",
+          "Kriterien ehrlicher Forschungskommunikation formulieren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Introduce the core tension",
+            "patternsDe": [
+              "im spannungsfeld zwischen",
+              "einerseits wünscht sich die öffentlichkeit",
+              "angesichts komplexer krisen"
+            ]
+          },
+          {
+            "labelEn": "Critique premature hype",
+            "patternsDe": [
+              "problematisch wird es jedoch",
+              "großen schaden richtet an",
+              "wenn vorläufige daten"
+            ]
+          },
+          {
+            "labelEn": "State communication standards",
+            "patternsDe": [
+              "vertrauen entsteht vielmehr dadurch",
+              "unverzichtbar erscheint deshalb",
+              "entscheidend wäre ein offener umgang"
+            ]
+          }
+        ],
+        "minWords": 95,
+        "modelTranscriptDe": "Ich möchte heute darlegen, wie Forschung und Medien das Vertrauen der breiten Öffentlichkeit dauerhaft sichern können. Angesichts komplexer Krisen erwartet die Gesellschaft schnelle und möglichst eindeutige Antworten. Problematisch wird es jedoch, wenn vorläufige Daten vorschnell als endgültige Wahrheit verkauft und wenige Monate später wieder relativiert werden müssen. Zuerst verunsichert ein solcher Kurs viele Bürgerinnen und stärkt unnötige Skepsis gegenüber Experten. Vertrauen entsteht vielmehr dadurch, dass Fachleute offen über methodische Unsicherheiten sprechen und einzelne Studien nachvollziehbar einordnen. Außerdem sollten Journalisten meiner Meinung nach unterschiedliche Deutungen fair abwägen, und deshalb bleibt ehrliche Transparenz der beste Schutz gegen Desinformation und Übertreibung.",
+        "partnerQuestionDe": "Führt das offene Betonen wissenschaftlicher Unsicherheiten in Talkshows nicht manchmal dazu, dass Laien den Eindruck bekommen, Forschung wisse eigentlich nichts sicher?",
+        "id": "c1-capstone-speak-easy-1"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Sprechen Teil 1",
+        "scenarioEn": "Deliver an exam-ready C1 short presentation evaluating how public trust in science can be strengthened.",
+        "promptDe": "Präsentieren Sie, warum transparente Wissenschaftskommunikation für eine informierte Öffentlichkeit unverzichtbar ist, und benennen Sie konkrete Qualitätskriterien.",
+        "cueCards": [
+          "Erwartungen der Gesellschaft an schnelle Antworten einordnen",
+          "Risiken zugespitzter Medienberichte aufzeigen",
+          "Kriterien ehrlicher Forschungskommunikation formulieren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Introduce the core tension",
+            "patternsDe": [
+              "im spannungsfeld zwischen",
+              "einerseits wünscht sich die öffentlichkeit",
+              "angesichts komplexer krisen"
+            ]
+          },
+          {
+            "labelEn": "Critique premature hype",
+            "patternsDe": [
+              "problematisch wird es jedoch",
+              "großen schaden richtet an",
+              "wenn vorläufige daten"
+            ]
+          },
+          {
+            "labelEn": "State communication standards",
+            "patternsDe": [
+              "vertrauen entsteht vielmehr dadurch",
+              "unverzichtbar erscheint deshalb",
+              "entscheidend wäre ein offener umgang"
+            ]
+          }
+        ],
+        "minWords": 95,
+        "modelTranscriptDe": "Ich möchte heute darlegen, wie Forschung und Medien das Vertrauen der breiten Öffentlichkeit dauerhaft sichern können. Angesichts komplexer Krisen erwartet die Gesellschaft schnelle und möglichst eindeutige Antworten. Problematisch wird es jedoch, wenn vorläufige Daten vorschnell als endgültige Wahrheit verkauft und wenige Monate später wieder relativiert werden müssen. Zuerst verunsichert ein solcher Kurs viele Bürgerinnen und stärkt unnötige Skepsis gegenüber Experten. Vertrauen entsteht vielmehr dadurch, dass Fachleute offen über methodische Unsicherheiten sprechen und einzelne Studien nachvollziehbar einordnen. Außerdem sollten Journalisten meiner Meinung nach unterschiedliche Deutungen fair abwägen, und deshalb bleibt ehrliche Transparenz der beste Schutz gegen Desinformation und Übertreibung.",
+        "partnerQuestionDe": "Führt das offene Betonen wissenschaftlicher Unsicherheiten in Talkshows nicht manchmal dazu, dass Laien den Eindruck bekommen, Forschung wisse eigentlich nichts sicher?",
+        "id": "c1-capstone-speak-easy-2"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Sprechen Teil 1",
+        "scenarioEn": "Deliver an exam-ready C1 short presentation evaluating how public trust in science can be strengthened.",
+        "promptDe": "Präsentieren Sie, warum transparente Wissenschaftskommunikation für eine informierte Öffentlichkeit unverzichtbar ist, und benennen Sie konkrete Qualitätskriterien.",
+        "cueCards": [
+          "Erwartungen der Gesellschaft an schnelle Antworten einordnen",
+          "Risiken zugespitzter Medienberichte aufzeigen",
+          "Kriterien ehrlicher Forschungskommunikation formulieren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Introduce the core tension",
+            "patternsDe": [
+              "im spannungsfeld zwischen",
+              "einerseits wünscht sich die öffentlichkeit",
+              "angesichts komplexer krisen"
+            ]
+          },
+          {
+            "labelEn": "Critique premature hype",
+            "patternsDe": [
+              "problematisch wird es jedoch",
+              "großen schaden richtet an",
+              "wenn vorläufige daten"
+            ]
+          },
+          {
+            "labelEn": "State communication standards",
+            "patternsDe": [
+              "vertrauen entsteht vielmehr dadurch",
+              "unverzichtbar erscheint deshalb",
+              "entscheidend wäre ein offener umgang"
+            ]
+          }
+        ],
+        "minWords": 95,
+        "modelTranscriptDe": "Ich möchte heute darlegen, wie Forschung und Medien das Vertrauen der breiten Öffentlichkeit dauerhaft sichern können. Angesichts komplexer Krisen erwartet die Gesellschaft schnelle und möglichst eindeutige Antworten. Problematisch wird es jedoch, wenn vorläufige Daten vorschnell als endgültige Wahrheit verkauft und wenige Monate später wieder relativiert werden müssen. Zuerst verunsichert ein solcher Kurs viele Bürgerinnen und stärkt unnötige Skepsis gegenüber Experten. Vertrauen entsteht vielmehr dadurch, dass Fachleute offen über methodische Unsicherheiten sprechen und einzelne Studien nachvollziehbar einordnen. Außerdem sollten Journalisten meiner Meinung nach unterschiedliche Deutungen fair abwägen, und deshalb bleibt ehrliche Transparenz der beste Schutz gegen Desinformation und Übertreibung.",
+        "partnerQuestionDe": "Führt das offene Betonen wissenschaftlicher Unsicherheiten in Talkshows nicht manchmal dazu, dass Laien den Eindruck bekommen, Forschung wisse eigentlich nichts sicher?",
+        "id": "c1-capstone-speak-easy-3"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Sprechen Teil 2",
+        "scenarioEn": "Conduct a structured C1 debate contribution balancing climate urgency with social fairness and democratic consent.",
+        "promptDe": "Diskutieren Sie, unter welchen Bedingungen ökologische Transformation sowohl wirtschaftlich wirksam als auch sozial gerecht gelingen kann.",
+        "cueCards": [
+          "Soziale Belastung ungedämpfter Lenkungspreise benennen",
+          "Rolle von Ausgleichszahlungen und Infrastruktur erläutern",
+          "Bedeutung von Qualifizierung für Akzeptanz hervorheben"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Evaluate economic instrument",
+            "patternsDe": [
+              "aus ökonomischer sicht überzeugt",
+              "zwar steuert ein einheitlicher preis",
+              "grundsätzlich setzt ein preis"
+            ]
+          },
+          {
+            "labelEn": "Raise social objection",
+            "patternsDe": [
+              "gleichwohl trifft eine solche abgabe",
+              "ohne sozialen ausgleich hingegen",
+              "kritisch ins gewicht fällt dabei"
+            ]
+          },
+          {
+            "labelEn": "Present integrated solution",
+            "patternsDe": [
+              "tragfähig wird die transformation erst",
+              "deshalb braucht es ein gesamtpaket",
+              "entscheidend für demokratische akzeptanz"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "In der Debatte um eine gerechte Klimatransformation möchte ich zwei zentrale Perspektiven zusammenführen. Aus ökonomischer Sicht überzeugt ein einheitlicher CO2-Preis, weil er Investitionen effizient lenkt und verlässliche Anreize für saubere Technologien schafft. Ohne sozialen Ausgleich hingegen trifft eine solche Verteuerung einkommensschwache Haushalte sowie ländliche Pendler überproportional hart, weshalb rasch spürbarer Unmut entsteht. Zuerst sollten die staatlichen Einnahmen deshalb als direktes Klimageld pro Kopf an alle Bürgerinnen zurückfließen, und außerdem muss der Staat gezielt in den öffentlichen Nahverkehr investieren. Tragfähig wird die Transformation erst, wenn Beschäftigte gleichzeitig faire Weiterbildungschancen erhalten und Veränderungen aktiv vor Ort mitgestalten dürfen. Meiner Meinung nach sichern erst finanzielle Verlässlichkeit und soziale Balance den nötigen demokratischen Konsens.",
+        "partnerQuestionDe": "Wie verhindert man, dass ein pro Kopf ausgezahltes Klimageld am Ende schlicht für zusätzlichen Konsum statt für klimafreundliche Investitionen genutzt wird?",
+        "id": "c1-capstone-speak-intermediate-1"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Sprechen Teil 2",
+        "scenarioEn": "Conduct a structured C1 debate contribution balancing climate urgency with social fairness and democratic consent.",
+        "promptDe": "Diskutieren Sie, unter welchen Bedingungen ökologische Transformation sowohl wirtschaftlich wirksam als auch sozial gerecht gelingen kann.",
+        "cueCards": [
+          "Soziale Belastung ungedämpfter Lenkungspreise benennen",
+          "Rolle von Ausgleichszahlungen und Infrastruktur erläutern",
+          "Bedeutung von Qualifizierung für Akzeptanz hervorheben"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Evaluate economic instrument",
+            "patternsDe": [
+              "aus ökonomischer sicht überzeugt",
+              "zwar steuert ein einheitlicher preis",
+              "grundsätzlich setzt ein preis"
+            ]
+          },
+          {
+            "labelEn": "Raise social objection",
+            "patternsDe": [
+              "gleichwohl trifft eine solche abgabe",
+              "ohne sozialen ausgleich hingegen",
+              "kritisch ins gewicht fällt dabei"
+            ]
+          },
+          {
+            "labelEn": "Present integrated solution",
+            "patternsDe": [
+              "tragfähig wird die transformation erst",
+              "deshalb braucht es ein gesamtpaket",
+              "entscheidend für demokratische akzeptanz"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "In der Debatte um eine gerechte Klimatransformation möchte ich zwei zentrale Perspektiven zusammenführen. Aus ökonomischer Sicht überzeugt ein einheitlicher CO2-Preis, weil er Investitionen effizient lenkt und verlässliche Anreize für saubere Technologien schafft. Ohne sozialen Ausgleich hingegen trifft eine solche Verteuerung einkommensschwache Haushalte sowie ländliche Pendler überproportional hart, weshalb rasch spürbarer Unmut entsteht. Zuerst sollten die staatlichen Einnahmen deshalb als direktes Klimageld pro Kopf an alle Bürgerinnen zurückfließen, und außerdem muss der Staat gezielt in den öffentlichen Nahverkehr investieren. Tragfähig wird die Transformation erst, wenn Beschäftigte gleichzeitig faire Weiterbildungschancen erhalten und Veränderungen aktiv vor Ort mitgestalten dürfen. Meiner Meinung nach sichern erst finanzielle Verlässlichkeit und soziale Balance den nötigen demokratischen Konsens.",
+        "partnerQuestionDe": "Wie verhindert man, dass ein pro Kopf ausgezahltes Klimageld am Ende schlicht für zusätzlichen Konsum statt für klimafreundliche Investitionen genutzt wird?",
+        "id": "c1-capstone-speak-intermediate-2"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Sprechen Teil 2",
+        "scenarioEn": "Conduct a structured C1 debate contribution balancing climate urgency with social fairness and democratic consent.",
+        "promptDe": "Diskutieren Sie, unter welchen Bedingungen ökologische Transformation sowohl wirtschaftlich wirksam als auch sozial gerecht gelingen kann.",
+        "cueCards": [
+          "Soziale Belastung ungedämpfter Lenkungspreise benennen",
+          "Rolle von Ausgleichszahlungen und Infrastruktur erläutern",
+          "Bedeutung von Qualifizierung für Akzeptanz hervorheben"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Evaluate economic instrument",
+            "patternsDe": [
+              "aus ökonomischer sicht überzeugt",
+              "zwar steuert ein einheitlicher preis",
+              "grundsätzlich setzt ein preis"
+            ]
+          },
+          {
+            "labelEn": "Raise social objection",
+            "patternsDe": [
+              "gleichwohl trifft eine solche abgabe",
+              "ohne sozialen ausgleich hingegen",
+              "kritisch ins gewicht fällt dabei"
+            ]
+          },
+          {
+            "labelEn": "Present integrated solution",
+            "patternsDe": [
+              "tragfähig wird die transformation erst",
+              "deshalb braucht es ein gesamtpaket",
+              "entscheidend für demokratische akzeptanz"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "In der Debatte um eine gerechte Klimatransformation möchte ich zwei zentrale Perspektiven zusammenführen. Aus ökonomischer Sicht überzeugt ein einheitlicher CO2-Preis, weil er Investitionen effizient lenkt und verlässliche Anreize für saubere Technologien schafft. Ohne sozialen Ausgleich hingegen trifft eine solche Verteuerung einkommensschwache Haushalte sowie ländliche Pendler überproportional hart, weshalb rasch spürbarer Unmut entsteht. Zuerst sollten die staatlichen Einnahmen deshalb als direktes Klimageld pro Kopf an alle Bürgerinnen zurückfließen, und außerdem muss der Staat gezielt in den öffentlichen Nahverkehr investieren. Tragfähig wird die Transformation erst, wenn Beschäftigte gleichzeitig faire Weiterbildungschancen erhalten und Veränderungen aktiv vor Ort mitgestalten dürfen. Meiner Meinung nach sichern erst finanzielle Verlässlichkeit und soziale Balance den nötigen demokratischen Konsens.",
+        "partnerQuestionDe": "Wie verhindert man, dass ein pro Kopf ausgezahltes Klimageld am Ende schlicht für zusätzlichen Konsum statt für klimafreundliche Investitionen genutzt wird?",
+        "id": "c1-capstone-speak-intermediate-3"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Abschließende Verteidigung",
+        "scenarioEn": "Defend an overarching Goethe C1 thesis integrating rapid crisis governance, judicial independence, and public deliberation.",
+        "promptDe": "Verteidigen Sie im Prüfungsgespräch die These, dass sich demokratische Kontrolle und schnelle Handlungsfähigkeit in Krisenzeiten nicht widersprechen, sondern gegenseitig bedingen.",
+        "cueCards": [
+          "Technokratische Kurzschlüsse begründet zurückweisen",
+          "Unterschied zwischen Rechtsstaat und Bürokratie herausarbeiten",
+          "Konkrete Reformvorschläge für moderne Demokratien verteidigen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Challenge technocratic premise",
+            "patternsDe": [
+              "hinter dem ruf nach expertenherrschaft steckt",
+              "die vorstellung, autoritäre abkürzungen",
+              "bei näherer prüfung erweist sich diese annahme"
+            ]
+          },
+          {
+            "labelEn": "Separate rule of law from red tape",
+            "patternsDe": [
+              "entscheidend ist die präzise trennung zwischen",
+              "man darf rechtsstaatliche kontrolle nicht mit",
+              "vielmehr liegt die bremse meist"
+            ]
+          },
+          {
+            "labelEn": "Synthesize democratic resilience",
+            "patternsDe": [
+              "daraus folgt für eine zukunftsfähige demokratie",
+              "im ergebnis bedingen sich",
+              "nur durch diese verbindung"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "modelTranscriptDe": "Ich vertrete die Überzeugung, dass Demokratie und Handlungsfähigkeit kein Gegensatz sind. Bei näherer Prüfung erweist sich diese Annahme, wonach schnelle Dekrete ohne Parlament effizienter seien, als kurzgedacht, weil tiefgreifende Maßnahmen ohne gesellschaftliche Rechtfertigung am Widerstand bei der praktischen Umsetzung im Alltag scheitern. Entscheidend ist die präzise Trennung zwischen demokratischer Legitimation und veralteter Bürokratie. Man darf rechtsstaatliche Kontrolle nicht mit endlosen Papierformularen verwechseln, denn meist verzögern schlicht analoge Aktenläufe und fehlende Prioritäten dringende Bauvorhaben. Zuerst sollten öffentliche Verwaltungen ihre Verfahren konsequent digitalisieren und Bürgerinnen frühzeitig einbinden, und außerdem könnten spezialisierte Gerichtssenate mit straffen gesetzlichen Fristen Einsprüche zügig prüfen. Im Ergebnis bedingen sich meiner Meinung nach Verlässlichkeit und Tempo wechselseitig, weshalb erst das Zusammenspiel aus Freiheit, Transparenz und klaren Verfahren Krisen dauerhaft bewältigt.",
+        "partnerQuestionDe": "Wo sehen Sie die äußerste Grenze für beschleunigte Verfahren, bevor der Grundrechtsschutz betroffener Anwohnerinnen faktisch ausgehöhlt wird?",
+        "id": "c1-capstone-speak-hard-1"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Abschließende Verteidigung",
+        "scenarioEn": "Defend an overarching Goethe C1 thesis integrating rapid crisis governance, judicial independence, and public deliberation.",
+        "promptDe": "Verteidigen Sie im Prüfungsgespräch die These, dass sich demokratische Kontrolle und schnelle Handlungsfähigkeit in Krisenzeiten nicht widersprechen, sondern gegenseitig bedingen.",
+        "cueCards": [
+          "Technokratische Kurzschlüsse begründet zurückweisen",
+          "Unterschied zwischen Rechtsstaat und Bürokratie herausarbeiten",
+          "Konkrete Reformvorschläge für moderne Demokratien verteidigen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Challenge technocratic premise",
+            "patternsDe": [
+              "hinter dem ruf nach expertenherrschaft steckt",
+              "die vorstellung, autoritäre abkürzungen",
+              "bei näherer prüfung erweist sich diese annahme"
+            ]
+          },
+          {
+            "labelEn": "Separate rule of law from red tape",
+            "patternsDe": [
+              "entscheidend ist die präzise trennung zwischen",
+              "man darf rechtsstaatliche kontrolle nicht mit",
+              "vielmehr liegt die bremse meist"
+            ]
+          },
+          {
+            "labelEn": "Synthesize democratic resilience",
+            "patternsDe": [
+              "daraus folgt für eine zukunftsfähige demokratie",
+              "im ergebnis bedingen sich",
+              "nur durch diese verbindung"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "modelTranscriptDe": "Ich vertrete die Überzeugung, dass Demokratie und Handlungsfähigkeit kein Gegensatz sind. Bei näherer Prüfung erweist sich diese Annahme, wonach schnelle Dekrete ohne Parlament effizienter seien, als kurzgedacht, weil tiefgreifende Maßnahmen ohne gesellschaftliche Rechtfertigung am Widerstand bei der praktischen Umsetzung im Alltag scheitern. Entscheidend ist die präzise Trennung zwischen demokratischer Legitimation und veralteter Bürokratie. Man darf rechtsstaatliche Kontrolle nicht mit endlosen Papierformularen verwechseln, denn meist verzögern schlicht analoge Aktenläufe und fehlende Prioritäten dringende Bauvorhaben. Zuerst sollten öffentliche Verwaltungen ihre Verfahren konsequent digitalisieren und Bürgerinnen frühzeitig einbinden, und außerdem könnten spezialisierte Gerichtssenate mit straffen gesetzlichen Fristen Einsprüche zügig prüfen. Im Ergebnis bedingen sich meiner Meinung nach Verlässlichkeit und Tempo wechselseitig, weshalb erst das Zusammenspiel aus Freiheit, Transparenz und klaren Verfahren Krisen dauerhaft bewältigt.",
+        "partnerQuestionDe": "Wo sehen Sie die äußerste Grenze für beschleunigte Verfahren, bevor der Grundrechtsschutz betroffener Anwohnerinnen faktisch ausgehöhlt wird?",
+        "id": "c1-capstone-speak-hard-2"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Prüfungssimulation · Abschließende Verteidigung",
+        "scenarioEn": "Defend an overarching Goethe C1 thesis integrating rapid crisis governance, judicial independence, and public deliberation.",
+        "promptDe": "Verteidigen Sie im Prüfungsgespräch die These, dass sich demokratische Kontrolle und schnelle Handlungsfähigkeit in Krisenzeiten nicht widersprechen, sondern gegenseitig bedingen.",
+        "cueCards": [
+          "Technokratische Kurzschlüsse begründet zurückweisen",
+          "Unterschied zwischen Rechtsstaat und Bürokratie herausarbeiten",
+          "Konkrete Reformvorschläge für moderne Demokratien verteidigen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Challenge technocratic premise",
+            "patternsDe": [
+              "hinter dem ruf nach expertenherrschaft steckt",
+              "die vorstellung, autoritäre abkürzungen",
+              "bei näherer prüfung erweist sich diese annahme"
+            ]
+          },
+          {
+            "labelEn": "Separate rule of law from red tape",
+            "patternsDe": [
+              "entscheidend ist die präzise trennung zwischen",
+              "man darf rechtsstaatliche kontrolle nicht mit",
+              "vielmehr liegt die bremse meist"
+            ]
+          },
+          {
+            "labelEn": "Synthesize democratic resilience",
+            "patternsDe": [
+              "daraus folgt für eine zukunftsfähige demokratie",
+              "im ergebnis bedingen sich",
+              "nur durch diese verbindung"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "modelTranscriptDe": "Ich vertrete die Überzeugung, dass Demokratie und Handlungsfähigkeit kein Gegensatz sind. Bei näherer Prüfung erweist sich diese Annahme, wonach schnelle Dekrete ohne Parlament effizienter seien, als kurzgedacht, weil tiefgreifende Maßnahmen ohne gesellschaftliche Rechtfertigung am Widerstand bei der praktischen Umsetzung im Alltag scheitern. Entscheidend ist die präzise Trennung zwischen demokratischer Legitimation und veralteter Bürokratie. Man darf rechtsstaatliche Kontrolle nicht mit endlosen Papierformularen verwechseln, denn meist verzögern schlicht analoge Aktenläufe und fehlende Prioritäten dringende Bauvorhaben. Zuerst sollten öffentliche Verwaltungen ihre Verfahren konsequent digitalisieren und Bürgerinnen frühzeitig einbinden, und außerdem könnten spezialisierte Gerichtssenate mit straffen gesetzlichen Fristen Einsprüche zügig prüfen. Im Ergebnis bedingen sich meiner Meinung nach Verlässlichkeit und Tempo wechselseitig, weshalb erst das Zusammenspiel aus Freiheit, Transparenz und klaren Verfahren Krisen dauerhaft bewältigt.",
+        "partnerQuestionDe": "Wo sehen Sie die äußerste Grenze für beschleunigte Verfahren, bevor der Grundrechtsschutz betroffener Anwohnerinnen faktisch ausgehöhlt wird?",
+        "id": "c1-capstone-speak-hard-3"
+      }
+    ]
+  }
+}

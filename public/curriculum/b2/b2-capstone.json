@@ -1,0 +1,2143 @@
+{
+  "id": "b2-capstone",
+  "level": "B2",
+  "kind": "capstone",
+  "order": 14,
+  "titleDe": "Goethe B2 Prüfungssimulation",
+  "titleEn": "B2 Capstone Mock Exam",
+  "description": "Full B2 exam simulation with forum argumentation & formal complaint.",
+  "goetheFocus": "Integrated B2 exam mastery (≥ 85% unlocks C1)",
+  "isCapstone": true,
+  "vocab": [],
+  "translations": [
+    {
+      "id": "b2-capstone-tr-1",
+      "tier": "easy",
+      "english": "Structural defects cannot be solved through promises alone.",
+      "acceptedAnswers": [
+        "Strukturelle Mängel lassen sich nicht durch bloße Versprechen lösen.",
+        "Strukturelle Mängel lassen sich nicht allein durch Versprechen lösen.",
+        "Strukturelle Mängel können nicht durch bloße Versprechen gelöst werden."
+      ],
+      "grammarHint": "Use the passive alternative 'lassen sich nicht ... lösen'.",
+      "keyGrammarPoint": "Passiversatz: sich lassen + Infinitiv"
+    },
+    {
+      "id": "b2-capstone-tr-2",
+      "tier": "easy",
+      "english": "The committee will comment on the proposed urban reform tomorrow.",
+      "acceptedAnswers": [
+        "Der Ausschuss wird morgen zu der geplanten Stadtreform Stellung nehmen.",
+        "Der Ausschuss nimmt morgen Stellung zur geplanten Stadtreform.",
+        "Der Ausschuss wird morgen Stellung zu der vorgeschlagenen Stadtreform nehmen."
+      ],
+      "grammarHint": "Use the Nomen-Verb-Verbindung 'zu etwas Stellung nehmen'.",
+      "keyGrammarPoint": "Funktionsverbgefüge: Stellung nehmen zu"
+    },
+    {
+      "id": "b2-capstone-tr-3",
+      "tier": "easy",
+      "english": "Cities improve quality of life by expanding public transport.",
+      "acceptedAnswers": [
+        "Städte verbessern die Lebensqualität, indem sie den öffentlichen Nahverkehr ausbauen.",
+        "Städte verbessern die Lebensqualität, indem sie den öffentlichen Verkehr ausbauen."
+      ],
+      "grammarHint": "Connect the method clause with 'indem'.",
+      "keyGrammarPoint": "Modalsatz: indem"
+    },
+    {
+      "id": "b2-capstone-tr-4",
+      "tier": "intermediate",
+      "english": "The measures adopted by the city council take effect next month.",
+      "acceptedAnswers": [
+        "Die vom Stadtrat verabschiedeten Maßnahmen treten nächsten Monat in Kraft.",
+        "Die vom Stadtrat beschlossenen Maßnahmen treten im nächsten Monat in Kraft."
+      ],
+      "grammarHint": "Combine an extended Partizip II attribute ('Die vom Stadtrat verabschiedeten Maßnahmen') with 'in Kraft treten'.",
+      "keyGrammarPoint": "Erweitertes Partizipialattribut + Idiom"
+    },
+    {
+      "id": "b2-capstone-tr-5",
+      "tier": "intermediate",
+      "english": "The spokeswoman emphasized that the agency had found no conflict of interest.",
+      "acceptedAnswers": [
+        "Die Sprecherin betonte, die Behörde habe keinen Interessenkonflikt festgestellt.",
+        "Die Sprecherin betonte, dass die Behörde keinen Interessenkonflikt festgestellt habe."
+      ],
+      "grammarHint": "Use Konjunktiv I Perfekt ('habe ... festgestellt') in reported speech.",
+      "keyGrammarPoint": "Konjunktiv I: indirekte Rede"
+    },
+    {
+      "id": "b2-capstone-tr-6",
+      "tier": "intermediate",
+      "english": "In view of rising energy prices, long-term investments are urgently needed.",
+      "acceptedAnswers": [
+        "Angesichts steigender Energiepreise sind langfristige Investitionen dringend nötig.",
+        "Angesichts der steigenden Energiepreise sind langfristige Investitionen dringend erforderlich."
+      ],
+      "grammarHint": "Start with 'Angesichts + Genitiv' ('steigender / der steigenden Energiepreise').",
+      "keyGrammarPoint": "Komplexe Präposition: angesichts + Genitiv"
+    },
+    {
+      "id": "b2-capstone-tr-7",
+      "tier": "hard",
+      "english": "Even though automation increases productivity, retraining remains indispensable.",
+      "acceptedAnswers": [
+        "Wenngleich die Automatisierung die Produktivität steigert, bleiben Umschulungen unverzichtbar.",
+        "Obgleich Automatisierung die Produktivität erhöht, bleibt Weiterbildung unverzichtbar."
+      ],
+      "grammarHint": "Begin with 'Wenngleich' or 'Obgleich' and invert subject/verb in the main clause.",
+      "keyGrammarPoint": "Konzessivsatz: wenngleich / obgleich"
+    },
+    {
+      "id": "b2-capstone-tr-8",
+      "tier": "hard",
+      "english": "Instead of the provider remedying the problem immediately, customers waited for weeks.",
+      "acceptedAnswers": [
+        "Anstatt dass der Anbieter sofort Abhilfe schuf, warteten die Kundinnen wochenlang.",
+        "Anstatt dass der Anbieter umgehend Abhilfe geschaffen hat, warteten Kunden wochenlang.",
+        "Anstatt dass der Anbieter sofort Abhilfe schaffte, warteten die Kunden wochenlang."
+      ],
+      "grammarHint": "Use 'Anstatt dass' (two distinct subjects) together with 'Abhilfe schaffen'.",
+      "keyGrammarPoint": "anstatt dass + Funktionsverbgefüge"
+    },
+    {
+      "id": "b2-capstone-tr-9",
+      "tier": "hard",
+      "english": "Regardless of fierce criticism, clear rules for AI use are to be enacted swiftly.",
+      "acceptedAnswers": [
+        "Ungeachtet heftiger Kritik sind klare Regeln für den KI-Einsatz rasch zu verabschieden.",
+        "Ungeachtet der heftigen Kritik müssen klare Regeln für die KI-Nutzung zügig verabschiedet werden."
+      ],
+      "grammarHint": "Combine 'Ungeachtet + Genitiv' with 'sind ... zu verabschieden' (or modal passive).",
+      "keyGrammarPoint": "ungeachtet + Genitiv & Passiversatz"
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Meinungsforum",
+        "title": "Verpflichtendes soziales Jahr für alle Schulabgänger?",
+        "passage": "Immer wieder schlagen Politikerinnen vor, nach der Schule einen verpflichtenden Gesellschaftsdienst für alle jungen Menschen einzuführen – etwa im Krankenhaus, im Umweltschutz oder in Seniorenheimen. Befürworter argumentieren, ein solches Jahr fördere den gesellschaftlichen Zusammenhalt, weil Jugendliche aus unterschiedlichen Lebenswelten zusammenarbeiten und praktische Verantwortung übernehmen. Zudem könnten soziale Einrichtungen dringend benötigte Unterstützung erhalten. Gegner dieses Plans verweisen jedoch darauf, dass junge Menschen bereits genug Zeit durch lange Ausbildungswege verlieren und ein Zwangsdienst dem Prinzip der Berufsfreiheit widerspricht. Viele Verbände betonen außerdem, dass Krankenhäuser und Pflegeheime keine ungelernten Hilfskräfte bräuchten, sondern besser bezahlte Fachkräfte. Statt einer gesetzlichen Pflicht schlagen Jugendorganisationen vor, freiwillige Dienste finanziell aufzuwerten, kostenlose Nahverkehrstickets anzubieten und das Engagement bei Studienbewerbungen stärker anzuerkennen.",
+        "questions": [
+          {
+            "id": "b2-capstone-r-easy-1",
+            "prompt": "Welches Hauptargument führen Befürworter eines sozialen Pflichtjahrs an?",
+            "options": [
+              "Jugendliche verdienen dadurch schneller ihr erstes eigenes Gehalt.",
+              "Die Zusammenarbeit vielfältiger junger Menschen stärkt den gesellschaftlichen Zusammenhalt.",
+              "Schulen müssten weniger Berufsorientierung anbieten.",
+              "Universitäten hätten geringere Bewerberzahlen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "fördere den gesellschaftlichen Zusammenhalt, weil Jugendliche aus unterschiedlichen Lebenswelten zusammenarbeiten",
+            "explanation": "Supporters say working together across different backgrounds strengthens social cohesion and responsibility."
+          },
+          {
+            "id": "b2-capstone-r-easy-2",
+            "prompt": "Was bemängeln soziale Verbände an dem Vorschlag?",
+            "options": [
+              "Dass Jugendliche zu unzuverlässig im Umweltschutz seien.",
+              "Dass Einrichtungen ausgebildetes Personal statt kurzfristiger Hilfskräfte benötigen.",
+              "Dass es zu wenig Platz in Seniorenheimen gebe.",
+              "Dass ein freiwilliges Jahr bereits zu beliebt sei."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass Krankenhäuser und Pflegeheime keine ungelernten Hilfskräfte bräuchten, sondern besser bezahlte Fachkräfte",
+            "explanation": "Associations stress care facilities need properly paid trained professionals rather than untrained mandatory helpers."
+          },
+          {
+            "id": "b2-capstone-r-easy-3",
+            "prompt": "Welchen rechtlichen bzw. persönlichen Einwand erheben Gegner?",
+            "options": [
+              "Dass ein Pflichtjahr gegen die Berufsfreiheit verstößt und Ausbildungszeiten verlängert.",
+              "Dass ältere Menschen keine Zusammenarbeit mit Jugendlichen wünschen.",
+              "Dass das Jahr nur für Männer eingeführt werden soll.",
+              "Dass Krankenhäuser Freiwillige nicht versichern dürfen."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "dass junge Menschen bereits genug Zeit durch lange Ausbildungswege verlieren und ein Zwangsdienst dem Prinzip der Berufsfreiheit widerspricht",
+            "explanation": "Opponents criticize the delay to career paths and argue compulsory service conflicts with occupational freedom."
+          },
+          {
+            "id": "b2-capstone-r-easy-4",
+            "prompt": "Welche Alternative empfehlen Jugendorganisationen?",
+            "options": [
+              "Einen einmonatigen Pflichtkurs während der Sommerferien.",
+              "Bessere Vergütung und Vorteile für freiwilliges Engagement statt Zwang.",
+              "Die Abschaffung aller Freiwilligendienste in Deutschland.",
+              "Eine verpflichtende Prüfung über soziale Berufe."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "freiwillige Dienste finanziell aufzuwerten, kostenlose Nahverkehrstickets anzubieten und das Engagement bei Studienbewerbungen stärker anzuerkennen",
+            "explanation": "Youth groups propose making voluntary service more attractive via higher pay, free transit, and university credit."
+          }
+        ],
+        "id": "b2-capstone-read-easy-1"
+      },
+      {
+        "id": "b2-capstone-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Meinungsforum — Teil 2 (Kurznachricht)",
+        "title": "Goethe B2 Prüfungssimulation: Praxisnotiz",
+        "passage": "Immer wieder schlagen Politikerinnen vor, nach der Schule einen verpflichtenden Gesellschaftsdienst für alle jungen Menschen einzuführen – etwa im Krankenhaus, im Umweltschutz oder in Seniorenheimen. Befürworter argumentieren, ein solches Jahr fördere den gesellschaftlichen Zusammenhalt, weil Jugendliche aus unterschiedlichen Lebenswelten zusammenarbeiten und praktische Verantwortung übernehmen. Zudem könnten soziale Einrichtungen dringend benötigte Unterstützung erhalten. Gegner dieses Plans verweisen jedoch darauf, dass junge Menschen bereits genug Zeit durch lange Ausbildungswege verlieren und ein Zwangsdienst dem Prinzip der Berufsfreiheit widerspricht. Viele Verbände betonen außerdem, dass Krankenhäuser und Pflegeheime keine ungelernten Hilfskräfte bräuchten, sondern besser bezahlte Fachkräfte. Statt einer gesetzlichen Pflicht schlagen Jugendorganisationen vor, freiwillige Dienste finanziell aufzuwerten, kostenlose Nahverkehrstickets anzubieten und das Engagement bei Studienbewerbungen stärker anzuerkennen.",
+        "questions": [
+          {
+            "id": "b2-capstone-read-easy-2-q1",
+            "prompt": "Welches Hauptargument führen Befürworter eines sozialen Pflichtjahrs an?",
+            "options": [
+              "Jugendliche verdienen dadurch schneller ihr erstes eigenes Gehalt.",
+              "Die Zusammenarbeit vielfältiger junger Menschen stärkt den gesellschaftlichen Zusammenhalt.",
+              "Schulen müssten weniger Berufsorientierung anbieten.",
+              "Universitäten hätten geringere Bewerberzahlen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "fördere den gesellschaftlichen Zusammenhalt, weil Jugendliche aus unterschiedlichen Lebenswelten zusammenarbeiten",
+            "explanation": "Supporters say working together across different backgrounds strengthens social cohesion and responsibility."
+          },
+          {
+            "id": "b2-capstone-read-easy-2-q2",
+            "prompt": "Was bemängeln soziale Verbände an dem Vorschlag?",
+            "options": [
+              "Dass Jugendliche zu unzuverlässig im Umweltschutz seien.",
+              "Dass Einrichtungen ausgebildetes Personal statt kurzfristiger Hilfskräfte benötigen.",
+              "Dass es zu wenig Platz in Seniorenheimen gebe.",
+              "Dass ein freiwilliges Jahr bereits zu beliebt sei."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass Krankenhäuser und Pflegeheime keine ungelernten Hilfskräfte bräuchten, sondern besser bezahlte Fachkräfte",
+            "explanation": "Associations stress care facilities need properly paid trained professionals rather than untrained mandatory helpers."
+          }
+        ]
+      },
+      {
+        "id": "b2-capstone-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Meinungsforum — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe B2 Prüfungssimulation: Wichtige Information",
+        "passage": "Immer wieder schlagen Politikerinnen vor, nach der Schule einen verpflichtenden Gesellschaftsdienst für alle jungen Menschen einzuführen – etwa im Krankenhaus, im Umweltschutz oder in Seniorenheimen. Befürworter argumentieren, ein solches Jahr fördere den gesellschaftlichen Zusammenhalt, weil Jugendliche aus unterschiedlichen Lebenswelten zusammenarbeiten und praktische Verantwortung übernehmen. Zudem könnten soziale Einrichtungen dringend benötigte Unterstützung erhalten. Gegner dieses Plans verweisen jedoch darauf, dass junge Menschen bereits genug Zeit durch lange Ausbildungswege verlieren und ein Zwangsdienst dem Prinzip der Berufsfreiheit widerspricht. Viele Verbände betonen außerdem, dass Krankenhäuser und Pflegeheime keine ungelernten Hilfskräfte bräuchten, sondern besser bezahlte Fachkräfte. Statt einer gesetzlichen Pflicht schlagen Jugendorganisationen vor, freiwillige Dienste finanziell aufzuwerten, kostenlose Nahverkehrstickets anzubieten und das Engagement bei Studienbewerbungen stärker anzuerkennen.",
+        "questions": [
+          {
+            "id": "b2-capstone-read-easy-3-q1",
+            "prompt": "Welchen rechtlichen bzw. persönlichen Einwand erheben Gegner?",
+            "options": [
+              "Dass ein Pflichtjahr gegen die Berufsfreiheit verstößt und Ausbildungszeiten verlängert.",
+              "Dass ältere Menschen keine Zusammenarbeit mit Jugendlichen wünschen.",
+              "Dass das Jahr nur für Männer eingeführt werden soll.",
+              "Dass Krankenhäuser Freiwillige nicht versichern dürfen."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "dass junge Menschen bereits genug Zeit durch lange Ausbildungswege verlieren und ein Zwangsdienst dem Prinzip der Berufsfreiheit widerspricht",
+            "explanation": "Opponents criticize the delay to career paths and argue compulsory service conflicts with occupational freedom."
+          },
+          {
+            "id": "b2-capstone-read-easy-3-q2",
+            "prompt": "Welche Alternative empfehlen Jugendorganisationen?",
+            "options": [
+              "Einen einmonatigen Pflichtkurs während der Sommerferien.",
+              "Bessere Vergütung und Vorteile für freiwilliges Engagement statt Zwang.",
+              "Die Abschaffung aller Freiwilligendienste in Deutschland.",
+              "Eine verpflichtende Prüfung über soziale Berufe."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "freiwillige Dienste finanziell aufzuwerten, kostenlose Nahverkehrstickets anzubieten und das Engagement bei Studienbewerbungen stärker anzuerkennen",
+            "explanation": "Youth groups propose making voluntary service more attractive via higher pay, free transit, and university credit."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 2 · Leitartikel",
+        "title": "Städte im Wandel: Autofreie Innenstädte zwischen Klimaschutz und Einzelhandel",
+        "passage": "Wenn Stadtverwaltungen zentrale Einkaufsstraßen für den privaten Autoverkehr sperren, folgen oft heftige Debatten. Umweltinitiativen begrüßen den Schritt als längst überfällige Antwort auf Feinstaub, Hitzeinseln und Lärm: Wo früher Parkplätze dominierten, entstehen schattige Bäume, Außengastronomie und sichere Wege für Fußgängerinnen und Radfahrende. Hingegen fürchten manche Einzelhändler im Ortskern sinkende Umsätze, weil Kundschaft aus dem Umland angeblich sofort auf Einkaufszentren am Stadtrand ausweiche. Empirische Stadtstudien zeichnen allerdings ein differenzierteres Bild. In vielen europäischen Modellstädten stiegen die Besucherzahlen nach einer Verkehrsberuhigung sogar spürbar, sofern parallel schnelle Regionalbahnen, eng getaktete Busse und barrierefreie Kurzzeitparkplätze am Innenstadtrand bereitstanden. Entscheidend für den Erfolg ist zudem ein verlässlicher Lieferverkehr außerhalb der Stoßzeiten sowie eine frühzeitige Einbindung der Gewerbetreibenden in die Planung. Erst wenn Ökologie und Erreichbarkeit zusammengedacht werden, verwandelt sich eine gesperrte Straße in ein lebendiges Stadtzentrum.",
+        "questions": [
+          {
+            "id": "b2-capstone-r-intermediate-1",
+            "prompt": "Welche Vorteile nennen Umweltinitiativen für autofreie Innenstädte?",
+            "options": [
+              "Höhere Einnahmen durch städtische Parkgebühren.",
+              "Weniger Emissionen und mehr Platz für Begrünung sowie sichere Fußwege.",
+              "Günstigere Mieten für große Einkaufszentren.",
+              "Schnellerer Durchgangsverkehr für Pendler."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "entstehen schattige Bäume, Außengastronomie und sichere Wege für Fußgängerinnen und Radfahrende",
+            "explanation": "Environmental groups welcome reductions in particulates, heat, and noise plus safer green public space."
+          },
+          {
+            "id": "b2-capstone-r-intermediate-2",
+            "prompt": "Was befürchtet ein Teil des Einzelhandels?",
+            "options": [
+              "Dass Lieferfahrzeuge nachts zu laut sind.",
+              "Dass auswärtige Käuferinnen in Einkaufszentren außerhalb abwandern.",
+              "Dass Außengastronomie zu viele Kunden anzieht.",
+              "Dass Geschäfte ihre Schaufenster verkleinern müssen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil Kundschaft aus dem Umland angeblich sofort auf Einkaufszentren am Stadtrand ausweiche",
+            "explanation": "Some retailers fear regional shoppers will switch to suburban malls if cars are banned downtown."
+          },
+          {
+            "id": "b2-capstone-r-intermediate-3",
+            "prompt": "Unter welcher Bedingung nahmen Besucherzahlen laut Studien sogar zu?",
+            "options": [
+              "Wenn Geschäfte ihre Öffnungszeiten bis Mitternacht verlängerten.",
+              "Wenn guter Nahverkehr und randnahe Parkmöglichkeiten geschaffen wurden.",
+              "Wenn alle Straßen komplett ohne Ausnahmen gesperrt wurden.",
+              "Wenn die Stadt kostenlose Fahrräder verschenkte."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sofern parallel schnelle Regionalbahnen, eng getaktete Busse und barrierefreie Kurzzeitparkplätze am Innenstadtrand bereitstanden",
+            "explanation": "Empirical studies show foot traffic rose when reliable transit and accessible edge parking accompanied car restrictions."
+          },
+          {
+            "id": "b2-capstone-r-intermediate-4",
+            "prompt": "Welche Rolle spielt der Dialog mit den lokalen Geschäften laut Fazit?",
+            "options": [
+              "Gewerbetreibende sollten nur über Werbeplakate mitentscheiden.",
+              "Frühe Einbindung und geregelte Lieferzeiten sind zentral für den Erfolg.",
+              "Die Stadt muss Umsatzeinbußen für fünf Jahre ausgleichen.",
+              "Lieferverkehr sollte komplett auf Lastenräder umgestellt werden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein verlässlicher Lieferverkehr außerhalb der Stoßzeiten sowie eine frühzeitige Einbindung der Gewerbetreibenden in die Planung",
+            "explanation": "Off-peak delivery logistics and early shopkeeper involvement are essential for vibrant car-free centers."
+          }
+        ],
+        "id": "b2-capstone-read-intermediate-1"
+      },
+      {
+        "id": "b2-capstone-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 2 · Leitartikel — Teil 2 (Kurznachricht)",
+        "title": "Goethe B2 Prüfungssimulation: Praxisnotiz",
+        "passage": "Wenn Stadtverwaltungen zentrale Einkaufsstraßen für den privaten Autoverkehr sperren, folgen oft heftige Debatten. Umweltinitiativen begrüßen den Schritt als längst überfällige Antwort auf Feinstaub, Hitzeinseln und Lärm: Wo früher Parkplätze dominierten, entstehen schattige Bäume, Außengastronomie und sichere Wege für Fußgängerinnen und Radfahrende. Hingegen fürchten manche Einzelhändler im Ortskern sinkende Umsätze, weil Kundschaft aus dem Umland angeblich sofort auf Einkaufszentren am Stadtrand ausweiche. Empirische Stadtstudien zeichnen allerdings ein differenzierteres Bild. In vielen europäischen Modellstädten stiegen die Besucherzahlen nach einer Verkehrsberuhigung sogar spürbar, sofern parallel schnelle Regionalbahnen, eng getaktete Busse und barrierefreie Kurzzeitparkplätze am Innenstadtrand bereitstanden. Entscheidend für den Erfolg ist zudem ein verlässlicher Lieferverkehr außerhalb der Stoßzeiten sowie eine frühzeitige Einbindung der Gewerbetreibenden in die Planung. Erst wenn Ökologie und Erreichbarkeit zusammengedacht werden, verwandelt sich eine gesperrte Straße in ein lebendiges Stadtzentrum.",
+        "questions": [
+          {
+            "id": "b2-capstone-read-intermediate-2-q1",
+            "prompt": "Welche Vorteile nennen Umweltinitiativen für autofreie Innenstädte?",
+            "options": [
+              "Höhere Einnahmen durch städtische Parkgebühren.",
+              "Weniger Emissionen und mehr Platz für Begrünung sowie sichere Fußwege.",
+              "Günstigere Mieten für große Einkaufszentren.",
+              "Schnellerer Durchgangsverkehr für Pendler."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "entstehen schattige Bäume, Außengastronomie und sichere Wege für Fußgängerinnen und Radfahrende",
+            "explanation": "Environmental groups welcome reductions in particulates, heat, and noise plus safer green public space."
+          },
+          {
+            "id": "b2-capstone-read-intermediate-2-q2",
+            "prompt": "Was befürchtet ein Teil des Einzelhandels?",
+            "options": [
+              "Dass Lieferfahrzeuge nachts zu laut sind.",
+              "Dass auswärtige Käuferinnen in Einkaufszentren außerhalb abwandern.",
+              "Dass Außengastronomie zu viele Kunden anzieht.",
+              "Dass Geschäfte ihre Schaufenster verkleinern müssen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil Kundschaft aus dem Umland angeblich sofort auf Einkaufszentren am Stadtrand ausweiche",
+            "explanation": "Some retailers fear regional shoppers will switch to suburban malls if cars are banned downtown."
+          }
+        ]
+      },
+      {
+        "id": "b2-capstone-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 2 · Leitartikel — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe B2 Prüfungssimulation: Wichtige Information",
+        "passage": "Wenn Stadtverwaltungen zentrale Einkaufsstraßen für den privaten Autoverkehr sperren, folgen oft heftige Debatten. Umweltinitiativen begrüßen den Schritt als längst überfällige Antwort auf Feinstaub, Hitzeinseln und Lärm: Wo früher Parkplätze dominierten, entstehen schattige Bäume, Außengastronomie und sichere Wege für Fußgängerinnen und Radfahrende. Hingegen fürchten manche Einzelhändler im Ortskern sinkende Umsätze, weil Kundschaft aus dem Umland angeblich sofort auf Einkaufszentren am Stadtrand ausweiche. Empirische Stadtstudien zeichnen allerdings ein differenzierteres Bild. In vielen europäischen Modellstädten stiegen die Besucherzahlen nach einer Verkehrsberuhigung sogar spürbar, sofern parallel schnelle Regionalbahnen, eng getaktete Busse und barrierefreie Kurzzeitparkplätze am Innenstadtrand bereitstanden. Entscheidend für den Erfolg ist zudem ein verlässlicher Lieferverkehr außerhalb der Stoßzeiten sowie eine frühzeitige Einbindung der Gewerbetreibenden in die Planung. Erst wenn Ökologie und Erreichbarkeit zusammengedacht werden, verwandelt sich eine gesperrte Straße in ein lebendiges Stadtzentrum.",
+        "questions": [
+          {
+            "id": "b2-capstone-read-intermediate-3-q1",
+            "prompt": "Unter welcher Bedingung nahmen Besucherzahlen laut Studien sogar zu?",
+            "options": [
+              "Wenn Geschäfte ihre Öffnungszeiten bis Mitternacht verlängerten.",
+              "Wenn guter Nahverkehr und randnahe Parkmöglichkeiten geschaffen wurden.",
+              "Wenn alle Straßen komplett ohne Ausnahmen gesperrt wurden.",
+              "Wenn die Stadt kostenlose Fahrräder verschenkte."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sofern parallel schnelle Regionalbahnen, eng getaktete Busse und barrierefreie Kurzzeitparkplätze am Innenstadtrand bereitstanden",
+            "explanation": "Empirical studies show foot traffic rose when reliable transit and accessible edge parking accompanied car restrictions."
+          },
+          {
+            "id": "b2-capstone-read-intermediate-3-q2",
+            "prompt": "Welche Rolle spielt der Dialog mit den lokalen Geschäften laut Fazit?",
+            "options": [
+              "Gewerbetreibende sollten nur über Werbeplakate mitentscheiden.",
+              "Frühe Einbindung und geregelte Lieferzeiten sind zentral für den Erfolg.",
+              "Die Stadt muss Umsatzeinbußen für fünf Jahre ausgleichen.",
+              "Lieferverkehr sollte komplett auf Lastenräder umgestellt werden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein verlässlicher Lieferverkehr außerhalb der Stoßzeiten sowie eine frühzeitige Einbindung der Gewerbetreibenden in die Planung",
+            "explanation": "Off-peak delivery logistics and early shopkeeper involvement are essential for vibrant car-free centers."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 4 · Expertenkommentar",
+        "title": "Künstliche Intelligenz, Medienvertrauen und die Zukunft der Demokratie",
+        "passage": "Demokratische Gesellschaften beruhen auf einer gemeinsamen faktenbasierten Öffentlichkeit, in der politische Lager zwar hart um Lösungen ringen, sich jedoch auf überprüfbare Tatsachen beziehen können. Gerade dieses Fundament gerät durch die Verflechtung von algorithmischer Nachrichtenverbreitung und täuschend echter KI-Manipulation unter wachsenden Druck. Wenn gefälschte Audioaufnahmen oder erfundene Dokumente kurz vor Wahlen millionenfach geteilt werden, greift klassische Richtigstellung oft zu spät, zumal Empörung stets schneller zirkuliert als nüchterne Faktenprüfung. Dennoch wäre technologischer Fatalismus verfehlt. Ungeachtet aller neuen Risiken lässt sich demokratische Widerstandskraft durch mehrere ineinandergreifende Rahmenbedingungen stärken: Erstens bedürfen unabhängige Redaktionen stabiler Finanzierung und klarer Haftungsregeln für Plattformbetreiber; zweitens sollte digitale Quellenkritik in Schulen und beruflichen Fortbildungen denselben Stellenwert erhalten wie klassisches Lesen; drittens müssen staatliche Institutionen selbst durch transparente Entscheidungen und nachvollziehbare Kommunikation Vertrauen schaffen, anstatt komplexe Reformen lediglich hinter geschlossenen Türen zu verhandeln.",
+        "questions": [
+          {
+            "id": "b2-capstone-r-hard-1",
+            "prompt": "Welches demokratische Grundelement sieht der Kommentar aktuell gefährdet?",
+            "options": [
+              "Die geheime Durchführung von Kommunalwahlen.",
+              "Eine gemeinsame Öffentlichkeit auf Basis nachprüfbarer Fakten.",
+              "Das Recht auf Gründung neuer Parteien.",
+              "Die Freiheit von Werbefinanzierung im Fernsehen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Demokratische Gesellschaften beruhen auf einer gemeinsamen faktenbasierten Öffentlichkeit",
+            "explanation": "The author argues democracy depends on a shared fact-based public sphere, now strained by algorithms and AI fakes."
+          },
+          {
+            "id": "b2-capstone-r-hard-2",
+            "prompt": "Warum bleiben nachträgliche Korrekturen von Falschmeldungen oft schwach?",
+            "options": [
+              "Weil Gerichte Korrekturen erst nach Monaten erlauben.",
+              "Weil sich emotionale Inhalte schneller ausbreiten als sachliche Überprüfungen.",
+              "Weil gedruckte Zeitungen keine Korrekturen abdrucken.",
+              "Weil niemand gefälschte Audiodateien erkennen kann."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zumal Empörung stets schneller zirkuliert als nüchterne Faktenprüfung",
+            "explanation": "Corrections often arrive too late because outrage spreads much faster than sober fact-checking."
+          },
+          {
+            "id": "b2-capstone-r-hard-3",
+            "prompt": "Welche Rolle sollen Bildungseinrichtungen im vorgeschlagenen Maßnahmenpaket spielen?",
+            "options": [
+              "Sie sollten eigene Nachrichtenplattformen programmieren.",
+              "Sie sollten kritische Quellenprüfung als Grundkompetenz dauerhaft lehren.",
+              "Sie sollten KI-Systeme im Unterricht vollständig verbieten.",
+              "Sie sollten nur noch gedruckte Nachschlagewerke nutzen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sollte digitale Quellenkritik in Schulen und beruflichen Fortbildungen denselben Stellenwert erhalten wie klassisches Lesen",
+            "explanation": "Digital source evaluation should gain equal priority with foundational reading across schools and adult education."
+          },
+          {
+            "id": "b2-capstone-r-hard-4",
+            "prompt": "Welche Verantwortung weist der Schlussatz staatlichen Institutionen selbst zu?",
+            "options": [
+              "Sie sollen soziale Netzwerke verstaatlichen.",
+              "Sie müssen durch offene Verfahren und verständliche Begründungen selbst Vertrauen aufbauen.",
+              "Sie sollen Wahlkämpfe im Internet zeitlich begrenzen.",
+              "Sie dürfen unpopuläre Reformen nur alle zehn Jahre beschließen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "durch transparente Entscheidungen und nachvollziehbare Kommunikation Vertrauen schaffen, anstatt komplexe Reformen lediglich hinter geschlossenen Türen zu verhandeln",
+            "explanation": "Institutions must build trust through transparent decisions and clear public communication rather than closed-door negotiations."
+          }
+        ],
+        "id": "b2-capstone-read-hard-1"
+      },
+      {
+        "id": "b2-capstone-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 4 · Expertenkommentar — Teil 2 (Kurznachricht)",
+        "title": "Goethe B2 Prüfungssimulation: Praxisnotiz",
+        "passage": "Demokratische Gesellschaften beruhen auf einer gemeinsamen faktenbasierten Öffentlichkeit, in der politische Lager zwar hart um Lösungen ringen, sich jedoch auf überprüfbare Tatsachen beziehen können. Gerade dieses Fundament gerät durch die Verflechtung von algorithmischer Nachrichtenverbreitung und täuschend echter KI-Manipulation unter wachsenden Druck. Wenn gefälschte Audioaufnahmen oder erfundene Dokumente kurz vor Wahlen millionenfach geteilt werden, greift klassische Richtigstellung oft zu spät, zumal Empörung stets schneller zirkuliert als nüchterne Faktenprüfung. Dennoch wäre technologischer Fatalismus verfehlt. Ungeachtet aller neuen Risiken lässt sich demokratische Widerstandskraft durch mehrere ineinandergreifende Rahmenbedingungen stärken: Erstens bedürfen unabhängige Redaktionen stabiler Finanzierung und klarer Haftungsregeln für Plattformbetreiber; zweitens sollte digitale Quellenkritik in Schulen und beruflichen Fortbildungen denselben Stellenwert erhalten wie klassisches Lesen; drittens müssen staatliche Institutionen selbst durch transparente Entscheidungen und nachvollziehbare Kommunikation Vertrauen schaffen, anstatt komplexe Reformen lediglich hinter geschlossenen Türen zu verhandeln.",
+        "questions": [
+          {
+            "id": "b2-capstone-read-hard-2-q1",
+            "prompt": "Welches demokratische Grundelement sieht der Kommentar aktuell gefährdet?",
+            "options": [
+              "Die geheime Durchführung von Kommunalwahlen.",
+              "Eine gemeinsame Öffentlichkeit auf Basis nachprüfbarer Fakten.",
+              "Das Recht auf Gründung neuer Parteien.",
+              "Die Freiheit von Werbefinanzierung im Fernsehen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Demokratische Gesellschaften beruhen auf einer gemeinsamen faktenbasierten Öffentlichkeit",
+            "explanation": "The author argues democracy depends on a shared fact-based public sphere, now strained by algorithms and AI fakes."
+          },
+          {
+            "id": "b2-capstone-read-hard-2-q2",
+            "prompt": "Warum bleiben nachträgliche Korrekturen von Falschmeldungen oft schwach?",
+            "options": [
+              "Weil Gerichte Korrekturen erst nach Monaten erlauben.",
+              "Weil sich emotionale Inhalte schneller ausbreiten als sachliche Überprüfungen.",
+              "Weil gedruckte Zeitungen keine Korrekturen abdrucken.",
+              "Weil niemand gefälschte Audiodateien erkennen kann."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zumal Empörung stets schneller zirkuliert als nüchterne Faktenprüfung",
+            "explanation": "Corrections often arrive too late because outrage spreads much faster than sober fact-checking."
+          }
+        ]
+      },
+      {
+        "id": "b2-capstone-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 4 · Expertenkommentar — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe B2 Prüfungssimulation: Wichtige Information",
+        "passage": "Demokratische Gesellschaften beruhen auf einer gemeinsamen faktenbasierten Öffentlichkeit, in der politische Lager zwar hart um Lösungen ringen, sich jedoch auf überprüfbare Tatsachen beziehen können. Gerade dieses Fundament gerät durch die Verflechtung von algorithmischer Nachrichtenverbreitung und täuschend echter KI-Manipulation unter wachsenden Druck. Wenn gefälschte Audioaufnahmen oder erfundene Dokumente kurz vor Wahlen millionenfach geteilt werden, greift klassische Richtigstellung oft zu spät, zumal Empörung stets schneller zirkuliert als nüchterne Faktenprüfung. Dennoch wäre technologischer Fatalismus verfehlt. Ungeachtet aller neuen Risiken lässt sich demokratische Widerstandskraft durch mehrere ineinandergreifende Rahmenbedingungen stärken: Erstens bedürfen unabhängige Redaktionen stabiler Finanzierung und klarer Haftungsregeln für Plattformbetreiber; zweitens sollte digitale Quellenkritik in Schulen und beruflichen Fortbildungen denselben Stellenwert erhalten wie klassisches Lesen; drittens müssen staatliche Institutionen selbst durch transparente Entscheidungen und nachvollziehbare Kommunikation Vertrauen schaffen, anstatt komplexe Reformen lediglich hinter geschlossenen Türen zu verhandeln.",
+        "questions": [
+          {
+            "id": "b2-capstone-read-hard-3-q1",
+            "prompt": "Welche Rolle sollen Bildungseinrichtungen im vorgeschlagenen Maßnahmenpaket spielen?",
+            "options": [
+              "Sie sollten eigene Nachrichtenplattformen programmieren.",
+              "Sie sollten kritische Quellenprüfung als Grundkompetenz dauerhaft lehren.",
+              "Sie sollten KI-Systeme im Unterricht vollständig verbieten.",
+              "Sie sollten nur noch gedruckte Nachschlagewerke nutzen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sollte digitale Quellenkritik in Schulen und beruflichen Fortbildungen denselben Stellenwert erhalten wie klassisches Lesen",
+            "explanation": "Digital source evaluation should gain equal priority with foundational reading across schools and adult education."
+          },
+          {
+            "id": "b2-capstone-read-hard-3-q2",
+            "prompt": "Welche Verantwortung weist der Schlussatz staatlichen Institutionen selbst zu?",
+            "options": [
+              "Sie sollen soziale Netzwerke verstaatlichen.",
+              "Sie müssen durch offene Verfahren und verständliche Begründungen selbst Vertrauen aufbauen.",
+              "Sie sollen Wahlkämpfe im Internet zeitlich begrenzen.",
+              "Sie dürfen unpopuläre Reformen nur alle zehn Jahre beschließen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "durch transparente Entscheidungen und nachvollziehbare Kommunikation Vertrauen schaffen, anstatt komplexe Reformen lediglich hinter geschlossenen Türen zu verhandeln",
+            "explanation": "Institutions must build trust through transparent decisions and clear public communication rather than closed-door negotiations."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Alltagsgespräch",
+        "title": "Teilnahme an einer Ehrenamtsinitiative im Viertel",
+        "contextEn": "Friends Anna and Jonas talk about joining a neighborhood mentoring and repair initiative.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Jonas, hast du schon von dem neuen Nachbarschaftstreff am Marktplatz gehört? Dort gibt es jetzt jeden Samstag eine offene Lernhilfe und ein Reparaturcafé.",
+            "lineEn": "Jonas, have you heard about the new neighborhood center at the market square? Every Saturday they now have open homework help and a repair café."
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Klingt großartig! Ich überlege schon länger, ob ich mich ehrenamtlich einbringen kann, wusste aber nie, wie viel Zeit erwartet wird.",
+            "lineEn": "Sounds great! I've been thinking for a while about getting involved as a volunteer, though I never knew how much time is expected."
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Das ist dort total flexibel: Du kannst dich für einzelne Samstage eintragen, ohne dich für ein ganzes Jahr verpflichten zu müssen.",
+            "lineEn": "It's totally flexible there: you can sign up for individual Saturdays without having to commit for a whole year."
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Perfekt! Dann könnte ich beim Einrichten alter Laptops helfen, während du vielleicht bei den Bewerbungstrainings unterstützt.",
+            "lineEn": "Perfect! Then I could help set up old laptops, while maybe you support the job application workshops."
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Abgemacht! Lass uns morgen gleich zum kurzen Kennenlerngespräch vorbeigehen.",
+            "lineEn": "Deal! Let's stop by tomorrow right away for the short introductory chat."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-l-easy-1",
+            "prompt": "Was findet jeden Samstag im neuen Nachbarschaftstreff statt?",
+            "options": [
+              "Ein Wochenmarkt für regionale Bio-Produkte.",
+              "Eine Lernunterstützung und ein Treffen zur Reparatur defekter Geräte.",
+              "Eine verpflichtende Sitzung der Bürgerinitiative.",
+              "Ein kostenloser Deutschkurs für Senioren."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "jeden Samstag eine offene Lernhilfe und ein Reparaturcafé",
+            "explanation": "Anna describes the Saturday drop-in homework help and repair café."
+          },
+          {
+            "id": "b2-capstone-l-easy-2",
+            "prompt": "Warum hatte Jonas bisher noch kein Ehrenamt begonnen?",
+            "options": [
+              "Weil er keine passenden Fähigkeiten hatte.",
+              "Weil er unsicher war, wie hoch der zeitliche Aufwand wäre.",
+              "Weil der Treffpunkt zu weit entfernt lag.",
+              "Weil seine Freunde kein Interesse hatten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wusste aber nie, wie viel Zeit erwartet wird",
+            "explanation": "Jonas wasn't sure how much time commitment volunteering would require."
+          },
+          {
+            "id": "b2-capstone-l-easy-3",
+            "prompt": "Wie ist das Engagement im Treff organisiert?",
+            "options": [
+              "Man unterschreibt mindestens für zwölf Monate.",
+              "Freiwillige können sich flexibel für einzelne Termine eintragen.",
+              "Man muss jedes zweite Wochenende ganztags arbeiten.",
+              "Es gibt vorher einen dreiwöchigen Pflichtkurs."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Du kannst dich für einzelne Samstage eintragen, ohne dich für ein ganzes Jahr verpflichten zu müssen.",
+            "explanation": "Volunteers can sign up flexibly for individual Saturdays without a year-long obligation."
+          },
+          {
+            "id": "b2-capstone-l-easy-4",
+            "prompt": "Wie möchte Jonas sich konkret einbringen?",
+            "options": [
+              "Durch das Kochen von Kaffee für Besucher.",
+              "Indem er ältere Computer wieder einsatzbereit macht.",
+              "Indem er Plakate für das Viertel entwirft.",
+              "Durch mathematische Nachhilfe für Grundschüler."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Dann könnte ich beim Einrichten alter Laptops helfen",
+            "explanation": "Jonas offers to help configure and restore old laptops."
+          }
+        ],
+        "id": "b2-capstone-listen-easy-1"
+      },
+      {
+        "id": "b2-capstone-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Alltagsgespräch — Teil 2 (Gespräch)",
+        "title": "Goethe B2 Prüfungssimulation: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing B2 Capstone Mock Exam.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Jonas, hast du schon von dem neuen Nachbarschaftstreff am Marktplatz gehört? Dort gibt es jetzt jeden Samstag eine offene Lernhilfe und ein Reparaturcafé.",
+            "lineEn": "Jonas, have you heard about the new neighborhood center at the market square? Every Saturday they now have open homework help and a repair café."
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Klingt großartig! Ich überlege schon länger, ob ich mich ehrenamtlich einbringen kann, wusste aber nie, wie viel Zeit erwartet wird.",
+            "lineEn": "Sounds great! I've been thinking for a while about getting involved as a volunteer, though I never knew how much time is expected."
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Das ist dort total flexibel: Du kannst dich für einzelne Samstage eintragen, ohne dich für ein ganzes Jahr verpflichten zu müssen.",
+            "lineEn": "It's totally flexible there: you can sign up for individual Saturdays without having to commit for a whole year."
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Perfekt! Dann könnte ich beim Einrichten alter Laptops helfen, während du vielleicht bei den Bewerbungstrainings unterstützt.",
+            "lineEn": "Perfect! Then I could help set up old laptops, while maybe you support the job application workshops."
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Abgemacht! Lass uns morgen gleich zum kurzen Kennenlerngespräch vorbeigehen.",
+            "lineEn": "Deal! Let's stop by tomorrow right away for the short introductory chat."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-listen-easy-2-q1",
+            "prompt": "Was findet jeden Samstag im neuen Nachbarschaftstreff statt?",
+            "options": [
+              "Ein Wochenmarkt für regionale Bio-Produkte.",
+              "Eine Lernunterstützung und ein Treffen zur Reparatur defekter Geräte.",
+              "Eine verpflichtende Sitzung der Bürgerinitiative.",
+              "Ein kostenloser Deutschkurs für Senioren."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "jeden Samstag eine offene Lernhilfe und ein Reparaturcafé",
+            "explanation": "Anna describes the Saturday drop-in homework help and repair café."
+          },
+          {
+            "id": "b2-capstone-listen-easy-2-q2",
+            "prompt": "Warum hatte Jonas bisher noch kein Ehrenamt begonnen?",
+            "options": [
+              "Weil er keine passenden Fähigkeiten hatte.",
+              "Weil er unsicher war, wie hoch der zeitliche Aufwand wäre.",
+              "Weil der Treffpunkt zu weit entfernt lag.",
+              "Weil seine Freunde kein Interesse hatten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wusste aber nie, wie viel Zeit erwartet wird",
+            "explanation": "Jonas wasn't sure how much time commitment volunteering would require."
+          }
+        ]
+      },
+      {
+        "id": "b2-capstone-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Alltagsgespräch — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe B2 Prüfungssimulation: Sprachnachricht",
+        "contextEn": "Short audio message on B2 Capstone Mock Exam.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Jonas, hast du schon von dem neuen Nachbarschaftstreff am Marktplatz gehört? Dort gibt es jetzt jeden Samstag eine offene Lernhilfe und ein Reparaturcafé.",
+            "lineEn": "Jonas, have you heard about the new neighborhood center at the market square? Every Saturday they now have open homework help and a repair café."
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Klingt großartig! Ich überlege schon länger, ob ich mich ehrenamtlich einbringen kann, wusste aber nie, wie viel Zeit erwartet wird.",
+            "lineEn": "Sounds great! I've been thinking for a while about getting involved as a volunteer, though I never knew how much time is expected."
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Das ist dort total flexibel: Du kannst dich für einzelne Samstage eintragen, ohne dich für ein ganzes Jahr verpflichten zu müssen.",
+            "lineEn": "It's totally flexible there: you can sign up for individual Saturdays without having to commit for a whole year."
+          },
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Perfekt! Dann könnte ich beim Einrichten alter Laptops helfen, während du vielleicht bei den Bewerbungstrainings unterstützt.",
+            "lineEn": "Perfect! Then I could help set up old laptops, while maybe you support the job application workshops."
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Abgemacht! Lass uns morgen gleich zum kurzen Kennenlerngespräch vorbeigehen.",
+            "lineEn": "Deal! Let's stop by tomorrow right away for the short introductory chat."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-listen-easy-3-q1",
+            "prompt": "Wie ist das Engagement im Treff organisiert?",
+            "options": [
+              "Man unterschreibt mindestens für zwölf Monate.",
+              "Freiwillige können sich flexibel für einzelne Termine eintragen.",
+              "Man muss jedes zweite Wochenende ganztags arbeiten.",
+              "Es gibt vorher einen dreiwöchigen Pflichtkurs."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Du kannst dich für einzelne Samstage eintragen, ohne dich für ein ganzes Jahr verpflichten zu müssen.",
+            "explanation": "Volunteers can sign up flexibly for individual Saturdays without a year-long obligation."
+          },
+          {
+            "id": "b2-capstone-listen-easy-3-q2",
+            "prompt": "Wie möchte Jonas sich konkret einbringen?",
+            "options": [
+              "Durch das Kochen von Kaffee für Besucher.",
+              "Indem er ältere Computer wieder einsatzbereit macht.",
+              "Indem er Plakate für das Viertel entwirft.",
+              "Durch mathematische Nachhilfe für Grundschüler."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Dann könnte ich beim Einrichten alter Laptops helfen",
+            "explanation": "Jonas offers to help configure and restore old laptops."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 3 · Rundfunkinterview",
+        "title": "Nachhaltige Mobilität und Pendleralltag in Großstädten",
+        "contextEn": "A radio host interviews urban planner Dr. Clara Weber about balancing car-free city centers with suburban commuter needs.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Frau Dr. Weber, viele Städte beruhigen ihre Zentren, doch Pendlerinnen aus dem Umland fühlen sich dadurch oft abgehängt. Wie lässt sich dieser Interessenkonflikt lösen?",
+            "lineEn": "Dr. Weber, many cities are calming traffic in their centers, yet suburban commuters often feel left behind. How can this conflict of interest be solved?"
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Indem wir zuerst die Alternative ausbauen, bevor wir Straßen sperren! Wer auf dem Land wohnt, steigt gern auf die Bahn um, sofern der Zug pünktlich im Viertelstundentakt fährt und am Bahnhof sichere Parkplätze bereitstehen.",
+            "lineEn": "By expanding the alternative first before closing roads! People living in the countryside gladly switch to rail provided the train runs punctually every fifteen minutes and safe parking is available at the station."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Einzelhändler klagen dennoch gelegentlich über geringere Umsätze nach dem Wegfall von Parkplätzen vor der Ladentür.",
+            "lineEn": "Retailers nonetheless occasionally complain about lower revenues after parking spaces in front of their shop doors disappear."
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Kurzfristig gibt es manchmal Anpassungsschwierigkeiten, das zeigen unsere Analysen. Langfristig profitieren Bäckereien, Cafés und Fachgeschäfte aber enorm, weil Menschen in ruhigen Straßen deutlich länger bummeln.",
+            "lineEn": "In the short term there are sometimes adjustment difficulties, our analyses show. Long-term, however, bakeries, cafés, and specialty shops benefit enormously because people stroll significantly longer in quiet streets."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Und wie vermeiden Sie, dass Anlieferungen durch Lkw blockiert werden?",
+            "lineEn": "And how do you prevent deliveries by trucks from being blocked?"
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Über feste Lieferfenster am frühen Vormittag und digitale Zufahrtserlaubnisse für Handwerksbetriebe sowie mobile Pflegedienste.",
+            "lineEn": "Through fixed delivery windows in the early morning and digital access permits for tradespeople as well as mobile care services."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-l-intermediate-1",
+            "prompt": "Welche zeitliche Reihenfolge empfiehlt Stadtplanerin Dr. Weber bei Verkehrswenden?",
+            "options": [
+              "Zuerst Parkhäuser schließen und später über neue Buslinien beraten.",
+              "Zuerst zuverlässigen Nahverkehr und Umsteigemöglichkeiten schaffen, dann beruhigen.",
+              "Ausschließlich den Radverkehr im Innenstadtbereich fördern.",
+              "Pendlerinnen erst nach zwei Jahren einbeziehen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Indem wir zuerst die Alternative ausbauen, bevor wir Straßen sperren!",
+            "explanation": "She stresses building reliable rail frequency and station parking before restricting downtown roads."
+          },
+          {
+            "id": "b2-capstone-l-intermediate-2",
+            "prompt": "Wie bewertet Dr. Weber die Auswirkungen auf den lokalen Handel?",
+            "options": [
+              "Fast alle Fachgeschäfte verlieren dauerhaft Kundschaft.",
+              "Nach anfänglichen Umstellungen verweilen Besucher länger und kaufen mehr.",
+              "Nur große Einkaufszentren profitieren von ruhigen Straßen.",
+              "Cafés müssen ihre Außenbereiche verkleinern."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Langfristig profitieren Bäckereien, Cafés und Fachgeschäfte aber enorm, weil Menschen in ruhigen Straßen deutlich länger bummeln.",
+            "explanation": "After brief adjustment challenges, quieter pedestrian zones increase dwell time and support local businesses."
+          },
+          {
+            "id": "b2-capstone-l-intermediate-3",
+            "prompt": "Wie bleiben Geschäfte und Haushalte trotz Zufahrtsbeschränkungen versorgt?",
+            "options": [
+              "Durch Auslieferung ausschließlich am späten Sonntagabend.",
+              "Durch feste Lieferzeiten morgens sowie Ausnahmegenehmigungen für Handwerk und Pflege.",
+              "Durch vollständigen Verzicht auf Lieferfahrzeuge in der Innenstadt.",
+              "Durch zentrale Abholstationen zehn Kilometer außerhalb."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Über feste Lieferfenster am frühen Vormittag und digitale Zufahrtserlaubnisse für Handwerksbetriebe sowie mobile Pflegedienste.",
+            "explanation": "Early-morning delivery slots and digital permits maintain essential deliveries, crafts, and home care visits."
+          },
+          {
+            "id": "b2-capstone-l-intermediate-4",
+            "prompt": "Welche Taktung beim Regionalzug hält Dr. Weber für attraktiv?",
+            "options": [
+              "Ein Zug pro Stunde am Nachmittag.",
+              "Ein zuverlässiger Fünfzehn-Minuten-Takt.",
+              "Zwei Expresszüge morgens und abends.",
+              "Unregelmäßige Sonderfahrten am Wochenende."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sofern der Zug pünktlich im Viertelstundentakt fährt",
+            "explanation": "She emphasizes punctual 15-minute intervals ('Viertelstundentakt') to encourage commuters to switch."
+          }
+        ],
+        "id": "b2-capstone-listen-intermediate-1"
+      },
+      {
+        "id": "b2-capstone-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 3 · Rundfunkinterview — Teil 2 (Gespräch)",
+        "title": "Goethe B2 Prüfungssimulation: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing B2 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Frau Dr. Weber, viele Städte beruhigen ihre Zentren, doch Pendlerinnen aus dem Umland fühlen sich dadurch oft abgehängt. Wie lässt sich dieser Interessenkonflikt lösen?",
+            "lineEn": "Dr. Weber, many cities are calming traffic in their centers, yet suburban commuters often feel left behind. How can this conflict of interest be solved?"
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Indem wir zuerst die Alternative ausbauen, bevor wir Straßen sperren! Wer auf dem Land wohnt, steigt gern auf die Bahn um, sofern der Zug pünktlich im Viertelstundentakt fährt und am Bahnhof sichere Parkplätze bereitstehen.",
+            "lineEn": "By expanding the alternative first before closing roads! People living in the countryside gladly switch to rail provided the train runs punctually every fifteen minutes and safe parking is available at the station."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Einzelhändler klagen dennoch gelegentlich über geringere Umsätze nach dem Wegfall von Parkplätzen vor der Ladentür.",
+            "lineEn": "Retailers nonetheless occasionally complain about lower revenues after parking spaces in front of their shop doors disappear."
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Kurzfristig gibt es manchmal Anpassungsschwierigkeiten, das zeigen unsere Analysen. Langfristig profitieren Bäckereien, Cafés und Fachgeschäfte aber enorm, weil Menschen in ruhigen Straßen deutlich länger bummeln.",
+            "lineEn": "In the short term there are sometimes adjustment difficulties, our analyses show. Long-term, however, bakeries, cafés, and specialty shops benefit enormously because people stroll significantly longer in quiet streets."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Und wie vermeiden Sie, dass Anlieferungen durch Lkw blockiert werden?",
+            "lineEn": "And how do you prevent deliveries by trucks from being blocked?"
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Über feste Lieferfenster am frühen Vormittag und digitale Zufahrtserlaubnisse für Handwerksbetriebe sowie mobile Pflegedienste.",
+            "lineEn": "Through fixed delivery windows in the early morning and digital access permits for tradespeople as well as mobile care services."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-listen-intermediate-2-q1",
+            "prompt": "Welche zeitliche Reihenfolge empfiehlt Stadtplanerin Dr. Weber bei Verkehrswenden?",
+            "options": [
+              "Zuerst Parkhäuser schließen und später über neue Buslinien beraten.",
+              "Zuerst zuverlässigen Nahverkehr und Umsteigemöglichkeiten schaffen, dann beruhigen.",
+              "Ausschließlich den Radverkehr im Innenstadtbereich fördern.",
+              "Pendlerinnen erst nach zwei Jahren einbeziehen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Indem wir zuerst die Alternative ausbauen, bevor wir Straßen sperren!",
+            "explanation": "She stresses building reliable rail frequency and station parking before restricting downtown roads."
+          },
+          {
+            "id": "b2-capstone-listen-intermediate-2-q2",
+            "prompt": "Wie bewertet Dr. Weber die Auswirkungen auf den lokalen Handel?",
+            "options": [
+              "Fast alle Fachgeschäfte verlieren dauerhaft Kundschaft.",
+              "Nach anfänglichen Umstellungen verweilen Besucher länger und kaufen mehr.",
+              "Nur große Einkaufszentren profitieren von ruhigen Straßen.",
+              "Cafés müssen ihre Außenbereiche verkleinern."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Langfristig profitieren Bäckereien, Cafés und Fachgeschäfte aber enorm, weil Menschen in ruhigen Straßen deutlich länger bummeln.",
+            "explanation": "After brief adjustment challenges, quieter pedestrian zones increase dwell time and support local businesses."
+          }
+        ]
+      },
+      {
+        "id": "b2-capstone-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 3 · Rundfunkinterview — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe B2 Prüfungssimulation: Sprachnachricht",
+        "contextEn": "Short audio message on B2 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Frau Dr. Weber, viele Städte beruhigen ihre Zentren, doch Pendlerinnen aus dem Umland fühlen sich dadurch oft abgehängt. Wie lässt sich dieser Interessenkonflikt lösen?",
+            "lineEn": "Dr. Weber, many cities are calming traffic in their centers, yet suburban commuters often feel left behind. How can this conflict of interest be solved?"
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Indem wir zuerst die Alternative ausbauen, bevor wir Straßen sperren! Wer auf dem Land wohnt, steigt gern auf die Bahn um, sofern der Zug pünktlich im Viertelstundentakt fährt und am Bahnhof sichere Parkplätze bereitstehen.",
+            "lineEn": "By expanding the alternative first before closing roads! People living in the countryside gladly switch to rail provided the train runs punctually every fifteen minutes and safe parking is available at the station."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Einzelhändler klagen dennoch gelegentlich über geringere Umsätze nach dem Wegfall von Parkplätzen vor der Ladentür.",
+            "lineEn": "Retailers nonetheless occasionally complain about lower revenues after parking spaces in front of their shop doors disappear."
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Kurzfristig gibt es manchmal Anpassungsschwierigkeiten, das zeigen unsere Analysen. Langfristig profitieren Bäckereien, Cafés und Fachgeschäfte aber enorm, weil Menschen in ruhigen Straßen deutlich länger bummeln.",
+            "lineEn": "In the short term there are sometimes adjustment difficulties, our analyses show. Long-term, however, bakeries, cafés, and specialty shops benefit enormously because people stroll significantly longer in quiet streets."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Und wie vermeiden Sie, dass Anlieferungen durch Lkw blockiert werden?",
+            "lineEn": "And how do you prevent deliveries by trucks from being blocked?"
+          },
+          {
+            "speaker": "Dr. Weber",
+            "gender": "female",
+            "lineDe": "Über feste Lieferfenster am frühen Vormittag und digitale Zufahrtserlaubnisse für Handwerksbetriebe sowie mobile Pflegedienste.",
+            "lineEn": "Through fixed delivery windows in the early morning and digital access permits for tradespeople as well as mobile care services."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-listen-intermediate-3-q1",
+            "prompt": "Wie bleiben Geschäfte und Haushalte trotz Zufahrtsbeschränkungen versorgt?",
+            "options": [
+              "Durch Auslieferung ausschließlich am späten Sonntagabend.",
+              "Durch feste Lieferzeiten morgens sowie Ausnahmegenehmigungen für Handwerk und Pflege.",
+              "Durch vollständigen Verzicht auf Lieferfahrzeuge in der Innenstadt.",
+              "Durch zentrale Abholstationen zehn Kilometer außerhalb."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Über feste Lieferfenster am frühen Vormittag und digitale Zufahrtserlaubnisse für Handwerksbetriebe sowie mobile Pflegedienste.",
+            "explanation": "Early-morning delivery slots and digital permits maintain essential deliveries, crafts, and home care visits."
+          },
+          {
+            "id": "b2-capstone-listen-intermediate-3-q2",
+            "prompt": "Welche Taktung beim Regionalzug hält Dr. Weber für attraktiv?",
+            "options": [
+              "Ein Zug pro Stunde am Nachmittag.",
+              "Ein zuverlässiger Fünfzehn-Minuten-Takt.",
+              "Zwei Expresszüge morgens und abends.",
+              "Unregelmäßige Sonderfahrten am Wochenende."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sofern der Zug pünktlich im Viertelstundentakt fährt",
+            "explanation": "She emphasizes punctual 15-minute intervals ('Viertelstundentakt') to encourage commuters to switch."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Abschlussdiskussion",
+        "title": "Bildung, Arbeit und Gesundheit im digitalen Jahrzehnt",
+        "contextEn": "Moderator Nora Klein leads a cross-sector Goethe panel with technology sociologist Dr. Felix Bauer and labor educator Miriam Franke.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Nora Klein",
+            "gender": "female",
+            "lineDe": "Zum Abschluss unserer Reihe blicken wir zehn Jahre voraus. Herr Dr. Bauer, ob im Büro, in der Klinik oder an der Universität – überall steuert Software Abläufe. Wird unser Alltag dadurch vor allem entspannter oder anspruchsvoller?",
+            "lineEn": "To close our series, we look ten years ahead. Dr. Bauer, whether in the office, clinic, or university—software controls processes everywhere. Does that make our everyday life mainly more relaxed or more demanding?"
+          },
+          {
+            "speaker": "Dr. Bauer",
+            "gender": "male",
+            "lineDe": "Beides zugleich! Einerseits entlastet Automatisierung von ermüdender Routine und beschleunigt medizinische Befunde. Andererseits verdichtet sich die verbliebene Arbeit, sodass psychische Belastungen oft steigen statt zu sinken.",
+            "lineEn": "Both at once! On the one hand, automation relieves tiring routine and speeds up medical findings. On the other hand, the remaining work intensifies, so mental strain often rises instead of falling."
+          },
+          {
+            "speaker": "Miriam Franke",
+            "gender": "female",
+            "lineDe": "Genau deshalb greift technisches Denken allein zu kurz. Wenn Betriebe Software einführen, ohne zugleich Weiterbildung und echte Erholung einzuplanen, drohen Ungleichheit und Erschöpfung.",
+            "lineEn": "Precisely for that reason, purely technical thinking falls short. When companies introduce software without simultaneously scheduling further training and real recovery, inequality and exhaustion threaten."
+          },
+          {
+            "speaker": "Dr. Bauer",
+            "gender": "male",
+            "lineDe": "Und ebenso zentral sind klare gesetzliche Rahmenbedingungen: Algorithmen dürfen weder über Kreditwürdigkeit noch über medizinische Dringlichkeit ohne menschliche Aufsicht urteilen.",
+            "lineEn": "And just as central are clear legal framework conditions: algorithms must judge neither creditworthiness nor medical urgency without human oversight."
+          },
+          {
+            "speaker": "Miriam Franke",
+            "gender": "female",
+            "lineDe": "Dem stimme ich uneingeschränkt zu. Fortschritt bemisst sich letztlich nicht daran, wie schnell ein System rechnet, sondern ob es allen Generationen ein würdevolles und gesundes Leben ermöglicht.",
+            "lineEn": "I agree unreservedly. Ultimately progress is not measured by how fast a system computes, but by whether it enables a dignified and healthy life for all generations."
+          },
+          {
+            "speaker": "Nora Klein",
+            "gender": "female",
+            "lineDe": "Ein starkes Schlusswort: Technik bleibt Werkzeug – die Gestaltungskraft liegt bei der Gesellschaft.",
+            "lineEn": "A strong closing thought: technology remains a tool—the power to shape it lies with society."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-l-hard-1",
+            "prompt": "Welches Paradoxon beschreibt Dr. Bauer beim Einsatz digitaler Software?",
+            "options": [
+              "Routineaufgaben verschwinden, doch die verbleibende Arbeit wird oft dichter und anstrengender.",
+              "Kliniken sparen zwar Geld, können aber keine Laborwerte mehr prüfen.",
+              "Beschäftigte arbeiten länger, lernen aber weniger über Technik.",
+              "Universitäten stellen weniger Dozenten für Informatik ein."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Einerseits entlastet Automatisierung von ermüdender Routine und beschleunigt medizinische Befunde. Andererseits verdichtet sich die verbliebene Arbeit, sodass psychische Belastungen oft steigen statt zu sinken.",
+            "explanation": "Automation removes routine work, yet remaining tasks become more concentrated, raising mental pressure."
+          },
+          {
+            "id": "b2-capstone-l-hard-2",
+            "prompt": "Was passiert laut Miriam Franke, wenn technische Modernisierung ohne Weiterbildung erfolgt?",
+            "options": [
+              "Die Software wird von Teams komplett abgelehnt.",
+              "Es wachsen sowohl soziale Ungleichheit als auch Überlastung.",
+              "Produktivitätsgewinne bleiben dauerhaft auf Null.",
+              "Junge Berufstätige wechseln sofort ins Ausland."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ohne zugleich Weiterbildung und echte Erholung einzuplanen, drohen Ungleichheit und Erschöpfung",
+            "explanation": "Skipping parallel training and recovery breeds inequality and exhaustion."
+          },
+          {
+            "id": "b2-capstone-l-hard-3",
+            "prompt": "Welche klare Grenze zieht Dr. Bauer für algorithmische Entscheidungen?",
+            "options": [
+              "Algorithmen sollten keine Termine mehr koordinieren.",
+              "Sie dürfen in sensiblen Bereichen nicht ohne menschliche Kontrolle entscheiden.",
+              "Sie müssen alle fünf Jahre staatlich neu programmiert werden.",
+              "Sie dürfen nur in großen Konzernen eingesetzt werden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Algorithmen dürfen weder über Kreditwürdigkeit noch über medizinische Dringlichkeit ohne menschliche Aufsicht urteilen.",
+            "explanation": "Sensible high-stakes decisions like credit or medical triage require human oversight."
+          },
+          {
+            "id": "b2-capstone-l-hard-4",
+            "prompt": "Woran misst Miriam Franke echten gesellschaftlichen Fortschritt?",
+            "options": [
+              "An der Rechenleistung europäischer Forschungslabore.",
+              "Daran, ob Technik Gesundheit und Würde für alle Generationen fördert.",
+              "An möglichst niedrigen Kosten im öffentlichen Sektor.",
+              "An der Zahl neuer digitaler Patente pro Jahr."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ob es allen Generationen ein würdevolles und gesundes Leben ermöglicht",
+            "explanation": "Franke defines progress by whether technology enables a healthy, dignified life across generations."
+          }
+        ],
+        "id": "b2-capstone-listen-hard-1"
+      },
+      {
+        "id": "b2-capstone-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Abschlussdiskussion — Teil 2 (Gespräch)",
+        "title": "Goethe B2 Prüfungssimulation: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing B2 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Nora Klein",
+            "gender": "female",
+            "lineDe": "Zum Abschluss unserer Reihe blicken wir zehn Jahre voraus. Herr Dr. Bauer, ob im Büro, in der Klinik oder an der Universität – überall steuert Software Abläufe. Wird unser Alltag dadurch vor allem entspannter oder anspruchsvoller?",
+            "lineEn": "To close our series, we look ten years ahead. Dr. Bauer, whether in the office, clinic, or university—software controls processes everywhere. Does that make our everyday life mainly more relaxed or more demanding?"
+          },
+          {
+            "speaker": "Dr. Bauer",
+            "gender": "male",
+            "lineDe": "Beides zugleich! Einerseits entlastet Automatisierung von ermüdender Routine und beschleunigt medizinische Befunde. Andererseits verdichtet sich die verbliebene Arbeit, sodass psychische Belastungen oft steigen statt zu sinken.",
+            "lineEn": "Both at once! On the one hand, automation relieves tiring routine and speeds up medical findings. On the other hand, the remaining work intensifies, so mental strain often rises instead of falling."
+          },
+          {
+            "speaker": "Miriam Franke",
+            "gender": "female",
+            "lineDe": "Genau deshalb greift technisches Denken allein zu kurz. Wenn Betriebe Software einführen, ohne zugleich Weiterbildung und echte Erholung einzuplanen, drohen Ungleichheit und Erschöpfung.",
+            "lineEn": "Precisely for that reason, purely technical thinking falls short. When companies introduce software without simultaneously scheduling further training and real recovery, inequality and exhaustion threaten."
+          },
+          {
+            "speaker": "Dr. Bauer",
+            "gender": "male",
+            "lineDe": "Und ebenso zentral sind klare gesetzliche Rahmenbedingungen: Algorithmen dürfen weder über Kreditwürdigkeit noch über medizinische Dringlichkeit ohne menschliche Aufsicht urteilen.",
+            "lineEn": "And just as central are clear legal framework conditions: algorithms must judge neither creditworthiness nor medical urgency without human oversight."
+          },
+          {
+            "speaker": "Miriam Franke",
+            "gender": "female",
+            "lineDe": "Dem stimme ich uneingeschränkt zu. Fortschritt bemisst sich letztlich nicht daran, wie schnell ein System rechnet, sondern ob es allen Generationen ein würdevolles und gesundes Leben ermöglicht.",
+            "lineEn": "I agree unreservedly. Ultimately progress is not measured by how fast a system computes, but by whether it enables a dignified and healthy life for all generations."
+          },
+          {
+            "speaker": "Nora Klein",
+            "gender": "female",
+            "lineDe": "Ein starkes Schlusswort: Technik bleibt Werkzeug – die Gestaltungskraft liegt bei der Gesellschaft.",
+            "lineEn": "A strong closing thought: technology remains a tool—the power to shape it lies with society."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-listen-hard-2-q1",
+            "prompt": "Welches Paradoxon beschreibt Dr. Bauer beim Einsatz digitaler Software?",
+            "options": [
+              "Routineaufgaben verschwinden, doch die verbleibende Arbeit wird oft dichter und anstrengender.",
+              "Kliniken sparen zwar Geld, können aber keine Laborwerte mehr prüfen.",
+              "Beschäftigte arbeiten länger, lernen aber weniger über Technik.",
+              "Universitäten stellen weniger Dozenten für Informatik ein."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Einerseits entlastet Automatisierung von ermüdender Routine und beschleunigt medizinische Befunde. Andererseits verdichtet sich die verbliebene Arbeit, sodass psychische Belastungen oft steigen statt zu sinken.",
+            "explanation": "Automation removes routine work, yet remaining tasks become more concentrated, raising mental pressure."
+          },
+          {
+            "id": "b2-capstone-listen-hard-2-q2",
+            "prompt": "Was passiert laut Miriam Franke, wenn technische Modernisierung ohne Weiterbildung erfolgt?",
+            "options": [
+              "Die Software wird von Teams komplett abgelehnt.",
+              "Es wachsen sowohl soziale Ungleichheit als auch Überlastung.",
+              "Produktivitätsgewinne bleiben dauerhaft auf Null.",
+              "Junge Berufstätige wechseln sofort ins Ausland."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ohne zugleich Weiterbildung und echte Erholung einzuplanen, drohen Ungleichheit und Erschöpfung",
+            "explanation": "Skipping parallel training and recovery breeds inequality and exhaustion."
+          }
+        ]
+      },
+      {
+        "id": "b2-capstone-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Abschlussdiskussion — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe B2 Prüfungssimulation: Sprachnachricht",
+        "contextEn": "Short audio message on B2 Capstone Mock Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Nora Klein",
+            "gender": "female",
+            "lineDe": "Zum Abschluss unserer Reihe blicken wir zehn Jahre voraus. Herr Dr. Bauer, ob im Büro, in der Klinik oder an der Universität – überall steuert Software Abläufe. Wird unser Alltag dadurch vor allem entspannter oder anspruchsvoller?",
+            "lineEn": "To close our series, we look ten years ahead. Dr. Bauer, whether in the office, clinic, or university—software controls processes everywhere. Does that make our everyday life mainly more relaxed or more demanding?"
+          },
+          {
+            "speaker": "Dr. Bauer",
+            "gender": "male",
+            "lineDe": "Beides zugleich! Einerseits entlastet Automatisierung von ermüdender Routine und beschleunigt medizinische Befunde. Andererseits verdichtet sich die verbliebene Arbeit, sodass psychische Belastungen oft steigen statt zu sinken.",
+            "lineEn": "Both at once! On the one hand, automation relieves tiring routine and speeds up medical findings. On the other hand, the remaining work intensifies, so mental strain often rises instead of falling."
+          },
+          {
+            "speaker": "Miriam Franke",
+            "gender": "female",
+            "lineDe": "Genau deshalb greift technisches Denken allein zu kurz. Wenn Betriebe Software einführen, ohne zugleich Weiterbildung und echte Erholung einzuplanen, drohen Ungleichheit und Erschöpfung.",
+            "lineEn": "Precisely for that reason, purely technical thinking falls short. When companies introduce software without simultaneously scheduling further training and real recovery, inequality and exhaustion threaten."
+          },
+          {
+            "speaker": "Dr. Bauer",
+            "gender": "male",
+            "lineDe": "Und ebenso zentral sind klare gesetzliche Rahmenbedingungen: Algorithmen dürfen weder über Kreditwürdigkeit noch über medizinische Dringlichkeit ohne menschliche Aufsicht urteilen.",
+            "lineEn": "And just as central are clear legal framework conditions: algorithms must judge neither creditworthiness nor medical urgency without human oversight."
+          },
+          {
+            "speaker": "Miriam Franke",
+            "gender": "female",
+            "lineDe": "Dem stimme ich uneingeschränkt zu. Fortschritt bemisst sich letztlich nicht daran, wie schnell ein System rechnet, sondern ob es allen Generationen ein würdevolles und gesundes Leben ermöglicht.",
+            "lineEn": "I agree unreservedly. Ultimately progress is not measured by how fast a system computes, but by whether it enables a dignified and healthy life for all generations."
+          },
+          {
+            "speaker": "Nora Klein",
+            "gender": "female",
+            "lineDe": "Ein starkes Schlusswort: Technik bleibt Werkzeug – die Gestaltungskraft liegt bei der Gesellschaft.",
+            "lineEn": "A strong closing thought: technology remains a tool—the power to shape it lies with society."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-capstone-listen-hard-3-q1",
+            "prompt": "Welche klare Grenze zieht Dr. Bauer für algorithmische Entscheidungen?",
+            "options": [
+              "Algorithmen sollten keine Termine mehr koordinieren.",
+              "Sie dürfen in sensiblen Bereichen nicht ohne menschliche Kontrolle entscheiden.",
+              "Sie müssen alle fünf Jahre staatlich neu programmiert werden.",
+              "Sie dürfen nur in großen Konzernen eingesetzt werden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Algorithmen dürfen weder über Kreditwürdigkeit noch über medizinische Dringlichkeit ohne menschliche Aufsicht urteilen.",
+            "explanation": "Sensible high-stakes decisions like credit or medical triage require human oversight."
+          },
+          {
+            "id": "b2-capstone-listen-hard-3-q2",
+            "prompt": "Woran misst Miriam Franke echten gesellschaftlichen Fortschritt?",
+            "options": [
+              "An der Rechenleistung europäischer Forschungslabore.",
+              "Daran, ob Technik Gesundheit und Würde für alle Generationen fördert.",
+              "An möglichst niedrigen Kosten im öffentlichen Sektor.",
+              "An der Zahl neuer digitaler Patente pro Jahr."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ob es allen Generationen ein würdevolles und gesundes Leben ermöglicht",
+            "explanation": "Franke defines progress by whether technology enables a healthy, dignified life across generations."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 1: Contribute to an online debate about a compulsory social year after school.",
+        "promptDe": "Schreiben Sie einen Forumsbeitrag zum Thema 'Pflichtjahr nach der Schule – sinnvoll oder nicht?'. Äußern Sie Ihre Meinung, nennen Sie ein Argument der Befürworter sowie einen Einwand und schlagen Sie eine Alternative vor.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-easy-p1",
+            "labelEn": "State clear stance on compulsory social service",
+            "keywordsDe": [
+              "pflichtjahr",
+              "pflichtdienst",
+              "skeptisch",
+              "überzeugt",
+              "meiner meinung"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-easy-p2",
+            "labelEn": "Weigh social cohesion against freedom/staffing reality",
+            "keywordsDe": [
+              "zusammenhalt",
+              "allerdings",
+              "fachkräfte",
+              "zwang",
+              "berufsfreiheit"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-easy-p3",
+            "labelEn": "Propose strengthening voluntary engagement instead",
+            "keywordsDe": [
+              "freiwillig",
+              "aufwerten",
+              "alternative",
+              "vergütung",
+              "ehrenamt"
+            ]
+          }
+        ],
+        "minWords": 100,
+        "maxWords": 175,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "deshalb",
+          "anstatt"
+        ],
+        "modelAnswerDe": "Ein verpflichtendes soziales Jahr nach dem Schulabschluss halte ich meiner Meinung nach für den falschen politischen Weg. Einerseits leuchtet der Gedanke ein, dass gemeinsame Erfahrungen in Pflegeheimen oder Umweltprojekten den gesellschaftlichen Zusammenhalt zwischen jungen Menschen stärken könnten. Andererseits widerspricht jeder staatliche Zwang der individuellen Berufsfreiheit, und soziale Einrichtungen brauchen dauerhaft ausgebildete Fachkräfte statt kurzfristiger, ungelernter Hilfen. Anstatt junge Erwachsene ein ganzes Jahr gesetzlich zu verpflichten, sollten wir bestehende freiwillige Dienste deutlich aufwerten. Eine faire monatliche Vergütung, kostenlose Mobilität im Nahverkehr sowie spürbare Vorteile bei der Studienplatzvergabe würden das Ehrenamt meiner Überzeugung nach viel nachhaltiger fördern. Deshalb setze ich auf echte Motivation statt auf staatliche Pflicht.",
+        "id": "b2-capstone-write-easy-1"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 1: Contribute to an online debate about a compulsory social year after school.",
+        "promptDe": "Schreiben Sie einen Forumsbeitrag zum Thema 'Pflichtjahr nach der Schule – sinnvoll oder nicht?'. Äußern Sie Ihre Meinung, nennen Sie ein Argument der Befürworter sowie einen Einwand und schlagen Sie eine Alternative vor.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-easy-p1",
+            "labelEn": "State clear stance on compulsory social service",
+            "keywordsDe": [
+              "pflichtjahr",
+              "pflichtdienst",
+              "skeptisch",
+              "überzeugt",
+              "meiner meinung"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-easy-p2",
+            "labelEn": "Weigh social cohesion against freedom/staffing reality",
+            "keywordsDe": [
+              "zusammenhalt",
+              "allerdings",
+              "fachkräfte",
+              "zwang",
+              "berufsfreiheit"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-easy-p3",
+            "labelEn": "Propose strengthening voluntary engagement instead",
+            "keywordsDe": [
+              "freiwillig",
+              "aufwerten",
+              "alternative",
+              "vergütung",
+              "ehrenamt"
+            ]
+          }
+        ],
+        "minWords": 100,
+        "maxWords": 175,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "deshalb",
+          "anstatt"
+        ],
+        "modelAnswerDe": "Ein verpflichtendes soziales Jahr nach dem Schulabschluss halte ich meiner Meinung nach für den falschen politischen Weg. Einerseits leuchtet der Gedanke ein, dass gemeinsame Erfahrungen in Pflegeheimen oder Umweltprojekten den gesellschaftlichen Zusammenhalt zwischen jungen Menschen stärken könnten. Andererseits widerspricht jeder staatliche Zwang der individuellen Berufsfreiheit, und soziale Einrichtungen brauchen dauerhaft ausgebildete Fachkräfte statt kurzfristiger, ungelernter Hilfen. Anstatt junge Erwachsene ein ganzes Jahr gesetzlich zu verpflichten, sollten wir bestehende freiwillige Dienste deutlich aufwerten. Eine faire monatliche Vergütung, kostenlose Mobilität im Nahverkehr sowie spürbare Vorteile bei der Studienplatzvergabe würden das Ehrenamt meiner Überzeugung nach viel nachhaltiger fördern. Deshalb setze ich auf echte Motivation statt auf staatliche Pflicht.",
+        "id": "b2-capstone-write-easy-2"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 1: Contribute to an online debate about a compulsory social year after school.",
+        "promptDe": "Schreiben Sie einen Forumsbeitrag zum Thema 'Pflichtjahr nach der Schule – sinnvoll oder nicht?'. Äußern Sie Ihre Meinung, nennen Sie ein Argument der Befürworter sowie einen Einwand und schlagen Sie eine Alternative vor.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-easy-p1",
+            "labelEn": "State clear stance on compulsory social service",
+            "keywordsDe": [
+              "pflichtjahr",
+              "pflichtdienst",
+              "skeptisch",
+              "überzeugt",
+              "meiner meinung"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-easy-p2",
+            "labelEn": "Weigh social cohesion against freedom/staffing reality",
+            "keywordsDe": [
+              "zusammenhalt",
+              "allerdings",
+              "fachkräfte",
+              "zwang",
+              "berufsfreiheit"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-easy-p3",
+            "labelEn": "Propose strengthening voluntary engagement instead",
+            "keywordsDe": [
+              "freiwillig",
+              "aufwerten",
+              "alternative",
+              "vergütung",
+              "ehrenamt"
+            ]
+          }
+        ],
+        "minWords": 100,
+        "maxWords": 175,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "deshalb",
+          "anstatt"
+        ],
+        "modelAnswerDe": "Ein verpflichtendes soziales Jahr nach dem Schulabschluss halte ich meiner Meinung nach für den falschen politischen Weg. Einerseits leuchtet der Gedanke ein, dass gemeinsame Erfahrungen in Pflegeheimen oder Umweltprojekten den gesellschaftlichen Zusammenhalt zwischen jungen Menschen stärken könnten. Andererseits widerspricht jeder staatliche Zwang der individuellen Berufsfreiheit, und soziale Einrichtungen brauchen dauerhaft ausgebildete Fachkräfte statt kurzfristiger, ungelernter Hilfen. Anstatt junge Erwachsene ein ganzes Jahr gesetzlich zu verpflichten, sollten wir bestehende freiwillige Dienste deutlich aufwerten. Eine faire monatliche Vergütung, kostenlose Mobilität im Nahverkehr sowie spürbare Vorteile bei der Studienplatzvergabe würden das Ehrenamt meiner Überzeugung nach viel nachhaltiger fördern. Deshalb setze ich auf echte Motivation statt auf staatliche Pflicht.",
+        "id": "b2-capstone-write-easy-3"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 1 · Strukturierter Forumsbeitrag",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 1: Write a structured forum contribution on car-free inner cities.",
+        "promptDe": "Verfassen Sie einen strukturierten Forumsbeitrag zum Thema 'Autofreie Innenstädte'. Erläutern Sie Chancen für Lebensqualität und Klima, gehen Sie auf Sorgen von Pendlern und Einzelhandel ein und entwickeln Sie tragfähige Lösungsansätze.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-intermediate-p1",
+            "labelEn": "Highlight urban quality of life and climate benefits",
+            "keywordsDe": [
+              "lebensqualität",
+              "klima",
+              "lärm",
+              "grünfläche",
+              "innenstadt"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-intermediate-p2",
+            "labelEn": "Address concerns of commuters and local shops",
+            "keywordsDe": [
+              "pendler",
+              "einzelhandel",
+              "umsatz",
+              "sorge",
+              "erreichbar"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-intermediate-p3",
+            "labelEn": "Present concrete solutions (transit, delivery windows, dialogue)",
+            "keywordsDe": [
+              "lösungsansatz",
+              "nahverkehr",
+              "liefer",
+              "parkplatz",
+              "ausbau"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "maxWords": 205,
+        "targetConnectors": [
+          "wenngleich",
+          "hingegen",
+          "sofern",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Die schrittweise Beruhigung unserer Innenstädte begrüße ich ausdrücklich, wenngleich eine solche verkehrspolitische Umstellung sehr sorgfältig und langfristig geplant werden muss. Auf der einen Seite gewinnen Stadtzentren enorm an Lebensqualität, weil schädliche Abgase und dauerhafter Lärm sinken und endlich wertvoller Platz für schattige Grünflächen, Bäume sowie sichere Wege für Fußgängerinnen entsteht. Auf der anderen Seite dürfen berechtigte Alltagssorgen nicht ignoriert werden: Pendler aus dem ländlichen Umland fürchten längere Arbeitswege, und der örtliche Einzelhandel sorgt sich verständlicherweise um sinkende Umsätze. Hingegen belegen zahlreiche europäische Beispiele eindrucksvoll, dass Geschäfte langfristig profitieren, sofern ein praxisnaher Lösungsansatz konsequent umgesetzt wird. Dazu gehören der zügige Ausbau des öffentlichen Nahverkehrs im Viertelstundentakt, barrierefreie Parkplätze am Stadtrand sowie verlässliche Lieferfenster am frühen Vormittag. Deshalb gelingt die Verkehrswende nur im offenen Dialog mit allen Beteiligten.",
+        "id": "b2-capstone-write-intermediate-1"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 1 · Strukturierter Forumsbeitrag",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 1: Write a structured forum contribution on car-free inner cities.",
+        "promptDe": "Verfassen Sie einen strukturierten Forumsbeitrag zum Thema 'Autofreie Innenstädte'. Erläutern Sie Chancen für Lebensqualität und Klima, gehen Sie auf Sorgen von Pendlern und Einzelhandel ein und entwickeln Sie tragfähige Lösungsansätze.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-intermediate-p1",
+            "labelEn": "Highlight urban quality of life and climate benefits",
+            "keywordsDe": [
+              "lebensqualität",
+              "klima",
+              "lärm",
+              "grünfläche",
+              "innenstadt"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-intermediate-p2",
+            "labelEn": "Address concerns of commuters and local shops",
+            "keywordsDe": [
+              "pendler",
+              "einzelhandel",
+              "umsatz",
+              "sorge",
+              "erreichbar"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-intermediate-p3",
+            "labelEn": "Present concrete solutions (transit, delivery windows, dialogue)",
+            "keywordsDe": [
+              "lösungsansatz",
+              "nahverkehr",
+              "liefer",
+              "parkplatz",
+              "ausbau"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "maxWords": 205,
+        "targetConnectors": [
+          "wenngleich",
+          "hingegen",
+          "sofern",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Die schrittweise Beruhigung unserer Innenstädte begrüße ich ausdrücklich, wenngleich eine solche verkehrspolitische Umstellung sehr sorgfältig und langfristig geplant werden muss. Auf der einen Seite gewinnen Stadtzentren enorm an Lebensqualität, weil schädliche Abgase und dauerhafter Lärm sinken und endlich wertvoller Platz für schattige Grünflächen, Bäume sowie sichere Wege für Fußgängerinnen entsteht. Auf der anderen Seite dürfen berechtigte Alltagssorgen nicht ignoriert werden: Pendler aus dem ländlichen Umland fürchten längere Arbeitswege, und der örtliche Einzelhandel sorgt sich verständlicherweise um sinkende Umsätze. Hingegen belegen zahlreiche europäische Beispiele eindrucksvoll, dass Geschäfte langfristig profitieren, sofern ein praxisnaher Lösungsansatz konsequent umgesetzt wird. Dazu gehören der zügige Ausbau des öffentlichen Nahverkehrs im Viertelstundentakt, barrierefreie Parkplätze am Stadtrand sowie verlässliche Lieferfenster am frühen Vormittag. Deshalb gelingt die Verkehrswende nur im offenen Dialog mit allen Beteiligten.",
+        "id": "b2-capstone-write-intermediate-2"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 1 · Strukturierter Forumsbeitrag",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 1: Write a structured forum contribution on car-free inner cities.",
+        "promptDe": "Verfassen Sie einen strukturierten Forumsbeitrag zum Thema 'Autofreie Innenstädte'. Erläutern Sie Chancen für Lebensqualität und Klima, gehen Sie auf Sorgen von Pendlern und Einzelhandel ein und entwickeln Sie tragfähige Lösungsansätze.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-intermediate-p1",
+            "labelEn": "Highlight urban quality of life and climate benefits",
+            "keywordsDe": [
+              "lebensqualität",
+              "klima",
+              "lärm",
+              "grünfläche",
+              "innenstadt"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-intermediate-p2",
+            "labelEn": "Address concerns of commuters and local shops",
+            "keywordsDe": [
+              "pendler",
+              "einzelhandel",
+              "umsatz",
+              "sorge",
+              "erreichbar"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-intermediate-p3",
+            "labelEn": "Present concrete solutions (transit, delivery windows, dialogue)",
+            "keywordsDe": [
+              "lösungsansatz",
+              "nahverkehr",
+              "liefer",
+              "parkplatz",
+              "ausbau"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "maxWords": 205,
+        "targetConnectors": [
+          "wenngleich",
+          "hingegen",
+          "sofern",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Die schrittweise Beruhigung unserer Innenstädte begrüße ich ausdrücklich, wenngleich eine solche verkehrspolitische Umstellung sehr sorgfältig und langfristig geplant werden muss. Auf der einen Seite gewinnen Stadtzentren enorm an Lebensqualität, weil schädliche Abgase und dauerhafter Lärm sinken und endlich wertvoller Platz für schattige Grünflächen, Bäume sowie sichere Wege für Fußgängerinnen entsteht. Auf der anderen Seite dürfen berechtigte Alltagssorgen nicht ignoriert werden: Pendler aus dem ländlichen Umland fürchten längere Arbeitswege, und der örtliche Einzelhandel sorgt sich verständlicherweise um sinkende Umsätze. Hingegen belegen zahlreiche europäische Beispiele eindrucksvoll, dass Geschäfte langfristig profitieren, sofern ein praxisnaher Lösungsansatz konsequent umgesetzt wird. Dazu gehören der zügige Ausbau des öffentlichen Nahverkehrs im Viertelstundentakt, barrierefreie Parkplätze am Stadtrand sowie verlässliche Lieferfenster am frühen Vormittag. Deshalb gelingt die Verkehrswende nur im offenen Dialog mit allen Beteiligten.",
+        "id": "b2-capstone-write-intermediate-3"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 2 · Formelle Beschwerde",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 2: Write a formal complaint to a digital language & exam-prep platform after prolonged outages, wrong billing, and ignored support tickets.",
+        "promptDe": "Schreiben Sie eine formelle Beschwerde an den Kundenservice bzw. die Geschäftsleitung eines Online-Bildungsanbieters. Beschreiben Sie technische Ausfälle vor Ihrer Prüfung und eine fehlerhafte Abrechnung, kritisieren Sie fehlende Antworten als Zumutung und fordern Sie Abhilfe sowie Erstattung bis zu einer Frist.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-hard-p1",
+            "labelEn": "Detail technical outages and billing discrepancy",
+            "keywordsDe": [
+              "ausfall",
+              "ausfälle",
+              "zugang",
+              "abbuchung",
+              "fehlerhaft"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-hard-p2",
+            "labelEn": "Describe ignored emails and impact before exam",
+            "keywordsDe": [
+              "zumutung",
+              "antwort",
+              "prüfung",
+              "unbeantwortet",
+              "vorbereitung"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-hard-p3",
+            "labelEn": "Demand immediate remedy, statement, and refund by deadline",
+            "keywordsDe": [
+              "abhilfe",
+              "stellungnahme",
+              "erstattung",
+              "frist",
+              "rechtlich"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 230,
+        "targetConnectors": [
+          "obwohl",
+          "infolge",
+          "darüber hinaus",
+          "ungeachtet"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren der Geschäftsleitung, hiermit erhebe ich eine förmliche Beschwerde gegen den unhaltbaren technischen Zustand und die fehlerhafte Abrechnung Ihres B2-Prüfungskurses unter meiner Kundennummer KM-9142. Obwohl ich die vereinbarte Jahresgebühr bereits vollständig überwiesen hatte, blieb mein persönlicher Zugang infolge wiederholter Serverausfälle in den vergangenen drei Wochen fast täglich blockiert, sodass eine strukturierte Vorbereitung auf meine bevorstehende Prüfung unmöglich war. Darüber hinaus wurde mir Anfang des Monats ohne rechtliche Grundlage ein zweiter Monatsbetrag fehlerhaft von meinem Konto abgebucht. Ungeachtet dreier höflicher schriftlicher Nachfragen blieben sämtliche Nachrichten über zwei Wochen lang völlig unbeantwortet, was angesichts der ausdrücklich beworbenen Supportgarantie eine echte Zumutung darstellt. Ich fordere Sie daher nachdrücklich auf, bis spätestens zum kommenden Freitag für dauerhafte technische Abhilfe zu sorgen, mir den zu viel berechneten Betrag umgehend zu erstatten und eine verbindliche schriftliche Stellungnahme abzugeben. Sollte diese Frist fruchtlos verstreichen, behalte ich mir weitere rechtliche Schritte ausdrücklich vor.",
+        "id": "b2-capstone-write-hard-1"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 2 · Formelle Beschwerde",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 2: Write a formal complaint to a digital language & exam-prep platform after prolonged outages, wrong billing, and ignored support tickets.",
+        "promptDe": "Schreiben Sie eine formelle Beschwerde an den Kundenservice bzw. die Geschäftsleitung eines Online-Bildungsanbieters. Beschreiben Sie technische Ausfälle vor Ihrer Prüfung und eine fehlerhafte Abrechnung, kritisieren Sie fehlende Antworten als Zumutung und fordern Sie Abhilfe sowie Erstattung bis zu einer Frist.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-hard-p1",
+            "labelEn": "Detail technical outages and billing discrepancy",
+            "keywordsDe": [
+              "ausfall",
+              "ausfälle",
+              "zugang",
+              "abbuchung",
+              "fehlerhaft"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-hard-p2",
+            "labelEn": "Describe ignored emails and impact before exam",
+            "keywordsDe": [
+              "zumutung",
+              "antwort",
+              "prüfung",
+              "unbeantwortet",
+              "vorbereitung"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-hard-p3",
+            "labelEn": "Demand immediate remedy, statement, and refund by deadline",
+            "keywordsDe": [
+              "abhilfe",
+              "stellungnahme",
+              "erstattung",
+              "frist",
+              "rechtlich"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 230,
+        "targetConnectors": [
+          "obwohl",
+          "infolge",
+          "darüber hinaus",
+          "ungeachtet"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren der Geschäftsleitung, hiermit erhebe ich eine förmliche Beschwerde gegen den unhaltbaren technischen Zustand und die fehlerhafte Abrechnung Ihres B2-Prüfungskurses unter meiner Kundennummer KM-9142. Obwohl ich die vereinbarte Jahresgebühr bereits vollständig überwiesen hatte, blieb mein persönlicher Zugang infolge wiederholter Serverausfälle in den vergangenen drei Wochen fast täglich blockiert, sodass eine strukturierte Vorbereitung auf meine bevorstehende Prüfung unmöglich war. Darüber hinaus wurde mir Anfang des Monats ohne rechtliche Grundlage ein zweiter Monatsbetrag fehlerhaft von meinem Konto abgebucht. Ungeachtet dreier höflicher schriftlicher Nachfragen blieben sämtliche Nachrichten über zwei Wochen lang völlig unbeantwortet, was angesichts der ausdrücklich beworbenen Supportgarantie eine echte Zumutung darstellt. Ich fordere Sie daher nachdrücklich auf, bis spätestens zum kommenden Freitag für dauerhafte technische Abhilfe zu sorgen, mir den zu viel berechneten Betrag umgehend zu erstatten und eine verbindliche schriftliche Stellungnahme abzugeben. Sollte diese Frist fruchtlos verstreichen, behalte ich mir weitere rechtliche Schritte ausdrücklich vor.",
+        "id": "b2-capstone-write-hard-2"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 2 · Formelle Beschwerde",
+        "scenarioEn": "Goethe B2 Mock Exam Teil 2: Write a formal complaint to a digital language & exam-prep platform after prolonged outages, wrong billing, and ignored support tickets.",
+        "promptDe": "Schreiben Sie eine formelle Beschwerde an den Kundenservice bzw. die Geschäftsleitung eines Online-Bildungsanbieters. Beschreiben Sie technische Ausfälle vor Ihrer Prüfung und eine fehlerhafte Abrechnung, kritisieren Sie fehlende Antworten als Zumutung und fordern Sie Abhilfe sowie Erstattung bis zu einer Frist.",
+        "requiredPoints": [
+          {
+            "id": "b2-capstone-w-hard-p1",
+            "labelEn": "Detail technical outages and billing discrepancy",
+            "keywordsDe": [
+              "ausfall",
+              "ausfälle",
+              "zugang",
+              "abbuchung",
+              "fehlerhaft"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-hard-p2",
+            "labelEn": "Describe ignored emails and impact before exam",
+            "keywordsDe": [
+              "zumutung",
+              "antwort",
+              "prüfung",
+              "unbeantwortet",
+              "vorbereitung"
+            ]
+          },
+          {
+            "id": "b2-capstone-w-hard-p3",
+            "labelEn": "Demand immediate remedy, statement, and refund by deadline",
+            "keywordsDe": [
+              "abhilfe",
+              "stellungnahme",
+              "erstattung",
+              "frist",
+              "rechtlich"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 230,
+        "targetConnectors": [
+          "obwohl",
+          "infolge",
+          "darüber hinaus",
+          "ungeachtet"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren der Geschäftsleitung, hiermit erhebe ich eine förmliche Beschwerde gegen den unhaltbaren technischen Zustand und die fehlerhafte Abrechnung Ihres B2-Prüfungskurses unter meiner Kundennummer KM-9142. Obwohl ich die vereinbarte Jahresgebühr bereits vollständig überwiesen hatte, blieb mein persönlicher Zugang infolge wiederholter Serverausfälle in den vergangenen drei Wochen fast täglich blockiert, sodass eine strukturierte Vorbereitung auf meine bevorstehende Prüfung unmöglich war. Darüber hinaus wurde mir Anfang des Monats ohne rechtliche Grundlage ein zweiter Monatsbetrag fehlerhaft von meinem Konto abgebucht. Ungeachtet dreier höflicher schriftlicher Nachfragen blieben sämtliche Nachrichten über zwei Wochen lang völlig unbeantwortet, was angesichts der ausdrücklich beworbenen Supportgarantie eine echte Zumutung darstellt. Ich fordere Sie daher nachdrücklich auf, bis spätestens zum kommenden Freitag für dauerhafte technische Abhilfe zu sorgen, mir den zu viel berechneten Betrag umgehend zu erstatten und eine verbindliche schriftliche Stellungnahme abzugeben. Sollte diese Frist fruchtlos verstreichen, behalte ich mir weitere rechtliche Schritte ausdrücklich vor.",
+        "id": "b2-capstone-write-hard-3"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 1: Present pros and cons of flexible digital learning and hybrid work.",
+        "promptDe": "Halten Sie einen kurzen Prüfungsvortrag zum Thema 'Flexibles Lernen und Arbeiten im digitalen Wandel'. Stellen Sie Vorteile und Nachteile dar und formulieren Sie klare Rahmenbedingungen.",
+        "cueCards": [
+          "Chancen flexibler digitaler Formate nennen",
+          "Risiken für Konzentration und Austausch abwägen",
+          "Sinnvolle Rahmenbedingungen vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Stating benefits clearly",
+            "patternsDe": [
+              "flexib",
+              "einerseits",
+              "vorteil",
+              "zeitersparnis",
+              "ort"
+            ]
+          },
+          {
+            "labelEn": "Weighing social/focus risks",
+            "patternsDe": [
+              "andererseits",
+              "austausch",
+              "belastung",
+              "risiko",
+              "grenze"
+            ]
+          },
+          {
+            "labelEn": "Proposing framework conditions",
+            "patternsDe": [
+              "rahmenbedingung",
+              "regeln",
+              "meiner meinung",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 80,
+        "modelTranscriptDe": "In meinem Prüfungsvortrag möchte ich heute die Chancen und Grenzen flexibler digitaler Lern- und Arbeitsformen darstellen. Einerseits besteht ein klarer Vorteil in der enormen Zeitersparnis im Alltag, weil Menschen ortsunabhängig lernen und Beruf sowie Familie deutlich besser verbinden können. Andererseits bergen rein digitale Abläufe das Risiko, dass persönlicher Austausch fehlt und klare Grenzen zwischen Leistung und Freizeit verschwimmen. Meiner Meinung nach sind deshalb verlässliche Rahmenbedingungen unverzichtbar: Feste Erholungszeiten und regelmäßige Präsenztreffen sorgen dafür, dass Flexibilität wirklich allen dauerhaft nutzt.",
+        "partnerQuestionDe": "Was hilft Ihnen persönlich am besten, beim Lernen zu Hause motiviert und konzentriert zu bleiben?",
+        "id": "b2-capstone-speak-easy-1"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 1: Present pros and cons of flexible digital learning and hybrid work.",
+        "promptDe": "Halten Sie einen kurzen Prüfungsvortrag zum Thema 'Flexibles Lernen und Arbeiten im digitalen Wandel'. Stellen Sie Vorteile und Nachteile dar und formulieren Sie klare Rahmenbedingungen.",
+        "cueCards": [
+          "Chancen flexibler digitaler Formate nennen",
+          "Risiken für Konzentration und Austausch abwägen",
+          "Sinnvolle Rahmenbedingungen vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Stating benefits clearly",
+            "patternsDe": [
+              "flexib",
+              "einerseits",
+              "vorteil",
+              "zeitersparnis",
+              "ort"
+            ]
+          },
+          {
+            "labelEn": "Weighing social/focus risks",
+            "patternsDe": [
+              "andererseits",
+              "austausch",
+              "belastung",
+              "risiko",
+              "grenze"
+            ]
+          },
+          {
+            "labelEn": "Proposing framework conditions",
+            "patternsDe": [
+              "rahmenbedingung",
+              "regeln",
+              "meiner meinung",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 80,
+        "modelTranscriptDe": "In meinem Prüfungsvortrag möchte ich heute die Chancen und Grenzen flexibler digitaler Lern- und Arbeitsformen darstellen. Einerseits besteht ein klarer Vorteil in der enormen Zeitersparnis im Alltag, weil Menschen ortsunabhängig lernen und Beruf sowie Familie deutlich besser verbinden können. Andererseits bergen rein digitale Abläufe das Risiko, dass persönlicher Austausch fehlt und klare Grenzen zwischen Leistung und Freizeit verschwimmen. Meiner Meinung nach sind deshalb verlässliche Rahmenbedingungen unverzichtbar: Feste Erholungszeiten und regelmäßige Präsenztreffen sorgen dafür, dass Flexibilität wirklich allen dauerhaft nutzt.",
+        "partnerQuestionDe": "Was hilft Ihnen persönlich am besten, beim Lernen zu Hause motiviert und konzentriert zu bleiben?",
+        "id": "b2-capstone-speak-easy-2"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 1: Present pros and cons of flexible digital learning and hybrid work.",
+        "promptDe": "Halten Sie einen kurzen Prüfungsvortrag zum Thema 'Flexibles Lernen und Arbeiten im digitalen Wandel'. Stellen Sie Vorteile und Nachteile dar und formulieren Sie klare Rahmenbedingungen.",
+        "cueCards": [
+          "Chancen flexibler digitaler Formate nennen",
+          "Risiken für Konzentration und Austausch abwägen",
+          "Sinnvolle Rahmenbedingungen vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Stating benefits clearly",
+            "patternsDe": [
+              "flexib",
+              "einerseits",
+              "vorteil",
+              "zeitersparnis",
+              "ort"
+            ]
+          },
+          {
+            "labelEn": "Weighing social/focus risks",
+            "patternsDe": [
+              "andererseits",
+              "austausch",
+              "belastung",
+              "risiko",
+              "grenze"
+            ]
+          },
+          {
+            "labelEn": "Proposing framework conditions",
+            "patternsDe": [
+              "rahmenbedingung",
+              "regeln",
+              "meiner meinung",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 80,
+        "modelTranscriptDe": "In meinem Prüfungsvortrag möchte ich heute die Chancen und Grenzen flexibler digitaler Lern- und Arbeitsformen darstellen. Einerseits besteht ein klarer Vorteil in der enormen Zeitersparnis im Alltag, weil Menschen ortsunabhängig lernen und Beruf sowie Familie deutlich besser verbinden können. Andererseits bergen rein digitale Abläufe das Risiko, dass persönlicher Austausch fehlt und klare Grenzen zwischen Leistung und Freizeit verschwimmen. Meiner Meinung nach sind deshalb verlässliche Rahmenbedingungen unverzichtbar: Feste Erholungszeiten und regelmäßige Präsenztreffen sorgen dafür, dass Flexibilität wirklich allen dauerhaft nutzt.",
+        "partnerQuestionDe": "Was hilft Ihnen persönlich am besten, beim Lernen zu Hause motiviert und konzentriert zu bleiben?",
+        "id": "b2-capstone-speak-easy-3"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 1: Present practical solutions for sustainable mobility and accessible healthcare in changing cities.",
+        "promptDe": "Präsentieren Sie das Thema 'Lebenswerte Städte der Zukunft'. Erläutern Sie Herausforderungen bei Mobilität und wohnortnaher Gesundheitsversorgung und wägen Sie zwei Lösungsansätze ab.",
+        "cueCards": [
+          "Aktuelle Herausforderungen moderner Städte beschreiben",
+          "Zwei Lösungsansätze vergleichen und abwägen",
+          "Ein konkretes Gesamtkonzept empfehlen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Framing urban challenges",
+            "patternsDe": [
+              "stadt",
+              "demografisch",
+              "verkehr",
+              "versorgung",
+              "angesichts"
+            ]
+          },
+          {
+            "labelEn": "Weighing two solutions",
+            "patternsDe": [
+              "lösungsansatz",
+              "abwägen",
+              "nahverkehr",
+              "telemedizin",
+              "während"
+            ]
+          },
+          {
+            "labelEn": "Recommending integrated concept",
+            "patternsDe": [
+              "meiner meinung",
+              "kombinier",
+              "zukunft",
+              "unverzichtbar"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Heute beleuchte ich, wie große Städte angesichts des Klimawandels und demografischer Veränderungen langfristig lebenswert bleiben können. Zuerst stehen viele Kommunen vor der doppelten Aufgabe, einerseits ruhigere, emissionsarme Straßen zu schaffen und andererseits eine gute, wohnortnahe ärztliche Versorgung für ältere Bewohnerinnen zu sichern. Wenn wir zwei konkrete Lösungsansätze abwägen, entlastet ein dichter öffentlicher Nahverkehr Berufspendler sofort, während digitale Angebote wie die Videosprechstunde kurze Routinewege zum Arzt spürbar ersetzen können. Meiner Meinung nach sind beide Bausteine für moderne Kommunen unverzichtbar und müssen deshalb klug kombiniert werden, damit gerade Viertel am Stadtrand nicht abgehängt bleiben.",
+        "partnerQuestionDe": "Welcher Bereich sollte in Ihrer Heimatstadt zuerst modernisiert werden: der Nahverkehr oder die Gesundheitsversorgung?",
+        "id": "b2-capstone-speak-intermediate-1"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 1: Present practical solutions for sustainable mobility and accessible healthcare in changing cities.",
+        "promptDe": "Präsentieren Sie das Thema 'Lebenswerte Städte der Zukunft'. Erläutern Sie Herausforderungen bei Mobilität und wohnortnaher Gesundheitsversorgung und wägen Sie zwei Lösungsansätze ab.",
+        "cueCards": [
+          "Aktuelle Herausforderungen moderner Städte beschreiben",
+          "Zwei Lösungsansätze vergleichen und abwägen",
+          "Ein konkretes Gesamtkonzept empfehlen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Framing urban challenges",
+            "patternsDe": [
+              "stadt",
+              "demografisch",
+              "verkehr",
+              "versorgung",
+              "angesichts"
+            ]
+          },
+          {
+            "labelEn": "Weighing two solutions",
+            "patternsDe": [
+              "lösungsansatz",
+              "abwägen",
+              "nahverkehr",
+              "telemedizin",
+              "während"
+            ]
+          },
+          {
+            "labelEn": "Recommending integrated concept",
+            "patternsDe": [
+              "meiner meinung",
+              "kombinier",
+              "zukunft",
+              "unverzichtbar"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Heute beleuchte ich, wie große Städte angesichts des Klimawandels und demografischer Veränderungen langfristig lebenswert bleiben können. Zuerst stehen viele Kommunen vor der doppelten Aufgabe, einerseits ruhigere, emissionsarme Straßen zu schaffen und andererseits eine gute, wohnortnahe ärztliche Versorgung für ältere Bewohnerinnen zu sichern. Wenn wir zwei konkrete Lösungsansätze abwägen, entlastet ein dichter öffentlicher Nahverkehr Berufspendler sofort, während digitale Angebote wie die Videosprechstunde kurze Routinewege zum Arzt spürbar ersetzen können. Meiner Meinung nach sind beide Bausteine für moderne Kommunen unverzichtbar und müssen deshalb klug kombiniert werden, damit gerade Viertel am Stadtrand nicht abgehängt bleiben.",
+        "partnerQuestionDe": "Welcher Bereich sollte in Ihrer Heimatstadt zuerst modernisiert werden: der Nahverkehr oder die Gesundheitsversorgung?",
+        "id": "b2-capstone-speak-intermediate-2"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 1: Present practical solutions for sustainable mobility and accessible healthcare in changing cities.",
+        "promptDe": "Präsentieren Sie das Thema 'Lebenswerte Städte der Zukunft'. Erläutern Sie Herausforderungen bei Mobilität und wohnortnaher Gesundheitsversorgung und wägen Sie zwei Lösungsansätze ab.",
+        "cueCards": [
+          "Aktuelle Herausforderungen moderner Städte beschreiben",
+          "Zwei Lösungsansätze vergleichen und abwägen",
+          "Ein konkretes Gesamtkonzept empfehlen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Framing urban challenges",
+            "patternsDe": [
+              "stadt",
+              "demografisch",
+              "verkehr",
+              "versorgung",
+              "angesichts"
+            ]
+          },
+          {
+            "labelEn": "Weighing two solutions",
+            "patternsDe": [
+              "lösungsansatz",
+              "abwägen",
+              "nahverkehr",
+              "telemedizin",
+              "während"
+            ]
+          },
+          {
+            "labelEn": "Recommending integrated concept",
+            "patternsDe": [
+              "meiner meinung",
+              "kombinier",
+              "zukunft",
+              "unverzichtbar"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Heute beleuchte ich, wie große Städte angesichts des Klimawandels und demografischer Veränderungen langfristig lebenswert bleiben können. Zuerst stehen viele Kommunen vor der doppelten Aufgabe, einerseits ruhigere, emissionsarme Straßen zu schaffen und andererseits eine gute, wohnortnahe ärztliche Versorgung für ältere Bewohnerinnen zu sichern. Wenn wir zwei konkrete Lösungsansätze abwägen, entlastet ein dichter öffentlicher Nahverkehr Berufspendler sofort, während digitale Angebote wie die Videosprechstunde kurze Routinewege zum Arzt spürbar ersetzen können. Meiner Meinung nach sind beide Bausteine für moderne Kommunen unverzichtbar und müssen deshalb klug kombiniert werden, damit gerade Viertel am Stadtrand nicht abgehängt bleiben.",
+        "partnerQuestionDe": "Welcher Bereich sollte in Ihrer Heimatstadt zuerst modernisiert werden: der Nahverkehr oder die Gesundheitsversorgung?",
+        "id": "b2-capstone-speak-intermediate-3"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Prüfungsdebatte",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 2: Structured debate on regulating artificial intelligence across work, media, and healthcare.",
+        "promptDe": "Führen Sie eine strukturierte Prüfungsdebatte zu der Frage: 'Brauchen wir strengere gesetzliche Regeln für Künstliche Intelligenz in Beruf, Medien und Medizin?' Wägen Sie Innovationskraft gegen Grundrechtsschutz ab.",
+        "cueCards": [
+          "Innovationschancen in Wirtschaft und Klinik anerkennen",
+          "Risiken wie Desinformation, Verzerrung und Jobdruck benennen",
+          "Konkrete Leitplanken ohne Innovationsblockade vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Acknowledging innovation benefits",
+            "patternsDe": [
+              "innovation",
+              "effizienz",
+              "medizin",
+              "wenngleich",
+              "chance"
+            ]
+          },
+          {
+            "labelEn": "Critiquing rights & media risks",
+            "patternsDe": [
+              "falschmeldung",
+              "daten",
+              "benachteilig",
+              "arbeitsmarkt",
+              "allerdings"
+            ]
+          },
+          {
+            "labelEn": "Proposing smart regulation",
+            "patternsDe": [
+              "rahmenbedingung",
+              "transparenz",
+              "kontrolle",
+              "meiner meinung",
+              "abwägen"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Bei der Regulierung Künstlicher Intelligenz müssen wir wirtschaftliche Innovationskraft und den wirksamen Schutz unserer demokratischen Grundrechte stets sorgfältig gegeneinander abwägen. Wenngleich moderne Algorithmen in der klinischen Medizin deutlich frühere Diagnosen ermöglichen und im Büroalltag lästige Routine effizient abnehmen, dürfen wir die gesellschaftlichen Schattenseiten keinesfalls verharmlosen. Allerdings zeigen gezielt manipulierte Falschmeldungen, undurchsichtige automatische Personalentscheidungen am Arbeitsmarkt und einseitig verzerrte Patientendaten deutlich, dass freiwillige Selbstverpflichtungen großer Konzerne nicht genügen. Meiner Meinung nach verhindern klare gesetzliche Rahmenbedingungen keineswegs den technischen Fortschritt, sondern schaffen erst das nötige öffentliche Vertrauen in der Bevölkerung. Unverzichtbar sind deshalb verbindliche Kennzeichnungspflichten, wirksame Umschulungsprogramme sowie menschliche Kontrolle bei allen folgenreichen Entscheidungen.",
+        "partnerQuestionDe": "Könnte eine strenge europäische Regulierung Unternehmen im globalen Wettbewerb benachteiligen, oder wird Vertrauen selbst zum Standortvorteil?",
+        "id": "b2-capstone-speak-hard-1"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Prüfungsdebatte",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 2: Structured debate on regulating artificial intelligence across work, media, and healthcare.",
+        "promptDe": "Führen Sie eine strukturierte Prüfungsdebatte zu der Frage: 'Brauchen wir strengere gesetzliche Regeln für Künstliche Intelligenz in Beruf, Medien und Medizin?' Wägen Sie Innovationskraft gegen Grundrechtsschutz ab.",
+        "cueCards": [
+          "Innovationschancen in Wirtschaft und Klinik anerkennen",
+          "Risiken wie Desinformation, Verzerrung und Jobdruck benennen",
+          "Konkrete Leitplanken ohne Innovationsblockade vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Acknowledging innovation benefits",
+            "patternsDe": [
+              "innovation",
+              "effizienz",
+              "medizin",
+              "wenngleich",
+              "chance"
+            ]
+          },
+          {
+            "labelEn": "Critiquing rights & media risks",
+            "patternsDe": [
+              "falschmeldung",
+              "daten",
+              "benachteilig",
+              "arbeitsmarkt",
+              "allerdings"
+            ]
+          },
+          {
+            "labelEn": "Proposing smart regulation",
+            "patternsDe": [
+              "rahmenbedingung",
+              "transparenz",
+              "kontrolle",
+              "meiner meinung",
+              "abwägen"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Bei der Regulierung Künstlicher Intelligenz müssen wir wirtschaftliche Innovationskraft und den wirksamen Schutz unserer demokratischen Grundrechte stets sorgfältig gegeneinander abwägen. Wenngleich moderne Algorithmen in der klinischen Medizin deutlich frühere Diagnosen ermöglichen und im Büroalltag lästige Routine effizient abnehmen, dürfen wir die gesellschaftlichen Schattenseiten keinesfalls verharmlosen. Allerdings zeigen gezielt manipulierte Falschmeldungen, undurchsichtige automatische Personalentscheidungen am Arbeitsmarkt und einseitig verzerrte Patientendaten deutlich, dass freiwillige Selbstverpflichtungen großer Konzerne nicht genügen. Meiner Meinung nach verhindern klare gesetzliche Rahmenbedingungen keineswegs den technischen Fortschritt, sondern schaffen erst das nötige öffentliche Vertrauen in der Bevölkerung. Unverzichtbar sind deshalb verbindliche Kennzeichnungspflichten, wirksame Umschulungsprogramme sowie menschliche Kontrolle bei allen folgenreichen Entscheidungen.",
+        "partnerQuestionDe": "Könnte eine strenge europäische Regulierung Unternehmen im globalen Wettbewerb benachteiligen, oder wird Vertrauen selbst zum Standortvorteil?",
+        "id": "b2-capstone-speak-hard-2"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Prüfungsdebatte",
+        "scenarioEn": "Goethe B2 Mock Exam Sprechen Teil 2: Structured debate on regulating artificial intelligence across work, media, and healthcare.",
+        "promptDe": "Führen Sie eine strukturierte Prüfungsdebatte zu der Frage: 'Brauchen wir strengere gesetzliche Regeln für Künstliche Intelligenz in Beruf, Medien und Medizin?' Wägen Sie Innovationskraft gegen Grundrechtsschutz ab.",
+        "cueCards": [
+          "Innovationschancen in Wirtschaft und Klinik anerkennen",
+          "Risiken wie Desinformation, Verzerrung und Jobdruck benennen",
+          "Konkrete Leitplanken ohne Innovationsblockade vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Acknowledging innovation benefits",
+            "patternsDe": [
+              "innovation",
+              "effizienz",
+              "medizin",
+              "wenngleich",
+              "chance"
+            ]
+          },
+          {
+            "labelEn": "Critiquing rights & media risks",
+            "patternsDe": [
+              "falschmeldung",
+              "daten",
+              "benachteilig",
+              "arbeitsmarkt",
+              "allerdings"
+            ]
+          },
+          {
+            "labelEn": "Proposing smart regulation",
+            "patternsDe": [
+              "rahmenbedingung",
+              "transparenz",
+              "kontrolle",
+              "meiner meinung",
+              "abwägen"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Bei der Regulierung Künstlicher Intelligenz müssen wir wirtschaftliche Innovationskraft und den wirksamen Schutz unserer demokratischen Grundrechte stets sorgfältig gegeneinander abwägen. Wenngleich moderne Algorithmen in der klinischen Medizin deutlich frühere Diagnosen ermöglichen und im Büroalltag lästige Routine effizient abnehmen, dürfen wir die gesellschaftlichen Schattenseiten keinesfalls verharmlosen. Allerdings zeigen gezielt manipulierte Falschmeldungen, undurchsichtige automatische Personalentscheidungen am Arbeitsmarkt und einseitig verzerrte Patientendaten deutlich, dass freiwillige Selbstverpflichtungen großer Konzerne nicht genügen. Meiner Meinung nach verhindern klare gesetzliche Rahmenbedingungen keineswegs den technischen Fortschritt, sondern schaffen erst das nötige öffentliche Vertrauen in der Bevölkerung. Unverzichtbar sind deshalb verbindliche Kennzeichnungspflichten, wirksame Umschulungsprogramme sowie menschliche Kontrolle bei allen folgenreichen Entscheidungen.",
+        "partnerQuestionDe": "Könnte eine strenge europäische Regulierung Unternehmen im globalen Wettbewerb benachteiligen, oder wird Vertrauen selbst zum Standortvorteil?",
+        "id": "b2-capstone-speak-hard-3"
+      }
+    ]
+  }
+}

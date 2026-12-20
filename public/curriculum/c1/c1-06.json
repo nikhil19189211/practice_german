@@ -1,0 +1,2126 @@
+{
+  "id": "c1-06",
+  "level": "C1",
+  "kind": "topic",
+  "order": 11,
+  "titleDe": "Recht, Medienmacht & Demokratie",
+  "titleEn": "Law, Media Power & Democracy",
+  "description": "Platform regulation, judicial independence, and disinformation resilience.",
+  "goetheFocus": "Objective source synthesis & nuanced counter-argumentation",
+  "vocab": [
+    {
+      "id": "c1-06-v1",
+      "article": "die",
+      "word": "Instanz",
+      "plural": "die Instanzen",
+      "partOfSpeech": "Nomen",
+      "english": "judicial instance, authority",
+      "exampleDe": "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.",
+      "exampleEn": "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+      "clozeDe": "Nach dem Urteil des Landgerichts riefen die Kläger umgehend die nächsthöhere ___ an.",
+      "clozeAnswer": "Instanz"
+    },
+    {
+      "id": "c1-06-v2",
+      "article": "das",
+      "word": "Mandat",
+      "plural": "die Mandate",
+      "partOfSpeech": "Nomen",
+      "english": "mandate, political or institutional authority",
+      "exampleDe": "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+      "exampleEn": "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+      "clozeDe": "Die unabhängige Medienaufsicht erhielt ein klares gesetzliches ___, systemische Plattformrisiken zu prüfen.",
+      "clozeAnswer": "Mandat"
+    },
+    {
+      "id": "c1-06-v3",
+      "article": "die",
+      "word": "Sanktion",
+      "plural": "die Sanktionen",
+      "partOfSpeech": "Nomen",
+      "english": "sanction, statutory penalty",
+      "exampleDe": "Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos.",
+      "exampleEn": "Without noticeable financial sanctions, transparency duties toward major tech corporations often remain ineffective.",
+      "clozeDe": "Bei wiederholter Missachtung gerichtlicher Löschfristen droht dem Netzwerkbetreiber eine empfindliche ___.",
+      "clozeAnswer": "Sanktion"
+    },
+    {
+      "id": "c1-06-v4",
+      "article": "das",
+      "word": "Narrativ",
+      "plural": "die Narrative",
+      "partOfSpeech": "Nomen",
+      "english": "narrative, framing storyline",
+      "exampleDe": "Koordinierte Desinformationskampagnen verbreiten emotionale Narrative, um Vertrauen in Wahlen zu erschüttern.",
+      "exampleEn": "Coordinated disinformation campaigns spread emotional narratives to shake trust in elections.",
+      "clozeDe": "Widerlegt ein Faktencheck bloß eine einzelne Zahl, bleibt das zugrunde liegende ___ oft dennoch wirksam.",
+      "clozeAnswer": "Narrativ"
+    },
+    {
+      "id": "c1-06-v5",
+      "article": "",
+      "word": "untergraben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to undermine, erode",
+      "exampleDe": "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.",
+      "exampleEn": "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+      "clozeDe": "Gezielte Falschmeldungen über Wahlhelfer sollen die Legitimität demokratischer Verfahren systematisch ___.",
+      "clozeAnswer": "untergraben"
+    },
+    {
+      "id": "c1-06-v6",
+      "article": "",
+      "word": "verifizieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to verify",
+      "exampleDe": "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.",
+      "exampleEn": "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+      "clozeDe": "Bei unklaren Eilmeldungen aus Krisengebieten lassen sich Augenzeugenvideos oft erst nach Stunden verlässlich ___.",
+      "clozeAnswer": "verifizieren"
+    },
+    {
+      "id": "c1-06-v7",
+      "article": "",
+      "word": "unantastbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "inviolable, sacrosanct",
+      "exampleDe": "Im Rechtsstaat bleibt die sachliche Unabhängigkeit der Gerichte gegenüber Weisungen der Exekutive unantastbar.",
+      "exampleEn": "In a state governed by the rule of law, the substantive independence of the courts from executive directives remains inviolable.",
+      "clozeDe": "Gemäß Verfassung gilt die Menschenwürde als höchster, rechtlich ___ Wert.",
+      "clozeAnswer": "unantastbar"
+    },
+    {
+      "id": "c1-06-v8",
+      "article": "",
+      "word": "Einspruch erheben",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to lodge an objection, appeal formally",
+      "exampleDe": "Nutzerinnen müssen die Möglichkeit haben, gegen gesperrte Beiträge schnell und kostenfrei Einspruch zu erheben.",
+      "exampleEn": "Users must have the possibility to appeal rapidly and free of charge against blocked posts.",
+      "clozeDe": "Gegen eine fehlerhafte Kontosperrung kann jeder Betroffene innerhalb von vierzehn Tagen schriftlich ___.",
+      "clozeAnswer": "Einspruch erheben"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c1-06-tr-e1",
+      "tier": "easy",
+      "english": "According to a recent study, purely factual corrections rarely reach the same audience as viral falsehoods.",
+      "acceptedAnswers": [
+        "Laut einer aktuellen Studie erreichen rein sachliche Richtigstellungen selten dasselbe Publikum wie virale Falschmeldungen.",
+        "Einer aktuellen Studie zufolge erreichen rein faktische Korrekturen selten das gleiche Publikum wie virale Falschmeldungen."
+      ],
+      "grammarHint": "Attribute the finding neutrally using 'Laut einer aktuellen Studie' or '... zufolge'.",
+      "keyGrammarPoint": "Objective source attribution"
+    },
+    {
+      "id": "c1-06-tr-e2",
+      "tier": "easy",
+      "english": "Although strict deletion deadlines accelerate moderation, they simultaneously risk overblocking legal opinions.",
+      "acceptedAnswers": [
+        "Zwar beschleunigen strenge Löschfristen die Moderation, jedoch riskieren sie zugleich eine Übersperrung legaler Meinungen.",
+        "Obwohl strenge Löschfristen die Moderation beschleunigen, bergen sie gleichzeitig das Risiko der Löschung zulässiger Meinungen."
+      ],
+      "grammarHint": "Balance concession and contrast with 'zwar ..., jedoch ...' or 'obwohl'.",
+      "keyGrammarPoint": "Balanced concession ('zwar ... jedoch')"
+    },
+    {
+      "id": "c1-06-tr-e3",
+      "tier": "easy",
+      "english": "In the view of constitutional scholars, judicial independence must be protected against political pressure.",
+      "acceptedAnswers": [
+        "Nach Auffassung von Verfassungsrechtlern muss die richterliche Unabhängigkeit vor politischem Druck geschützt werden.",
+        "Nach Ansicht von Verfassungsrechtlerinnen muss die Unabhängigkeit der Justiz gegen politischen Druck abgesichert werden."
+      ],
+      "grammarHint": "Use 'Nach Auffassung von + Dativ Plural' and modal passive ('muss ... geschützt werden').",
+      "keyGrammarPoint": "Neutral academic attribution + modal passive"
+    },
+    {
+      "id": "c1-06-tr-i1",
+      "tier": "intermediate",
+      "english": "Against this argument, it must be objected that private platforms lack democratic legitimacy for censorship decisions.",
+      "acceptedAnswers": [
+        "Dem ist entgegenzuhalten, dass privaten Plattformen für Zensurentscheidungen die demokratische Legitimation fehlt.",
+        "Diesem Argument ist entgegenzuhalten, dass private Plattformbetreiber keine demokratische Legitimation für Zensur besitzen."
+      ],
+      "grammarHint": "Introduce a formal counter-argument with 'Dem ist entgegenzuhalten, dass ...'.",
+      "keyGrammarPoint": "Nuanced counter-argumentation ('Dem ist entgegenzuhalten')"
+    },
+    {
+      "id": "c1-06-tr-i2",
+      "tier": "intermediate",
+      "english": "Whereas traditional newsrooms remain bound by press law, algorithmic feeds primarily reward emotional outrage.",
+      "acceptedAnswers": [
+        "Während klassische Redaktionen an das Presserecht gebunden bleiben, belohnen algorithmische Feeds vor allem emotionale Empörung.",
+        "Während traditionelle Redaktionen dem Presserecht unterliegen, begünstigen algorithmische Feeds in erster Linie emotionale Empörung."
+      ],
+      "grammarHint": "Set up an analytical contrast between two media logics with 'während'.",
+      "keyGrammarPoint": "Contrastive media synthesis ('während')"
+    },
+    {
+      "id": "c1-06-tr-i3",
+      "tier": "intermediate",
+      "english": "The report concedes that sanctions deter violations; nevertheless, preventive media literacy remains indispensable.",
+      "acceptedAnswers": [
+        "Der Bericht räumt ein, dass Sanktionen vor Verstößen abschrecken; gleichwohl bleibt präventive Medienkompetenz unverzichtbar.",
+        "Der Bericht gesteht zu, dass Sanktionen Regelverstöße eindämmen; dennoch bleibt vorbeugende Medienkompetenz unentbehrlich."
+      ],
+      "grammarHint": "Combine concessive 'einräumen' with the high-register adversative connector 'gleichwohl'.",
+      "keyGrammarPoint": "Concessive synthesis ('einräumen' + 'gleichwohl')"
+    },
+    {
+      "id": "c1-06-tr-h1",
+      "tier": "hard",
+      "english": "While proponents argue that binding oversight protects users, critics point out that vague definitions invite state abuse.",
+      "acceptedAnswers": [
+        "Während Befürworter argumentieren, verbindliche Aufsicht schütze Nutzer, verweisen Kritiker darauf, dass vage Definitionen staatlichem Missbrauch Vorschub leisten.",
+        "Während einerseits betont wird, eine verbindliche Aufsicht schütze die Nutzer, wenden Kritiker andererseits ein, unbestimmte Begriffe begünstigten staatlichen Missbrauch."
+      ],
+      "grammarHint": "Synthesize both sides neutrally in a single sentence with Konjunktiv I ('schütze', 'begünstigten').",
+      "keyGrammarPoint": "Dual-source synthesis with Konjunktiv I"
+    },
+    {
+      "id": "c1-06-tr-h2",
+      "tier": "hard",
+      "english": "Even though public broadcasting enjoys broad legal safeguards, its legitimacy still depends on demonstrable impartiality.",
+      "acceptedAnswers": [
+        "Wenngleich der öffentlich-rechtliche Rundfunk weitreichenden Rechtsschutz genießt, hängt seine Legitimität dennoch von nachweisbarer Unparteilichkeit ab.",
+        "Wenngleich der öffentlich-rechtliche Rundfunk umfassend rechtlich abgesichert ist, beruht seine Legitimität gleichwohl auf erkennbarer Überparteilichkeit."
+      ],
+      "grammarHint": "Use 'wenngleich' in the subordinate clause paired with 'dennoch' or 'gleichwohl' in the main clause.",
+      "keyGrammarPoint": "Concessive 'wenngleich' + nuanced qualification"
+    },
+    {
+      "id": "c1-06-tr-h3",
+      "tier": "hard",
+      "english": "Notwithstanding the urgency of curbing disinformation, freedom of expression must remain intact as the cornerstone of democracy.",
+      "acceptedAnswers": [
+        "Unbeschadet der Dringlichkeit, Desinformation einzudämmen, muss die Meinungsfreiheit als Grundpfeiler der Demokratie unangetastet bleiben.",
+        "Ungeachtet der Dringlichkeit, Desinformation zurückzudrängen, muss die Meinungsfreiheit als Fundament der Demokratie unantastbar bleiben."
+      ],
+      "grammarHint": "Open with the legal-register genitive preposition 'unbeschadet + Genitiv' plus extended infinitive.",
+      "keyGrammarPoint": "Juridical-academic synthesis ('unbeschadet + Genitiv')"
+    },
+    {
+      "id": "c1-06-tr-10",
+      "tier": "easy",
+      "english": "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+      "acceptedAnswers": [
+        "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können."
+      ],
+      "grammarHint": "Use \"die Instanz\" (Nomen).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v1"
+      ]
+    },
+    {
+      "id": "c1-06-tr-11",
+      "tier": "intermediate",
+      "english": "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+      "acceptedAnswers": [
+        "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden."
+      ],
+      "grammarHint": "Use \"das Mandat\" (Nomen).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v2"
+      ]
+    },
+    {
+      "id": "c1-06-tr-12",
+      "tier": "hard",
+      "english": "Without noticeable financial sanctions, transparency duties toward major tech corporations often remain ineffective.",
+      "acceptedAnswers": [
+        "Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos."
+      ],
+      "grammarHint": "Use \"die Sanktion\" (Nomen).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v3"
+      ]
+    },
+    {
+      "id": "c1-06-tr-13",
+      "tier": "easy",
+      "english": "Coordinated disinformation campaigns spread emotional narratives to shake trust in elections.",
+      "acceptedAnswers": [
+        "Koordinierte Desinformationskampagnen verbreiten emotionale Narrative, um Vertrauen in Wahlen zu erschüttern."
+      ],
+      "grammarHint": "Use \"das Narrativ\" (Nomen).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v4"
+      ]
+    },
+    {
+      "id": "c1-06-tr-14",
+      "tier": "intermediate",
+      "english": "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+      "acceptedAnswers": [
+        "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben."
+      ],
+      "grammarHint": "Use \"untergraben\" (Verb).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v5"
+      ]
+    },
+    {
+      "id": "c1-06-tr-15",
+      "tier": "hard",
+      "english": "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+      "acceptedAnswers": [
+        "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung."
+      ],
+      "grammarHint": "Use \"verifizieren\" (Verb).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v6"
+      ]
+    },
+    {
+      "id": "c1-06-tr-16",
+      "tier": "easy",
+      "english": "In a state governed by the rule of law, the substantive independence of the courts from executive directives remains inviolable.",
+      "acceptedAnswers": [
+        "Im Rechtsstaat bleibt die sachliche Unabhängigkeit der Gerichte gegenüber Weisungen der Exekutive unantastbar."
+      ],
+      "grammarHint": "Use \"unantastbar\" (Adjektiv).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v7"
+      ]
+    },
+    {
+      "id": "c1-06-tr-17",
+      "tier": "intermediate",
+      "english": "Users must have the possibility to appeal rapidly and free of charge against blocked posts.",
+      "acceptedAnswers": [
+        "Nutzerinnen müssen die Möglichkeit haben, gegen gesperrte Beiträge schnell und kostenfrei Einspruch zu erheben."
+      ],
+      "grammarHint": "Use \"Einspruch erheben\" (Ausdruck).",
+      "keyGrammarPoint": "Law, Media Power & Democracy",
+      "requiredVocabIds": [
+        "c1-06-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Medienrechts-Überblick",
+        "title": "Plattformregulierung zwischen Meinungsfreiheit und Sorgfaltspflicht",
+        "passage": "Soziale Netzwerke prägen heute maßgeblich, welche politischen Nachrichten Millionen Bürgerinnen wahrnehmen. Lange Zeit beanspruchten große Plattformkonzerne den Status rein technischer Vermittler, die für rechtswidrige Hassrede oder strafbare Betrügereien ihrer Nutzerschaft kaum haftbar seien. Mit neueren europäischen Regelwerken wie dem Gesetz über digitale Dienste verschiebt sich diese Logik deutlich: Sehr große Plattformen müssen nun systemische Risiken etwa für Wahlen prüfen, illegale Inhalte zügig entfernen und Transparenz über ihre Empfehlungsalgorithmen schaffen. Bei Verstößen drohen empfindliche finanzielle Sanktionen. Bürgerrechtsorganisationen begrüßen zwar stärkere Rechenschaftspflichten, mahnen jedoch vor voreiligem Overblocking. Fürchten Konzerne hohe Bußgelder, könnten sie aus Vorsicht auch scharfe, aber vollkommen legale Regierungskritik löschen. Entscheidend für demokratische Plattformregulierung sind daher verlässliche Einspruchsverfahren, bei denen Betroffene Sperrungen durch unabhängige Schlichtungsstellen überprüfen lassen können.",
+        "questions": [
+          {
+            "id": "c1-06-rd-e1",
+            "prompt": "How did major social platforms historically defend themselves against content liability?",
+            "options": [
+              "They claimed to be purely technical intermediaries not liable for illegal user posts.",
+              "They voluntarily submitted every post to state judges.",
+              "They refused to accept advertising revenue.",
+              "They operated exclusively as non-profit public utilities."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Lange Zeit beanspruchten große Plattformkonzerne den Status rein technischer Vermittler, die für rechtswidrige Hassrede oder strafbare Betrügereien ihrer Nutzerschaft kaum haftbar seien.",
+            "explanation": "Platforms relied on intermediary immunity to limit liability."
+          },
+          {
+            "id": "c1-06-rd-e2",
+            "prompt": "What core shift do recent European platform rules introduce?",
+            "options": [
+              "Banning political journalism on video networks",
+              "Requiring large platforms to assess systemic risks, remove illegal content promptly, and explain recommenders",
+              "Replacing algorithm feeds with chronological paper newsletters",
+              "Transferring ownership of private networks to ministries"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Sehr große Plattformen müssen nun systemische Risiken etwa für Wahlen prüfen, illegale Inhalte zügig entfernen und Transparenz über ihre Empfehlungsalgorithmen schaffen.",
+            "explanation": "New regulation imposes systemic risk audits, takedown duties, and algorithmic transparency."
+          },
+          {
+            "id": "c1-06-rd-e3",
+            "prompt": "Why do civil-rights advocates warn of 'overblocking'?",
+            "options": [
+              "Users might receive too many search results.",
+              "Small blogs could gain unfair market share.",
+              "Fearing heavy fines, platforms might delete lawful yet sharp criticism out of caution.",
+              "Independent courts could run out of server space."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Fürchten Konzerne hohe Bußgelder, könnten sie aus Vorsicht auch scharfe, aber vollkommen legale Regierungskritik löschen.",
+            "explanation": "Risk of high penalties incentivizes cautious deletion of protected speech."
+          },
+          {
+            "id": "c1-06-rd-e4",
+            "prompt": "What institutional safeguard does the conclusion identify as crucial?",
+            "options": [
+              "Eliminating fines for tech giants",
+              "Permitting anonymous mass reporting without review",
+              "Delegating appeals solely to automated chatbots",
+              "Reliable appeal mechanisms allowing independent dispute bodies to review removals"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Entscheidend für demokratische Plattformregulierung sind daher verlässliche Einspruchsverfahren, bei denen Betroffene Sperrungen durch unabhängige Schlichtungsstellen überprüfen lassen können.",
+            "explanation": "Independent appeal and redress channels protect legal expression against erroneous takedowns."
+          }
+        ],
+        "id": "c1-06-read-easy-1"
+      },
+      {
+        "id": "c1-06-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Medienrechts-Überblick — Teil 2 (Kurznachricht)",
+        "title": "Recht, Medienmacht & Demokratie: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Recht, Medienmacht & Demokratie\" üben wir heute wichtige Wörter: die Instanz, das Mandat, die Sanktion, das Narrativ. Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können. Außerdem sagt man oft: Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+        "questions": [
+          {
+            "id": "c1-06-read-easy-2-q1",
+            "prompt": "Which statement matches \"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\"?",
+            "options": [
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.",
+            "explanation": "\"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\" means \"Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.\"."
+          },
+          {
+            "id": "c1-06-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+            "explanation": "The second sentence states: \"Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-06-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Medienrechts-Überblick — Teil 3 (Aushang / Hinweis)",
+        "title": "Recht, Medienmacht & Demokratie: Wichtige Information",
+        "passage": "Hinweis zu \"Recht, Medienmacht & Demokratie\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben. Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung. Wichtige Begriffe hierfür sind untergraben und verifizieren und unantastbar und Einspruch erheben.",
+        "questions": [
+          {
+            "id": "c1-06-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "All appointments are canceled.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.",
+            "explanation": "\"Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.\" translates to \"Political interference in judicial appointments can sustainably undermine trust in the judiciary.\"."
+          },
+          {
+            "id": "c1-06-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.",
+            "explanation": "\"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\" means \"Reputable newsrooms verify sensitive visual documents using several independent sources before publication.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Verfassungspolitische Analyse",
+        "title": "Richterliche Unabhängigkeit als verletzliches Fundament des Rechtsstaats",
+        "passage": "Eine Demokratie erschöpft sich keineswegs in regelmäßigen Mehrheitsentscheidungen; sie bedarf ebenso einer unabhängigen Justiz, die Verfassungsrechte auch gegen den Willen amtierender Regierungen durchsetzt. In der politischen Praxis zeigt sich allerdings, wie fragil diese institutionelle Gewaltenteilung bleiben kann, sofern Ernennungs-, Beförderungs- oder Disziplinarverfahren für Richterinnen und Richter nicht hinreichend gegen parteipolitischen Zugriff abgeschirmt sind. Wo eine Parlamentsmehrheit allein über Verfassungsrichterposten bestimmt oder Justizministerien Staatsanwaltschaften Einzelfallweisungen erteilen dürfen, droht selbst bei formal gültigen Gesetzen eine schleichende Aushöhlung des Rechtsschutzes. Verteidiger exekutiver Mitwirkung wenden zwar ein, Gerichte benötigten zumindest indirekte demokratische Rückbindung, um keine abgehobene Juristenkaste zu bilden. Dem lässt sich jedoch entgegenhalten, dass pluralistisch besetzte Richterwahlausschüsse mit qualifizierten Zweidrittelmehrheiten beide Prinzipien versöhnen: Sie sichern demokratische Legitimation durch breiten Konsens und verhindern gleichzeitig einseitige parteipolitische Vereinnahmung.",
+        "questions": [
+          {
+            "id": "c1-06-rd-i1",
+            "prompt": "Why does democracy require an independent judiciary beyond majority elections?",
+            "options": [
+              "To enforce constitutional rights even against sitting governments",
+              "To draft annual fiscal budgets for ministries",
+              "To select parliamentary candidates before votes",
+              "To shorten legislative sessions during emergencies"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "sie bedarf ebenso einer unabhängigen Justiz, die Verfassungsrechte auch gegen den Willen amtierender Regierungen durchsetzt.",
+            "explanation": "Courts uphold constitutional protections when majorities threaten minority or basic rights."
+          },
+          {
+            "id": "c1-06-rd-i2",
+            "prompt": "Where does institutional vulnerability emerge even while laws remain formally intact?",
+            "options": [
+              "When court buildings undergo architectural renovation",
+              "When judicial appointments, promotions, or prosecution directives lack safeguards against partisan control",
+              "When citizens read trial transcripts online",
+              "When appellate verdicts are published annually"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sofern Ernennungs-, Beförderungs- oder Disziplinarverfahren für Richterinnen und Richter nicht hinreichend gegen parteipolitischen Zugriff abgeschirmt sind.",
+            "explanation": "Partisan capture of appointments and prosecutorial instructions erodes rule-of-law safeguards."
+          },
+          {
+            "id": "c1-06-rd-i3",
+            "prompt": "What argument do proponents of executive involvement advance?",
+            "options": [
+              "That judges should serve lifelong inherited terms",
+              "That prosecutors should ignore parliamentary laws",
+              "That courts need indirect democratic linkage to avoid becoming an unaccountable judicial caste",
+              "That two-thirds majorities violate constitutional law"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Verteidiger exekutiver Mitwirkung wenden zwar ein, Gerichte benötigten zumindest indirekte demokratische Rückbindung, um keine abgehobene Juristenkaste zu bilden.",
+            "explanation": "Proponents cite democratic accountability so the judiciary does not become self-selecting and detached."
+          },
+          {
+            "id": "c1-06-rd-i4",
+            "prompt": "How do pluralistic selection committees with two-thirds majorities resolve the tension?",
+            "options": [
+              "They eliminate parliamentary votes completely.",
+              "They transfer court funding to private foundations.",
+              "They give sitting ministers unilateral veto power.",
+              "They combine broad democratic consensus with protection against one-sided partisan capture."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Sie sichern demokratische Legitimation durch breiten Konsens und verhindern gleichzeitig einseitige parteipolitische Vereinnahmung.",
+            "explanation": "Supermajority cross-party consensus prevents single-party domination while preserving democratic grounding."
+          }
+        ],
+        "id": "c1-06-read-intermediate-1"
+      },
+      {
+        "id": "c1-06-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Verfassungspolitische Analyse — Teil 2 (Kurznachricht)",
+        "title": "Recht, Medienmacht & Demokratie: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Recht, Medienmacht & Demokratie\" üben wir heute wichtige Wörter: die Instanz, das Mandat, die Sanktion, das Narrativ. Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können. Außerdem sagt man oft: Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+        "questions": [
+          {
+            "id": "c1-06-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\"?",
+            "options": [
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.",
+            "explanation": "\"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\" means \"Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.\"."
+          },
+          {
+            "id": "c1-06-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+            "explanation": "The second sentence states: \"Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-06-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Verfassungspolitische Analyse — Teil 3 (Aushang / Hinweis)",
+        "title": "Recht, Medienmacht & Demokratie: Wichtige Information",
+        "passage": "Hinweis zu \"Recht, Medienmacht & Demokratie\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben. Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung. Wichtige Begriffe hierfür sind untergraben und verifizieren und unantastbar und Einspruch erheben.",
+        "questions": [
+          {
+            "id": "c1-06-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "All appointments are canceled.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.",
+            "explanation": "\"Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.\" translates to \"Political interference in judicial appointments can sustainably undermine trust in the judiciary.\"."
+          },
+          {
+            "id": "c1-06-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.",
+            "explanation": "\"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\" means \"Reputable newsrooms verify sensitive visual documents using several independent sources before publication.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Mediensoziologische Studie",
+        "title": "Desinformation und epistemisches Vertrauen: Warum bloße Faktenchecks nicht reichen",
+        "passage": "Lange galt die Hoffnung, gezielte Falschbehauptungen ließen sich im digitalen Raum schlicht durch rasches Nachliefern korrekter Fakten entkräften. Empirische Kommunikationsstudien dämpfen diesen Optimismus inzwischen deutlich. Zwar korrigieren verifizierte Gegendarstellungen bei aufgeschlossenen Leserinnen punktuelle Irrtümer, doch scheitern sie häufig genau dort, wo Desinformation längst Teil sozialer Gruppenidentität geworden ist. Algorithmische Empfehlungssysteme verstärken zudem emotional aufgeladene Empörungsbeiträge weitaus stärker als nüchterne Einordnungen, sodass das falsche Narrativ oft ein Vielfaches jener Reichweite erzielt, die eine spätere Richtigstellung je gewinnt. Hinzu kommt ein paradoxer Nebeneffekt: Dauerhafte Konfrontation mit widersprüchlichen Behauptungen zielt bei manchen Kampagnen gar nicht darauf ab, eine bestimmte Lüge glaubhaft zu machen, sondern Vertrauen in jede verlässliche Informationsinstanz pauschal zu zersetzen. Wirksame Gegenstrategien setzen deshalb früher an – etwa durch sogenanntes Pre-Bunking in Bildungseinrichtungen, das typische Manipulationstricks offenlegt, sowie durch wirtschaftlich unabhängigen Lokaljournalismus, der greifbare Verlässlichkeit vor Ort verankert.",
+        "questions": [
+          {
+            "id": "c1-06-rd-h1",
+            "prompt": "Why do factual corrections often fall short against entrenched disinformation?",
+            "options": [
+              "They struggle once falsehoods become tied to social group identity and lag far behind viral emotional reach.",
+              "Fact-checkers refuse to publish online links.",
+              "Readers prefer reading long academic footnotes.",
+              "Algorithms automatically block neutral news agencies."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "doch scheitern sie häufig genau dort, wo Desinformation längst Teil sozialer Gruppenidentität geworden ist. Algorithmische Empfehlungssysteme verstärken zudem emotional aufgeladene Empörungsbeiträge weitaus stärker als nüchterne Einordnungen",
+            "explanation": "Identity-driven reception and algorithmic amplification of outrage limit post-hoc fact-checks."
+          },
+          {
+            "id": "c1-06-rd-h2",
+            "prompt": "What paradoxical objective do some disinformation campaigns pursue?",
+            "options": [
+              "Increasing voter turnout in local elections",
+              "Eroding general trust in any reliable source of information rather than convincing people of one specific lie",
+              "Promoting independent local newspaper subscriptions",
+              "Training citizens in statistical verification"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sondern Vertrauen in jede verlässliche Informationsinstanz pauschal zu zersetzen.",
+            "explanation": "Flooding discourse with contradictions breeds cynicism toward all epistemic institutions."
+          },
+          {
+            "id": "c1-06-rd-h3",
+            "prompt": "How does 'pre-bunking' work according to the study?",
+            "options": [
+              "By censoring controversial terms prior to elections",
+              "By subsidizing viral outrage accounts",
+              "By exposing typical manipulation techniques early in educational settings",
+              "By banning anonymous comments worldwide"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "etwa durch sogenanntes Pre-Bunking in Bildungseinrichtungen, das typische Manipulationstricks offenlegt",
+            "explanation": "Pre-bunking inoculates audiences proactively by teaching how manipulative framing operates."
+          },
+          {
+            "id": "c1-06-rd-h4",
+            "prompt": "What role does independent local journalism play in counter-strategies?",
+            "options": [
+              "It automates viral recommendation engines.",
+              "It replaces national constitutional courts.",
+              "It restricts internet access during crises.",
+              "It anchors tangible trustworthiness and accountability within communities."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "sowie durch wirtschaftlich unabhängigen Lokaljournalismus, der greifbare Verlässlichkeit vor Ort verankert.",
+            "explanation": "Strong local reporting restores lived trust in verifiable reporting."
+          }
+        ],
+        "id": "c1-06-read-hard-1"
+      },
+      {
+        "id": "c1-06-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Mediensoziologische Studie — Teil 2 (Kurznachricht)",
+        "title": "Recht, Medienmacht & Demokratie: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Recht, Medienmacht & Demokratie\" üben wir heute wichtige Wörter: die Instanz, das Mandat, die Sanktion, das Narrativ. Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können. Außerdem sagt man oft: Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+        "questions": [
+          {
+            "id": "c1-06-read-hard-2-q1",
+            "prompt": "Which statement matches \"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\"?",
+            "options": [
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.",
+            "explanation": "\"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\" means \"Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.\"."
+          },
+          {
+            "id": "c1-06-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+            "explanation": "The second sentence states: \"Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-06-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Mediensoziologische Studie — Teil 3 (Aushang / Hinweis)",
+        "title": "Recht, Medienmacht & Demokratie: Wichtige Information",
+        "passage": "Hinweis zu \"Recht, Medienmacht & Demokratie\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben. Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung. Wichtige Begriffe hierfür sind untergraben und verifizieren und unantastbar und Einspruch erheben.",
+        "questions": [
+          {
+            "id": "c1-06-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "All appointments are canceled.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.",
+            "explanation": "\"Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.\" translates to \"Political interference in judicial appointments can sustainably undermine trust in the judiciary.\"."
+          },
+          {
+            "id": "c1-06-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.",
+            "explanation": "\"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\" means \"Reputable newsrooms verify sensitive visual documents using several independent sources before publication.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Medienrechts-Interview",
+        "title": "Haftung und Einspruchsrechte bei sozialen Plattformen",
+        "contextEn": "Journalist Sarah Wolf interviews media-law specialist Dr. Felix Hartmann on European digital platform regulation.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sarah Wolf",
+            "gender": "female",
+            "lineDe": "Herr Dr. Hartmann, soziale Netzwerke müssen illegale Inhalte heute rascher löschen als früher. Greift der Staat damit gefährlich in die Meinungsfreiheit ein?",
+            "lineEn": "Dr. Hartmann, social networks today have to delete illegal content faster than before. Is the state thereby dangerously interfering with freedom of expression?"
+          },
+          {
+            "speaker": "Dr. Felix Hartmann",
+            "gender": "male",
+            "lineDe": "Entscheidend ist die Unterscheidung: Der Staat verpflichtet Plattformen auf die Durchsetzung ohnehin geltender Strafgesetze, etwa bei konkreten Morddrohungen oder Betrug – nicht auf das Verbot unbequemer Meinungen.",
+            "lineEn": "The crucial distinction is this: the state obligates platforms to enforce criminal laws that apply anyway, such as concrete death threats or fraud—not to ban inconvenient opinions."
+          },
+          {
+            "speaker": "Sarah Wolf",
+            "gender": "female",
+            "lineDe": "Dennoch befürchten Kritiker, Algorithmen könnten aus Angst vor Sanktionen versehentlich auch harmlose Satire blockieren.",
+            "lineEn": "Nevertheless, critics fear algorithms might accidentally block harmless satire too out of fear of sanctions."
+          },
+          {
+            "speaker": "Dr. Felix Hartmann",
+            "gender": "male",
+            "lineDe": "Dieses Risiko des Overblockings besteht tatsächlich. Genau deshalb schreibt das Gesetz vor, dass gesperrte Nutzerinnen einfach Einspruch erheben und eine menschliche Nachprüfung verlangen können.",
+            "lineEn": "That risk of overblocking does indeed exist. Precisely for that reason, the law stipulates that blocked users can easily lodge an appeal and demand human review."
+          },
+          {
+            "speaker": "Sarah Wolf",
+            "gender": "female",
+            "lineDe": "Rechtsschutz gegen fehlerhafte Löschungen wird also genauso wichtig wie schnelles Eingreifen gegen strafbare Hetze.",
+            "lineEn": "Legal protection against erroneous deletions thus becomes just as important as swift action against criminal incitement."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-ls-e1",
+            "prompt": "How does Dr. Hartmann address concerns about state censorship?",
+            "options": [
+              "Rules enforce existing criminal laws (threats, fraud) rather than banning inconvenient views.",
+              "The state delegates all criminal courts to private companies.",
+              "Social platforms are prohibited from deleting any user post.",
+              "Satire is classified as a criminal offense."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Der Staat verpflichtet Plattformen auf die Durchsetzung ohnehin geltender Strafgesetze, etwa bei konkreten Morddrohungen oder Betrug – nicht auf das Verbot unbequemer Meinungen.",
+            "explanation": "Platform duties target already unlawful acts, not political dissent."
+          },
+          {
+            "id": "c1-06-ls-e2",
+            "prompt": "What risk does Sarah Wolf raise regarding automated moderation?",
+            "options": [
+              "Algorithms charge fees for posting comedy.",
+              "Fearing sanctions, algorithms could accidentally block harmless satire.",
+              "Criminal threats might be promoted automatically.",
+              "Users stop reading legal disclaimers."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Algorithmen könnten aus Angst vor Sanktionen versehentlich auch harmlose Satire blockieren.",
+            "explanation": "She highlights accidental overblocking of lawful expression like satire."
+          },
+          {
+            "id": "c1-06-ls-e3",
+            "prompt": "What statutory safeguard counters erroneous blocking according to Dr. Hartmann?",
+            "options": [
+              "Abolishing financial sanctions for platforms",
+              "Requiring police approval before every post",
+              "Easy appeal rights allowing blocked users to request human review",
+              "Banning automated filtering entirely"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dass gesperrte Nutzerinnen einfach Einspruch erheben und eine menschliche Nachprüfung verlangen können.",
+            "explanation": "Accessible appeal procedures with human review protect users against mistakes."
+          },
+          {
+            "id": "c1-06-ls-e4",
+            "prompt": "What dual balance does Sarah Wolf emphasize in closing?",
+            "options": [
+              "Higher advertising revenues vs fewer users",
+              "Slower internet speeds vs lower taxes",
+              "Private privacy vs public journalism",
+              "Redress against wrongful removals alongside swift action against unlawful incitement"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Rechtsschutz gegen fehlerhafte Löschungen wird also genauso wichtig wie schnelles Eingreifen gegen strafbare Hetze.",
+            "explanation": "Both effective enforcement and procedural safeguards must operate together."
+          }
+        ],
+        "id": "c1-06-listen-easy-1"
+      },
+      {
+        "id": "c1-06-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Medienrechts-Interview — Teil 2 (Gespräch)",
+        "title": "Recht, Medienmacht & Demokratie: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Law, Media Power & Democracy.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.",
+            "lineEn": "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+            "lineEn": "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\"."
+          },
+          {
+            "id": "c1-06-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-06-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Medienrechts-Interview — Teil 3 (Ansage / Nachricht)",
+        "title": "Recht, Medienmacht & Demokratie: Sprachnachricht",
+        "contextEn": "Short audio message on Law, Media Power & Democracy.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.",
+            "lineEn": "Political interference in judicial appointments can sustainably undermine trust in the judiciary."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.",
+            "lineEn": "Reputable newsrooms verify sensitive visual documents using several independent sources before publication."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "The museum opens at midnight.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.\"."
+          },
+          {
+            "id": "c1-06-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "No food is allowed.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Verfassungssymposium",
+        "title": "Wie sichert man die Unabhängigkeit der Justiz dauerhaft ab?",
+        "contextEn": "Moderator Kerstin Paul chairs a symposium with appellate judge Dr. Anna Seidel and law professor Dr. Oliver Lenz.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kerstin Paul",
+            "gender": "female",
+            "lineDe": "Frau Dr. Seidel, vielerorts galten Gerichte lange als unantastbar – bis einzelne Regierungen begannen, Besetzungsregeln mit knappen Mehrheiten zu ändern. Wie verwundbar ist der Rechtsstaat?",
+            "lineEn": "Dr. Seidel, in many places courts were long considered sacrosanct—until certain governments began altering appointment rules with narrow majorities. How vulnerable is the rule of law?"
+          },
+          {
+            "speaker": "Dr. Anna Seidel",
+            "gender": "female",
+            "lineDe": "Verwundbarer, als viele dachten. Solange Richterernennungen oder Altersgrenzen durch einfache Gesetze verschoben werden können, genügt eine einzige Legislaturperiode für tiefgreifende Eingriffe.",
+            "lineEn": "More vulnerable than many thought. As long as judicial appointments or retirement ages can be shifted by ordinary statutes, a single legislative term suffices for profound interference."
+          },
+          {
+            "speaker": "Prof. Dr. Oliver Lenz",
+            "gender": "male",
+            "lineDe": "Deshalb fordern Verfassungsrechtler zu Recht, zentrale Garantien – wie qualifizierte Mehrheiten bei der Richterwahl – direkt im Verfassungsrang zu verankern.",
+            "lineEn": "That is why constitutional scholars rightly demand anchoring central guarantees—such as supermajorities in judicial elections—directly at constitutional rank."
+          },
+          {
+            "speaker": "Kerstin Paul",
+            "gender": "female",
+            "lineDe": "Birgt eine Zweidrittelmehrheit nicht aber das Risiko gegenseitiger Blockaden bei polarisierten Parlamenten?",
+            "lineEn": "Does a two-thirds majority not carry the risk of mutual deadlocks in polarized parliaments, though?"
+          },
+          {
+            "speaker": "Prof. Dr. Oliver Lenz",
+            "gender": "male",
+            "lineDe": "Diese Gefahr lässt sich durch kluge Ersatzmechanismen entschärfen, etwa indem nach einer Frist unabhängige Juristenräte Vorschlagslisten vorlegen, statt das Amt verwaist zu lassen.",
+            "lineEn": "That danger can be defused through clever fallback mechanisms, for instance having independent judicial councils submit nominee lists after a deadline rather than leaving the bench vacant."
+          },
+          {
+            "speaker": "Dr. Anna Seidel",
+            "gender": "female",
+            "lineDe": "Vor allem aber schützt keine Paragrafenarchitektur allein die Justiz, wenn nicht auch Öffentlichkeit und Presse jeden Eingriff wachsam benennen.",
+            "lineEn": "Above all, however, no statutory architecture alone protects the judiciary unless the public and the press also vigilantly call out every interference."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-ls-i1",
+            "prompt": "Why does Dr. Seidel view the judiciary as surprisingly vulnerable?",
+            "options": [
+              "Where appointments or retirement ages sit in ordinary statutes, a narrow majority can alter them in one term.",
+              "Judges lack sufficient salaries to remain impartial.",
+              "Constitutional courts have no authority over criminal cases.",
+              "European treaties forbid long judicial terms."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Solange Richterernennungen oder Altersgrenzen durch einfache Gesetze verschoben werden können, genügt eine einzige Legislaturperiode für tiefgreifende Eingriffe.",
+            "explanation": "Simple-majority statutory rules allow rapid structural packing or forced retirements."
+          },
+          {
+            "id": "c1-06-ls-i2",
+            "prompt": "What structural safeguard does Prof. Lenz advocate?",
+            "options": [
+              "Giving justice ministers direct appointment power",
+              "Anchoring judicial-selection supermajorities directly in the constitution",
+              "Replacing supreme courts with popular juries",
+              "Shortening judicial terms to two years"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zentrale Garantien – wie qualifizierte Mehrheiten bei der Richterwahl – direkt im Verfassungsrang zu verankern.",
+            "explanation": "Constitutional entrenchment prevents ordinary majorities from rewriting selection rules."
+          },
+          {
+            "id": "c1-06-ls-i3",
+            "prompt": "How does Prof. Lenz propose preventing two-thirds majority deadlocks?",
+            "options": [
+              "By lowering the threshold to 40% after one week",
+              "By leaving vacancies empty until the next election",
+              "Through fallback rules where independent judicial councils propose candidates after a deadline",
+              "By allowing the executive branch to appoint temporary judges freely"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "indem nach einer Frist unabhängige Juristenräte Vorschlagslisten vorlegen, statt das Amt verwaist zu lassen.",
+            "explanation": "Time-bound deadlock breakers prevent vacant benches without restoring partisan domination."
+          },
+          {
+            "id": "c1-06-ls-i4",
+            "prompt": "What vital external condition does Dr. Seidel add at the end?",
+            "options": [
+              "Strict secrecy around parliamentary debates",
+              "Eliminating media reporting on ongoing trials",
+              "Automated monitoring of court budgets",
+              "An attentive public and press calling out political interference"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "wenn nicht auch Öffentlichkeit und Presse jeden Eingriff wachsam benennen.",
+            "explanation": "Institutional rules rely on civic vigilance and free media scrutiny to endure."
+          }
+        ],
+        "id": "c1-06-listen-intermediate-1"
+      },
+      {
+        "id": "c1-06-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Verfassungssymposium — Teil 2 (Gespräch)",
+        "title": "Recht, Medienmacht & Demokratie: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Law, Media Power & Democracy.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.",
+            "lineEn": "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+            "lineEn": "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\"."
+          },
+          {
+            "id": "c1-06-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-06-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Verfassungssymposium — Teil 3 (Ansage / Nachricht)",
+        "title": "Recht, Medienmacht & Demokratie: Sprachnachricht",
+        "contextEn": "Short audio message on Law, Media Power & Democracy.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.",
+            "lineEn": "Political interference in judicial appointments can sustainably undermine trust in the judiciary."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.",
+            "lineEn": "Reputable newsrooms verify sensitive visual documents using several independent sources before publication."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "The museum opens at midnight.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.\"."
+          },
+          {
+            "id": "c1-06-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "No food is allowed.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Podiumsdiskussion",
+        "title": "Demokratische Resilienz gegen organisierte Desinformation",
+        "contextEn": "Media sociologist Dr. Nadine Roth and investigative journalist Stefan Becker debate effective responses to algorithmic disinformation.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Stefan Becker",
+            "gender": "male",
+            "lineDe": "Frau Dr. Roth, unsere Redaktion hat monatelang akribisch Falschmeldungen über Wahlmanipulationen verifiziert und widerlegt – dennoch teilten Tausende weiterhin das ursprüngliche Gerücht. Woran scheitert Aufklärung?",
+            "lineEn": "Dr. Roth, our newsroom spent months meticulously verifying and refuting false reports about election tampering—yet thousands kept sharing the original rumor. Why does enlightenment fail?"
+          },
+          {
+            "speaker": "Dr. Nadine Roth",
+            "gender": "female",
+            "lineDe": "Reine Nachkorrekturen unterschätzen die Dynamik emotionaler Zugehörigkeit. Wer ein Narrativ teilt, weil es seine Ablehnung gegenüber Institutionen bestätigt, lässt sich durch eine nachträgliche Fußnote kaum umstimmen.",
+            "lineEn": "Pure post-hoc corrections underestimate the dynamics of emotional belonging. Someone sharing a narrative because it confirms their rejection of institutions can hardly be swayed by a belated footnote."
+          },
+          {
+            "speaker": "Stefan Becker",
+            "gender": "male",
+            "lineDe": "Sollte Journalismus also auf aufwendige Faktenchecks verzichten, weil sie nur noch bereits Überzeugte erreichen?",
+            "lineEn": "Should journalism therefore abandon costly fact-checks because they only reach those already convinced?"
+          },
+          {
+            "speaker": "Dr. Nadine Roth",
+            "gender": "female",
+            "lineDe": "Keineswegs – für unentschlossene Leserinnen und als historische Dokumentation bleiben sie unerlässlich. Aber ergänzend müssen wir zeigen, wie Manipulateure typischerweise mit verkürzten Zitaten und künstlicher Empörung arbeiten.",
+            "lineEn": "Not at all—for undecided readers and as historical documentation they remain indispensable. Yet additionally we must show how manipulators typically operate with truncated quotes and artificial outrage."
+          },
+          {
+            "speaker": "Stefan Becker",
+            "gender": "male",
+            "lineDe": "Hinzu kommt wohl die Rolle der Plattformarchitektur: Solange Algorithmen Spaltung belohnen, kämpfen Qualitätsmedien gegen strukturellen Gegenwind.",
+            "lineEn": "Added to that, presumably, is the role of platform architecture: as long as algorithms reward division, quality media fight against structural headwinds."
+          },
+          {
+            "speaker": "Dr. Nadine Roth",
+            "gender": "female",
+            "lineDe": "Exakt. Demokratische Resilienz entsteht erst aus dem Zusammenspiel von Transparenzpflichten für Empfehlungssysteme, starkem Lokaljournalismus und früher Medienbildung.",
+            "lineEn": "Exactly. Democratic resilience arises only from the interplay of transparency duties for recommender systems, strong local journalism, and early media education."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-ls-h1",
+            "prompt": "Why do factual refutations fail with deeply polarized users according to Dr. Roth?",
+            "options": [
+              "Sharing narratives signals group identity and confirms pre-existing institutional distrust.",
+              "Newsrooms publish corrections only in printed archives.",
+              "Fact-checkers use overly simple vocabulary.",
+              "Users cannot open links on mobile phones."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Wer ein Narrativ teilt, weil es seine Ablehnung gegenüber Institutionen bestätigt, lässt sich durch eine nachträgliche Fußnote kaum umstimmen.",
+            "explanation": "When narratives fulfill emotional/identity needs, isolated factual rebuttals lose leverage."
+          },
+          {
+            "id": "c1-06-ls-h2",
+            "prompt": "Why does Dr. Roth still defend keeping fact-checking units?",
+            "options": [
+              "Because they generate huge viral ad profits",
+              "Because they guide undecided citizens and preserve a reliable factual record",
+              "Because platforms require every newsroom to run one",
+              "Because they replace school history curricula"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für unentschlossene Leserinnen und als historische Dokumentation bleiben sie unerlässlich.",
+            "explanation": "Fact-checks remain vital for the undecided middle and public accountability."
+          },
+          {
+            "id": "c1-06-ls-h3",
+            "prompt": "What structural obstacle does Stefan Becker point out?",
+            "options": [
+              "Lack of investigative reporters in capitals",
+              "Declining broadband access in cities",
+              "Recommender algorithms structurally rewarding outrage and polarization",
+              "Copyright laws blocking video verification"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Solange Algorithmen Spaltung belohnen, kämpfen Qualitätsmedien gegen strukturellen Gegenwind.",
+            "explanation": "Engagement-driven algorithms amplify divisive outrage over careful reporting."
+          },
+          {
+            "id": "c1-06-ls-h4",
+            "prompt": "Which three elements together create democratic resilience in Dr. Roth's conclusion?",
+            "options": [
+              "State censorship, anonymous voting, and platform bans",
+              "Press subsidies, slower publishing, and private chats",
+              "Mandatory identity cards, news paywalls, and AI bots",
+              "Recommender transparency, strong local journalism, and early media literacy"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Demokratische Resilienz entsteht erst aus dem Zusammenspiel von Transparenzpflichten für Empfehlungssysteme, starkem Lokaljournalismus und früher Medienbildung.",
+            "explanation": "Regulation, trusted local media, and educational inoculation mutually reinforce resilience."
+          }
+        ],
+        "id": "c1-06-listen-hard-1"
+      },
+      {
+        "id": "c1-06-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Podiumsdiskussion — Teil 2 (Gespräch)",
+        "title": "Recht, Medienmacht & Demokratie: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Law, Media Power & Democracy.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.",
+            "lineEn": "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+            "lineEn": "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Rechtsstaatliche Verfahren garantieren, dass Bürger belastende Entscheidungen vor einer unabhängigen Instanz anfechten können.\"."
+          },
+          {
+            "id": "c1-06-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Private platform operators possess no democratic mandate to arbitrarily determine the boundaries of permissible debate.",
+              "Rule-of-law procedures guarantee that citizens can challenge burdensome rulings before an independent court instance.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-06-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Podiumsdiskussion — Teil 3 (Ansage / Nachricht)",
+        "title": "Recht, Medienmacht & Demokratie: Sprachnachricht",
+        "contextEn": "Short audio message on Law, Media Power & Democracy.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.",
+            "lineEn": "Political interference in judicial appointments can sustainably undermine trust in the judiciary."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.",
+            "lineEn": "Reputable newsrooms verify sensitive visual documents using several independent sources before publication."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-06-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "The museum opens at midnight.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Politische Einflussnahme auf Richterernennungen kann das Vertrauen in die Justiz nachhaltig untergraben.\"."
+          },
+          {
+            "id": "c1-06-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Political interference in judicial appointments can sustainably undermine trust in the judiciary.",
+              "No food is allowed.",
+              "Reputable newsrooms verify sensitive visual documents using several independent sources before publication.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Seriöse Redaktionen verifizieren brisante Bilddokumente anhand mehrerer unabhängiger Quellen vor der Veröffentlichung.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Abwägende Stellungnahme",
+        "scenarioEn": "Write a balanced C1 commentary on social-media platform liability, weighing swift takedowns against free-expression safeguards.",
+        "promptDe": "Gesetzliche Vorgaben verpflichten Online-Plattformen dazu, rechtswidrige Inhalte zügig zu löschen. Wägen Sie den Schutz vor Hetze gegen die Gefahr des Overblockings ab und benennen Sie notwendige Schutzmechanismen.",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-e-p1",
+            "labelEn": "Explain duty to curb unlawful hate speech & fraud",
+            "keywordsDe": [
+              "rechtswidrig",
+              "sanktion",
+              "sorgfaltspflicht",
+              "plattform"
+            ]
+          },
+          {
+            "id": "c1-06-wr-e-p2",
+            "labelEn": "Warn of overblocking lawful speech",
+            "keywordsDe": [
+              "overblocking",
+              "meinungsfreiheit",
+              "kritik",
+              "vorsicht"
+            ]
+          },
+          {
+            "id": "c1-06-wr-e-p3",
+            "labelEn": "Require accessible appeals & independent review",
+            "keywordsDe": [
+              "einspruch",
+              "schlichtungsstelle",
+              "überprüfung",
+              "instanz"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "maxWords": 195,
+        "targetConnectors": [
+          "zwar",
+          "allerdings",
+          "demgegenüber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Angesichts der enormen Reichweite sozialer Netzwerke ist die Debatte über klare Sorgfaltspflichten für Plattformbetreiber hochaktuell. Zwar leuchtet ein, dass globale Tech-Konzerne nicht länger als unbeteiligte technische Durchlaufstellen auftreten dürfen, wenn strafbare Morddrohungen oder koordinierte Betrügereien massenhaft verbreitet werden. Drohen bei Untätigkeit jedoch empfindliche finanzielle Sanktionen, reagieren Betreiber häufig übermäßig vorsichtig. Allerdings entsteht genau dadurch die reale Gefahr des sogenannten Overblockings: Automatisierte Filter könnten scharfe politische Kritik oder zugespitzte gesellschaftliche Satire vorsorglich entfernen, womit die Meinungsfreiheit indirekt erheblich beschnitten würde. Demgegenüber bedarf wirksame Regulierung eindeutiger prozeduraler Gegengewichte. Deshalb müssen betroffene Nutzerinnen gegen gesperrte Beiträge schnell Einspruch erheben dürfen und Anspruch auf eine zügige menschliche Nachprüfung vor einer unabhängigen Schlichtungsstelle als neuer Kontrollinstanz erhalten. Nur wenn Rechtsdurchsetzung gegen rechtswidrige Hetze und verlässlicher Schutz legaler Debatten ineinandergreifen, bleibt digitale Öffentlichkeit demokratisch belastbar.",
+        "id": "c1-06-write-easy-1"
+      },
+      {
+        "id": "c1-06-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Abwägende Stellungnahme — Aufgabe 2",
+        "scenarioEn": "Write a balanced C1 commentary on social-media platform liability, weighing swift takedowns against free-expression safeguards. (Variation 2: include \"mandate, political or institutional authority\")",
+        "promptDe": "Gesetzliche Vorgaben verpflichten Online-Plattformen dazu, rechtswidrige Inhalte zügig zu löschen. Wägen Sie den Schutz vor Hetze gegen die Gefahr des Overblockings ab und benennen Sie notwendige Schutzmechanismen.\nZusatzpunkt: Verwenden Sie das Wort \"Mandat\" (mandate, political or institutional authority).",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-e-p1",
+            "labelEn": "Explain duty to curb unlawful hate speech & fraud",
+            "keywordsDe": [
+              "rechtswidrig",
+              "sanktion",
+              "sorgfaltspflicht",
+              "plattform"
+            ]
+          },
+          {
+            "id": "c1-06-wr-e-p2",
+            "labelEn": "Warn of overblocking lawful speech",
+            "keywordsDe": [
+              "overblocking",
+              "meinungsfreiheit",
+              "kritik",
+              "vorsicht"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Mandat\" (mandate, political or institutional authority) in context",
+            "keywordsDe": [
+              "mandat",
+              "rechtswidrig",
+              "sanktion",
+              "sorgfaltspflicht",
+              "plattform"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "zwar",
+          "allerdings",
+          "demgegenüber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Angesichts der enormen Reichweite sozialer Netzwerke ist die Debatte über klare Sorgfaltspflichten für Plattformbetreiber hochaktuell. Zwar leuchtet ein, dass globale Tech-Konzerne nicht länger als unbeteiligte technische Durchlaufstellen auftreten dürfen, wenn strafbare Morddrohungen oder koordinierte Betrügereien massenhaft verbreitet werden. Drohen bei Untätigkeit jedoch empfindliche finanzielle Sanktionen, reagieren Betreiber häufig übermäßig vorsichtig. Allerdings entsteht genau dadurch die reale Gefahr des sogenannten Overblockings: Automatisierte Filter könnten scharfe politische Kritik oder zugespitzte gesellschaftliche Satire vorsorglich entfernen, womit die Meinungsfreiheit indirekt erheblich beschnitten würde. Demgegenüber bedarf wirksame Regulierung eindeutiger prozeduraler Gegengewichte. Deshalb müssen betroffene Nutzerinnen gegen gesperrte Beiträge schnell Einspruch erheben dürfen und Anspruch auf eine zügige menschliche Nachprüfung vor einer unabhängigen Schlichtungsstelle als neuer Kontrollinstanz erhalten. Nur wenn Rechtsdurchsetzung gegen rechtswidrige Hetze und verlässlicher Schutz legaler Debatten ineinandergreifen, bleibt digitale Öffentlichkeit demokratisch belastbar. Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden."
+      },
+      {
+        "id": "c1-06-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Abwägende Stellungnahme — Aufgabe 3",
+        "scenarioEn": "Write a balanced C1 commentary on social-media platform liability, weighing swift takedowns against free-expression safeguards. (Variation 3: include \"sanction, statutory penalty\")",
+        "promptDe": "Gesetzliche Vorgaben verpflichten Online-Plattformen dazu, rechtswidrige Inhalte zügig zu löschen. Wägen Sie den Schutz vor Hetze gegen die Gefahr des Overblockings ab und benennen Sie notwendige Schutzmechanismen.\nZusatzpunkt: Verwenden Sie das Wort \"Sanktion\" (sanction, statutory penalty).",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-e-p1",
+            "labelEn": "Explain duty to curb unlawful hate speech & fraud",
+            "keywordsDe": [
+              "rechtswidrig",
+              "sanktion",
+              "sorgfaltspflicht",
+              "plattform"
+            ]
+          },
+          {
+            "id": "c1-06-wr-e-p2",
+            "labelEn": "Warn of overblocking lawful speech",
+            "keywordsDe": [
+              "overblocking",
+              "meinungsfreiheit",
+              "kritik",
+              "vorsicht"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Sanktion\" (sanction, statutory penalty) in context",
+            "keywordsDe": [
+              "sanktion",
+              "rechtswidrig",
+              "sanktion",
+              "sorgfaltspflicht",
+              "plattform"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "zwar",
+          "allerdings",
+          "demgegenüber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Angesichts der enormen Reichweite sozialer Netzwerke ist die Debatte über klare Sorgfaltspflichten für Plattformbetreiber hochaktuell. Zwar leuchtet ein, dass globale Tech-Konzerne nicht länger als unbeteiligte technische Durchlaufstellen auftreten dürfen, wenn strafbare Morddrohungen oder koordinierte Betrügereien massenhaft verbreitet werden. Drohen bei Untätigkeit jedoch empfindliche finanzielle Sanktionen, reagieren Betreiber häufig übermäßig vorsichtig. Allerdings entsteht genau dadurch die reale Gefahr des sogenannten Overblockings: Automatisierte Filter könnten scharfe politische Kritik oder zugespitzte gesellschaftliche Satire vorsorglich entfernen, womit die Meinungsfreiheit indirekt erheblich beschnitten würde. Demgegenüber bedarf wirksame Regulierung eindeutiger prozeduraler Gegengewichte. Deshalb müssen betroffene Nutzerinnen gegen gesperrte Beiträge schnell Einspruch erheben dürfen und Anspruch auf eine zügige menschliche Nachprüfung vor einer unabhängigen Schlichtungsstelle als neuer Kontrollinstanz erhalten. Nur wenn Rechtsdurchsetzung gegen rechtswidrige Hetze und verlässlicher Schutz legaler Debatten ineinandergreifen, bleibt digitale Öffentlichkeit demokratisch belastbar. Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Objektive Quellensynthese",
+        "scenarioEn": "Synthesize two contrasting approaches to countering online disinformation and propose an integrated democratic strategy.",
+        "promptDe": "Während einige Medienexperten vor allem auf rasche Faktenchecks setzen, betonen andere die strukturelle Macht von Empfehlungsalgorithmen und sozialer Identität. Fassen Sie beide Positionen zusammen und entwickeln Sie eine differenzierte Gegenstrategie.",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-i-p1",
+            "labelEn": "Summarize role and limits of fact-checking",
+            "keywordsDe": [
+              "faktencheck",
+              "verifizier",
+              "narrativ",
+              "identität"
+            ]
+          },
+          {
+            "id": "c1-06-wr-i-p2",
+            "labelEn": "Highlight algorithmic amplification of outrage",
+            "keywordsDe": [
+              "algorithm",
+              "empörung",
+              "reichweite",
+              "plattform"
+            ]
+          },
+          {
+            "id": "c1-06-wr-i-p3",
+            "labelEn": "Propose combined literacy, transparency & local media",
+            "keywordsDe": [
+              "pre-bunking",
+              "medienkompetenz",
+              "lokaljournalismus",
+              "transparenz"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 225,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "gleichwohl",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der Kommunikationswissenschaft wird gegenwärtig kontrovers diskutiert, wie demokratische Gesellschaften organisierter digitaler Desinformation im Netz wirksam begegnen können. Während klassische Aufklärungsstrategien vor allem darauf setzen, nachweisliche Falschbehauptungen redaktionell sorgfältig zu verifizieren und möglichst zügig durch Fakten zu widerlegen, zeigen neuere empirische Studien enge Grenzen dieser Methode auf. Demgegenüber verweisen Medienforscherinnen zu Recht darauf, dass sachliche Richtigstellungen selten jene enorme Reichweite und emotionale Durchschlagskraft erzielen, mit der algorithmische Empfehlungssysteme empörungsgetriebene Narrative auf jeder großen Plattform belohnen; zudem prallen faktische Korrekturen oft wirkungslos ab, sobald Gerüchte längst Teil politischer Gruppenidentität geworden sind. Gleichwohl wäre es verfehlt, auf akribische Faktenchecks zu verzichten, da sie für unentschlossene Bürgerinnen und die verlässliche historische Dokumentation unverzichtbar bleiben. Insofern überzeugt allein ein mehrstufiger Ansatz: Neben verbindlichen Transparenzpflichten für Empfehlungsalgorithmen bedarf es vorbeugender Medienkompetenz durch Pre-Bunking in Schulen sowie wirtschaftlich gestärktem Lokaljournalismus, um gesellschaftliches Vertrauen in verlässliche Informationsquellen nachhaltig abzusichern.",
+        "id": "c1-06-write-intermediate-1"
+      },
+      {
+        "id": "c1-06-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Objektive Quellensynthese — Aufgabe 2",
+        "scenarioEn": "Synthesize two contrasting approaches to countering online disinformation and propose an integrated democratic strategy. (Variation 2: include \"mandate, political or institutional authority\")",
+        "promptDe": "Während einige Medienexperten vor allem auf rasche Faktenchecks setzen, betonen andere die strukturelle Macht von Empfehlungsalgorithmen und sozialer Identität. Fassen Sie beide Positionen zusammen und entwickeln Sie eine differenzierte Gegenstrategie.\nZusatzpunkt: Verwenden Sie das Wort \"Mandat\" (mandate, political or institutional authority).",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-i-p1",
+            "labelEn": "Summarize role and limits of fact-checking",
+            "keywordsDe": [
+              "faktencheck",
+              "verifizier",
+              "narrativ",
+              "identität"
+            ]
+          },
+          {
+            "id": "c1-06-wr-i-p2",
+            "labelEn": "Highlight algorithmic amplification of outrage",
+            "keywordsDe": [
+              "algorithm",
+              "empörung",
+              "reichweite",
+              "plattform"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Mandat\" (mandate, political or institutional authority) in context",
+            "keywordsDe": [
+              "mandat",
+              "faktencheck",
+              "verifizier",
+              "narrativ",
+              "identität"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "gleichwohl",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der Kommunikationswissenschaft wird gegenwärtig kontrovers diskutiert, wie demokratische Gesellschaften organisierter digitaler Desinformation im Netz wirksam begegnen können. Während klassische Aufklärungsstrategien vor allem darauf setzen, nachweisliche Falschbehauptungen redaktionell sorgfältig zu verifizieren und möglichst zügig durch Fakten zu widerlegen, zeigen neuere empirische Studien enge Grenzen dieser Methode auf. Demgegenüber verweisen Medienforscherinnen zu Recht darauf, dass sachliche Richtigstellungen selten jene enorme Reichweite und emotionale Durchschlagskraft erzielen, mit der algorithmische Empfehlungssysteme empörungsgetriebene Narrative auf jeder großen Plattform belohnen; zudem prallen faktische Korrekturen oft wirkungslos ab, sobald Gerüchte längst Teil politischer Gruppenidentität geworden sind. Gleichwohl wäre es verfehlt, auf akribische Faktenchecks zu verzichten, da sie für unentschlossene Bürgerinnen und die verlässliche historische Dokumentation unverzichtbar bleiben. Insofern überzeugt allein ein mehrstufiger Ansatz: Neben verbindlichen Transparenzpflichten für Empfehlungsalgorithmen bedarf es vorbeugender Medienkompetenz durch Pre-Bunking in Schulen sowie wirtschaftlich gestärktem Lokaljournalismus, um gesellschaftliches Vertrauen in verlässliche Informationsquellen nachhaltig abzusichern. Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden."
+      },
+      {
+        "id": "c1-06-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Objektive Quellensynthese — Aufgabe 3",
+        "scenarioEn": "Synthesize two contrasting approaches to countering online disinformation and propose an integrated democratic strategy. (Variation 3: include \"sanction, statutory penalty\")",
+        "promptDe": "Während einige Medienexperten vor allem auf rasche Faktenchecks setzen, betonen andere die strukturelle Macht von Empfehlungsalgorithmen und sozialer Identität. Fassen Sie beide Positionen zusammen und entwickeln Sie eine differenzierte Gegenstrategie.\nZusatzpunkt: Verwenden Sie das Wort \"Sanktion\" (sanction, statutory penalty).",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-i-p1",
+            "labelEn": "Summarize role and limits of fact-checking",
+            "keywordsDe": [
+              "faktencheck",
+              "verifizier",
+              "narrativ",
+              "identität"
+            ]
+          },
+          {
+            "id": "c1-06-wr-i-p2",
+            "labelEn": "Highlight algorithmic amplification of outrage",
+            "keywordsDe": [
+              "algorithm",
+              "empörung",
+              "reichweite",
+              "plattform"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Sanktion\" (sanction, statutory penalty) in context",
+            "keywordsDe": [
+              "sanktion",
+              "faktencheck",
+              "verifizier",
+              "narrativ",
+              "identität"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "gleichwohl",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der Kommunikationswissenschaft wird gegenwärtig kontrovers diskutiert, wie demokratische Gesellschaften organisierter digitaler Desinformation im Netz wirksam begegnen können. Während klassische Aufklärungsstrategien vor allem darauf setzen, nachweisliche Falschbehauptungen redaktionell sorgfältig zu verifizieren und möglichst zügig durch Fakten zu widerlegen, zeigen neuere empirische Studien enge Grenzen dieser Methode auf. Demgegenüber verweisen Medienforscherinnen zu Recht darauf, dass sachliche Richtigstellungen selten jene enorme Reichweite und emotionale Durchschlagskraft erzielen, mit der algorithmische Empfehlungssysteme empörungsgetriebene Narrative auf jeder großen Plattform belohnen; zudem prallen faktische Korrekturen oft wirkungslos ab, sobald Gerüchte längst Teil politischer Gruppenidentität geworden sind. Gleichwohl wäre es verfehlt, auf akribische Faktenchecks zu verzichten, da sie für unentschlossene Bürgerinnen und die verlässliche historische Dokumentation unverzichtbar bleiben. Insofern überzeugt allein ein mehrstufiger Ansatz: Neben verbindlichen Transparenzpflichten für Empfehlungsalgorithmen bedarf es vorbeugender Medienkompetenz durch Pre-Bunking in Schulen sowie wirtschaftlich gestärktem Lokaljournalismus, um gesellschaftliches Vertrauen in verlässliche Informationsquellen nachhaltig abzusichern. Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Verfassungsrechtlicher Diskursbeitrag",
+        "scenarioEn": "Write a comprehensive Goethe C1 essay examining how constitutional democracies safeguard judicial independence and pluralistic public media against partisan capture.",
+        "promptDe": "Unabhängige Gerichte und freie Medien bilden zentrale Pfeiler demokratischer Kontrolle, geraten jedoch zunehmend unter politischen und ökonomischen Druck. Analysieren Sie strukturelle Schwachstellen und begründen Sie institutionelle Schutzmechanismen.",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-h-p1",
+            "labelEn": "Diagnose vulnerability of judicial appointments to narrow majorities",
+            "keywordsDe": [
+              "unabhängigkeit",
+              "justiz",
+              "ernennung",
+              "mehrheit",
+              "untergraben"
+            ]
+          },
+          {
+            "id": "c1-06-wr-h-p2",
+            "labelEn": "Address counter-argument on democratic linkage",
+            "keywordsDe": [
+              "legitimation",
+              "entgegenzuhalten",
+              "zweidrittel",
+              "konsens"
+            ]
+          },
+          {
+            "id": "c1-06-wr-h-p3",
+            "labelEn": "Connect constitutional safeguards with media plurality",
+            "keywordsDe": [
+              "medien",
+              "öffentlichkeit",
+              "unantastbar",
+              "gewaltenteilung"
+            ]
+          }
+        ],
+        "minWords": 170,
+        "maxWords": 255,
+        "targetConnectors": [
+          "wenngleich",
+          "dem ist entgegenzuhalten",
+          "gleichwohl",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Dass demokratische Verfassungen sich keineswegs allein durch regelmäßige Mehrheitswahlen tragen, sondern auf einer stabilen und wehrhaften Gewaltenteilung beruhen, tritt in politischen Krisenzeiten besonders deutlich hervor. Wenngleich gewählte Regierungen einen berechtigten Gestaltungsanspruch besitzen, zeigen jüngere internationale Entwicklungen erschreckend klar, wie rasch knappe parlamentarische Mehrheiten die sachliche Unabhängigkeit der Justiz untergraben können, sobald zentrale Ernennungsregeln, Altersgrenzen von Richterinnen oder Disziplinarverfahren lediglich einfachgesetzlich geschützt sind. Verteidiger politischer Mitsprache wenden zwar ein, Gerichte benötigten zumindest indirekte demokratische Rückbindung, um nicht als abgehobene, jeder Kontrolle entzogene Juristenkaste zu agieren. Dem ist entgegenzuhalten, dass qualifizierte Zweidrittelmehrheiten bei der Richterwahl sowie pluralistisch besetzte Vorschlagskommissionen diese demokratische Legitimation gerade durch breiten überparteilichen Konsens herstellen, ohne einseitige parteipolitische Vereinnahmung zuzulassen. Gleichwohl schützt selbst die ausgefeilteste Verfassungsnorm unabhängige Gerichte auf Dauer kaum, wenn keine kritische öffentliche Debatte politische Übergriffe frühzeitig sichtbar macht. Demzufolge gehören verfassungsrechtlich abgesicherte Justizstandards, klare Fristen gegen Wahlblockaden und eine vielfältige, wirtschaftlich unabhängige Medienlandschaft untrennbar zusammen, damit grundrechtliche Schranken für sämtliche amtierende Regierungen dauerhaft unantastbar bleiben.",
+        "id": "c1-06-write-hard-1"
+      },
+      {
+        "id": "c1-06-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Verfassungsrechtlicher Diskursbeitrag — Aufgabe 2",
+        "scenarioEn": "Write a comprehensive Goethe C1 essay examining how constitutional democracies safeguard judicial independence and pluralistic public media against partisan capture. (Variation 2: include \"mandate, political or institutional authority\")",
+        "promptDe": "Unabhängige Gerichte und freie Medien bilden zentrale Pfeiler demokratischer Kontrolle, geraten jedoch zunehmend unter politischen und ökonomischen Druck. Analysieren Sie strukturelle Schwachstellen und begründen Sie institutionelle Schutzmechanismen.\nZusatzpunkt: Verwenden Sie das Wort \"Mandat\" (mandate, political or institutional authority).",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-h-p1",
+            "labelEn": "Diagnose vulnerability of judicial appointments to narrow majorities",
+            "keywordsDe": [
+              "unabhängigkeit",
+              "justiz",
+              "ernennung",
+              "mehrheit",
+              "untergraben"
+            ]
+          },
+          {
+            "id": "c1-06-wr-h-p2",
+            "labelEn": "Address counter-argument on democratic linkage",
+            "keywordsDe": [
+              "legitimation",
+              "entgegenzuhalten",
+              "zweidrittel",
+              "konsens"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Mandat\" (mandate, political or institutional authority) in context",
+            "keywordsDe": [
+              "mandat",
+              "unabhängigkeit",
+              "justiz",
+              "ernennung",
+              "mehrheit",
+              "untergraben"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "wenngleich",
+          "dem ist entgegenzuhalten",
+          "gleichwohl",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Dass demokratische Verfassungen sich keineswegs allein durch regelmäßige Mehrheitswahlen tragen, sondern auf einer stabilen und wehrhaften Gewaltenteilung beruhen, tritt in politischen Krisenzeiten besonders deutlich hervor. Wenngleich gewählte Regierungen einen berechtigten Gestaltungsanspruch besitzen, zeigen jüngere internationale Entwicklungen erschreckend klar, wie rasch knappe parlamentarische Mehrheiten die sachliche Unabhängigkeit der Justiz untergraben können, sobald zentrale Ernennungsregeln, Altersgrenzen von Richterinnen oder Disziplinarverfahren lediglich einfachgesetzlich geschützt sind. Verteidiger politischer Mitsprache wenden zwar ein, Gerichte benötigten zumindest indirekte demokratische Rückbindung, um nicht als abgehobene, jeder Kontrolle entzogene Juristenkaste zu agieren. Dem ist entgegenzuhalten, dass qualifizierte Zweidrittelmehrheiten bei der Richterwahl sowie pluralistisch besetzte Vorschlagskommissionen diese demokratische Legitimation gerade durch breiten überparteilichen Konsens herstellen, ohne einseitige parteipolitische Vereinnahmung zuzulassen. Gleichwohl schützt selbst die ausgefeilteste Verfassungsnorm unabhängige Gerichte auf Dauer kaum, wenn keine kritische öffentliche Debatte politische Übergriffe frühzeitig sichtbar macht. Demzufolge gehören verfassungsrechtlich abgesicherte Justizstandards, klare Fristen gegen Wahlblockaden und eine vielfältige, wirtschaftlich unabhängige Medienlandschaft untrennbar zusammen, damit grundrechtliche Schranken für sämtliche amtierende Regierungen dauerhaft unantastbar bleiben. Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden."
+      },
+      {
+        "id": "c1-06-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Verfassungsrechtlicher Diskursbeitrag — Aufgabe 3",
+        "scenarioEn": "Write a comprehensive Goethe C1 essay examining how constitutional democracies safeguard judicial independence and pluralistic public media against partisan capture. (Variation 3: include \"sanction, statutory penalty\")",
+        "promptDe": "Unabhängige Gerichte und freie Medien bilden zentrale Pfeiler demokratischer Kontrolle, geraten jedoch zunehmend unter politischen und ökonomischen Druck. Analysieren Sie strukturelle Schwachstellen und begründen Sie institutionelle Schutzmechanismen.\nZusatzpunkt: Verwenden Sie das Wort \"Sanktion\" (sanction, statutory penalty).",
+        "requiredPoints": [
+          {
+            "id": "c1-06-wr-h-p1",
+            "labelEn": "Diagnose vulnerability of judicial appointments to narrow majorities",
+            "keywordsDe": [
+              "unabhängigkeit",
+              "justiz",
+              "ernennung",
+              "mehrheit",
+              "untergraben"
+            ]
+          },
+          {
+            "id": "c1-06-wr-h-p2",
+            "labelEn": "Address counter-argument on democratic linkage",
+            "keywordsDe": [
+              "legitimation",
+              "entgegenzuhalten",
+              "zweidrittel",
+              "konsens"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Sanktion\" (sanction, statutory penalty) in context",
+            "keywordsDe": [
+              "sanktion",
+              "unabhängigkeit",
+              "justiz",
+              "ernennung",
+              "mehrheit",
+              "untergraben"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "wenngleich",
+          "dem ist entgegenzuhalten",
+          "gleichwohl",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Dass demokratische Verfassungen sich keineswegs allein durch regelmäßige Mehrheitswahlen tragen, sondern auf einer stabilen und wehrhaften Gewaltenteilung beruhen, tritt in politischen Krisenzeiten besonders deutlich hervor. Wenngleich gewählte Regierungen einen berechtigten Gestaltungsanspruch besitzen, zeigen jüngere internationale Entwicklungen erschreckend klar, wie rasch knappe parlamentarische Mehrheiten die sachliche Unabhängigkeit der Justiz untergraben können, sobald zentrale Ernennungsregeln, Altersgrenzen von Richterinnen oder Disziplinarverfahren lediglich einfachgesetzlich geschützt sind. Verteidiger politischer Mitsprache wenden zwar ein, Gerichte benötigten zumindest indirekte demokratische Rückbindung, um nicht als abgehobene, jeder Kontrolle entzogene Juristenkaste zu agieren. Dem ist entgegenzuhalten, dass qualifizierte Zweidrittelmehrheiten bei der Richterwahl sowie pluralistisch besetzte Vorschlagskommissionen diese demokratische Legitimation gerade durch breiten überparteilichen Konsens herstellen, ohne einseitige parteipolitische Vereinnahmung zuzulassen. Gleichwohl schützt selbst die ausgefeilteste Verfassungsnorm unabhängige Gerichte auf Dauer kaum, wenn keine kritische öffentliche Debatte politische Übergriffe frühzeitig sichtbar macht. Demzufolge gehören verfassungsrechtlich abgesicherte Justizstandards, klare Fristen gegen Wahlblockaden und eine vielfältige, wirtschaftlich unabhängige Medienlandschaft untrennbar zusammen, damit grundrechtliche Schranken für sämtliche amtierende Regierungen dauerhaft unantastbar bleiben. Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Abwägender Kurzvortrag",
+        "scenarioEn": "Deliver a clear C1 talk weighing swift removal of illegal content on social platforms against protection from overblocking.",
+        "promptDe": "Stellen Sie Vor- und Nachteile gesetzlicher Löschpflichten für soziale Netzwerke dar und erklären Sie, welche Rechte Nutzerinnen brauchen.",
+        "cueCards": [
+          "Warum unregulierte Plattformen Risiken bergen",
+          "Gefahr der vorsorglichen Löschung legaler Kritik (Overblocking)",
+          "Rolle von Transparenz und Einspruchsverfahren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Present the regulatory aim",
+            "patternsDe": [
+              "ausgangspunkt der regulierung ist",
+              "auf der einen seite verhindert",
+              "gesetzliche sorgfaltspflichten sollen"
+            ]
+          },
+          {
+            "labelEn": "Contrast with speech risk",
+            "patternsDe": [
+              "dem steht allerdings das risiko gegenüber",
+              "problematisch wird diese entwicklung",
+              "zugleich darf nicht übersehen werden"
+            ]
+          },
+          {
+            "labelEn": "Demand procedural fairness",
+            "patternsDe": [
+              "deshalb braucht es zwingend",
+              "unverzichtbar sind faire verfahren",
+              "entscheidend bleibt ein unabhängiges"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Ich möchte heute beleuchten, wie sich wirksame Plattformregulierung sinnvoll mit der verfassungsmäßigen Meinungsfreiheit vereinbaren lässt. Gesetzliche Sorgfaltspflichten sollen verhindern, dass strafbare Drohungen oder systematischer Betrug ungestört enorme Reichweite gewinnen. Dem steht allerdings das Risiko gegenüber, dass Tech-Konzerne aus Angst vor hohen Sanktionen vorsorglich auch zulässige politische Kritik oder zugespitzte Satire sperren. Deshalb braucht es zwingend niederschwellige und kostenfreie Einspruchsrechte, damit betroffene Bürgerinnen eine menschliche Prüfung verlangen und Fehler rasch korrigiert werden können. Außerdem müssen Empfehlungsalgorithmen meiner Meinung nach deutlich nachvollziehbarer gestaltet werden, und unabhängige Schlichtungsstellen sollten umstrittene Sperrungen zügig sowie unbürokratisch klären.",
+        "partnerQuestionDe": "Wie sollen kleine Online-Foren solche aufwendigen menschlichen Prüfverfahren finanziell stemmen, ohne vom Markt verdrängt zu werden?",
+        "id": "c1-06-speak-easy-1"
+      },
+      {
+        "id": "c1-06-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Abwägender Kurzvortrag — Teil 2",
+        "scenarioEn": "Deliver a clear C1 talk weighing swift removal of illegal content on social platforms against protection from overblocking. (Part 2)",
+        "promptDe": "Stellen Sie Vor- und Nachteile gesetzlicher Löschpflichten für soziale Netzwerke dar und erklären Sie, welche Rechte Nutzerinnen brauchen. Beziehen Sie auch \"Mandat\" (mandate, political or institutional authority) ein.",
+        "cueCards": [
+          "Warum unregulierte Plattformen Risiken bergen",
+          "Gefahr der vorsorglichen Löschung legaler Kritik (Overblocking)",
+          "Rolle von Transparenz und Einspruchsverfahren",
+          "Mandat"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Present the regulatory aim",
+            "patternsDe": [
+              "ausgangspunkt der regulierung ist",
+              "auf der einen seite verhindert",
+              "gesetzliche sorgfaltspflichten sollen"
+            ]
+          },
+          {
+            "labelEn": "Contrast with speech risk",
+            "patternsDe": [
+              "dem steht allerdings das risiko gegenüber",
+              "problematisch wird diese entwicklung",
+              "zugleich darf nicht übersehen werden"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Mandat\" (mandate, political or institutional authority)",
+            "patternsDe": [
+              "mandat"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Ich möchte heute beleuchten, wie sich wirksame Plattformregulierung sinnvoll mit der verfassungsmäßigen Meinungsfreiheit vereinbaren lässt. Gesetzliche Sorgfaltspflichten sollen verhindern, dass strafbare Drohungen oder systematischer Betrug ungestört enorme Reichweite gewinnen. Dem steht allerdings das Risiko gegenüber, dass Tech-Konzerne aus Angst vor hohen Sanktionen vorsorglich auch zulässige politische Kritik oder zugespitzte Satire sperren. Deshalb braucht es zwingend niederschwellige und kostenfreie Einspruchsrechte, damit betroffene Bürgerinnen eine menschliche Prüfung verlangen und Fehler rasch korrigiert werden können. Außerdem müssen Empfehlungsalgorithmen meiner Meinung nach deutlich nachvollziehbarer gestaltet werden, und unabhängige Schlichtungsstellen sollten umstrittene Sperrungen zügig sowie unbürokratisch klären. Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+        "partnerQuestionDe": "Wie sollen kleine Online-Foren solche aufwendigen menschlichen Prüfverfahren finanziell stemmen, ohne vom Markt verdrängt zu werden?"
+      },
+      {
+        "id": "c1-06-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Abwägender Kurzvortrag — Teil 3",
+        "scenarioEn": "Deliver a clear C1 talk weighing swift removal of illegal content on social platforms against protection from overblocking. (Part 3)",
+        "promptDe": "Stellen Sie Vor- und Nachteile gesetzlicher Löschpflichten für soziale Netzwerke dar und erklären Sie, welche Rechte Nutzerinnen brauchen. Beziehen Sie auch \"Sanktion\" (sanction, statutory penalty) ein.",
+        "cueCards": [
+          "Warum unregulierte Plattformen Risiken bergen",
+          "Gefahr der vorsorglichen Löschung legaler Kritik (Overblocking)",
+          "Rolle von Transparenz und Einspruchsverfahren",
+          "Sanktion"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Present the regulatory aim",
+            "patternsDe": [
+              "ausgangspunkt der regulierung ist",
+              "auf der einen seite verhindert",
+              "gesetzliche sorgfaltspflichten sollen"
+            ]
+          },
+          {
+            "labelEn": "Contrast with speech risk",
+            "patternsDe": [
+              "dem steht allerdings das risiko gegenüber",
+              "problematisch wird diese entwicklung",
+              "zugleich darf nicht übersehen werden"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Sanktion\" (sanction, statutory penalty)",
+            "patternsDe": [
+              "sanktion"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Ich möchte heute beleuchten, wie sich wirksame Plattformregulierung sinnvoll mit der verfassungsmäßigen Meinungsfreiheit vereinbaren lässt. Gesetzliche Sorgfaltspflichten sollen verhindern, dass strafbare Drohungen oder systematischer Betrug ungestört enorme Reichweite gewinnen. Dem steht allerdings das Risiko gegenüber, dass Tech-Konzerne aus Angst vor hohen Sanktionen vorsorglich auch zulässige politische Kritik oder zugespitzte Satire sperren. Deshalb braucht es zwingend niederschwellige und kostenfreie Einspruchsrechte, damit betroffene Bürgerinnen eine menschliche Prüfung verlangen und Fehler rasch korrigiert werden können. Außerdem müssen Empfehlungsalgorithmen meiner Meinung nach deutlich nachvollziehbarer gestaltet werden, und unabhängige Schlichtungsstellen sollten umstrittene Sperrungen zügig sowie unbürokratisch klären. Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos.",
+        "partnerQuestionDe": "Wie sollen kleine Online-Foren solche aufwendigen menschlichen Prüfverfahren finanziell stemmen, ohne vom Markt verdrängt zu werden?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Mediengesellschaftliche Analyse",
+        "scenarioEn": "Explain why long-term media literacy and local reporting matter more against disinformation than isolated fact-checks.",
+        "promptDe": "Erläutern Sie, weshalb klassische Faktenchecks allein gegen Desinformation nicht genügen und welche Gegenmaßnahmen wirksamer greifen.",
+        "cueCards": [
+          "Grenzen nachträglicher Richtigstellungen erklären",
+          "Einfluss emotionaler Algorithmen darstellen",
+          "Vorbeugende Medienbildung und Lokaljournalismus bewerten"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Qualify fact-check impact",
+            "patternsDe": [
+              "so verdienstvoll faktenchecks auch sind",
+              "empfindliche grenzen zeigen sich",
+              "nachträgliche korrekturen stoßen an grenzen"
+            ]
+          },
+          {
+            "labelEn": "Critique platform incentives",
+            "patternsDe": [
+              "verschärft wird diese dynamik durch",
+              "entscheidend prägen algorithmen",
+              "hinzu kommt die logik"
+            ]
+          },
+          {
+            "labelEn": "Highlight structural prevention",
+            "patternsDe": [
+              "langfristig wirksamer erscheint mir",
+              "nachhaltige widerstandskraft entsteht erst",
+              "entscheidend setzt deshalb"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "In der gesellschaftlichen Diskussion über Desinformation halte ich eine realistische Sichtweise für dringend nötig. So verdienstvoll Faktenchecks auch sind, stoßen sie bei stark polarisierten Gruppen schnell an Grenzen, weil Menschen emotionale Narrative oft zur Bestätigung ihrer sozialen Identität teilen. Verschärft wird diese Dynamik durch Empfehlungsalgorithmen, die Empörung systematisch weiter verbreiten als ruhige fachliche Einordnungen. Langfristig wirksamer erscheint mir deshalb eine kluge Kombination aus schulischer Medienbildung und starkem Lokaljournalismus. Zuerst sollten junge Menschen lernen, typische Manipulationstricks wie verkürzte Zitate frühzeitig zu durchschauen, und außerdem müssen unabhängige Redaktionen vor Ort verlässlich arbeiten können. Nur so wächst meiner Meinung nach echtes Vertrauen, weil Verlässlichkeit im Alltag direkt erfahrbar bleibt.",
+        "partnerQuestionDe": "Wie lässt sich schulische Medienbildung aktuell halten, wenn sich Plattformformate und KI-Manipulationen alle paar Monate verändern?",
+        "id": "c1-06-speak-intermediate-1"
+      },
+      {
+        "id": "c1-06-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Mediengesellschaftliche Analyse — Teil 2",
+        "scenarioEn": "Explain why long-term media literacy and local reporting matter more against disinformation than isolated fact-checks. (Part 2)",
+        "promptDe": "Erläutern Sie, weshalb klassische Faktenchecks allein gegen Desinformation nicht genügen und welche Gegenmaßnahmen wirksamer greifen. Beziehen Sie auch \"Mandat\" (mandate, political or institutional authority) ein.",
+        "cueCards": [
+          "Grenzen nachträglicher Richtigstellungen erklären",
+          "Einfluss emotionaler Algorithmen darstellen",
+          "Vorbeugende Medienbildung und Lokaljournalismus bewerten",
+          "Mandat"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Qualify fact-check impact",
+            "patternsDe": [
+              "so verdienstvoll faktenchecks auch sind",
+              "empfindliche grenzen zeigen sich",
+              "nachträgliche korrekturen stoßen an grenzen"
+            ]
+          },
+          {
+            "labelEn": "Critique platform incentives",
+            "patternsDe": [
+              "verschärft wird diese dynamik durch",
+              "entscheidend prägen algorithmen",
+              "hinzu kommt die logik"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Mandat\" (mandate, political or institutional authority)",
+            "patternsDe": [
+              "mandat"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "In der gesellschaftlichen Diskussion über Desinformation halte ich eine realistische Sichtweise für dringend nötig. So verdienstvoll Faktenchecks auch sind, stoßen sie bei stark polarisierten Gruppen schnell an Grenzen, weil Menschen emotionale Narrative oft zur Bestätigung ihrer sozialen Identität teilen. Verschärft wird diese Dynamik durch Empfehlungsalgorithmen, die Empörung systematisch weiter verbreiten als ruhige fachliche Einordnungen. Langfristig wirksamer erscheint mir deshalb eine kluge Kombination aus schulischer Medienbildung und starkem Lokaljournalismus. Zuerst sollten junge Menschen lernen, typische Manipulationstricks wie verkürzte Zitate frühzeitig zu durchschauen, und außerdem müssen unabhängige Redaktionen vor Ort verlässlich arbeiten können. Nur so wächst meiner Meinung nach echtes Vertrauen, weil Verlässlichkeit im Alltag direkt erfahrbar bleibt. Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+        "partnerQuestionDe": "Wie lässt sich schulische Medienbildung aktuell halten, wenn sich Plattformformate und KI-Manipulationen alle paar Monate verändern?"
+      },
+      {
+        "id": "c1-06-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Mediengesellschaftliche Analyse — Teil 3",
+        "scenarioEn": "Explain why long-term media literacy and local reporting matter more against disinformation than isolated fact-checks. (Part 3)",
+        "promptDe": "Erläutern Sie, weshalb klassische Faktenchecks allein gegen Desinformation nicht genügen und welche Gegenmaßnahmen wirksamer greifen. Beziehen Sie auch \"Sanktion\" (sanction, statutory penalty) ein.",
+        "cueCards": [
+          "Grenzen nachträglicher Richtigstellungen erklären",
+          "Einfluss emotionaler Algorithmen darstellen",
+          "Vorbeugende Medienbildung und Lokaljournalismus bewerten",
+          "Sanktion"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Qualify fact-check impact",
+            "patternsDe": [
+              "so verdienstvoll faktenchecks auch sind",
+              "empfindliche grenzen zeigen sich",
+              "nachträgliche korrekturen stoßen an grenzen"
+            ]
+          },
+          {
+            "labelEn": "Critique platform incentives",
+            "patternsDe": [
+              "verschärft wird diese dynamik durch",
+              "entscheidend prägen algorithmen",
+              "hinzu kommt die logik"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Sanktion\" (sanction, statutory penalty)",
+            "patternsDe": [
+              "sanktion"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "In der gesellschaftlichen Diskussion über Desinformation halte ich eine realistische Sichtweise für dringend nötig. So verdienstvoll Faktenchecks auch sind, stoßen sie bei stark polarisierten Gruppen schnell an Grenzen, weil Menschen emotionale Narrative oft zur Bestätigung ihrer sozialen Identität teilen. Verschärft wird diese Dynamik durch Empfehlungsalgorithmen, die Empörung systematisch weiter verbreiten als ruhige fachliche Einordnungen. Langfristig wirksamer erscheint mir deshalb eine kluge Kombination aus schulischer Medienbildung und starkem Lokaljournalismus. Zuerst sollten junge Menschen lernen, typische Manipulationstricks wie verkürzte Zitate frühzeitig zu durchschauen, und außerdem müssen unabhängige Redaktionen vor Ort verlässlich arbeiten können. Nur so wächst meiner Meinung nach echtes Vertrauen, weil Verlässlichkeit im Alltag direkt erfahrbar bleibt. Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos.",
+        "partnerQuestionDe": "Wie lässt sich schulische Medienbildung aktuell halten, wenn sich Plattformformate und KI-Manipulationen alle paar Monate verändern?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Rechtsstaatliche Verteidigung",
+        "scenarioEn": "Defend institutional safeguards protecting courts against partisan interference in an exam debate.",
+        "promptDe": "Verteidigen Sie in der Prüfungsdiskussion konkrete Verfassungsmechanismen, die Gerichte gegen politische Einflussnahme absichern, und gehen Sie auf den Einwand mangelnder demokratischer Kontrolle ein.",
+        "cueCards": [
+          "Schutzbedürftigkeit richterlicher Unabhängigkeit begründen",
+          "Spannungsfeld zwischen Unabhängigkeit und demokratischer Legitimation auflösen",
+          "Rolle von Öffentlichkeit und Verfassungsrang betonen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Refute unchecked majoritarianism",
+            "patternsDe": [
+              "demokratie reduziert sich nicht auf",
+              "ein häufiger irrtum besteht darin",
+              "gegen bloße mehrheitswillkür"
+            ]
+          },
+          {
+            "labelEn": "Address accountability objection",
+            "patternsDe": [
+              "der einwand mangelnder kontrolle greift",
+              "zweifelsohne brauchen gerichte",
+              "diesem bedenken lässt sich begegnen"
+            ]
+          },
+          {
+            "labelEn": "Defend supermajority safeguards",
+            "patternsDe": [
+              "gerade qualifizierte mehrheiten",
+              "verfassungsrechtlich abgesichert",
+              "nur auf diesem weg bleibt"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "modelTranscriptDe": "Ich möchte darlegen, warum eine starke Verankerung richterlicher Unabhängigkeit die Demokratie nicht schwächt, sondern überhaupt erst schützt. Demokratie reduziert sich nicht auf wechselnde knappe Parlamentsmehrheiten, weil Minderheiten und Grundrechte gerade dann geschützt bleiben müssen, wenn politische Konflikte akut eskalieren. Zweifelsohne brauchen Gerichte eine demokratische Rückbindung, damit keine abgeschottete Juristenkaste entsteht. Diesem Bedenken lässt sich wirksam begegnen, indem Ernennungsregeln verfassungsrechtlich abgesichert werden und qualifizierte Zweidrittelmehrheiten bei der Richterwahl einen breiten überparteilichen Konsens erzwingen. Außerdem könnten unabhängige Juristenräte bei politischen Blockaden feste Fristen setzen und Vorschlagslisten vorlegen, und deshalb bliebe sowohl die Handlungsfähigkeit der Gerichte als auch das Vertrauen der Bevölkerung meiner Meinung nach dauerhaft gewahrt. Letztlich sichern erst freie Medien und verfassungsfeste Verfahren gemeinsam den demokratischen Rechtsstaat.",
+        "partnerQuestionDe": "Wie reagiert eine Verfassungsordnung, wenn selbst eine Zweidrittelmehrheit eine unabhängige Gerichtsbarkeit abzubauen versucht?",
+        "id": "c1-06-speak-hard-1"
+      },
+      {
+        "id": "c1-06-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Rechtsstaatliche Verteidigung — Teil 2",
+        "scenarioEn": "Defend institutional safeguards protecting courts against partisan interference in an exam debate. (Part 2)",
+        "promptDe": "Verteidigen Sie in der Prüfungsdiskussion konkrete Verfassungsmechanismen, die Gerichte gegen politische Einflussnahme absichern, und gehen Sie auf den Einwand mangelnder demokratischer Kontrolle ein. Beziehen Sie auch \"Mandat\" (mandate, political or institutional authority) ein.",
+        "cueCards": [
+          "Schutzbedürftigkeit richterlicher Unabhängigkeit begründen",
+          "Spannungsfeld zwischen Unabhängigkeit und demokratischer Legitimation auflösen",
+          "Rolle von Öffentlichkeit und Verfassungsrang betonen",
+          "Mandat"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Refute unchecked majoritarianism",
+            "patternsDe": [
+              "demokratie reduziert sich nicht auf",
+              "ein häufiger irrtum besteht darin",
+              "gegen bloße mehrheitswillkür"
+            ]
+          },
+          {
+            "labelEn": "Address accountability objection",
+            "patternsDe": [
+              "der einwand mangelnder kontrolle greift",
+              "zweifelsohne brauchen gerichte",
+              "diesem bedenken lässt sich begegnen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Mandat\" (mandate, political or institutional authority)",
+            "patternsDe": [
+              "mandat"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "Ich möchte darlegen, warum eine starke Verankerung richterlicher Unabhängigkeit die Demokratie nicht schwächt, sondern überhaupt erst schützt. Demokratie reduziert sich nicht auf wechselnde knappe Parlamentsmehrheiten, weil Minderheiten und Grundrechte gerade dann geschützt bleiben müssen, wenn politische Konflikte akut eskalieren. Zweifelsohne brauchen Gerichte eine demokratische Rückbindung, damit keine abgeschottete Juristenkaste entsteht. Diesem Bedenken lässt sich wirksam begegnen, indem Ernennungsregeln verfassungsrechtlich abgesichert werden und qualifizierte Zweidrittelmehrheiten bei der Richterwahl einen breiten überparteilichen Konsens erzwingen. Außerdem könnten unabhängige Juristenräte bei politischen Blockaden feste Fristen setzen und Vorschlagslisten vorlegen, und deshalb bliebe sowohl die Handlungsfähigkeit der Gerichte als auch das Vertrauen der Bevölkerung meiner Meinung nach dauerhaft gewahrt. Letztlich sichern erst freie Medien und verfassungsfeste Verfahren gemeinsam den demokratischen Rechtsstaat. Private Plattformbetreiber besitzen kein demokratisches Mandat, willkürlich über die Grenzen zulässiger Debatten zu befinden.",
+        "partnerQuestionDe": "Wie reagiert eine Verfassungsordnung, wenn selbst eine Zweidrittelmehrheit eine unabhängige Gerichtsbarkeit abzubauen versucht?"
+      },
+      {
+        "id": "c1-06-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Rechtsstaatliche Verteidigung — Teil 3",
+        "scenarioEn": "Defend institutional safeguards protecting courts against partisan interference in an exam debate. (Part 3)",
+        "promptDe": "Verteidigen Sie in der Prüfungsdiskussion konkrete Verfassungsmechanismen, die Gerichte gegen politische Einflussnahme absichern, und gehen Sie auf den Einwand mangelnder demokratischer Kontrolle ein. Beziehen Sie auch \"Sanktion\" (sanction, statutory penalty) ein.",
+        "cueCards": [
+          "Schutzbedürftigkeit richterlicher Unabhängigkeit begründen",
+          "Spannungsfeld zwischen Unabhängigkeit und demokratischer Legitimation auflösen",
+          "Rolle von Öffentlichkeit und Verfassungsrang betonen",
+          "Sanktion"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Refute unchecked majoritarianism",
+            "patternsDe": [
+              "demokratie reduziert sich nicht auf",
+              "ein häufiger irrtum besteht darin",
+              "gegen bloße mehrheitswillkür"
+            ]
+          },
+          {
+            "labelEn": "Address accountability objection",
+            "patternsDe": [
+              "der einwand mangelnder kontrolle greift",
+              "zweifelsohne brauchen gerichte",
+              "diesem bedenken lässt sich begegnen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Sanktion\" (sanction, statutory penalty)",
+            "patternsDe": [
+              "sanktion"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "Ich möchte darlegen, warum eine starke Verankerung richterlicher Unabhängigkeit die Demokratie nicht schwächt, sondern überhaupt erst schützt. Demokratie reduziert sich nicht auf wechselnde knappe Parlamentsmehrheiten, weil Minderheiten und Grundrechte gerade dann geschützt bleiben müssen, wenn politische Konflikte akut eskalieren. Zweifelsohne brauchen Gerichte eine demokratische Rückbindung, damit keine abgeschottete Juristenkaste entsteht. Diesem Bedenken lässt sich wirksam begegnen, indem Ernennungsregeln verfassungsrechtlich abgesichert werden und qualifizierte Zweidrittelmehrheiten bei der Richterwahl einen breiten überparteilichen Konsens erzwingen. Außerdem könnten unabhängige Juristenräte bei politischen Blockaden feste Fristen setzen und Vorschlagslisten vorlegen, und deshalb bliebe sowohl die Handlungsfähigkeit der Gerichte als auch das Vertrauen der Bevölkerung meiner Meinung nach dauerhaft gewahrt. Letztlich sichern erst freie Medien und verfassungsfeste Verfahren gemeinsam den demokratischen Rechtsstaat. Ohne spürbare finanzielle Sanktionen bleiben Transparenzpflichten gegenüber großen Tech-Konzernen häufig wirkungslos.",
+        "partnerQuestionDe": "Wie reagiert eine Verfassungsordnung, wenn selbst eine Zweidrittelmehrheit eine unabhängige Gerichtsbarkeit abzubauen versucht?"
+      }
+    ]
+  }
+}

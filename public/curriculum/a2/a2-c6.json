@@ -1,0 +1,4853 @@
+{
+  "id": "a2-c6",
+  "level": "A2",
+  "kind": "concept",
+  "order": 6,
+  "titleDe": "Konzept 6: Adjektivdeklination",
+  "titleEn": "Adjective Endings",
+  "description": "Declension after definite, indefinite, and zero articles (nominative, accusative, dative).",
+  "goetheFocus": "Adjective endings after der/ein/zero articles",
+  "vocab": [
+    {
+      "id": "v-a2-c6-001",
+      "article": "",
+      "word": "aktiv",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "active",
+      "exampleDe": "Das ist sehr aktiv.",
+      "exampleEn": "That is very active.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "aktiv"
+    },
+    {
+      "id": "v-a2-c6-002",
+      "article": "",
+      "word": "aktuell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "current / up-to-date",
+      "exampleDe": "Mein Freund ist aktuell.",
+      "exampleEn": "My friend is current / up-to-date.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "aktuell"
+    },
+    {
+      "id": "v-a2-c6-003",
+      "article": "",
+      "word": "arm",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "poor",
+      "exampleDe": "Mein Freund ist arm.",
+      "exampleEn": "My friend is poor.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "arm"
+    },
+    {
+      "id": "v-a2-c6-004",
+      "article": "",
+      "word": "reich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "rich",
+      "exampleDe": "Das Zimmer ist reich.",
+      "exampleEn": "The room is rich.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "reich"
+    },
+    {
+      "id": "v-a2-c6-005",
+      "article": "",
+      "word": "beliebt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "popular",
+      "exampleDe": "Es ist beliebt.",
+      "exampleEn": "It is popular.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "beliebt"
+    },
+    {
+      "id": "v-a2-c6-006",
+      "article": "",
+      "word": "bequem",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "comfortable",
+      "exampleDe": "Das ist sehr bequem.",
+      "exampleEn": "That is very comfortable.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "bequem"
+    },
+    {
+      "id": "v-a2-c6-007",
+      "article": "",
+      "word": "berühmt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "famous",
+      "exampleDe": "Mein Freund ist berühmt.",
+      "exampleEn": "My friend is famous.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "berühmt"
+    },
+    {
+      "id": "v-a2-c6-008",
+      "article": "",
+      "word": "blöd",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "silly / annoying",
+      "exampleDe": "Mein Freund ist blöd.",
+      "exampleEn": "My friend is silly / annoying.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "blöd"
+    },
+    {
+      "id": "v-a2-c6-009",
+      "article": "",
+      "word": "deutlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "clear / distinct",
+      "exampleDe": "Das Zimmer ist deutlich.",
+      "exampleEn": "The room is clear / distinct.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "deutlich"
+    },
+    {
+      "id": "v-a2-c6-010",
+      "article": "",
+      "word": "dringend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "urgent",
+      "exampleDe": "Es ist dringend.",
+      "exampleEn": "It is urgent.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "dringend"
+    },
+    {
+      "id": "v-a2-c6-011",
+      "article": "",
+      "word": "dumm",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "stupid / foolish",
+      "exampleDe": "Das ist sehr dumm.",
+      "exampleEn": "That is very stupid / foolish.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "dumm"
+    },
+    {
+      "id": "v-a2-c6-012",
+      "article": "",
+      "word": "echt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "real / genuine",
+      "exampleDe": "Mein Freund ist echt.",
+      "exampleEn": "My friend is real / genuine.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "echt"
+    },
+    {
+      "id": "v-a2-c6-013",
+      "article": "",
+      "word": "eigen",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "own",
+      "exampleDe": "Mein Freund ist eigen.",
+      "exampleEn": "My friend is own.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "eigen"
+    },
+    {
+      "id": "v-a2-c6-014",
+      "article": "",
+      "word": "einzeln",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "individual / single",
+      "exampleDe": "Das Zimmer ist einzeln.",
+      "exampleEn": "The room is individual / single.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "einzeln"
+    },
+    {
+      "id": "v-a2-c6-015",
+      "article": "",
+      "word": "faul",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "lazy / rotten",
+      "exampleDe": "Es ist faul.",
+      "exampleEn": "It is lazy / rotten.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "faul"
+    },
+    {
+      "id": "v-a2-c6-016",
+      "article": "",
+      "word": "fleißig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "hardworking / diligent",
+      "exampleDe": "Das ist sehr fleißig.",
+      "exampleEn": "That is very hardworking / diligent.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "fleißig"
+    },
+    {
+      "id": "v-a2-c6-017",
+      "article": "",
+      "word": "freiwillig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "voluntary",
+      "exampleDe": "Mein Freund ist freiwillig.",
+      "exampleEn": "My friend is voluntary.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "freiwillig"
+    },
+    {
+      "id": "v-a2-c6-018",
+      "article": "",
+      "word": "freundlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "friendly",
+      "exampleDe": "Mein Freund ist freundlich.",
+      "exampleEn": "My friend is friendly.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "freundlich"
+    },
+    {
+      "id": "v-a2-c6-019",
+      "article": "",
+      "word": "früh",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "early",
+      "exampleDe": "Das Zimmer ist früh.",
+      "exampleEn": "The room is early.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "früh"
+    },
+    {
+      "id": "v-a2-c6-020",
+      "article": "",
+      "word": "furchtbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "terrible / awful",
+      "exampleDe": "Es ist furchtbar.",
+      "exampleEn": "It is terrible / awful.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "furchtbar"
+    },
+    {
+      "id": "v-a2-c6-021",
+      "article": "",
+      "word": "geehrt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "honored / dear (formal)",
+      "exampleDe": "Das ist sehr geehrt.",
+      "exampleEn": "That is very honored / dear (formal).",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "geehrt"
+    },
+    {
+      "id": "v-a2-c6-022",
+      "article": "",
+      "word": "gefährlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "dangerous",
+      "exampleDe": "Mein Freund ist gefährlich.",
+      "exampleEn": "My friend is dangerous.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "gefährlich"
+    },
+    {
+      "id": "v-a2-c6-023",
+      "article": "",
+      "word": "hässlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "ugly",
+      "exampleDe": "Mein Freund ist hässlich.",
+      "exampleEn": "My friend is ugly.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "hässlich"
+    },
+    {
+      "id": "v-a2-c6-024",
+      "article": "",
+      "word": "intelligent",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "intelligent",
+      "exampleDe": "Das Zimmer ist intelligent.",
+      "exampleEn": "The room is intelligent.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "intelligent"
+    },
+    {
+      "id": "v-a2-c6-025",
+      "article": "",
+      "word": "interessant",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "interesting",
+      "exampleDe": "Es ist interessant.",
+      "exampleEn": "It is interesting.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "interessant"
+    },
+    {
+      "id": "v-a2-c6-026",
+      "article": "",
+      "word": "klug",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "clever / smart",
+      "exampleDe": "Das ist sehr klug.",
+      "exampleEn": "That is very clever / smart.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "klug"
+    },
+    {
+      "id": "v-a2-c6-027",
+      "article": "",
+      "word": "komisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "funny / strange",
+      "exampleDe": "Mein Freund ist komisch.",
+      "exampleEn": "My friend is funny / strange.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "komisch"
+    },
+    {
+      "id": "v-a2-c6-028",
+      "article": "",
+      "word": "kostenlos",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "free of charge",
+      "exampleDe": "Mein Freund ist kostenlos.",
+      "exampleEn": "My friend is free of charge.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "kostenlos"
+    },
+    {
+      "id": "v-a2-c6-029",
+      "article": "",
+      "word": "langweilig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "boring",
+      "exampleDe": "Das Zimmer ist langweilig.",
+      "exampleEn": "The room is boring.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "langweilig"
+    },
+    {
+      "id": "v-a2-c6-030",
+      "article": "",
+      "word": "modern",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "modern",
+      "exampleDe": "Es ist modern.",
+      "exampleEn": "It is modern.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "modern"
+    },
+    {
+      "id": "v-a2-c6-031",
+      "article": "",
+      "word": "natürlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "natural / of course",
+      "exampleDe": "Das ist sehr natürlich.",
+      "exampleEn": "That is very natural / of course.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "natürlich"
+    },
+    {
+      "id": "v-a2-c6-032",
+      "article": "",
+      "word": "nett",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "nice / kind",
+      "exampleDe": "Mein Freund ist nett.",
+      "exampleEn": "My friend is nice / kind.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "nett"
+    },
+    {
+      "id": "v-a2-c6-033",
+      "article": "",
+      "word": "notwendig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "necessary",
+      "exampleDe": "Mein Freund ist notwendig.",
+      "exampleEn": "My friend is necessary.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "notwendig"
+    },
+    {
+      "id": "v-a2-c6-034",
+      "article": "",
+      "word": "nützlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "useful",
+      "exampleDe": "Das Zimmer ist nützlich.",
+      "exampleEn": "The room is useful.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "nützlich"
+    },
+    {
+      "id": "v-a2-c6-035",
+      "article": "der",
+      "word": "Fluss",
+      "plural": "die Flüsse",
+      "partOfSpeech": "Nomen",
+      "english": "river",
+      "exampleDe": "Paul findet den Fluss gut.",
+      "exampleEn": "Paul thinks the river is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Fluss"
+    },
+    {
+      "id": "v-a2-c6-036",
+      "article": "die",
+      "word": "See",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "sea / ocean (die See)",
+      "exampleDe": "Die See ist hier.",
+      "exampleEn": "The sea / ocean (die See) is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "See"
+    },
+    {
+      "id": "v-a2-c6-037",
+      "article": "die",
+      "word": "Insel",
+      "plural": "die Inseln",
+      "partOfSpeech": "Nomen",
+      "english": "island",
+      "exampleDe": "Die Insel ist sehr wichtig.",
+      "exampleEn": "The island is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Insel"
+    },
+    {
+      "id": "v-a2-c6-038",
+      "article": "der",
+      "word": "Strand",
+      "plural": "die Strände",
+      "partOfSpeech": "Nomen",
+      "english": "beach",
+      "exampleDe": "Wir sprechen über den Strand.",
+      "exampleEn": "We are talking about the beach.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Strand"
+    },
+    {
+      "id": "v-a2-c6-039",
+      "article": "der",
+      "word": "Himmel",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "sky / heaven",
+      "exampleDe": "Paul findet den Himmel gut.",
+      "exampleEn": "Paul thinks the sky / heaven is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Himmel"
+    },
+    {
+      "id": "v-a2-c6-040",
+      "article": "die",
+      "word": "Wolke",
+      "plural": "die Wolken",
+      "partOfSpeech": "Nomen",
+      "english": "cloud",
+      "exampleDe": "Ich habe eine Wolke.",
+      "exampleEn": "I have cloud.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Wolke"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-c6-t1",
+      "tier": "easy",
+      "english": "The modern man works.",
+      "acceptedAnswers": [
+        "Der moderne Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-030",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t2",
+      "tier": "easy",
+      "english": "A modern man works.",
+      "acceptedAnswers": [
+        "Ein moderner Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-030",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t3",
+      "tier": "easy",
+      "english": "The modern city is nice.",
+      "acceptedAnswers": [
+        "Die moderne Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-030",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t4",
+      "tier": "easy",
+      "english": "The modern hotel is open.",
+      "acceptedAnswers": [
+        "Das moderne Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-030",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t5",
+      "tier": "easy",
+      "english": "A modern hotel is nice.",
+      "acceptedAnswers": [
+        "Ein modernes Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-030",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t6",
+      "tier": "easy",
+      "english": "The interesting man works.",
+      "acceptedAnswers": [
+        "Der interessante Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-025",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t7",
+      "tier": "easy",
+      "english": "A interesting man works.",
+      "acceptedAnswers": [
+        "Ein interessanter Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-025",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t8",
+      "tier": "easy",
+      "english": "The interesting city is nice.",
+      "acceptedAnswers": [
+        "Die interessante Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-025",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t9",
+      "tier": "easy",
+      "english": "The interesting hotel is open.",
+      "acceptedAnswers": [
+        "Das interessante Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-025",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t10",
+      "tier": "easy",
+      "english": "A interesting hotel is nice.",
+      "acceptedAnswers": [
+        "Ein interessantes Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-025",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t11",
+      "tier": "easy",
+      "english": "The friendly man works.",
+      "acceptedAnswers": [
+        "Der freundliche Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-018",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t12",
+      "tier": "easy",
+      "english": "A friendly man works.",
+      "acceptedAnswers": [
+        "Ein freundlicher Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-018",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t13",
+      "tier": "easy",
+      "english": "The friendly city is nice.",
+      "acceptedAnswers": [
+        "Die freundliche Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-018",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t14",
+      "tier": "easy",
+      "english": "The friendly hotel is open.",
+      "acceptedAnswers": [
+        "Das freundliche Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-018",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t15",
+      "tier": "easy",
+      "english": "A friendly hotel is nice.",
+      "acceptedAnswers": [
+        "Ein freundliches Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-018",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t16",
+      "tier": "easy",
+      "english": "The comfortable man works.",
+      "acceptedAnswers": [
+        "Der bequeme Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-006",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t17",
+      "tier": "easy",
+      "english": "A comfortable man works.",
+      "acceptedAnswers": [
+        "Ein bequemer Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-006",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t18",
+      "tier": "easy",
+      "english": "The comfortable city is nice.",
+      "acceptedAnswers": [
+        "Die bequeme Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-006",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t19",
+      "tier": "easy",
+      "english": "The comfortable hotel is open.",
+      "acceptedAnswers": [
+        "Das bequeme Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-006",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t20",
+      "tier": "easy",
+      "english": "A comfortable hotel is nice.",
+      "acceptedAnswers": [
+        "Ein bequemes Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-006",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t21",
+      "tier": "easy",
+      "english": "The famous man works.",
+      "acceptedAnswers": [
+        "Der berühmte Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-007",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t22",
+      "tier": "easy",
+      "english": "A famous man works.",
+      "acceptedAnswers": [
+        "Ein berühmter Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-007",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t23",
+      "tier": "easy",
+      "english": "The famous city is nice.",
+      "acceptedAnswers": [
+        "Die berühmte Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-007",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t24",
+      "tier": "easy",
+      "english": "The famous hotel is open.",
+      "acceptedAnswers": [
+        "Das berühmte Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-007",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t25",
+      "tier": "easy",
+      "english": "A famous hotel is nice.",
+      "acceptedAnswers": [
+        "Ein berühmtes Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-007",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t26",
+      "tier": "easy",
+      "english": "The active man works.",
+      "acceptedAnswers": [
+        "Der aktive Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-001",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t27",
+      "tier": "easy",
+      "english": "A active man works.",
+      "acceptedAnswers": [
+        "Ein aktiver Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-001",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t28",
+      "tier": "easy",
+      "english": "The active city is nice.",
+      "acceptedAnswers": [
+        "Die aktive Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-001",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t29",
+      "tier": "easy",
+      "english": "The active hotel is open.",
+      "acceptedAnswers": [
+        "Das aktive Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-001",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t30",
+      "tier": "easy",
+      "english": "A active hotel is nice.",
+      "acceptedAnswers": [
+        "Ein aktives Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-001",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t31",
+      "tier": "easy",
+      "english": "The popular man works.",
+      "acceptedAnswers": [
+        "Der beliebte Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-005",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t32",
+      "tier": "easy",
+      "english": "A popular man works.",
+      "acceptedAnswers": [
+        "Ein beliebter Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-005",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t33",
+      "tier": "easy",
+      "english": "The popular city is nice.",
+      "acceptedAnswers": [
+        "Die beliebte Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-005",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t34",
+      "tier": "easy",
+      "english": "The popular hotel is open.",
+      "acceptedAnswers": [
+        "Das beliebte Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-005",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t35",
+      "tier": "easy",
+      "english": "A popular hotel is nice.",
+      "acceptedAnswers": [
+        "Ein beliebtes Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-005",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t36",
+      "tier": "easy",
+      "english": "The clear man works.",
+      "acceptedAnswers": [
+        "Der deutliche Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-009",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t37",
+      "tier": "easy",
+      "english": "A clear man works.",
+      "acceptedAnswers": [
+        "Ein deutlicher Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-009",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t38",
+      "tier": "easy",
+      "english": "The clear city is nice.",
+      "acceptedAnswers": [
+        "Die deutliche Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-009",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t39",
+      "tier": "easy",
+      "english": "The clear hotel is open.",
+      "acceptedAnswers": [
+        "Das deutliche Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-009",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t40",
+      "tier": "easy",
+      "english": "A clear hotel is nice.",
+      "acceptedAnswers": [
+        "Ein deutliches Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-009",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t41",
+      "tier": "easy",
+      "english": "The urgent man works.",
+      "acceptedAnswers": [
+        "Der dringende Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-010",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t42",
+      "tier": "easy",
+      "english": "A urgent man works.",
+      "acceptedAnswers": [
+        "Ein dringender Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-010",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t43",
+      "tier": "easy",
+      "english": "The urgent city is nice.",
+      "acceptedAnswers": [
+        "Die dringende Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-010",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t44",
+      "tier": "easy",
+      "english": "The urgent hotel is open.",
+      "acceptedAnswers": [
+        "Das dringende Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-010",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t45",
+      "tier": "easy",
+      "english": "A urgent hotel is nice.",
+      "acceptedAnswers": [
+        "Ein dringendes Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-010",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t46",
+      "tier": "easy",
+      "english": "The intelligent man works.",
+      "acceptedAnswers": [
+        "Der intelligente Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-024",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t47",
+      "tier": "easy",
+      "english": "A intelligent man works.",
+      "acceptedAnswers": [
+        "Ein intelligenter Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-024",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t48",
+      "tier": "easy",
+      "english": "The intelligent city is nice.",
+      "acceptedAnswers": [
+        "Die intelligente Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-024",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t49",
+      "tier": "easy",
+      "english": "The intelligent hotel is open.",
+      "acceptedAnswers": [
+        "Das intelligente Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-024",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t50",
+      "tier": "easy",
+      "english": "A intelligent hotel is nice.",
+      "acceptedAnswers": [
+        "Ein intelligentes Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-024",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t51",
+      "tier": "easy",
+      "english": "The clever man works.",
+      "acceptedAnswers": [
+        "Der kluge Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-026",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t52",
+      "tier": "easy",
+      "english": "A clever man works.",
+      "acceptedAnswers": [
+        "Ein kluger Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-026",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t53",
+      "tier": "easy",
+      "english": "The clever city is nice.",
+      "acceptedAnswers": [
+        "Die kluge Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-026",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t54",
+      "tier": "easy",
+      "english": "The clever hotel is open.",
+      "acceptedAnswers": [
+        "Das kluge Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-026",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t55",
+      "tier": "easy",
+      "english": "A clever hotel is nice.",
+      "acceptedAnswers": [
+        "Ein kluges Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-026",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t56",
+      "tier": "easy",
+      "english": "The funny man works.",
+      "acceptedAnswers": [
+        "Der komische Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-027",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t57",
+      "tier": "easy",
+      "english": "A funny man works.",
+      "acceptedAnswers": [
+        "Ein komischer Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-027",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t58",
+      "tier": "easy",
+      "english": "The funny city is nice.",
+      "acceptedAnswers": [
+        "Die komische Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-027",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t59",
+      "tier": "easy",
+      "english": "The funny hotel is open.",
+      "acceptedAnswers": [
+        "Das komische Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-027",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t60",
+      "tier": "easy",
+      "english": "A funny hotel is nice.",
+      "acceptedAnswers": [
+        "Ein komisches Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-027",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t61",
+      "tier": "easy",
+      "english": "The free man works.",
+      "acceptedAnswers": [
+        "Der kostenlose Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-028",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t62",
+      "tier": "easy",
+      "english": "A free man works.",
+      "acceptedAnswers": [
+        "Ein kostenloser Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-028",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t63",
+      "tier": "easy",
+      "english": "The free city is nice.",
+      "acceptedAnswers": [
+        "Die kostenlose Stadt ist schön."
+      ],
+      "grammarHint": "After 'die' in Nominative Fem, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (die): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-028",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t64",
+      "tier": "easy",
+      "english": "The free hotel is open.",
+      "acceptedAnswers": [
+        "Das kostenlose Hotel ist geöffnet."
+      ],
+      "grammarHint": "After 'das' in Nominative Neut, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (das): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-028",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t65",
+      "tier": "easy",
+      "english": "A free hotel is nice.",
+      "acceptedAnswers": [
+        "Ein kostenloses Hotel ist schön."
+      ],
+      "grammarHint": "After 'ein' in Nominative Neut, adjective takes '-es'.",
+      "keyGrammarPoint": "Indef Nom (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-028",
+        "v-a1-07-007",
+        "v-a1-c1-037",
+        "v-a1-c8-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t66",
+      "tier": "easy",
+      "english": "The boring man works.",
+      "acceptedAnswers": [
+        "Der langweilige Mann arbeitet."
+      ],
+      "grammarHint": "After definite 'der' in Nominative, adjective takes '-e'.",
+      "keyGrammarPoint": "Def Nom (der): -e",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-029",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t67",
+      "tier": "easy",
+      "english": "A boring man works.",
+      "acceptedAnswers": [
+        "Ein langweiliger Mann arbeitet."
+      ],
+      "grammarHint": "After 'ein' in Nominative Masc, adjective takes '-er' to show gender.",
+      "keyGrammarPoint": "Indef Nom (ein): -er",
+      "requiredVocabIds": [
+        "v-a1-c4-019",
+        "v-a2-c6-029",
+        "v-a1-c5-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t68",
+      "tier": "intermediate",
+      "english": "I see the modern film.",
+      "acceptedAnswers": [
+        "Ich sehe den modernen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-030",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t69",
+      "tier": "intermediate",
+      "english": "I see a modern film.",
+      "acceptedAnswers": [
+        "Ich sehe einen modernen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-030",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t70",
+      "tier": "intermediate",
+      "english": "We are looking for a modern apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine moderne Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-030",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t71",
+      "tier": "intermediate",
+      "english": "He buys a modern book.",
+      "acceptedAnswers": [
+        "Er kauft ein modernes Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-030",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t72",
+      "tier": "intermediate",
+      "english": "The modern people are waiting.",
+      "acceptedAnswers": [
+        "Die modernen Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-030",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t73",
+      "tier": "intermediate",
+      "english": "I see the interesting film.",
+      "acceptedAnswers": [
+        "Ich sehe den interessanten Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-025",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t74",
+      "tier": "intermediate",
+      "english": "I see a interesting film.",
+      "acceptedAnswers": [
+        "Ich sehe einen interessanten Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-025",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t75",
+      "tier": "intermediate",
+      "english": "We are looking for a interesting apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine interessante Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-025",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t76",
+      "tier": "intermediate",
+      "english": "He buys a interesting book.",
+      "acceptedAnswers": [
+        "Er kauft ein interessantes Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-025",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t77",
+      "tier": "intermediate",
+      "english": "The interesting people are waiting.",
+      "acceptedAnswers": [
+        "Die interessanten Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-025",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t78",
+      "tier": "intermediate",
+      "english": "I see the friendly film.",
+      "acceptedAnswers": [
+        "Ich sehe den freundlichen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-018",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t79",
+      "tier": "intermediate",
+      "english": "I see a friendly film.",
+      "acceptedAnswers": [
+        "Ich sehe einen freundlichen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-018",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t80",
+      "tier": "intermediate",
+      "english": "We are looking for a friendly apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine freundliche Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-018",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t81",
+      "tier": "intermediate",
+      "english": "He buys a friendly book.",
+      "acceptedAnswers": [
+        "Er kauft ein freundliches Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-018",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t82",
+      "tier": "intermediate",
+      "english": "The friendly people are waiting.",
+      "acceptedAnswers": [
+        "Die freundlichen Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-018",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t83",
+      "tier": "intermediate",
+      "english": "I see the comfortable film.",
+      "acceptedAnswers": [
+        "Ich sehe den bequemen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-006",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t84",
+      "tier": "intermediate",
+      "english": "I see a comfortable film.",
+      "acceptedAnswers": [
+        "Ich sehe einen bequemen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-006",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t85",
+      "tier": "intermediate",
+      "english": "We are looking for a comfortable apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine bequeme Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-006",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t86",
+      "tier": "intermediate",
+      "english": "He buys a comfortable book.",
+      "acceptedAnswers": [
+        "Er kauft ein bequemes Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-006",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t87",
+      "tier": "intermediate",
+      "english": "The comfortable people are waiting.",
+      "acceptedAnswers": [
+        "Die bequemen Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-006",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t88",
+      "tier": "intermediate",
+      "english": "I see the famous film.",
+      "acceptedAnswers": [
+        "Ich sehe den berühmten Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-007",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t89",
+      "tier": "intermediate",
+      "english": "I see a famous film.",
+      "acceptedAnswers": [
+        "Ich sehe einen berühmten Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-007",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t90",
+      "tier": "intermediate",
+      "english": "We are looking for a famous apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine berühmte Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-007",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t91",
+      "tier": "intermediate",
+      "english": "He buys a famous book.",
+      "acceptedAnswers": [
+        "Er kauft ein berühmtes Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-007",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t92",
+      "tier": "intermediate",
+      "english": "The famous people are waiting.",
+      "acceptedAnswers": [
+        "Die berühmten Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-007",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t93",
+      "tier": "intermediate",
+      "english": "I see the active film.",
+      "acceptedAnswers": [
+        "Ich sehe den aktiven Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-001",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t94",
+      "tier": "intermediate",
+      "english": "I see a active film.",
+      "acceptedAnswers": [
+        "Ich sehe einen aktiven Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-001",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t95",
+      "tier": "intermediate",
+      "english": "We are looking for a active apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine aktive Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-001",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t96",
+      "tier": "intermediate",
+      "english": "He buys a active book.",
+      "acceptedAnswers": [
+        "Er kauft ein aktives Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t97",
+      "tier": "intermediate",
+      "english": "The active people are waiting.",
+      "acceptedAnswers": [
+        "Die aktiven Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-001",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t98",
+      "tier": "intermediate",
+      "english": "I see the popular film.",
+      "acceptedAnswers": [
+        "Ich sehe den beliebten Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-005",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t99",
+      "tier": "intermediate",
+      "english": "I see a popular film.",
+      "acceptedAnswers": [
+        "Ich sehe einen beliebten Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-005",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t100",
+      "tier": "intermediate",
+      "english": "We are looking for a popular apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine beliebte Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-005",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t101",
+      "tier": "intermediate",
+      "english": "He buys a popular book.",
+      "acceptedAnswers": [
+        "Er kauft ein beliebtes Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-005",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t102",
+      "tier": "intermediate",
+      "english": "The popular people are waiting.",
+      "acceptedAnswers": [
+        "Die beliebten Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-005",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t103",
+      "tier": "intermediate",
+      "english": "I see the clear film.",
+      "acceptedAnswers": [
+        "Ich sehe den deutlichen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-009",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t104",
+      "tier": "intermediate",
+      "english": "I see a clear film.",
+      "acceptedAnswers": [
+        "Ich sehe einen deutlichen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-009",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t105",
+      "tier": "intermediate",
+      "english": "We are looking for a clear apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine deutliche Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-009",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t106",
+      "tier": "intermediate",
+      "english": "He buys a clear book.",
+      "acceptedAnswers": [
+        "Er kauft ein deutliches Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-009",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t107",
+      "tier": "intermediate",
+      "english": "The clear people are waiting.",
+      "acceptedAnswers": [
+        "Die deutlichen Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-009",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t108",
+      "tier": "intermediate",
+      "english": "I see the urgent film.",
+      "acceptedAnswers": [
+        "Ich sehe den dringenden Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-010",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t109",
+      "tier": "intermediate",
+      "english": "I see a urgent film.",
+      "acceptedAnswers": [
+        "Ich sehe einen dringenden Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-010",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t110",
+      "tier": "intermediate",
+      "english": "We are looking for a urgent apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine dringende Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-010",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t111",
+      "tier": "intermediate",
+      "english": "He buys a urgent book.",
+      "acceptedAnswers": [
+        "Er kauft ein dringendes Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-010",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t112",
+      "tier": "intermediate",
+      "english": "The urgent people are waiting.",
+      "acceptedAnswers": [
+        "Die dringenden Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-010",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t113",
+      "tier": "intermediate",
+      "english": "I see the intelligent film.",
+      "acceptedAnswers": [
+        "Ich sehe den intelligenten Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-024",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t114",
+      "tier": "intermediate",
+      "english": "I see a intelligent film.",
+      "acceptedAnswers": [
+        "Ich sehe einen intelligenten Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-024",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t115",
+      "tier": "intermediate",
+      "english": "We are looking for a intelligent apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine intelligente Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-024",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t116",
+      "tier": "intermediate",
+      "english": "He buys a intelligent book.",
+      "acceptedAnswers": [
+        "Er kauft ein intelligentes Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-024",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t117",
+      "tier": "intermediate",
+      "english": "The intelligent people are waiting.",
+      "acceptedAnswers": [
+        "Die intelligenten Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-024",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t118",
+      "tier": "intermediate",
+      "english": "I see the clever film.",
+      "acceptedAnswers": [
+        "Ich sehe den klugen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-026",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t119",
+      "tier": "intermediate",
+      "english": "I see a clever film.",
+      "acceptedAnswers": [
+        "Ich sehe einen klugen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-026",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t120",
+      "tier": "intermediate",
+      "english": "We are looking for a clever apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine kluge Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-026",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t121",
+      "tier": "intermediate",
+      "english": "He buys a clever book.",
+      "acceptedAnswers": [
+        "Er kauft ein kluges Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-026",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t122",
+      "tier": "intermediate",
+      "english": "The clever people are waiting.",
+      "acceptedAnswers": [
+        "Die klugen Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-026",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t123",
+      "tier": "intermediate",
+      "english": "I see the funny film.",
+      "acceptedAnswers": [
+        "Ich sehe den komischen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-027",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t124",
+      "tier": "intermediate",
+      "english": "I see a funny film.",
+      "acceptedAnswers": [
+        "Ich sehe einen komischen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-027",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t125",
+      "tier": "intermediate",
+      "english": "We are looking for a funny apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine komische Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-027",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t126",
+      "tier": "intermediate",
+      "english": "He buys a funny book.",
+      "acceptedAnswers": [
+        "Er kauft ein komisches Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-027",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t127",
+      "tier": "intermediate",
+      "english": "The funny people are waiting.",
+      "acceptedAnswers": [
+        "Die komischen Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-027",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t128",
+      "tier": "intermediate",
+      "english": "I see the free film.",
+      "acceptedAnswers": [
+        "Ich sehe den kostenlosen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-028",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t129",
+      "tier": "intermediate",
+      "english": "I see a free film.",
+      "acceptedAnswers": [
+        "Ich sehe einen kostenlosen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-028",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t130",
+      "tier": "intermediate",
+      "english": "We are looking for a free apartment.",
+      "acceptedAnswers": [
+        "Wir suchen eine kostenlose Wohnung."
+      ],
+      "grammarHint": "Accusative feminine ('eine') keeps '-e'.",
+      "keyGrammarPoint": "Akk Fem (eine): -e",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a2-c6-028",
+        "v-a1-02-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t131",
+      "tier": "intermediate",
+      "english": "He buys a free book.",
+      "acceptedAnswers": [
+        "Er kauft ein kostenloses Buch."
+      ],
+      "grammarHint": "Accusative neuter ('ein') takes '-es'.",
+      "keyGrammarPoint": "Akk Neut (ein): -es",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a2-c6-028",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t132",
+      "tier": "intermediate",
+      "english": "The free people are waiting.",
+      "acceptedAnswers": [
+        "Die kostenlosen Leute warten."
+      ],
+      "grammarHint": "Plural after 'die' ALWAYS takes '-en'.",
+      "keyGrammarPoint": "Plural (die): -en",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-c6-028",
+        "v-a1-c5-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t133",
+      "tier": "intermediate",
+      "english": "I see the boring film.",
+      "acceptedAnswers": [
+        "Ich sehe den langweiligen Film."
+      ],
+      "grammarHint": "Accusative masculine ('den') ALWAYS takes adjective ending '-en'.",
+      "keyGrammarPoint": "Akk Masc (den): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-c6-029",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t134",
+      "tier": "intermediate",
+      "english": "I see a boring film.",
+      "acceptedAnswers": [
+        "Ich sehe einen langweiligen Film."
+      ],
+      "grammarHint": "After 'einen' (Akk Masc), adjective takes '-en'.",
+      "keyGrammarPoint": "Akk Masc (einen): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a2-c6-029",
+        "v-a1-06-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t135",
+      "tier": "hard",
+      "english": "She speaks with the modern man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem modernen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-030"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t136",
+      "tier": "hard",
+      "english": "He lives in a modern city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer modernen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-030"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t137",
+      "tier": "hard",
+      "english": "We stay in a modern hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem modernen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-030"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t138",
+      "tier": "hard",
+      "english": "With modern friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit modernen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-030",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t139",
+      "tier": "hard",
+      "english": "Cold water is good, warm bread tastes great.",
+      "acceptedAnswers": [
+        "Kaltes Wasser ist gut, warmes Brot schmeckt gut."
+      ],
+      "grammarHint": "Zero-article Nominative Neuter takes '-es'.",
+      "keyGrammarPoint": "Zero-article Nom Neut: -es",
+      "requiredVocabIds": [
+        "v-a2-c3-036",
+        "v-a1-04-027",
+        "v-a1-c1-037",
+        "v-a1-c1-031",
+        "v-a2-c3-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t140",
+      "tier": "hard",
+      "english": "She speaks with the interesting man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem interessanten Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-025"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t141",
+      "tier": "hard",
+      "english": "He lives in a interesting city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer interessanten Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-025"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t142",
+      "tier": "hard",
+      "english": "We stay in a interesting hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem interessanten Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-025"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t143",
+      "tier": "hard",
+      "english": "With interesting friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit interessanten Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-025",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t144",
+      "tier": "hard",
+      "english": "She speaks with the friendly man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem freundlichen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t145",
+      "tier": "hard",
+      "english": "He lives in a friendly city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer freundlichen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t146",
+      "tier": "hard",
+      "english": "We stay in a friendly hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem freundlichen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t147",
+      "tier": "hard",
+      "english": "With friendly friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit freundlichen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-018",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t148",
+      "tier": "hard",
+      "english": "She speaks with the comfortable man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem bequemen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t149",
+      "tier": "hard",
+      "english": "He lives in a comfortable city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer bequemen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t150",
+      "tier": "hard",
+      "english": "We stay in a comfortable hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem bequemen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t151",
+      "tier": "hard",
+      "english": "With comfortable friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit bequemen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-006",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t152",
+      "tier": "hard",
+      "english": "She speaks with the famous man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem berühmten Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t153",
+      "tier": "hard",
+      "english": "He lives in a famous city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer berühmten Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t154",
+      "tier": "hard",
+      "english": "We stay in a famous hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem berühmten Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t155",
+      "tier": "hard",
+      "english": "With famous friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit berühmten Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-007",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t156",
+      "tier": "hard",
+      "english": "She speaks with the active man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem aktiven Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t157",
+      "tier": "hard",
+      "english": "He lives in a active city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer aktiven Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t158",
+      "tier": "hard",
+      "english": "We stay in a active hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem aktiven Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t159",
+      "tier": "hard",
+      "english": "With active friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit aktiven Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-001",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t160",
+      "tier": "hard",
+      "english": "She speaks with the popular man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem beliebten Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t161",
+      "tier": "hard",
+      "english": "He lives in a popular city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer beliebten Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t162",
+      "tier": "hard",
+      "english": "We stay in a popular hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem beliebten Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t163",
+      "tier": "hard",
+      "english": "With popular friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit beliebten Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-005",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t164",
+      "tier": "hard",
+      "english": "She speaks with the clear man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem deutlichen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-009"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t165",
+      "tier": "hard",
+      "english": "He lives in a clear city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer deutlichen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-009"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t166",
+      "tier": "hard",
+      "english": "We stay in a clear hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem deutlichen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-009"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t167",
+      "tier": "hard",
+      "english": "With clear friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit deutlichen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-009",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t168",
+      "tier": "hard",
+      "english": "She speaks with the urgent man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem dringenden Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t169",
+      "tier": "hard",
+      "english": "He lives in a urgent city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer dringenden Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t170",
+      "tier": "hard",
+      "english": "We stay in a urgent hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem dringenden Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t171",
+      "tier": "hard",
+      "english": "With urgent friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit dringenden Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-010",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t172",
+      "tier": "hard",
+      "english": "She speaks with the intelligent man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem intelligenten Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t173",
+      "tier": "hard",
+      "english": "He lives in a intelligent city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer intelligenten Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t174",
+      "tier": "hard",
+      "english": "We stay in a intelligent hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem intelligenten Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t175",
+      "tier": "hard",
+      "english": "With intelligent friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit intelligenten Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-024",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t176",
+      "tier": "hard",
+      "english": "She speaks with the clever man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem klugen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-026"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t177",
+      "tier": "hard",
+      "english": "He lives in a clever city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer klugen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-026"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t178",
+      "tier": "hard",
+      "english": "We stay in a clever hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem klugen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-026"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t179",
+      "tier": "hard",
+      "english": "With clever friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit klugen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-026",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t180",
+      "tier": "hard",
+      "english": "She speaks with the funny man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem komischen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-027"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t181",
+      "tier": "hard",
+      "english": "He lives in a funny city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer komischen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-027"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t182",
+      "tier": "hard",
+      "english": "We stay in a funny hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem komischen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-027"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t183",
+      "tier": "hard",
+      "english": "With funny friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit komischen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-027",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t184",
+      "tier": "hard",
+      "english": "She speaks with the free man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem kostenlosen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-028"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t185",
+      "tier": "hard",
+      "english": "He lives in a free city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer kostenlosen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-028"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t186",
+      "tier": "hard",
+      "english": "We stay in a free hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem kostenlosen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-028"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t187",
+      "tier": "hard",
+      "english": "With free friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit kostenlosen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-028",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t188",
+      "tier": "hard",
+      "english": "She speaks with the boring man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem langweiligen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t189",
+      "tier": "hard",
+      "english": "He lives in a boring city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer langweiligen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t190",
+      "tier": "hard",
+      "english": "We stay in a boring hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem langweiligen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t191",
+      "tier": "hard",
+      "english": "With boring friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit langweiligen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-029",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t192",
+      "tier": "hard",
+      "english": "She speaks with the dangerous man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem gefährlichen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-022"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t193",
+      "tier": "hard",
+      "english": "He lives in a dangerous city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer gefährlichen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-022"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t194",
+      "tier": "hard",
+      "english": "We stay in a dangerous hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem gefährlichen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-022"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t195",
+      "tier": "hard",
+      "english": "With dangerous friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit gefährlichen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-022",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t196",
+      "tier": "hard",
+      "english": "She speaks with the ugly man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem hässlichen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a2-c6-023"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t197",
+      "tier": "hard",
+      "english": "He lives in a ugly city.",
+      "acceptedAnswers": [
+        "Er wohnt in einer hässlichen Stadt."
+      ],
+      "grammarHint": "Dative feminine ('einer') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einer): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-023"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t198",
+      "tier": "hard",
+      "english": "We stay in a ugly hotel.",
+      "acceptedAnswers": [
+        "Wir bleiben in einem hässlichen Hotel."
+      ],
+      "grammarHint": "Dative neuter ('einem') takes '-en'.",
+      "keyGrammarPoint": "Dativ Indef (einem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a2-c6-023"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t199",
+      "tier": "hard",
+      "english": "With ugly friends we celebrate.",
+      "acceptedAnswers": [
+        "Mit hässlichen Freunden feiern wir."
+      ],
+      "grammarHint": "Zero-article dative plural takes '-en'.",
+      "keyGrammarPoint": "Zero-article Dat Pl: -en",
+      "requiredVocabIds": [
+        "v-a1-c4-023",
+        "v-a2-c6-023",
+        "v-a1-06-013",
+        "v-a1-c8-036",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    },
+    {
+      "id": "a2-c6-t200",
+      "tier": "hard",
+      "english": "She speaks with the new man.",
+      "acceptedAnswers": [
+        "Sie spricht mit dem neuen Mann."
+      ],
+      "grammarHint": "In Dative after ANY article ('dem/der/einem/einer'), adjectives ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Dativ Def (dem): -en",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c4-023",
+        "v-a1-c5-001",
+        "v-a1-c8-011"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c5",
+        "a2-c6"
+      ]
+    }
+  ]
+}

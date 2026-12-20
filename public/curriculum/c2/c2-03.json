@@ -1,0 +1,2133 @@
+{
+  "id": "c2-03",
+  "level": "C2",
+  "kind": "topic",
+  "order": 7,
+  "titleDe": "Recht, Verfassung & Gesellschaftstheorie",
+  "titleEn": "Constitutional Law & Social Theory",
+  "description": "Fundamental rights balancing, institutional legitimacy, and legal prose.",
+  "goetheFocus": "Juridical precision, genitive chains & normative argumentation",
+  "vocab": [
+    {
+      "id": "c2-03-v1",
+      "article": "die",
+      "word": "Abwägung",
+      "plural": "die Abwägungen",
+      "partOfSpeech": "Nomen",
+      "english": "balancing / weighing (of competing rights)",
+      "exampleDe": "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.",
+      "exampleEn": "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+      "clozeDe": "Zwischen Informationsfreiheit und Persönlichkeitsschutz bedarf es stets einer differenzierten ___.",
+      "clozeAnswer": "Abwägung"
+    },
+    {
+      "id": "c2-03-v2",
+      "article": "die",
+      "word": "Befugnis",
+      "plural": "die Befugnisse",
+      "partOfSpeech": "Nomen",
+      "english": "statutory authority / legal competence",
+      "exampleDe": "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+      "exampleEn": "Every expansion of police powers must stand up to the principle of legal certainty.",
+      "clozeDe": "Mit dieser Verordnung überschreitet die Behörde eindeutig ihre gesetzliche ___.",
+      "clozeAnswer": "Befugnis"
+    },
+    {
+      "id": "c2-03-v3",
+      "article": "der",
+      "word": "Ermessensspielraum",
+      "plural": "die Ermessensspielräume",
+      "partOfSpeech": "Nomen",
+      "english": "margin of discretion / administrative leeway",
+      "exampleDe": "Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein.",
+      "exampleEn": "The statute grants municipal authorities a limited margin of discretion in granting approval.",
+      "clozeDe": "Bei gebundenen Entscheidungen verbleibt der zuständigen Behörde keinerlei ___.",
+      "clozeAnswer": "Ermessensspielraum"
+    },
+    {
+      "id": "c2-03-v4",
+      "article": "der",
+      "word": "Vorbehalt",
+      "plural": "die Vorbehalte",
+      "partOfSpeech": "Nomen",
+      "english": "proviso / statutory reservation",
+      "exampleDe": "Eingriffe in die Versammlungsfreiheit stehen unter dem strengen Vorbehalt des Gesetzes.",
+      "exampleEn": "Interferences with freedom of assembly are subject to the strict reservation of statutory law.",
+      "clozeDe": "Die Zustimmung des Senats erfolgte lediglich unter dem ausdrücklichen ___ einer Nachbesserung.",
+      "clozeAnswer": "Vorbehalt"
+    },
+    {
+      "id": "c2-03-v5",
+      "article": "die",
+      "word": "Rechtsnorm",
+      "plural": "die Rechtsnormen",
+      "partOfSpeech": "Nomen",
+      "english": "legal norm / statutory rule",
+      "exampleDe": "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.",
+      "exampleEn": "A democratically enacted legal norm claims general binding force regardless of private approval.",
+      "clozeDe": "Ohne wirksame Sanktionierung büßt selbst eine eindeutig formulierte ___ ihre Bindungskraft ein.",
+      "clozeAnswer": "Rechtsnorm"
+    },
+    {
+      "id": "c2-03-v6",
+      "article": "",
+      "word": "ahnden",
+      "plural": "-",
+      "partOfSpeech": "Verb",
+      "english": "to penalize / prosecute legally",
+      "exampleDe": "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.",
+      "exampleEn": "Systematic violations of data protection must be consistently penalized through substantial fines.",
+      "clozeDe": "Der Gesetzgeber sah sich gezwungen, den Missbrauch vertraulicher Daten künftig strenger zu ___.",
+      "clozeAnswer": "ahnden"
+    },
+    {
+      "id": "c2-03-v7",
+      "article": "",
+      "word": "verfassungswidrig",
+      "plural": "-",
+      "partOfSpeech": "Adjektiv",
+      "english": "unconstitutional",
+      "exampleDe": "Der Senat erklärte die pauschale Vorratsdatenspeicherung wegen fehlender Zweckbindung für verfassungswidrig.",
+      "exampleEn": "The senate declared blanket data retention unconstitutional due to lack of purpose limitation.",
+      "clozeDe": "Ein Gesetz, das den Wesensgehalt eines Grundrechts antastet, ist offenkundig ___.",
+      "clozeAnswer": "verfassungswidrig"
+    },
+    {
+      "id": "c2-03-v8",
+      "article": "",
+      "word": "in Kraft treten",
+      "plural": "-",
+      "partOfSpeech": "Ausdruck",
+      "english": "to enter into force / take effect",
+      "exampleDe": "Nach der Verkündung im Bundesgesetzblatt wird die Novelle zum ersten Januar in Kraft treten.",
+      "exampleEn": "Following promulgation in the Federal Law Gazette, the amendment will enter into force on January first.",
+      "clozeDe": "Ohne ordnungsgemäße Veröffentlichung im Amtsblatt kann das Gesetz nicht wirksam ___.",
+      "clozeAnswer": "in Kraft treten"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c2-03-t1",
+      "tier": "easy",
+      "english": "Pursuant to Section 4, the authority may revoke the permit notwithstanding pending appeals.",
+      "acceptedAnswers": [
+        "Gemäß Paragraf 4 darf die Behörde die Genehmigung unbeschadet anhängiger Rechtsmittel widerrufen.",
+        "Gemäß § 4 kann die Behörde die Erlaubnis unbeschadet laufender Rechtsbehelfe widerrufen."
+      ],
+      "grammarHint": "Use the juridical preposition 'unbeschadet' (notwithstanding / without prejudice to) + genitive.",
+      "keyGrammarPoint": "Legal genitive preposition ('unbeschadet' + Gen.)"
+    },
+    {
+      "id": "c2-03-t2",
+      "tier": "easy",
+      "english": "Subject to parliamentary approval, the decree takes effect immediately.",
+      "acceptedAnswers": [
+        "Vorbehaltlich der parlamentarischen Zustimmung tritt die Verordnung unverzüglich in Kraft.",
+        "Vorbehaltlich einer Billigung durch das Parlament tritt der Erlass sofort in Kraft."
+      ],
+      "grammarHint": "Start with 'vorbehaltlich' + genitive ('der parlamentarischen Zustimmung').",
+      "keyGrammarPoint": "Statutory proviso ('vorbehaltlich' + Gen.)"
+    },
+    {
+      "id": "c2-03-t3",
+      "tier": "easy",
+      "english": "By virtue of its constitutional mandate, the court reviews the proportionality of every encroachment.",
+      "acceptedAnswers": [
+        "Kraft seines verfassungsrechtlichen Auftrags prüft das Gericht die Verhältnismäßigkeit jedes Eingriffs.",
+        "Kraft seines Verfassungsauftrags überprüft der Gerichtshof die Verhältnismäßigkeit eines jeden Eingriffs."
+      ],
+      "grammarHint": "Use the elevated legal preposition 'kraft' + genitive ('kraft seines ... Auftrags').",
+      "keyGrammarPoint": "Elevated legal preposition ('kraft' + Gen.)"
+    },
+    {
+      "id": "c2-03-t4",
+      "tier": "intermediate",
+      "english": "In its reasoning, the court emphasized that economic efficiency could not justify curtailing core privacy rights.",
+      "acceptedAnswers": [
+        "In seiner Begründung betonte das Gericht, wirtschaftliche Effizienz könne eine Einschränkung des Kernbereichs privater Lebensgestaltung nicht rechtfertigen.",
+        "In der Urteilsbegründung hob das Gericht hervor, dass wirtschaftliche Effizienz die Beschneidung wesentlicher Persönlichkeitsrechte nicht rechtfertigen könne."
+      ],
+      "grammarHint": "Use Konjunktiv I ('könne') for judicial indirect speech.",
+      "keyGrammarPoint": "Judicial indirect discourse (Konjunktiv I)"
+    },
+    {
+      "id": "c2-03-t5",
+      "tier": "intermediate",
+      "english": "The protection of minority rights guaranteed by the Basic Law may not be suspended even by an overwhelming majority.",
+      "acceptedAnswers": [
+        "Der durch das Grundgesetz gewährleistete Schutz von Minderheitenrechten darf selbst durch eine überwältigende Mehrheit nicht außer Kraft gesetzt werden.",
+        "Der vom Grundgesetz verbürgte Schutz der Minderheitenrechte darf auch von einer noch so großen Mehrheit nicht aufgehoben werden."
+      ],
+      "grammarHint": "Use an extended participial modifier ('Der durch das Grundgesetz gewährleistete Schutz ...').",
+      "keyGrammarPoint": "Participial legal attribute + passive modal"
+    },
+    {
+      "id": "c2-03-t6",
+      "tier": "intermediate",
+      "english": "Unless an explicit statutory basis exists, the administrative act must be annulled.",
+      "acceptedAnswers": [
+        "Sofern keine ausdrückliche gesetzliche Grundlage besteht, ist der Verwaltungsakt aufzuheben.",
+        "Insofern eine explizite Rechtsgrundlage fehlt, muss der Verwaltungsakt aufgehoben werden."
+      ],
+      "grammarHint": "Pair 'sofern' with the modal passive substitute 'sein + zu + Infinitiv' ('ist aufzuheben').",
+      "keyGrammarPoint": "Conditional 'sofern' + 'sein + zu + Infinitiv'"
+    },
+    {
+      "id": "c2-03-t7",
+      "tier": "hard",
+      "english": "The legitimacy of state power rests not least upon the predictability of the enforcement of its legal norms.",
+      "acceptedAnswers": [
+        "Die Legitimität staatlicher Gewalt beruht nicht zuletzt auf der Vorhersehbarkeit der Durchsetzung ihrer Rechtsnormen.",
+        "Die Legitimation der Staatsgewalt gründet nicht zuletzt auf der Berechenbarkeit der Anwendung ihrer Rechtsnormen."
+      ],
+      "grammarHint": "Chain three nested genitive phrases cleanly after 'auf der ...'.",
+      "keyGrammarPoint": "Complex juridical genitive chain"
+    },
+    {
+      "id": "c2-03-t8",
+      "tier": "hard",
+      "english": "Had the legislature defined the scope of discretion more narrowly, the constitutional complaint would scarcely have succeeded.",
+      "acceptedAnswers": [
+        "Hätte der Gesetzgeber den Ermessensspielraum enger gefasst, so hätte die Verfassungsbeschwerde kaum Erfolg gehabt.",
+        "Hätte das Parlament den Ermessensspielraum präziser begrenzt, wäre der Verfassungsbeschwerde wohl kaum stattgegeben worden."
+      ],
+      "grammarHint": "Use V1 Konjunktiv II pluperfect without 'wenn' + particle 'wohl kaum'.",
+      "keyGrammarPoint": "V1 Konjunktiv II conditional + epistemic 'wohl kaum'"
+    },
+    {
+      "id": "c2-03-t9",
+      "tier": "hard",
+      "english": "Notwithstanding all urgent security interests, procedural safeguards remain non-negotiable, lest the rule of law erode from within.",
+      "acceptedAnswers": [
+        "Ungeachtet aller drängenden Sicherheitsinteressen bleiben Verfahrensgarantien unverzichtbar, auf dass der Rechtsstaat nicht von innen erodiere.",
+        "Trotz aller berechtigten Sicherheitsinteressen sind rechtsstaatliche Verfahrensgarantien unabdingbar, damit der Rechtsstaat nicht von innen ausgehöhlt wird."
+      ],
+      "grammarHint": "Use 'ungeachtet' + genitive; optionally employ elevated final conjunction 'auf dass' (+ Konjunktiv I/Präsens).",
+      "keyGrammarPoint": "Elevated 'ungeachtet' + Gen. & final 'auf dass'"
+    },
+    {
+      "id": "c2-03-tr-10",
+      "tier": "easy",
+      "english": "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+      "acceptedAnswers": [
+        "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall."
+      ],
+      "grammarHint": "Use \"die Abwägung\" (Nomen).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v1"
+      ]
+    },
+    {
+      "id": "c2-03-tr-11",
+      "tier": "intermediate",
+      "english": "Every expansion of police powers must stand up to the principle of legal certainty.",
+      "acceptedAnswers": [
+        "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen."
+      ],
+      "grammarHint": "Use \"die Befugnis\" (Nomen).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v2"
+      ]
+    },
+    {
+      "id": "c2-03-tr-12",
+      "tier": "hard",
+      "english": "The statute grants municipal authorities a limited margin of discretion in granting approval.",
+      "acceptedAnswers": [
+        "Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein."
+      ],
+      "grammarHint": "Use \"der Ermessensspielraum\" (Nomen).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v3"
+      ]
+    },
+    {
+      "id": "c2-03-tr-13",
+      "tier": "easy",
+      "english": "Interferences with freedom of assembly are subject to the strict reservation of statutory law.",
+      "acceptedAnswers": [
+        "Eingriffe in die Versammlungsfreiheit stehen unter dem strengen Vorbehalt des Gesetzes."
+      ],
+      "grammarHint": "Use \"der Vorbehalt\" (Nomen).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v4"
+      ]
+    },
+    {
+      "id": "c2-03-tr-14",
+      "tier": "intermediate",
+      "english": "A democratically enacted legal norm claims general binding force regardless of private approval.",
+      "acceptedAnswers": [
+        "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung."
+      ],
+      "grammarHint": "Use \"die Rechtsnorm\" (Nomen).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v5"
+      ]
+    },
+    {
+      "id": "c2-03-tr-15",
+      "tier": "hard",
+      "english": "Systematic violations of data protection must be consistently penalized through substantial fines.",
+      "acceptedAnswers": [
+        "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden."
+      ],
+      "grammarHint": "Use \"ahnden\" (Verb).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v6"
+      ]
+    },
+    {
+      "id": "c2-03-tr-16",
+      "tier": "easy",
+      "english": "The senate declared blanket data retention unconstitutional due to lack of purpose limitation.",
+      "acceptedAnswers": [
+        "Der Senat erklärte die pauschale Vorratsdatenspeicherung wegen fehlender Zweckbindung für verfassungswidrig."
+      ],
+      "grammarHint": "Use \"verfassungswidrig\" (Adjektiv).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v7"
+      ]
+    },
+    {
+      "id": "c2-03-tr-17",
+      "tier": "intermediate",
+      "english": "Following promulgation in the Federal Law Gazette, the amendment will enter into force on January first.",
+      "acceptedAnswers": [
+        "Nach der Verkündung im Bundesgesetzblatt wird die Novelle zum ersten Januar in Kraft treten."
+      ],
+      "grammarHint": "Use \"in Kraft treten\" (Ausdruck).",
+      "keyGrammarPoint": "Constitutional Law & Social Theory",
+      "requiredVocabIds": [
+        "c2-03-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Rechtskolumne",
+        "title": "Meinungsfreiheit und Persönlichkeitsschutz im Spannungsfeld",
+        "passage": "Wann immer zugespitzte Polemiken in sozialen Netzwerken vor Gericht landen, prallen zwei verfassungsrechtliche Grundpfeiler aufeinander: auf der einen Seite das Recht auf freie Meinungsäußerung als Lebenselixier demokratischer Öffentlichkeit, auf der anderen Seite der Schutz persönlicher Ehre und informationeller Selbstbestimmung. Eine pauschale Vorrangregel zugunsten eines dieser Güter kennt das Verfassungsrecht bewusst nicht. Stattdessen verlangt das Prinzip der praktischen Konkordanz eine schonende Abwägung, die beiden Grundrechten im konkreten Einzelfall möglichst weitgehende Entfaltung belässt. Entscheidend bleibt dabei regelmäßig die Trennlinie zwischen scharfer Sachkritik — sei sie auch polemisch oder verletzend überspitzt — und bloßer Schmähung, bei der nicht mehr die Auseinandersetzung in der Sache, sondern allein die Herabwürdigung der Person im Vordergrund steht. Je stärker ein Beitrag Teil einer Debatte von öffentlichem Interesse ist, desto mehr muss die betroffene Person allerdings auch harte Zuspitzungen hinnehmen.",
+        "questions": [
+          {
+            "id": "c2-03-r-easy-q1",
+            "prompt": "Wie löst das Verfassungsrecht nach Darstellung des Textes Konflikte zwischen Meinungsfreiheit und Ehrenschutz?",
+            "options": [
+              "Es gewährt der Meinungsfreiheit in digitalen Medien grundsätzlichen Vorrang.",
+              "Es schützt die persönliche Ehre ausnahmslos vor polemischer Kritik.",
+              "Es fordert eine fallbezogene Abwägung zur größtmöglichen Wahrung beider Rechte.",
+              "Es überlässt die Entscheidung allein den Betreibern sozialer Plattformen."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "verlangt das Prinzip der praktischen Konkordanz eine schonende Abwägung, die beiden Grundrechten im konkreten Einzelfall möglichst weitgehende Entfaltung belässt.",
+            "explanation": "Practical concordance avoids blanket hierarchy and balances both rights so each remains maximally effective in the concrete case."
+          },
+          {
+            "id": "c2-03-r-easy-q2",
+            "prompt": "Wodurch unterscheidet sich juristisch gesehen zulässige Polemik von unzulässiger Schmähkritik?",
+            "options": [
+              "Polemik verzichtet stets auf emotionale oder verletzende Wortwahl.",
+              "Bei der Schmähung steht allein die Entwürdigung der Person statt des Sachthemas im Zentrum.",
+              "Schmähkritik richtet sich ausschließlich gegen staatliche Behörden.",
+              "Polemik erscheint nur in gedruckten Tageszeitungen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bei der nicht mehr die Auseinandersetzung in der Sache, sondern allein die Herabwürdigung der Person im Vordergrund steht.",
+            "explanation": "Defamatory abuse ('Schmähung') abandons substantive engagement in order to purely demean the individual."
+          },
+          {
+            "id": "c2-03-r-easy-q3",
+            "prompt": "Welcher Umstand erweitert den Spielraum für besonders scharfe öffentliche Kritik?",
+            "options": [
+              "Die Anonymität des Verfassers im Internet",
+              "Ein starker Bezug der Äußerung zu einer Frage von allgemeinem Belang",
+              "Die Zugehörigkeit der angegriffenen Person zu einem Privatunternehmen",
+              "Die geringe Reichweite des veröffentlichten Kommentars"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Je stärker ein Beitrag Teil einer Debatte von öffentlichem Interesse ist, desto mehr muss die betroffene Person allerdings auch harte Zuspitzungen hinnehmen.",
+            "explanation": "Contributions to debates of public interest tolerate sharper, harsher formulations."
+          },
+          {
+            "id": "c2-03-r-easy-q4",
+            "prompt": "Welche Rolle misst der Text der Meinungsfreiheit für das demokratische Gemeinwesen bei?",
+            "options": [
+              "Sie bildet eine unentbehrliche Lebensgrundlage des öffentlichen Diskurses.",
+              "Sie dient vornehmlich dem wirtschaftlichen Schutz privater Medienhäuser.",
+              "Sie greift nur dann, wenn wissenschaftlich belegte Tatsachen behauptet werden.",
+              "Sie tritt gegenüber jedem persönlichen Unbehagen sofort zurück."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "das Recht auf freie Meinungsäußerung als Lebenselixier demokratischer Öffentlichkeit",
+            "explanation": "Freedom of expression is explicitly characterized as the lifeblood ('Lebenselixier') of democratic public life."
+          }
+        ],
+        "id": "c2-03-read-easy-1"
+      },
+      {
+        "id": "c2-03-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Rechtskolumne — Teil 2 (Kurznachricht)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Recht, Verfassung & Gesellschaftstheorie\" üben wir heute wichtige Wörter: die Abwägung, die Befugnis, der Ermessensspielraum, der Vorbehalt. Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall. Außerdem sagt man oft: Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+        "questions": [
+          {
+            "id": "c2-03-read-easy-2-q1",
+            "prompt": "Which statement matches \"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\"?",
+            "options": [
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.",
+            "explanation": "\"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\" means \"When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.\"."
+          },
+          {
+            "id": "c2-03-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+            "explanation": "The second sentence states: \"Every expansion of police powers must stand up to the principle of legal certainty.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-03-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Rechtskolumne — Teil 3 (Aushang / Hinweis)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Wichtige Information",
+        "passage": "Hinweis zu \"Recht, Verfassung & Gesellschaftstheorie\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung. Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden. Wichtige Begriffe hierfür sind die Rechtsnorm und ahnden und verfassungswidrig und in Kraft treten.",
+        "questions": [
+          {
+            "id": "c2-03-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "All appointments are canceled.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.",
+            "explanation": "\"Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.\" translates to \"A democratically enacted legal norm claims general binding force regardless of private approval.\"."
+          },
+          {
+            "id": "c2-03-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.",
+            "explanation": "\"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\" means \"Systematic violations of data protection must be consistently penalized through substantial fines.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Verfassungstheoretischer Essay",
+        "title": "Die Grenzen der Mehrheitsherrschaft",
+        "passage": "Zu den hartnäckigsten Missverständnissen politischer Alltagssprache zählt die Gleichsetzung von Demokratie mit schrankenloser Mehrheitsherrschaft. Eine moderne Verfassungsdemokratie erschöpft sich jedoch keineswegs in der arithmetischen Feststellung wechselnder Abstimmungsmehrheiten; sie bindet gerade den siegreichen Souverän an jene übergeordneten Rechtsnormen, die erst gewährleisten, dass die heutige Minderheit morgen durch freie Überzeugung zur Mehrheit werden kann. Darin liegt der tiefe Sinn materieller Ewigkeitsgarantien und einer unabhängigen Verfassungsgerichtsbarkeit. Zwar entzündet sich regelmäßig der Einwand, nicht direkt gewählte Richterinnen und Richter dürften parlamentarische Beschlüsse nicht unter Berufung auf unbestimmte Verfassungsbegriffe kassieren. Indes verkennt diese Kritik, dass Verfassungsgerichte keine eigene politische Agenda durchsetzen, sondern vielmehr die Spielregeln des demokratischen Verfahrens sowie den unantastbaren Kern der Menschenwürde gegen kurzfristige Erregungswellen verteidigen. Wo immer Mehrheiten versuchen, Kontrollinstanzen unter Verweis auf den angeblich ungefilterten Volkswillen auszuhöhlen, sägen sie am eigenen Legitimationsast.",
+        "questions": [
+          {
+            "id": "c2-03-r-intermediate-q1",
+            "prompt": "Worin besteht laut Verfasser die Funktion verfassungsrechtlicher Bindungen für eine politische Mehrheit?",
+            "options": [
+              "Sie verhindern jeden politischen Richtungswechsel nach Wahlen.",
+              "Sie sichern die dauerhafte Chance friedlicher Machtwechsel und Minderheitenrechte.",
+              "Sie verlagern Gesetzgebungskompetenzen vollständig auf Gerichte.",
+              "Sie ersetzen Wahlen durch juristische Gutachten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die erst gewährleisten, dass die heutige Minderheit morgen durch freie Überzeugung zur Mehrheit werden kann.",
+            "explanation": "Constitutional limits preserve open competition so today's minority can democratically become tomorrow's majority."
+          },
+          {
+            "id": "c2-03-r-intermediate-q2",
+            "prompt": "Welcher typische Vorwurf wird gegenüber der Verfassungsgerichtsbarkeit im Text erwähnt?",
+            "options": [
+              "Gerichte arbeiteten zu langsam für wirtschaftliche Reformen.",
+              "Ungewählte Richter griffen anhand offener Rechtsbegriffe in Parlamentsentscheidungen ein.",
+              "Verfassungsrichter orientierten sich zu stark an Tagesumfragen.",
+              "Richterliche Urteile seien sprachlich zu einfach gehalten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nicht direkt gewählte Richterinnen und Richter dürften parlamentarische Beschlüsse nicht unter Berufung auf unbestimmte Verfassungsbegriffe kassieren.",
+            "explanation": "Critics question whether unelected judges should strike down parliamentary acts using open-textured constitutional clauses."
+          },
+          {
+            "id": "c2-03-r-intermediate-q3",
+            "prompt": "Wie rechtfertigt der Autor das richterliche Prüfungsrecht gegenüber diesem Einwand?",
+            "options": [
+              "Richter seien aufgrund ihrer Ausbildung politisch neutraler als Parlamente.",
+              "Gerichte sicherten Verfahrensregeln und Menschenwürde gegen flüchtige Stimmungen.",
+              "Verfassungsgerichte könnten im Konfliktfall jederzeit per Volksentscheid abberufen werden.",
+              "Parlamente verzichteten freiwillig auf die Prüfung von Grundrechten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sondern vielmehr die Spielregeln des demokratischen Verfahrens sowie den unantastbaren Kern der Menschenwürde gegen kurzfristige Erregungswellen verteidigen.",
+            "explanation": "Constitutional courts guard procedural democracy and human dignity against transient majoritarian impulses."
+          },
+          {
+            "id": "c2-03-r-intermediate-q4",
+            "prompt": "Was riskiert nach dem Schlusssatz eine Mehrheit, die Kontrollinstitutionen schwächt?",
+            "options": [
+              "Sie verliert selbst das Fundament ihrer eigenen rechtlichen Geltung.",
+              "Sie beschleunigt lediglich notwendige Verwaltungsreformen.",
+              "Sie erhöht das Vertrauen der Minderheit in staatliche Organe.",
+              "Sie stärkt die parlamentarische Debattenkultur."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "sägen sie am eigenen Legitimationsast.",
+            "explanation": "Undermining oversight institutions erodes the very constitutional framework that legitimizes the majority's authority."
+          }
+        ],
+        "id": "c2-03-read-intermediate-1"
+      },
+      {
+        "id": "c2-03-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Verfassungstheoretischer Essay — Teil 2 (Kurznachricht)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Recht, Verfassung & Gesellschaftstheorie\" üben wir heute wichtige Wörter: die Abwägung, die Befugnis, der Ermessensspielraum, der Vorbehalt. Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall. Außerdem sagt man oft: Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+        "questions": [
+          {
+            "id": "c2-03-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\"?",
+            "options": [
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.",
+            "explanation": "\"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\" means \"When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.\"."
+          },
+          {
+            "id": "c2-03-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+            "explanation": "The second sentence states: \"Every expansion of police powers must stand up to the principle of legal certainty.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-03-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Verfassungstheoretischer Essay — Teil 3 (Aushang / Hinweis)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Wichtige Information",
+        "passage": "Hinweis zu \"Recht, Verfassung & Gesellschaftstheorie\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung. Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden. Wichtige Begriffe hierfür sind die Rechtsnorm und ahnden und verfassungswidrig und in Kraft treten.",
+        "questions": [
+          {
+            "id": "c2-03-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "All appointments are canceled.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.",
+            "explanation": "\"Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.\" translates to \"A democratically enacted legal norm claims general binding force regardless of private approval.\"."
+          },
+          {
+            "id": "c2-03-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.",
+            "explanation": "\"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\" means \"Systematic violations of data protection must be consistently penalized through substantial fines.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Rechtssoziologische Analyse",
+        "title": "Die Kodifizierung der Entscheidung: Rechtssicherheit im digitalen Verwaltungsstaat",
+        "passage": "Mit dem Einzug algorithmischer Prognose- und Bewertungssysteme in Steuerbehörden, Sozialverwaltungen und Gefahrenabwehr vollzieht sich eine stille Verschiebung im Gefüge rechtsstaatlicher Zurechenbarkeit. Während das klassische Verwaltungsrecht den Einzelfall durch nachvollziehbare Ermessenserwägungen einer verantwortlichen Amtsperson bändigt, droht bei automatisierten Risikoprofilen jene Grauzone einzuziehen, in der statistische Korrelation unversehens an die Stelle individueller Begründung tritt. Freilich wäre es verfehlt, jede Automatisierung pauschal als Einbruch der Willkür zu dämonisieren — im Gegenteil vermögen streng geregelte Prüfroutinen menschliche Vorurteile zu zügeln und gleichförmige Sachverhalte verlässlich zu beschleunigen. Verfassungsrechtlich prekär wird der Übergang erst dort, wo das System aufgrund proprietärer Intransparenz den Betroffenen jene substantiierte Einsicht verwehrt, kraft derer sie einen belastenden Bescheid überhaupt sachkundig anfechten könnten. Ein Rechtsstaat, dessen Bürger zwar Adressaten rechnerischer Effizienz bleiben, jedoch kaum noch Subjekte begründeter Rechtfertigung sind, verspielt sein innerstes Versprechen: die Verwandlung bloßer Übermacht in rechenschaftspflichtige Herrschaft.",
+        "questions": [
+          {
+            "id": "c2-03-r-hard-q1",
+            "prompt": "Welche strukturelle Veränderung beobachtet die Analyse bei behördlichen Algorithmen?",
+            "options": [
+              "Einen Anstieg manueller Einzelfallprüfungen durch Beamtinnen und Beamte",
+              "Die schleichende Verdrängung individueller Ermessensbegründungen durch statistische Muster",
+              "Die vollständige Abschaffung sämtlicher Datenschutzgesetze in der Verwaltung",
+              "Eine stärkere Beteiligung der Verwaltungsgerichte vor Erlass von Bescheiden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "droht bei automatisierten Risikoprofilen jene Grauzone einzuziehen, in der statistische Korrelation unversehens an die Stelle individueller Begründung tritt.",
+            "explanation": "Algorithmic risk scoring threatens to substitute statistical correlation for individualized legal reasoning."
+          },
+          {
+            "id": "c2-03-r-hard-q2",
+            "prompt": "Welchen möglichen Vorteil geregelter Automatisierung erkennt der Text ausdrücklich an?",
+            "options": [
+              "Sie erspart betroffenen Personen jedes gerichtliche Rechtsmittel.",
+              "Sie kann menschliche Voreingenommenheit eindämmen und Routinefälle beschleunigen.",
+              "Sie ersetzt gesetzliche Ermächtigungsgrundlagen durch flexible Softwareupdates.",
+              "Sie macht verwaltungsinterne Aufsicht vollständig überflüssig."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im Gegenteil vermögen streng geregelte Prüfroutinen menschliche Vorurteile zu zügeln und gleichförmige Sachverhalte verlässlich zu beschleunigen.",
+            "explanation": "Well-regulated routines can curb human bias and speed up uniform administrative cases."
+          },
+          {
+            "id": "c2-03-r-hard-q3",
+            "prompt": "An welchem Punkt wird automatisierte Verwaltung laut Autor verfassungsrechtlich problematisch?",
+            "options": [
+              "Sobald elektronische Bescheide schneller als innerhalb von zwei Wochen ergehen",
+              "Wenn fehlende Transparenz den Betroffenen eine fundierte rechtliche Anfechtung verunmöglicht",
+              "Wenn private Bürger freiwillig digitale Antragsformulare nutzen",
+              "Sobald statistische Berechnungen in Steuerbescheiden auftreten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wo das System aufgrund proprietärer Intransparenz den Betroffenen jene substantiierte Einsicht verwehrt, kraft derer sie einen belastenden Bescheid überhaupt sachkundig anfechten könnten.",
+            "explanation": "Proprietary opacity becomes unconstitutional when it deprives citizens of the insight needed to mount an informed legal challenge."
+          },
+          {
+            "id": "c2-03-r-hard-q4",
+            "prompt": "Worin sieht der letzte Satz das Kernversprechen des Rechtsstaates?",
+            "options": [
+              "In der größtmöglichen Kostensenkung der öffentlichen Verwaltung",
+              "In der Bindung staatlicher Macht an nachvollziehbare Rechenschaft gegenüber den Bürgern",
+              "In der vollständigen Vermeidung technischer Innovationen im Recht",
+              "In der Übertragung behördlicher Aufgaben an private Softwareanbieter"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Verwandlung bloßer Übermacht in rechenschaftspflichtige Herrschaft.",
+            "explanation": "The rule of law transforms raw power into accountable governance where citizens are owed reasoned justification."
+          }
+        ],
+        "id": "c2-03-read-hard-1"
+      },
+      {
+        "id": "c2-03-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Rechtssoziologische Analyse — Teil 2 (Kurznachricht)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Recht, Verfassung & Gesellschaftstheorie\" üben wir heute wichtige Wörter: die Abwägung, die Befugnis, der Ermessensspielraum, der Vorbehalt. Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall. Außerdem sagt man oft: Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+        "questions": [
+          {
+            "id": "c2-03-read-hard-2-q1",
+            "prompt": "Which statement matches \"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\"?",
+            "options": [
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.",
+            "explanation": "\"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\" means \"When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.\"."
+          },
+          {
+            "id": "c2-03-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+            "explanation": "The second sentence states: \"Every expansion of police powers must stand up to the principle of legal certainty.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-03-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Rechtssoziologische Analyse — Teil 3 (Aushang / Hinweis)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Wichtige Information",
+        "passage": "Hinweis zu \"Recht, Verfassung & Gesellschaftstheorie\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung. Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden. Wichtige Begriffe hierfür sind die Rechtsnorm und ahnden und verfassungswidrig und in Kraft treten.",
+        "questions": [
+          {
+            "id": "c2-03-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "All appointments are canceled.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.",
+            "explanation": "\"Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.\" translates to \"A democratically enacted legal norm claims general binding force regardless of private approval.\"."
+          },
+          {
+            "id": "c2-03-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.",
+            "explanation": "\"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\" means \"Systematic violations of data protection must be consistently penalized through substantial fines.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Rechtspodcast",
+        "title": "Notverordnungen und parlamentarische Kontrolle",
+        "contextEn": "A constitutional jurist and a political correspondent discuss emergency executive powers and how parliaments safeguard oversight.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Korrespondent (Philipp Stark)",
+            "gender": "male",
+            "lineDe": "Frau Professorin Albrecht, in akuten Krisen heißt es oft, parlamentarische Beratungen seien schlicht zu schwerfällig — die Exekutive müsse per Verordnung rasch handeln können.",
+            "lineEn": "Professor Albrecht, in acute crises one often hears that parliamentary deliberations are simply too cumbersome—the executive must be able to act swiftly by decree."
+          },
+          {
+            "speaker": "Verfassungsrechtlerin (Prof. Ute Albrecht)",
+            "gender": "female",
+            "lineDe": "Tempo ist in Notlagen gewiss ein legitimes Gut, Herr Stark. Nur darf Schnelligkeit nicht dazu führen, dass tiefe Grundrechtseingriffe dauerhaft am Parlament vorbei etabliert werden.",
+            "lineEn": "Speed is certainly a legitimate good in emergencies, Mr. Stark. Only haste must not result in deep infringements on fundamental rights becoming permanently established past parliament."
+          },
+          {
+            "speaker": "Korrespondent (Philipp Stark)",
+            "gender": "male",
+            "lineDe": "Aber sind abstrakte Gesetzestexte nicht ohnehin auf bewegliche Verordnungen angewiesen, um auf sich wandelnde Lagen zu reagieren?",
+            "lineEn": "Yet aren't abstract statutory texts reliant on flexible decrees anyway in order to respond to shifting situations?"
+          },
+          {
+            "speaker": "Verfassungsrechtlerin (Prof. Ute Albrecht)",
+            "gender": "female",
+            "lineDe": "Unbedingt — vorausgesetzt, die Ermächtigung bleibt eng begrenzt, zeitlich befristet und unterliegt einer laufenden Kontrollpflicht. Je länger eine Ausnahme andauert, desto dringender gehört sie zurück ins Plenum.",
+            "lineEn": "Absolutely—provided the authorization remains narrowly circumscribed, time-limited, and subject to ongoing oversight. The longer an exception lasts, the more urgently it belongs back in the parliamentary chamber."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-l-easy-q1",
+            "prompt": "Welches Argument für schnelles Regierungshandeln per Verordnung nennt Philipp Stark einleitend?",
+            "options": [
+              "Parlamentarische Debatten seien verfassungsrechtlich entbehrlich.",
+              "Normale Gesetzgebungsverfahren könnten in akuten Lagen zu träge sein.",
+              "Gerichte verlangten in Krisen ausdrücklich nach Verordnungen.",
+              "Abgeordnete seien fachlich mit Detailfragen überfordert."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "parlamentarische Beratungen seien schlicht zu schwerfällig — die Exekutive müsse per Verordnung rasch handeln können.",
+            "explanation": "Stark voices the standard urgency argument that legislative deliberation can feel too slow in crises."
+          },
+          {
+            "id": "c2-03-l-easy-q2",
+            "prompt": "Welches Risiko sieht Prof. Albrecht bei dauerhaftem Regieren per Verordnung?",
+            "options": [
+              "Die vollständige Überlastung der Verwaltungsbehörden",
+              "Die schleichende Umgehung des Parlaments bei gravierenden Freiheitseingriffen",
+              "Sinkende Wahlbeteiligung bei Kommunalwahlen",
+              "Widersprüche zwischen Landes- und Kommunalhaushalten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass tiefe Grundrechtseingriffe dauerhaft am Parlament vorbei etabliert werden.",
+            "explanation": "She warns against normalizing severe rights restrictions without parliamentary backing."
+          },
+          {
+            "id": "c2-03-l-easy-q3",
+            "prompt": "Unter welchen Bedingungen hält Prof. Albrecht Verordnungen dennoch für zulässig?",
+            "options": [
+              "Nur nach einstimmiger Zustimmung sämtlicher Gerichte",
+              "Bei enger Begrenzung, Befristung und fortwährender Kontrollpflicht",
+              "Ausschließlich im Bereich der Außenpolitik",
+              "Solange keine Haushaltsmittel berührt werden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "vorausgesetzt, die Ermächtigung bleibt eng begrenzt, zeitlich befristet und unterliegt einer laufenden Kontrollpflicht.",
+            "explanation": "Delegated decrees require narrow scope, sunset limits, and continuous oversight."
+          },
+          {
+            "id": "c2-03-l-easy-q4",
+            "prompt": "Welche Regel formuliert sie abschließend für langanhaltende Ausnahmelagen?",
+            "options": [
+              "Die Exekutive erhält automatische Verlängerungsbefugnisse.",
+              "Die Entscheidungskompetenz muss zunehmend an das Parlament zurückkehren.",
+              "Betroffene Bürger verzichten vorübergehend auf Rechtsbehelfe.",
+              "Verordnungen ersetzen reguläre Gesetze auf unbestimmte Zeit."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Je länger eine Ausnahme andauert, desto dringender gehört sie zurück ins Plenum.",
+            "explanation": "Prolonged emergency measures must return to full parliamentary debate and legislation."
+          }
+        ],
+        "id": "c2-03-listen-easy-1"
+      },
+      {
+        "id": "c2-03-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Rechtspodcast — Teil 2 (Gespräch)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Constitutional Law & Social Theory.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.",
+            "lineEn": "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+            "lineEn": "Every expansion of police powers must stand up to the principle of legal certainty."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\"."
+          },
+          {
+            "id": "c2-03-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-03-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Rechtspodcast — Teil 3 (Ansage / Nachricht)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Sprachnachricht",
+        "contextEn": "Short audio message on Constitutional Law & Social Theory.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.",
+            "lineEn": "A democratically enacted legal norm claims general binding force regardless of private approval."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.",
+            "lineEn": "Systematic violations of data protection must be consistently penalized through substantial fines."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "The museum opens at midnight.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.\"."
+          },
+          {
+            "id": "c2-03-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "No food is allowed.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Akademisches Rundgespräch",
+        "title": "Deliberative Demokratie oder Technokratie der Sachzwänge?",
+        "contextEn": "A social theorist and a policy analyst debate Habermasian public deliberation versus expert-led technocratic governance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Politikberater (Dr. Martin Falk)",
+            "gender": "male",
+            "lineDe": "Bei komplexen Fragen wie Stromnetzstabilität oder Zentralbanksteuerung stößt das Ideal allumfassender Bürgerdeliberation doch an harte Grenzen — hier zählt am Ende sachliche Problemlösungskompetenz.",
+            "lineEn": "On complex issues like power-grid stability or central banking, the ideal of all-encompassing citizen deliberation surely hits hard limits—ultimately technical problem-solving competence counts."
+          },
+          {
+            "speaker": "Sozialtheoretikerin (Prof. Elena Roth)",
+            "gender": "female",
+            "lineDe": "Fachwissen ist unverzichtbar, Herr Falk; nur tarnt sich hinter dem Wort ‚Sachzwang‘ allzu häufig eine verkappte Wertentscheidung — etwa die Frage, wer welche Übergangslasten zu tragen hat.",
+            "lineEn": "Expertise is indispensable, Mr. Falk; only all too often a disguised value judgment hides behind the word 'practical necessity'—such as who bears which transitional burdens."
+          },
+          {
+            "speaker": "Politikberater (Dr. Martin Falk)",
+            "gender": "male",
+            "lineDe": "Gewiss, Verteilungsfragen gehören in politische Gremien. Indessen leidet die Akzeptanz demokratischer Politik nicht selten weniger an fehlenden Redekreisen als an handwerklicher Überforderung der Verwaltung.",
+            "lineEn": "Certainly, distributional questions belong in political bodies. Yet democratic acceptance often suffers less from a lack of discussion circles than from sheer administrative incompetence."
+          },
+          {
+            "speaker": "Sozialtheoretikerin (Prof. Elena Roth)",
+            "gender": "female",
+            "lineDe": "Beides greift ineinander: Eine Institution verliert Zuspruch, wenn sie nichts zustande bringt — aber eben auch dann, wenn Bürger das Gefühl gewinnen, über ihre Lebensgrundlagen werde hinter verschlossenen Türen ohne Begründung befunden.",
+            "lineEn": "Both interlock: an institution loses backing when it fails to deliver—yet equally when citizens get the sense that their livelihoods are decided behind closed doors without justification."
+          },
+          {
+            "speaker": "Politikberater (Dr. Martin Falk)",
+            "gender": "male",
+            "lineDe": "Also weder technokratische Arroganz noch endlose Debatten ohne Umsetzungsdruck, sondern transparente Zielvorgaben durch die Politik und kompetente Ausführung durch Fachleute.",
+            "lineEn": "So neither technocratic arrogance nor endless debates without execution pressure, but transparent goal-setting by politics and competent execution by specialists."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-l-intermediate-q1",
+            "prompt": "Worauf stützt Dr. Falk seine Skepsis gegenüber weitreichender Bürgerdeliberation?",
+            "options": [
+              "Auf das geringe Interesse der Bevölkerung an politischen Wahlen",
+              "Auf die hohe technische Komplexität bestimmter Steuerungsfelder",
+              "Auf historische Fehlentscheidungen von Verfassungsgerichten",
+              "Auf die Kosten von Fachgutachten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Bei komplexen Fragen wie Stromnetzstabilität oder Zentralbanksteuerung stößt das Ideal allumfassender Bürgerdeliberation doch an harte Grenzen",
+            "explanation": "Falk points to domains like grid stability and monetary policy where technical expertise is vital."
+          },
+          {
+            "id": "c2-03-l-intermediate-q2",
+            "prompt": "Welchen verdeckten Mechanismus kritisiert Prof. Roth am Begriff ‚Sachzwang‘?",
+            "options": [
+              "Er verschleiere verteilungspolitische Wertentscheidungen als vermeintlich alternativlos.",
+              "Er werde ausschließlich von parlamentarischen Minderheiten benutzt.",
+              "Er verhindere technologische Modernisierungen in Behörden.",
+              "Er stehe im Widerspruch zu europäischen Verträgen."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "nur tarnt sich hinter dem Wort ‚Sachzwang‘ allzu häufig eine verkappte Wertentscheidung — etwa die Frage, wer welche Übergangslasten zu tragen hat.",
+            "explanation": "She argues 'Sachzwang' often disguises value-laden distributional choices as unavoidable technical facts."
+          },
+          {
+            "id": "c2-03-l-intermediate-q3",
+            "prompt": "Welche doppelte Ursache für Vertrauensverlust beschreibt Prof. Roth im vierten Beitrag?",
+            "options": [
+              "Zu niedrige Steuern sowie zu hohe Staatsverschuldung",
+              "Mangelnde Leistungsfähigkeit einerseits und fehlende Begründungstransparenz andererseits",
+              "Übermäßige Pressefreiheit sowie mangelnde Parteidisziplin",
+              "Langsame Gerichte sowie zu häufige Volksabstimmungen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wenn sie nichts zustande bringt — aber eben auch dann, wenn Bürger das Gefühl gewinnen, über ihre Lebensgrundlagen werde hinter verschlossenen Türen ohne Begründung befunden.",
+            "explanation": "Legitimacy suffers both from output failure and from opaque, unaccountable decision-making."
+          },
+          {
+            "id": "c2-03-l-intermediate-q4",
+            "prompt": "Auf welche Aufgabenteilung einigt sich Dr. Falk am Ende des Gesprächs?",
+            "options": [
+              "Fachbehörden legen verbindliche Werte ohne Rückkopplung fest.",
+              "Die Politik bestimmt nachvollziehbar die Ziele, Experten sorgen für die Umsetzung.",
+              "Alle Fachgesetze werden unmittelbar durch Losverfahren verabschiedet.",
+              "Verwaltungen erhalten umfassende Gesetzgebungsbefugnisse."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "transparente Zielvorgaben durch die Politik und kompetente Ausführung durch Fachleute.",
+            "explanation": "He proposes pairing transparent democratic goal-setting with competent specialist execution."
+          }
+        ],
+        "id": "c2-03-listen-intermediate-1"
+      },
+      {
+        "id": "c2-03-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Akademisches Rundgespräch — Teil 2 (Gespräch)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Constitutional Law & Social Theory.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.",
+            "lineEn": "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+            "lineEn": "Every expansion of police powers must stand up to the principle of legal certainty."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\"."
+          },
+          {
+            "id": "c2-03-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-03-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Akademisches Rundgespräch — Teil 3 (Ansage / Nachricht)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Sprachnachricht",
+        "contextEn": "Short audio message on Constitutional Law & Social Theory.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.",
+            "lineEn": "A democratically enacted legal norm claims general binding force regardless of private approval."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.",
+            "lineEn": "Systematic violations of data protection must be consistently penalized through substantial fines."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "The museum opens at midnight.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.\"."
+          },
+          {
+            "id": "c2-03-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "No food is allowed.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Anhörung — Verfassungsbeschwerde",
+        "title": "Verhältnismäßigkeit bei präventiver Überwachung",
+        "contextEn": "At an appellate hearing, a constitutional judge questions a government counsel on preventive automated surveillance measures.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Berichterstatterin (Richterin Dr. Sabina Kurz)",
+            "gender": "female",
+            "lineDe": "Herr Ministerialrat, Ihre Behörde stützt die verdachtsunabhängige Datenauswertung auf die Abwehr abstrakter Gefahrenlagen. Worin genau liegt noch die rechtsstaatliche Begrenzung, wenn bereits die bloße Vorfeld-Vermutung genügt?",
+            "lineEn": "Counsel, your ministry bases suspicionless data screening on warding off abstract threat scenarios. Where precisely does the rule-of-law boundary still lie when a mere preliminary hunch suffices?"
+          },
+          {
+            "speaker": "Regierungsvertreter (Dr. Holger Brandt)",
+            "gender": "male",
+            "lineDe": "Frau Richterin, wir greifen keineswegs flächendeckend zu, sondern verknüpfen bereits vorhandene Datensätze ausschließlich anhand enger Gefahrenindikatoren — zudem greift ein unabhängiger Richtervorbehalt vor jeder weiteren Verfolgung.",
+            "lineEn": "Your Honor, we by no means intervene indiscriminately; rather, we link already existing datasets solely via narrow threat indicators—moreover, an independent judicial warrant applies before any further pursuit."
+          },
+          {
+            "speaker": "Berichterstatterin (Richterin Dr. Sabina Kurz)",
+            "gender": "female",
+            "lineDe": "Ein Richtervorbehalt auf nachgelagerter Stufe heilt aber schwerlich den Ersteingriff, sofern tausende unbeteiligte Bürger zunächst überhaupt erst in das Raster geraten, ohne je davon zu erfahren.",
+            "lineEn": "Yet a judicial warrant at a downstream stage scarcely cures the initial intrusion if thousands of uninvolved citizens are swept into the dragnet first without ever learning of it."
+          },
+          {
+            "speaker": "Regierungsvertreter (Dr. Holger Brandt)",
+            "gender": "male",
+            "lineDe": "Gleichwohl wäre der Staat handlungsunfähig, müsste er bei grenzüberschreitenden Bedrohungen stets abwarten, bis sich ein strafprozessualer Anfangsverdacht bereits im Konkreten verdichtet hat.",
+            "lineEn": "Nonetheless, the state would be incapacitated if, facing cross-border threats, it always had to wait until criminal-procedure initial suspicion had already crystallized concretely."
+          },
+          {
+            "speaker": "Berichterstatterin (Richterin Dr. Sabina Kurz)",
+            "gender": "female",
+            "lineDe": "Niemand verlangt staatliche Wehrlosigkeit. Doch gerade weil präventive Befugnisse weit ins Vorfeld ragen, müssen gesetzliche Eingriffsschwellen umso bestimmter gefasst und Benachrichtigungspflichten strikt verankert sein.",
+            "lineEn": "No one demands state defenselessness. Yet precisely because preventive powers reach far into the pre-crime sphere, statutory thresholds must be drafted all the more specifically and notification duties firmly anchored."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-l-hard-q1",
+            "prompt": "Worauf zielt die kritische Eingangsfrage von Richterin Kurz?",
+            "options": [
+              "Auf die technischen Kosten der neuen Auswertungssoftware",
+              "Auf das Fehlen klarer Eingriffsgrenzen bei Maßnahmen ohne konkreten Tatverdacht",
+              "Auf die mangelnde internationale Zusammenarbeit der Ermittlungsbehörden",
+              "Auf die Zuständigkeit der Länder im Strafprozessrecht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Worin genau liegt noch die rechtsstaatliche Begrenzung, wenn bereits die bloße Vorfeld-Vermutung genügt?",
+            "explanation": "The judge challenges where constitutional limits remain once suspicionless preliminary screening is permitted."
+          },
+          {
+            "id": "c2-03-l-hard-q2",
+            "prompt": "Mit welchen zwei Schutzmechanismen verteidigt Dr. Brandt die gesetzliche Regelung?",
+            "options": [
+              "Mit vollständiger Anonymisierung aller Daten sowie sofortiger Löschung nach einem Jahr",
+              "Mit begrenzten Gefahrenindikatoren und einem vorgelagerten parlamentarischen Ausschuss",
+              "Mit engen Indikatoren bei bestehenden Datensätzen sowie einem nachgelagerten Richtervorbehalt",
+              "Mit freiwilligen Einwilligungen der betroffenen Bürgerinnen und Bürger"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "verknüpfen bereits vorhandene Datensätze ausschließlich anhand enger Gefahrenindikatoren — zudem greift ein unabhängiger Richtervorbehalt vor jeder weiteren Verfolgung.",
+            "explanation": "Brandt cites narrow threat indicators and a subsequent judicial warrant requirement before further investigative steps."
+          },
+          {
+            "id": "c2-03-l-hard-q3",
+            "prompt": "Warum hält Richterin Kurz den genannten Richtervorbehalt für unzureichend?",
+            "options": [
+              "Weil Gerichte in Eilverfahren oft fachlich überlastet seien",
+              "Weil er die heimliche Erfassung vieler Unbeteiligter im ersten Schritt nicht verhindert",
+              "Weil Verwaltungsbehörden richterliche Beschlüsse ignorieren könnten",
+              "Weil er nur für ausländische Staatsangehörige gelte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ein Richtervorbehalt auf nachgelagerter Stufe heilt aber schwerlich den Ersteingriff, sofern tausende unbeteiligte Bürger zunächst überhaupt erst in das Raster geraten, ohne je davon zu erfahren.",
+            "explanation": "Downstream judicial review does not undo the covert sweep of innocent people during initial automated screening."
+          },
+          {
+            "id": "c2-03-l-hard-q4",
+            "prompt": "Welche Konsequenz fordert Richterin Kurz abschließend für präventive Sicherheitsgesetze?",
+            "options": [
+              "Ein ausnahmsloses Verbot sämtlicher elektronischer Datenanalysen",
+              "Präzise gesetzliche Eingriffshürden und verbindliche Informationspflichten gegenüber Betroffenen",
+              "Die vollständige Übertragung der Gefahrenabwehr auf die Strafjustiz",
+              "Die Abschaffung des Richtervorbehalts zugunsten behördlicher Selbstkontrolle"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "müssen gesetzliche Eingriffsschwellen umso bestimmter gefasst und Benachrichtigungspflichten strikt verankert sein.",
+            "explanation": "She insists that far-reaching preventive powers demand stricter statutory thresholds and mandatory post-measure notification."
+          }
+        ],
+        "id": "c2-03-listen-hard-1"
+      },
+      {
+        "id": "c2-03-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Anhörung — Verfassungsbeschwerde — Teil 2 (Gespräch)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing Constitutional Law & Social Theory.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.",
+            "lineEn": "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+            "lineEn": "Every expansion of police powers must stand up to the principle of legal certainty."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Bei kollidierenden Grundrechten verlangt das Verfassungsgericht eine sorgfältige Abwägung im Einzelfall.\"."
+          },
+          {
+            "id": "c2-03-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Every expansion of police powers must stand up to the principle of legal certainty.",
+              "When fundamental rights collide, the constitutional court demands a careful balancing in the individual case.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.\"."
+          }
+        ]
+      },
+      {
+        "id": "c2-03-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Anhörung — Verfassungsbeschwerde — Teil 3 (Ansage / Nachricht)",
+        "title": "Recht, Verfassung & Gesellschaftstheorie: Sprachnachricht",
+        "contextEn": "Short audio message on Constitutional Law & Social Theory.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.",
+            "lineEn": "A democratically enacted legal norm claims general binding force regardless of private approval."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.",
+            "lineEn": "Systematic violations of data protection must be consistently penalized through substantial fines."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-03-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "The museum opens at midnight.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Eine demokratisch gesetzte Rechtsnorm beansprucht allgemeine Verbindlichkeit unabhängig von privater Billigung.\"."
+          },
+          {
+            "id": "c2-03-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "A democratically enacted legal norm claims general binding force regardless of private approval.",
+              "No food is allowed.",
+              "Systematic violations of data protection must be consistently penalized through substantial fines.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Systematische Verstöße gegen den Datenschutz sind durch empfindliche Bußgelder konsequent zu ahnden.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Rechtspolitische Stellungnahme",
+        "scenarioEn": "Write a C2 position paper evaluating mandatory algorithmic transparency in public administration.",
+        "promptDe": "Nehmen Sie Stellung zur Forderung nach einer gesetzlichen Transparenzpflicht für automatisierte Entscheidungssysteme in Behörden. Berücksichtigen Sie rechtsstaatliche Prüfbarkeit, mögliche Effizienzgewinne und Grenzen der Offenlegung.",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-easy-p1",
+            "labelEn": "Address rule-of-law accountability & right to challenge",
+            "keywordsDe": [
+              "rechtsstaat",
+              "anfecht",
+              "begründung",
+              "nachvollzieh",
+              "befugnis"
+            ]
+          },
+          {
+            "id": "c2-03-w-easy-p2",
+            "labelEn": "Acknowledge efficiency & uniformity benefits",
+            "keywordsDe": [
+              "effizienz",
+              "beschleunig",
+              "gleichförmig",
+              "entlast",
+              "verfahren"
+            ]
+          },
+          {
+            "id": "c2-03-w-easy-p3",
+            "labelEn": "Weigh limits like trade secrets or security abuse",
+            "keywordsDe": [
+              "grenze",
+              "geschäftsgeheimnis",
+              "missbrauch",
+              "vorbehalt",
+              "schutz"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 225,
+        "targetConnectors": [
+          "vorbehaltlich",
+          "allerdings",
+          "demzufolge",
+          "indes"
+        ],
+        "modelAnswerDe": "Der zunehmende Einsatz automatisierter Prüfverfahren in öffentlichen Behörden verspricht erhebliche Entlastung bei gleichförmigen Massenverfahren sowie eine spürbare Beschleunigung der alltäglichen Bearbeitung. Indes darf administrative Effizienz niemals auf Kosten jenes rechtsstaatlichen Grundprinzips gehen, dem zufolge jeder belastende Bescheid nachvollziehbar begründet und vor unabhängigen Gerichten wirksam anfechtbar bleiben muss. Vorbehaltlich eng begrenzter Ausnahmen im Bereich der Gefahrenabwehr ist eine gesetzliche Transparenzpflicht für behördliche Entscheidungssysteme daher dringend geboten. Nur wenn Betroffene klar erkennen können, anhand welcher Kriterien ein Bescheid erging, lässt sich ein möglicher Überschuss behördlicher Befugnisse wirksam überprüfen. Allerdings stößt eine schrankenlose Offenlegung sämtlicher Quellcodes dort an legitime Grenzen, wo Geschäftsgeheimnisse privater Anbieter berührt sind oder ein manipulatives Ausnutzen der Prüfregeln droht. Demzufolge empfiehlt sich ein gestuftes Verfahren: Gegenüber dem einzelnen Bürger genügt eine verständliche Darlegung der tragenden Entscheidungsfaktoren, während unabhängige Kontrollinstanzen vollen Einblick in die Systemarchitektur sowie die verwendeten Datengrundlagen erhalten.",
+        "id": "c2-03-write-easy-1"
+      },
+      {
+        "id": "c2-03-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Rechtspolitische Stellungnahme — Aufgabe 2",
+        "scenarioEn": "Write a C2 position paper evaluating mandatory algorithmic transparency in public administration. (Variation 2: include \"statutory authority / legal competence\")",
+        "promptDe": "Nehmen Sie Stellung zur Forderung nach einer gesetzlichen Transparenzpflicht für automatisierte Entscheidungssysteme in Behörden. Berücksichtigen Sie rechtsstaatliche Prüfbarkeit, mögliche Effizienzgewinne und Grenzen der Offenlegung.\nZusatzpunkt: Verwenden Sie das Wort \"Befugnis\" (statutory authority / legal competence).",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-easy-p1",
+            "labelEn": "Address rule-of-law accountability & right to challenge",
+            "keywordsDe": [
+              "rechtsstaat",
+              "anfecht",
+              "begründung",
+              "nachvollzieh",
+              "befugnis"
+            ]
+          },
+          {
+            "id": "c2-03-w-easy-p2",
+            "labelEn": "Acknowledge efficiency & uniformity benefits",
+            "keywordsDe": [
+              "effizienz",
+              "beschleunig",
+              "gleichförmig",
+              "entlast",
+              "verfahren"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Befugnis\" (statutory authority / legal competence) in context",
+            "keywordsDe": [
+              "befugnis",
+              "rechtsstaat",
+              "anfecht",
+              "begründung",
+              "nachvollzieh",
+              "befugnis"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 250,
+        "targetConnectors": [
+          "vorbehaltlich",
+          "allerdings",
+          "demzufolge",
+          "indes"
+        ],
+        "modelAnswerDe": "Der zunehmende Einsatz automatisierter Prüfverfahren in öffentlichen Behörden verspricht erhebliche Entlastung bei gleichförmigen Massenverfahren sowie eine spürbare Beschleunigung der alltäglichen Bearbeitung. Indes darf administrative Effizienz niemals auf Kosten jenes rechtsstaatlichen Grundprinzips gehen, dem zufolge jeder belastende Bescheid nachvollziehbar begründet und vor unabhängigen Gerichten wirksam anfechtbar bleiben muss. Vorbehaltlich eng begrenzter Ausnahmen im Bereich der Gefahrenabwehr ist eine gesetzliche Transparenzpflicht für behördliche Entscheidungssysteme daher dringend geboten. Nur wenn Betroffene klar erkennen können, anhand welcher Kriterien ein Bescheid erging, lässt sich ein möglicher Überschuss behördlicher Befugnisse wirksam überprüfen. Allerdings stößt eine schrankenlose Offenlegung sämtlicher Quellcodes dort an legitime Grenzen, wo Geschäftsgeheimnisse privater Anbieter berührt sind oder ein manipulatives Ausnutzen der Prüfregeln droht. Demzufolge empfiehlt sich ein gestuftes Verfahren: Gegenüber dem einzelnen Bürger genügt eine verständliche Darlegung der tragenden Entscheidungsfaktoren, während unabhängige Kontrollinstanzen vollen Einblick in die Systemarchitektur sowie die verwendeten Datengrundlagen erhalten. Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen."
+      },
+      {
+        "id": "c2-03-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Rechtspolitische Stellungnahme — Aufgabe 3",
+        "scenarioEn": "Write a C2 position paper evaluating mandatory algorithmic transparency in public administration. (Variation 3: include \"margin of discretion / administrative leeway\")",
+        "promptDe": "Nehmen Sie Stellung zur Forderung nach einer gesetzlichen Transparenzpflicht für automatisierte Entscheidungssysteme in Behörden. Berücksichtigen Sie rechtsstaatliche Prüfbarkeit, mögliche Effizienzgewinne und Grenzen der Offenlegung.\nZusatzpunkt: Verwenden Sie das Wort \"Ermessensspielraum\" (margin of discretion / administrative leeway).",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-easy-p1",
+            "labelEn": "Address rule-of-law accountability & right to challenge",
+            "keywordsDe": [
+              "rechtsstaat",
+              "anfecht",
+              "begründung",
+              "nachvollzieh",
+              "befugnis"
+            ]
+          },
+          {
+            "id": "c2-03-w-easy-p2",
+            "labelEn": "Acknowledge efficiency & uniformity benefits",
+            "keywordsDe": [
+              "effizienz",
+              "beschleunig",
+              "gleichförmig",
+              "entlast",
+              "verfahren"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Ermessensspielraum\" (margin of discretion / administrative leeway) in context",
+            "keywordsDe": [
+              "ermessensspielraum",
+              "rechtsstaat",
+              "anfecht",
+              "begründung",
+              "nachvollzieh",
+              "befugnis"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 250,
+        "targetConnectors": [
+          "vorbehaltlich",
+          "allerdings",
+          "demzufolge",
+          "indes"
+        ],
+        "modelAnswerDe": "Der zunehmende Einsatz automatisierter Prüfverfahren in öffentlichen Behörden verspricht erhebliche Entlastung bei gleichförmigen Massenverfahren sowie eine spürbare Beschleunigung der alltäglichen Bearbeitung. Indes darf administrative Effizienz niemals auf Kosten jenes rechtsstaatlichen Grundprinzips gehen, dem zufolge jeder belastende Bescheid nachvollziehbar begründet und vor unabhängigen Gerichten wirksam anfechtbar bleiben muss. Vorbehaltlich eng begrenzter Ausnahmen im Bereich der Gefahrenabwehr ist eine gesetzliche Transparenzpflicht für behördliche Entscheidungssysteme daher dringend geboten. Nur wenn Betroffene klar erkennen können, anhand welcher Kriterien ein Bescheid erging, lässt sich ein möglicher Überschuss behördlicher Befugnisse wirksam überprüfen. Allerdings stößt eine schrankenlose Offenlegung sämtlicher Quellcodes dort an legitime Grenzen, wo Geschäftsgeheimnisse privater Anbieter berührt sind oder ein manipulatives Ausnutzen der Prüfregeln droht. Demzufolge empfiehlt sich ein gestuftes Verfahren: Gegenüber dem einzelnen Bürger genügt eine verständliche Darlegung der tragenden Entscheidungsfaktoren, während unabhängige Kontrollinstanzen vollen Einblick in die Systemarchitektur sowie die verwendeten Datengrundlagen erhalten. Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Juridisch-stilistische Umformulierung",
+        "scenarioEn": "Transform populist claims about constitutional courts into measured, precise C2 legal prose.",
+        "promptDe": "Überführen Sie die folgenden zugespitzten Alltagsbehauptungen in eine sachliche verfassungstheoretische Analyse: (1) Richter dürfen gewählten Politikern nicht einfach reinreden; (2) andererseits braucht man Schranken, damit die Mehrheit nicht alles umstößt; (3) entscheidend ist ein gutes Gleichgewicht zwischen Parlament und Gericht.",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-int-p1",
+            "labelEn": "Frame democratic tension around judicial review",
+            "keywordsDe": [
+              "legitimation",
+              "parlament",
+              "gericht",
+              "mehrheit",
+              "spannung"
+            ]
+          },
+          {
+            "id": "c2-03-w-int-p2",
+            "labelEn": "Explain constitutional safeguards for minorities",
+            "keywordsDe": [
+              "grundrecht",
+              "minderheit",
+              "rechtsnorm",
+              "schranke",
+              "verfassungswidrig"
+            ]
+          },
+          {
+            "id": "c2-03-w-int-p3",
+            "labelEn": "Advocate institutional balance & judicial restraint",
+            "keywordsDe": [
+              "gewaltenteilung",
+              "zurückhaltung",
+              "abwägung",
+              "ermessensspielraum",
+              "gleichgewicht"
+            ]
+          }
+        ],
+        "minWords": 160,
+        "maxWords": 250,
+        "targetConnectors": [
+          "einerseits",
+          "hingegen",
+          "vielmehr",
+          "insofern"
+        ],
+        "modelAnswerDe": "Im verfassungsstaatlichen Gefüge besteht zwischen parlamentarischer Gesetzgebung und gerichtlicher Normenkontrolle ein unvermeidliches Spannungsverhältnis. Einerseits stützt sich das frei gewählte Parlament auf unmittelbare demokratische Legitimation, sodass der Vorwurf richterlicher Bevormundung durchaus ernst zu nehmen ist, sofern Gerichte politische Gestaltungsspielräume über Gebühr einengen und gesetzgeberische Prioritäten durch eigene Wertungen ersetzen. Hingegen erschöpft sich moderne Verfassungsdemokratie keineswegs im unbegrenzten Vorrang flüchtiger Mehrheiten; vielmehr bedarf sie verbindlicher Rechtsnormen, die auch Minderheiten wirksam vor verfassungswidrigen Eingriffen schützen und den Bestand fairer Verfahrensregeln sowie künftiger Machtwechsel auf Dauer sichern. Insofern übt ein Verfassungsgericht keine konkurrierende Regierungstätigkeit aus, sondern wacht als Hüter über die Einhaltung jenes gemeinsamen Rahmens, innerhalb dessen demokratischer Streit überhaupt erst frei ausgetragen werden kann. Entscheidend bleibt jedoch eine gegenseitige institutionelle Rücksichtnahme im Sinne lebendiger Gewaltenteilung: Während der Gesetzgeber den Wesensgehalt der Grundrechte achten muss, haben Gerichte den politischen Ermessensspielraum zu respektieren und sorgfältige Abwägung sowie gebotene Zurückhaltung an die Stelle eigener Zweckmäßigkeitsurteile zu setzen.",
+        "id": "c2-03-write-intermediate-1"
+      },
+      {
+        "id": "c2-03-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Juridisch-stilistische Umformulierung — Aufgabe 2",
+        "scenarioEn": "Transform populist claims about constitutional courts into measured, precise C2 legal prose. (Variation 2: include \"statutory authority / legal competence\")",
+        "promptDe": "Überführen Sie die folgenden zugespitzten Alltagsbehauptungen in eine sachliche verfassungstheoretische Analyse: (1) Richter dürfen gewählten Politikern nicht einfach reinreden; (2) andererseits braucht man Schranken, damit die Mehrheit nicht alles umstößt; (3) entscheidend ist ein gutes Gleichgewicht zwischen Parlament und Gericht.\nZusatzpunkt: Verwenden Sie das Wort \"Befugnis\" (statutory authority / legal competence).",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-int-p1",
+            "labelEn": "Frame democratic tension around judicial review",
+            "keywordsDe": [
+              "legitimation",
+              "parlament",
+              "gericht",
+              "mehrheit",
+              "spannung"
+            ]
+          },
+          {
+            "id": "c2-03-w-int-p2",
+            "labelEn": "Explain constitutional safeguards for minorities",
+            "keywordsDe": [
+              "grundrecht",
+              "minderheit",
+              "rechtsnorm",
+              "schranke",
+              "verfassungswidrig"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Befugnis\" (statutory authority / legal competence) in context",
+            "keywordsDe": [
+              "befugnis",
+              "legitimation",
+              "parlament",
+              "gericht",
+              "mehrheit",
+              "spannung"
+            ]
+          }
+        ],
+        "minWords": 155,
+        "maxWords": 275,
+        "targetConnectors": [
+          "einerseits",
+          "hingegen",
+          "vielmehr",
+          "insofern"
+        ],
+        "modelAnswerDe": "Im verfassungsstaatlichen Gefüge besteht zwischen parlamentarischer Gesetzgebung und gerichtlicher Normenkontrolle ein unvermeidliches Spannungsverhältnis. Einerseits stützt sich das frei gewählte Parlament auf unmittelbare demokratische Legitimation, sodass der Vorwurf richterlicher Bevormundung durchaus ernst zu nehmen ist, sofern Gerichte politische Gestaltungsspielräume über Gebühr einengen und gesetzgeberische Prioritäten durch eigene Wertungen ersetzen. Hingegen erschöpft sich moderne Verfassungsdemokratie keineswegs im unbegrenzten Vorrang flüchtiger Mehrheiten; vielmehr bedarf sie verbindlicher Rechtsnormen, die auch Minderheiten wirksam vor verfassungswidrigen Eingriffen schützen und den Bestand fairer Verfahrensregeln sowie künftiger Machtwechsel auf Dauer sichern. Insofern übt ein Verfassungsgericht keine konkurrierende Regierungstätigkeit aus, sondern wacht als Hüter über die Einhaltung jenes gemeinsamen Rahmens, innerhalb dessen demokratischer Streit überhaupt erst frei ausgetragen werden kann. Entscheidend bleibt jedoch eine gegenseitige institutionelle Rücksichtnahme im Sinne lebendiger Gewaltenteilung: Während der Gesetzgeber den Wesensgehalt der Grundrechte achten muss, haben Gerichte den politischen Ermessensspielraum zu respektieren und sorgfältige Abwägung sowie gebotene Zurückhaltung an die Stelle eigener Zweckmäßigkeitsurteile zu setzen. Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen."
+      },
+      {
+        "id": "c2-03-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 — Juridisch-stilistische Umformulierung — Aufgabe 3",
+        "scenarioEn": "Transform populist claims about constitutional courts into measured, precise C2 legal prose. (Variation 3: include \"margin of discretion / administrative leeway\")",
+        "promptDe": "Überführen Sie die folgenden zugespitzten Alltagsbehauptungen in eine sachliche verfassungstheoretische Analyse: (1) Richter dürfen gewählten Politikern nicht einfach reinreden; (2) andererseits braucht man Schranken, damit die Mehrheit nicht alles umstößt; (3) entscheidend ist ein gutes Gleichgewicht zwischen Parlament und Gericht.\nZusatzpunkt: Verwenden Sie das Wort \"Ermessensspielraum\" (margin of discretion / administrative leeway).",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-int-p1",
+            "labelEn": "Frame democratic tension around judicial review",
+            "keywordsDe": [
+              "legitimation",
+              "parlament",
+              "gericht",
+              "mehrheit",
+              "spannung"
+            ]
+          },
+          {
+            "id": "c2-03-w-int-p2",
+            "labelEn": "Explain constitutional safeguards for minorities",
+            "keywordsDe": [
+              "grundrecht",
+              "minderheit",
+              "rechtsnorm",
+              "schranke",
+              "verfassungswidrig"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Ermessensspielraum\" (margin of discretion / administrative leeway) in context",
+            "keywordsDe": [
+              "ermessensspielraum",
+              "legitimation",
+              "parlament",
+              "gericht",
+              "mehrheit",
+              "spannung"
+            ]
+          }
+        ],
+        "minWords": 155,
+        "maxWords": 275,
+        "targetConnectors": [
+          "einerseits",
+          "hingegen",
+          "vielmehr",
+          "insofern"
+        ],
+        "modelAnswerDe": "Im verfassungsstaatlichen Gefüge besteht zwischen parlamentarischer Gesetzgebung und gerichtlicher Normenkontrolle ein unvermeidliches Spannungsverhältnis. Einerseits stützt sich das frei gewählte Parlament auf unmittelbare demokratische Legitimation, sodass der Vorwurf richterlicher Bevormundung durchaus ernst zu nehmen ist, sofern Gerichte politische Gestaltungsspielräume über Gebühr einengen und gesetzgeberische Prioritäten durch eigene Wertungen ersetzen. Hingegen erschöpft sich moderne Verfassungsdemokratie keineswegs im unbegrenzten Vorrang flüchtiger Mehrheiten; vielmehr bedarf sie verbindlicher Rechtsnormen, die auch Minderheiten wirksam vor verfassungswidrigen Eingriffen schützen und den Bestand fairer Verfahrensregeln sowie künftiger Machtwechsel auf Dauer sichern. Insofern übt ein Verfassungsgericht keine konkurrierende Regierungstätigkeit aus, sondern wacht als Hüter über die Einhaltung jenes gemeinsamen Rahmens, innerhalb dessen demokratischer Streit überhaupt erst frei ausgetragen werden kann. Entscheidend bleibt jedoch eine gegenseitige institutionelle Rücksichtnahme im Sinne lebendiger Gewaltenteilung: Während der Gesetzgeber den Wesensgehalt der Grundrechte achten muss, haben Gerichte den politischen Ermessensspielraum zu respektieren und sorgfältige Abwägung sowie gebotene Zurückhaltung an die Stelle eigener Zweckmäßigkeitsurteile zu setzen. Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Normative Grundsatz-Erörterung",
+        "scenarioEn": "Write a comprehensive C2 legal-philosophical essay weighing collective security duties against individual privacy.",
+        "promptDe": "Erörtern Sie ausführlich das Dilemma zwischen staatlicher Schutzpflicht bei neuen Sicherheitsgefahren und dem Schutz vor verdachtsunabhängiger Überwachung. Prüfen Sie dabei Kriterien der Verhältnismäßigkeit und schlagen Sie rechtsstaatliche Leitplanken vor.",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-hard-p1",
+            "labelEn": "Articulate the state's protective constitutional duty",
+            "keywordsDe": [
+              "schutzpflicht",
+              "gefahr",
+              "prävent",
+              "sicherheit",
+              "handlungsfähig"
+            ]
+          },
+          {
+            "id": "c2-03-w-hard-p2",
+            "labelEn": "Analyze proportionality & chilling effects on liberty",
+            "keywordsDe": [
+              "verhältnismäßig",
+              "überwach",
+              "einschüchter",
+              "eingriff",
+              "vorfeld"
+            ]
+          },
+          {
+            "id": "c2-03-w-hard-p3",
+            "labelEn": "Define strict legal guardrails & oversight",
+            "keywordsDe": [
+              "richtervorbehalt",
+              "befrist",
+              "ahnden",
+              "kontroll",
+              "schwelle"
+            ]
+          }
+        ],
+        "minWords": 190,
+        "maxWords": 285,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "ungeachtet",
+          "gleichwohl",
+          "mithin"
+        ],
+        "modelAnswerDe": "Kaum ein verfassungsrechtlicher Zielkonflikt prägt die Gegenwart so tiefgreifend wie die sachgerechte Abwägung zwischen staatlicher Schutzpflicht und individueller Freiheitssphäre. Einerseits trägt der Staat kraft seines Gewaltmonopols eine unübertragbare Verantwortung für das Leben, die Unversehrtheit und die Sicherheit seiner Bürger, weshalb eine völlige Beschränkung auf bloß nachträgliche Strafverfolgung angesichts komplexer, grenzüberschreitend vernetzter Gefahrenlagen kaum verantwortbar erscheint. Andererseits untergräbt eine flächendeckende Überwachung im weiten Vorfeld konkreter Tatverdachte genau jenes unbefangene gesellschaftliche Vertrauen, ohne das freie Meinungsbildung und demokratische Teilhabe erlahmen und gefährliche Einschüchterungseffekte um sich greifen. Ungeachtet berechtigter Sicherheitsinteressen darf die bloße technische Machbarkeit deshalb niemals zum stillschweigenden Maßstab gesetzlicher Befugnisse avancieren. Gleichwohl lässt sich dieser normative Konflikt nicht durch starre Totalverbote lösen, sondern erfordert eine konsequente Bindung jedes einzelnen Eingriffs an den strengen Grundsatz der Verhältnismäßigkeit. Mithin sind präventive Datenzugriffe überhaupt nur bei gesetzlich klar definierten Eingriffsschwellen, strikter Zweckbindung und enger zeitlicher Befristung verfassungsrechtlich hinnehmbar; zudem bedarf es eines unabhängigen Richtervorbehalts, zwingender nachträglicher Benachrichtigungspflichten sowie der konsequenten Bereitschaft, rechtswidrige Datennutzung empfindlich zu ahnden. Nur wo Sicherheit innerhalb überprüfbarer rechtsstaatlicher Leitplanken bleibt, schützt sie die Freiheit aller, statt sie schleichend von innen auszuhöhlen.",
+        "id": "c2-03-write-hard-1"
+      },
+      {
+        "id": "c2-03-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Normative Grundsatz-Erörterung — Aufgabe 2",
+        "scenarioEn": "Write a comprehensive C2 legal-philosophical essay weighing collective security duties against individual privacy. (Variation 2: include \"statutory authority / legal competence\")",
+        "promptDe": "Erörtern Sie ausführlich das Dilemma zwischen staatlicher Schutzpflicht bei neuen Sicherheitsgefahren und dem Schutz vor verdachtsunabhängiger Überwachung. Prüfen Sie dabei Kriterien der Verhältnismäßigkeit und schlagen Sie rechtsstaatliche Leitplanken vor.\nZusatzpunkt: Verwenden Sie das Wort \"Befugnis\" (statutory authority / legal competence).",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-hard-p1",
+            "labelEn": "Articulate the state's protective constitutional duty",
+            "keywordsDe": [
+              "schutzpflicht",
+              "gefahr",
+              "prävent",
+              "sicherheit",
+              "handlungsfähig"
+            ]
+          },
+          {
+            "id": "c2-03-w-hard-p2",
+            "labelEn": "Analyze proportionality & chilling effects on liberty",
+            "keywordsDe": [
+              "verhältnismäßig",
+              "überwach",
+              "einschüchter",
+              "eingriff",
+              "vorfeld"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Befugnis\" (statutory authority / legal competence) in context",
+            "keywordsDe": [
+              "befugnis",
+              "schutzpflicht",
+              "gefahr",
+              "prävent",
+              "sicherheit",
+              "handlungsfähig"
+            ]
+          }
+        ],
+        "minWords": 185,
+        "maxWords": 310,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "ungeachtet",
+          "gleichwohl",
+          "mithin"
+        ],
+        "modelAnswerDe": "Kaum ein verfassungsrechtlicher Zielkonflikt prägt die Gegenwart so tiefgreifend wie die sachgerechte Abwägung zwischen staatlicher Schutzpflicht und individueller Freiheitssphäre. Einerseits trägt der Staat kraft seines Gewaltmonopols eine unübertragbare Verantwortung für das Leben, die Unversehrtheit und die Sicherheit seiner Bürger, weshalb eine völlige Beschränkung auf bloß nachträgliche Strafverfolgung angesichts komplexer, grenzüberschreitend vernetzter Gefahrenlagen kaum verantwortbar erscheint. Andererseits untergräbt eine flächendeckende Überwachung im weiten Vorfeld konkreter Tatverdachte genau jenes unbefangene gesellschaftliche Vertrauen, ohne das freie Meinungsbildung und demokratische Teilhabe erlahmen und gefährliche Einschüchterungseffekte um sich greifen. Ungeachtet berechtigter Sicherheitsinteressen darf die bloße technische Machbarkeit deshalb niemals zum stillschweigenden Maßstab gesetzlicher Befugnisse avancieren. Gleichwohl lässt sich dieser normative Konflikt nicht durch starre Totalverbote lösen, sondern erfordert eine konsequente Bindung jedes einzelnen Eingriffs an den strengen Grundsatz der Verhältnismäßigkeit. Mithin sind präventive Datenzugriffe überhaupt nur bei gesetzlich klar definierten Eingriffsschwellen, strikter Zweckbindung und enger zeitlicher Befristung verfassungsrechtlich hinnehmbar; zudem bedarf es eines unabhängigen Richtervorbehalts, zwingender nachträglicher Benachrichtigungspflichten sowie der konsequenten Bereitschaft, rechtswidrige Datennutzung empfindlich zu ahnden. Nur wo Sicherheit innerhalb überprüfbarer rechtsstaatlicher Leitplanken bleibt, schützt sie die Freiheit aller, statt sie schleichend von innen auszuhöhlen. Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen."
+      },
+      {
+        "id": "c2-03-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Normative Grundsatz-Erörterung — Aufgabe 3",
+        "scenarioEn": "Write a comprehensive C2 legal-philosophical essay weighing collective security duties against individual privacy. (Variation 3: include \"margin of discretion / administrative leeway\")",
+        "promptDe": "Erörtern Sie ausführlich das Dilemma zwischen staatlicher Schutzpflicht bei neuen Sicherheitsgefahren und dem Schutz vor verdachtsunabhängiger Überwachung. Prüfen Sie dabei Kriterien der Verhältnismäßigkeit und schlagen Sie rechtsstaatliche Leitplanken vor.\nZusatzpunkt: Verwenden Sie das Wort \"Ermessensspielraum\" (margin of discretion / administrative leeway).",
+        "requiredPoints": [
+          {
+            "id": "c2-03-w-hard-p1",
+            "labelEn": "Articulate the state's protective constitutional duty",
+            "keywordsDe": [
+              "schutzpflicht",
+              "gefahr",
+              "prävent",
+              "sicherheit",
+              "handlungsfähig"
+            ]
+          },
+          {
+            "id": "c2-03-w-hard-p2",
+            "labelEn": "Analyze proportionality & chilling effects on liberty",
+            "keywordsDe": [
+              "verhältnismäßig",
+              "überwach",
+              "einschüchter",
+              "eingriff",
+              "vorfeld"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Ermessensspielraum\" (margin of discretion / administrative leeway) in context",
+            "keywordsDe": [
+              "ermessensspielraum",
+              "schutzpflicht",
+              "gefahr",
+              "prävent",
+              "sicherheit",
+              "handlungsfähig"
+            ]
+          }
+        ],
+        "minWords": 185,
+        "maxWords": 310,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "ungeachtet",
+          "gleichwohl",
+          "mithin"
+        ],
+        "modelAnswerDe": "Kaum ein verfassungsrechtlicher Zielkonflikt prägt die Gegenwart so tiefgreifend wie die sachgerechte Abwägung zwischen staatlicher Schutzpflicht und individueller Freiheitssphäre. Einerseits trägt der Staat kraft seines Gewaltmonopols eine unübertragbare Verantwortung für das Leben, die Unversehrtheit und die Sicherheit seiner Bürger, weshalb eine völlige Beschränkung auf bloß nachträgliche Strafverfolgung angesichts komplexer, grenzüberschreitend vernetzter Gefahrenlagen kaum verantwortbar erscheint. Andererseits untergräbt eine flächendeckende Überwachung im weiten Vorfeld konkreter Tatverdachte genau jenes unbefangene gesellschaftliche Vertrauen, ohne das freie Meinungsbildung und demokratische Teilhabe erlahmen und gefährliche Einschüchterungseffekte um sich greifen. Ungeachtet berechtigter Sicherheitsinteressen darf die bloße technische Machbarkeit deshalb niemals zum stillschweigenden Maßstab gesetzlicher Befugnisse avancieren. Gleichwohl lässt sich dieser normative Konflikt nicht durch starre Totalverbote lösen, sondern erfordert eine konsequente Bindung jedes einzelnen Eingriffs an den strengen Grundsatz der Verhältnismäßigkeit. Mithin sind präventive Datenzugriffe überhaupt nur bei gesetzlich klar definierten Eingriffsschwellen, strikter Zweckbindung und enger zeitlicher Befristung verfassungsrechtlich hinnehmbar; zudem bedarf es eines unabhängigen Richtervorbehalts, zwingender nachträglicher Benachrichtigungspflichten sowie der konsequenten Bereitschaft, rechtswidrige Datennutzung empfindlich zu ahnden. Nur wo Sicherheit innerhalb überprüfbarer rechtsstaatlicher Leitplanken bleibt, schützt sie die Freiheit aller, statt sie schleichend von innen auszuhöhlen. Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Verfassungsrecht",
+        "scenarioEn": "Present a structured C2 briefing on why constitutional protection of minorities strengthens rather than weakens democracy.",
+        "promptDe": "Legen Sie in einem strukturierten Kurzvortrag dar, weshalb rechtsstaatlicher Minderheitenschutz kein Hemmschuh für die Demokratie ist, sondern deren dauerhafte Funktionsfähigkeit verbürgt.",
+        "cueCards": [
+          "Unterscheidung zwischen bloßer Mehrheitsarithmetik und Verfassungsdemokratie",
+          "Schutz friedlicher Machtwechsel und freier Meinungsbildung",
+          "Beantwortung des Einwands einer vermeintlichen ‚Blockade‘ des Volkswillens"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Clarifying legal distinction",
+            "patternsDe": [
+              "zunächst gilt es zu betonen",
+              "demokratie erschöpft sich keineswegs",
+              "im kern geht es darum"
+            ]
+          },
+          {
+            "labelEn": "Addressing opposing view",
+            "patternsDe": [
+              "häufig wird eingewandt",
+              "diesem einwand steht entgegen",
+              "wer demgegenüber behauptet"
+            ]
+          },
+          {
+            "labelEn": "Normative synthesis",
+            "patternsDe": [
+              "aus verfassungsrechtlicher sicht",
+              "unterm strich sichert",
+              "abschließend bleibt zu betonen"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "Zunächst gilt es zu betonen, dass Demokratie sich keineswegs in der bloßen Durchsetzung einer jeweiligen Fünfzig-Prozent-Mehrheit erschöpft. Im Kern geht es darum, ein Verfahren aufrechtzuerhalten, in dem politische Macht zeitlich begrenzt bleibt und heutige Minderheiten ungehindert um künftige Mehrheiten werben können. Häufig wird eingewandt, feste Grundrechte und Gerichte blockierten den aktuellen Volkswillen. Diesem Einwand steht entgegen, dass eine Mehrheit ohne rechtsstaatliche Schranken jederzeit versucht sein könnte, Opposition oder kritische Presse dauerhaft zu schwächen und damit freie Wahlen auszuhöhlen. Außerdem schützt das Prinzip der Verhältnismäßigkeit jeden Einzelnen davor, zum bloßen Objekt wechselnder Stimmungen zu werden. Aus verfassungsrechtlicher Sicht bildet der Minderheitenschutz also keinen Fremdkörper, sondern die eigentliche Lebensversicherung einer offenen Gesellschaft.",
+        "partnerQuestionDe": "Wo sehen Sie die Gefahr, dass Minderheitenschutz oder gerichtliche Eingriffe tatsächlich notwendige gesellschaftliche Reformen auf Jahre verzögern?",
+        "id": "c2-03-speak-easy-1"
+      },
+      {
+        "id": "c2-03-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Verfassungsrecht — Teil 2",
+        "scenarioEn": "Present a structured C2 briefing on why constitutional protection of minorities strengthens rather than weakens democracy. (Part 2)",
+        "promptDe": "Legen Sie in einem strukturierten Kurzvortrag dar, weshalb rechtsstaatlicher Minderheitenschutz kein Hemmschuh für die Demokratie ist, sondern deren dauerhafte Funktionsfähigkeit verbürgt. Beziehen Sie auch \"Befugnis\" (statutory authority / legal competence) ein.",
+        "cueCards": [
+          "Unterscheidung zwischen bloßer Mehrheitsarithmetik und Verfassungsdemokratie",
+          "Schutz friedlicher Machtwechsel und freier Meinungsbildung",
+          "Beantwortung des Einwands einer vermeintlichen ‚Blockade‘ des Volkswillens",
+          "Befugnis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Clarifying legal distinction",
+            "patternsDe": [
+              "zunächst gilt es zu betonen",
+              "demokratie erschöpft sich keineswegs",
+              "im kern geht es darum"
+            ]
+          },
+          {
+            "labelEn": "Addressing opposing view",
+            "patternsDe": [
+              "häufig wird eingewandt",
+              "diesem einwand steht entgegen",
+              "wer demgegenüber behauptet"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Befugnis\" (statutory authority / legal competence)",
+            "patternsDe": [
+              "befugnis"
+            ]
+          }
+        ],
+        "minWords": 106,
+        "modelTranscriptDe": "Zunächst gilt es zu betonen, dass Demokratie sich keineswegs in der bloßen Durchsetzung einer jeweiligen Fünfzig-Prozent-Mehrheit erschöpft. Im Kern geht es darum, ein Verfahren aufrechtzuerhalten, in dem politische Macht zeitlich begrenzt bleibt und heutige Minderheiten ungehindert um künftige Mehrheiten werben können. Häufig wird eingewandt, feste Grundrechte und Gerichte blockierten den aktuellen Volkswillen. Diesem Einwand steht entgegen, dass eine Mehrheit ohne rechtsstaatliche Schranken jederzeit versucht sein könnte, Opposition oder kritische Presse dauerhaft zu schwächen und damit freie Wahlen auszuhöhlen. Außerdem schützt das Prinzip der Verhältnismäßigkeit jeden Einzelnen davor, zum bloßen Objekt wechselnder Stimmungen zu werden. Aus verfassungsrechtlicher Sicht bildet der Minderheitenschutz also keinen Fremdkörper, sondern die eigentliche Lebensversicherung einer offenen Gesellschaft. Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+        "partnerQuestionDe": "Wo sehen Sie die Gefahr, dass Minderheitenschutz oder gerichtliche Eingriffe tatsächlich notwendige gesellschaftliche Reformen auf Jahre verzögern?"
+      },
+      {
+        "id": "c2-03-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Kurzvortrag — Verfassungsrecht — Teil 3",
+        "scenarioEn": "Present a structured C2 briefing on why constitutional protection of minorities strengthens rather than weakens democracy. (Part 3)",
+        "promptDe": "Legen Sie in einem strukturierten Kurzvortrag dar, weshalb rechtsstaatlicher Minderheitenschutz kein Hemmschuh für die Demokratie ist, sondern deren dauerhafte Funktionsfähigkeit verbürgt. Beziehen Sie auch \"Ermessensspielraum\" (margin of discretion / administrative leeway) ein.",
+        "cueCards": [
+          "Unterscheidung zwischen bloßer Mehrheitsarithmetik und Verfassungsdemokratie",
+          "Schutz friedlicher Machtwechsel und freier Meinungsbildung",
+          "Beantwortung des Einwands einer vermeintlichen ‚Blockade‘ des Volkswillens",
+          "Ermessensspielraum"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Clarifying legal distinction",
+            "patternsDe": [
+              "zunächst gilt es zu betonen",
+              "demokratie erschöpft sich keineswegs",
+              "im kern geht es darum"
+            ]
+          },
+          {
+            "labelEn": "Addressing opposing view",
+            "patternsDe": [
+              "häufig wird eingewandt",
+              "diesem einwand steht entgegen",
+              "wer demgegenüber behauptet"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Ermessensspielraum\" (margin of discretion / administrative leeway)",
+            "patternsDe": [
+              "ermessensspielraum"
+            ]
+          }
+        ],
+        "minWords": 106,
+        "modelTranscriptDe": "Zunächst gilt es zu betonen, dass Demokratie sich keineswegs in der bloßen Durchsetzung einer jeweiligen Fünfzig-Prozent-Mehrheit erschöpft. Im Kern geht es darum, ein Verfahren aufrechtzuerhalten, in dem politische Macht zeitlich begrenzt bleibt und heutige Minderheiten ungehindert um künftige Mehrheiten werben können. Häufig wird eingewandt, feste Grundrechte und Gerichte blockierten den aktuellen Volkswillen. Diesem Einwand steht entgegen, dass eine Mehrheit ohne rechtsstaatliche Schranken jederzeit versucht sein könnte, Opposition oder kritische Presse dauerhaft zu schwächen und damit freie Wahlen auszuhöhlen. Außerdem schützt das Prinzip der Verhältnismäßigkeit jeden Einzelnen davor, zum bloßen Objekt wechselnder Stimmungen zu werden. Aus verfassungsrechtlicher Sicht bildet der Minderheitenschutz also keinen Fremdkörper, sondern die eigentliche Lebensversicherung einer offenen Gesellschaft. Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein.",
+        "partnerQuestionDe": "Wo sehen Sie die Gefahr, dass Minderheitenschutz oder gerichtliche Eingriffe tatsächlich notwendige gesellschaftliche Reformen auf Jahre verzögern?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Rhetorische Stellungnahme — Rechtskultur",
+        "scenarioEn": "Deliver a C2 speech balancing legal predictability (Rechtssicherheit) with adaptive fairness in individual cases.",
+        "promptDe": "Reflektieren Sie in einem Fachbeitrag über die Spannung zwischen starrer Rechtssicherheit und Einzelfallgerechtigkeit. Nehmen Sie Stellung zur Rolle richterlicher Ermessensspielräume.",
+        "cueCards": [
+          "Bedeutung verlässlicher Rechtsnormen für wirtschaftliches und soziales Vertrauen",
+          "Grenzen starrer Regeln in unvorhergesehenen Lebenslagen",
+          "Leitlinien zur Begrenzung richterlicher Willkür bei flexibler Auslegung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Defining the structural tension",
+            "patternsDe": [
+              "jedes rechtssystem bewegt sich",
+              "auf der einen seite verlangt",
+              "dieses spannungsmoment"
+            ]
+          },
+          {
+            "labelEn": "Evaluating discretion",
+            "patternsDe": [
+              "gerade hier erweist sich",
+              "allerdings droht die gefahr",
+              "um willkür vorzubeugen"
+            ]
+          },
+          {
+            "labelEn": "Concluding balance",
+            "patternsDe": [
+              "folglich kommt es darauf an",
+              "entscheidend bleibt demnach",
+              "zusammenfassend lässt sich"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "modelTranscriptDe": "Jedes Rechtssystem bewegt sich zwischen dem Bedürfnis nach verlässlicher Vorhersehbarkeit und dem Anspruch auf gerechte Berücksichtigung besonderer Lebenslagen. Auf der einen Seite verlangt Rechtssicherheit klare, allgemein verbindliche Rechtsnormen, damit Bürgerinnen und Bürger die Folgen ihres Handelns von vornherein verlässlich einschätzen können. Gerade hier erweist sich jedoch die Grenze rein mechanischer Gesetzesanwendung, weil kein Gesetzgeber sämtliche künftigen Härtefälle im Voraus bedenken kann. Deshalb bleiben begrenzte Ermessensspielräume unverzichtbar, um unbillige Ergebnisse im Einzelfall sachgerecht abzufedern. Allerdings droht die Gefahr subjektiver Ungleichbehandlung, wenn offene Klauseln nach bloßem Bauchgefühl ausgelegt werden. Um Willkür vorzubeugen, bedarf es daher transparenter Begründungspflichten, klarer Leitlinien und eines wirksamen gerichtlichen Instanzenzugs. Folglich kommt es darauf an, gesetzliche Präzision und verantwortete Einzelfallprüfung nicht gegeneinander auszuspielen, sondern durch überprüfbare Maßstäbe miteinander zu versöhnen.",
+        "partnerQuestionDe": "Könnten klarere Leitlinien oder algorithmische Vorprüfungen helfen, diesen subjektiven Spielraum gerechter und einheitlicher zu gestalten?",
+        "id": "c2-03-speak-intermediate-1"
+      },
+      {
+        "id": "c2-03-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Rhetorische Stellungnahme — Rechtskultur — Teil 2",
+        "scenarioEn": "Deliver a C2 speech balancing legal predictability (Rechtssicherheit) with adaptive fairness in individual cases. (Part 2)",
+        "promptDe": "Reflektieren Sie in einem Fachbeitrag über die Spannung zwischen starrer Rechtssicherheit und Einzelfallgerechtigkeit. Nehmen Sie Stellung zur Rolle richterlicher Ermessensspielräume. Beziehen Sie auch \"Befugnis\" (statutory authority / legal competence) ein.",
+        "cueCards": [
+          "Bedeutung verlässlicher Rechtsnormen für wirtschaftliches und soziales Vertrauen",
+          "Grenzen starrer Regeln in unvorhergesehenen Lebenslagen",
+          "Leitlinien zur Begrenzung richterlicher Willkür bei flexibler Auslegung",
+          "Befugnis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Defining the structural tension",
+            "patternsDe": [
+              "jedes rechtssystem bewegt sich",
+              "auf der einen seite verlangt",
+              "dieses spannungsmoment"
+            ]
+          },
+          {
+            "labelEn": "Evaluating discretion",
+            "patternsDe": [
+              "gerade hier erweist sich",
+              "allerdings droht die gefahr",
+              "um willkür vorzubeugen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Befugnis\" (statutory authority / legal competence)",
+            "patternsDe": [
+              "befugnis"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Jedes Rechtssystem bewegt sich zwischen dem Bedürfnis nach verlässlicher Vorhersehbarkeit und dem Anspruch auf gerechte Berücksichtigung besonderer Lebenslagen. Auf der einen Seite verlangt Rechtssicherheit klare, allgemein verbindliche Rechtsnormen, damit Bürgerinnen und Bürger die Folgen ihres Handelns von vornherein verlässlich einschätzen können. Gerade hier erweist sich jedoch die Grenze rein mechanischer Gesetzesanwendung, weil kein Gesetzgeber sämtliche künftigen Härtefälle im Voraus bedenken kann. Deshalb bleiben begrenzte Ermessensspielräume unverzichtbar, um unbillige Ergebnisse im Einzelfall sachgerecht abzufedern. Allerdings droht die Gefahr subjektiver Ungleichbehandlung, wenn offene Klauseln nach bloßem Bauchgefühl ausgelegt werden. Um Willkür vorzubeugen, bedarf es daher transparenter Begründungspflichten, klarer Leitlinien und eines wirksamen gerichtlichen Instanzenzugs. Folglich kommt es darauf an, gesetzliche Präzision und verantwortete Einzelfallprüfung nicht gegeneinander auszuspielen, sondern durch überprüfbare Maßstäbe miteinander zu versöhnen. Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+        "partnerQuestionDe": "Könnten klarere Leitlinien oder algorithmische Vorprüfungen helfen, diesen subjektiven Spielraum gerechter und einheitlicher zu gestalten?"
+      },
+      {
+        "id": "c2-03-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Rhetorische Stellungnahme — Rechtskultur — Teil 3",
+        "scenarioEn": "Deliver a C2 speech balancing legal predictability (Rechtssicherheit) with adaptive fairness in individual cases. (Part 3)",
+        "promptDe": "Reflektieren Sie in einem Fachbeitrag über die Spannung zwischen starrer Rechtssicherheit und Einzelfallgerechtigkeit. Nehmen Sie Stellung zur Rolle richterlicher Ermessensspielräume. Beziehen Sie auch \"Ermessensspielraum\" (margin of discretion / administrative leeway) ein.",
+        "cueCards": [
+          "Bedeutung verlässlicher Rechtsnormen für wirtschaftliches und soziales Vertrauen",
+          "Grenzen starrer Regeln in unvorhergesehenen Lebenslagen",
+          "Leitlinien zur Begrenzung richterlicher Willkür bei flexibler Auslegung",
+          "Ermessensspielraum"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Defining the structural tension",
+            "patternsDe": [
+              "jedes rechtssystem bewegt sich",
+              "auf der einen seite verlangt",
+              "dieses spannungsmoment"
+            ]
+          },
+          {
+            "labelEn": "Evaluating discretion",
+            "patternsDe": [
+              "gerade hier erweist sich",
+              "allerdings droht die gefahr",
+              "um willkür vorzubeugen"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Ermessensspielraum\" (margin of discretion / administrative leeway)",
+            "patternsDe": [
+              "ermessensspielraum"
+            ]
+          }
+        ],
+        "minWords": 116,
+        "modelTranscriptDe": "Jedes Rechtssystem bewegt sich zwischen dem Bedürfnis nach verlässlicher Vorhersehbarkeit und dem Anspruch auf gerechte Berücksichtigung besonderer Lebenslagen. Auf der einen Seite verlangt Rechtssicherheit klare, allgemein verbindliche Rechtsnormen, damit Bürgerinnen und Bürger die Folgen ihres Handelns von vornherein verlässlich einschätzen können. Gerade hier erweist sich jedoch die Grenze rein mechanischer Gesetzesanwendung, weil kein Gesetzgeber sämtliche künftigen Härtefälle im Voraus bedenken kann. Deshalb bleiben begrenzte Ermessensspielräume unverzichtbar, um unbillige Ergebnisse im Einzelfall sachgerecht abzufedern. Allerdings droht die Gefahr subjektiver Ungleichbehandlung, wenn offene Klauseln nach bloßem Bauchgefühl ausgelegt werden. Um Willkür vorzubeugen, bedarf es daher transparenter Begründungspflichten, klarer Leitlinien und eines wirksamen gerichtlichen Instanzenzugs. Folglich kommt es darauf an, gesetzliche Präzision und verantwortete Einzelfallprüfung nicht gegeneinander auszuspielen, sondern durch überprüfbare Maßstäbe miteinander zu versöhnen. Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein.",
+        "partnerQuestionDe": "Könnten klarere Leitlinien oder algorithmische Vorprüfungen helfen, diesen subjektiven Spielraum gerechter und einheitlicher zu gestalten?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Debatte — Widerlegung",
+        "scenarioEn": "Refute in an intense C2 exam debate the proposition that entrenched constitutional clauses obstruct democratic self-determination.",
+        "promptDe": "Widerlegen Sie die These: ‚Verfassungsrechtliche Ewigkeitsgarantien entmündigen zukünftige Generationen, weil sie das Recht lebendiger Gesellschaften auf grundlegende Selbsterneuerung beschneiden.‘",
+        "cueCards": [
+          "Entkräftung des Vorwurfs einer ‚Herrschaft der Toten über die Lebenden‘",
+          "Unterscheidung zwischen unabänderlichem Würdekern und weitem politischem Gestaltungsraum",
+          "Historische Lehren aus der Selbstabschaffung ungeschützter Republiken"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Challenging the thesis",
+            "patternsDe": [
+              "diese kritik klingt zunächst demokratisch",
+              "bei näherer prüfung verwechselt",
+              "dem halte ich entschieden entgegen"
+            ]
+          },
+          {
+            "labelEn": "Nuanced legal counter-proof",
+            "patternsDe": [
+              "tatsächlich verwehrt eine solche garantie",
+              "sie betrifft ausschließlich",
+              "darüber hinaus lehrt die geschichte"
+            ]
+          },
+          {
+            "labelEn": "Closing rhetoric",
+            "patternsDe": [
+              "nicht entmündigung, sondern",
+              "genau deshalb bleibt",
+              "im ergebnis schützt"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "modelTranscriptDe": "Diese Kritik klingt zunächst demokratisch, verwechselt bei näherer Prüfung jedoch legitime politische Gestaltungsfreiheit mit dem vermeintlichen Recht zur Selbstabschaffung des Rechtsstaates. Dem halte ich entschieden entgegen, dass eine Verfassungsgarantie der Menschenwürde oder der Gewaltenteilung künftigen Generationen keineswegs bestimmte wirtschaftliche, ökologische oder soziale Reformen vorschreibt. Sie betrifft ausschließlich jene elementaren Mindestbedingungen, die sicherstellen, dass auch übermorgen noch frei gewählt, öffentlich gestritten und friedlich korrigiert werden darf. Darüber hinaus lehrt die Geschichte des zwanzigsten Jahrhunderts eindringlich, wie rasch eine formal legale Mehrheit ohne materielle Schutzschranken eine ganze Republik von innen heraus zerstören kann. Außerdem bleiben nahezu alle konkreten Sachfragen vollkommen wandelbar und stehen der parlamentarischen Entscheidung jederzeit offen, sofern niemand den unantastbaren Kern gleicher Freiheit verletzt. Im Ergebnis schützt eine solche Verfassungsschranke künftige Generationen also nicht vor sich selbst, sondern bewahrt ihnen überhaupt erst den Spielraum, eigene Wege zu beschreiten.",
+        "partnerQuestionDe": "Wer garantiert denn am Ende, dass ein Verfassungsgericht solche Ewigkeitsklauseln nicht doch zu weit auslegt und legitime gesellschaftliche Reformen blockiert?",
+        "id": "c2-03-speak-hard-1"
+      },
+      {
+        "id": "c2-03-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Debatte — Widerlegung — Teil 2",
+        "scenarioEn": "Refute in an intense C2 exam debate the proposition that entrenched constitutional clauses obstruct democratic self-determination. (Part 2)",
+        "promptDe": "Widerlegen Sie die These: ‚Verfassungsrechtliche Ewigkeitsgarantien entmündigen zukünftige Generationen, weil sie das Recht lebendiger Gesellschaften auf grundlegende Selbsterneuerung beschneiden.‘ Beziehen Sie auch \"Befugnis\" (statutory authority / legal competence) ein.",
+        "cueCards": [
+          "Entkräftung des Vorwurfs einer ‚Herrschaft der Toten über die Lebenden‘",
+          "Unterscheidung zwischen unabänderlichem Würdekern und weitem politischem Gestaltungsraum",
+          "Historische Lehren aus der Selbstabschaffung ungeschützter Republiken",
+          "Befugnis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Challenging the thesis",
+            "patternsDe": [
+              "diese kritik klingt zunächst demokratisch",
+              "bei näherer prüfung verwechselt",
+              "dem halte ich entschieden entgegen"
+            ]
+          },
+          {
+            "labelEn": "Nuanced legal counter-proof",
+            "patternsDe": [
+              "tatsächlich verwehrt eine solche garantie",
+              "sie betrifft ausschließlich",
+              "darüber hinaus lehrt die geschichte"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Befugnis\" (statutory authority / legal competence)",
+            "patternsDe": [
+              "befugnis"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "Diese Kritik klingt zunächst demokratisch, verwechselt bei näherer Prüfung jedoch legitime politische Gestaltungsfreiheit mit dem vermeintlichen Recht zur Selbstabschaffung des Rechtsstaates. Dem halte ich entschieden entgegen, dass eine Verfassungsgarantie der Menschenwürde oder der Gewaltenteilung künftigen Generationen keineswegs bestimmte wirtschaftliche, ökologische oder soziale Reformen vorschreibt. Sie betrifft ausschließlich jene elementaren Mindestbedingungen, die sicherstellen, dass auch übermorgen noch frei gewählt, öffentlich gestritten und friedlich korrigiert werden darf. Darüber hinaus lehrt die Geschichte des zwanzigsten Jahrhunderts eindringlich, wie rasch eine formal legale Mehrheit ohne materielle Schutzschranken eine ganze Republik von innen heraus zerstören kann. Außerdem bleiben nahezu alle konkreten Sachfragen vollkommen wandelbar und stehen der parlamentarischen Entscheidung jederzeit offen, sofern niemand den unantastbaren Kern gleicher Freiheit verletzt. Im Ergebnis schützt eine solche Verfassungsschranke künftige Generationen also nicht vor sich selbst, sondern bewahrt ihnen überhaupt erst den Spielraum, eigene Wege zu beschreiten. Jede Ausweitung polizeilicher Befugnisse muss sich am Grundsatz der Bestimmtheit messen lassen.",
+        "partnerQuestionDe": "Wer garantiert denn am Ende, dass ein Verfassungsgericht solche Ewigkeitsklauseln nicht doch zu weit auslegt und legitime gesellschaftliche Reformen blockiert?"
+      },
+      {
+        "id": "c2-03-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Debatte — Widerlegung — Teil 3",
+        "scenarioEn": "Refute in an intense C2 exam debate the proposition that entrenched constitutional clauses obstruct democratic self-determination. (Part 3)",
+        "promptDe": "Widerlegen Sie die These: ‚Verfassungsrechtliche Ewigkeitsgarantien entmündigen zukünftige Generationen, weil sie das Recht lebendiger Gesellschaften auf grundlegende Selbsterneuerung beschneiden.‘ Beziehen Sie auch \"Ermessensspielraum\" (margin of discretion / administrative leeway) ein.",
+        "cueCards": [
+          "Entkräftung des Vorwurfs einer ‚Herrschaft der Toten über die Lebenden‘",
+          "Unterscheidung zwischen unabänderlichem Würdekern und weitem politischem Gestaltungsraum",
+          "Historische Lehren aus der Selbstabschaffung ungeschützter Republiken",
+          "Ermessensspielraum"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Challenging the thesis",
+            "patternsDe": [
+              "diese kritik klingt zunächst demokratisch",
+              "bei näherer prüfung verwechselt",
+              "dem halte ich entschieden entgegen"
+            ]
+          },
+          {
+            "labelEn": "Nuanced legal counter-proof",
+            "patternsDe": [
+              "tatsächlich verwehrt eine solche garantie",
+              "sie betrifft ausschließlich",
+              "darüber hinaus lehrt die geschichte"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Ermessensspielraum\" (margin of discretion / administrative leeway)",
+            "patternsDe": [
+              "ermessensspielraum"
+            ]
+          }
+        ],
+        "minWords": 131,
+        "modelTranscriptDe": "Diese Kritik klingt zunächst demokratisch, verwechselt bei näherer Prüfung jedoch legitime politische Gestaltungsfreiheit mit dem vermeintlichen Recht zur Selbstabschaffung des Rechtsstaates. Dem halte ich entschieden entgegen, dass eine Verfassungsgarantie der Menschenwürde oder der Gewaltenteilung künftigen Generationen keineswegs bestimmte wirtschaftliche, ökologische oder soziale Reformen vorschreibt. Sie betrifft ausschließlich jene elementaren Mindestbedingungen, die sicherstellen, dass auch übermorgen noch frei gewählt, öffentlich gestritten und friedlich korrigiert werden darf. Darüber hinaus lehrt die Geschichte des zwanzigsten Jahrhunderts eindringlich, wie rasch eine formal legale Mehrheit ohne materielle Schutzschranken eine ganze Republik von innen heraus zerstören kann. Außerdem bleiben nahezu alle konkreten Sachfragen vollkommen wandelbar und stehen der parlamentarischen Entscheidung jederzeit offen, sofern niemand den unantastbaren Kern gleicher Freiheit verletzt. Im Ergebnis schützt eine solche Verfassungsschranke künftige Generationen also nicht vor sich selbst, sondern bewahrt ihnen überhaupt erst den Spielraum, eigene Wege zu beschreiten. Das Gesetz räumt der Kommunalverwaltung einen begrenzten Ermessensspielraum bei der Genehmigung ein.",
+        "partnerQuestionDe": "Wer garantiert denn am Ende, dass ein Verfassungsgericht solche Ewigkeitsklauseln nicht doch zu weit auslegt und legitime gesellschaftliche Reformen blockiert?"
+      }
+    ]
+  }
+}

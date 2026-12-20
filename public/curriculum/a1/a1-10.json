@@ -1,0 +1,2959 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "kind": "topic",
+  "order": 18,
+  "titleDe": "Post, Bank & Kommunikation",
+  "titleEn": "Post, Banking & Appointments",
+  "description": "Filling forms, phone calls, sending parcels, and short emails.",
+  "goetheFocus": "Formal 'Sie', polite requests ('Könnten Sie...?') & dates",
+  "vocab": [
+    {
+      "id": "v-a1-10-001",
+      "article": "die",
+      "word": "Post",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "post office / mail",
+      "exampleDe": "Die Post ist sehr wichtig.",
+      "exampleEn": "The post office / mail is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Post"
+    },
+    {
+      "id": "v-a1-10-002",
+      "article": "die",
+      "word": "Postleitzahl",
+      "plural": "die Postleitzahlen",
+      "partOfSpeech": "Nomen",
+      "english": "postal code",
+      "exampleDe": "Wir sprechen über die Postleitzahl.",
+      "exampleEn": "We are talking about the postal code.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Postleitzahl"
+    },
+    {
+      "id": "v-a1-10-003",
+      "article": "der",
+      "word": "Brief",
+      "plural": "die Briefe",
+      "partOfSpeech": "Nomen",
+      "english": "letter (mail)",
+      "exampleDe": "Paul findet den Brief gut.",
+      "exampleEn": "Paul thinks the letter (mail) is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Brief"
+    },
+    {
+      "id": "v-a1-10-004",
+      "article": "die",
+      "word": "Briefmarke",
+      "plural": "die Briefmarken",
+      "partOfSpeech": "Nomen",
+      "english": "postage stamp",
+      "exampleDe": "Ich habe eine Briefmarke.",
+      "exampleEn": "I have postage stamp.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Briefmarke"
+    },
+    {
+      "id": "v-a1-10-005",
+      "article": "der",
+      "word": "Absender",
+      "plural": "die Absender",
+      "partOfSpeech": "Nomen",
+      "english": "sender",
+      "exampleDe": "Der Absender ist sehr wichtig.",
+      "exampleEn": "The sender is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Absender"
+    },
+    {
+      "id": "v-a1-10-006",
+      "article": "der",
+      "word": "Empfänger",
+      "plural": "die Empfänger",
+      "partOfSpeech": "Nomen",
+      "english": "recipient",
+      "exampleDe": "Wir sprechen über den Empfänger.",
+      "exampleEn": "We are talking about the recipient.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Empfänger"
+    },
+    {
+      "id": "v-a1-10-007",
+      "article": "die",
+      "word": "Adresse",
+      "plural": "die Adressen",
+      "partOfSpeech": "Nomen",
+      "english": "address",
+      "exampleDe": "Paul findet die Adresse gut.",
+      "exampleEn": "Paul thinks the address is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Adresse"
+    },
+    {
+      "id": "v-a1-10-008",
+      "article": "die",
+      "word": "Bank",
+      "plural": "die Banken",
+      "partOfSpeech": "Nomen",
+      "english": "bank / bench",
+      "exampleDe": "Ich habe eine Bank.",
+      "exampleEn": "I have bank / bench.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Bank"
+    },
+    {
+      "id": "v-a1-10-009",
+      "article": "das",
+      "word": "Geld",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "money",
+      "exampleDe": "Das Geld ist sehr wichtig.",
+      "exampleEn": "The money is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Geld"
+    },
+    {
+      "id": "v-a1-10-010",
+      "article": "das",
+      "word": "Konto",
+      "plural": "die Konten",
+      "partOfSpeech": "Nomen",
+      "english": "bank account",
+      "exampleDe": "Wir sprechen über das Konto.",
+      "exampleEn": "We are talking about the bank account.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Konto"
+    },
+    {
+      "id": "v-a1-10-011",
+      "article": "die",
+      "word": "Kreditkarte",
+      "plural": "die Kreditkarten",
+      "partOfSpeech": "Nomen",
+      "english": "credit card",
+      "exampleDe": "Paul findet die Kreditkarte gut.",
+      "exampleEn": "Paul thinks the credit card is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Kreditkarte"
+    },
+    {
+      "id": "v-a1-10-012",
+      "article": "",
+      "word": "überweisen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to transfer (money)",
+      "exampleDe": "Ich überweise gern.",
+      "exampleEn": "I like to transfer (money).",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "überweise"
+    },
+    {
+      "id": "v-a1-10-013",
+      "article": "das",
+      "word": "Prozent",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "percent",
+      "exampleDe": "Das Prozent ist sehr wichtig.",
+      "exampleEn": "The percent is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Prozent"
+    },
+    {
+      "id": "v-a1-10-014",
+      "article": "der",
+      "word": "Termin",
+      "plural": "die Termine",
+      "partOfSpeech": "Nomen",
+      "english": "appointment",
+      "exampleDe": "Wir sprechen über den Termin.",
+      "exampleEn": "We are talking about the appointment.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Termin"
+    },
+    {
+      "id": "v-a1-10-015",
+      "article": "das",
+      "word": "Gespräch",
+      "plural": "die Gespräche",
+      "partOfSpeech": "Nomen",
+      "english": "conversation",
+      "exampleDe": "Paul findet das Gespräch gut.",
+      "exampleEn": "Paul thinks the conversation is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Gespräch"
+    },
+    {
+      "id": "v-a1-10-016",
+      "article": "das",
+      "word": "Formular",
+      "plural": "die Formulare",
+      "partOfSpeech": "Nomen",
+      "english": "form",
+      "exampleDe": "Ich habe ein Formular.",
+      "exampleEn": "I have form.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Formular"
+    },
+    {
+      "id": "v-a1-10-017",
+      "article": "das",
+      "word": "Datum",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "date",
+      "exampleDe": "Das Datum ist sehr wichtig.",
+      "exampleEn": "The date is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Datum"
+    },
+    {
+      "id": "v-a1-10-018",
+      "article": "",
+      "word": "unterschreiben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sign",
+      "exampleDe": "Ich unterschreibe gern.",
+      "exampleEn": "I like to sign.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "unterschreibe"
+    },
+    {
+      "id": "v-a1-10-019",
+      "article": "die",
+      "word": "Unterschrift",
+      "plural": "die Unterschriften",
+      "partOfSpeech": "Nomen",
+      "english": "signature",
+      "exampleDe": "Paul findet die Unterschrift gut.",
+      "exampleEn": "Paul thinks the signature is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Unterschrift"
+    },
+    {
+      "id": "v-a1-10-020",
+      "article": "der",
+      "word": "Ausweis",
+      "plural": "die Ausweise",
+      "partOfSpeech": "Nomen",
+      "english": "ID card",
+      "exampleDe": "Ich habe einen Ausweis.",
+      "exampleEn": "I have ID card.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Ausweis"
+    },
+    {
+      "id": "v-a1-10-021",
+      "article": "das",
+      "word": "Papier",
+      "plural": "die Papiere",
+      "partOfSpeech": "Nomen",
+      "english": "paper",
+      "exampleDe": "Das Papier ist sehr wichtig.",
+      "exampleEn": "The paper is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Papier"
+    },
+    {
+      "id": "v-a1-10-022",
+      "article": "die",
+      "word": "Papiere",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "documents / ID papers",
+      "exampleDe": "Bitte bringen Sie Ihre Papiere mit.",
+      "exampleEn": "Please bring your documents along.",
+      "clozeDe": "Bitte bringen Sie Ihre ___ mit.",
+      "clozeAnswer": "Papiere"
+    },
+    {
+      "id": "v-a1-10-023",
+      "article": "der",
+      "word": "Bleistift",
+      "plural": "die Bleistifte",
+      "partOfSpeech": "Nomen",
+      "english": "pencil",
+      "exampleDe": "Paul findet den Bleistift gut.",
+      "exampleEn": "Paul thinks the pencil is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Bleistift"
+    },
+    {
+      "id": "v-a1-10-024",
+      "article": "der",
+      "word": "Kugelschreiber",
+      "plural": "die Kugelschreiber",
+      "partOfSpeech": "Nomen",
+      "english": "ballpoint pen",
+      "exampleDe": "Ich habe einen Kugelschreiber.",
+      "exampleEn": "I have ballpoint pen.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Kugelschreiber"
+    },
+    {
+      "id": "v-a1-10-025",
+      "article": "das",
+      "word": "Telefon",
+      "plural": "die Telefone",
+      "partOfSpeech": "Nomen",
+      "english": "telephone",
+      "exampleDe": "Das Telefon ist sehr wichtig.",
+      "exampleEn": "The telephone is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Telefon"
+    },
+    {
+      "id": "v-a1-10-026",
+      "article": "",
+      "word": "telefonieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to make a phone call",
+      "exampleDe": "Paul und Anna telefonieren oft.",
+      "exampleEn": "Paul and Anna often make a phone call.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "telefonieren"
+    },
+    {
+      "id": "v-a1-10-027",
+      "article": "das",
+      "word": "Handy",
+      "plural": "die Handys",
+      "partOfSpeech": "Nomen",
+      "english": "mobile phone",
+      "exampleDe": "Paul findet das Handy gut.",
+      "exampleEn": "Paul thinks the mobile phone is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Handy"
+    },
+    {
+      "id": "v-a1-10-028",
+      "article": "die",
+      "word": "Vorwahl",
+      "plural": "die Vorwahlen",
+      "partOfSpeech": "Nomen",
+      "english": "area code",
+      "exampleDe": "Ich habe eine Vorwahl.",
+      "exampleEn": "I have area code.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Vorwahl"
+    },
+    {
+      "id": "v-a1-10-029",
+      "article": "die",
+      "word": "Nummer",
+      "plural": "die Nummern",
+      "partOfSpeech": "Nomen",
+      "english": "number",
+      "exampleDe": "Die Nummer ist sehr wichtig.",
+      "exampleEn": "The number is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Nummer"
+    },
+    {
+      "id": "v-a1-10-030",
+      "article": "der",
+      "word": "Anruf",
+      "plural": "die Anrufe",
+      "partOfSpeech": "Nomen",
+      "english": "phone call",
+      "exampleDe": "Wir sprechen über den Anruf.",
+      "exampleEn": "We are talking about the phone call.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Anruf"
+    },
+    {
+      "id": "v-a1-10-031",
+      "article": "der",
+      "word": "Anrufbeantworter",
+      "plural": "die Anrufbeantworter",
+      "partOfSpeech": "Nomen",
+      "english": "answering machine",
+      "exampleDe": "Paul findet den Anrufbeantworter gut.",
+      "exampleEn": "Paul thinks the answering machine is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Anrufbeantworter"
+    },
+    {
+      "id": "v-a1-10-032",
+      "article": "der",
+      "word": "Computer",
+      "plural": "die Computer",
+      "partOfSpeech": "Nomen",
+      "english": "computer",
+      "exampleDe": "Ich habe einen Computer.",
+      "exampleEn": "I have computer.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Computer"
+    },
+    {
+      "id": "v-a1-10-033",
+      "article": "das",
+      "word": "Internet",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "internet",
+      "exampleDe": "Das Internet ist sehr wichtig.",
+      "exampleEn": "The internet is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Internet"
+    },
+    {
+      "id": "v-a1-10-034",
+      "article": "die",
+      "word": "E-Mail",
+      "plural": "die E-Mails",
+      "partOfSpeech": "Nomen",
+      "english": "email",
+      "exampleDe": "Wir sprechen über die E-Mail.",
+      "exampleEn": "We are talking about the email.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "E-Mail"
+    },
+    {
+      "id": "v-a1-10-035",
+      "article": "das",
+      "word": "Fax",
+      "plural": "die Faxe",
+      "partOfSpeech": "Nomen",
+      "english": "fax",
+      "exampleDe": "Paul findet das Fax gut.",
+      "exampleEn": "Paul thinks the fax is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Fax"
+    },
+    {
+      "id": "v-a1-10-036",
+      "article": "der",
+      "word": "Drucker",
+      "plural": "die Drucker",
+      "partOfSpeech": "Nomen",
+      "english": "printer",
+      "exampleDe": "Ich habe einen Drucker.",
+      "exampleEn": "I have printer.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Drucker"
+    },
+    {
+      "id": "v-a1-10-037",
+      "article": "",
+      "word": "drucken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to print",
+      "exampleDe": "Wir drucken heute.",
+      "exampleEn": "We print today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "drucken"
+    },
+    {
+      "id": "v-a1-10-038",
+      "article": "",
+      "word": "drücken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to press / push",
+      "exampleDe": "Paul und Anna drücken oft.",
+      "exampleEn": "Paul and Anna often press / push.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "drücken"
+    },
+    {
+      "id": "v-a1-10-039",
+      "article": "",
+      "word": "schicken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to send",
+      "exampleDe": "Ich schicke gern.",
+      "exampleEn": "I like to send.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schicke"
+    },
+    {
+      "id": "v-a1-10-040",
+      "article": "die",
+      "word": "Anzeige",
+      "plural": "die Anzeigen",
+      "partOfSpeech": "Nomen",
+      "english": "advertisement / classified ad",
+      "exampleDe": "Ich habe eine Anzeige.",
+      "exampleEn": "I have advertisement / classified ad.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Anzeige"
+    },
+    {
+      "id": "v-a1-10-041",
+      "article": "die",
+      "word": "Anmeldung",
+      "plural": "die Anmeldungen",
+      "partOfSpeech": "Nomen",
+      "english": "registration",
+      "exampleDe": "Die Anmeldung ist sehr wichtig.",
+      "exampleEn": "The registration is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Anmeldung"
+    },
+    {
+      "id": "v-a1-10-042",
+      "article": "die",
+      "word": "Anrede",
+      "plural": "die Anreden",
+      "partOfSpeech": "Nomen",
+      "english": "salutation / form of address",
+      "exampleDe": "Wir sprechen über die Anrede.",
+      "exampleEn": "We are talking about the salutation / form of address.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Anrede"
+    },
+    {
+      "id": "v-a1-10-043",
+      "article": "die",
+      "word": "Auskunft",
+      "plural": "die Auskünfte",
+      "partOfSpeech": "Nomen",
+      "english": "information desk / inquiry",
+      "exampleDe": "Paul findet die Auskunft gut.",
+      "exampleEn": "Paul thinks the information desk / inquiry is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Auskunft"
+    },
+    {
+      "id": "v-a1-10-044",
+      "article": "die",
+      "word": "Information",
+      "plural": "die Informationen",
+      "partOfSpeech": "Nomen",
+      "english": "information",
+      "exampleDe": "Ich habe eine Information.",
+      "exampleEn": "I have information.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Information"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-10-t1",
+      "tier": "easy",
+      "english": "Where is the post office?",
+      "acceptedAnswers": [
+        "Wo ist die Post?"
+      ],
+      "grammarHint": "'die Post'.",
+      "keyGrammarPoint": "Vocab: Post",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-10-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t2",
+      "tier": "easy",
+      "english": "I buy a stamp.",
+      "acceptedAnswers": [
+        "Ich kaufe eine Briefmarke."
+      ],
+      "grammarHint": "'eine Briefmarke'.",
+      "keyGrammarPoint": "Vocab: Briefmarke",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-022",
+        "v-a1-c5-002",
+        "v-a1-10-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t3",
+      "tier": "easy",
+      "english": "He writes a letter.",
+      "acceptedAnswers": [
+        "Er schreibt einen Brief."
+      ],
+      "grammarHint": "Masculine accusative 'einen Brief'.",
+      "keyGrammarPoint": "Akkusativ: Brief",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-009",
+        "v-a1-c5-002",
+        "v-a1-10-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t4",
+      "tier": "easy",
+      "english": "What is your address?",
+      "acceptedAnswers": [
+        "Wie ist Ihre Adresse?",
+        "Wie ist deine Adresse?"
+      ],
+      "grammarHint": "Use 'Wie ist' with address/number.",
+      "keyGrammarPoint": "Wie ist + Adresse",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-10-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t5",
+      "tier": "easy",
+      "english": "Do you have a mobile phone? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hast du ein Handy?"
+      ],
+      "grammarHint": "'das Handy'.",
+      "keyGrammarPoint": "Vocab: Handy",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c4-019",
+        "v-a1-10-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t6",
+      "tier": "easy",
+      "english": "She calls tomorrow.",
+      "acceptedAnswers": [
+        "Sie ruft morgen an."
+      ],
+      "grammarHint": "'anrufen' splits: ruft ... an.",
+      "keyGrammarPoint": "Separable: anrufen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c7-018",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t7",
+      "tier": "easy",
+      "english": "We send an email.",
+      "acceptedAnswers": [
+        "Wir schicken eine E-Mail."
+      ],
+      "grammarHint": "'schicken' = to send.",
+      "keyGrammarPoint": "Vocab: E-Mail",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-10-039",
+        "v-a1-c5-002",
+        "v-a1-10-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t8",
+      "tier": "easy",
+      "english": "I need a pen.",
+      "acceptedAnswers": [
+        "Ich brauche einen Kugelschreiber.",
+        "Ich brauche einen Bleistift."
+      ],
+      "grammarHint": "'der Kugelschreiber' / 'Bleistift'.",
+      "keyGrammarPoint": "Vocab: Kugelschreiber",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-002",
+        "v-a1-10-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t9",
+      "tier": "easy",
+      "english": "Please sign here! (formal)",
+      "acceptedAnswers": [
+        "Unterschreiben Sie bitte hier!"
+      ],
+      "grammarHint": "'unterschreiben' is inseparable.",
+      "keyGrammarPoint": "Imperative: unterschreiben",
+      "requiredVocabIds": [
+        "v-a1-10-018",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t10",
+      "tier": "easy",
+      "english": "The computer is on the desk.",
+      "acceptedAnswers": [
+        "Der Computer ist auf dem Tisch."
+      ],
+      "grammarHint": "'der Computer'.",
+      "keyGrammarPoint": "Vocab: Computer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-032",
+        "v-a1-c1-037",
+        "v-a1-c4-001",
+        "v-a1-02-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t11",
+      "tier": "easy",
+      "english": "I have an appointment on Monday.",
+      "acceptedAnswers": [
+        "Ich habe am Montag einen Termin."
+      ],
+      "grammarHint": "Masculine accusative 'einen Termin'.",
+      "keyGrammarPoint": "Akkusativ: Termin",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-05-044",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t12",
+      "tier": "easy",
+      "english": "The bank opens at nine.",
+      "acceptedAnswers": [
+        "Die Bank öffnet um neun Uhr."
+      ],
+      "grammarHint": "'die Bank'.",
+      "keyGrammarPoint": "Vocab: Bank",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-008",
+        "v-a1-c3-032",
+        "v-a1-c4-028",
+        "v-a1-01-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t13",
+      "tier": "intermediate",
+      "english": "What are your postal code and phone number? (formal)",
+      "acceptedAnswers": [
+        "Wie ist Ihre Postleitzahl und wie ist Ihre Nummer?"
+      ],
+      "grammarHint": "Use 'Wie ist' for code/number.",
+      "keyGrammarPoint": "Postleitzahl + Nummer",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-10-002",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t14",
+      "tier": "intermediate",
+      "english": "Please put the sender and the recipient on the letter! (formal)",
+      "acceptedAnswers": [
+        "Schreiben Sie bitte Absender und Empfänger auf den Brief!"
+      ],
+      "grammarHint": "'der Absender' / 'der Empfänger'.",
+      "keyGrammarPoint": "Absender + Empfänger",
+      "requiredVocabIds": [
+        "v-a1-c2-009",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-10-005",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t15",
+      "tier": "intermediate",
+      "english": "Today I must transfer two hundred euros to the account.",
+      "acceptedAnswers": [
+        "Heute muss ich zweihundert Euro auf das Konto überweisen."
+      ],
+      "grammarHint": "'überweisen' is inseparable.",
+      "keyGrammarPoint": "Konto + überweisen",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c3-002",
+        "v-a1-c1-001",
+        "v-a1-01-032",
+        "v-a1-03-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t16",
+      "tier": "intermediate",
+      "english": "Can I pay by credit card here?",
+      "acceptedAnswers": [
+        "Kann ich hier mit Kreditkarte zahlen?"
+      ],
+      "grammarHint": "'mit Kreditkarte'.",
+      "keyGrammarPoint": "Kreditkarte",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c6-023",
+        "v-a1-c4-023",
+        "v-a1-10-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t17",
+      "tier": "intermediate",
+      "english": "Everything here is twenty percent cheaper!",
+      "acceptedAnswers": [
+        "Hier ist alles zwanzig Prozent billiger!"
+      ],
+      "grammarHint": "'zwanzig Prozent'.",
+      "keyGrammarPoint": "Prozent",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-013",
+        "v-a1-01-021",
+        "v-a1-10-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t18",
+      "tier": "intermediate",
+      "english": "Fill out the form with a pencil and write the date! (formal)",
+      "acceptedAnswers": [
+        "Füllen Sie das Formular mit einem Bleistift aus und schreiben Sie das Datum!"
+      ],
+      "grammarHint": "'ausfüllen' splits; 'das Datum'.",
+      "keyGrammarPoint": "Formular + Datum",
+      "requiredVocabIds": [
+        "v-a1-c4-016",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-10-016",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t19",
+      "tier": "intermediate",
+      "english": "For the registration you must bring your ID card.",
+      "acceptedAnswers": [
+        "Für die Anmeldung müssen Sie Ihren Ausweis mitbringen."
+      ],
+      "grammarHint": "'die Anmeldung', 'der Ausweis'.",
+      "keyGrammarPoint": "Anmeldung + Ausweis",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c5-001",
+        "v-a1-10-041",
+        "v-a1-c3-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t20",
+      "tier": "intermediate",
+      "english": "What is the area code for Berlin?",
+      "acceptedAnswers": [
+        "Wie ist die Vorwahl für Berlin?"
+      ],
+      "grammarHint": "'die Vorwahl'.",
+      "keyGrammarPoint": "Vocab: Vorwahl",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-10-028",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t21",
+      "tier": "intermediate",
+      "english": "Please speak onto the answering machine! (formal)",
+      "acceptedAnswers": [
+        "Sprechen Sie auf den Anrufbeantworter!"
+      ],
+      "grammarHint": "'der Anrufbeantworter'.",
+      "keyGrammarPoint": "Anrufbeantworter",
+      "requiredVocabIds": [
+        "v-a1-c2-004",
+        "v-a1-c1-003",
+        "v-a1-c4-001",
+        "v-a1-c5-001",
+        "v-a1-10-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t22",
+      "tier": "intermediate",
+      "english": "The printer does not work; please press here!",
+      "acceptedAnswers": [
+        "Der Drucker arbeitet nicht; drücken Sie bitte hier!"
+      ],
+      "grammarHint": "'drücken' vs 'drucken'.",
+      "keyGrammarPoint": "Drucker + drücken",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-10-036",
+        "v-a1-c2-019",
+        "v-a1-c5-004",
+        "v-a1-10-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t23",
+      "tier": "intermediate",
+      "english": "In the newspaper I read a good advertisement.",
+      "acceptedAnswers": [
+        "In der Zeitung habe ich eine gute Anzeige gelesen."
+      ],
+      "grammarHint": "'die Anzeige'.",
+      "keyGrammarPoint": "Anzeige",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t24",
+      "tier": "intermediate",
+      "english": "I need information about the conversation tomorrow.",
+      "acceptedAnswers": [
+        "Ich brauche eine Auskunft über das Gespräch morgen."
+      ],
+      "grammarHint": "'die Auskunft', 'das Gespräch'.",
+      "keyGrammarPoint": "Auskunft + Gespräch",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-002",
+        "v-a1-10-043",
+        "v-a1-c6-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t25",
+      "tier": "hard",
+      "english": "Yesterday I sent a fax and an email to the company, because my printer was broken.",
+      "acceptedAnswers": [
+        "Gestern habe ich ein Fax und eine E-Mail an die Firma geschickt, denn mein Drucker war kaputt."
+      ],
+      "grammarHint": "'schicken -> geschickt', 'war kaputt'.",
+      "keyGrammarPoint": "Perfekt + Fax/E-Mail",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c4-019",
+        "v-a1-10-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t26",
+      "tier": "hard",
+      "english": "Do not leave out your signature and the date on the paper, and then send the form! (formal)",
+      "acceptedAnswers": [
+        "Schreiben Sie bitte Ihre Unterschrift und das Datum auf das Papier, und schicken Sie dann das Formular!"
+      ],
+      "grammarHint": "Two coordinated formal imperatives.",
+      "keyGrammarPoint": "Unterschrift + Formular",
+      "requiredVocabIds": [
+        "v-a1-c2-009",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-10-019",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t27",
+      "tier": "hard",
+      "english": "On the Internet I found the information, so I called the company with my mobile phone.",
+      "acceptedAnswers": [
+        "Im Internet habe ich die Information gefunden, also habe ich mit dem Handy in der Firma angerufen."
+      ],
+      "grammarHint": "'finden -> gefunden', 'anrufen -> angerufen'.",
+      "keyGrammarPoint": "Internet + anrufen",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-10-033",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t28",
+      "tier": "hard",
+      "english": "At the bank you need your ID card and your papers for an account.",
+      "acceptedAnswers": [
+        "Bei der Bank brauchen Sie Ihren Ausweis und Ihre Papiere für ein Konto."
+      ],
+      "grammarHint": "'der Ausweis', plural 'Papiere'.",
+      "keyGrammarPoint": "Bank + Papiere",
+      "requiredVocabIds": [
+        "v-a1-c6-005",
+        "v-a1-c5-001",
+        "v-a1-10-008",
+        "v-a1-c2-021",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t29",
+      "tier": "hard",
+      "english": "Thank you for the phone call! Can we have a meeting at the bank on Tuesday?",
+      "acceptedAnswers": [
+        "Vielen Dank für Ihren Anruf! Können wir am Dienstag ein Gespräch bei der Bank haben?"
+      ],
+      "grammarHint": "'der Anruf' vs 'telefonieren'.",
+      "keyGrammarPoint": "Anruf + Gespräch",
+      "requiredVocabIds": [
+        "v-a1-c8-028",
+        "v-a1-c1-024",
+        "v-a1-c6-010",
+        "v-a1-c1-003",
+        "v-a1-10-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t30",
+      "tier": "hard",
+      "english": "Today we have no cash, so we want to transfer fifty euros later.",
+      "acceptedAnswers": [
+        "Heute haben wir kein Geld bar, also wollen wir später fünfzig Euro überweisen."
+      ],
+      "grammarHint": "'Geld bar', 'also' + modal.",
+      "keyGrammarPoint": "Geld + überweisen",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c5-003",
+        "v-a1-10-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t31",
+      "tier": "hard",
+      "english": "In a letter the salutation comes at the top, and at the bottom stands the signature.",
+      "acceptedAnswers": [
+        "In einem Brief kommt oben die Anrede, und unten steht die Unterschrift."
+      ],
+      "grammarHint": "'die Anrede' = salutation.",
+      "keyGrammarPoint": "Anrede + Unterschrift",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a1-10-003",
+        "v-a1-c1-040",
+        "v-a1-c6-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t32",
+      "tier": "hard",
+      "english": "My boss telephoned, but my answering machine was broken.",
+      "acceptedAnswers": [
+        "Mein Chef hat telefoniert, aber mein Anrufbeantworter war kaputt."
+      ],
+      "grammarHint": "Perfekt + Präteritum 'war kaputt'.",
+      "keyGrammarPoint": "telefonieren + Anrufbeantworter",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-05-007",
+        "v-a1-c1-038",
+        "v-a1-10-026",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t33",
+      "tier": "hard",
+      "english": "Please print three letters and bring a pencil and a ballpoint pen!",
+      "acceptedAnswers": [
+        "Drucken Sie bitte drei Briefe und bringen Sie einen Bleistift und einen Kugelschreiber mit!"
+      ],
+      "grammarHint": "Formal imperatives.",
+      "keyGrammarPoint": "drucken + Bleistift",
+      "requiredVocabIds": [
+        "v-a1-10-037",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-01-004",
+        "v-a1-10-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t34",
+      "tier": "hard",
+      "english": "Have you already sent the registration, or do you still need the postal code?",
+      "acceptedAnswers": [
+        "Haben Sie die Anmeldung schon geschickt, oder brauchen Sie noch die Postleitzahl?"
+      ],
+      "grammarHint": "Yes/no Perfekt + 'oder'.",
+      "keyGrammarPoint": "Anmeldung + Postleitzahl",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-10-041",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t35",
+      "tier": "hard",
+      "english": "Every day I read my emails on the computer and answer many phone calls.",
+      "acceptedAnswers": [
+        "Jeden Tag lese ich meine E-Mails am Computer und antworte auf viele Anrufe."
+      ],
+      "grammarHint": "V2 inversion after 'Jeden Tag'.",
+      "keyGrammarPoint": "Computer + E-Mails",
+      "requiredVocabIds": [
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-a1-c2-008",
+        "v-a1-c1-001",
+        "v-a1-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-10-t36",
+      "tier": "hard",
+      "english": "Wait at the post office until five o'clock, then we send the letter with two stamps together.",
+      "acceptedAnswers": [
+        "Warten Sie bis fünf Uhr bei der Post, dann schicken wir den Brief mit zwei Briefmarken zusammen!"
+      ],
+      "grammarHint": "Imperative + 'dann' + V2.",
+      "keyGrammarPoint": "Post + Briefmarken",
+      "requiredVocabIds": [
+        "v-a1-c3-031",
+        "v-a1-c1-003",
+        "v-a1-c6-018",
+        "v-a1-01-006",
+        "v-a1-c6-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-10-r-e1",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Auf der Post",
+        "passage": "Liebe Anna! Bitte geh heute zur Post und schick diesen Brief an meine Eltern. Die Adresse und die Postleitzahl stehen schon oben, und der Absender steht unten. Eine Briefmarke liegt auf dem Tisch! Danke, Paul",
+        "questions": [
+          {
+            "id": "a1-10-r-e1-q1",
+            "prompt": "Wohin soll Anna gehen?",
+            "options": [
+              "Zur Bank",
+              "Zur Post",
+              "In den Laden",
+              "In die Firma"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zur Post",
+            "explanation": "Post office."
+          },
+          {
+            "id": "a1-10-r-e1-q2",
+            "prompt": "Wo liegt die Briefmarke?",
+            "options": [
+              "In der Tasche",
+              "Im Brief",
+              "Auf dem Tisch",
+              "Auf dem Schrank"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf dem Tisch!",
+            "explanation": "On the table."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-r-e2",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Bei der Bank",
+        "passage": "Willkommen in Ihrer Bank! Heute ist die Kasse von neun Uhr bis sechzehn Uhr geöffnet. Für ein Konto brauchen Sie Ihren Ausweis. Sie können auch mit Ihrer Kreditkarte Geld holen!",
+        "questions": [
+          {
+            "id": "a1-10-r-e2-q1",
+            "prompt": "Bis wann ist die Kasse geöffnet?",
+            "options": [
+              "Bis vierzehn Uhr",
+              "Bis fünfzehn Uhr",
+              "Bis sechzehn Uhr",
+              "Bis siebzehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis sechzehn Uhr geöffnet.",
+            "explanation": "Until 16:00."
+          },
+          {
+            "id": "a1-10-r-e2-q2",
+            "prompt": "Was braucht man für ein Konto?",
+            "options": [
+              "Einen Brief",
+              "Einen Ausweis",
+              "Eine Briefmarke",
+              "Ein Handy"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "brauchen Sie Ihren Ausweis.",
+            "explanation": "An ID card."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Mein Handy",
+        "passage": "Hallo Max! Ich habe ein neues Handy gekauft und habe jetzt eine andere Nummer: null eins sieben zwei — vier fünf sechs sieben! Schreib mir bitte eine E-Mail oder ruf heute Abend an! Lukas",
+        "questions": [
+          {
+            "id": "a1-10-r-e3-q1",
+            "prompt": "Was hat Lukas gekauft?",
+            "options": [
+              "Einen Computer",
+              "Einen Drucker",
+              "Ein Handy",
+              "Ein Fax"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein neues Handy gekauft",
+            "explanation": "Mobile phone."
+          },
+          {
+            "id": "a1-10-r-e3-q2",
+            "prompt": "Wann soll Max anrufen?",
+            "options": [
+              "Heute Morgen",
+              "Heute Mittag",
+              "Heute Abend",
+              "Morgen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "heute Abend an!",
+            "explanation": "This evening."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-10-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Formular",
+        "title": "Anmeldung zum Kurs",
+        "passage": "Bitte lesen Sie die Information: Füllen Sie das Formular für die Anmeldung mit einem Kugelschreiber, nicht mit einem Bleistift aus! Schreiben Sie Ihren Namen, Ihre Adresse und das Datum auf das Papier. Schreiben Sie unten auch Ihre Unterschrift! Sie können das Formular auch mit Fax schicken.",
+        "questions": [
+          {
+            "id": "a1-10-r-m1-q1",
+            "prompt": "Wie soll man das Formular ausfüllen?",
+            "options": [
+              "Mit einem Bleistift",
+              "Mit einem Kugelschreiber",
+              "Nur am Computer",
+              "Nie"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mit einem Kugelschreiber",
+            "explanation": "With a ballpoint pen."
+          },
+          {
+            "id": "a1-10-r-m1-q2",
+            "prompt": "Was soll man unten schreiben?",
+            "options": [
+              "Eine Briefmarke",
+              "Die Unterschrift",
+              "Die Kreditkarte",
+              "Das Foto"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ihre Unterschrift!",
+            "explanation": "Signature."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Kein Drucker in der Firma",
+        "passage": "Hallo Frau Peter! Unser Drucker in der Firma ist leider kaputt, also kann ich die Papiere heute nicht drucken. Kann ich Ihnen die Information mit E-Mail an Ihren Computer schicken? Oder brauchen Sie alles heute noch in einem Brief? Bitte geben Sie mir kurz Auskunft am Telefon! Viele Grüße, Tim Paul",
+        "questions": [
+          {
+            "id": "a1-10-r-m2-q1",
+            "prompt": "Warum kann Tim die Papiere nicht drucken?",
+            "options": [
+              "Er hat kein Papier",
+              "Der Drucker ist kaputt",
+              "Der Computer ist aus",
+              "Er ist krank"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Unser Drucker in der Firma ist leider kaputt",
+            "explanation": "Printer broken."
+          },
+          {
+            "id": "a1-10-r-m2-q2",
+            "prompt": "Wie möchte Tim die Information schicken?",
+            "options": [
+              "Mit Fax",
+              "Mit E-Mail",
+              "Mit der Post",
+              "Nie"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mit E-Mail an Ihren Computer schicken?",
+            "explanation": "As an email."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Anzeige",
+        "title": "Günstiger Computer im Angebot",
+        "passage": "Gutes Angebot im Internet! Kaufen Sie jetzt diesen Computer für Ihr Haus für nur zweihundert Euro! Das sind dreißig Prozent billiger! Rufen Sie uns unter der Vorwahl null drei null an!",
+        "questions": [
+          {
+            "id": "a1-10-r-m3-q1",
+            "prompt": "Was kostet der Computer im Angebot?",
+            "options": [
+              "Hundert Euro",
+              "Zweihundert Euro",
+              "Dreißig Euro",
+              "Fünfzig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nur zweihundert Euro!",
+            "explanation": "200 euros."
+          },
+          {
+            "id": "a1-10-r-m3-q2",
+            "prompt": "Wie viel Prozent billiger ist der Computer?",
+            "options": [
+              "Zehn Prozent",
+              "Zwanzig Prozent",
+              "Dreißig Prozent",
+              "Vierzig Prozent"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "dreißig Prozent billiger",
+            "explanation": "30% cheaper."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-10-r-h1",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "title": "Anmeldung in der Stadt",
+        "passage": "Liebe Damen und Herren! Gestern habe ich Ihre Anzeige im Internet gesehen und möchte einen Termin für ein Gespräch bei Ihnen machen. Ich bin neu in der Stadt und habe alle Papiere, meinen Ausweis und das Formular mit Unterschrift schon hier. Wann kann ich nächste Woche zu Ihnen kommen? Bitte rufen Sie mich auf meinem Handy an oder schreiben Sie eine E-Mail. Viele Grüße, Anna",
+        "questions": [
+          {
+            "id": "a1-10-r-h1-q1",
+            "prompt": "Wo hat Anna die Anzeige gesehen?",
+            "options": [
+              "In der Zeitung",
+              "Im Buch",
+              "Im Internet",
+              "Auf der Post"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im Internet gesehen",
+            "explanation": "On the Internet."
+          },
+          {
+            "id": "a1-10-r-h1-q2",
+            "prompt": "Was möchte Anna machen?",
+            "options": [
+              "Eine Hochzeit",
+              "Einen Termin für ein Gespräch",
+              "Einen Kurs",
+              "Ein Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einen Termin für ein Gespräch",
+            "explanation": "Appointment for a conversation."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Geld überweisen",
+        "passage": "Lieber Tom, danke für die Fahrkarten! Wie viel Geld bekommst du von mir? Gib mir bitte die Nummer von deinem Konto bei der Bank, dann kann ich das Geld heute noch vom Computer im Internet überweisen. Oder soll ich dir das Geld morgen bar geben? Meine Kreditkarte kann ich heute leider nicht nehmen. Viele Grüße, Lukas",
+        "questions": [
+          {
+            "id": "a1-10-r-h2-q1",
+            "prompt": "Warum will Lukas Geld schicken?",
+            "options": [
+              "Für ein Buch",
+              "Für die Fahrkarten",
+              "Für das Hotel",
+              "Für einen Drucker"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "danke für die Fahrkarten!",
+            "explanation": "For train tickets."
+          },
+          {
+            "id": "a1-10-r-h2-q2",
+            "prompt": "Wie kann Lukas das Geld überweisen?",
+            "options": [
+              "Mit der Kreditkarte",
+              "Am Telefon",
+              "Vom Computer im Internet",
+              "Mit der Post"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "vom Computer im Internet überweisen.",
+            "explanation": "From the computer on the Internet."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-r-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Auf dem Anrufbeantworter",
+        "passage": "Hallo Maria! Du hast um zehn Uhr auf meinen Anrufbeantworter gesprochen, aber ich war in einem Gespräch. Jetzt rufe ich zurück: Unsere Postleitzahl ist acht null drei drei eins, und beim Brief schreib bitte oben die Anrede und den Empfänger! Schick mir bitte alles auch mit Fax! Bis morgen, Lisa",
+        "questions": [
+          {
+            "id": "a1-10-r-h3-q1",
+            "prompt": "Warum hat Lisa um zehn Uhr nicht geantwortet?",
+            "options": [
+              "Sie hat geschlafen",
+              "Sie war in einem Gespräch",
+              "Ihr Handy war kaputt",
+              "Sie war bei der Post"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ich war in einem Gespräch.",
+            "explanation": "She was in a conversation."
+          },
+          {
+            "id": "a1-10-r-h3-q2",
+            "prompt": "Was soll Maria mit Fax schicken?",
+            "options": [
+              "Das Geld",
+              "Eine Briefmarke",
+              "Alles",
+              "Das Formular"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "alles auch mit Fax!",
+            "explanation": "Everything."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-10-l-e1",
+        "tier": "easy",
+        "formatLabel": "Telefon",
+        "title": "Anrufbeantworter",
+        "contextEn": "Answering machine message.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Guten Tag, hier ist der Anrufbeantworter von Praxis Doktor Paul.",
+            "lineEn": "Answering machine."
+          },
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Unsere Vorwahl ist null acht neun, und heute haben wir ab vierzehn Uhr Zeit für Ihren Termin.",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-e1-q1",
+            "prompt": "Wie ist die Vorwahl?",
+            "options": [
+              "Null drei null",
+              "Null acht neun",
+              "Null vier null",
+              "Null sechs neun"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "null acht neun",
+            "explanation": "089."
+          },
+          {
+            "id": "a1-10-l-e1-q2",
+            "prompt": "Ab wann hat die Praxis heute Zeit?",
+            "options": [
+              "Ab zehn Uhr",
+              "Ab zwölf Uhr",
+              "Ab vierzehn Uhr",
+              "Ab sechzehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ab vierzehn Uhr",
+            "explanation": "From 14:00."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Auf der Post",
+        "contextEn": "Buying stamps and sending a letter.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Guten Tag! Ich möchte diesen Brief nach Wien schicken. Was kostet die Briefmarke?",
+            "lineEn": "Send letter to Vienna."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Ein Brief nach Wien kostet zwei Euro. Haben Sie den Absender schon geschrieben?",
+            "lineEn": "2 euros, wrote sender?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-e2-q1",
+            "prompt": "Wohin geht der Brief?",
+            "options": [
+              "Nach Berlin",
+              "Nach Hamburg",
+              "Nach Wien",
+              "Nach Köln"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nach Wien",
+            "explanation": "Vienna."
+          },
+          {
+            "id": "a1-10-l-e2-q2",
+            "prompt": "Was kostet die Briefmarke?",
+            "options": [
+              "Ein Euro",
+              "Zwei Euro",
+              "Drei Euro",
+              "Vier Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kostet zwei Euro.",
+            "explanation": "2 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-l-e3",
+        "tier": "easy",
+        "formatLabel": "Im Kurs",
+        "title": "Kugelschreiber und Papier",
+        "contextEn": "Looking for office supplies.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Hast du einen Kugelschreiber und Papier für mich, Tom?",
+            "lineEn": "Pen and paper?"
+          },
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Ich habe leider nur einen Bleistift hier. Aber am Drucker liegt noch viel Papier!",
+            "lineEn": "Pencil, paper at printer."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-e3-q1",
+            "prompt": "Was hat Tom hier?",
+            "options": [
+              "Einen Kugelschreiber",
+              "Nur einen Bleistift",
+              "Eine Briefmarke",
+              "Eine Karte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nur einen Bleistift hier.",
+            "explanation": "A pencil."
+          },
+          {
+            "id": "a1-10-l-e3-q2",
+            "prompt": "Wo liegt das Papier?",
+            "options": [
+              "Im Schrank",
+              "In der Tasche",
+              "Am Drucker",
+              "Bei der Post"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "am Drucker liegt noch viel Papier!",
+            "explanation": "At the printer."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-10-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Bei der Bank",
+        "title": "Geld überweisen",
+        "contextEn": "Customer at the bank.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag! Ich möchte gern hundert Euro von meinem Konto überweisen.",
+            "lineEn": "Transfer 100 euros."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Sehr gern! Geben Sie mir bitte Ihren Ausweis, und füllen Sie dieses kleine Formular mit Datum und Unterschrift aus!",
+            "lineEn": "Show ID, fill form with date and signature."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-m1-q1",
+            "prompt": "Wie viel Geld möchte die Frau überweisen?",
+            "options": [
+              "Fünfzig Euro",
+              "Hundert Euro",
+              "Zweihundert Euro",
+              "Dreißig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hundert Euro",
+            "explanation": "100 euros."
+          },
+          {
+            "id": "a1-10-l-m1-q2",
+            "prompt": "Was muss die Frau auf das Formular schreiben?",
+            "options": [
+              "Nur die Adresse",
+              "Nur die Vorwahl",
+              "Datum und Unterschrift",
+              "Die Kreditkarte"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Datum und Unterschrift",
+            "explanation": "Date and signature."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Telefon",
+        "title": "Auskunft über ein Angebot",
+        "contextEn": "Calling about a classified ad.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Hallo! Ich habe Ihre Anzeige für den Tisch im Internet gelesen. Ist er noch da?",
+            "lineEn": "Saw table ad."
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Ja! Aber heute rufen zu viele Leute an! Sie können um achtzehn Uhr kommen. Und nehmen Sie bitte das Geld bar mit, wir haben keine Kreditkarte!",
+            "lineEn": "Come at 18:00, cash please."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-m2-q1",
+            "prompt": "Was möchte Lukas kaufen?",
+            "options": [
+              "Einen Computer",
+              "Einen Tisch",
+              "Einen Drucker",
+              "Ein Handy"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Anzeige für den Tisch",
+            "explanation": "A table."
+          },
+          {
+            "id": "a1-10-l-m2-q2",
+            "prompt": "Wie soll Lukas zahlen?",
+            "options": [
+              "Mit Kreditkarte",
+              "Über die Bank",
+              "Bar",
+              "Später"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "das Geld bar mit",
+            "explanation": "In cash."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Im Kurs",
+        "title": "Anmeldung am Computer",
+        "contextEn": "Teacher gives instructions for registration.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lehrer",
+            "gender": "male",
+            "lineDe": "Liebe Studenten!",
+            "lineEn": "Registration on computer."
+          },
+          {
+            "speaker": "Lehrer",
+            "gender": "male",
+            "lineDe": "Für die Anmeldung zur Prüfung öffnen Sie bitte das Internet am Computer. Klicken Sie dort auf das rote Wort 'Anmeldung' und schreiben Sie Ihre E-Mail und Ihre Nummer.",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-m3-q1",
+            "prompt": "Was sollen die Studenten anklicken?",
+            "options": [
+              "Den Drucker",
+              "Das rote Wort 'Anmeldung'",
+              "Das Telefon",
+              "Die Karte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das rote Wort 'Anmeldung'",
+            "explanation": "On 'Anmeldung'."
+          },
+          {
+            "id": "a1-10-l-m3-q2",
+            "prompt": "Was sollen sie schreiben?",
+            "options": [
+              "Nur den Namen",
+              "E-Mail und Nummer",
+              "Ihre Briefmarke",
+              "Ihr Konto"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "E-Mail und Ihre Nummer.",
+            "explanation": "Email and number."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-10-l-h1",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Probleme mit dem Drucker",
+        "contextEn": "IT trouble in the office.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Paul, kannst du mir helfen? Ich drücke hier auf 'Drucken', aber aus dem Drucker kommt kein Papier!",
+            "lineEn": "No paper coming out."
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Sieh, Tim! Du hast kein Papier in die Maschine gelegt, und die Maschine ist nicht an! Drück links, dann druckt der Drucker sofort!",
+            "lineEn": "Put paper in and turn it on."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-h1-q1",
+            "prompt": "Was hat Tim nicht gemacht?",
+            "options": [
+              "Seine Unterschrift",
+              "Papier in die Maschine gelegt",
+              "Das Datum",
+              "Die Postleitzahl"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kein Papier in die Maschine gelegt",
+            "explanation": "Forgot paper."
+          },
+          {
+            "id": "a1-10-l-h1-q2",
+            "prompt": "Wo soll Tim drücken?",
+            "options": [
+              "Rechts",
+              "Links",
+              "Unten",
+              "Auf den Tisch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "links",
+            "explanation": "Left."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-l-h2",
+        "tier": "hard",
+        "formatLabel": "Telefon",
+        "title": "Ein anderer Termin",
+        "contextEn": "Rescheduling an appointment.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag, hier ist Maria Peter! Ich habe am Dienstag um zehn Uhr einen Termin bei Ihnen für ein Gespräch.",
+            "lineEn": "Tuesday 10:00 appointment."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Moment, ich sehe auf dem Computer nach. Leider ist Herr Max krank. Können wir das Gespräch am Donnerstag um elf Uhr machen?",
+            "lineEn": "Boss ill, Thursday at 11:00?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-h2-q1",
+            "prompt": "Wann hatte Frau Peter am Anfang ihren Termin?",
+            "options": [
+              "Am Montag",
+              "Am Dienstag um zehn Uhr",
+              "Am Mittwoch",
+              "Am Donnerstag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "am Dienstag um zehn Uhr",
+            "explanation": "Tuesday 10:00."
+          },
+          {
+            "id": "a1-10-l-h2-q2",
+            "prompt": "Wann ist der neue Termin?",
+            "options": [
+              "Am Mittwoch um zehn",
+              "Am Donnerstag um elf Uhr",
+              "Am Freitag um zwölf",
+              "Heute"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "am Donnerstag um elf Uhr",
+            "explanation": "Thursday 11:00."
+          }
+        ]
+      },
+      {
+        "id": "a1-10-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Brief oder E-Mail?",
+        "contextEn": "Choosing how to send an important document.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Opa",
+            "gender": "male",
+            "lineDe": "Ich muss heute eine Unterschrift an meine Bank schicken. Soll ich das mit E-Mail schicken?",
+            "lineEn": "Email to bank?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Nein, Opa! Eine Bank braucht oft das Papier mit deiner Unterschrift. Am besten bringen wir den Brief zur Post und schicken das Papier auch mit Fax, dann hat die Bank alles!",
+            "lineEn": "Send by post and fax."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-10-l-h3-q1",
+            "prompt": "Warum schicken sie keine E-Mail an die Bank?",
+            "options": [
+              "Der Computer ist kaputt",
+              "Die Bank braucht das Papier mit Unterschrift",
+              "Sie haben kein Internet",
+              "E-Mail kostet zu viel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "braucht oft das Papier mit deiner Unterschrift.",
+            "explanation": "Needs paper with signature."
+          },
+          {
+            "id": "a1-10-l-h3-q2",
+            "prompt": "Wie schicken sie das Papier an die Bank?",
+            "options": [
+              "Nur mit dem Taxi",
+              "Am Telefon",
+              "Zur Post und mit Fax",
+              "Mit der Kreditkarte"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "zur Post und schicken das Papier auch mit Fax",
+            "explanation": "Post and fax."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-10-w-e1",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write a short email asking for an appointment.",
+        "promptDe": "Sie möchten ein Gespräch in einer Firma. Schreiben Sie eine kurze E-Mail: Wann haben Sie Zeit? Wie ist Ihre Nummer?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-e1-p1",
+            "labelEn": "Ask for appointment",
+            "keywordsDe": [
+              "termin",
+              "gespräch",
+              "firma"
+            ]
+          },
+          {
+            "id": "a1-10-w-e1-p2",
+            "labelEn": "Give time and phone",
+            "keywordsDe": [
+              "uhr",
+              "montag",
+              "dienstag",
+              "nummer",
+              "telefon",
+              "handy"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "am",
+          "oder"
+        ],
+        "modelAnswerDe": "Guten Tag! Ich brauche einen Termin für ein Gespräch in Ihrer Firma. Haben Sie am Dienstag um zehn Uhr oder am Mittwoch Zeit? Meine Nummer ist null eins sieben zwei — eins zwei drei. Vielen Dank! Paul."
+      },
+      {
+        "id": "a1-10-w-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Write a note for your friend at work about a letter.",
+        "promptDe": "Ein Brief muss zur Post. Schreiben Sie einen Text an Lukas: Wohin geht der Brief? Wo sind die Briefmarken?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-e2-p1",
+            "labelEn": "Mention letter & post office",
+            "keywordsDe": [
+              "brief",
+              "post",
+              "adresse",
+              "empfänger"
+            ]
+          },
+          {
+            "id": "a1-10-w-e2-p2",
+            "labelEn": "Mention stamps",
+            "keywordsDe": [
+              "briefmarke",
+              "briefmarken",
+              "tisch"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "auf"
+        ],
+        "modelAnswerDe": "Hallo Lukas! Bitte bring diesen Brief heute zur Post! Die Adresse und die Postleitzahl vom Empfänger stehen auf dem Brief, und die Briefmarken liegen am Drucker auf meinem Tisch. Danke! Tom."
+      },
+      {
+        "id": "a1-10-w-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Tell someone what to write on a form.",
+        "promptDe": "Ihre Oma muss ein Formular ausfüllen. Schreiben Sie ihr kurz: Was braucht sie? Wo unterschreibt sie?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-e3-p1",
+            "labelEn": "Mention form/pen",
+            "keywordsDe": [
+              "formular",
+              "kugelschreiber",
+              "bleistift"
+            ]
+          },
+          {
+            "id": "a1-10-w-e3-p2",
+            "labelEn": "Mention date/signature",
+            "keywordsDe": [
+              "datum",
+              "unterschrift",
+              "unterschreiben",
+              "name"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 32,
+        "targetConnectors": [
+          "und",
+          "mit"
+        ],
+        "modelAnswerDe": "Liebe Oma! Nimm bitte einen Kugelschreiber für das Formular. Schreib oben deinen Namen und deine Adresse, und unten das Datum und deine Unterschrift! Viele Grüße, Anna."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-10-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask a company about an online ad for a computer.",
+        "promptDe": "Sie haben eine Anzeige im Internet gesehen. Schreiben Sie eine E-Mail: Was möchten Sie kaufen? Wie können Sie zahlen? Wann können Sie anrufen?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-m1-p1",
+            "labelEn": "Mention ad / computer",
+            "keywordsDe": [
+              "anzeige",
+              "internet",
+              "computer",
+              "drucker"
+            ]
+          },
+          {
+            "id": "a1-10-w-m1-p2",
+            "labelEn": "Ask about payment & call",
+            "keywordsDe": [
+              "kreditkarte",
+              "bar",
+              "überweisen",
+              "anrufen",
+              "telefon"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "oder",
+          "aber"
+        ],
+        "modelAnswerDe": "Guten Tag, ich habe Ihre Anzeige für den Computer im Internet gesehen und habe eine Frage: Kann ich bei Ihnen mit Kreditkarte zahlen, oder muss ich das Geld auf Ihr Konto überweisen? Ich rufe Sie heute Nachmittag um fünfzehn Uhr gern an! Viele Grüße, Tim."
+      },
+      {
+        "id": "a1-10-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to a bank about opening an account.",
+        "promptDe": "Sie möchten ein Konto bei einer Bank. Schreiben Sie eine E-Mail: Welche Papiere bringen Sie mit? Wann möchten Sie kommen?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-m2-p1",
+            "labelEn": "Mention bank & account",
+            "keywordsDe": [
+              "bank",
+              "konto"
+            ]
+          },
+          {
+            "id": "a1-10-w-m2-p2",
+            "labelEn": "Mention documents & appointment",
+            "keywordsDe": [
+              "ausweis",
+              "papiere",
+              "anmeldung",
+              "termin"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "denn",
+          "für"
+        ],
+        "modelAnswerDe": "Liebe Damen und Herren, ich möchte gern ein Konto bei Ihrer Bank haben, denn ich habe hier eine neue Arbeit. Welche Papiere und Formulare brauche ich für ein Konto? Ich habe meinen Ausweis und meine Anmeldung schon mit. Wann kann ich für einen Termin kommen? Danke, Maria."
+      },
+      {
+        "id": "a1-10-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "scenarioEn": "Write a formal letter asking for course information.",
+        "promptDe": "Sie schreiben einen Brief an eine Schule: Bitten Sie um Auskunft über einen Kurs und das Datum der Prüfung.",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-m3-p1",
+            "labelEn": "Proper salutation & request",
+            "keywordsDe": [
+              "anrede",
+              "auskunft",
+              "information",
+              "tag"
+            ]
+          },
+          {
+            "id": "a1-10-w-m3-p2",
+            "labelEn": "Ask about registration/date",
+            "keywordsDe": [
+              "anmeldung",
+              "datum",
+              "prüfung",
+              "unterschrift"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "für",
+          "oder"
+        ],
+        "modelAnswerDe": "Guten Tag! Diese Anrede geht an Ihre Schule. Ich möchte bald einen Kurs bei Ihnen machen und brauche noch eine Auskunft. Wann ist das Datum für die Anmeldung, und was kostet die Prüfung? Schicken Sie mir bitte die Information mit E-Mail oder mit Brief! Viele Grüße, Lukas Peter."
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-10-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Explain a printer and computer problem at work to your boss.",
+        "promptDe": "Ihr Computer und Drucker in der Firma haben ein Problem. Schreiben Sie an Ihren Chef: Was geht nicht? Was haben Sie schon gemacht? Wie schicken Sie die Briefe heute?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-h1-p1",
+            "labelEn": "Describe problem",
+            "keywordsDe": [
+              "computer",
+              "drucker",
+              "drucken",
+              "kaputt",
+              "papier"
+            ]
+          },
+          {
+            "id": "a1-10-w-h1-p2",
+            "labelEn": "Explain action",
+            "keywordsDe": [
+              "angerufen",
+              "fax",
+              "e-mail",
+              "post",
+              "geschickt"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Lieber Herr Paul, heute habe ich leider ein Problem in der Firma: Mein Drucker druckt keine Briefe, denn die Maschine ist kaputt, und auch das Internet am Computer ist sehr langsam. Also habe ich einen Kollegen angerufen. Alle Briefe habe ich heute schon mit Fax oder mit E-Mail geschickt! Viele Grüße, Sara."
+      },
+      {
+        "id": "a1-10-w-h2",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Compare communication today (Internet/phone) and earlier (letters/post).",
+        "promptDe": "Brief oder E-Mail? Schreiben Sie einen Text: Was schicken Sie bei der Post? Wann telefonieren oder schreiben Sie im Internet?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-h2-p1",
+            "labelEn": "Compare letters/post & digital",
+            "keywordsDe": [
+              "brief",
+              "post",
+              "briefmarke",
+              "e-mail",
+              "internet",
+              "handy"
+            ]
+          },
+          {
+            "id": "a1-10-w-h2-p2",
+            "labelEn": "Give opinion",
+            "keywordsDe": [
+              "schnell",
+              "gut",
+              "teuer",
+              "telefonieren"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Früher haben die Leute nur Briefe mit Briefmarken bei der Post geschickt, und das hat viele Tage gedauert. Heute schicken wir schnell eine E-Mail am Computer oder telefonieren mit dem Handy! Aber für meine Großeltern oder für die Bank schreibe ich immer noch gern einen Brief auf Papier mit meiner Unterschrift!"
+      },
+      {
+        "id": "a1-10-w-h3",
+        "tier": "hard",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Write about a bank transfer problem.",
+        "promptDe": "Sie haben Geld überwiesen, aber es gibt ein Problem. Schreiben Sie an die Bank: Wie viel haben Sie überwiesen? Was ist das Problem? Wie soll die Bank antworten?",
+        "requiredPoints": [
+          {
+            "id": "a1-10-w-h3-p1",
+            "labelEn": "Mention bank transfer & amount",
+            "keywordsDe": [
+              "bank",
+              "konto",
+              "überwiesen",
+              "euro",
+              "prozent"
+            ]
+          },
+          {
+            "id": "a1-10-w-h3-p2",
+            "labelEn": "Ask for callback/answer",
+            "keywordsDe": [
+              "anruf",
+              "anrufen",
+              "auskunft",
+              "nummer",
+              "e-mail"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "also",
+          "und"
+        ],
+        "modelAnswerDe": "Guten Tag! Am Montag habe ich hundert Euro von meinem Konto überwiesen, aber heute fehlen fünf Prozent mehr auf meinem Konto! Warum habe ich zu viel gezahlt? Ich brauche bitte schnell eine Auskunft. Rufen Sie mich auf meinem Handy an oder schicken Sie mir eine E-Mail! Meine Vorwahl ist null drei null."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-10-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about using your phone and computer.",
+        "promptDe": "Sprechen Sie über 'Handy und Computer'.",
+        "cueCards": [
+          "Handy",
+          "Computer",
+          "Internet",
+          "E-Mail"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention devices",
+            "patternsDe": [
+              "handy",
+              "computer"
+            ]
+          },
+          {
+            "labelEn": "Say what you do",
+            "patternsDe": [
+              "internet",
+              "e-mail",
+              "telefonieren",
+              "anrufen"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich brauche meinen Computer jeden Tag für das Internet und für E-Mails, und mit dem Handy rufe ich meine Freunde an.",
+        "partnerQuestionDe": "Wie oft telefonieren Sie am Tag?"
+      },
+      {
+        "id": "a1-10-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about paying at a shop or bank.",
+        "promptDe": "Sprechen Sie über 'Geld und Bank'.",
+        "cueCards": [
+          "Bank",
+          "Geld",
+          "Konto",
+          "Kreditkarte"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention bank/money",
+            "patternsDe": [
+              "bank",
+              "geld",
+              "konto"
+            ]
+          },
+          {
+            "labelEn": "Mention payment method",
+            "patternsDe": [
+              "kreditkarte",
+              "bar",
+              "überweisen"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich habe ein Konto bei einer Bank, aber im Laden zahle ich oft bar oder mit meiner Kreditkarte.",
+        "partnerQuestionDe": "Zahlen Sie lieber bar oder mit Kreditkarte?"
+      },
+      {
+        "id": "a1-10-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a friend for their phone number and email address.",
+        "promptDe": "Sie möchten sprechen. Fragen Sie nach Nummer und E-Mail.",
+        "cueCards": [
+          "Nummer",
+          "Vorwahl",
+          "E-Mail",
+          "Handy"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask for contact info",
+            "patternsDe": [
+              "nummer",
+              "e-mail",
+              "adresse"
+            ]
+          },
+          {
+            "labelEn": "Explain why",
+            "patternsDe": [
+              "schicken",
+              "anrufen",
+              "handy"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich möchte dir gern Fotos schicken und dich bald anrufen! Wie ist deine Nummer für das Handy, und hast du eine E-Mail?",
+        "partnerQuestionDe": "Soll ich meine Adresse auf ein Papier schreiben?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-10-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Talk about sending letters at the post office.",
+        "promptDe": "Wann gehen Sie zur Post, und was schicken Sie dort?",
+        "cueCards": [
+          "Post",
+          "Brief",
+          "Briefmarke",
+          "Empfänger"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention post/letter",
+            "patternsDe": [
+              "post",
+              "brief",
+              "briefmarke"
+            ]
+          },
+          {
+            "labelEn": "Mention details",
+            "patternsDe": [
+              "adresse",
+              "absender",
+              "empfänger",
+              "postleitzahl"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Oft gehe ich zur Post und kaufe Briefmarken für einen Brief an meine Familie. Auf dem Brief stehen immer der Absender, der Empfänger und die Postleitzahl, und dann schicke ich ihn ab!",
+        "partnerQuestionDe": "Schreiben Sie noch viele Briefe mit der Hand?"
+      },
+      {
+        "id": "a1-10-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Make an appointment by phone for a course registration.",
+        "promptDe": "Sie rufen in einer Schule an. Machen Sie einen Termin für die Anmeldung.",
+        "cueCards": [
+          "Termin",
+          "Anmeldung",
+          "Formular",
+          "Ausweis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask for appointment",
+            "patternsDe": [
+              "termin",
+              "anmeldung",
+              "gespräch"
+            ]
+          },
+          {
+            "labelEn": "Ask what to bring",
+            "patternsDe": [
+              "formular",
+              "ausweis",
+              "papiere",
+              "kugelschreiber"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Guten Tag! Ich möchte gern einen Termin für meine Anmeldung zum Kurs machen. Was muss ich mitbringen — mein Formular, meinen Ausweis und auch einen Kugelschreiber?",
+        "partnerQuestionDe": "Haben Sie am Donnerstag um zehn Uhr Zeit?"
+      },
+      {
+        "id": "a1-10-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Phone call vs. Email.",
+        "promptDe": "Telefonieren Sie lieber oder schreiben Sie lieber eine E-Mail?",
+        "cueCards": [
+          "telefonieren",
+          "E-Mail",
+          "Anruf",
+          "schnell"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare calling & email",
+            "patternsDe": [
+              "telefonieren",
+              "anruf",
+              "e-mail"
+            ]
+          },
+          {
+            "labelEn": "Give reason",
+            "patternsDe": [
+              "schnell",
+              "gut",
+              "firma",
+              "freunde",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Mit meinen Freunden möchte ich lieber telefonieren, denn im Gespräch kann man zusammen lachen! Aber in der Firma schreibe ich oft eine E-Mail, denn da braucht man alles auf Papier oder am Computer.",
+        "partnerQuestionDe": "Schreiben Sie auf der Arbeit viele E-Mails?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-10-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about filling out forms and opening a bank account.",
+        "promptDe": "Erzählen Sie: Wann haben Sie ein Konto gemacht oder ein Formular ausgefüllt? Was mussten Sie mitbringen?",
+        "cueCards": [
+          "Bank",
+          "Formular",
+          "Ausweis",
+          "Unterschrift"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past process in Perfekt",
+            "patternsDe": [
+              "gemacht",
+              "ausgefüllt",
+              "geholt",
+              "unterschrieben"
+            ]
+          },
+          {
+            "labelEn": "Mention bank/ID",
+            "patternsDe": [
+              "bank",
+              "konto",
+              "ausweis",
+              "papiere"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Vor einer Woche bin ich zur Bank gegangen und habe ein Konto gemacht. Ich musste meinen Ausweis und meine Papiere mitbringen und ein langes Formular mit dem Datum und meiner Unterschrift ausfüllen. Aber der Mann bei der Bank hat geholfen!",
+        "partnerQuestionDe": "Haben Sie jetzt auch eine Kreditkarte von dieser Bank?"
+      },
+      {
+        "id": "a1-10-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Arrange a meeting and document exchange with a colleague.",
+        "promptDe": "Sie müssen Ihrem Kollegen Papiere geben. Planen Sie am Telefon: Wann treffen Sie sich? Was drucken Sie?",
+        "cueCards": [
+          "Gespräch",
+          "Termin",
+          "Drucker",
+          "Papiere"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Arrange time/place",
+            "patternsDe": [
+              "termin",
+              "gespräch",
+              "firma",
+              "uhr"
+            ]
+          },
+          {
+            "labelEn": "Mention printing/sending",
+            "patternsDe": [
+              "drucken",
+              "drucker",
+              "papiere",
+              "e-mail",
+              "fax"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Wir müssen morgen ein Gespräch in der Firma haben, und ich möchte dir alle Papiere am Morgen geben! Ich drucke heute Nachmittag fünf Briefe auf meinem Drucker, und wir treffen uns morgen um neun Uhr vor dem Eingang!",
+        "partnerQuestionDe": "Soll ich auch einen Bleistift und mein Formular mitbringen?"
+      },
+      {
+        "id": "a1-10-s-h3",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Discuss buying things on the Internet vs. in a shop.",
+        "promptDe": "Im Internet oder im Laden kaufen? Was ist besser?",
+        "cueCards": [
+          "Internet",
+          "Anzeige",
+          "Laden",
+          "Kreditkarte"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare online vs shop",
+            "patternsDe": [
+              "internet",
+              "laden",
+              "geschäft",
+              "anzeige"
+            ]
+          },
+          {
+            "labelEn": "Mention payment/discount",
+            "patternsDe": [
+              "kreditkarte",
+              "überweisen",
+              "prozent",
+              "billig"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Im Internet findet man oft eine gute Anzeige, und Kleidung oder Bücher sind zehn oder zwanzig Prozent billiger! Man kann einfach überweisen oder mit Kreditkarte zahlen. Aber im Laden kann man alles sofort sehen und mit dem Verkäufer sprechen.",
+        "partnerQuestionDe": "Was haben Sie am Wochenende im Internet gekauft?"
+      }
+    ]
+  }
+}

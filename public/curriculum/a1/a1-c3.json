@@ -1,0 +1,4693 @@
+{
+  "id": "a1-c3",
+  "level": "A1",
+  "kind": "concept",
+  "order": 3,
+  "titleDe": "Konzept 3: Modalverben",
+  "titleEn": "Modal Verbs & Sentence Bracket",
+  "description": "Present tense of können, möchten, müssen, wollen, dürfen, sollen with the infinitive at the end.",
+  "goetheFocus": "Modal verb in position 2 + infinitive at clause end (Satzklammer)",
+  "vocab": [
+    {
+      "id": "v-a1-c3-001",
+      "article": "",
+      "word": "können",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "can / to be able to",
+      "exampleDe": "Ich kann gut sprechen.",
+      "exampleEn": "I can speak well.",
+      "clozeDe": "Ich ___ gut sprechen.",
+      "clozeAnswer": "kann"
+    },
+    {
+      "id": "v-a1-c3-002",
+      "article": "",
+      "word": "müssen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "must / to have to",
+      "exampleDe": "Wir müssen arbeiten.",
+      "exampleEn": "We must work.",
+      "clozeDe": "Wir ___ arbeiten.",
+      "clozeAnswer": "müssen"
+    },
+    {
+      "id": "v-a1-c3-003",
+      "article": "",
+      "word": "wollen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to want",
+      "exampleDe": "Ich will lernen.",
+      "exampleEn": "I want to learn.",
+      "clozeDe": "Ich ___ lernen.",
+      "clozeAnswer": "will"
+    },
+    {
+      "id": "v-a1-c3-004",
+      "article": "",
+      "word": "möchten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "would like to",
+      "exampleDe": "Ich möchte gern.",
+      "exampleEn": "I like to would like to.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "möchte"
+    },
+    {
+      "id": "v-a1-c3-005",
+      "article": "",
+      "word": "mögen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to like",
+      "exampleDe": "Ich möge gern.",
+      "exampleEn": "I like to like.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "möge"
+    },
+    {
+      "id": "v-a1-c3-006",
+      "article": "",
+      "word": "dürfen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "may / to be allowed to",
+      "exampleDe": "Ich dürfe gern.",
+      "exampleEn": "I like to may / be allowed to.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "dürfe"
+    },
+    {
+      "id": "v-a1-c3-007",
+      "article": "",
+      "word": "sollen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "should / to be supposed to",
+      "exampleDe": "Wir sollen warten.",
+      "exampleEn": "We are supposed to wait.",
+      "clozeDe": "Wir ___ warten.",
+      "clozeAnswer": "sollen"
+    },
+    {
+      "id": "v-a1-c3-008",
+      "article": "",
+      "word": "möglich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "possible",
+      "exampleDe": "Es ist möglich.",
+      "exampleEn": "It is possible.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "möglich"
+    },
+    {
+      "id": "v-a1-c3-009",
+      "article": "",
+      "word": "verboten",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "forbidden",
+      "exampleDe": "Es ist verboten.",
+      "exampleEn": "It is forbidden.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "verboten"
+    },
+    {
+      "id": "v-a1-c3-010",
+      "article": "",
+      "word": "erlauben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to allow",
+      "exampleDe": "Ich erlaube gern.",
+      "exampleEn": "I like to allow.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "erlaube"
+    },
+    {
+      "id": "v-a1-c3-011",
+      "article": "",
+      "word": "glauben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to believe",
+      "exampleDe": "Ich glaube gern.",
+      "exampleEn": "I like to believe.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "glaube"
+    },
+    {
+      "id": "v-a1-c3-012",
+      "article": "",
+      "word": "verstehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to understand",
+      "exampleDe": "Ich verstehe gern.",
+      "exampleEn": "I like to understand.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verstehe"
+    },
+    {
+      "id": "v-a1-c3-013",
+      "article": "",
+      "word": "wiederholen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to repeat",
+      "exampleDe": "Ich wiederhole gern.",
+      "exampleEn": "I like to repeat.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "wiederhole"
+    },
+    {
+      "id": "v-a1-c3-014",
+      "article": "",
+      "word": "erklären",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to explain",
+      "exampleDe": "Ich erkläre gern.",
+      "exampleEn": "I like to explain.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "erkläre"
+    },
+    {
+      "id": "v-a1-c3-015",
+      "article": "",
+      "word": "bedeuten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to mean",
+      "exampleDe": "Ich bedeute gern.",
+      "exampleEn": "I like to mean.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bedeute"
+    },
+    {
+      "id": "v-a1-c3-016",
+      "article": "",
+      "word": "beginnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to begin",
+      "exampleDe": "Ich beginne gern.",
+      "exampleEn": "I like to begin.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "beginne"
+    },
+    {
+      "id": "v-a1-c3-017",
+      "article": "",
+      "word": "enden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to end",
+      "exampleDe": "Ich ende gern.",
+      "exampleEn": "I like to end.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "ende"
+    },
+    {
+      "id": "v-a1-c3-018",
+      "article": "",
+      "word": "dauern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to last",
+      "exampleDe": "Ich dauere gern.",
+      "exampleEn": "I like to last.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "dauere"
+    },
+    {
+      "id": "v-a1-c3-019",
+      "article": "",
+      "word": "suchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to look for",
+      "exampleDe": "Ich suche gern.",
+      "exampleEn": "I like to look for.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "suche"
+    },
+    {
+      "id": "v-a1-c3-020",
+      "article": "",
+      "word": "bringen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to bring",
+      "exampleDe": "Ich bringe gern.",
+      "exampleEn": "I like to bring.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bringe"
+    },
+    {
+      "id": "v-a1-c3-021",
+      "article": "",
+      "word": "holen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fetch / get",
+      "exampleDe": "Ich hole gern.",
+      "exampleEn": "I like to fetch / get.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "hole"
+    },
+    {
+      "id": "v-a1-c3-022",
+      "article": "",
+      "word": "kaufen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to buy",
+      "exampleDe": "Ich kaufe gern.",
+      "exampleEn": "I like to buy.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "kaufe"
+    },
+    {
+      "id": "v-a1-c3-023",
+      "article": "",
+      "word": "verkaufen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sell",
+      "exampleDe": "Ich verkaufe gern.",
+      "exampleEn": "I like to sell.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verkaufe"
+    },
+    {
+      "id": "v-a1-c3-024",
+      "article": "",
+      "word": "bezahlen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pay",
+      "exampleDe": "Ich bezahle gern.",
+      "exampleEn": "I like to pay.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bezahle"
+    },
+    {
+      "id": "v-a1-c3-025",
+      "article": "",
+      "word": "zahlen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pay (bill/check)",
+      "exampleDe": "Ich zahle gern.",
+      "exampleEn": "I like to pay (bill/check).",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "zahle"
+    },
+    {
+      "id": "v-a1-c3-026",
+      "article": "",
+      "word": "bekommen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to receive / get",
+      "exampleDe": "Ich bekomme gern.",
+      "exampleEn": "I like to receive / get.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bekomme"
+    },
+    {
+      "id": "v-a1-c3-027",
+      "article": "",
+      "word": "kriegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to get (informal)",
+      "exampleDe": "Ich kriege gern.",
+      "exampleEn": "I like to get (informal).",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "kriege"
+    },
+    {
+      "id": "v-a1-c3-028",
+      "article": "",
+      "word": "bestellen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to order",
+      "exampleDe": "Ich bestelle gern.",
+      "exampleEn": "I like to order.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bestelle"
+    },
+    {
+      "id": "v-a1-c3-029",
+      "article": "",
+      "word": "benutzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to use",
+      "exampleDe": "Ich benutze gern.",
+      "exampleEn": "I like to use.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "benutze"
+    },
+    {
+      "id": "v-a1-c3-030",
+      "article": "",
+      "word": "empfehlen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to recommend",
+      "exampleDe": "Ich empfehle gern.",
+      "exampleEn": "I like to recommend.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "empfehle"
+    },
+    {
+      "id": "v-a1-c3-031",
+      "article": "",
+      "word": "warten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to wait",
+      "exampleDe": "Ich warte gern.",
+      "exampleEn": "I like to wait.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "warte"
+    },
+    {
+      "id": "v-a1-c3-032",
+      "article": "",
+      "word": "öffnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to open",
+      "exampleDe": "Ich öffne gern.",
+      "exampleEn": "I like to open.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "öffne"
+    },
+    {
+      "id": "v-a1-c3-033",
+      "article": "",
+      "word": "schließen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to close",
+      "exampleDe": "Ich schließe gern.",
+      "exampleEn": "I like to close.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schließe"
+    },
+    {
+      "id": "v-a1-c3-034",
+      "article": "",
+      "word": "geöffnet",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "open",
+      "exampleDe": "Es ist geöffnet.",
+      "exampleEn": "It is open.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "geöffnet"
+    },
+    {
+      "id": "v-a1-c3-035",
+      "article": "",
+      "word": "geschlossen",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "closed",
+      "exampleDe": "Es ist geschlossen.",
+      "exampleEn": "It is closed.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "geschlossen"
+    },
+    {
+      "id": "v-a1-c3-036",
+      "article": "",
+      "word": "besetzt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "occupied / busy",
+      "exampleDe": "Es ist besetzt.",
+      "exampleEn": "It is occupied / busy.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "besetzt"
+    },
+    {
+      "id": "v-a1-c3-037",
+      "article": "",
+      "word": "weiter",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "further / onward",
+      "exampleDe": "Es ist weiter.",
+      "exampleEn": "It is further / onward.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "weiter"
+    },
+    {
+      "id": "v-a1-c3-038",
+      "article": "",
+      "word": "hoch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "high / tall",
+      "exampleDe": "Es ist hoch.",
+      "exampleEn": "It is high / tall.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "hoch"
+    },
+    {
+      "id": "v-a1-c3-039",
+      "article": "",
+      "word": "fremd",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "unfamiliar / foreign",
+      "exampleDe": "Es ist fremd.",
+      "exampleEn": "It is unfamiliar / foreign.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "fremd"
+    },
+    {
+      "id": "v-a1-c3-040",
+      "article": "der",
+      "word": "Blick",
+      "plural": "die Blicke",
+      "partOfSpeech": "Nomen",
+      "english": "view / glance",
+      "exampleDe": "Ich kenne Blick.",
+      "exampleEn": "I know view / glance.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Blick"
+    },
+    {
+      "id": "v-a1-c3-041",
+      "article": "der",
+      "word": "Schalter",
+      "plural": "die Schalter",
+      "partOfSpeech": "Nomen",
+      "english": "counter / ticket window",
+      "exampleDe": "Ich kenne Schalter.",
+      "exampleEn": "I know counter / ticket window.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Schalter"
+    },
+    {
+      "id": "v-a1-c3-042",
+      "article": "der",
+      "word": "Automat",
+      "plural": "die Automaten",
+      "partOfSpeech": "Nomen",
+      "english": "vending/ticket machine",
+      "exampleDe": "Ich kenne Automat.",
+      "exampleEn": "I know vending/ticket machine.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Automat"
+    },
+    {
+      "id": "v-a1-c3-043",
+      "article": "",
+      "word": "automatisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "automatic",
+      "exampleDe": "Es ist automatisch.",
+      "exampleEn": "It is automatic.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "automatisch"
+    },
+    {
+      "id": "v-a1-c3-044",
+      "article": "die",
+      "word": "Polizei",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "police",
+      "exampleDe": "Ich kenne Polizei.",
+      "exampleEn": "I know police.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Polizei"
+    },
+    {
+      "id": "v-a1-c3-045",
+      "article": "der",
+      "word": "Beamte",
+      "plural": "die Beamten",
+      "partOfSpeech": "Nomen",
+      "english": "civil servant / official",
+      "exampleDe": "Ich kenne Beamte.",
+      "exampleEn": "I know civil servant / official.",
+      "clozeDe": "Ich kenne ___.",
+      "clozeAnswer": "Beamte"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-c3-t1",
+      "tier": "easy",
+      "english": "I can learn.",
+      "acceptedAnswers": [
+        "Ich kann lernen."
+      ],
+      "grammarHint": "Satzklammer: 'kann' in pos 2, 'lernen' at the end.",
+      "keyGrammarPoint": "Modal: können",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-001",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t2",
+      "tier": "easy",
+      "english": "He can learn.",
+      "acceptedAnswers": [
+        "Er kann lernen."
+      ],
+      "grammarHint": "3rd sg 'kann' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er kann",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-001",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t3",
+      "tier": "easy",
+      "english": "We can learn.",
+      "acceptedAnswers": [
+        "Wir können lernen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'können'.",
+      "keyGrammarPoint": "Modal: wir können",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-001",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t4",
+      "tier": "easy",
+      "english": "I must work.",
+      "acceptedAnswers": [
+        "Ich muss arbeiten."
+      ],
+      "grammarHint": "Satzklammer: 'muss' in pos 2, 'arbeiten' at the end.",
+      "keyGrammarPoint": "Modal: müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-002",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t5",
+      "tier": "easy",
+      "english": "He must work.",
+      "acceptedAnswers": [
+        "Er muss arbeiten."
+      ],
+      "grammarHint": "3rd sg 'muss' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er muss",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-002",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t6",
+      "tier": "easy",
+      "english": "We must work.",
+      "acceptedAnswers": [
+        "Wir müssen arbeiten."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'müssen'.",
+      "keyGrammarPoint": "Modal: wir müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t7",
+      "tier": "easy",
+      "english": "I want to help.",
+      "acceptedAnswers": [
+        "Ich will helfen."
+      ],
+      "grammarHint": "Satzklammer: 'will' in pos 2, 'helfen' at the end.",
+      "keyGrammarPoint": "Modal: wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t8",
+      "tier": "easy",
+      "english": "He wants to help.",
+      "acceptedAnswers": [
+        "Er will helfen."
+      ],
+      "grammarHint": "3rd sg 'will' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er will",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t9",
+      "tier": "easy",
+      "english": "We want to help.",
+      "acceptedAnswers": [
+        "Wir wollen helfen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'wollen'.",
+      "keyGrammarPoint": "Modal: wir wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t10",
+      "tier": "easy",
+      "english": "I would like to wait.",
+      "acceptedAnswers": [
+        "Ich möchte warten."
+      ],
+      "grammarHint": "Satzklammer: 'möchte' in pos 2, 'warten' at the end.",
+      "keyGrammarPoint": "Modal: möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-004",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t11",
+      "tier": "easy",
+      "english": "He would like to wait.",
+      "acceptedAnswers": [
+        "Er möchte warten."
+      ],
+      "grammarHint": "3rd sg 'möchte' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er möchte",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-004",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t12",
+      "tier": "easy",
+      "english": "We would like to wait.",
+      "acceptedAnswers": [
+        "Wir möchten warten."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'möchten'.",
+      "keyGrammarPoint": "Modal: wir möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-004",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t13",
+      "tier": "easy",
+      "english": "I may / am allowed to pay.",
+      "acceptedAnswers": [
+        "Ich darf bezahlen."
+      ],
+      "grammarHint": "Satzklammer: 'darf' in pos 2, 'bezahlen' at the end.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-006",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t14",
+      "tier": "easy",
+      "english": "He may / am allowed tos pay.",
+      "acceptedAnswers": [
+        "Er darf bezahlen."
+      ],
+      "grammarHint": "3rd sg 'darf' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er darf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-006",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t15",
+      "tier": "easy",
+      "english": "We may / am allowed to pay.",
+      "acceptedAnswers": [
+        "Wir dürfen bezahlen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'dürfen'.",
+      "keyGrammarPoint": "Modal: wir dürfen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-006",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t16",
+      "tier": "easy",
+      "english": "I should / am supposed to buy.",
+      "acceptedAnswers": [
+        "Ich soll kaufen."
+      ],
+      "grammarHint": "Satzklammer: 'soll' in pos 2, 'kaufen' at the end.",
+      "keyGrammarPoint": "Modal: sollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-007",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t17",
+      "tier": "easy",
+      "english": "He should / am supposed tos buy.",
+      "acceptedAnswers": [
+        "Er soll kaufen."
+      ],
+      "grammarHint": "3rd sg 'soll' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er soll",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-007",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t18",
+      "tier": "easy",
+      "english": "We should / am supposed to buy.",
+      "acceptedAnswers": [
+        "Wir sollen kaufen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'sollen'.",
+      "keyGrammarPoint": "Modal: wir sollen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-007",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t19",
+      "tier": "easy",
+      "english": "I can sell.",
+      "acceptedAnswers": [
+        "Ich kann verkaufen."
+      ],
+      "grammarHint": "Satzklammer: 'kann' in pos 2, 'verkaufen' at the end.",
+      "keyGrammarPoint": "Modal: können",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-001",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t20",
+      "tier": "easy",
+      "english": "He can sell.",
+      "acceptedAnswers": [
+        "Er kann verkaufen."
+      ],
+      "grammarHint": "3rd sg 'kann' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er kann",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-001",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t21",
+      "tier": "easy",
+      "english": "We can sell.",
+      "acceptedAnswers": [
+        "Wir können verkaufen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'können'.",
+      "keyGrammarPoint": "Modal: wir können",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-001",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t22",
+      "tier": "easy",
+      "english": "I must order.",
+      "acceptedAnswers": [
+        "Ich muss bestellen."
+      ],
+      "grammarHint": "Satzklammer: 'muss' in pos 2, 'bestellen' at the end.",
+      "keyGrammarPoint": "Modal: müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-002",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t23",
+      "tier": "easy",
+      "english": "He must order.",
+      "acceptedAnswers": [
+        "Er muss bestellen."
+      ],
+      "grammarHint": "3rd sg 'muss' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er muss",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-002",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t24",
+      "tier": "easy",
+      "english": "We must order.",
+      "acceptedAnswers": [
+        "Wir müssen bestellen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'müssen'.",
+      "keyGrammarPoint": "Modal: wir müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t25",
+      "tier": "easy",
+      "english": "I want to understand.",
+      "acceptedAnswers": [
+        "Ich will verstehen."
+      ],
+      "grammarHint": "Satzklammer: 'will' in pos 2, 'verstehen' at the end.",
+      "keyGrammarPoint": "Modal: wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-003",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t26",
+      "tier": "easy",
+      "english": "He wants to understand.",
+      "acceptedAnswers": [
+        "Er will verstehen."
+      ],
+      "grammarHint": "3rd sg 'will' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er will",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-003",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t27",
+      "tier": "easy",
+      "english": "We want to understand.",
+      "acceptedAnswers": [
+        "Wir wollen verstehen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'wollen'.",
+      "keyGrammarPoint": "Modal: wir wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-003",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t28",
+      "tier": "easy",
+      "english": "I would like to explain.",
+      "acceptedAnswers": [
+        "Ich möchte erklären."
+      ],
+      "grammarHint": "Satzklammer: 'möchte' in pos 2, 'erklären' at the end.",
+      "keyGrammarPoint": "Modal: möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-004",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t29",
+      "tier": "easy",
+      "english": "He would like to explain.",
+      "acceptedAnswers": [
+        "Er möchte erklären."
+      ],
+      "grammarHint": "3rd sg 'möchte' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er möchte",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-004",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t30",
+      "tier": "easy",
+      "english": "We would like to explain.",
+      "acceptedAnswers": [
+        "Wir möchten erklären."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'möchten'.",
+      "keyGrammarPoint": "Modal: wir möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-004",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t31",
+      "tier": "easy",
+      "english": "I may / am allowed to repeat.",
+      "acceptedAnswers": [
+        "Ich darf wiederholen."
+      ],
+      "grammarHint": "Satzklammer: 'darf' in pos 2, 'wiederholen' at the end.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-006",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t32",
+      "tier": "easy",
+      "english": "He may / am allowed tos repeat.",
+      "acceptedAnswers": [
+        "Er darf wiederholen."
+      ],
+      "grammarHint": "3rd sg 'darf' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er darf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-006",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t33",
+      "tier": "easy",
+      "english": "We may / am allowed to repeat.",
+      "acceptedAnswers": [
+        "Wir dürfen wiederholen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'dürfen'.",
+      "keyGrammarPoint": "Modal: wir dürfen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-006",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t34",
+      "tier": "easy",
+      "english": "I should / am supposed to begin.",
+      "acceptedAnswers": [
+        "Ich soll beginnen."
+      ],
+      "grammarHint": "Satzklammer: 'soll' in pos 2, 'beginnen' at the end.",
+      "keyGrammarPoint": "Modal: sollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-007",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t35",
+      "tier": "easy",
+      "english": "He should / am supposed tos begin.",
+      "acceptedAnswers": [
+        "Er soll beginnen."
+      ],
+      "grammarHint": "3rd sg 'soll' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er soll",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-007",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t36",
+      "tier": "easy",
+      "english": "We should / am supposed to begin.",
+      "acceptedAnswers": [
+        "Wir sollen beginnen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'sollen'.",
+      "keyGrammarPoint": "Modal: wir sollen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-007",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t37",
+      "tier": "easy",
+      "english": "I can sleep.",
+      "acceptedAnswers": [
+        "Ich kann schlafen."
+      ],
+      "grammarHint": "Satzklammer: 'kann' in pos 2, 'schlafen' at the end.",
+      "keyGrammarPoint": "Modal: können",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-001",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t38",
+      "tier": "easy",
+      "english": "He can sleep.",
+      "acceptedAnswers": [
+        "Er kann schlafen."
+      ],
+      "grammarHint": "3rd sg 'kann' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er kann",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-001",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t39",
+      "tier": "easy",
+      "english": "We can sleep.",
+      "acceptedAnswers": [
+        "Wir können schlafen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'können'.",
+      "keyGrammarPoint": "Modal: wir können",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-001",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t40",
+      "tier": "easy",
+      "english": "I must read.",
+      "acceptedAnswers": [
+        "Ich muss lesen."
+      ],
+      "grammarHint": "Satzklammer: 'muss' in pos 2, 'lesen' at the end.",
+      "keyGrammarPoint": "Modal: müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-002",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t41",
+      "tier": "easy",
+      "english": "He must read.",
+      "acceptedAnswers": [
+        "Er muss lesen."
+      ],
+      "grammarHint": "3rd sg 'muss' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er muss",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-002",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t42",
+      "tier": "easy",
+      "english": "We must read.",
+      "acceptedAnswers": [
+        "Wir müssen lesen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'müssen'.",
+      "keyGrammarPoint": "Modal: wir müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t43",
+      "tier": "easy",
+      "english": "I want to write.",
+      "acceptedAnswers": [
+        "Ich will schreiben."
+      ],
+      "grammarHint": "Satzklammer: 'will' in pos 2, 'schreiben' at the end.",
+      "keyGrammarPoint": "Modal: wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-003",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t44",
+      "tier": "easy",
+      "english": "He wants to write.",
+      "acceptedAnswers": [
+        "Er will schreiben."
+      ],
+      "grammarHint": "3rd sg 'will' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er will",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-003",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t45",
+      "tier": "easy",
+      "english": "We want to write.",
+      "acceptedAnswers": [
+        "Wir wollen schreiben."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'wollen'.",
+      "keyGrammarPoint": "Modal: wir wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-003",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t46",
+      "tier": "easy",
+      "english": "I would like to speak.",
+      "acceptedAnswers": [
+        "Ich möchte sprechen."
+      ],
+      "grammarHint": "Satzklammer: 'möchte' in pos 2, 'sprechen' at the end.",
+      "keyGrammarPoint": "Modal: möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-004",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t47",
+      "tier": "easy",
+      "english": "He would like to speak.",
+      "acceptedAnswers": [
+        "Er möchte sprechen."
+      ],
+      "grammarHint": "3rd sg 'möchte' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er möchte",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-004",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t48",
+      "tier": "easy",
+      "english": "We would like to speak.",
+      "acceptedAnswers": [
+        "Wir möchten sprechen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'möchten'.",
+      "keyGrammarPoint": "Modal: wir möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-004",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t49",
+      "tier": "easy",
+      "english": "I may / am allowed to stay.",
+      "acceptedAnswers": [
+        "Ich darf bleiben."
+      ],
+      "grammarHint": "Satzklammer: 'darf' in pos 2, 'bleiben' at the end.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-006",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t50",
+      "tier": "easy",
+      "english": "He may / am allowed tos stay.",
+      "acceptedAnswers": [
+        "Er darf bleiben."
+      ],
+      "grammarHint": "3rd sg 'darf' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er darf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-006",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t51",
+      "tier": "easy",
+      "english": "We may / am allowed to stay.",
+      "acceptedAnswers": [
+        "Wir dürfen bleiben."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'dürfen'.",
+      "keyGrammarPoint": "Modal: wir dürfen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-006",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t52",
+      "tier": "easy",
+      "english": "I should / am supposed to drive.",
+      "acceptedAnswers": [
+        "Ich soll fahren."
+      ],
+      "grammarHint": "Satzklammer: 'soll' in pos 2, 'fahren' at the end.",
+      "keyGrammarPoint": "Modal: sollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t53",
+      "tier": "easy",
+      "english": "He should / am supposed tos drive.",
+      "acceptedAnswers": [
+        "Er soll fahren."
+      ],
+      "grammarHint": "3rd sg 'soll' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er soll",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t54",
+      "tier": "easy",
+      "english": "We should / am supposed to drive.",
+      "acceptedAnswers": [
+        "Wir sollen fahren."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'sollen'.",
+      "keyGrammarPoint": "Modal: wir sollen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t55",
+      "tier": "easy",
+      "english": "I can eat.",
+      "acceptedAnswers": [
+        "Ich kann essen."
+      ],
+      "grammarHint": "Satzklammer: 'kann' in pos 2, 'essen' at the end.",
+      "keyGrammarPoint": "Modal: können",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-001",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t56",
+      "tier": "easy",
+      "english": "He can eat.",
+      "acceptedAnswers": [
+        "Er kann essen."
+      ],
+      "grammarHint": "3rd sg 'kann' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er kann",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-001",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t57",
+      "tier": "easy",
+      "english": "We can eat.",
+      "acceptedAnswers": [
+        "Wir können essen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'können'.",
+      "keyGrammarPoint": "Modal: wir können",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-001",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t58",
+      "tier": "easy",
+      "english": "I must drink.",
+      "acceptedAnswers": [
+        "Ich muss trinken."
+      ],
+      "grammarHint": "Satzklammer: 'muss' in pos 2, 'trinken' at the end.",
+      "keyGrammarPoint": "Modal: müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-002",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t59",
+      "tier": "easy",
+      "english": "He must drink.",
+      "acceptedAnswers": [
+        "Er muss trinken."
+      ],
+      "grammarHint": "3rd sg 'muss' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er muss",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-002",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t60",
+      "tier": "easy",
+      "english": "We must drink.",
+      "acceptedAnswers": [
+        "Wir müssen trinken."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'müssen'.",
+      "keyGrammarPoint": "Modal: wir müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t61",
+      "tier": "easy",
+      "english": "I want to bring it.",
+      "acceptedAnswers": [
+        "Ich will es bringen."
+      ],
+      "grammarHint": "Satzklammer: 'will' in pos 2, 'es bringen' at the end.",
+      "keyGrammarPoint": "Modal: wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-003",
+        "v-a1-c1-004",
+        "v-a1-c3-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t62",
+      "tier": "easy",
+      "english": "He wants to bring it.",
+      "acceptedAnswers": [
+        "Er will es bringen."
+      ],
+      "grammarHint": "3rd sg 'will' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er will",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-003",
+        "v-a1-c1-004",
+        "v-a1-c3-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t63",
+      "tier": "easy",
+      "english": "We want to bring it.",
+      "acceptedAnswers": [
+        "Wir wollen es bringen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'wollen'.",
+      "keyGrammarPoint": "Modal: wir wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-003",
+        "v-a1-c1-004",
+        "v-a1-c3-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t64",
+      "tier": "easy",
+      "english": "I would like to fetch it.",
+      "acceptedAnswers": [
+        "Ich möchte es holen."
+      ],
+      "grammarHint": "Satzklammer: 'möchte' in pos 2, 'es holen' at the end.",
+      "keyGrammarPoint": "Modal: möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-004",
+        "v-a1-c1-004",
+        "v-a1-c3-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t65",
+      "tier": "easy",
+      "english": "He would like to fetch it.",
+      "acceptedAnswers": [
+        "Er möchte es holen."
+      ],
+      "grammarHint": "3rd sg 'möchte' matches 'ich' form.",
+      "keyGrammarPoint": "Modal: er möchte",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-004",
+        "v-a1-c1-004",
+        "v-a1-c3-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t66",
+      "tier": "easy",
+      "english": "We would like to fetch it.",
+      "acceptedAnswers": [
+        "Wir möchten es holen."
+      ],
+      "grammarHint": "1st plural uses full infinitive 'möchten'.",
+      "keyGrammarPoint": "Modal: wir möchten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-004",
+        "v-a1-c1-004",
+        "v-a1-c3-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t67",
+      "tier": "easy",
+      "english": "I may / am allowed to open it.",
+      "acceptedAnswers": [
+        "Ich darf es öffnen."
+      ],
+      "grammarHint": "Satzklammer: 'darf' in pos 2, 'es öffnen' at the end.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-006",
+        "v-a1-c1-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t68",
+      "tier": "intermediate",
+      "english": "Can you learn? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du lernen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t69",
+      "tier": "intermediate",
+      "english": "Must you learn? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie lernen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t70",
+      "tier": "intermediate",
+      "english": "Do you want to learn? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr lernen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t71",
+      "tier": "intermediate",
+      "english": "Should she learn?",
+      "acceptedAnswers": [
+        "Soll sie lernen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t72",
+      "tier": "intermediate",
+      "english": "May we learn?",
+      "acceptedAnswers": [
+        "Dürfen wir lernen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t73",
+      "tier": "intermediate",
+      "english": "Can you work? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du arbeiten?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t74",
+      "tier": "intermediate",
+      "english": "Must you work? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie arbeiten?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t75",
+      "tier": "intermediate",
+      "english": "Do you want to work? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr arbeiten?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t76",
+      "tier": "intermediate",
+      "english": "Should she work?",
+      "acceptedAnswers": [
+        "Soll sie arbeiten?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t77",
+      "tier": "intermediate",
+      "english": "May we work?",
+      "acceptedAnswers": [
+        "Dürfen wir arbeiten?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t78",
+      "tier": "intermediate",
+      "english": "Can you help? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du helfen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t79",
+      "tier": "intermediate",
+      "english": "Must you help? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie helfen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t80",
+      "tier": "intermediate",
+      "english": "Do you want to help? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr helfen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t81",
+      "tier": "intermediate",
+      "english": "Should she help?",
+      "acceptedAnswers": [
+        "Soll sie helfen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t82",
+      "tier": "intermediate",
+      "english": "May we help?",
+      "acceptedAnswers": [
+        "Dürfen wir helfen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t83",
+      "tier": "intermediate",
+      "english": "Can you wait? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du warten?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t84",
+      "tier": "intermediate",
+      "english": "Must you wait? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie warten?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t85",
+      "tier": "intermediate",
+      "english": "Do you want to wait? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr warten?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t86",
+      "tier": "intermediate",
+      "english": "Should she wait?",
+      "acceptedAnswers": [
+        "Soll sie warten?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t87",
+      "tier": "intermediate",
+      "english": "May we wait?",
+      "acceptedAnswers": [
+        "Dürfen wir warten?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t88",
+      "tier": "intermediate",
+      "english": "Can you pay? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du bezahlen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t89",
+      "tier": "intermediate",
+      "english": "Must you pay? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie bezahlen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t90",
+      "tier": "intermediate",
+      "english": "Do you want to pay? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr bezahlen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t91",
+      "tier": "intermediate",
+      "english": "Should she pay?",
+      "acceptedAnswers": [
+        "Soll sie bezahlen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t92",
+      "tier": "intermediate",
+      "english": "May we pay?",
+      "acceptedAnswers": [
+        "Dürfen wir bezahlen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t93",
+      "tier": "intermediate",
+      "english": "Can you buy? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du kaufen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t94",
+      "tier": "intermediate",
+      "english": "Must you buy? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie kaufen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t95",
+      "tier": "intermediate",
+      "english": "Do you want to buy? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr kaufen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t96",
+      "tier": "intermediate",
+      "english": "Should she buy?",
+      "acceptedAnswers": [
+        "Soll sie kaufen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t97",
+      "tier": "intermediate",
+      "english": "May we buy?",
+      "acceptedAnswers": [
+        "Dürfen wir kaufen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t98",
+      "tier": "intermediate",
+      "english": "Can you sell? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du verkaufen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t99",
+      "tier": "intermediate",
+      "english": "Must you sell? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie verkaufen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t100",
+      "tier": "intermediate",
+      "english": "Do you want to sell? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr verkaufen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t101",
+      "tier": "intermediate",
+      "english": "Should she sell?",
+      "acceptedAnswers": [
+        "Soll sie verkaufen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t102",
+      "tier": "intermediate",
+      "english": "May we sell?",
+      "acceptedAnswers": [
+        "Dürfen wir verkaufen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t103",
+      "tier": "intermediate",
+      "english": "Can you order? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du bestellen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t104",
+      "tier": "intermediate",
+      "english": "Must you order? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie bestellen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t105",
+      "tier": "intermediate",
+      "english": "Do you want to order? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr bestellen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t106",
+      "tier": "intermediate",
+      "english": "Should she order?",
+      "acceptedAnswers": [
+        "Soll sie bestellen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t107",
+      "tier": "intermediate",
+      "english": "May we order?",
+      "acceptedAnswers": [
+        "Dürfen wir bestellen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t108",
+      "tier": "intermediate",
+      "english": "Can you understand? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du verstehen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t109",
+      "tier": "intermediate",
+      "english": "Must you understand? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie verstehen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t110",
+      "tier": "intermediate",
+      "english": "Do you want to understand? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr verstehen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t111",
+      "tier": "intermediate",
+      "english": "Should she understand?",
+      "acceptedAnswers": [
+        "Soll sie verstehen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t112",
+      "tier": "intermediate",
+      "english": "May we understand?",
+      "acceptedAnswers": [
+        "Dürfen wir verstehen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t113",
+      "tier": "intermediate",
+      "english": "Can you explain? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du erklären?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t114",
+      "tier": "intermediate",
+      "english": "Must you explain? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie erklären?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t115",
+      "tier": "intermediate",
+      "english": "Do you want to explain? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr erklären?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t116",
+      "tier": "intermediate",
+      "english": "Should she explain?",
+      "acceptedAnswers": [
+        "Soll sie erklären?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t117",
+      "tier": "intermediate",
+      "english": "May we explain?",
+      "acceptedAnswers": [
+        "Dürfen wir erklären?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t118",
+      "tier": "intermediate",
+      "english": "Can you repeat? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du wiederholen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t119",
+      "tier": "intermediate",
+      "english": "Must you repeat? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie wiederholen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t120",
+      "tier": "intermediate",
+      "english": "Do you want to repeat? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr wiederholen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t121",
+      "tier": "intermediate",
+      "english": "Should she repeat?",
+      "acceptedAnswers": [
+        "Soll sie wiederholen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t122",
+      "tier": "intermediate",
+      "english": "May we repeat?",
+      "acceptedAnswers": [
+        "Dürfen wir wiederholen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t123",
+      "tier": "intermediate",
+      "english": "Can you begin? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du beginnen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t124",
+      "tier": "intermediate",
+      "english": "Must you begin? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie beginnen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t125",
+      "tier": "intermediate",
+      "english": "Do you want to begin? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr beginnen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t126",
+      "tier": "intermediate",
+      "english": "Should she begin?",
+      "acceptedAnswers": [
+        "Soll sie beginnen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t127",
+      "tier": "intermediate",
+      "english": "May we begin?",
+      "acceptedAnswers": [
+        "Dürfen wir beginnen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t128",
+      "tier": "intermediate",
+      "english": "Can you sleep? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du schlafen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t129",
+      "tier": "intermediate",
+      "english": "Must you sleep? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie schlafen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t130",
+      "tier": "intermediate",
+      "english": "Do you want to sleep? (pl. inf.)",
+      "acceptedAnswers": [
+        "Wollt ihr schlafen?"
+      ],
+      "grammarHint": "2nd plural: 'wollt ihr ...?'",
+      "keyGrammarPoint": "Modal question (ihr)",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-003",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t131",
+      "tier": "intermediate",
+      "english": "Should she sleep?",
+      "acceptedAnswers": [
+        "Soll sie schlafen?"
+      ],
+      "grammarHint": "Modal 'soll' in position 1.",
+      "keyGrammarPoint": "Modal question (sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-007",
+        "v-a1-c1-003",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t132",
+      "tier": "intermediate",
+      "english": "May we sleep?",
+      "acceptedAnswers": [
+        "Dürfen wir schlafen?"
+      ],
+      "grammarHint": "'dürfen' expresses permission.",
+      "keyGrammarPoint": "Modal: dürfen",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-005",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t133",
+      "tier": "intermediate",
+      "english": "Can you read? (sg. inf.)",
+      "acceptedAnswers": [
+        "Kannst du lesen?"
+      ],
+      "grammarHint": "Yes/no question: modal first, infinitive last.",
+      "keyGrammarPoint": "Modal question (du)",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t134",
+      "tier": "intermediate",
+      "english": "Must you read? (formal)",
+      "acceptedAnswers": [
+        "Müssen Sie lesen?"
+      ],
+      "grammarHint": "Formal question: 'Müssen Sie ... + infinitive?'",
+      "keyGrammarPoint": "Modal question (Sie)",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t135",
+      "tier": "hard",
+      "english": "Excuse me, can you explain it to me? (formal)",
+      "acceptedAnswers": [
+        "Entschuldigung, können Sie es mir erklären?"
+      ],
+      "grammarHint": "Pronouns 'es mir' sit between modal and end infinitive.",
+      "keyGrammarPoint": "Satzklammer + Pronouns",
+      "requiredVocabIds": [
+        "v-a1-c1-023",
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t136",
+      "tier": "hard",
+      "english": "Please repeat it, I must understand it! (formal)",
+      "acceptedAnswers": [
+        "Bitte wiederholen Sie es, ich muss es verstehen!"
+      ],
+      "grammarHint": "Combine formal imperative with modal bracket.",
+      "keyGrammarPoint": "Imperative + müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c3-013",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t137",
+      "tier": "hard",
+      "english": "Paul must wait, it is occupied.",
+      "acceptedAnswers": [
+        "Paul muss warten, es ist besetzt."
+      ],
+      "grammarHint": "Predicate adjective 'besetzt'.",
+      "keyGrammarPoint": "müssen + besetzt",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-031",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c3-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t138",
+      "tier": "hard",
+      "english": "Anna would like to pay, she is in a hurry.",
+      "acceptedAnswers": [
+        "Anna möchte bezahlen, sie hat es eilig."
+      ],
+      "grammarHint": "Idiomatic 'es eilig haben'.",
+      "keyGrammarPoint": "möchten + eilig",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-024",
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t139",
+      "tier": "hard",
+      "english": "It is forbidden, you must wait! (sg. inf.)",
+      "acceptedAnswers": [
+        "Es ist verboten, du musst warten!"
+      ],
+      "grammarHint": "'verboten' + modal 'müssen'.",
+      "keyGrammarPoint": "verboten + müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c3-009",
+        "v-a1-c1-008",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t140",
+      "tier": "hard",
+      "english": "Is it possible? Can you help him? (formal)",
+      "acceptedAnswers": [
+        "Ist es möglich? Können Sie ihm helfen?"
+      ],
+      "grammarHint": "Adjective 'möglich' + dative 'ihm'.",
+      "keyGrammarPoint": "möglich + helfen",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-004",
+        "v-a1-c3-008",
+        "v-a1-c3-001",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t141",
+      "tier": "hard",
+      "english": "He wants to buy it, she wants to sell it.",
+      "acceptedAnswers": [
+        "Er will es kaufen, sie will es verkaufen."
+      ],
+      "grammarHint": "Contrast 'kaufen' and 'verkaufen'.",
+      "keyGrammarPoint": "wollen + kaufen/verkaufen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-003",
+        "v-a1-c1-004",
+        "v-a1-c3-022",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t142",
+      "tier": "hard",
+      "english": "We are allowed to open it, it is known.",
+      "acceptedAnswers": [
+        "Wir dürfen es öffnen, es ist bekannt."
+      ],
+      "grammarHint": "'dürfen' for permission.",
+      "keyGrammarPoint": "dürfen + öffnen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-006",
+        "v-a1-c1-004",
+        "v-a1-c3-032",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t143",
+      "tier": "hard",
+      "english": "It is open, you all can wait!",
+      "acceptedAnswers": [
+        "Es ist geöffnet, ihr könnt warten!"
+      ],
+      "grammarHint": "State adjective 'geöffnet'.",
+      "keyGrammarPoint": "geöffnet + können",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c3-034",
+        "v-a1-c1-003",
+        "v-a1-c3-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t144",
+      "tier": "hard",
+      "english": "It is closed, we must go.",
+      "acceptedAnswers": [
+        "Es ist geschlossen, wir müssen gehen."
+      ],
+      "grammarHint": "State adjective 'geschlossen'.",
+      "keyGrammarPoint": "geschlossen + müssen",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c3-035",
+        "v-a1-c1-005",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t145",
+      "tier": "hard",
+      "english": "You should explain it to him, Lukas! (sg. inf.)",
+      "acceptedAnswers": [
+        "Du sollst es ihm erklären, Lukas!"
+      ],
+      "grammarHint": "Order: du sollst + es + ihm + erklären.",
+      "keyGrammarPoint": "sollen + es ihm",
+      "requiredVocabIds": [
+        "v-a1-c1-008",
+        "v-a1-c3-007",
+        "v-a1-c1-004",
+        "v-a1-c1-002",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t146",
+      "tier": "hard",
+      "english": "I believe it, he wants to stay.",
+      "acceptedAnswers": [
+        "Ich glaube es, er will bleiben."
+      ],
+      "grammarHint": "'glauben' + modal 'will'.",
+      "keyGrammarPoint": "glauben + wollen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-011",
+        "v-a1-c1-004",
+        "v-a1-c1-002",
+        "v-a1-c3-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t147",
+      "tier": "hard",
+      "english": "We wants to order, can you recommend it? (formal)",
+      "acceptedAnswers": [
+        "Wir möchten bestellen, können Sie es empfehlen?"
+      ],
+      "grammarHint": "'möchten' + 'empfehlen'.",
+      "keyGrammarPoint": "bestellen + empfehlen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-004",
+        "v-a1-c3-028",
+        "v-a1-c3-001",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t148",
+      "tier": "hard",
+      "english": "They must pay, he takes it.",
+      "acceptedAnswers": [
+        "Sie müssen bezahlen, er nimmt es."
+      ],
+      "grammarHint": "'bezahlen' at end of bracket.",
+      "keyGrammarPoint": "müssen + bezahlen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-002",
+        "v-a1-c3-024",
+        "v-a1-c1-002",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t149",
+      "tier": "hard",
+      "english": "Anna can learn, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann lernen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c2-018",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t150",
+      "tier": "hard",
+      "english": "Anna can work, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann arbeiten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c2-019",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t151",
+      "tier": "hard",
+      "english": "Anna can help, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann helfen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c2-020",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t152",
+      "tier": "hard",
+      "english": "Anna can wait, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann warten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-031",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t153",
+      "tier": "hard",
+      "english": "Anna can pay, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann bezahlen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-024",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t154",
+      "tier": "hard",
+      "english": "Anna can buy, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann kaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-022",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t155",
+      "tier": "hard",
+      "english": "Anna can sell, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann verkaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-023",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t156",
+      "tier": "hard",
+      "english": "Anna can order, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann bestellen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-028",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t157",
+      "tier": "hard",
+      "english": "Anna can understand, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann verstehen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-012",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t158",
+      "tier": "hard",
+      "english": "Anna can explain, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann erklären, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-014",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t159",
+      "tier": "hard",
+      "english": "Anna can repeat, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann wiederholen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-013",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t160",
+      "tier": "hard",
+      "english": "Anna can begin, it is urgent!",
+      "acceptedAnswers": [
+        "Anna kann beginnen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "können + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c3-016",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t161",
+      "tier": "hard",
+      "english": "Paul must learn, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss lernen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c2-018",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t162",
+      "tier": "hard",
+      "english": "Paul must work, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss arbeiten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c2-019",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t163",
+      "tier": "hard",
+      "english": "Paul must help, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss helfen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c2-020",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t164",
+      "tier": "hard",
+      "english": "Paul must wait, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss warten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-031",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t165",
+      "tier": "hard",
+      "english": "Paul must pay, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss bezahlen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-024",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t166",
+      "tier": "hard",
+      "english": "Paul must buy, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss kaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-022",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t167",
+      "tier": "hard",
+      "english": "Paul must sell, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss verkaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-023",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t168",
+      "tier": "hard",
+      "english": "Paul must order, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss bestellen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-028",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t169",
+      "tier": "hard",
+      "english": "Paul must understand, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss verstehen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-012",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t170",
+      "tier": "hard",
+      "english": "Paul must explain, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss erklären, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-014",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t171",
+      "tier": "hard",
+      "english": "Paul must repeat, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss wiederholen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-013",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t172",
+      "tier": "hard",
+      "english": "Paul must begin, it is urgent!",
+      "acceptedAnswers": [
+        "Paul muss beginnen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "müssen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c3-016",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t173",
+      "tier": "hard",
+      "english": "Lisa wants to learn, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will lernen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c2-018",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t174",
+      "tier": "hard",
+      "english": "Lisa wants to work, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will arbeiten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c2-019",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t175",
+      "tier": "hard",
+      "english": "Lisa wants to help, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will helfen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c2-020",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t176",
+      "tier": "hard",
+      "english": "Lisa wants to wait, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will warten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-031",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t177",
+      "tier": "hard",
+      "english": "Lisa wants to pay, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will bezahlen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-024",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t178",
+      "tier": "hard",
+      "english": "Lisa wants to buy, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will kaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-022",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t179",
+      "tier": "hard",
+      "english": "Lisa wants to sell, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will verkaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-023",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t180",
+      "tier": "hard",
+      "english": "Lisa wants to order, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will bestellen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-028",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t181",
+      "tier": "hard",
+      "english": "Lisa wants to understand, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will verstehen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-012",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t182",
+      "tier": "hard",
+      "english": "Lisa wants to explain, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will erklären, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-014",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t183",
+      "tier": "hard",
+      "english": "Lisa wants to repeat, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will wiederholen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-013",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t184",
+      "tier": "hard",
+      "english": "Lisa wants to begin, it is urgent!",
+      "acceptedAnswers": [
+        "Lisa will beginnen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "wollen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c3-016",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t185",
+      "tier": "hard",
+      "english": "Lukas would like to learn, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte lernen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c2-018",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t186",
+      "tier": "hard",
+      "english": "Lukas would like to work, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte arbeiten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c2-019",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t187",
+      "tier": "hard",
+      "english": "Lukas would like to help, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte helfen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c2-020",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t188",
+      "tier": "hard",
+      "english": "Lukas would like to wait, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte warten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-031",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t189",
+      "tier": "hard",
+      "english": "Lukas would like to pay, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte bezahlen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-024",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t190",
+      "tier": "hard",
+      "english": "Lukas would like to buy, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte kaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-022",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t191",
+      "tier": "hard",
+      "english": "Lukas would like to sell, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte verkaufen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-023",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t192",
+      "tier": "hard",
+      "english": "Lukas would like to order, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte bestellen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-028",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t193",
+      "tier": "hard",
+      "english": "Lukas would like to understand, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte verstehen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-012",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t194",
+      "tier": "hard",
+      "english": "Lukas would like to explain, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte erklären, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-014",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t195",
+      "tier": "hard",
+      "english": "Lukas would like to repeat, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte wiederholen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-013",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t196",
+      "tier": "hard",
+      "english": "Lukas would like to begin, it is urgent!",
+      "acceptedAnswers": [
+        "Lukas möchte beginnen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "möchten + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c3-016",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t197",
+      "tier": "hard",
+      "english": "Sara may learn, it is urgent!",
+      "acceptedAnswers": [
+        "Sara darf lernen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "dürfen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c2-018",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t198",
+      "tier": "hard",
+      "english": "Sara may work, it is urgent!",
+      "acceptedAnswers": [
+        "Sara darf arbeiten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "dürfen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c2-019",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t199",
+      "tier": "hard",
+      "english": "Sara may help, it is urgent!",
+      "acceptedAnswers": [
+        "Sara darf helfen, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "dürfen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c2-020",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    },
+    {
+      "id": "a1-c3-t200",
+      "tier": "hard",
+      "english": "Sara may wait, it is urgent!",
+      "acceptedAnswers": [
+        "Sara darf warten, es ist eilig!"
+      ],
+      "grammarHint": "Modal bracket followed by 'es ist eilig'.",
+      "keyGrammarPoint": "dürfen + Satzklammer",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c3-031",
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c2-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3"
+      ]
+    }
+  ]
+}

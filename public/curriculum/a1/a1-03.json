@@ -1,0 +1,3090 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "kind": "topic",
+  "order": 11,
+  "titleDe": "Einkaufen & Geld",
+  "titleEn": "Shopping, Prices & Clothes",
+  "description": "Asking prices, supermarket items, clothing, and payment methods.",
+  "goetheFocus": "Accusative case (den/einen), plurals & modal verb 'möchten'",
+  "vocab": [
+    {
+      "id": "v-a1-03-001",
+      "article": "das",
+      "word": "Geschäft",
+      "plural": "die Geschäfte",
+      "partOfSpeech": "Nomen",
+      "english": "shop / store",
+      "exampleDe": "Das Geschäft ist sehr wichtig.",
+      "exampleEn": "The shop / store is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Geschäft"
+    },
+    {
+      "id": "v-a1-03-002",
+      "article": "der",
+      "word": "Laden",
+      "plural": "die Läden",
+      "partOfSpeech": "Nomen",
+      "english": "shop",
+      "exampleDe": "Wir sprechen über den Laden.",
+      "exampleEn": "We are talking about the shop.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Laden"
+    },
+    {
+      "id": "v-a1-03-003",
+      "article": "der",
+      "word": "Kiosk",
+      "plural": "die Kioske",
+      "partOfSpeech": "Nomen",
+      "english": "kiosk / newsstand",
+      "exampleDe": "Paul findet den Kiosk gut.",
+      "exampleEn": "Paul thinks the kiosk / newsstand is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Kiosk"
+    },
+    {
+      "id": "v-a1-03-004",
+      "article": "die",
+      "word": "Bäckerei",
+      "plural": "die Bäckereien",
+      "partOfSpeech": "Nomen",
+      "english": "bakery",
+      "exampleDe": "Ich habe eine Bäckerei.",
+      "exampleEn": "I have bakery.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Bäckerei"
+    },
+    {
+      "id": "v-a1-03-005",
+      "article": "die",
+      "word": "Kasse",
+      "plural": "die Kassen",
+      "partOfSpeech": "Nomen",
+      "english": "checkout / cash register",
+      "exampleDe": "Die Kasse ist sehr wichtig.",
+      "exampleEn": "The checkout / cash register is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Kasse"
+    },
+    {
+      "id": "v-a1-03-006",
+      "article": "der",
+      "word": "Verkäufer",
+      "plural": "die Verkäufer",
+      "partOfSpeech": "Nomen",
+      "english": "salesperson",
+      "exampleDe": "Wir besuchen den Verkäufer.",
+      "exampleEn": "We are visiting the salesperson.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Verkäufer"
+    },
+    {
+      "id": "v-a1-03-007",
+      "article": "der",
+      "word": "Kunde",
+      "plural": "die Kunden",
+      "partOfSpeech": "Nomen",
+      "english": "customer",
+      "exampleDe": "Der Kunde wohnt in Berlin.",
+      "exampleEn": "The customer lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Kunde"
+    },
+    {
+      "id": "v-a1-03-008",
+      "article": "das",
+      "word": "Angebot",
+      "plural": "die Angebote",
+      "partOfSpeech": "Nomen",
+      "english": "offer / special deal",
+      "exampleDe": "Ich habe ein Angebot.",
+      "exampleEn": "I have offer / special deal.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Angebot"
+    },
+    {
+      "id": "v-a1-03-009",
+      "article": "der",
+      "word": "Preis",
+      "plural": "die Preise",
+      "partOfSpeech": "Nomen",
+      "english": "price",
+      "exampleDe": "Der Preis ist sehr wichtig.",
+      "exampleEn": "The price is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Preis"
+    },
+    {
+      "id": "v-a1-03-010",
+      "article": "der",
+      "word": "Euro",
+      "plural": "die Euro",
+      "partOfSpeech": "Nomen",
+      "english": "euro",
+      "exampleDe": "Wir sprechen über den Euro.",
+      "exampleEn": "We are talking about the euro.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Euro"
+    },
+    {
+      "id": "v-a1-03-011",
+      "article": "der",
+      "word": "Cent",
+      "plural": "die Cent",
+      "partOfSpeech": "Nomen",
+      "english": "cent",
+      "exampleDe": "Paul findet den Cent gut.",
+      "exampleEn": "Paul thinks the cent is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Cent"
+    },
+    {
+      "id": "v-a1-03-012",
+      "article": "",
+      "word": "kosten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to cost",
+      "exampleDe": "Ich koste gern.",
+      "exampleEn": "I like to cost.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "koste"
+    },
+    {
+      "id": "v-a1-03-013",
+      "article": "",
+      "word": "billig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "cheap / inexpensive",
+      "exampleDe": "Das Zimmer ist billig.",
+      "exampleEn": "The room is cheap / inexpensive.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "billig"
+    },
+    {
+      "id": "v-a1-03-014",
+      "article": "",
+      "word": "günstig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "affordable / good value",
+      "exampleDe": "Das Zimmer ist günstig.",
+      "exampleEn": "The room is affordable / good value.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "günstig"
+    },
+    {
+      "id": "v-a1-03-015",
+      "article": "",
+      "word": "teuer",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "expensive",
+      "exampleDe": "Es ist teuer.",
+      "exampleEn": "It is expensive.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "teuer"
+    },
+    {
+      "id": "v-a1-03-016",
+      "article": "",
+      "word": "bar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "in cash",
+      "exampleDe": "Das ist sehr bar.",
+      "exampleEn": "That is very in cash.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "bar"
+    },
+    {
+      "id": "v-a1-03-017",
+      "article": "die",
+      "word": "Kleidung",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "clothing",
+      "exampleDe": "Die Kleidung ist sehr wichtig.",
+      "exampleEn": "The clothing is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Kleidung"
+    },
+    {
+      "id": "v-a1-03-018",
+      "article": "die",
+      "word": "Jacke",
+      "plural": "die Jacken",
+      "partOfSpeech": "Nomen",
+      "english": "jacket",
+      "exampleDe": "Wir sprechen über die Jacke.",
+      "exampleEn": "We are talking about the jacket.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Jacke"
+    },
+    {
+      "id": "v-a1-03-019",
+      "article": "der",
+      "word": "Schuh",
+      "plural": "die Schuhe",
+      "partOfSpeech": "Nomen",
+      "english": "shoe",
+      "exampleDe": "Paul findet den Schuh gut.",
+      "exampleEn": "Paul thinks the shoe is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Schuh"
+    },
+    {
+      "id": "v-a1-03-020",
+      "article": "die",
+      "word": "Tasche",
+      "plural": "die Taschen",
+      "partOfSpeech": "Nomen",
+      "english": "bag / pocket",
+      "exampleDe": "Ich habe eine Tasche.",
+      "exampleEn": "I have bag / pocket.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Tasche"
+    },
+    {
+      "id": "v-a1-03-021",
+      "article": "die",
+      "word": "Größe",
+      "plural": "die Größen",
+      "partOfSpeech": "Nomen",
+      "english": "size / height",
+      "exampleDe": "Die Größe ist sehr wichtig.",
+      "exampleEn": "The size / height is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Größe"
+    },
+    {
+      "id": "v-a1-03-022",
+      "article": "die",
+      "word": "Farbe",
+      "plural": "die Farben",
+      "partOfSpeech": "Nomen",
+      "english": "color",
+      "exampleDe": "Wir sprechen über die Farbe.",
+      "exampleEn": "We are talking about the color.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Farbe"
+    },
+    {
+      "id": "v-a1-03-023",
+      "article": "",
+      "word": "schwarz",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "black",
+      "exampleDe": "Das Zimmer ist schwarz.",
+      "exampleEn": "The room is black.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "schwarz"
+    },
+    {
+      "id": "v-a1-03-024",
+      "article": "",
+      "word": "weiß",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "white",
+      "exampleDe": "Das Zimmer ist weiß.",
+      "exampleEn": "The room is white.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "weiß"
+    },
+    {
+      "id": "v-a1-03-025",
+      "article": "",
+      "word": "grau",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "gray",
+      "exampleDe": "Es ist grau.",
+      "exampleEn": "It is gray.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "grau"
+    },
+    {
+      "id": "v-a1-03-026",
+      "article": "",
+      "word": "blau",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "blue",
+      "exampleDe": "Das ist sehr blau.",
+      "exampleEn": "That is very blue.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "blau"
+    },
+    {
+      "id": "v-a1-03-027",
+      "article": "",
+      "word": "grün",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "green",
+      "exampleDe": "Das Zimmer ist grün.",
+      "exampleEn": "The room is green.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "grün"
+    },
+    {
+      "id": "v-a1-03-028",
+      "article": "",
+      "word": "rot",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "red",
+      "exampleDe": "Das Zimmer ist rot.",
+      "exampleEn": "The room is red.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "rot"
+    },
+    {
+      "id": "v-a1-03-029",
+      "article": "",
+      "word": "gelb",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "yellow",
+      "exampleDe": "Das Zimmer ist gelb.",
+      "exampleEn": "The room is yellow.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "gelb"
+    },
+    {
+      "id": "v-a1-03-030",
+      "article": "",
+      "word": "braun",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "brown",
+      "exampleDe": "Es ist braun.",
+      "exampleEn": "It is brown.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "braun"
+    },
+    {
+      "id": "v-a1-03-031",
+      "article": "der",
+      "word": "Prospekt",
+      "plural": "die Prospekte",
+      "partOfSpeech": "Nomen",
+      "english": "brochure / flyer",
+      "exampleDe": "Paul findet den Prospekt gut.",
+      "exampleEn": "Paul thinks the brochure / flyer is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Prospekt"
+    },
+    {
+      "id": "v-a1-03-032",
+      "article": "das",
+      "word": "Geschenk",
+      "plural": "die Geschenke",
+      "partOfSpeech": "Nomen",
+      "english": "gift / present",
+      "exampleDe": "Ich habe ein Geschenk.",
+      "exampleEn": "I have gift / present.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Geschenk"
+    },
+    {
+      "id": "v-a1-03-033",
+      "article": "die",
+      "word": "Zigarette",
+      "plural": "die Zigaretten",
+      "partOfSpeech": "Nomen",
+      "english": "cigarette",
+      "exampleDe": "Die Zigarette ist sehr wichtig.",
+      "exampleEn": "The cigarette is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Zigarette"
+    },
+    {
+      "id": "v-a1-03-034",
+      "article": "das",
+      "word": "Feuer",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "fire / lighter",
+      "exampleDe": "Wir sprechen über das Feuer.",
+      "exampleEn": "We are talking about the fire / lighter.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Feuer"
+    },
+    {
+      "id": "v-a1-03-035",
+      "article": "das",
+      "word": "Gewicht",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "weight",
+      "exampleDe": "Paul findet das Gewicht gut.",
+      "exampleEn": "Paul thinks the weight is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Gewicht"
+    },
+    {
+      "id": "v-a1-03-036",
+      "article": "die",
+      "word": "Familie",
+      "plural": "die Familien",
+      "partOfSpeech": "Nomen",
+      "english": "family",
+      "exampleDe": "Ich habe eine Familie.",
+      "exampleEn": "I have family.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Familie"
+    },
+    {
+      "id": "v-a1-03-037",
+      "article": "die",
+      "word": "Eltern",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "parents",
+      "exampleDe": "Meine Eltern wohnen in Berlin.",
+      "exampleEn": "My parents live in Berlin.",
+      "clozeDe": "Meine ___ wohnen in Berlin.",
+      "clozeAnswer": "Eltern"
+    },
+    {
+      "id": "v-a1-03-038",
+      "article": "die",
+      "word": "Mutter",
+      "plural": "die Mütter",
+      "partOfSpeech": "Nomen",
+      "english": "mother",
+      "exampleDe": "Die Mutter hilft mir heute.",
+      "exampleEn": "The mother is helping me today.",
+      "clozeDe": "Die ___ hilft mir heute.",
+      "clozeAnswer": "Mutter"
+    },
+    {
+      "id": "v-a1-03-039",
+      "article": "der",
+      "word": "Vater",
+      "plural": "die Väter",
+      "partOfSpeech": "Nomen",
+      "english": "father",
+      "exampleDe": "Wir besuchen den Vater.",
+      "exampleEn": "We are visiting the father.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Vater"
+    },
+    {
+      "id": "v-a1-03-040",
+      "article": "der",
+      "word": "Sohn",
+      "plural": "die Söhne",
+      "partOfSpeech": "Nomen",
+      "english": "son",
+      "exampleDe": "Der Sohn wohnt in Berlin.",
+      "exampleEn": "The son lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Sohn"
+    },
+    {
+      "id": "v-a1-03-041",
+      "article": "die",
+      "word": "Tochter",
+      "plural": "die Töchter",
+      "partOfSpeech": "Nomen",
+      "english": "daughter",
+      "exampleDe": "Die Tochter hilft mir heute.",
+      "exampleEn": "The daughter is helping me today.",
+      "clozeDe": "Die ___ hilft mir heute.",
+      "clozeAnswer": "Tochter"
+    },
+    {
+      "id": "v-a1-03-042",
+      "article": "der",
+      "word": "Bruder",
+      "plural": "die Brüder",
+      "partOfSpeech": "Nomen",
+      "english": "brother",
+      "exampleDe": "Wir besuchen den Bruder.",
+      "exampleEn": "We are visiting the brother.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Bruder"
+    },
+    {
+      "id": "v-a1-03-043",
+      "article": "die",
+      "word": "Schwester",
+      "plural": "die Schwestern",
+      "partOfSpeech": "Nomen",
+      "english": "sister",
+      "exampleDe": "Die Schwester wohnt in Berlin.",
+      "exampleEn": "The sister lives in Berlin.",
+      "clozeDe": "Die ___ wohnt in Berlin.",
+      "clozeAnswer": "Schwester"
+    },
+    {
+      "id": "v-a1-03-044",
+      "article": "die",
+      "word": "Geschwister",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "siblings",
+      "exampleDe": "Meine Geschwister wohnen in Hamburg.",
+      "exampleEn": "My siblings live in Hamburg.",
+      "clozeDe": "Meine ___ wohnen in Hamburg.",
+      "clozeAnswer": "Geschwister"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-03-t1",
+      "tier": "easy",
+      "english": "How much does the jacket cost?",
+      "acceptedAnswers": [
+        "Wie viel kostet die Jacke?"
+      ],
+      "grammarHint": "Use 'kosten' with singular 'die Jacke'.",
+      "keyGrammarPoint": "kosten",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c7-016",
+        "v-a1-03-012",
+        "v-a1-c5-001",
+        "v-a1-03-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t2",
+      "tier": "easy",
+      "english": "The shoes cost forty euros.",
+      "acceptedAnswers": [
+        "Die Schuhe kosten vierzig Euro."
+      ],
+      "grammarHint": "'Euro' stays singular after numbers.",
+      "keyGrammarPoint": "Euro + kosten",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-019",
+        "v-a1-03-012",
+        "v-a1-01-024",
+        "v-a1-03-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t3",
+      "tier": "easy",
+      "english": "The bag is very cheap.",
+      "acceptedAnswers": [
+        "Die Tasche ist sehr billig."
+      ],
+      "grammarHint": "'billig' = cheap.",
+      "keyGrammarPoint": "billig",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c1-037",
+        "v-a1-c1-030",
+        "v-a1-03-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t4",
+      "tier": "easy",
+      "english": "The price is high / expensive.",
+      "acceptedAnswers": [
+        "Der Preis ist teuer.",
+        "Der Preis ist hoch."
+      ],
+      "grammarHint": "'teuer' = expensive.",
+      "keyGrammarPoint": "teuer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-009",
+        "v-a1-c1-037",
+        "v-a1-03-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t5",
+      "tier": "easy",
+      "english": "I pay in cash.",
+      "acceptedAnswers": [
+        "Ich bezahle bar."
+      ],
+      "grammarHint": "'bar' = in cash.",
+      "keyGrammarPoint": "bar bezahlen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-024",
+        "v-a1-03-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t6",
+      "tier": "easy",
+      "english": "The jacket is blue.",
+      "acceptedAnswers": [
+        "Die Jacke ist blau."
+      ],
+      "grammarHint": "Color adjective in predicate position.",
+      "keyGrammarPoint": "Farbe: blau",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c1-037",
+        "v-a1-03-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t7",
+      "tier": "easy",
+      "english": "I am looking for a black bag.",
+      "acceptedAnswers": [
+        "Ich suche eine Tasche in Schwarz."
+      ],
+      "grammarHint": "Use 'in + Farbe' for A1.",
+      "keyGrammarPoint": "in + Farbe",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-019",
+        "v-a1-c5-002",
+        "v-a1-03-020",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t8",
+      "tier": "easy",
+      "english": "My mother is coming today.",
+      "acceptedAnswers": [
+        "Meine Mutter kommt heute."
+      ],
+      "grammarHint": "Feminine possessive: 'meine Mutter'.",
+      "keyGrammarPoint": "meine Mutter",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-038",
+        "v-a1-c1-040",
+        "v-a1-c7-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t9",
+      "tier": "easy",
+      "english": "My father works in a shop.",
+      "acceptedAnswers": [
+        "Mein Vater arbeitet in einem Geschäft."
+      ],
+      "grammarHint": "'in einem Geschäft' (Dat neut).",
+      "keyGrammarPoint": "in einem Geschäft",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-039",
+        "v-a1-c2-019",
+        "v-a1-c6-001",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t10",
+      "tier": "easy",
+      "english": "I have a brother and a sister.",
+      "acceptedAnswers": [
+        "Ich habe einen Bruder und eine Schwester."
+      ],
+      "grammarHint": "'einen Bruder' (Akk masc) + 'eine Schwester'.",
+      "keyGrammarPoint": "Akkusativ + Familie",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-03-042",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t11",
+      "tier": "easy",
+      "english": "The store is open until eight.",
+      "acceptedAnswers": [
+        "Der Laden ist bis acht geöffnet."
+      ],
+      "grammarHint": "'der Laden' = store/shop.",
+      "keyGrammarPoint": "Laden",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-002",
+        "v-a1-c1-037",
+        "v-a1-c6-018",
+        "v-a1-01-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t12",
+      "tier": "easy",
+      "english": "We have a special offer today.",
+      "acceptedAnswers": [
+        "Heute haben wir ein Angebot."
+      ],
+      "grammarHint": "'das Angebot' = special offer.",
+      "keyGrammarPoint": "Angebot",
+      "requiredVocabIds": [
+        "v-a1-c7-017",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c4-019",
+        "v-a1-03-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t13",
+      "tier": "intermediate",
+      "english": "What size do you need? (formal)",
+      "acceptedAnswers": [
+        "Welche Größe brauchen Sie?"
+      ],
+      "grammarHint": "'Welche Größe?' = which size?",
+      "keyGrammarPoint": "welche Größe",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-03-021",
+        "v-a1-c2-021",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t14",
+      "tier": "intermediate",
+      "english": "What color do you want? (sg. inf.)",
+      "acceptedAnswers": [
+        "Welche Farbe möchtest du?"
+      ],
+      "grammarHint": "'Welche Farbe?' + 'möchtest'.",
+      "keyGrammarPoint": "welche Farbe",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-03-022",
+        "v-a1-c3-004",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t15",
+      "tier": "intermediate",
+      "english": "At the cash register I pay nine euros and fifty cents.",
+      "acceptedAnswers": [
+        "An der Kasse zahle ich neun Euro und fünfzig Cent."
+      ],
+      "grammarHint": "Pay 'an der Kasse' (Dat).",
+      "keyGrammarPoint": "an der Kasse",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c5-001",
+        "v-a1-03-005",
+        "v-a1-c3-025",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t16",
+      "tier": "intermediate",
+      "english": "The salesperson helps the customer gladly.",
+      "acceptedAnswers": [
+        "Der Verkäufer hilft dem Kunden gern."
+      ],
+      "grammarHint": "Weak noun 'der Kunde' takes '-n' in dative: dem Kunden!",
+      "keyGrammarPoint": "helfen + dem Kunden",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-006",
+        "v-a1-c2-020",
+        "v-a1-03-007",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t17",
+      "tier": "intermediate",
+      "english": "Take the brochure: the shoes are affordable today!",
+      "acceptedAnswers": [
+        "Nehmen Sie den Prospekt: die Schuhe sind heute günstig!"
+      ],
+      "grammarHint": "Formal imperative of 'nehmen'.",
+      "keyGrammarPoint": "Prospekt + günstig",
+      "requiredVocabIds": [
+        "v-a1-c2-013",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-03-031",
+        "v-a1-03-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t18",
+      "tier": "intermediate",
+      "english": "Our parents are buying a gift for their son and daughter.",
+      "acceptedAnswers": [
+        "Unsere Eltern kaufen ein Geschenk für den Sohn und die Tochter."
+      ],
+      "grammarHint": "'für' takes accusative ('den Sohn', 'die Tochter').",
+      "keyGrammarPoint": "für + Familie",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-03-037",
+        "v-a1-c3-022",
+        "v-a1-c4-019",
+        "v-a1-03-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t19",
+      "tier": "intermediate",
+      "english": "My siblings live in Munich, but my parents live in Vienna.",
+      "acceptedAnswers": [
+        "Meine Geschwister wohnen in München, aber meine Eltern wohnen in Wien."
+      ],
+      "grammarHint": "'Eltern' and 'Geschwister' are always plural.",
+      "keyGrammarPoint": "Plural: Geschwister/Eltern",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-044",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t20",
+      "tier": "intermediate",
+      "english": "Would you like cigarettes? No, thank you! (formal)",
+      "acceptedAnswers": [
+        "Möchten Sie Zigaretten? Nein, danke!"
+      ],
+      "grammarHint": "Polite refusal.",
+      "keyGrammarPoint": "Zigaretten",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c1-003",
+        "v-a1-03-033",
+        "v-a1-c1-016",
+        "v-a1-c1-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t21",
+      "tier": "intermediate",
+      "english": "The bag is green, the shoes are brown, and the jacket is gray.",
+      "acceptedAnswers": [
+        "Die Tasche ist grün, die Schuhe sind braun, und die Jacke ist grau."
+      ],
+      "grammarHint": "Multiple predicate color adjectives.",
+      "keyGrammarPoint": "Farben",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c1-037",
+        "v-a1-03-027",
+        "v-a1-03-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t22",
+      "tier": "intermediate",
+      "english": "We must go to the bakery immediately, because my sister is arriving.",
+      "acceptedAnswers": [
+        "Wir müssen sofort zur Bäckerei gehen, denn meine Schwester kommt an."
+      ],
+      "grammarHint": "'zur Bäckerei' = zu der Bäckerei.",
+      "keyGrammarPoint": "zur Bäckerei",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c7-020",
+        "v-a1-c6-009",
+        "v-a1-03-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t23",
+      "tier": "intermediate",
+      "english": "The weight is low.",
+      "acceptedAnswers": [
+        "Das Gewicht ist klein."
+      ],
+      "grammarHint": "'das Gewicht' = weight.",
+      "keyGrammarPoint": "Gewicht",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-035",
+        "v-a1-c1-037",
+        "v-a1-c8-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t24",
+      "tier": "intermediate",
+      "english": "Are the shoes white or red? They are yellow!",
+      "acceptedAnswers": [
+        "Sind die Schuhe weiß oder rot? Sie sind gelb!"
+      ],
+      "grammarHint": "Colors in yes/no question.",
+      "keyGrammarPoint": "weiß / rot / gelb",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-019",
+        "v-a1-03-024",
+        "v-a1-c7-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t25",
+      "tier": "hard",
+      "english": "Yesterday my brother bought clothes in the shop, because everything was affordable.",
+      "acceptedAnswers": [
+        "Gestern hat mein Bruder Kleidung im Geschäft gekauft, denn alles war günstig."
+      ],
+      "grammarHint": "Singular collective 'Kleidung' + 'günstig'.",
+      "keyGrammarPoint": "Perfekt + Kleidung",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c5-007",
+        "v-a1-03-042",
+        "v-a1-03-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t26",
+      "tier": "hard",
+      "english": "Excuse me, how much do the brown—wait: how much do these shoes in size forty cost? (formal)",
+      "acceptedAnswers": [
+        "Entschuldigung, wie viel kosten diese Schuhe in Größe vierzig?"
+      ],
+      "grammarHint": "Plural 'diese Schuhe kosten'.",
+      "keyGrammarPoint": "kosten + Größe",
+      "requiredVocabIds": [
+        "v-a1-c1-023",
+        "v-a1-c7-015",
+        "v-a1-c7-016",
+        "v-a1-03-012",
+        "v-a1-c5-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t27",
+      "tier": "hard",
+      "english": "My father wanted to pay at the checkout, but he could not pay in cash.",
+      "acceptedAnswers": [
+        "Mein Vater wollte an der Kasse zahlen, aber er konnte leider nicht bar bezahlen."
+      ],
+      "grammarHint": "'wollte ... zahlen' vs 'konnte ... bar bezahlen'.",
+      "keyGrammarPoint": "bar bezahlen",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-039",
+        "v-a1-c3-003",
+        "v-a1-c1-044",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t28",
+      "tier": "hard",
+      "english": "For our parents' birthday we are buying a nice gift in the store.",
+      "acceptedAnswers": [
+        "Für den Geburtstag von meinen Eltern kaufen wir ein Geschenk im Laden."
+      ],
+      "grammarHint": "'für den Geburtstag' (Akk) + 'im Laden' (Dat).",
+      "keyGrammarPoint": "für + Geschenk",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c5-001",
+        "v-a1-02-039",
+        "v-a1-c6-008",
+        "v-a1-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t29",
+      "tier": "hard",
+      "english": "Why did your daughter wait at the bakery? She wanted to shop for her brother!",
+      "acceptedAnswers": [
+        "Warum hat deine Tochter in der Bäckerei gewartet? Sie wollte für den Bruder einkaufen!"
+      ],
+      "grammarHint": "W-question in Perfekt + 'wollte ... einkaufen'.",
+      "keyGrammarPoint": "Bäckerei + für",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c1-038",
+        "v-a1-c5-008",
+        "v-a1-03-041",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t30",
+      "tier": "hard",
+      "english": "The customer asks the salesperson: Is this jacket available in red or black?",
+      "acceptedAnswers": [
+        "Der Kunde fragt den Verkäufer: Haben Sie diese Jacke in Rot oder Schwarz?"
+      ],
+      "grammarHint": "Accusative masc 'den Verkäufer'.",
+      "keyGrammarPoint": "Kunde / Verkäufer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-007",
+        "v-a1-c1-043",
+        "v-a1-03-006",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t31",
+      "tier": "hard",
+      "english": "Yesterday my sister gave me a green bag, and I thanked her warmly.",
+      "acceptedAnswers": [
+        "Gestern hat mir meine Schwester eine Tasche in Grün gegeben, und ich habe ihr herzlich gedankt."
+      ],
+      "grammarHint": "Perfekt 'gegeben' + 'gedankt' + Dativ 'ihr'.",
+      "keyGrammarPoint": "geben + danken",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c5-007",
+        "v-a1-03-043"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t32",
+      "tier": "hard",
+      "english": "Did the salesperson give you the brochure? Yes, the prices are very cheap!",
+      "acceptedAnswers": [
+        "Hat dir der Verkäufer den Prospekt gegeben? Ja, die Preise sind sehr billig!"
+      ],
+      "grammarHint": "Plural 'die Preise'.",
+      "keyGrammarPoint": "Perfekt + Prospekt",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-03-006",
+        "v-a1-03-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t33",
+      "tier": "hard",
+      "english": "Before the weekend we must go shopping, because our siblings are visiting us.",
+      "acceptedAnswers": [
+        "Am Wochenende gehen wir in das Geschäft, denn unsere Geschwister besuchen uns."
+      ],
+      "grammarHint": "'denn' uses pos 0 SVO order.",
+      "keyGrammarPoint": "Geschwister + besuchen",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c7-040",
+        "v-a1-c1-041",
+        "v-a1-c1-005",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t34",
+      "tier": "hard",
+      "english": "He does not want the white jacket, because it is too expensive; he takes the gray one.",
+      "acceptedAnswers": [
+        "Er will die Jacke in Weiß nicht, denn sie ist zu teuer; er nimmt die in Grau."
+      ],
+      "grammarHint": "Contrast 'teuer' + 'nimmt'.",
+      "keyGrammarPoint": "teuer + nehmen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-003",
+        "v-a1-c5-001",
+        "v-a1-03-018",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t35",
+      "tier": "hard",
+      "english": "At the kiosk they sell newspapers and cigarettes, and you have to pay in cash.",
+      "acceptedAnswers": [
+        "Am Kiosk verkaufen sie Zeitungen und Zigaretten, und man muss bar bezahlen."
+      ],
+      "grammarHint": "'am Kiosk' + 'man muss bar bezahlen'.",
+      "keyGrammarPoint": "Kiosk + bar",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-03-003",
+        "v-a1-c3-023",
+        "v-a1-c1-003",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-03-t36",
+      "tier": "hard",
+      "english": "How much did the gift for your mother cost yesterday? Only thirty euros and ninety cents!",
+      "acceptedAnswers": [
+        "Wie viel hat das Geschenk für deine Mutter gestern gekostet? Nur dreißig Euro und neunzig Cent!"
+      ],
+      "grammarHint": "Perfekt of 'kosten': hat ... gekostet.",
+      "keyGrammarPoint": "Perfekt: gekostet",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c7-016",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-03-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-03-r-e1",
+        "tier": "easy",
+        "formatLabel": "Anzeige",
+        "title": "Angebot im Geschäft",
+        "passage": "Willkommen im Geschäft Martin! Heute ist alles sehr günstig: Eine Jacke in Schwarz oder Blau kostet nur dreißig Euro. Schuhe in Braun kosten zwanzig Euro! Die Bäckerei ist auch geöffnet.",
+        "questions": [
+          {
+            "id": "a1-03-r-e1-q1",
+            "prompt": "Welche Farbe hat die Jacke?",
+            "options": [
+              "Grün",
+              "Gelb",
+              "Schwarz oder Blau",
+              "Rot"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Eine Jacke in Schwarz oder Blau kostet nur dreißig Euro.",
+            "explanation": "Black or blue."
+          },
+          {
+            "id": "a1-03-r-e1-q2",
+            "prompt": "Wie viel kosten die Schuhe?",
+            "options": [
+              "Zwanzig Euro",
+              "Dreißig Euro",
+              "Vierzig Euro",
+              "Zehn Euro"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Schuhe in Braun kosten zwanzig Euro!",
+            "explanation": "Shoes cost 20 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-r-e2",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "An der Kasse",
+        "passage": "Hallo Kunden! Bitte zahlen Sie an der Kasse immer bar. Wir verkaufen Kleidung, Taschen und Schuhe. Am Kiosk draußen finden Sie Zeitungen und Zigaretten. Der Laden schließt um acht Uhr.",
+        "questions": [
+          {
+            "id": "a1-03-r-e2-q1",
+            "prompt": "Wie soll man zahlen?",
+            "options": [
+              "Später",
+              "Bar",
+              "Am Kiosk",
+              "Am Sonntag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Bitte zahlen Sie an der Kasse immer bar.",
+            "explanation": "Pay in cash."
+          },
+          {
+            "id": "a1-03-r-e2-q2",
+            "prompt": "Wann schließt der Laden?",
+            "options": [
+              "Um sechs Uhr",
+              "Um sieben Uhr",
+              "Um acht Uhr",
+              "Um neun Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Der Laden schließt um acht Uhr.",
+            "explanation": "Closes at 8 PM."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-r-e3",
+        "tier": "easy",
+        "formatLabel": "Nachricht",
+        "title": "Meine Familie",
+        "passage": "Hallo Sara! Morgen kommen meine Eltern und meine Geschwister nach Köln. Mein Vater, meine Mutter, mein Bruder Max und meine Schwester Eva bleiben bis Sonntag. Wir kaufen heute ein Geschenk für meinen Vater. Bis bald, Paul!",
+        "questions": [
+          {
+            "id": "a1-03-r-e3-q1",
+            "prompt": "Wann kommt die Familie von Paul?",
+            "options": [
+              "Heute",
+              "Morgen",
+              "Am Freitag",
+              "Am Dienstag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Morgen kommen meine Eltern und meine Geschwister nach Köln.",
+            "explanation": "Tomorrow."
+          },
+          {
+            "id": "a1-03-r-e3-q2",
+            "prompt": "Für wen kaufen sie ein Geschenk?",
+            "options": [
+              "Für Eva",
+              "Für Max",
+              "Für den Vater",
+              "Für die Mutter"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Geschenk für meinen Vater.",
+            "explanation": "For his father."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-03-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Suche nach Schuhen",
+        "passage": "Hallo Lena! Ich war heute in drei Geschäften, denn ich brauche Schuhe für den Geburtstag von meiner Schwester. Im ersten Laden waren die Schuhe zu teuer: sie kosten neunzig Euro! Im zweiten Geschäft war meine Größe nicht da. Morgen gehe ich in den Laden am Platz.",
+        "questions": [
+          {
+            "id": "a1-03-r-m1-q1",
+            "prompt": "Für wen war der Geburtstag?",
+            "options": [
+              "Für Lena",
+              "Für den Bruder",
+              "Für die Schwester",
+              "Für die Mutter"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für den Geburtstag von meiner Schwester.",
+            "explanation": "Her sister's birthday."
+          },
+          {
+            "id": "a1-03-r-m1-q2",
+            "prompt": "Wie viel kosten die Schuhe im ersten Laden?",
+            "options": [
+              "Dreißig Euro",
+              "Fünfzig Euro",
+              "Siebzig Euro",
+              "Neunzig Euro"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "sie kosten neunzig Euro!",
+            "explanation": "90 euros."
+          },
+          {
+            "id": "a1-03-r-m1-q3",
+            "prompt": "Warum hat sie im zweiten Geschäft nichts gekauft?",
+            "options": [
+              "Alles war kaputt",
+              "Ihre Größe war nicht da",
+              "Der Laden war zu",
+              "Keine Farben"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Im zweiten Geschäft war meine Größe nicht da.",
+            "explanation": "Size not available."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Prospekt",
+        "title": "Günstig einkaufen",
+        "passage": "Großes Angebot am Wochenende! Kaufen Sie zwei Taschen in Rot oder Gelb für nur vierzehn Euro! Auch der Kiosk hat ein Angebot: alle Zeitungen kosten heute nur neunzig Cent. Bitte nehmen Sie diesen Prospekt mit!",
+        "questions": [
+          {
+            "id": "a1-03-r-m2-q1",
+            "prompt": "Was gibt es im Angebot für vierzehn Euro?",
+            "options": [
+              "Zwei Jacken",
+              "Zwei Taschen",
+              "Zwei Schuhe",
+              "Zwei Geschenke"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Kaufen Sie zwei Taschen in Rot oder Gelb für nur vierzehn Euro!",
+            "explanation": "Two bags for 14 euros."
+          },
+          {
+            "id": "a1-03-r-m2-q2",
+            "prompt": "Wie viel kostet eine Zeitung heute?",
+            "options": [
+              "Fünfzig Cent",
+              "Achtzig Cent",
+              "Neunzig Cent",
+              "Einen Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "alle Zeitungen kosten heute nur neunzig Cent.",
+            "explanation": "90 cents."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Kurze Notiz",
+        "title": "In der Bäckerei",
+        "passage": "Hallo Frau Karl! Ich gehe jetzt in die Bäckerei und kaufe für unsere Eltern ein. Am Kiosk hole ich noch eine Zeitung für den Sohn! Bis später, Tom",
+        "questions": [
+          {
+            "id": "a1-03-r-m3-q1",
+            "prompt": "Wohin geht Tom dann?",
+            "options": [
+              "Zum Schalter",
+              "In die Bäckerei",
+              "In den Garten",
+              "Ins Bad"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ich gehe jetzt in die Bäckerei",
+            "explanation": "To the bakery."
+          },
+          {
+            "id": "a1-03-r-m3-q2",
+            "prompt": "Was holt Tom am Kiosk?",
+            "options": [
+              "Schuhe",
+              "Eine Zeitung",
+              "Eine Jacke",
+              "Ein Geschenk"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hole ich noch eine Zeitung",
+            "explanation": "A newspaper."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-03-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Der Kauf am Samstag",
+        "passage": "Am Samstag hat mein Bruder mit unserer Tochter Kleidung gekauft. Der Verkäufer hat ihnen gut geholfen! Am Anfang hat unsere Tochter eine Jacke in Grün gesehen, aber der Preis war leider hundert Euro. Dann hat sie eine Tasche in Weiß gefunden. Die Tasche war günstig und hat nur neunzehn Euro gekostet.",
+        "questions": [
+          {
+            "id": "a1-03-r-h1-q1",
+            "prompt": "Wer war am Samstag im Geschäft?",
+            "options": [
+              "Mutter und Sohn",
+              "Der Bruder und die Tochter",
+              "Nur der Vater",
+              "Die Eltern"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hat mein Bruder mit unserer Tochter Kleidung gekauft.",
+            "explanation": "Brother and daughter."
+          },
+          {
+            "id": "a1-03-r-h1-q2",
+            "prompt": "Warum hat die Tochter die Jacke nicht gekauft?",
+            "options": [
+              "Die Farbe war falsch",
+              "Sie war zu klein",
+              "Sie hat hundert Euro gekostet",
+              "Der Laden war zu"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "aber der Preis war leider hundert Euro.",
+            "explanation": "Too expensive at 100 euros."
+          },
+          {
+            "id": "a1-03-r-h1-q3",
+            "prompt": "Was hat die Tochter am Ende gekauft?",
+            "options": [
+              "Eine Tasche in Weiß",
+              "Eine Jacke in Grün",
+              "Schuhe in Braun",
+              "Einen Prospekt"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "hat sie eine Tasche in Weiß gefunden.",
+            "explanation": "A white bag."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-r-h2",
+        "tier": "hard",
+        "formatLabel": "Anzeige",
+        "title": "Familie und Geschenke",
+        "passage": "Suchen Sie ein Geschenk für den Sohn oder die Tochter? In unserem Geschäft am Platz finden Sie Jacken, Taschen und Schuhe in jeder Größe und Farbe! Das Gewicht ist klein, die Preise sind günstig. Kommen Sie von Dienstag bis Samstag bis sieben Uhr!",
+        "questions": [
+          {
+            "id": "a1-03-r-h2-q1",
+            "prompt": "Was kann man in diesem Geschäft kaufen?",
+            "options": [
+              "Möbel",
+              "Zeitungen und Zigaretten",
+              "Jacken, Taschen und Schuhe",
+              "Kühlschränke"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "finden Sie Jacken, Taschen und Schuhe",
+            "explanation": "Clothing and shoes."
+          },
+          {
+            "id": "a1-03-r-h2-q2",
+            "prompt": "Wie sind die Preise?",
+            "options": [
+              "Sehr teuer",
+              "Hoch",
+              "Günstig",
+              "Falsch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "die Preise sind günstig.",
+            "explanation": "Affordable."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-r-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog-Text",
+        "title": "Probleme an der Kasse",
+        "passage": "Gestern war meine Mutter im Laden und wollte eine Jacke in Grau kaufen. An der Kasse wollte sie zahlen, aber die Kasse war kaputt! Der Verkäufer musste am Anfang alles schreiben. Später war die Kasse in Ordnung, und meine Mutter hat bar bezahlt.",
+        "questions": [
+          {
+            "id": "a1-03-r-h3-q1",
+            "prompt": "Welche Farbe hatte die Jacke?",
+            "options": [
+              "Schwarz",
+              "Grau",
+              "Blau",
+              "Gelb"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine Jacke in Grau kaufen.",
+            "explanation": "Gray."
+          },
+          {
+            "id": "a1-03-r-h3-q2",
+            "prompt": "Was war an der Kasse?",
+            "options": [
+              "Die Kasse war kaputt",
+              "Es war zu teuer",
+              "Der Verkäufer war weg",
+              "Kein Licht"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "aber die Kasse war kaputt!",
+            "explanation": "Cash register was broken."
+          },
+          {
+            "id": "a1-03-r-h3-q3",
+            "prompt": "Wie hat die Mutter am Ende gezahlt?",
+            "options": [
+              "Später",
+              "Am Schalter",
+              "Bar",
+              "Mit Zeitungen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "hat bar bezahlt.",
+            "explanation": "In cash."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-03-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Geschäft",
+        "title": "Schuhe kaufen",
+        "contextEn": "A customer asks about shoes.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Entschuldigung! Wie viel kosten die Schuhe hier?",
+            "lineEn": "Excuse me! How much do these shoes cost?"
+          },
+          {
+            "speaker": "Verkäufer",
+            "gender": "female",
+            "lineDe": "Sie sind im Angebot und kosten heute nur dreißig Euro!",
+            "lineEn": "They are on special offer and cost only thirty euros today!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-e1-q1",
+            "prompt": "Was möchte der Kunde kaufen?",
+            "options": [
+              "Eine Jacke",
+              "Schuhe",
+              "Eine Tasche",
+              "Ein Buch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Wie viel kosten die Schuhe hier?",
+            "explanation": "Shoes."
+          },
+          {
+            "id": "a1-03-l-e1-q2",
+            "prompt": "Wie viel kosten die Schuhe heute?",
+            "options": [
+              "Zwanzig Euro",
+              "Dreißig Euro",
+              "Vierzig Euro",
+              "Fünfzig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kosten heute nur dreißig Euro!",
+            "explanation": "30 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-l-e2",
+        "tier": "easy",
+        "formatLabel": "An der Kasse",
+        "title": "Farbe und Größe",
+        "contextEn": "Checking size and color.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Verkäufer",
+            "gender": "male",
+            "lineDe": "Welche Größe brauchen Sie, bitte?",
+            "lineEn": "Which size do you need, please?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Größe vierzig! Und haben Sie die Jacke in Rot?",
+            "lineEn": "Size forty! And do you have the jacket in red?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-e2-q1",
+            "prompt": "Welche Größe braucht die Frau?",
+            "options": [
+              "Dreißig",
+              "Vierzig",
+              "Fünfzig",
+              "Sechzig"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Größe vierzig!",
+            "explanation": "Size 40."
+          },
+          {
+            "id": "a1-03-l-e2-q2",
+            "prompt": "Welche Farbe sucht sie?",
+            "options": [
+              "Blau",
+              "Grün",
+              "Rot",
+              "Gelb"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "haben Sie die Jacke in Rot?",
+            "explanation": "Red."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-l-e3",
+        "tier": "easy",
+        "formatLabel": "Familie",
+        "title": "Meine Geschwister",
+        "contextEn": "Talking about family.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Hast du Geschwister, Lukas?",
+            "lineEn": "Do you have siblings, Lukas?"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Ja, ich habe zwei Schwestern und einen Bruder. Meine Eltern wohnen in Ulm.",
+            "lineEn": "Yes, I have two sisters and one brother. My parents live in Ulm."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-e3-q1",
+            "prompt": "Wie viele Schwestern hat Lukas?",
+            "options": [
+              "Eine",
+              "Zwei",
+              "Drei",
+              "Keine"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ich habe zwei Schwestern",
+            "explanation": "Two sisters."
+          },
+          {
+            "id": "a1-03-l-e3-q2",
+            "prompt": "Wo wohnen seine Eltern?",
+            "options": [
+              "In Berlin",
+              "In Ulm",
+              "In Wien",
+              "In Basel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Meine Eltern wohnen in Ulm.",
+            "explanation": "In Ulm."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-03-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Im Laden",
+        "title": "Geschenk suchen",
+        "contextEn": "Buying a gift at a store.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Verkäufer",
+            "gender": "male",
+            "lineDe": "Kann ich Ihnen helfen?",
+            "lineEn": "Can I help you?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Ja, bitte! Ich suche ein Geschenk für meine Mutter. Haben Sie eine Tasche in Braun?",
+            "lineEn": "Yes, please! I am looking for a gift for my mother. Do you have a bag in brown?"
+          },
+          {
+            "speaker": "Verkäufer",
+            "gender": "male",
+            "lineDe": "Ja, diese Tasche kostet zwanzig Euro und siebzig Cent!",
+            "lineEn": "Yes, this bag costs twenty euros and seventy cents!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-m1-q1",
+            "prompt": "Für wen sucht die Frau ein Geschenk?",
+            "options": [
+              "Für den Vater",
+              "Für die Tochter",
+              "Für die Mutter",
+              "Für den Bruder"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Geschenk für meine Mutter.",
+            "explanation": "For her mother."
+          },
+          {
+            "id": "a1-03-l-m1-q2",
+            "prompt": "Wie viel kostet die Tasche?",
+            "options": [
+              "Zwanzig Euro und siebzig Cent",
+              "Dreißig Euro",
+              "Neunzehn Euro",
+              "Fünfzig Euro"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "zwanzig Euro und siebzig Cent!",
+            "explanation": "20.70 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Am Kiosk",
+        "title": "Zeitungen und Zigaretten",
+        "contextEn": "At a neighborhood kiosk.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Hallo! Eine Zeitung, bitte! Und haben Sie Zigaretten?",
+            "lineEn": "Hello! One newspaper, please! And do you have cigarettes?"
+          },
+          {
+            "speaker": "Verkäufer",
+            "gender": "female",
+            "lineDe": "Ja, die Zeitung kostet ein Euro und achtzig Cent. Zahlen Sie bar?",
+            "lineEn": "Yes, the newspaper costs one euro eighty. Are you paying in cash?"
+          },
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Ja, gern! Hier sind zehn Euro.",
+            "lineEn": "Yes, gladly! Here are ten euros."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-m2-q1",
+            "prompt": "Was kauft der Kunde am Anfang?",
+            "options": [
+              "Ein Buch",
+              "Eine Zeitung",
+              "Schuhe",
+              "Eine Tasche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Eine Zeitung, bitte!",
+            "explanation": "A newspaper."
+          },
+          {
+            "id": "a1-03-l-m2-q2",
+            "prompt": "Wie bezahlt der Kunde?",
+            "options": [
+              "Später",
+              "Bar",
+              "Nie",
+              "Am Schalter"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Zahlen Sie bar?",
+            "explanation": "In cash."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Prospekt",
+        "title": "Günstige Kleidung",
+        "contextEn": "Discussing a brochure.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Sieh! Im Prospekt sind alle Jacken günstig.",
+            "lineEn": "Look! In the brochure all jackets are affordable."
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Gut! Aber das Geschäft in der Mitte ist heute geschlossen, also gehen wir in den Laden am Platz!",
+            "lineEn": "Good! But the shop in the center is closed today, so we go to the store on the square!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-m3-q1",
+            "prompt": "Was ist im Prospekt günstig?",
+            "options": [
+              "Alle Schuhe",
+              "Alle Taschen",
+              "Alle Jacken",
+              "Alle Zeitungen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "sind alle Jacken günstig.",
+            "explanation": "Jackets are affordable."
+          },
+          {
+            "id": "a1-03-l-m3-q2",
+            "prompt": "Wohin gehen Paul und Lisa?",
+            "options": [
+              "In die Mitte",
+              "In den Laden am Platz",
+              "In die Bäckerei",
+              "An den Kiosk"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in den Laden am Platz!",
+            "explanation": "Store on the square."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-03-l-h1",
+        "tier": "hard",
+        "formatLabel": "Familienbesuch",
+        "title": "Geschenke kaufen",
+        "contextEn": "Planning gifts for siblings.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Am Sonntag kommen unsere Eltern, unser Sohn und unsere Tochter zusammen. Hast du alle Geschenke schon gekauft?",
+            "lineEn": "On Sunday our parents, our son, and our daughter are coming together. Did you already buy all the gifts?"
+          },
+          {
+            "speaker": "Eva",
+            "gender": "female",
+            "lineDe": "Nein, ich habe nur eine Tasche in Weiß für unsere Tochter. Für den Sohn muss ich morgen noch Schuhe in Schwarz holen.",
+            "lineEn": "No, I only have a bag in white for our daughter. For the son I still have to fetch shoes in black tomorrow."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-h1-q1",
+            "prompt": "Was hat Eva schon für die Tochter gekauft?",
+            "options": [
+              "Schuhe",
+              "Eine Jacke",
+              "Eine Tasche in Weiß",
+              "Ein Buch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "eine Tasche in Weiß für unsere Tochter.",
+            "explanation": "A white bag."
+          },
+          {
+            "id": "a1-03-l-h1-q2",
+            "prompt": "Was muss Eva morgen noch holen?",
+            "options": [
+              "Kleidung in Rot",
+              "Schuhe in Schwarz",
+              "Eine Zeitung",
+              "Einen Tisch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Schuhe in Schwarz holen.",
+            "explanation": "Black shoes."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-l-h2",
+        "tier": "hard",
+        "formatLabel": "Am Schalter / An der Kasse",
+        "title": "Zu teuer oder billig?",
+        "contextEn": "Returning to a store for a price check.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Entschuldigung, im Prospekt war der Preis für diese Jacke vierzig Euro, aber an der Kasse habe ich fünfzig Euro gezahlt!",
+            "lineEn": "Excuse me, in the brochure the price for this jacket was forty euros, but at the checkout I paid fifty!"
+          },
+          {
+            "speaker": "Verkäufer",
+            "gender": "male",
+            "lineDe": "Entschuldigung! Das war falsch. Hier sind zehn Euro zurück für Sie!",
+            "lineEn": "Sorry! That was wrong. Here are ten euros back for you!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-h2-q1",
+            "prompt": "Wie viel hat die Jacke im Prospekt gekostet?",
+            "options": [
+              "Dreißig Euro",
+              "Vierzig Euro",
+              "Fünfzig Euro",
+              "Sechzig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "war der Preis für diese Jacke vierzig Euro",
+            "explanation": "40 euros."
+          },
+          {
+            "id": "a1-03-l-h2-q2",
+            "prompt": "Wie viel bekommt die Frau zurück?",
+            "options": [
+              "Fünf Euro",
+              "Zehn Euro",
+              "Zwanzig Euro",
+              "Vierzig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Hier sind zehn Euro zurück für Sie!",
+            "explanation": "10 euros back."
+          }
+        ]
+      },
+      {
+        "id": "a1-03-l-h3",
+        "tier": "hard",
+        "formatLabel": "Bäckerei und Kiosk",
+        "title": "Am Morgen einkaufen",
+        "contextEn": "Quick errand conversation.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Jonas",
+            "gender": "male",
+            "lineDe": "Wo warst du, Lena? Ich habe dich lange gesucht!",
+            "lineEn": "Where were you, Lena? I looked for you for a long time!"
+          },
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Ich war am Kiosk und habe für meinen Vater eine Zeitung und Zigaretten gekauft. Dann war ich noch in der Bäckerei, aber sie war leider zu.",
+            "lineEn": "I was at the kiosk and bought a newspaper and cigarettes for my father. Then I was at the bakery, but sadly it was closed."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-03-l-h3-q1",
+            "prompt": "Für wen hat Lena am Kiosk eingekauft?",
+            "options": [
+              "Für die Mutter",
+              "Für den Bruder",
+              "Für den Vater",
+              "Für Jonas"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für meinen Vater eine Zeitung und Zigaretten gekauft.",
+            "explanation": "For her father."
+          },
+          {
+            "id": "a1-03-l-h3-q2",
+            "prompt": "Warum hat Lena nichts in der Bäckerei gekauft?",
+            "options": [
+              "Sie hatte kein Angebot",
+              "Sie war leider zu",
+              "Sie war zu spät",
+              "Es war teuer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "aber sie war leider zu.",
+            "explanation": "The bakery was closed."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-03-w-e1",
+        "tier": "easy",
+        "formatLabel": "Kurze Nachricht",
+        "scenarioEn": "Ask about clothing prices.",
+        "promptDe": "Schreiben Sie an ein Geschäft: Was möchten Sie kaufen und welche Größe und Farbe brauchen Sie?",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-e1-p1",
+            "labelEn": "Item",
+            "keywordsDe": [
+              "jacke",
+              "schuhe",
+              "tasche"
+            ]
+          },
+          {
+            "id": "a1-03-w-e1-p2",
+            "labelEn": "Size/Color",
+            "keywordsDe": [
+              "größe",
+              "farbe",
+              "schwarz",
+              "blau",
+              "rot"
+            ]
+          },
+          {
+            "id": "a1-03-w-e1-p3",
+            "labelEn": "Price question",
+            "keywordsDe": [
+              "kostet",
+              "kosten",
+              "preis"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "oder"
+        ],
+        "modelAnswerDe": "Hallo! Ich möchte eine Jacke in Blau oder Schwarz kaufen. Ich brauche Größe vierzig. Wie viel kostet die Jacke? Danke!"
+      },
+      {
+        "id": "a1-03-w-e2",
+        "tier": "easy",
+        "formatLabel": "Familie",
+        "scenarioEn": "Introduce your family briefly.",
+        "promptDe": "Schreiben Sie über Ihre Eltern und Geschwister.",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-e2-p1",
+            "labelEn": "Parents",
+            "keywordsDe": [
+              "eltern",
+              "mutter",
+              "vater"
+            ]
+          },
+          {
+            "id": "a1-03-w-e2-p2",
+            "labelEn": "Siblings",
+            "keywordsDe": [
+              "bruder",
+              "schwester",
+              "geschwister"
+            ]
+          },
+          {
+            "id": "a1-03-w-e2-p3",
+            "labelEn": "City",
+            "keywordsDe": [
+              "wohnen",
+              "leben"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "maxWords": 40,
+        "targetConnectors": [
+          "und",
+          "aber"
+        ],
+        "modelAnswerDe": "Meine Eltern wohnen in Hamburg, aber meine Schwester wohnt in Köln. Ich habe auch einen Bruder, er heißt Lukas."
+      },
+      {
+        "id": "a1-03-w-e3",
+        "tier": "easy",
+        "formatLabel": "Einkaufsnotiz",
+        "scenarioEn": "Leave a note for Paul.",
+        "promptDe": "Schreiben Sie an Paul: Was kaufen Sie im Laden und an der Bäckerei?",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-e3-p1",
+            "labelEn": "Shop/Bakery",
+            "keywordsDe": [
+              "laden",
+              "bäckerei",
+              "geschäft",
+              "kiosk"
+            ]
+          },
+          {
+            "id": "a1-03-w-e3-p2",
+            "labelEn": "Payment/Offer",
+            "keywordsDe": [
+              "bar",
+              "angebot",
+              "billig",
+              "günstig"
+            ]
+          },
+          {
+            "id": "a1-03-w-e3-p3",
+            "labelEn": "Time",
+            "keywordsDe": [
+              "heute",
+              "morgen",
+              "uhr"
+            ]
+          }
+        ],
+        "minWords": 15,
+        "maxWords": 38,
+        "targetConnectors": [
+          "und",
+          "dann"
+        ],
+        "modelAnswerDe": "Hallo Paul! Ich gehe heute in das Geschäft, denn Schuhe sind günstig, dann gehe ich zum Kiosk und zahle bar."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-03-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Search for a gift.",
+        "promptDe": "Schreiben Sie an Sara: Sie suchen ein Geschenk für Ihre Mutter. Welche Farbe und wie teuer?",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-m1-p1",
+            "labelEn": "Gift",
+            "keywordsDe": [
+              "geschenk"
+            ]
+          },
+          {
+            "id": "a1-03-w-m1-p2",
+            "labelEn": "Recipient",
+            "keywordsDe": [
+              "mutter",
+              "vater",
+              "schwester"
+            ]
+          },
+          {
+            "id": "a1-03-w-m1-p3",
+            "labelEn": "Price",
+            "keywordsDe": [
+              "euro",
+              "günstig",
+              "teuer"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn"
+        ],
+        "modelAnswerDe": "Hallo Sara! Am Sonntag hat meine Mutter Geburtstag, also suche ich ein Geschenk. Ich möchte eine Tasche in Rot oder Braun kaufen, aber sie darf nur dreißig Euro kosten, denn ich habe nicht viele Euro."
+      },
+      {
+        "id": "a1-03-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Im Geschäft",
+        "scenarioEn": "Write an email to a salesperson.",
+        "promptDe": "Schreiben Sie an den Verkäufer: Fragen Sie nach einem Angebot und einer Größe.",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-m2-p1",
+            "labelEn": "Product",
+            "keywordsDe": [
+              "kleidung",
+              "jacke",
+              "schuhe"
+            ]
+          },
+          {
+            "id": "a1-03-w-m2-p2",
+            "labelEn": "Size",
+            "keywordsDe": [
+              "größe"
+            ]
+          },
+          {
+            "id": "a1-03-w-m2-p3",
+            "labelEn": "Question",
+            "keywordsDe": [
+              "angebot",
+              "preis",
+              "kosten"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "oder"
+        ],
+        "modelAnswerDe": "Hallo Herr Martin! Ich habe den Prospekt gelesen und möchte Kleidung kaufen. Haben Sie die Jacke in Grün in Größe vierzig? Was ist der Preis und kann ich bar bezahlen? Anna"
+      },
+      {
+        "id": "a1-03-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Familientreffen",
+        "scenarioEn": "Write about a family visit.",
+        "promptDe": "Schreiben Sie über den Besuch von Ihrer Familie am Wochenende.",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-m3-p1",
+            "labelEn": "Family",
+            "keywordsDe": [
+              "familie",
+              "eltern",
+              "sohn",
+              "tochter"
+            ]
+          },
+          {
+            "id": "a1-03-w-m3-p2",
+            "labelEn": "Shopping",
+            "keywordsDe": [
+              "kaufen",
+              "laden"
+            ]
+          },
+          {
+            "id": "a1-03-w-m3-p3",
+            "labelEn": "Weekend",
+            "keywordsDe": [
+              "samstag",
+              "sonntag",
+              "wochenende"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "dann",
+          "aber"
+        ],
+        "modelAnswerDe": "Am Wochenende kommt meine Familie nach Berlin. Meine Eltern bleiben bis Sonntag, und mein Bruder kommt mit seinem—nein, kommt auch. Wir gehen am Samstag in die Stadt, aber am Abend feiern wir in der Wohnung!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-03-w-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about a shopping trip yesterday.",
+        "promptDe": "Schreiben Sie: Was haben Sie gestern gekauft, wie viel hat es gekostet und wie haben Sie bezahlt?",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-h1-p1",
+            "labelEn": "Yesterday/Store",
+            "keywordsDe": [
+              "gestern",
+              "geschäft",
+              "laden"
+            ]
+          },
+          {
+            "id": "a1-03-w-h1-p2",
+            "labelEn": "Price/Color",
+            "keywordsDe": [
+              "euro",
+              "schwarz",
+              "weiß",
+              "rot",
+              "blau"
+            ]
+          },
+          {
+            "id": "a1-03-w-h1-p3",
+            "labelEn": "Pay",
+            "keywordsDe": [
+              "bar",
+              "kasse",
+              "bezahlt"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "denn"
+        ],
+        "modelAnswerDe": "Gestern war ich im Geschäft am Platz und habe Schuhe in Schwarz gesucht. Am Anfang waren viele Schuhe teuer, denn sie haben achtzig Euro gekostet. Dann habe ich ein Angebot gefunden und an der Kasse vierzig Euro bar bezahlt!"
+      },
+      {
+        "id": "a1-03-w-h2",
+        "tier": "hard",
+        "formatLabel": "Antwort",
+        "scenarioEn": "Reply to your brother about buying a gift.",
+        "promptDe": "Schreiben Sie an Ihren Bruder: Sie wollen zusammen ein Geschenk kaufen.",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-h2-p1",
+            "labelEn": "Brother",
+            "keywordsDe": [
+              "bruder"
+            ]
+          },
+          {
+            "id": "a1-03-w-h2-p2",
+            "labelEn": "Gift",
+            "keywordsDe": [
+              "geschenk",
+              "tasche",
+              "jacke"
+            ]
+          },
+          {
+            "id": "a1-03-w-h2-p3",
+            "labelEn": "Together",
+            "keywordsDe": [
+              "zusammen",
+              "kaufen"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "also",
+          "aber",
+          "und"
+        ],
+        "modelAnswerDe": "Hallo Lukas! Am Dienstag hat unsere Schwester Geburtstag, also müssen wir ein Geschenk kaufen. Sie mag die Farbe Blau und braucht eine Tasche. Wollen wir morgen um fünf Uhr zusammen in den Laden gehen? Der Preis ist günstig!"
+      },
+      {
+        "id": "a1-03-w-h3",
+        "tier": "hard",
+        "formatLabel": "Frage",
+        "scenarioEn": "Report a wrong price in a store.",
+        "promptDe": "Schreiben Sie dem Geschäft: Im Prospekt war der Preis billiger, nicht teuer.",
+        "requiredPoints": [
+          {
+            "id": "a1-03-w-h3-p1",
+            "labelEn": "Brochure",
+            "keywordsDe": [
+              "prospekt"
+            ]
+          },
+          {
+            "id": "a1-03-w-h3-p2",
+            "labelEn": "Register",
+            "keywordsDe": [
+              "kasse"
+            ]
+          },
+          {
+            "id": "a1-03-w-h3-p3",
+            "labelEn": "Prices",
+            "keywordsDe": [
+              "euro",
+              "preis"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "also"
+        ],
+        "modelAnswerDe": "Hallo! Gestern habe ich in dem Geschäft eine Jacke gekauft. Im Prospekt war der Preis dreißig Euro, aber an der Kasse musste ich vierzig Euro zahlen, denn der Verkäufer wusste das Angebot nicht. Können Sie bitte antworten? Max"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-03-s-e1",
+        "tier": "easy",
+        "formatLabel": "Preise fragen",
+        "scenarioEn": "Ask for the price and pay.",
+        "promptDe": "Fragen Sie nach dem Preis im Laden.",
+        "cueCards": [
+          "Jacke",
+          "Euro",
+          "bar zahlen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Price",
+            "patternsDe": [
+              "kosten",
+              "kostet",
+              "euro"
+            ]
+          },
+          {
+            "labelEn": "Color",
+            "patternsDe": [
+              "schwarz",
+              "blau",
+              "rot",
+              "braun"
+            ]
+          },
+          {
+            "labelEn": "Pay",
+            "patternsDe": [
+              "bar"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Hallo! Ich möchte diese Jacke in Blau kaufen. Wie viel kostet sie? Zwanzig Euro? Gut, ich zahle bar!",
+        "partnerQuestionDe": "Welche Größe brauchen Sie?"
+      },
+      {
+        "id": "a1-03-s-e2",
+        "tier": "easy",
+        "formatLabel": "Familie vorstellen",
+        "scenarioEn": "Present your family.",
+        "promptDe": "Sprechen Sie kurz über Ihre Familie.",
+        "cueCards": [
+          "Eltern",
+          "Bruder / Schwester",
+          "Stadt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Parents",
+            "patternsDe": [
+              "eltern",
+              "mutter",
+              "vater"
+            ]
+          },
+          {
+            "labelEn": "Siblings",
+            "patternsDe": [
+              "bruder",
+              "schwester"
+            ]
+          },
+          {
+            "labelEn": "City",
+            "patternsDe": [
+              "wohnen"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Meine Familie ist groß: Ich habe eine Mutter, einen Vater und zwei Schwestern, aber keinen Bruder. Alle wohnen in Dresden.",
+        "partnerQuestionDe": "Haben Sie auch Geschwister?"
+      },
+      {
+        "id": "a1-03-s-e3",
+        "tier": "easy",
+        "formatLabel": "Tasche suchen",
+        "scenarioEn": "Say what bag you want.",
+        "promptDe": "Sagen Sie dem Verkäufer, was Sie suchen.",
+        "cueCards": [
+          "Tasche",
+          "Farbe",
+          "billig / günstig"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Bag",
+            "patternsDe": [
+              "tasche"
+            ]
+          },
+          {
+            "labelEn": "Color",
+            "patternsDe": [
+              "farbe",
+              "grün",
+              "gelb",
+              "grau"
+            ]
+          },
+          {
+            "labelEn": "Price",
+            "patternsDe": [
+              "günstig",
+              "billig",
+              "euro"
+            ]
+          }
+        ],
+        "minWords": 14,
+        "modelTranscriptDe": "Entschuldigung, ich möchte eine Tasche in Grün kaufen! Sie muss günstig sein, aber dreißig Euro sind gut.",
+        "partnerQuestionDe": "Möchten Sie die Tasche mitnehmen?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-03-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Im Geschäft",
+        "scenarioEn": "Ask a salesperson about clothes and size.",
+        "promptDe": "Fragen Sie nach Kleidung, Größe und Preis.",
+        "cueCards": [
+          "Größe",
+          "Farbe",
+          "Angebot"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Size",
+            "patternsDe": [
+              "größe"
+            ]
+          },
+          {
+            "labelEn": "Color",
+            "patternsDe": [
+              "farbe",
+              "schwarz",
+              "rot",
+              "weiß"
+            ]
+          },
+          {
+            "labelEn": "Offer/Price",
+            "patternsDe": [
+              "angebot",
+              "preis",
+              "euro"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Hallo! Ich möchte Schuhe kaufen und habe Größe vierzig. Haben Sie ein Angebot in Schwarz oder Braun? Aber fünfzig Euro sind leider zu teuer.",
+        "partnerQuestionDe": "Suchen Sie Schuhe in Größe vierzig?"
+      },
+      {
+        "id": "a1-03-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Geschenk auswählen",
+        "scenarioEn": "Talk about a gift for your mother.",
+        "promptDe": "Was kaufen Sie für Ihre Mutter?",
+        "cueCards": [
+          "Geschenk",
+          "Mutter",
+          "Farbe"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Gift",
+            "patternsDe": [
+              "geschenk"
+            ]
+          },
+          {
+            "labelEn": "Mother",
+            "patternsDe": [
+              "mutter"
+            ]
+          },
+          {
+            "labelEn": "Reason",
+            "patternsDe": [
+              "denn",
+              "mag",
+              "braucht"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Meine Mutter hat bald Geburtstag, und ich möchte ein schönes Geschenk kaufen. Sie mag die Farbe Rot, aber sie braucht eine neue Tasche.",
+        "partnerQuestionDe": "Was möchte Ihre Mutter zum Geburtstag?"
+      },
+      {
+        "id": "a1-03-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Kiosk und Bäckerei",
+        "scenarioEn": "Plan shopping with a partner.",
+        "promptDe": "Wohin gehen Sie dann: Bäckerei oder Kiosk?",
+        "cueCards": [
+          "Bäckerei",
+          "Kiosk",
+          "bar"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Bakery",
+            "patternsDe": [
+              "bäckerei"
+            ]
+          },
+          {
+            "labelEn": "Kiosk",
+            "patternsDe": [
+              "kiosk",
+              "zeitung"
+            ]
+          },
+          {
+            "labelEn": "Pay",
+            "patternsDe": [
+              "kasse",
+              "bar"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich möchte in die Bäckerei gehen, dann hole ich am Kiosk eine Zeitung und zahle an der Kasse bar. Der Laden schließt bald.",
+        "partnerQuestionDe": "Was kaufen Sie am Kiosk?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-03-s-h1",
+        "tier": "hard",
+        "formatLabel": "Über den Einkauf sprechen",
+        "scenarioEn": "Describe a shopping trip in the past.",
+        "promptDe": "Erzählen Sie: Was haben Sie gestern gekauft?",
+        "cueCards": [
+          "gestern",
+          "Laden / Kasse",
+          "Euro"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past",
+            "patternsDe": [
+              "gestern",
+              "habe",
+              "war"
+            ]
+          },
+          {
+            "labelEn": "Item",
+            "patternsDe": [
+              "jacke",
+              "schuhe",
+              "tasche"
+            ]
+          },
+          {
+            "labelEn": "Money",
+            "patternsDe": [
+              "euro",
+              "bar"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Gestern war ich mit meinem Bruder in der Stadt, denn er brauchte neue Kleidung. Er hat eine Jacke in Grau gefunden, aber an der Kasse hatte ich nur dreißig Euro bar.",
+        "partnerQuestionDe": "Was hat Ihr Bruder gekauft?"
+      },
+      {
+        "id": "a1-03-s-h2",
+        "tier": "hard",
+        "formatLabel": "Einkauf planen",
+        "scenarioEn": "Plan buying gifts for siblings.",
+        "promptDe": "Planen Sie Geschenke für Sohn und Tochter.",
+        "cueCards": [
+          "Sohn / Tochter",
+          "Größe / Farbe",
+          "Preis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Kids",
+            "patternsDe": [
+              "sohn",
+              "tochter"
+            ]
+          },
+          {
+            "labelEn": "Clothes",
+            "patternsDe": [
+              "kleidung",
+              "schuhe",
+              "jacke"
+            ]
+          },
+          {
+            "labelEn": "Plan",
+            "patternsDe": [
+              "möchte",
+              "können",
+              "kaufen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Für unseren Sohn möchte ich Schuhe in Blau kaufen, und für die Tochter eine Tasche. Wir können zusammen in das Geschäft am Platz gehen, aber dort sind die Preise oft teuer.",
+        "partnerQuestionDe": "Welche Größe hat Ihr Sohn?"
+      },
+      {
+        "id": "a1-03-s-h3",
+        "tier": "hard",
+        "formatLabel": "Prospekt diskutieren",
+        "scenarioEn": "Discuss special offers in a brochure.",
+        "promptDe": "Sprechen Sie über die Angebote im Prospekt.",
+        "cueCards": [
+          "Prospekt",
+          "billig / teuer",
+          "Geschäft"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Brochure",
+            "patternsDe": [
+              "prospekt"
+            ]
+          },
+          {
+            "labelEn": "Compare",
+            "patternsDe": [
+              "günstig",
+              "teuer",
+              "billig"
+            ]
+          },
+          {
+            "labelEn": "Buy",
+            "patternsDe": [
+              "kaufen",
+              "möchte"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Ich habe den Prospekt gelesen und finde die Angebote gut. Die Taschen sind billig, aber die Jacken kosten noch sechzig Euro. Ich möchte heute mit meiner Schwester einkaufen gehen!",
+        "partnerQuestionDe": "Was ist im Prospekt sehr günstig?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4598 @@
+{
+  "id": "a1-c6",
+  "level": "A1",
+  "kind": "concept",
+  "order": 6,
+  "titleDe": "Konzept 6: Kasus & Präpositionen",
+  "titleEn": "Cases & Basic Prepositions",
+  "description": "Nominative and accusative objects, time prepositions (um, am, im), and common place/direction prepositions (in, nach, zu, aus, bei, mit).",
+  "goetheFocus": "Nominative vs. Accusative, um/am/im, in/nach/zu/aus/bei/mit",
+  "vocab": [
+    {
+      "id": "v-a1-c6-001",
+      "article": "",
+      "word": "in",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "in / into",
+      "exampleDe": "Wir bleiben in Berlin.",
+      "exampleEn": "We stay (in / into) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "in"
+    },
+    {
+      "id": "v-a1-c6-002",
+      "article": "",
+      "word": "an",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "at / on (vertical)",
+      "exampleDe": "Wir bleiben an Berlin.",
+      "exampleEn": "We stay (at / on (vertical)) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "an"
+    },
+    {
+      "id": "v-a1-c6-003",
+      "article": "",
+      "word": "auf",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "on (horizontal)",
+      "exampleDe": "Wir bleiben auf Berlin.",
+      "exampleEn": "We stay (on (horizontal)) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "auf"
+    },
+    {
+      "id": "v-a1-c6-004",
+      "article": "",
+      "word": "aus",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "from / out of",
+      "exampleDe": "Wir bleiben aus Berlin.",
+      "exampleEn": "We stay (from / out of) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "aus"
+    },
+    {
+      "id": "v-a1-c6-005",
+      "article": "",
+      "word": "bei",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "at / near / with",
+      "exampleDe": "Wir bleiben bei Berlin.",
+      "exampleEn": "We stay (at / near / with) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "bei"
+    },
+    {
+      "id": "v-a1-c6-006",
+      "article": "",
+      "word": "mit",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "with / by (transport)",
+      "exampleDe": "Wir bleiben mit Berlin.",
+      "exampleEn": "We stay (with / by (transport)) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "mit"
+    },
+    {
+      "id": "v-a1-c6-007",
+      "article": "",
+      "word": "nach",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "to (cities/countries) / after",
+      "exampleDe": "Wir bleiben nach Berlin.",
+      "exampleEn": "We stay (to (cities/countries) / after) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "nach"
+    },
+    {
+      "id": "v-a1-c6-008",
+      "article": "",
+      "word": "von",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "from / of",
+      "exampleDe": "Wir bleiben von Berlin.",
+      "exampleEn": "We stay (from / of) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "von"
+    },
+    {
+      "id": "v-a1-c6-009",
+      "article": "",
+      "word": "zu",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "to / too",
+      "exampleDe": "Wir bleiben zu Berlin.",
+      "exampleEn": "We stay (to / too) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "zu"
+    },
+    {
+      "id": "v-a1-c6-010",
+      "article": "",
+      "word": "für",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "for",
+      "exampleDe": "Wir bleiben für Berlin.",
+      "exampleEn": "We stay (for) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "für"
+    },
+    {
+      "id": "v-a1-c6-011",
+      "article": "",
+      "word": "ohne",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "without",
+      "exampleDe": "Wir bleiben ohne Berlin.",
+      "exampleEn": "We stay (without) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "ohne"
+    },
+    {
+      "id": "v-a1-c6-012",
+      "article": "",
+      "word": "um",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "at (time) / around",
+      "exampleDe": "Wir bleiben um Berlin.",
+      "exampleEn": "We stay (at (time) / around) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "um"
+    },
+    {
+      "id": "v-a1-c6-013",
+      "article": "",
+      "word": "über",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "over / about / above",
+      "exampleDe": "Wir bleiben über Berlin.",
+      "exampleEn": "We stay (over / about / above) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "über"
+    },
+    {
+      "id": "v-a1-c6-014",
+      "article": "",
+      "word": "unter",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "under / below",
+      "exampleDe": "Wir bleiben unter Berlin.",
+      "exampleEn": "We stay (under / below) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "unter"
+    },
+    {
+      "id": "v-a1-c6-015",
+      "article": "",
+      "word": "vor",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "in front of / ago / before",
+      "exampleDe": "Wir bleiben vor Berlin.",
+      "exampleEn": "We stay (in front of / ago / before) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "vor"
+    },
+    {
+      "id": "v-a1-c6-016",
+      "article": "",
+      "word": "zwischen",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "between",
+      "exampleDe": "Wir bleiben zwischen Berlin.",
+      "exampleEn": "We stay (between) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "zwischen"
+    },
+    {
+      "id": "v-a1-c6-017",
+      "article": "",
+      "word": "gegen",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "against / around",
+      "exampleDe": "Wir bleiben gegen Berlin.",
+      "exampleEn": "We stay (against / around) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "gegen"
+    },
+    {
+      "id": "v-a1-c6-018",
+      "article": "",
+      "word": "bis",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "until / as far as",
+      "exampleDe": "Wir bleiben bis Berlin.",
+      "exampleEn": "We stay (until / as far as) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "bis"
+    },
+    {
+      "id": "v-a1-c6-019",
+      "article": "",
+      "word": "seit",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "since / for (duration)",
+      "exampleDe": "Wir bleiben seit Berlin.",
+      "exampleEn": "We stay (since / for (duration)) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "seit"
+    },
+    {
+      "id": "v-a1-c6-020",
+      "article": "",
+      "word": "durch",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "through",
+      "exampleDe": "Wir bleiben durch Berlin.",
+      "exampleEn": "We stay (through) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "durch"
+    },
+    {
+      "id": "v-a1-c6-021",
+      "article": "",
+      "word": "ab",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "starting from",
+      "exampleDe": "Wir bleiben ab Berlin.",
+      "exampleEn": "We stay (starting from) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "ab"
+    },
+    {
+      "id": "v-a1-c6-022",
+      "article": "",
+      "word": "daneben",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "next to it",
+      "exampleDe": "Wir arbeiten daneben in Berlin.",
+      "exampleEn": "We work (next to it) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "daneben"
+    },
+    {
+      "id": "v-a1-c6-023",
+      "article": "",
+      "word": "hier",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "here",
+      "exampleDe": "Wir arbeiten hier in Berlin.",
+      "exampleEn": "We work (here) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "hier"
+    },
+    {
+      "id": "v-a1-c6-024",
+      "article": "",
+      "word": "da",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "there / here",
+      "exampleDe": "Wir arbeiten da in Berlin.",
+      "exampleEn": "We work (there / here) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "da"
+    },
+    {
+      "id": "v-a1-c6-025",
+      "article": "",
+      "word": "dort",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "over there",
+      "exampleDe": "Wir arbeiten dort in Berlin.",
+      "exampleEn": "We work (over there) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "dort"
+    },
+    {
+      "id": "v-a1-c6-026",
+      "article": "",
+      "word": "dorther",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "from there",
+      "exampleDe": "Wir arbeiten dorther in Berlin.",
+      "exampleEn": "We work (from there) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "dorther"
+    },
+    {
+      "id": "v-a1-c6-027",
+      "article": "",
+      "word": "dorthin",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to there",
+      "exampleDe": "Wir arbeiten dorthin in Berlin.",
+      "exampleEn": "We work (to there) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "dorthin"
+    },
+    {
+      "id": "v-a1-c6-028",
+      "article": "",
+      "word": "oben",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "upstairs / above",
+      "exampleDe": "Wir arbeiten oben in Berlin.",
+      "exampleEn": "We work (upstairs / above) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "oben"
+    },
+    {
+      "id": "v-a1-c6-029",
+      "article": "",
+      "word": "unten",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "downstairs / below",
+      "exampleDe": "Wir arbeiten unten in Berlin.",
+      "exampleEn": "We work (downstairs / below) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "unten"
+    },
+    {
+      "id": "v-a1-c6-030",
+      "article": "",
+      "word": "hinten",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in the back",
+      "exampleDe": "Wir arbeiten hinten in Berlin.",
+      "exampleEn": "We work (in the back) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "hinten"
+    },
+    {
+      "id": "v-a1-c6-031",
+      "article": "",
+      "word": "links",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on the left",
+      "exampleDe": "Wir arbeiten links in Berlin.",
+      "exampleEn": "We work (on the left) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "links"
+    },
+    {
+      "id": "v-a1-c6-032",
+      "article": "",
+      "word": "rechts",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on the right",
+      "exampleDe": "Wir arbeiten rechts in Berlin.",
+      "exampleEn": "We work (on the right) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "rechts"
+    },
+    {
+      "id": "v-a1-c6-033",
+      "article": "",
+      "word": "geradeaus",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "straight ahead",
+      "exampleDe": "Wir arbeiten geradeaus in Berlin.",
+      "exampleEn": "We work (straight ahead) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "geradeaus"
+    },
+    {
+      "id": "v-a1-c6-034",
+      "article": "",
+      "word": "draußen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "outside",
+      "exampleDe": "Wir arbeiten draußen in Berlin.",
+      "exampleEn": "We work (outside) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "draußen"
+    },
+    {
+      "id": "v-a1-c6-035",
+      "article": "",
+      "word": "zurück",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "back",
+      "exampleDe": "Wir arbeiten zurück in Berlin.",
+      "exampleEn": "We work (back) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zurück"
+    },
+    {
+      "id": "v-a1-c6-036",
+      "article": "",
+      "word": "zusammen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "together",
+      "exampleDe": "Wir arbeiten zusammen in Berlin.",
+      "exampleEn": "We work (together) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zusammen"
+    },
+    {
+      "id": "v-a1-c6-037",
+      "article": "der",
+      "word": "Abend",
+      "plural": "die Abende",
+      "partOfSpeech": "Nomen",
+      "english": "evening",
+      "exampleDe": "Der Abend ist hier.",
+      "exampleEn": "The evening is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Abend"
+    },
+    {
+      "id": "v-a1-c6-038",
+      "article": "die",
+      "word": "Nacht",
+      "plural": "die Nächte",
+      "partOfSpeech": "Nomen",
+      "english": "night",
+      "exampleDe": "Wir sprechen über die Nacht.",
+      "exampleEn": "We are talking about the night.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Nacht"
+    },
+    {
+      "id": "v-a1-c6-039",
+      "article": "die",
+      "word": "Uhr",
+      "plural": "die Uhren",
+      "partOfSpeech": "Nomen",
+      "english": "clock / watch / o'clock",
+      "exampleDe": "Paul findet die Uhr gut.",
+      "exampleEn": "Paul thinks the clock / watch / o'clock is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Uhr"
+    },
+    {
+      "id": "v-a1-c6-040",
+      "article": "die",
+      "word": "Zeit",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "time",
+      "exampleDe": "Die Zeit ist hier.",
+      "exampleEn": "The time is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Zeit"
+    },
+    {
+      "id": "v-a1-c6-041",
+      "article": "der",
+      "word": "Moment",
+      "plural": "die Momente",
+      "partOfSpeech": "Nomen",
+      "english": "moment",
+      "exampleDe": "Der Moment ist hier.",
+      "exampleEn": "The moment is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Moment"
+    },
+    {
+      "id": "v-a1-c6-042",
+      "article": "",
+      "word": "pünktlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "punctual / on time",
+      "exampleDe": "Es ist pünktlich.",
+      "exampleEn": "It is punctual / on time.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "pünktlich"
+    },
+    {
+      "id": "v-a1-c6-043",
+      "article": "",
+      "word": "spät",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "late",
+      "exampleDe": "Es ist spät.",
+      "exampleEn": "It is late.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "spät"
+    },
+    {
+      "id": "v-a1-c6-044",
+      "article": "",
+      "word": "frei",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "free / available",
+      "exampleDe": "Es ist frei.",
+      "exampleEn": "It is free / available.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "frei"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-c6-t1",
+      "tier": "easy",
+      "english": "I come from Berlin.",
+      "acceptedAnswers": [
+        "Ich komme aus Berlin."
+      ],
+      "grammarHint": "'aus' + city/country for origin.",
+      "keyGrammarPoint": "Preposition: aus",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t2",
+      "tier": "easy",
+      "english": "He is going to Munich.",
+      "acceptedAnswers": [
+        "Er fährt nach München."
+      ],
+      "grammarHint": "'nach' + city name (no article).",
+      "keyGrammarPoint": "Preposition: nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t3",
+      "tier": "easy",
+      "english": "We live in Hamburg.",
+      "acceptedAnswers": [
+        "Wir wohnen in Hamburg."
+      ],
+      "grammarHint": "'in' + city without article.",
+      "keyGrammarPoint": "Preposition: in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t4",
+      "tier": "easy",
+      "english": "I am with Paul.",
+      "acceptedAnswers": [
+        "Ich bin bei Paul."
+      ],
+      "grammarHint": "'bei' takes dative ('at/with someone').",
+      "keyGrammarPoint": "Preposition: bei",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c6-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t5",
+      "tier": "easy",
+      "english": "She comes with Anna.",
+      "acceptedAnswers": [
+        "Sie kommt mit Anna."
+      ],
+      "grammarHint": "'mit' always takes dative.",
+      "keyGrammarPoint": "Preposition: mit",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t6",
+      "tier": "easy",
+      "english": "This book is for you. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dieses Buch ist für dich."
+      ],
+      "grammarHint": "'für' always takes accusative ('dich').",
+      "keyGrammarPoint": "Preposition: für + Akk",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t7",
+      "tier": "easy",
+      "english": "We go without Paul.",
+      "acceptedAnswers": [
+        "Wir gehen ohne Paul."
+      ],
+      "grammarHint": "'ohne' always takes accusative.",
+      "keyGrammarPoint": "Preposition: ohne + Akk",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-041",
+        "v-a1-c6-011"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t8",
+      "tier": "easy",
+      "english": "In the evening I read.",
+      "acceptedAnswers": [
+        "Am Abend lese ich."
+      ],
+      "grammarHint": "'am' (= an dem) + parts of day.",
+      "keyGrammarPoint": "Time prep: am Abend",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c2-008",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t9",
+      "tier": "easy",
+      "english": "At night we sleep.",
+      "acceptedAnswers": [
+        "In der Nacht schlafen wir."
+      ],
+      "grammarHint": "Exception: 'in der Nacht' (feminine).",
+      "keyGrammarPoint": "Time prep: in der Nacht",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c6-038",
+        "v-a1-c2-022",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t10",
+      "tier": "easy",
+      "english": "Here is the book.",
+      "acceptedAnswers": [
+        "Hier ist das Buch."
+      ],
+      "grammarHint": "Inversion when 'Hier' starts the sentence.",
+      "keyGrammarPoint": "Adverb: hier",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t11",
+      "tier": "easy",
+      "english": "Over there is the square.",
+      "acceptedAnswers": [
+        "Dort ist der Platz."
+      ],
+      "grammarHint": "'dort' = there (further away).",
+      "keyGrammarPoint": "Adverb: dort",
+      "requiredVocabIds": [
+        "v-a1-c6-025",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-041"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t12",
+      "tier": "easy",
+      "english": "Left, please!",
+      "acceptedAnswers": [
+        "Links, bitte!"
+      ],
+      "grammarHint": "Direction adverb 'links'.",
+      "keyGrammarPoint": "links",
+      "requiredVocabIds": [
+        "v-a1-c6-031",
+        "v-a1-c1-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t13",
+      "tier": "easy",
+      "english": "Right, please!",
+      "acceptedAnswers": [
+        "Rechts, bitte!"
+      ],
+      "grammarHint": "Direction adverb 'rechts'.",
+      "keyGrammarPoint": "rechts",
+      "requiredVocabIds": [
+        "v-a1-c6-032",
+        "v-a1-c1-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t14",
+      "tier": "easy",
+      "english": "Straight ahead, please!",
+      "acceptedAnswers": [
+        "Geradeaus, bitte!"
+      ],
+      "grammarHint": "Direction adverb 'geradeaus'.",
+      "keyGrammarPoint": "geradeaus",
+      "requiredVocabIds": [
+        "v-a1-c6-033",
+        "v-a1-c1-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t15",
+      "tier": "easy",
+      "english": "We stay together.",
+      "acceptedAnswers": [
+        "Wir bleiben zusammen."
+      ],
+      "grammarHint": "'zusammen' = together.",
+      "keyGrammarPoint": "zusammen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-024",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t16",
+      "tier": "easy",
+      "english": "I am on time.",
+      "acceptedAnswers": [
+        "Ich bin pünktlich."
+      ],
+      "grammarHint": "'pünktlich' = on time / punctual.",
+      "keyGrammarPoint": "pünktlich",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c6-042"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t17",
+      "tier": "easy",
+      "english": "He is late.",
+      "acceptedAnswers": [
+        "Er ist spät."
+      ],
+      "grammarHint": "'spät' = late.",
+      "keyGrammarPoint": "spät",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-037",
+        "v-a1-c6-043"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t18",
+      "tier": "easy",
+      "english": "The seat/square is free.",
+      "acceptedAnswers": [
+        "Der Platz ist frei."
+      ],
+      "grammarHint": "'frei' = free / available.",
+      "keyGrammarPoint": "frei",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-041",
+        "v-a1-c1-037",
+        "v-a1-c6-044"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t19",
+      "tier": "easy",
+      "english": "She comes from Berlin.",
+      "acceptedAnswers": [
+        "Sie kommt aus Berlin."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t20",
+      "tier": "easy",
+      "english": "We are driving to Berlin.",
+      "acceptedAnswers": [
+        "Wir fahren nach Berlin."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t21",
+      "tier": "easy",
+      "english": "He lives in Berlin.",
+      "acceptedAnswers": [
+        "Er wohnt in Berlin."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t22",
+      "tier": "easy",
+      "english": "She comes from Hamburg.",
+      "acceptedAnswers": [
+        "Sie kommt aus Hamburg."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t23",
+      "tier": "easy",
+      "english": "We are driving to Hamburg.",
+      "acceptedAnswers": [
+        "Wir fahren nach Hamburg."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t24",
+      "tier": "easy",
+      "english": "He lives in Hamburg.",
+      "acceptedAnswers": [
+        "Er wohnt in Hamburg."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t25",
+      "tier": "easy",
+      "english": "She comes from München.",
+      "acceptedAnswers": [
+        "Sie kommt aus München."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t26",
+      "tier": "easy",
+      "english": "We are driving to München.",
+      "acceptedAnswers": [
+        "Wir fahren nach München."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t27",
+      "tier": "easy",
+      "english": "He lives in München.",
+      "acceptedAnswers": [
+        "Er wohnt in München."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t28",
+      "tier": "easy",
+      "english": "She comes from Wien.",
+      "acceptedAnswers": [
+        "Sie kommt aus Wien."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t29",
+      "tier": "easy",
+      "english": "We are driving to Wien.",
+      "acceptedAnswers": [
+        "Wir fahren nach Wien."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t30",
+      "tier": "easy",
+      "english": "He lives in Wien.",
+      "acceptedAnswers": [
+        "Er wohnt in Wien."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t31",
+      "tier": "easy",
+      "english": "She comes from Köln.",
+      "acceptedAnswers": [
+        "Sie kommt aus Köln."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t32",
+      "tier": "easy",
+      "english": "We are driving to Köln.",
+      "acceptedAnswers": [
+        "Wir fahren nach Köln."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t33",
+      "tier": "easy",
+      "english": "He lives in Köln.",
+      "acceptedAnswers": [
+        "Er wohnt in Köln."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t34",
+      "tier": "easy",
+      "english": "She comes from Frankfurt.",
+      "acceptedAnswers": [
+        "Sie kommt aus Frankfurt."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t35",
+      "tier": "easy",
+      "english": "We are driving to Frankfurt.",
+      "acceptedAnswers": [
+        "Wir fahren nach Frankfurt."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t36",
+      "tier": "easy",
+      "english": "He lives in Frankfurt.",
+      "acceptedAnswers": [
+        "Er wohnt in Frankfurt."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t37",
+      "tier": "easy",
+      "english": "She comes from Dresden.",
+      "acceptedAnswers": [
+        "Sie kommt aus Dresden."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t38",
+      "tier": "easy",
+      "english": "We are driving to Dresden.",
+      "acceptedAnswers": [
+        "Wir fahren nach Dresden."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t39",
+      "tier": "easy",
+      "english": "He lives in Dresden.",
+      "acceptedAnswers": [
+        "Er wohnt in Dresden."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t40",
+      "tier": "easy",
+      "english": "She comes from Stuttgart.",
+      "acceptedAnswers": [
+        "Sie kommt aus Stuttgart."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t41",
+      "tier": "easy",
+      "english": "We are driving to Stuttgart.",
+      "acceptedAnswers": [
+        "Wir fahren nach Stuttgart."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t42",
+      "tier": "easy",
+      "english": "He lives in Stuttgart.",
+      "acceptedAnswers": [
+        "Er wohnt in Stuttgart."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t43",
+      "tier": "easy",
+      "english": "She comes from Mainz.",
+      "acceptedAnswers": [
+        "Sie kommt aus Mainz."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t44",
+      "tier": "easy",
+      "english": "We are driving to Mainz.",
+      "acceptedAnswers": [
+        "Wir fahren nach Mainz."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t45",
+      "tier": "easy",
+      "english": "He lives in Mainz.",
+      "acceptedAnswers": [
+        "Er wohnt in Mainz."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t46",
+      "tier": "easy",
+      "english": "She comes from Basel.",
+      "acceptedAnswers": [
+        "Sie kommt aus Basel."
+      ],
+      "grammarHint": "'aus' + city for origin.",
+      "keyGrammarPoint": "aus + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t47",
+      "tier": "easy",
+      "english": "We are driving to Basel.",
+      "acceptedAnswers": [
+        "Wir fahren nach Basel."
+      ],
+      "grammarHint": "'nach' + city name for destination.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t48",
+      "tier": "easy",
+      "english": "He lives in Basel.",
+      "acceptedAnswers": [
+        "Er wohnt in Basel."
+      ],
+      "grammarHint": "'in' + city for location.",
+      "keyGrammarPoint": "in + city",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-017",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t49",
+      "tier": "easy",
+      "english": "The newspaper is for Anna.",
+      "acceptedAnswers": [
+        "Die Zeitung ist für Anna."
+      ],
+      "grammarHint": "'für' + accusative.",
+      "keyGrammarPoint": "für",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t50",
+      "tier": "easy",
+      "english": "I am speaking with Anna.",
+      "acceptedAnswers": [
+        "Ich spreche mit Anna."
+      ],
+      "grammarHint": "'mit' + dative.",
+      "keyGrammarPoint": "mit",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-004",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t51",
+      "tier": "easy",
+      "english": "This is from Anna.",
+      "acceptedAnswers": [
+        "Das ist von Anna."
+      ],
+      "grammarHint": "'von' takes dative.",
+      "keyGrammarPoint": "von",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t52",
+      "tier": "easy",
+      "english": "Anna is staying with me.",
+      "acceptedAnswers": [
+        "Anna bleibt bei mir."
+      ],
+      "grammarHint": "'bei' + dative pronoun 'mir'.",
+      "keyGrammarPoint": "bei + mir",
+      "requiredVocabIds": [
+        "v-a1-c2-024",
+        "v-a1-c6-005",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t53",
+      "tier": "easy",
+      "english": "Are you coming with Anna?",
+      "acceptedAnswers": [
+        "Kommst du mit Anna?"
+      ],
+      "grammarHint": "'mit' + name.",
+      "keyGrammarPoint": "mit",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-008",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t54",
+      "tier": "easy",
+      "english": "The newspaper is for Paul.",
+      "acceptedAnswers": [
+        "Die Zeitung ist für Paul."
+      ],
+      "grammarHint": "'für' + accusative.",
+      "keyGrammarPoint": "für",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t55",
+      "tier": "easy",
+      "english": "I am speaking with Paul.",
+      "acceptedAnswers": [
+        "Ich spreche mit Paul."
+      ],
+      "grammarHint": "'mit' + dative.",
+      "keyGrammarPoint": "mit",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-004",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t56",
+      "tier": "easy",
+      "english": "This is from Paul.",
+      "acceptedAnswers": [
+        "Das ist von Paul."
+      ],
+      "grammarHint": "'von' takes dative.",
+      "keyGrammarPoint": "von",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t57",
+      "tier": "easy",
+      "english": "Paul is staying with me.",
+      "acceptedAnswers": [
+        "Paul bleibt bei mir."
+      ],
+      "grammarHint": "'bei' + dative pronoun 'mir'.",
+      "keyGrammarPoint": "bei + mir",
+      "requiredVocabIds": [
+        "v-a1-c2-024",
+        "v-a1-c6-005",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t58",
+      "tier": "easy",
+      "english": "Are you coming with Paul?",
+      "acceptedAnswers": [
+        "Kommst du mit Paul?"
+      ],
+      "grammarHint": "'mit' + name.",
+      "keyGrammarPoint": "mit",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-008",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t59",
+      "tier": "easy",
+      "english": "The newspaper is for Lisa.",
+      "acceptedAnswers": [
+        "Die Zeitung ist für Lisa."
+      ],
+      "grammarHint": "'für' + accusative.",
+      "keyGrammarPoint": "für",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t60",
+      "tier": "easy",
+      "english": "I am speaking with Lisa.",
+      "acceptedAnswers": [
+        "Ich spreche mit Lisa."
+      ],
+      "grammarHint": "'mit' + dative.",
+      "keyGrammarPoint": "mit",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-004",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t61",
+      "tier": "easy",
+      "english": "This is from Lisa.",
+      "acceptedAnswers": [
+        "Das ist von Lisa."
+      ],
+      "grammarHint": "'von' takes dative.",
+      "keyGrammarPoint": "von",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t62",
+      "tier": "easy",
+      "english": "Lisa is staying with me.",
+      "acceptedAnswers": [
+        "Lisa bleibt bei mir."
+      ],
+      "grammarHint": "'bei' + dative pronoun 'mir'.",
+      "keyGrammarPoint": "bei + mir",
+      "requiredVocabIds": [
+        "v-a1-c2-024",
+        "v-a1-c6-005",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t63",
+      "tier": "easy",
+      "english": "Are you coming with Lisa?",
+      "acceptedAnswers": [
+        "Kommst du mit Lisa?"
+      ],
+      "grammarHint": "'mit' + name.",
+      "keyGrammarPoint": "mit",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-008",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t64",
+      "tier": "easy",
+      "english": "The newspaper is for Lukas.",
+      "acceptedAnswers": [
+        "Die Zeitung ist für Lukas."
+      ],
+      "grammarHint": "'für' + accusative.",
+      "keyGrammarPoint": "für",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t65",
+      "tier": "easy",
+      "english": "I am speaking with Lukas.",
+      "acceptedAnswers": [
+        "Ich spreche mit Lukas."
+      ],
+      "grammarHint": "'mit' + dative.",
+      "keyGrammarPoint": "mit",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-004",
+        "v-a1-c6-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t66",
+      "tier": "easy",
+      "english": "This is from Lukas.",
+      "acceptedAnswers": [
+        "Das ist von Lukas."
+      ],
+      "grammarHint": "'von' takes dative.",
+      "keyGrammarPoint": "von",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t67",
+      "tier": "easy",
+      "english": "Lukas is staying with me.",
+      "acceptedAnswers": [
+        "Lukas bleibt bei mir."
+      ],
+      "grammarHint": "'bei' + dative pronoun 'mir'.",
+      "keyGrammarPoint": "bei + mir",
+      "requiredVocabIds": [
+        "v-a1-c2-024",
+        "v-a1-c6-005",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t68",
+      "tier": "intermediate",
+      "english": "He is waiting in the city.",
+      "acceptedAnswers": [
+        "Er wartet in der Stadt."
+      ],
+      "grammarHint": "Static location uses dative: 'in der Stadt'.",
+      "keyGrammarPoint": "Two-way prep (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-031",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t69",
+      "tier": "intermediate",
+      "english": "She is walking into the city.",
+      "acceptedAnswers": [
+        "Sie geht in die Stadt."
+      ],
+      "grammarHint": "Movement/direction uses accusative: 'in die Stadt'.",
+      "keyGrammarPoint": "Two-way prep (Akkusativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-041",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t70",
+      "tier": "intermediate",
+      "english": "The child is sitting in the city.",
+      "acceptedAnswers": [
+        "Das Kind sitzt in der Stadt."
+      ],
+      "grammarHint": "Static 'sitzen' requires dative.",
+      "keyGrammarPoint": "sitzen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-027",
+        "v-a1-c6-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t71",
+      "tier": "intermediate",
+      "english": "He is waiting in the village.",
+      "acceptedAnswers": [
+        "Er wartet im Dorf."
+      ],
+      "grammarHint": "Static location uses dative: 'im Dorf'.",
+      "keyGrammarPoint": "Two-way prep (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-031",
+        "v-a1-c6-001",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t72",
+      "tier": "intermediate",
+      "english": "She is walking into the village.",
+      "acceptedAnswers": [
+        "Sie geht ins Dorf."
+      ],
+      "grammarHint": "Movement/direction uses accusative: 'ins Dorf'.",
+      "keyGrammarPoint": "Two-way prep (Akkusativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-041",
+        "v-a1-c6-001",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t73",
+      "tier": "intermediate",
+      "english": "The child is sitting in the village.",
+      "acceptedAnswers": [
+        "Das Kind sitzt im Dorf."
+      ],
+      "grammarHint": "Static 'sitzen' requires dative.",
+      "keyGrammarPoint": "sitzen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-027",
+        "v-a1-c6-001",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t74",
+      "tier": "intermediate",
+      "english": "He is waiting in the hall.",
+      "acceptedAnswers": [
+        "Er wartet in der Halle."
+      ],
+      "grammarHint": "Static location uses dative: 'in der Halle'.",
+      "keyGrammarPoint": "Two-way prep (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-031",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c4-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t75",
+      "tier": "intermediate",
+      "english": "She is walking into the hall.",
+      "acceptedAnswers": [
+        "Sie geht in die Halle."
+      ],
+      "grammarHint": "Movement/direction uses accusative: 'in die Halle'.",
+      "keyGrammarPoint": "Two-way prep (Akkusativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-041",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c4-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t76",
+      "tier": "intermediate",
+      "english": "The child is sitting in the hall.",
+      "acceptedAnswers": [
+        "Das Kind sitzt in der Halle."
+      ],
+      "grammarHint": "Static 'sitzen' requires dative.",
+      "keyGrammarPoint": "sitzen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-027",
+        "v-a1-c6-001",
+        "v-a1-c4-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t77",
+      "tier": "intermediate",
+      "english": "He is waiting in the square.",
+      "acceptedAnswers": [
+        "Er wartet auf dem Platz."
+      ],
+      "grammarHint": "Static location uses dative: 'auf dem Platz'.",
+      "keyGrammarPoint": "Two-way prep (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-031",
+        "v-a1-c6-003",
+        "v-a1-c5-001",
+        "v-a1-c5-041"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t78",
+      "tier": "intermediate",
+      "english": "She is walking into the square.",
+      "acceptedAnswers": [
+        "Sie geht auf den Platz."
+      ],
+      "grammarHint": "Movement/direction uses accusative: 'auf den Platz'.",
+      "keyGrammarPoint": "Two-way prep (Akkusativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-041",
+        "v-a1-c6-003",
+        "v-a1-c5-001",
+        "v-a1-c5-041"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t79",
+      "tier": "intermediate",
+      "english": "The child is sitting on the square.",
+      "acceptedAnswers": [
+        "Das Kind sitzt auf dem Platz."
+      ],
+      "grammarHint": "Static 'sitzen' requires dative.",
+      "keyGrammarPoint": "sitzen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-027",
+        "v-a1-c6-003",
+        "v-a1-c5-041"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t80",
+      "tier": "intermediate",
+      "english": "He is waiting in the street.",
+      "acceptedAnswers": [
+        "Er wartet auf der Straße."
+      ],
+      "grammarHint": "Static location uses dative: 'auf der Straße'.",
+      "keyGrammarPoint": "Two-way prep (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-031",
+        "v-a1-c6-003",
+        "v-a1-c5-001",
+        "v-a1-c5-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t81",
+      "tier": "intermediate",
+      "english": "She is walking into the street.",
+      "acceptedAnswers": [
+        "Sie geht auf die Straße."
+      ],
+      "grammarHint": "Movement/direction uses accusative: 'auf die Straße'.",
+      "keyGrammarPoint": "Two-way prep (Akkusativ)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-041",
+        "v-a1-c6-003",
+        "v-a1-c5-001",
+        "v-a1-c5-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t82",
+      "tier": "intermediate",
+      "english": "The child is sitting on the street.",
+      "acceptedAnswers": [
+        "Das Kind sitzt auf der Straße."
+      ],
+      "grammarHint": "Static 'sitzen' requires dative.",
+      "keyGrammarPoint": "sitzen + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-027",
+        "v-a1-c6-003",
+        "v-a1-c5-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t83",
+      "tier": "intermediate",
+      "english": "I am going with the man.",
+      "acceptedAnswers": [
+        "Ich gehe mit dem Mann."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t84",
+      "tier": "intermediate",
+      "english": "This is for the man.",
+      "acceptedAnswers": [
+        "Das ist für den Mann."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t85",
+      "tier": "intermediate",
+      "english": "I have no time without the man.",
+      "acceptedAnswers": [
+        "Ohne den Mann habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t86",
+      "tier": "intermediate",
+      "english": "They are talking about the man.",
+      "acceptedAnswers": [
+        "Sie sprechen über den Mann."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t87",
+      "tier": "intermediate",
+      "english": "I am going with the woman.",
+      "acceptedAnswers": [
+        "Ich gehe mit der Frau."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t88",
+      "tier": "intermediate",
+      "english": "This is for the woman.",
+      "acceptedAnswers": [
+        "Das ist für die Frau."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t89",
+      "tier": "intermediate",
+      "english": "I have no time without the woman.",
+      "acceptedAnswers": [
+        "Ohne die Frau habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t90",
+      "tier": "intermediate",
+      "english": "They are talking about the woman.",
+      "acceptedAnswers": [
+        "Sie sprechen über die Frau."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t91",
+      "tier": "intermediate",
+      "english": "I am going with the child.",
+      "acceptedAnswers": [
+        "Ich gehe mit dem Kind."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t92",
+      "tier": "intermediate",
+      "english": "This is for the child.",
+      "acceptedAnswers": [
+        "Das ist für das Kind."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t93",
+      "tier": "intermediate",
+      "english": "I have no time without the child.",
+      "acceptedAnswers": [
+        "Ohne das Kind habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t94",
+      "tier": "intermediate",
+      "english": "They are talking about the child.",
+      "acceptedAnswers": [
+        "Sie sprechen über das Kind."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t95",
+      "tier": "intermediate",
+      "english": "I am going with the lady.",
+      "acceptedAnswers": [
+        "Ich gehe mit der Dame."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-025"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t96",
+      "tier": "intermediate",
+      "english": "This is for the lady.",
+      "acceptedAnswers": [
+        "Das ist für die Dame."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-025"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t97",
+      "tier": "intermediate",
+      "english": "I have no time without the lady.",
+      "acceptedAnswers": [
+        "Ohne die Dame habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-025",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t98",
+      "tier": "intermediate",
+      "english": "They are talking about the lady.",
+      "acceptedAnswers": [
+        "Sie sprechen über die Dame."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-025"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t99",
+      "tier": "intermediate",
+      "english": "I am going with the people.",
+      "acceptedAnswers": [
+        "Ich gehe mit den Leuten."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-023"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t100",
+      "tier": "intermediate",
+      "english": "This is for the people.",
+      "acceptedAnswers": [
+        "Das ist für die Leute."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-023"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t101",
+      "tier": "intermediate",
+      "english": "I have no time without the people.",
+      "acceptedAnswers": [
+        "Ohne die Leute habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-023",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t102",
+      "tier": "intermediate",
+      "english": "They are talking about the people.",
+      "acceptedAnswers": [
+        "Sie sprechen über die Leute."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-023"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t103",
+      "tier": "intermediate",
+      "english": "I am going with the city.",
+      "acceptedAnswers": [
+        "Ich gehe mit der Stadt."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t104",
+      "tier": "intermediate",
+      "english": "This is for the city.",
+      "acceptedAnswers": [
+        "Das ist für die Stadt."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t105",
+      "tier": "intermediate",
+      "english": "We are walking through the city.",
+      "acceptedAnswers": [
+        "Wir gehen durch die Stadt."
+      ],
+      "grammarHint": "'durch' always requires accusative.",
+      "keyGrammarPoint": "durch + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-041",
+        "v-a1-c6-020",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t106",
+      "tier": "intermediate",
+      "english": "I have no time without the city.",
+      "acceptedAnswers": [
+        "Ohne die Stadt habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t107",
+      "tier": "intermediate",
+      "english": "They are talking about the city.",
+      "acceptedAnswers": [
+        "Sie sprechen über die Stadt."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t108",
+      "tier": "intermediate",
+      "english": "I am going with the book.",
+      "acceptedAnswers": [
+        "Ich gehe mit dem Buch."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t109",
+      "tier": "intermediate",
+      "english": "This is for the book.",
+      "acceptedAnswers": [
+        "Das ist für das Buch."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t110",
+      "tier": "intermediate",
+      "english": "I have no time without the book.",
+      "acceptedAnswers": [
+        "Ohne das Buch habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t111",
+      "tier": "intermediate",
+      "english": "They are talking about the book.",
+      "acceptedAnswers": [
+        "Sie sprechen über das Buch."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t112",
+      "tier": "intermediate",
+      "english": "I am going with the plan.",
+      "acceptedAnswers": [
+        "Ich gehe mit dem Plan."
+      ],
+      "grammarHint": "'mit' always requires dative.",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-041",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-043"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t113",
+      "tier": "intermediate",
+      "english": "This is for the plan.",
+      "acceptedAnswers": [
+        "Das ist für den Plan."
+      ],
+      "grammarHint": "'für' always requires accusative.",
+      "keyGrammarPoint": "für + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c6-010",
+        "v-a1-c5-043"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t114",
+      "tier": "intermediate",
+      "english": "I have no time without the plan.",
+      "acceptedAnswers": [
+        "Ohne den Plan habe ich keine Zeit."
+      ],
+      "grammarHint": "'ohne' + accusative; inverted verb in pos 2.",
+      "keyGrammarPoint": "ohne + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t115",
+      "tier": "intermediate",
+      "english": "They are talking about the plan.",
+      "acceptedAnswers": [
+        "Sie sprechen über den Plan."
+      ],
+      "grammarHint": "'sprechen über' takes accusative.",
+      "keyGrammarPoint": "über + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c6-013",
+        "v-a1-c5-001",
+        "v-a1-c5-043"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t116",
+      "tier": "intermediate",
+      "english": "At the moment I have no time.",
+      "acceptedAnswers": [
+        "Im Moment habe ich keine Zeit."
+      ],
+      "grammarHint": "Time phrase in pos 1 pushes verb 'habe' to pos 2.",
+      "keyGrammarPoint": "Inversion: Im Moment",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c6-041",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c5-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t117",
+      "tier": "intermediate",
+      "english": "From the evening on, he stays.",
+      "acceptedAnswers": [
+        "Ab dem Abend bleibt er."
+      ],
+      "grammarHint": "'ab' marks a starting point.",
+      "keyGrammarPoint": "Preposition: ab",
+      "requiredVocabIds": [
+        "v-a1-c6-021",
+        "v-a1-c5-001",
+        "v-a1-c6-037",
+        "v-a1-c2-024",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t118",
+      "tier": "intermediate",
+      "english": "Until the evening, we wait.",
+      "acceptedAnswers": [
+        "Bis zum Abend warten wir."
+      ],
+      "grammarHint": "'bis zu + dem' -> 'bis zum'.",
+      "keyGrammarPoint": "bis zum Abend",
+      "requiredVocabIds": [
+        "v-a1-c6-018",
+        "v-a1-c6-009",
+        "v-a1-c6-037",
+        "v-a1-c3-031",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t119",
+      "tier": "intermediate",
+      "english": "He has been waiting since the evening. (Since evening he waits.)",
+      "acceptedAnswers": [
+        "Seit dem Abend wartet er."
+      ],
+      "grammarHint": "'seit' always takes dative.",
+      "keyGrammarPoint": "seit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c6-019",
+        "v-a1-c5-001",
+        "v-a1-c6-037",
+        "v-a1-c3-031",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t120",
+      "tier": "intermediate",
+      "english": "He lays the book under the newspaper.",
+      "acceptedAnswers": [
+        "Er legt das Buch unter die Zeitung."
+      ],
+      "grammarHint": "'legen' (movement) + 'unter' -> accusative.",
+      "keyGrammarPoint": "unter + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-028",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c6-014"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t121",
+      "tier": "intermediate",
+      "english": "The book lies under the newspaper.",
+      "acceptedAnswers": [
+        "Das Buch liegt unter der Zeitung."
+      ],
+      "grammarHint": "'liegen' (location) + 'unter' -> dative.",
+      "keyGrammarPoint": "unter + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-025",
+        "v-a1-c6-014",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t122",
+      "tier": "intermediate",
+      "english": "She stands in front of the hall.",
+      "acceptedAnswers": [
+        "Sie steht vor der Halle."
+      ],
+      "grammarHint": "Static 'stehen vor' takes dative.",
+      "keyGrammarPoint": "vor + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-026",
+        "v-a1-c6-015",
+        "v-a1-c5-001",
+        "v-a1-c4-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t123",
+      "tier": "intermediate",
+      "english": "She walks in front of the hall.",
+      "acceptedAnswers": [
+        "Sie geht vor die Halle."
+      ],
+      "grammarHint": "Movement 'gehen vor' takes accusative.",
+      "keyGrammarPoint": "vor + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-041",
+        "v-a1-c6-015",
+        "v-a1-c5-001",
+        "v-a1-c4-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t124",
+      "tier": "intermediate",
+      "english": "Beside it stands a sign.",
+      "acceptedAnswers": [
+        "Daneben steht ein Schild."
+      ],
+      "grammarHint": "'daneben' = beside it (inversion!).",
+      "keyGrammarPoint": "daneben",
+      "requiredVocabIds": [
+        "v-a1-c6-022",
+        "v-a1-c2-026",
+        "v-a1-c4-019",
+        "v-a1-c4-041"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t125",
+      "tier": "intermediate",
+      "english": "Upstairs sits the child, downstairs sits the man.",
+      "acceptedAnswers": [
+        "Oben sitzt das Kind, unten sitzt der Mann."
+      ],
+      "grammarHint": "Adverbs 'oben' and 'unten' trigger V2.",
+      "keyGrammarPoint": "oben / unten",
+      "requiredVocabIds": [
+        "v-a1-c6-028",
+        "v-a1-c2-027",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c6-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t126",
+      "tier": "intermediate",
+      "english": "Back there is the counter.",
+      "acceptedAnswers": [
+        "Hinten ist der Schalter."
+      ],
+      "grammarHint": "'hinten' = at the back.",
+      "keyGrammarPoint": "hinten",
+      "requiredVocabIds": [
+        "v-a1-c6-030",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c3-041"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t127",
+      "tier": "intermediate",
+      "english": "She is coming back.",
+      "acceptedAnswers": [
+        "Sie kommt zurück."
+      ],
+      "grammarHint": "'zurück' = back.",
+      "keyGrammarPoint": "zurück",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-040",
+        "v-a1-c6-035"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t128",
+      "tier": "intermediate",
+      "english": "He walks against the sign.",
+      "acceptedAnswers": [
+        "Er läuft gegen das Schild."
+      ],
+      "grammarHint": "'gegen' always takes accusative.",
+      "keyGrammarPoint": "gegen + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-023",
+        "v-a1-c6-017",
+        "v-a1-c5-001",
+        "v-a1-c4-041"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t129",
+      "tier": "intermediate",
+      "english": "The book is on the table? No—on the newspaper!",
+      "acceptedAnswers": [
+        "Das Buch liegt auf der Zeitung."
+      ],
+      "grammarHint": "'auf' + dative (static location).",
+      "keyGrammarPoint": "auf + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-025",
+        "v-a1-c6-003",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t130",
+      "tier": "intermediate",
+      "english": "She lays the book onto the newspaper.",
+      "acceptedAnswers": [
+        "Sie legt das Buch auf die Zeitung."
+      ],
+      "grammarHint": "'auf' + accusative (movement).",
+      "keyGrammarPoint": "auf + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-028",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c6-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t131",
+      "tier": "intermediate",
+      "english": "We are going to the gentleman.",
+      "acceptedAnswers": [
+        "Wir gehen zu dem Herrn."
+      ],
+      "grammarHint": "Weak noun 'der Herr' adds '-n' in dative: 'dem Herrn'.",
+      "keyGrammarPoint": "zu + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-041",
+        "v-a1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t132",
+      "tier": "intermediate",
+      "english": "He is coming from the village.",
+      "acceptedAnswers": [
+        "Er kommt aus dem Dorf."
+      ],
+      "grammarHint": "'aus dem Dorf' (neuter dative).",
+      "keyGrammarPoint": "aus + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-040",
+        "v-a1-c6-004",
+        "v-a1-c5-001",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t133",
+      "tier": "intermediate",
+      "english": "With the lady we speak clearly.",
+      "acceptedAnswers": [
+        "Mit der Dame sprechen wir klar."
+      ],
+      "grammarHint": "'mit der Dame' (dative feminine).",
+      "keyGrammarPoint": "mit + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-025",
+        "v-a1-c2-004",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t134",
+      "tier": "intermediate",
+      "english": "Are you driving through the village? (formal)",
+      "acceptedAnswers": [
+        "Fahren Sie durch das Dorf?"
+      ],
+      "grammarHint": "'durch' always takes accusative.",
+      "keyGrammarPoint": "durch + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-003",
+        "v-a1-c6-020",
+        "v-a1-c5-001",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t135",
+      "tier": "hard",
+      "english": "Go straight ahead, left is the counter! (formal)",
+      "acceptedAnswers": [
+        "Gehen Sie geradeaus, links ist der Schalter!"
+      ],
+      "grammarHint": "Imperative + V2 location clause.",
+      "keyGrammarPoint": "Directions + V2",
+      "requiredVocabIds": [
+        "v-a1-c1-041",
+        "v-a1-c1-003",
+        "v-a1-c6-033",
+        "v-a1-c6-031",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t136",
+      "tier": "hard",
+      "english": "With my child I am driving from Berlin to Munich.",
+      "acceptedAnswers": [
+        "Mit meinem Kind fahre ich von Berlin nach München."
+      ],
+      "grammarHint": "'mit meinem Kind' (Dat), 'von ... nach' for travel.",
+      "keyGrammarPoint": "mit / von / nach",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-007",
+        "v-a1-c5-019",
+        "v-a1-c2-007",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t137",
+      "tier": "hard",
+      "english": "In the evening we must go into the city.",
+      "acceptedAnswers": [
+        "Am Abend müssen wir in die Stadt gehen."
+      ],
+      "grammarHint": "Time in pos 1 -> verb pos 2 -> direction Akk -> infinitive end.",
+      "keyGrammarPoint": "TeKaMoLo + in die",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c3-002",
+        "v-a1-c1-005",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t138",
+      "tier": "hard",
+      "english": "Since the evening Anna has been waiting at the counter. (waits at the counter)",
+      "acceptedAnswers": [
+        "Seit dem Abend wartet Anna am Schalter."
+      ],
+      "grammarHint": "'seit' + dative; 'am' = an dem.",
+      "keyGrammarPoint": "seit + am",
+      "requiredVocabIds": [
+        "v-a1-c6-019",
+        "v-a1-c5-001",
+        "v-a1-c6-037",
+        "v-a1-c3-031",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t139",
+      "tier": "hard",
+      "english": "Paul lays the newspaper under the book.",
+      "acceptedAnswers": [
+        "Paul legt die Zeitung unter das Buch."
+      ],
+      "grammarHint": "Transitive 'legen' takes accusative.",
+      "keyGrammarPoint": "legen + Akk",
+      "requiredVocabIds": [
+        "v-a1-c2-028",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c6-014",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t140",
+      "tier": "hard",
+      "english": "The newspaper lies under the book.",
+      "acceptedAnswers": [
+        "Die Zeitung liegt unter dem Buch."
+      ],
+      "grammarHint": "Intransitive 'liegen' takes dative.",
+      "keyGrammarPoint": "liegen + Dat",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c2-025",
+        "v-a1-c6-014",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t141",
+      "tier": "hard",
+      "english": "Without a plan you cannot find the place! (sg. inf.)",
+      "acceptedAnswers": [
+        "Ohne einen Plan kannst du den Platz nicht finden!"
+      ],
+      "grammarHint": "'ohne' + Akk ('einen Plan') + V2 modal.",
+      "keyGrammarPoint": "ohne + modal",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-002",
+        "v-a1-c5-043",
+        "v-a1-c3-001",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t142",
+      "tier": "hard",
+      "english": "From the village we go by—with the gentleman to the hall.",
+      "acceptedAnswers": [
+        "Aus dem Dorf gehen wir mit dem Herrn zur Halle."
+      ],
+      "grammarHint": "'aus dem', 'mit dem Herrn', 'zur'.",
+      "keyGrammarPoint": "Multiple dative preps",
+      "requiredVocabIds": [
+        "v-a1-c6-004",
+        "v-a1-c5-001",
+        "v-a1-c5-039",
+        "v-a1-c1-041",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t143",
+      "tier": "hard",
+      "english": "Excuse me, are you waiting outside in front of the hall? (formal)",
+      "acceptedAnswers": [
+        "Entschuldigung, warten Sie draußen vor der Halle?"
+      ],
+      "grammarHint": "Dative 'vor der Halle' for waiting position.",
+      "keyGrammarPoint": "draußen vor der",
+      "requiredVocabIds": [
+        "v-a1-c1-023",
+        "v-a1-c3-031",
+        "v-a1-c1-003",
+        "v-a1-c6-034",
+        "v-a1-c6-015"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t144",
+      "tier": "hard",
+      "english": "Against my plan, he is flying to Vienna in the evening.",
+      "acceptedAnswers": [
+        "Gegen meinen Plan fliegt er am Abend nach Wien."
+      ],
+      "grammarHint": "'gegen meinen Plan' (Akk) in pos 1.",
+      "keyGrammarPoint": "gegen + Akk + V2",
+      "requiredVocabIds": [
+        "v-a1-c6-017",
+        "v-a1-c5-007",
+        "v-a1-c5-043",
+        "v-a1-c4-007",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t145",
+      "tier": "hard",
+      "english": "For my child I am buying this book in the city.",
+      "acceptedAnswers": [
+        "Für mein Kind kaufe ich dieses Buch in der Stadt."
+      ],
+      "grammarHint": "'für' (Akk) in pos 1, 'in der Stadt' (Dat).",
+      "keyGrammarPoint": "für + in der Stadt",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c5-007",
+        "v-a1-c5-019",
+        "v-a1-c3-022",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t146",
+      "tier": "hard",
+      "english": "He speaks with the woman at the counter.",
+      "acceptedAnswers": [
+        "Er spricht mit der Frau am Schalter."
+      ],
+      "grammarHint": "Both 'mit der Frau' and 'am Schalter' are dative.",
+      "keyGrammarPoint": "mit + am",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-004",
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t147",
+      "tier": "hard",
+      "english": "Between the books lies my newspaper.",
+      "acceptedAnswers": [
+        "Zwischen den Büchern liegt meine Zeitung."
+      ],
+      "grammarHint": "Dative plural adds '-n': den Büchern.",
+      "keyGrammarPoint": "zwischen + Dativ Plural",
+      "requiredVocabIds": [
+        "v-a1-c6-016",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-025",
+        "v-a1-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t148",
+      "tier": "hard",
+      "english": "We are driving from Berlin to Hamburg.",
+      "acceptedAnswers": [
+        "Wir fahren von Berlin nach Hamburg."
+      ],
+      "grammarHint": "'von ... nach ...' for cities.",
+      "keyGrammarPoint": "von ... nach",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-008",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t149",
+      "tier": "hard",
+      "english": "He is flying from Berlin to Hamburg in the evening.",
+      "acceptedAnswers": [
+        "Er fliegt am Abend von Berlin nach Hamburg."
+      ],
+      "grammarHint": "Time ('am Abend') before place.",
+      "keyGrammarPoint": "Time before Place",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c4-007",
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t150",
+      "tier": "hard",
+      "english": "With our child we are staying in Berlin until the evening.",
+      "acceptedAnswers": [
+        "Mit unserem Kind bleiben wir bis zum Abend in Berlin."
+      ],
+      "grammarHint": "'mit unserem Kind' (Dat) + 'bis zum Abend'.",
+      "keyGrammarPoint": "mit + bis zum",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-009",
+        "v-a1-c5-019",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t151",
+      "tier": "hard",
+      "english": "Does she come from Berlin? No, she lives in Hamburg right now.",
+      "acceptedAnswers": [
+        "Kommt sie aus Berlin? Nein, sie wohnt im Moment in Hamburg."
+      ],
+      "grammarHint": "Contrast origin ('aus') and current home ('in').",
+      "keyGrammarPoint": "aus vs in",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-003",
+        "v-a1-c6-004",
+        "v-a1-c1-016",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t152",
+      "tier": "hard",
+      "english": "For Anna I am bringing this book from Berlin to Hamburg.",
+      "acceptedAnswers": [
+        "Für Anna bringe ich dieses Buch von Berlin nach Hamburg."
+      ],
+      "grammarHint": "'für' (Akk) in pos 1 -> V2.",
+      "keyGrammarPoint": "für + von + nach",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c3-020",
+        "v-a1-c1-001",
+        "v-a1-c5-011",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t153",
+      "tier": "hard",
+      "english": "You can go from Berlin to Hamburg without him. (formal)",
+      "acceptedAnswers": [
+        "Sie können ohne ihn von Berlin nach Hamburg fahren."
+      ],
+      "grammarHint": "'ohne ihn' (Akk) inside modal bracket.",
+      "keyGrammarPoint": "ohne + Modal bracket",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c6-011",
+        "v-a1-c1-002",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t154",
+      "tier": "hard",
+      "english": "Since the night he has been waiting—he waits in Berlin for Lukas.",
+      "acceptedAnswers": [
+        "Seit der Nacht wartet er in Berlin auf Lukas."
+      ],
+      "grammarHint": "'warten auf + Akk', 'seit der Nacht' (Dat).",
+      "keyGrammarPoint": "warten auf + seit",
+      "requiredVocabIds": [
+        "v-a1-c6-019",
+        "v-a1-c5-001",
+        "v-a1-c6-038",
+        "v-a1-c3-031",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t155",
+      "tier": "hard",
+      "english": "Go out of the hall, please, right is the square! (formal)",
+      "acceptedAnswers": [
+        "Gehen Sie bitte aus der Halle, rechts ist der Platz!"
+      ],
+      "grammarHint": "'aus der Halle' (Dat) + V2.",
+      "keyGrammarPoint": "aus + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c1-041",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c6-004",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t156",
+      "tier": "hard",
+      "english": "Please lay the book in front of the child! (sg. inf.)",
+      "acceptedAnswers": [
+        "Leg das Buch vor das Kind!"
+      ],
+      "grammarHint": "'legen' = movement -> 'vor das Kind' (Akk).",
+      "keyGrammarPoint": "vor + Akkusativ",
+      "requiredVocabIds": [
+        "v-a1-c2-028",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c6-015",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t157",
+      "tier": "hard",
+      "english": "The child sits in front of the machine.",
+      "acceptedAnswers": [
+        "Das Kind sitzt vor dem Automaten."
+      ],
+      "grammarHint": "'sitzen' = static -> 'vor dem Automaten' (Dat).",
+      "keyGrammarPoint": "vor + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-027",
+        "v-a1-c6-015",
+        "v-a1-c3-042"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t158",
+      "tier": "hard",
+      "english": "Turn off the machine, we are going to Berlin!",
+      "acceptedAnswers": [
+        "Mach den Automaten aus, wir fahren nach Berlin!"
+      ],
+      "grammarHint": "Weak noun 'der Automat' -> Akk 'den Automaten'.",
+      "keyGrammarPoint": "ausmachen + nach",
+      "requiredVocabIds": [
+        "v-a1-c1-042",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c6-004",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t159",
+      "tier": "hard",
+      "english": "With the children we are driving to Berlin, without Anna.",
+      "acceptedAnswers": [
+        "Mit den Kindern fahren wir nach Berlin, ohne Anna."
+      ],
+      "grammarHint": "Dative plural 'den Kindern' adds '-n'.",
+      "keyGrammarPoint": "Dativ Plural",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-007",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t160",
+      "tier": "hard",
+      "english": "At the counter in Hamburg a gentleman is waiting for you. (formal)",
+      "acceptedAnswers": [
+        "Am Schalter in Hamburg wartet ein Herr auf Sie."
+      ],
+      "grammarHint": "'am Schalter' + 'auf Sie' (Akk).",
+      "keyGrammarPoint": "am + warten auf",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c3-041",
+        "v-a1-c6-001",
+        "v-a1-c3-031",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t161",
+      "tier": "hard",
+      "english": "In Berlin I live at a woman's place in the city.",
+      "acceptedAnswers": [
+        "In Berlin wohne ich bei einer Frau in der Stadt."
+      ],
+      "grammarHint": "'bei einer Frau' (dative feminine).",
+      "keyGrammarPoint": "bei einer Frau",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c1-001",
+        "v-a1-c6-005",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t162",
+      "tier": "hard",
+      "english": "We are driving from München to Wien.",
+      "acceptedAnswers": [
+        "Wir fahren von München nach Wien."
+      ],
+      "grammarHint": "'von ... nach ...' for cities.",
+      "keyGrammarPoint": "von ... nach",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-008",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t163",
+      "tier": "hard",
+      "english": "He is flying from München to Wien in the evening.",
+      "acceptedAnswers": [
+        "Er fliegt am Abend von München nach Wien."
+      ],
+      "grammarHint": "Time ('am Abend') before place.",
+      "keyGrammarPoint": "Time before Place",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c4-007",
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t164",
+      "tier": "hard",
+      "english": "With our child we are staying in München until the evening.",
+      "acceptedAnswers": [
+        "Mit unserem Kind bleiben wir bis zum Abend in München."
+      ],
+      "grammarHint": "'mit unserem Kind' (Dat) + 'bis zum Abend'.",
+      "keyGrammarPoint": "mit + bis zum",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-009",
+        "v-a1-c5-019",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t165",
+      "tier": "hard",
+      "english": "Does she come from München? No, she lives in Wien right now.",
+      "acceptedAnswers": [
+        "Kommt sie aus München? Nein, sie wohnt im Moment in Wien."
+      ],
+      "grammarHint": "Contrast origin ('aus') and current home ('in').",
+      "keyGrammarPoint": "aus vs in",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-003",
+        "v-a1-c6-004",
+        "v-a1-c1-016",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t166",
+      "tier": "hard",
+      "english": "For Anna I am bringing this book from München to Wien.",
+      "acceptedAnswers": [
+        "Für Anna bringe ich dieses Buch von München nach Wien."
+      ],
+      "grammarHint": "'für' (Akk) in pos 1 -> V2.",
+      "keyGrammarPoint": "für + von + nach",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c3-020",
+        "v-a1-c1-001",
+        "v-a1-c5-011",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t167",
+      "tier": "hard",
+      "english": "You can go from München to Wien without him. (formal)",
+      "acceptedAnswers": [
+        "Sie können ohne ihn von München nach Wien fahren."
+      ],
+      "grammarHint": "'ohne ihn' (Akk) inside modal bracket.",
+      "keyGrammarPoint": "ohne + Modal bracket",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c6-011",
+        "v-a1-c1-002",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t168",
+      "tier": "hard",
+      "english": "Since the night he has been waiting—he waits in München for Lukas.",
+      "acceptedAnswers": [
+        "Seit der Nacht wartet er in München auf Lukas."
+      ],
+      "grammarHint": "'warten auf + Akk', 'seit der Nacht' (Dat).",
+      "keyGrammarPoint": "warten auf + seit",
+      "requiredVocabIds": [
+        "v-a1-c6-019",
+        "v-a1-c5-001",
+        "v-a1-c6-038",
+        "v-a1-c3-031",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t169",
+      "tier": "hard",
+      "english": "Turn off the machine, we are going to München!",
+      "acceptedAnswers": [
+        "Mach den Automaten aus, wir fahren nach München!"
+      ],
+      "grammarHint": "Weak noun 'der Automat' -> Akk 'den Automaten'.",
+      "keyGrammarPoint": "ausmachen + nach",
+      "requiredVocabIds": [
+        "v-a1-c1-042",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c6-004",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t170",
+      "tier": "hard",
+      "english": "With the children we are driving to München, without Anna.",
+      "acceptedAnswers": [
+        "Mit den Kindern fahren wir nach München, ohne Anna."
+      ],
+      "grammarHint": "Dative plural 'den Kindern' adds '-n'.",
+      "keyGrammarPoint": "Dativ Plural",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-007",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t171",
+      "tier": "hard",
+      "english": "At the counter in Wien a gentleman is waiting for you. (formal)",
+      "acceptedAnswers": [
+        "Am Schalter in Wien wartet ein Herr auf Sie."
+      ],
+      "grammarHint": "'am Schalter' + 'auf Sie' (Akk).",
+      "keyGrammarPoint": "am + warten auf",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c3-041",
+        "v-a1-c6-001",
+        "v-a1-c3-031",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t172",
+      "tier": "hard",
+      "english": "In München I live at a woman's place in the city.",
+      "acceptedAnswers": [
+        "In München wohne ich bei einer Frau in der Stadt."
+      ],
+      "grammarHint": "'bei einer Frau' (dative feminine).",
+      "keyGrammarPoint": "bei einer Frau",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c1-001",
+        "v-a1-c6-005",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t173",
+      "tier": "hard",
+      "english": "We are driving from Köln to Frankfurt.",
+      "acceptedAnswers": [
+        "Wir fahren von Köln nach Frankfurt."
+      ],
+      "grammarHint": "'von ... nach ...' for cities.",
+      "keyGrammarPoint": "von ... nach",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-008",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t174",
+      "tier": "hard",
+      "english": "He is flying from Köln to Frankfurt in the evening.",
+      "acceptedAnswers": [
+        "Er fliegt am Abend von Köln nach Frankfurt."
+      ],
+      "grammarHint": "Time ('am Abend') before place.",
+      "keyGrammarPoint": "Time before Place",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c4-007",
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t175",
+      "tier": "hard",
+      "english": "With our child we are staying in Köln until the evening.",
+      "acceptedAnswers": [
+        "Mit unserem Kind bleiben wir bis zum Abend in Köln."
+      ],
+      "grammarHint": "'mit unserem Kind' (Dat) + 'bis zum Abend'.",
+      "keyGrammarPoint": "mit + bis zum",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-009",
+        "v-a1-c5-019",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t176",
+      "tier": "hard",
+      "english": "Does she come from Köln? No, she lives in Frankfurt right now.",
+      "acceptedAnswers": [
+        "Kommt sie aus Köln? Nein, sie wohnt im Moment in Frankfurt."
+      ],
+      "grammarHint": "Contrast origin ('aus') and current home ('in').",
+      "keyGrammarPoint": "aus vs in",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-003",
+        "v-a1-c6-004",
+        "v-a1-c1-016",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t177",
+      "tier": "hard",
+      "english": "For Anna I am bringing this book from Köln to Frankfurt.",
+      "acceptedAnswers": [
+        "Für Anna bringe ich dieses Buch von Köln nach Frankfurt."
+      ],
+      "grammarHint": "'für' (Akk) in pos 1 -> V2.",
+      "keyGrammarPoint": "für + von + nach",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c3-020",
+        "v-a1-c1-001",
+        "v-a1-c5-011",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t178",
+      "tier": "hard",
+      "english": "You can go from Köln to Frankfurt without him. (formal)",
+      "acceptedAnswers": [
+        "Sie können ohne ihn von Köln nach Frankfurt fahren."
+      ],
+      "grammarHint": "'ohne ihn' (Akk) inside modal bracket.",
+      "keyGrammarPoint": "ohne + Modal bracket",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c6-011",
+        "v-a1-c1-002",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t179",
+      "tier": "hard",
+      "english": "Since the night he has been waiting—he waits in Köln for Lukas.",
+      "acceptedAnswers": [
+        "Seit der Nacht wartet er in Köln auf Lukas."
+      ],
+      "grammarHint": "'warten auf + Akk', 'seit der Nacht' (Dat).",
+      "keyGrammarPoint": "warten auf + seit",
+      "requiredVocabIds": [
+        "v-a1-c6-019",
+        "v-a1-c5-001",
+        "v-a1-c6-038",
+        "v-a1-c3-031",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t180",
+      "tier": "hard",
+      "english": "Turn off the machine, we are going to Köln!",
+      "acceptedAnswers": [
+        "Mach den Automaten aus, wir fahren nach Köln!"
+      ],
+      "grammarHint": "Weak noun 'der Automat' -> Akk 'den Automaten'.",
+      "keyGrammarPoint": "ausmachen + nach",
+      "requiredVocabIds": [
+        "v-a1-c1-042",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c6-004",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t181",
+      "tier": "hard",
+      "english": "With the children we are driving to Köln, without Anna.",
+      "acceptedAnswers": [
+        "Mit den Kindern fahren wir nach Köln, ohne Anna."
+      ],
+      "grammarHint": "Dative plural 'den Kindern' adds '-n'.",
+      "keyGrammarPoint": "Dativ Plural",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-007",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t182",
+      "tier": "hard",
+      "english": "At the counter in Frankfurt a gentleman is waiting for you. (formal)",
+      "acceptedAnswers": [
+        "Am Schalter in Frankfurt wartet ein Herr auf Sie."
+      ],
+      "grammarHint": "'am Schalter' + 'auf Sie' (Akk).",
+      "keyGrammarPoint": "am + warten auf",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c3-041",
+        "v-a1-c6-001",
+        "v-a1-c3-031",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t183",
+      "tier": "hard",
+      "english": "In Köln I live at a woman's place in the city.",
+      "acceptedAnswers": [
+        "In Köln wohne ich bei einer Frau in der Stadt."
+      ],
+      "grammarHint": "'bei einer Frau' (dative feminine).",
+      "keyGrammarPoint": "bei einer Frau",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c1-001",
+        "v-a1-c6-005",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t184",
+      "tier": "hard",
+      "english": "We are driving from Dresden to Stuttgart.",
+      "acceptedAnswers": [
+        "Wir fahren von Dresden nach Stuttgart."
+      ],
+      "grammarHint": "'von ... nach ...' for cities.",
+      "keyGrammarPoint": "von ... nach",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-008",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t185",
+      "tier": "hard",
+      "english": "He is flying from Dresden to Stuttgart in the evening.",
+      "acceptedAnswers": [
+        "Er fliegt am Abend von Dresden nach Stuttgart."
+      ],
+      "grammarHint": "Time ('am Abend') before place.",
+      "keyGrammarPoint": "Time before Place",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c4-007",
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t186",
+      "tier": "hard",
+      "english": "With our child we are staying in Dresden until the evening.",
+      "acceptedAnswers": [
+        "Mit unserem Kind bleiben wir bis zum Abend in Dresden."
+      ],
+      "grammarHint": "'mit unserem Kind' (Dat) + 'bis zum Abend'.",
+      "keyGrammarPoint": "mit + bis zum",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-009",
+        "v-a1-c5-019",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t187",
+      "tier": "hard",
+      "english": "Does she come from Dresden? No, she lives in Stuttgart right now.",
+      "acceptedAnswers": [
+        "Kommt sie aus Dresden? Nein, sie wohnt im Moment in Stuttgart."
+      ],
+      "grammarHint": "Contrast origin ('aus') and current home ('in').",
+      "keyGrammarPoint": "aus vs in",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-003",
+        "v-a1-c6-004",
+        "v-a1-c1-016",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t188",
+      "tier": "hard",
+      "english": "For Anna I am bringing this book from Dresden to Stuttgart.",
+      "acceptedAnswers": [
+        "Für Anna bringe ich dieses Buch von Dresden nach Stuttgart."
+      ],
+      "grammarHint": "'für' (Akk) in pos 1 -> V2.",
+      "keyGrammarPoint": "für + von + nach",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c3-020",
+        "v-a1-c1-001",
+        "v-a1-c5-011",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t189",
+      "tier": "hard",
+      "english": "You can go from Dresden to Stuttgart without him. (formal)",
+      "acceptedAnswers": [
+        "Sie können ohne ihn von Dresden nach Stuttgart fahren."
+      ],
+      "grammarHint": "'ohne ihn' (Akk) inside modal bracket.",
+      "keyGrammarPoint": "ohne + Modal bracket",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c6-011",
+        "v-a1-c1-002",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t190",
+      "tier": "hard",
+      "english": "Since the night he has been waiting—he waits in Dresden for Lukas.",
+      "acceptedAnswers": [
+        "Seit der Nacht wartet er in Dresden auf Lukas."
+      ],
+      "grammarHint": "'warten auf + Akk', 'seit der Nacht' (Dat).",
+      "keyGrammarPoint": "warten auf + seit",
+      "requiredVocabIds": [
+        "v-a1-c6-019",
+        "v-a1-c5-001",
+        "v-a1-c6-038",
+        "v-a1-c3-031",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t191",
+      "tier": "hard",
+      "english": "Turn off the machine, we are going to Dresden!",
+      "acceptedAnswers": [
+        "Mach den Automaten aus, wir fahren nach Dresden!"
+      ],
+      "grammarHint": "Weak noun 'der Automat' -> Akk 'den Automaten'.",
+      "keyGrammarPoint": "ausmachen + nach",
+      "requiredVocabIds": [
+        "v-a1-c1-042",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c6-004",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t192",
+      "tier": "hard",
+      "english": "With the children we are driving to Dresden, without Anna.",
+      "acceptedAnswers": [
+        "Mit den Kindern fahren wir nach Dresden, ohne Anna."
+      ],
+      "grammarHint": "Dative plural 'den Kindern' adds '-n'.",
+      "keyGrammarPoint": "Dativ Plural",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-007",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t193",
+      "tier": "hard",
+      "english": "At the counter in Stuttgart a gentleman is waiting for you. (formal)",
+      "acceptedAnswers": [
+        "Am Schalter in Stuttgart wartet ein Herr auf Sie."
+      ],
+      "grammarHint": "'am Schalter' + 'auf Sie' (Akk).",
+      "keyGrammarPoint": "am + warten auf",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c3-041",
+        "v-a1-c6-001",
+        "v-a1-c3-031",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t194",
+      "tier": "hard",
+      "english": "In Dresden I live at a woman's place in the city.",
+      "acceptedAnswers": [
+        "In Dresden wohne ich bei einer Frau in der Stadt."
+      ],
+      "grammarHint": "'bei einer Frau' (dative feminine).",
+      "keyGrammarPoint": "bei einer Frau",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c1-001",
+        "v-a1-c6-005",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t195",
+      "tier": "hard",
+      "english": "We are driving from Mainz to Basel.",
+      "acceptedAnswers": [
+        "Wir fahren von Mainz nach Basel."
+      ],
+      "grammarHint": "'von ... nach ...' for cities.",
+      "keyGrammarPoint": "von ... nach",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c6-008",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t196",
+      "tier": "hard",
+      "english": "He is flying from Mainz to Basel in the evening.",
+      "acceptedAnswers": [
+        "Er fliegt am Abend von Mainz nach Basel."
+      ],
+      "grammarHint": "Time ('am Abend') before place.",
+      "keyGrammarPoint": "Time before Place",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c4-007",
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t197",
+      "tier": "hard",
+      "english": "With our child we are staying in Mainz until the evening.",
+      "acceptedAnswers": [
+        "Mit unserem Kind bleiben wir bis zum Abend in Mainz."
+      ],
+      "grammarHint": "'mit unserem Kind' (Dat) + 'bis zum Abend'.",
+      "keyGrammarPoint": "mit + bis zum",
+      "requiredVocabIds": [
+        "v-a1-c6-006",
+        "v-a1-c5-009",
+        "v-a1-c5-019",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t198",
+      "tier": "hard",
+      "english": "Does she come from Mainz? No, she lives in Basel right now.",
+      "acceptedAnswers": [
+        "Kommt sie aus Mainz? Nein, sie wohnt im Moment in Basel."
+      ],
+      "grammarHint": "Contrast origin ('aus') and current home ('in').",
+      "keyGrammarPoint": "aus vs in",
+      "requiredVocabIds": [
+        "v-a1-c1-040",
+        "v-a1-c1-003",
+        "v-a1-c6-004",
+        "v-a1-c1-016",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t199",
+      "tier": "hard",
+      "english": "For Anna I am bringing this book from Mainz to Basel.",
+      "acceptedAnswers": [
+        "Für Anna bringe ich dieses Buch von Mainz nach Basel."
+      ],
+      "grammarHint": "'für' (Akk) in pos 1 -> V2.",
+      "keyGrammarPoint": "für + von + nach",
+      "requiredVocabIds": [
+        "v-a1-c6-010",
+        "v-a1-c3-020",
+        "v-a1-c1-001",
+        "v-a1-c5-011",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    },
+    {
+      "id": "a1-c6-t200",
+      "tier": "hard",
+      "english": "You can go from Mainz to Basel without him. (formal)",
+      "acceptedAnswers": [
+        "Sie können ohne ihn von Mainz nach Basel fahren."
+      ],
+      "grammarHint": "'ohne ihn' (Akk) inside modal bracket.",
+      "keyGrammarPoint": "ohne + Modal bracket",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c6-011",
+        "v-a1-c1-002",
+        "v-a1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a1-c6"
+      ]
+    }
+  ]
+}

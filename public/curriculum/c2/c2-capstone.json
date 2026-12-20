@@ -1,0 +1,2026 @@
+{
+  "id": "c2-capstone",
+  "level": "C2",
+  "kind": "capstone",
+  "order": 11,
+  "titleDe": "Goethe C2 (GDS) Meisterschaft",
+  "titleEn": "C2 Final Mastery Exam",
+  "description": "Grand Goethe C2 Großes Deutsches Sprachdiplom simulation.",
+  "goetheFocus": "Near-native C2 mastery across all four exam pillars",
+  "isCapstone": true,
+  "vocab": [],
+  "translations": [
+    {
+      "id": "c2-capstone-t1",
+      "tier": "easy",
+      "english": "A resilient reform must take into account both fiscal prudence and social equity.",
+      "acceptedAnswers": [
+        "Eine tragfähige Reform muss sowohl fiskalischer Vernunft als auch sozialer Gerechtigkeit Rechnung tragen.",
+        "Eine nachhaltige Reform muss sowohl haushaltspolitischer Vernunft als auch sozialem Ausgleich Rechnung tragen."
+      ],
+      "grammarHint": "Use 'Rechnung tragen' governing the dative case ('fiskalischer Vernunft ...').",
+      "keyGrammarPoint": "Dative idiom ('Rechnung tragen') + 'sowohl ... als auch'"
+    },
+    {
+      "id": "c2-capstone-t2",
+      "tier": "easy",
+      "english": "Although polemics can expose complacency, they never substitute for careful evidence.",
+      "acceptedAnswers": [
+        "Obgleich Polemik Selbstzufriedenheit entlarven kann, ersetzt sie niemals sorgfältige Belege.",
+        "Wenngleich Polemik Bequemlichkeit bloßzustellen vermag, ersetzt sie nie eine sorgfältige Beweisführung."
+      ],
+      "grammarHint": "Use 'obgleich'/'wenngleich' in the subordinate clause.",
+      "keyGrammarPoint": "Concessive 'obgleich' & elevated lexical precision"
+    },
+    {
+      "id": "c2-capstone-t3",
+      "tier": "easy",
+      "english": "Without tolerating ambiguity, public discourse degenerates into sterile moralizing.",
+      "acceptedAnswers": [
+        "Ohne Toleranz gegenüber Ambiguität verkommt der öffentliche Diskurs zu steriler Moralisiererei.",
+        "Ohne das Aushalten von Ambiguität sinkt die öffentliche Debatte zu unfruchtbarer Moralpredigt herab."
+      ],
+      "grammarHint": "Use 'verkommen zu' or 'herabsinken zu' with nominalized structure.",
+      "keyGrammarPoint": "Nominalized abstraction & register verbs"
+    },
+    {
+      "id": "c2-capstone-t4",
+      "tier": "intermediate",
+      "english": "The essayist remarked that language never merely mirrored reality, but shaped how societies frame responsibility.",
+      "acceptedAnswers": [
+        "Die Essayistin merkte an, Sprache spiegle Wirklichkeit niemals bloß wider, sondern präge, wie Gesellschaften Verantwortung fassen.",
+        "Der Essayist bemerkte, dass Sprache Realität nie nur abbilde, sondern mitbestimme, wie Gesellschaften Verantwortung begreifen."
+      ],
+      "grammarHint": "Sustain Konjunktiv I ('spiegle ... wider', 'präge') across the antithesis.",
+      "keyGrammarPoint": "Sustained Konjunktiv I in reported synthesis"
+    },
+    {
+      "id": "c2-capstone-t5",
+      "tier": "intermediate",
+      "english": "The compromises laboriously negotiated across party lines nevertheless proved groundbreaking.",
+      "acceptedAnswers": [
+        "Die mühsam über Parteigrenzen hinweg ausgehandelten Kompromisse erwiesen sich gleichwohl als wegweisend.",
+        "Die mühevoll parteiübergreifend errungenen Kompromisse stellten sich dennoch als wegweisend heraus."
+      ],
+      "grammarHint": "Pack the negotiation context inside a pre-nominal participial attribute + 'gleichwohl'.",
+      "keyGrammarPoint": "Extended participial modifier + 'gleichwohl'"
+    },
+    {
+      "id": "c2-capstone-t6",
+      "tier": "intermediate",
+      "english": "One ought, after all, not to confuse methodological caution with political indecisiveness.",
+      "acceptedAnswers": [
+        "Man sollte methodische Vorsicht ja doch nicht mit politischer Entschlusslosigkeit verwechseln.",
+        "Man darf eben methodische Umsicht nicht mit politischem Zögern gleichsetzen."
+      ],
+      "grammarHint": "Use modal particles ('ja doch' / 'eben') for idiomatic C2 nuance.",
+      "keyGrammarPoint": "Modal particles in argumentative contrast"
+    },
+    {
+      "id": "c2-capstone-t7",
+      "tier": "hard",
+      "english": "Had institutions taken early warning signs seriously, neither public trust nor scientific credibility would have eroded so rapidly.",
+      "acceptedAnswers": [
+        "Hätten Institutionen frühe Warnsignale ernst genommen, wären weder das öffentliche Vertrauen noch die Glaubwürdigkeit der Wissenschaft so rasch erodiert.",
+        "Hätten die Institutionen frühe Warnzeichen ernst genommen, so hätten weder öffentliches Vertrauen noch wissenschaftliche Glaubwürdigkeit so schnell Schaden genommen."
+      ],
+      "grammarHint": "Combine V1 Konjunktiv II pluperfect with 'weder ... noch'.",
+      "keyGrammarPoint": "V1 Konjunktiv II + 'weder ... noch'"
+    },
+    {
+      "id": "c2-capstone-t8",
+      "tier": "hard",
+      "english": "Far from silencing dissent, a mature constitutional consensus preserves the very space in which sharp antitheses can clash peacefully.",
+      "acceptedAnswers": [
+        "Weit davon entfernt, Widerspruch zum Verstummen zu bringen, bewahrt ein reifer Verfassungskonsens genau jenen Raum, in dem scharfe Antithesen friedlich aufeinanderprallen können.",
+        "Statt Dissens mundtot zu machen, schützt ein reifer Verfassungskonsens gerade den Raum, in welchem scharfe Antithesen friedlich ausgetragen werden können."
+      ],
+      "grammarHint": "Open with 'Weit davon entfernt, ... zu' + correlative 'genau jenen ..., in dem'.",
+      "keyGrammarPoint": "Participial contrast + emphatic relative clause"
+    },
+    {
+      "id": "c2-capstone-t9",
+      "tier": "hard",
+      "english": "The preservation of the rule of law depends not least upon the willingness of citizens to differentiate carefully, even in moments of acute crisis.",
+      "acceptedAnswers": [
+        "Die Bewahrung des Rechtsstaates hängt nicht zuletzt von der Bereitschaft der Bürgerinnen und Bürger ab, selbst in Momenten akuter Krise sorgfältig zu differenzieren.",
+        "Der Erhalt der Rechtsstaatlichkeit beruht nicht zuletzt auf der Bereitschaft der Bürgerschaft, auch in Lagen zugespitzter Krise genau zu differenzieren."
+      ],
+      "grammarHint": "Use a nested genitive chain followed by a 'zu'-infinitive complement clause.",
+      "keyGrammarPoint": "Genitive chain + infinitive complement"
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 Leseverstehen — Feuilleton-Synthese",
+        "title": "Das Lob der Unschärfe in gereizten Zeiten",
+        "passage": "Wer gegenwärtige Debatten verfolgt, begegnet einem eigentümlichen Paradoxon: Je komplexer unsere ökologischen, rechtlichen und technologischen Verflechtungen geraten, desto ungeduldiger sehnt sich die öffentliche Kommunikation nach schneidender Eindeutigkeit. Zwischen ‚völlig verfehlt‘ und ‚alternativlos‘ scheint kaum noch Zwischenton geduldet; wer differenziert, gerät rasch in den Verdacht feiger Unentschlossenheit. Dabei lehrt ein Blick über Disziplingrenzen hinweg das genaue Gegenteil: Ob in der literarischen Deutung, der verfassungsrechtlichen Güterabwägung oder der klinischen Risikoabschätzung — reife Urteilskraft bewährt sich gerade im geduldigen Aushalten von Ambiguität. Widersprüche auszuhalten bedeutet keineswegs, auf klare Entscheidungen zu verzichten; vielmehr verhindert es, dass Entschlossenheit in blinde Rechthaberei umschlägt. Ein Gemeinwesen, das seine Bürgerinnen und Bürger allein zu raschen Bekenntnissen drängt, verliert auf Dauer jene kühle Aufmerksamkeit für Nebenwirkungen und Gegengründe, ohne die weder wissenschaftliche Selbstkorrektur noch demokratischer Ausgleich gedeihen kann.",
+        "questions": [
+          {
+            "id": "c2-capstone-r-easy-q1",
+            "prompt": "Welches Missverhältnis beschreibt der erste Satz über unsere Gegenwart?",
+            "options": [
+              "Die Sprache der Politik wird immer komplizierter und für Laien unverständlicher.",
+              "Trotz wachsender Sachkomplexität verlangt der öffentliche Ton nach schlichten Extremen.",
+              "Technische Entwicklungen werden von den Medien kaum noch kommentiert.",
+              "Rechtliche Fragen ersetzen zunehmend moralische Diskussionen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Je komplexer unsere ökologischen, rechtlichen und technologischen Verflechtungen geraten, desto ungeduldiger sehnt sich die öffentliche Kommunikation nach schneidender Eindeutigkeit.",
+            "explanation": "Even as real-world complexity grows, public discourse grows ever more impatient for sharp binary certainty."
+          },
+          {
+            "id": "c2-capstone-r-easy-q2",
+            "prompt": "Welchem Verdacht sieht sich laut Text ausgesetzt, wer heute abwägend argumentiert?",
+            "options": [
+              "Er wolle unliebsame wissenschaftliche Daten verschweigen.",
+              "Ihm fehle der Mut zu einer klaren Haltung.",
+              "Er bediene sich einer veralteten akademischen Fachsprache.",
+              "Er verkenne die wirtschaftliche Bedeutung digitaler Medien."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wer differenziert, gerät rasch in den Verdacht feiger Unentschlossenheit.",
+            "explanation": "Nuanced differentiation is readily misread as cowardly indecisiveness."
+          },
+          {
+            "id": "c2-capstone-r-easy-q3",
+            "prompt": "Wie grenzt der Autor Ambiguitätstoleranz von Handlungsunfähigkeit ab?",
+            "options": [
+              "Sie zwingt zu jahrelangen Vertagungen wichtiger Gesetze.",
+              "Sie ermöglicht Entscheidungen ohne dogmatische Blindheit für Gegengründe.",
+              "Sie überlässt Konflikte grundsätzlich unabhängigen Gerichten.",
+              "Sie vermeidet jede Festlegung in literarischen Interpretationen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Widersprüche auszuhalten bedeutet keineswegs, auf klare Entscheidungen zu verzichten; vielmehr verhindert es, dass Entschlossenheit in blinde Rechthaberei umschlägt.",
+            "explanation": "Tolerating ambiguity prevents decisiveness from hardening into dogmatic self-righteousness."
+          },
+          {
+            "id": "c2-capstone-r-easy-q4",
+            "prompt": "Welche Langfristgefahr sieht der Schlusssatz bei einem reinen Bekenntniszwang?",
+            "options": [
+              "Die Erosion von Fehlerkorrektur und gesellschaftlichem Interessenausgleich",
+              "Einen Rückgang der Wahlbeteiligung bei Kommunalwahlen",
+              "Steigende Kosten für wissenschaftliche Gutachten",
+              "Eine Entfremdung zwischen Kunstkritik und Publikum"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "verliert auf Dauer jene kühle Aufmerksamkeit für Nebenwirkungen und Gegengründe, ohne die weder wissenschaftliche Selbstkorrektur noch demokratischer Ausgleich gedeihen kann.",
+            "explanation": "Pressuring citizens for instant allegiance dulls attention to side effects and counter-reasons essential to science and democracy."
+          }
+        ],
+        "id": "c2-capstone-read-easy-1"
+      },
+      {
+        "id": "c2-capstone-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C2 Leseverstehen — Feuilleton-Synthese — Teil 2 (Kurznachricht)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Praxisnotiz",
+        "passage": "Wer gegenwärtige Debatten verfolgt, begegnet einem eigentümlichen Paradoxon: Je komplexer unsere ökologischen, rechtlichen und technologischen Verflechtungen geraten, desto ungeduldiger sehnt sich die öffentliche Kommunikation nach schneidender Eindeutigkeit. Zwischen ‚völlig verfehlt‘ und ‚alternativlos‘ scheint kaum noch Zwischenton geduldet; wer differenziert, gerät rasch in den Verdacht feiger Unentschlossenheit. Dabei lehrt ein Blick über Disziplingrenzen hinweg das genaue Gegenteil: Ob in der literarischen Deutung, der verfassungsrechtlichen Güterabwägung oder der klinischen Risikoabschätzung — reife Urteilskraft bewährt sich gerade im geduldigen Aushalten von Ambiguität. Widersprüche auszuhalten bedeutet keineswegs, auf klare Entscheidungen zu verzichten; vielmehr verhindert es, dass Entschlossenheit in blinde Rechthaberei umschlägt. Ein Gemeinwesen, das seine Bürgerinnen und Bürger allein zu raschen Bekenntnissen drängt, verliert auf Dauer jene kühle Aufmerksamkeit für Nebenwirkungen und Gegengründe, ohne die weder wissenschaftliche Selbstkorrektur noch demokratischer Ausgleich gedeihen kann.",
+        "questions": [
+          {
+            "id": "c2-capstone-read-easy-2-q1",
+            "prompt": "Welches Missverhältnis beschreibt der erste Satz über unsere Gegenwart?",
+            "options": [
+              "Die Sprache der Politik wird immer komplizierter und für Laien unverständlicher.",
+              "Trotz wachsender Sachkomplexität verlangt der öffentliche Ton nach schlichten Extremen.",
+              "Technische Entwicklungen werden von den Medien kaum noch kommentiert.",
+              "Rechtliche Fragen ersetzen zunehmend moralische Diskussionen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Je komplexer unsere ökologischen, rechtlichen und technologischen Verflechtungen geraten, desto ungeduldiger sehnt sich die öffentliche Kommunikation nach schneidender Eindeutigkeit.",
+            "explanation": "Even as real-world complexity grows, public discourse grows ever more impatient for sharp binary certainty."
+          },
+          {
+            "id": "c2-capstone-read-easy-2-q2",
+            "prompt": "Welchem Verdacht sieht sich laut Text ausgesetzt, wer heute abwägend argumentiert?",
+            "options": [
+              "Er wolle unliebsame wissenschaftliche Daten verschweigen.",
+              "Ihm fehle der Mut zu einer klaren Haltung.",
+              "Er bediene sich einer veralteten akademischen Fachsprache.",
+              "Er verkenne die wirtschaftliche Bedeutung digitaler Medien."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wer differenziert, gerät rasch in den Verdacht feiger Unentschlossenheit.",
+            "explanation": "Nuanced differentiation is readily misread as cowardly indecisiveness."
+          }
+        ]
+      },
+      {
+        "id": "c2-capstone-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C2 Leseverstehen — Feuilleton-Synthese — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Wichtige Information",
+        "passage": "Wer gegenwärtige Debatten verfolgt, begegnet einem eigentümlichen Paradoxon: Je komplexer unsere ökologischen, rechtlichen und technologischen Verflechtungen geraten, desto ungeduldiger sehnt sich die öffentliche Kommunikation nach schneidender Eindeutigkeit. Zwischen ‚völlig verfehlt‘ und ‚alternativlos‘ scheint kaum noch Zwischenton geduldet; wer differenziert, gerät rasch in den Verdacht feiger Unentschlossenheit. Dabei lehrt ein Blick über Disziplingrenzen hinweg das genaue Gegenteil: Ob in der literarischen Deutung, der verfassungsrechtlichen Güterabwägung oder der klinischen Risikoabschätzung — reife Urteilskraft bewährt sich gerade im geduldigen Aushalten von Ambiguität. Widersprüche auszuhalten bedeutet keineswegs, auf klare Entscheidungen zu verzichten; vielmehr verhindert es, dass Entschlossenheit in blinde Rechthaberei umschlägt. Ein Gemeinwesen, das seine Bürgerinnen und Bürger allein zu raschen Bekenntnissen drängt, verliert auf Dauer jene kühle Aufmerksamkeit für Nebenwirkungen und Gegengründe, ohne die weder wissenschaftliche Selbstkorrektur noch demokratischer Ausgleich gedeihen kann.",
+        "questions": [
+          {
+            "id": "c2-capstone-read-easy-3-q1",
+            "prompt": "Wie grenzt der Autor Ambiguitätstoleranz von Handlungsunfähigkeit ab?",
+            "options": [
+              "Sie zwingt zu jahrelangen Vertagungen wichtiger Gesetze.",
+              "Sie ermöglicht Entscheidungen ohne dogmatische Blindheit für Gegengründe.",
+              "Sie überlässt Konflikte grundsätzlich unabhängigen Gerichten.",
+              "Sie vermeidet jede Festlegung in literarischen Interpretationen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Widersprüche auszuhalten bedeutet keineswegs, auf klare Entscheidungen zu verzichten; vielmehr verhindert es, dass Entschlossenheit in blinde Rechthaberei umschlägt.",
+            "explanation": "Tolerating ambiguity prevents decisiveness from hardening into dogmatic self-righteousness."
+          },
+          {
+            "id": "c2-capstone-read-easy-3-q2",
+            "prompt": "Welche Langfristgefahr sieht der Schlusssatz bei einem reinen Bekenntniszwang?",
+            "options": [
+              "Die Erosion von Fehlerkorrektur und gesellschaftlichem Interessenausgleich",
+              "Einen Rückgang der Wahlbeteiligung bei Kommunalwahlen",
+              "Steigende Kosten für wissenschaftliche Gutachten",
+              "Eine Entfremdung zwischen Kunstkritik und Publikum"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "verliert auf Dauer jene kühle Aufmerksamkeit für Nebenwirkungen und Gegengründe, ohne die weder wissenschaftliche Selbstkorrektur noch demokratischer Ausgleich gedeihen kann.",
+            "explanation": "Pressuring citizens for instant allegiance dulls attention to side effects and counter-reasons essential to science and democracy."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 Leseverstehen — Interdisziplinärer Essay",
+        "title": "Die Disziplin der Grenze: Was Recht, Wissenschaft und Kritik verbindet",
+        "passage": "Auf den ersten Blick könnten die Denkformen eines Verfassungsrichters, einer klinischen Forscherin und einer Kunsthistorikerin kaum weiter auseinanderliegen: Während die eine an den normativen Wortlaut von Grundrechten gebunden bleibt, überprüft die zweite messbare Kausalitäten, indes die dritte unabschließbare Deutungshorizonte öffnet. Gleichwohl verbindet alle drei Disziplinen eine gemeinsame Tugend, die man als Disziplin der begründeten Grenze bezeichnen könnte. Keine von ihnen darf sich auf das schlichte Machtwort persönlicher Eingebung zurückziehen; vielmehr unterliegt jede Aussage strengen Verfahren der Rechenschaft. Der Richter hat seine Abwägung so darzulegen, dass auch die unterlegene Partei sie nachvollziehen kann; die Wissenschaftlerin muss ihre Hypothese dem Risiko empirischer Widerlegung aussetzen; und selbst das subjektivste Feuilleton-Urteil verliert seinen Anspruch, sobald es nicht mehr am Text oder am Werk selbst ausgewiesen wird. Wo immer eine Gesellschaft diese stillen Begründungspflichten aufkündigt — sei es zugunsten wohlfeiler Technokratie, sei es im Namen ungeprüfter Intuition —, verarmt sie nicht bloß intellektuell, sondern büßt ihre verlässlichsten Schutzmauern gegen Willkür ein.",
+        "questions": [
+          {
+            "id": "c2-capstone-r-intermediate-q1",
+            "prompt": "Welche scheinbare Verschiedenheit der drei Disziplinen arbeitet der Eingangssatz heraus?",
+            "options": [
+              "Unterschiedliche Einkommens- und Ausbildungswege in akademischen Berufen",
+              "Bindung an Rechtsnormen, empirische Kausalprüfung und offene Werkdeutung",
+              "Gegensätzliche Haltungen zur staatlichen Finanzierung von Hochschulen",
+              "Ungleiche mediale Präsenz in überregionalen Tageszeitungen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Während die eine an den normativen Wortlaut von Grundrechten gebunden bleibt, überprüft die zweite messbare Kausalitäten, indes die dritte unabschließbare Deutungshorizonte öffnet.",
+            "explanation": "The passage contrasts normative legal binding, empirical causal testing, and open-ended interpretive horizons."
+          },
+          {
+            "id": "c2-capstone-r-intermediate-q2",
+            "prompt": "Worin erkennt der Essay das gemeinsame Fundament aller drei Bereiche?",
+            "options": [
+              "In der Abhängigkeit von statistischen Großerhebungen",
+              "In überprüfbaren Verfahren der Begründung jenseits bloßer Willkür",
+              "In der vollständigen Ausschaltung persönlicher Urteilskraft",
+              "In der strengen Trennung von beruflicher und öffentlicher Sprache"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Keine von ihnen darf sich auf das schlichte Machtwort persönlicher Eingebung zurückziehen; vielmehr unterliegt jede Aussage strengen Verfahren der Rechenschaft.",
+            "explanation": "All three reject arbitrary personal decree in favor of disciplined accountability."
+          },
+          {
+            "id": "c2-capstone-r-intermediate-q3",
+            "prompt": "Wann verliert laut Passage selbst eine subjektive Kunst- oder Literaturkritik ihre Legitimität?",
+            "options": [
+              "Sobald sie ein Werk deutlich ablehnt oder scharf tadelt",
+              "Wenn sie ihre Wertungen nicht mehr am konkreten Werk belegt",
+              "Wenn sie sich auf philosophische Begriffe stützt",
+              "Sobald sie für ein breites Feuilleton-Publikum geschrieben wird"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "verliert seinen Anspruch, sobald es nicht mehr am Text oder am Werk selbst ausgewiesen wird.",
+            "explanation": "Even aesthetic criticism must substantiate its claims on the text or artwork itself."
+          },
+          {
+            "id": "c2-capstone-r-intermediate-q4",
+            "prompt": "Welche zwei Versuchungen bedrohen laut Schlusssatz diese Begründungskultur?",
+            "options": [
+              "Übermäßige Akademisierung und sinkende Bücherverkäufe",
+              "Unkritische Expertokratie sowie unkontrollierte Gefühlsgewissheit",
+              "Mangelnde Digitalisierung und bürokratische Verzögerungen",
+              "Internationale Konkurrenz und sinkende Forschungsbudgets"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sei es zugunsten wohlfeiler Technokratie, sei es im Namen ungeprüfter Intuition",
+            "explanation": "Both technocratic shortcuts and unexamined intuition threaten institutional accountability against arbitrariness."
+          }
+        ],
+        "id": "c2-capstone-read-intermediate-1"
+      },
+      {
+        "id": "c2-capstone-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 Leseverstehen — Interdisziplinärer Essay — Teil 2 (Kurznachricht)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Praxisnotiz",
+        "passage": "Auf den ersten Blick könnten die Denkformen eines Verfassungsrichters, einer klinischen Forscherin und einer Kunsthistorikerin kaum weiter auseinanderliegen: Während die eine an den normativen Wortlaut von Grundrechten gebunden bleibt, überprüft die zweite messbare Kausalitäten, indes die dritte unabschließbare Deutungshorizonte öffnet. Gleichwohl verbindet alle drei Disziplinen eine gemeinsame Tugend, die man als Disziplin der begründeten Grenze bezeichnen könnte. Keine von ihnen darf sich auf das schlichte Machtwort persönlicher Eingebung zurückziehen; vielmehr unterliegt jede Aussage strengen Verfahren der Rechenschaft. Der Richter hat seine Abwägung so darzulegen, dass auch die unterlegene Partei sie nachvollziehen kann; die Wissenschaftlerin muss ihre Hypothese dem Risiko empirischer Widerlegung aussetzen; und selbst das subjektivste Feuilleton-Urteil verliert seinen Anspruch, sobald es nicht mehr am Text oder am Werk selbst ausgewiesen wird. Wo immer eine Gesellschaft diese stillen Begründungspflichten aufkündigt — sei es zugunsten wohlfeiler Technokratie, sei es im Namen ungeprüfter Intuition —, verarmt sie nicht bloß intellektuell, sondern büßt ihre verlässlichsten Schutzmauern gegen Willkür ein.",
+        "questions": [
+          {
+            "id": "c2-capstone-read-intermediate-2-q1",
+            "prompt": "Welche scheinbare Verschiedenheit der drei Disziplinen arbeitet der Eingangssatz heraus?",
+            "options": [
+              "Unterschiedliche Einkommens- und Ausbildungswege in akademischen Berufen",
+              "Bindung an Rechtsnormen, empirische Kausalprüfung und offene Werkdeutung",
+              "Gegensätzliche Haltungen zur staatlichen Finanzierung von Hochschulen",
+              "Ungleiche mediale Präsenz in überregionalen Tageszeitungen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Während die eine an den normativen Wortlaut von Grundrechten gebunden bleibt, überprüft die zweite messbare Kausalitäten, indes die dritte unabschließbare Deutungshorizonte öffnet.",
+            "explanation": "The passage contrasts normative legal binding, empirical causal testing, and open-ended interpretive horizons."
+          },
+          {
+            "id": "c2-capstone-read-intermediate-2-q2",
+            "prompt": "Worin erkennt der Essay das gemeinsame Fundament aller drei Bereiche?",
+            "options": [
+              "In der Abhängigkeit von statistischen Großerhebungen",
+              "In überprüfbaren Verfahren der Begründung jenseits bloßer Willkür",
+              "In der vollständigen Ausschaltung persönlicher Urteilskraft",
+              "In der strengen Trennung von beruflicher und öffentlicher Sprache"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Keine von ihnen darf sich auf das schlichte Machtwort persönlicher Eingebung zurückziehen; vielmehr unterliegt jede Aussage strengen Verfahren der Rechenschaft.",
+            "explanation": "All three reject arbitrary personal decree in favor of disciplined accountability."
+          }
+        ]
+      },
+      {
+        "id": "c2-capstone-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 Leseverstehen — Interdisziplinärer Essay — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Wichtige Information",
+        "passage": "Auf den ersten Blick könnten die Denkformen eines Verfassungsrichters, einer klinischen Forscherin und einer Kunsthistorikerin kaum weiter auseinanderliegen: Während die eine an den normativen Wortlaut von Grundrechten gebunden bleibt, überprüft die zweite messbare Kausalitäten, indes die dritte unabschließbare Deutungshorizonte öffnet. Gleichwohl verbindet alle drei Disziplinen eine gemeinsame Tugend, die man als Disziplin der begründeten Grenze bezeichnen könnte. Keine von ihnen darf sich auf das schlichte Machtwort persönlicher Eingebung zurückziehen; vielmehr unterliegt jede Aussage strengen Verfahren der Rechenschaft. Der Richter hat seine Abwägung so darzulegen, dass auch die unterlegene Partei sie nachvollziehen kann; die Wissenschaftlerin muss ihre Hypothese dem Risiko empirischer Widerlegung aussetzen; und selbst das subjektivste Feuilleton-Urteil verliert seinen Anspruch, sobald es nicht mehr am Text oder am Werk selbst ausgewiesen wird. Wo immer eine Gesellschaft diese stillen Begründungspflichten aufkündigt — sei es zugunsten wohlfeiler Technokratie, sei es im Namen ungeprüfter Intuition —, verarmt sie nicht bloß intellektuell, sondern büßt ihre verlässlichsten Schutzmauern gegen Willkür ein.",
+        "questions": [
+          {
+            "id": "c2-capstone-read-intermediate-3-q1",
+            "prompt": "Wann verliert laut Passage selbst eine subjektive Kunst- oder Literaturkritik ihre Legitimität?",
+            "options": [
+              "Sobald sie ein Werk deutlich ablehnt oder scharf tadelt",
+              "Wenn sie ihre Wertungen nicht mehr am konkreten Werk belegt",
+              "Wenn sie sich auf philosophische Begriffe stützt",
+              "Sobald sie für ein breites Feuilleton-Publikum geschrieben wird"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "verliert seinen Anspruch, sobald es nicht mehr am Text oder am Werk selbst ausgewiesen wird.",
+            "explanation": "Even aesthetic criticism must substantiate its claims on the text or artwork itself."
+          },
+          {
+            "id": "c2-capstone-read-intermediate-3-q2",
+            "prompt": "Welche zwei Versuchungen bedrohen laut Schlusssatz diese Begründungskultur?",
+            "options": [
+              "Übermäßige Akademisierung und sinkende Bücherverkäufe",
+              "Unkritische Expertokratie sowie unkontrollierte Gefühlsgewissheit",
+              "Mangelnde Digitalisierung und bürokratische Verzögerungen",
+              "Internationale Konkurrenz und sinkende Forschungsbudgets"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sei es zugunsten wohlfeiler Technokratie, sei es im Namen ungeprüfter Intuition",
+            "explanation": "Both technocratic shortcuts and unexamined intuition threaten institutional accountability against arbitrariness."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 Leseverstehen — Sprachphilosophische Schlussreflexion",
+        "title": "Vom Gewicht der Worte als Zeugnis und Maß",
+        "passage": "Es mag wie eine liebenswürdige Berufskrankheit von Philologen anmuten, in Zeiten handfester materieller Krisen an der sorgfältigen Wahl eines Konjunktivs, der Nuance einer Partikel oder der historischen Schichtung eines Begriffs festzuhalten. Gleichwohl verbirgt sich hinter solcher sprachlichen Beharrlichkeit mehr als bildungsbürgerlicher Konservatismus. Denn keine Gemeinschaft vermag ihre eigenen Verwerfungen tiefer zu durchdenken, als es die Genauigkeit ihrer sprachlichen Unterscheidungen gestattet. Wo etwa Verbrechen der Zeitgeschichte durch blutleere Verwaltungsvokabeln vernebelt werden, wo ärztliche Aufklärung im Jargon juristischer Selbstabsicherung erstickt oder wo kritische Polemik sich in bloßer Entmenschlichung erschöpft, da erodiert nicht bloß der gute Stil — vielmehr schwindet jene Fähigkeit zur Wahrnehmung des Einzelnen, auf der Moral wie Recht gleichermaßen ruhen. Sprachmeisterschaft im anspruchsvollsten Sinne bedeutet deshalb weder makellose Eleganz um ihrer selbst willen noch das Beherrschen seltener Bildungsvokabeln, sondern jene unbestechliche Wachsamkeit, die das treffende Wort auch dort noch sucht, wo die bequeme Formel längst zum Verstummen einlädt.",
+        "questions": [
+          {
+            "id": "c2-capstone-r-hard-q1",
+            "prompt": "Welchen möglichen Einwand gegen Sprachsensibilität räumt der erste Satz selbstironisch ein?",
+            "options": [
+              "Dass korrekte Rechtschreibung durch digitale Programme überflüssig geworden sei",
+              "Dass sprachliche Genauigkeit angesichts drängender Realkrisen wie weltfremde Pedanterie wirken könnte",
+              "Dass Konjunktivformen im gesprochenen Deutsch kaum noch verstanden werden",
+              "Dass philologische Studien für wirtschaftliche Berufe nutzlos seien"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Es mag wie eine liebenswürdige Berufskrankheit von Philologen anmuten, in Zeiten handfester materieller Krisen an der sorgfältigen Wahl eines Konjunktivs, der Nuance einer Partikel oder der historischen Schichtung eines Begriffs festzuhalten.",
+            "explanation": "The author wryly anticipates the charge that linguistic fastidiousness looks like harmless philological pedantry during material crises."
+          },
+          {
+            "id": "c2-capstone-r-hard-q2",
+            "prompt": "Warum geht Sprachkritik laut Passage weit über rein ästhetische Fragen hinaus?",
+            "options": [
+              "Weil die Reichweite sozialer Denk- und Urteilskraft an die Schärfe begrifflicher Unterscheidungen gebunden ist",
+              "Weil grammatikalische Fehler gesetzliche Sanktionen nach sich ziehen können",
+              "Weil historische Begriffe in allen europäischen Sprachen identisch verwendet werden",
+              "Weil moderne Medien ausschließlich auf lange schriftliche Essays setzen"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Denn keine Gemeinschaft vermag ihre eigenen Verwerfungen tiefer zu durchdenken, als es die Genauigkeit ihrer sprachlichen Unterscheidungen gestattet.",
+            "explanation": "A society's capacity to understand its conflicts is bounded by the precision of its linguistic distinctions."
+          },
+          {
+            "id": "c2-capstone-r-hard-q3",
+            "prompt": "Was geht laut Beispielkette verloren, wenn Verwaltungssprache, Abwehrjargon oder entmenschlichende Polemik überhandnehmen?",
+            "options": [
+              "Die literarische Wettbewerbsfähigkeit nationaler Verlage",
+              "Der Blick für den konkreten einzelnen Menschen als Grundlage von Recht und Ethik",
+              "Die Effizienz behördlicher Entscheidungsverfahren",
+              "Die Verständlichkeit klassischer Gedichte im Schulunterricht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "vielmehr schwindet jene Fähigkeit zur Wahrnehmung des Einzelnen, auf der Moral wie Recht gleichermaßen ruhen.",
+            "explanation": "Blunting language erodes attention to individual human dignity on which both law and morality rest."
+          },
+          {
+            "id": "c2-capstone-r-hard-q4",
+            "prompt": "Wie definiert der Schlusssatz wahre Sprachmeisterschaft?",
+            "options": [
+              "Als fehlerlose Beherrschung seltener Fremdwörter und gehobener Floskeln",
+              "Als unbestechliche Suche nach präziser Benennung gegen bequeme Sprachroutinen",
+              "Als strenge Bewahrung veralteter Rechtschreibregeln des neunzehnten Jahrhunderts",
+              "Als Verzicht auf rhetorische Mittel zugunsten knapper Protokollsprache"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sondern jene unbestechliche Wachsamkeit, die das treffende Wort auch dort noch sucht, wo die bequeme Formel längst zum Verstummen einlädt.",
+            "explanation": "True mastery is ethical and epistemic vigilance in seeking the right word rather than ornament or obscure vocabulary."
+          }
+        ],
+        "id": "c2-capstone-read-hard-1"
+      },
+      {
+        "id": "c2-capstone-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C2 Leseverstehen — Sprachphilosophische Schlussreflexion — Teil 2 (Kurznachricht)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Praxisnotiz",
+        "passage": "Es mag wie eine liebenswürdige Berufskrankheit von Philologen anmuten, in Zeiten handfester materieller Krisen an der sorgfältigen Wahl eines Konjunktivs, der Nuance einer Partikel oder der historischen Schichtung eines Begriffs festzuhalten. Gleichwohl verbirgt sich hinter solcher sprachlichen Beharrlichkeit mehr als bildungsbürgerlicher Konservatismus. Denn keine Gemeinschaft vermag ihre eigenen Verwerfungen tiefer zu durchdenken, als es die Genauigkeit ihrer sprachlichen Unterscheidungen gestattet. Wo etwa Verbrechen der Zeitgeschichte durch blutleere Verwaltungsvokabeln vernebelt werden, wo ärztliche Aufklärung im Jargon juristischer Selbstabsicherung erstickt oder wo kritische Polemik sich in bloßer Entmenschlichung erschöpft, da erodiert nicht bloß der gute Stil — vielmehr schwindet jene Fähigkeit zur Wahrnehmung des Einzelnen, auf der Moral wie Recht gleichermaßen ruhen. Sprachmeisterschaft im anspruchsvollsten Sinne bedeutet deshalb weder makellose Eleganz um ihrer selbst willen noch das Beherrschen seltener Bildungsvokabeln, sondern jene unbestechliche Wachsamkeit, die das treffende Wort auch dort noch sucht, wo die bequeme Formel längst zum Verstummen einlädt.",
+        "questions": [
+          {
+            "id": "c2-capstone-read-hard-2-q1",
+            "prompt": "Welchen möglichen Einwand gegen Sprachsensibilität räumt der erste Satz selbstironisch ein?",
+            "options": [
+              "Dass korrekte Rechtschreibung durch digitale Programme überflüssig geworden sei",
+              "Dass sprachliche Genauigkeit angesichts drängender Realkrisen wie weltfremde Pedanterie wirken könnte",
+              "Dass Konjunktivformen im gesprochenen Deutsch kaum noch verstanden werden",
+              "Dass philologische Studien für wirtschaftliche Berufe nutzlos seien"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Es mag wie eine liebenswürdige Berufskrankheit von Philologen anmuten, in Zeiten handfester materieller Krisen an der sorgfältigen Wahl eines Konjunktivs, der Nuance einer Partikel oder der historischen Schichtung eines Begriffs festzuhalten.",
+            "explanation": "The author wryly anticipates the charge that linguistic fastidiousness looks like harmless philological pedantry during material crises."
+          },
+          {
+            "id": "c2-capstone-read-hard-2-q2",
+            "prompt": "Warum geht Sprachkritik laut Passage weit über rein ästhetische Fragen hinaus?",
+            "options": [
+              "Weil die Reichweite sozialer Denk- und Urteilskraft an die Schärfe begrifflicher Unterscheidungen gebunden ist",
+              "Weil grammatikalische Fehler gesetzliche Sanktionen nach sich ziehen können",
+              "Weil historische Begriffe in allen europäischen Sprachen identisch verwendet werden",
+              "Weil moderne Medien ausschließlich auf lange schriftliche Essays setzen"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Denn keine Gemeinschaft vermag ihre eigenen Verwerfungen tiefer zu durchdenken, als es die Genauigkeit ihrer sprachlichen Unterscheidungen gestattet.",
+            "explanation": "A society's capacity to understand its conflicts is bounded by the precision of its linguistic distinctions."
+          }
+        ]
+      },
+      {
+        "id": "c2-capstone-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C2 Leseverstehen — Sprachphilosophische Schlussreflexion — Teil 3 (Aushang / Hinweis)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Wichtige Information",
+        "passage": "Es mag wie eine liebenswürdige Berufskrankheit von Philologen anmuten, in Zeiten handfester materieller Krisen an der sorgfältigen Wahl eines Konjunktivs, der Nuance einer Partikel oder der historischen Schichtung eines Begriffs festzuhalten. Gleichwohl verbirgt sich hinter solcher sprachlichen Beharrlichkeit mehr als bildungsbürgerlicher Konservatismus. Denn keine Gemeinschaft vermag ihre eigenen Verwerfungen tiefer zu durchdenken, als es die Genauigkeit ihrer sprachlichen Unterscheidungen gestattet. Wo etwa Verbrechen der Zeitgeschichte durch blutleere Verwaltungsvokabeln vernebelt werden, wo ärztliche Aufklärung im Jargon juristischer Selbstabsicherung erstickt oder wo kritische Polemik sich in bloßer Entmenschlichung erschöpft, da erodiert nicht bloß der gute Stil — vielmehr schwindet jene Fähigkeit zur Wahrnehmung des Einzelnen, auf der Moral wie Recht gleichermaßen ruhen. Sprachmeisterschaft im anspruchsvollsten Sinne bedeutet deshalb weder makellose Eleganz um ihrer selbst willen noch das Beherrschen seltener Bildungsvokabeln, sondern jene unbestechliche Wachsamkeit, die das treffende Wort auch dort noch sucht, wo die bequeme Formel längst zum Verstummen einlädt.",
+        "questions": [
+          {
+            "id": "c2-capstone-read-hard-3-q1",
+            "prompt": "Was geht laut Beispielkette verloren, wenn Verwaltungssprache, Abwehrjargon oder entmenschlichende Polemik überhandnehmen?",
+            "options": [
+              "Die literarische Wettbewerbsfähigkeit nationaler Verlage",
+              "Der Blick für den konkreten einzelnen Menschen als Grundlage von Recht und Ethik",
+              "Die Effizienz behördlicher Entscheidungsverfahren",
+              "Die Verständlichkeit klassischer Gedichte im Schulunterricht"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "vielmehr schwindet jene Fähigkeit zur Wahrnehmung des Einzelnen, auf der Moral wie Recht gleichermaßen ruhen.",
+            "explanation": "Blunting language erodes attention to individual human dignity on which both law and morality rest."
+          },
+          {
+            "id": "c2-capstone-read-hard-3-q2",
+            "prompt": "Wie definiert der Schlusssatz wahre Sprachmeisterschaft?",
+            "options": [
+              "Als fehlerlose Beherrschung seltener Fremdwörter und gehobener Floskeln",
+              "Als unbestechliche Suche nach präziser Benennung gegen bequeme Sprachroutinen",
+              "Als strenge Bewahrung veralteter Rechtschreibregeln des neunzehnten Jahrhunderts",
+              "Als Verzicht auf rhetorische Mittel zugunsten knapper Protokollsprache"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sondern jene unbestechliche Wachsamkeit, die das treffende Wort auch dort noch sucht, wo die bequeme Formel längst zum Verstummen einlädt.",
+            "explanation": "True mastery is ethical and epistemic vigilance in seeking the right word rather than ornament or obscure vocabulary."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 Hörverstehen — Kultur-Feature",
+        "title": "Erinnern als Verpflichtung der Gegenwart",
+        "contextEn": "A cultural radio presenter and a museum historian discuss how exhibitions can bridge historical memory, provenance transparency, and civic dialogue.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator (Stefan Kraus)",
+            "gender": "male",
+            "lineDe": "Frau Doktor Lind, viele Besucher empfinden heutige Museen manchmal eher als moralische Belehrungsanstalten denn als Orte sinnlicher Kunstbegegnung. Überfrachten wir die Ausstellungen mit Politik?",
+            "lineEn": "Dr. Lind, many visitors sometimes perceive today's museums more as moralizing lecture halls than places of sensual encounter with art. Are we overloading exhibitions with politics?"
+          },
+          {
+            "speaker": "Historikerin (Dr. Julia Lind)",
+            "gender": "female",
+            "lineDe": "Das Risiko besteht tatsächlich dort, wo Wandtexte den Eindruck erwecken, dem Publikum die einzig statthafte Empfindung vorzuschreiben. Aufklärung darf nie zum erhobenen Zeigefinger schrumpfen.",
+            "lineEn": "That risk indeed exists wherever wall texts give the impression of prescribing the sole permissible emotion to the audience. Enlightenment must never shrink to a wagging finger."
+          },
+          {
+            "speaker": "Moderator (Stefan Kraus)",
+            "gender": "male",
+            "lineDe": "Auf der anderen Seite verlangen Sie selbst aber doch entschiedene Herkunftstransparenz und kritische Einordnung belasteter Werke?",
+            "lineEn": "On the other hand, you yourself demand resolute provenance transparency and critical framing of compromised works, don't you?"
+          },
+          {
+            "speaker": "Historikerin (Dr. Julia Lind)",
+            "gender": "female",
+            "lineDe": "Unbedingt — nur liegt zwischen Bevormundung und Information eine ganze Welt! Wenn wir Quellen, Erwerbswege und Stimmen der Betroffenen offen ausbreiten, trauen wir den Besucherinnen und Besuchern gerade zu, sich ihr eigenes Urteil zu bilden.",
+            "lineEn": "Absolutely—only a whole world lies between patronizing people and informing them! When we openly lay out sources, acquisition paths, and the voices of those affected, we precisely trust visitors to form their own judgment."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-l-easy-q1",
+            "prompt": "Welche Sorge vieler Museumsbesucher bringt Stefan Kraus einleitend zur Sprache?",
+            "options": [
+              "Dass moderne Ausstellungen zu wenig historische Jahreszahlen nennen",
+              "Dass moralische Belehrung die unmittelbare künstlerische Erfahrung verdränge",
+              "Dass Tickets für Sonderausstellungen unbezahlbar geworden seien",
+              "Dass alte Meisterwerke zu selten aus dem Ausland ausgeliehen werden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "viele Besucher empfinden heutige Museen manchmal eher als moralische Belehrungsanstalten denn als Orte sinnlicher Kunstbegegnung.",
+            "explanation": "Kraus relays complaints that exhibitions feel overly didactic and moralizing."
+          },
+          {
+            "id": "c2-capstone-l-easy-q2",
+            "prompt": "Wann teilt Dr. Lind diesen Vorbehalt ausdrücklich?",
+            "options": [
+              "Wenn Begleittexte vorgeben, wie das Publikum ein Objekt zwingend zu bewerten habe",
+              "Wenn Kataloge mehr als hundert Seiten umfassen",
+              "Wenn Ausstellungen zeitgenössische Videoinstallationen einbinden",
+              "Wenn Schulklassen ohne Voranmeldung Führungen buchen"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "wo Wandtexte den Eindruck erwecken, dem Publikum die einzig statthafte Empfindung vorzuschreiben.",
+            "explanation": "She agrees criticism is warranted whenever wall texts dictate a single obligatory emotional or moral verdict."
+          },
+          {
+            "id": "c2-capstone-l-easy-q3",
+            "prompt": "Worin sieht Dr. Lind den Unterschied zwischen Bevormundung und Aufklärung?",
+            "options": [
+              "Aufklärung verzichtet auf jeden geschichtlichen Hinweis im Ausstellungsraum.",
+              "Aufklärung stellt Belege und Perspektiven bereit, um eigenständiges Urteilen zu ermöglichen.",
+              "Bevormundung findet nur in staatlichen, nicht aber in privaten Museen statt.",
+              "Aufklärung beschränkt sich ausschließlich auf digitale Audioguides."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Wenn wir Quellen, Erwerbswege und Stimmen der Betroffenen offen ausbreiten, trauen wir den Besucherinnen und Besuchern gerade zu, sich ihr eigenes Urteil zu bilden.",
+            "explanation": "Laying out sources, acquisition histories, and marginalized voices empowers independent visitor judgment."
+          },
+          {
+            "id": "c2-capstone-l-easy-q4",
+            "prompt": "Welche Grundhaltung vertritt Dr. Lind insgesamt zur Museumskultur?",
+            "options": [
+              "Sie lehnt Provenienzforschung als übertriebene Politisierung ab.",
+              "Sie verbindet historische Offenheit mit Respekt vor der Mündigkeit des Publikums.",
+              "Sie fordert das vollständige Entfernen politischer Kontexttafeln.",
+              "Sie hält ästhetische Qualität bei belasteten Objekten für unerheblich."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwischen Bevormundung und Information eine ganze Welt!",
+            "explanation": "She champions transparent historical contextualization precisely as respect for audience autonomy."
+          }
+        ],
+        "id": "c2-capstone-listen-easy-1"
+      },
+      {
+        "id": "c2-capstone-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C2 Hörverstehen — Kultur-Feature — Teil 2 (Gespräch)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing C2 Final Mastery Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator (Stefan Kraus)",
+            "gender": "male",
+            "lineDe": "Frau Doktor Lind, viele Besucher empfinden heutige Museen manchmal eher als moralische Belehrungsanstalten denn als Orte sinnlicher Kunstbegegnung. Überfrachten wir die Ausstellungen mit Politik?",
+            "lineEn": "Dr. Lind, many visitors sometimes perceive today's museums more as moralizing lecture halls than places of sensual encounter with art. Are we overloading exhibitions with politics?"
+          },
+          {
+            "speaker": "Historikerin (Dr. Julia Lind)",
+            "gender": "female",
+            "lineDe": "Das Risiko besteht tatsächlich dort, wo Wandtexte den Eindruck erwecken, dem Publikum die einzig statthafte Empfindung vorzuschreiben. Aufklärung darf nie zum erhobenen Zeigefinger schrumpfen.",
+            "lineEn": "That risk indeed exists wherever wall texts give the impression of prescribing the sole permissible emotion to the audience. Enlightenment must never shrink to a wagging finger."
+          },
+          {
+            "speaker": "Moderator (Stefan Kraus)",
+            "gender": "male",
+            "lineDe": "Auf der anderen Seite verlangen Sie selbst aber doch entschiedene Herkunftstransparenz und kritische Einordnung belasteter Werke?",
+            "lineEn": "On the other hand, you yourself demand resolute provenance transparency and critical framing of compromised works, don't you?"
+          },
+          {
+            "speaker": "Historikerin (Dr. Julia Lind)",
+            "gender": "female",
+            "lineDe": "Unbedingt — nur liegt zwischen Bevormundung und Information eine ganze Welt! Wenn wir Quellen, Erwerbswege und Stimmen der Betroffenen offen ausbreiten, trauen wir den Besucherinnen und Besuchern gerade zu, sich ihr eigenes Urteil zu bilden.",
+            "lineEn": "Absolutely—only a whole world lies between patronizing people and informing them! When we openly lay out sources, acquisition paths, and the voices of those affected, we precisely trust visitors to form their own judgment."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-listen-easy-2-q1",
+            "prompt": "Welche Sorge vieler Museumsbesucher bringt Stefan Kraus einleitend zur Sprache?",
+            "options": [
+              "Dass moderne Ausstellungen zu wenig historische Jahreszahlen nennen",
+              "Dass moralische Belehrung die unmittelbare künstlerische Erfahrung verdränge",
+              "Dass Tickets für Sonderausstellungen unbezahlbar geworden seien",
+              "Dass alte Meisterwerke zu selten aus dem Ausland ausgeliehen werden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "viele Besucher empfinden heutige Museen manchmal eher als moralische Belehrungsanstalten denn als Orte sinnlicher Kunstbegegnung.",
+            "explanation": "Kraus relays complaints that exhibitions feel overly didactic and moralizing."
+          },
+          {
+            "id": "c2-capstone-listen-easy-2-q2",
+            "prompt": "Wann teilt Dr. Lind diesen Vorbehalt ausdrücklich?",
+            "options": [
+              "Wenn Begleittexte vorgeben, wie das Publikum ein Objekt zwingend zu bewerten habe",
+              "Wenn Kataloge mehr als hundert Seiten umfassen",
+              "Wenn Ausstellungen zeitgenössische Videoinstallationen einbinden",
+              "Wenn Schulklassen ohne Voranmeldung Führungen buchen"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "wo Wandtexte den Eindruck erwecken, dem Publikum die einzig statthafte Empfindung vorzuschreiben.",
+            "explanation": "She agrees criticism is warranted whenever wall texts dictate a single obligatory emotional or moral verdict."
+          }
+        ]
+      },
+      {
+        "id": "c2-capstone-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C2 Hörverstehen — Kultur-Feature — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Sprachnachricht",
+        "contextEn": "Short audio message on C2 Final Mastery Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator (Stefan Kraus)",
+            "gender": "male",
+            "lineDe": "Frau Doktor Lind, viele Besucher empfinden heutige Museen manchmal eher als moralische Belehrungsanstalten denn als Orte sinnlicher Kunstbegegnung. Überfrachten wir die Ausstellungen mit Politik?",
+            "lineEn": "Dr. Lind, many visitors sometimes perceive today's museums more as moralizing lecture halls than places of sensual encounter with art. Are we overloading exhibitions with politics?"
+          },
+          {
+            "speaker": "Historikerin (Dr. Julia Lind)",
+            "gender": "female",
+            "lineDe": "Das Risiko besteht tatsächlich dort, wo Wandtexte den Eindruck erwecken, dem Publikum die einzig statthafte Empfindung vorzuschreiben. Aufklärung darf nie zum erhobenen Zeigefinger schrumpfen.",
+            "lineEn": "That risk indeed exists wherever wall texts give the impression of prescribing the sole permissible emotion to the audience. Enlightenment must never shrink to a wagging finger."
+          },
+          {
+            "speaker": "Moderator (Stefan Kraus)",
+            "gender": "male",
+            "lineDe": "Auf der anderen Seite verlangen Sie selbst aber doch entschiedene Herkunftstransparenz und kritische Einordnung belasteter Werke?",
+            "lineEn": "On the other hand, you yourself demand resolute provenance transparency and critical framing of compromised works, don't you?"
+          },
+          {
+            "speaker": "Historikerin (Dr. Julia Lind)",
+            "gender": "female",
+            "lineDe": "Unbedingt — nur liegt zwischen Bevormundung und Information eine ganze Welt! Wenn wir Quellen, Erwerbswege und Stimmen der Betroffenen offen ausbreiten, trauen wir den Besucherinnen und Besuchern gerade zu, sich ihr eigenes Urteil zu bilden.",
+            "lineEn": "Absolutely—only a whole world lies between patronizing people and informing them! When we openly lay out sources, acquisition paths, and the voices of those affected, we precisely trust visitors to form their own judgment."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-listen-easy-3-q1",
+            "prompt": "Worin sieht Dr. Lind den Unterschied zwischen Bevormundung und Aufklärung?",
+            "options": [
+              "Aufklärung verzichtet auf jeden geschichtlichen Hinweis im Ausstellungsraum.",
+              "Aufklärung stellt Belege und Perspektiven bereit, um eigenständiges Urteilen zu ermöglichen.",
+              "Bevormundung findet nur in staatlichen, nicht aber in privaten Museen statt.",
+              "Aufklärung beschränkt sich ausschließlich auf digitale Audioguides."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Wenn wir Quellen, Erwerbswege und Stimmen der Betroffenen offen ausbreiten, trauen wir den Besucherinnen und Besuchern gerade zu, sich ihr eigenes Urteil zu bilden.",
+            "explanation": "Laying out sources, acquisition histories, and marginalized voices empowers independent visitor judgment."
+          },
+          {
+            "id": "c2-capstone-listen-easy-3-q2",
+            "prompt": "Welche Grundhaltung vertritt Dr. Lind insgesamt zur Museumskultur?",
+            "options": [
+              "Sie lehnt Provenienzforschung als übertriebene Politisierung ab.",
+              "Sie verbindet historische Offenheit mit Respekt vor der Mündigkeit des Publikums.",
+              "Sie fordert das vollständige Entfernen politischer Kontexttafeln.",
+              "Sie hält ästhetische Qualität bei belasteten Objekten für unerheblich."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwischen Bevormundung und Information eine ganze Welt!",
+            "explanation": "She champions transparent historical contextualization precisely as respect for audience autonomy."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 Hörverstehen — Interdisziplinäres Podium",
+        "title": "Technologische Beschleunigung unter der Lupe von Recht, Ethik und Ökonomie",
+        "contextEn": "An economist, a bioethicist, and a constitutional scholar debate regulating transformative AI technologies without stifling public benefit.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Ökonom (Prof. Paul Richter)",
+            "gender": "male",
+            "lineDe": "Meine Damen und Herren, wenn Europa jede datengetriebene Innovation vorab durch ein dichtes Geflecht von Genehmigungen schleust, reguliert es sich am Ende schlicht aus dem globalen Wettbewerb hinaus.",
+            "lineEn": "Ladies and gentlemen, if Europe routes every data-driven innovation upfront through a dense web of permits, it will simply regulate itself out of global competition in the end."
+          },
+          {
+            "speaker": "Bioethikerin (Dr. Hannah Mai)",
+            "gender": "female",
+            "lineDe": "Dieses Wettbewerbs-Totschlagargument hören wir bei jeder neuen Technologie, Herr Richter. Nur stehen in der Medizin oder Diagnostik Menschenleben und informierte Einwilligung auf dem Spiel — keine bloßen Software-Prototypen!",
+            "lineEn": "We hear that competitive trump card with every new technology, Mr. Richter. Only in medicine or diagnostics, human lives and informed consent are at stake—not mere software prototypes!"
+          },
+          {
+            "speaker": "Verfassungsrechtler (Prof. Martin Becker)",
+            "gender": "male",
+            "lineDe": "Vielleicht verrennt sich der Streit in eine falsche Alternative: Nicht das Ob der Regulierung trennt uns, sondern die Abstufung nach Risiko. Eine Musik-Empfehlung braucht gewiss nicht dasselbe Prüfverfahren wie ein Triage-Algorithmus.",
+            "lineEn": "Perhaps the dispute runs into a false dichotomy: not whether to regulate divides us, but scaling by risk. A music recommendation certainly doesn't need the same vetting procedure as a triage algorithm."
+          },
+          {
+            "speaker": "Ökonom (Prof. Paul Richter)",
+            "gender": "male",
+            "lineDe": "Einer risikobasierten Staffelung stimme ich sofort zu — vorausgesetzt, risikoarme Anwendungen bleiben von bürokratischen Meldepflichten verschont und Aufsichtsbehörden entscheiden tatsächlich innerhalb verlässlicher Fristen.",
+            "lineEn": "A risk-based tiering gets my immediate assent—provided low-risk applications are spared bureaucratic reporting duties and regulators actually decide within reliable deadlines."
+          },
+          {
+            "speaker": "Bioethikerin (Dr. Hannah Mai)",
+            "gender": "female",
+            "lineDe": "Und vorausgesetzt, bei Hochrisikosystemen in Klinik und Justiz bleibt die menschliche Letztverantwortung unantastbar, anstatt hinter komplexen Modellen zu verschwinden.",
+            "lineEn": "And provided that in high-risk systems in clinics and courts, ultimate human accountability remains inviolable instead of vanishing behind complex models."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-l-intermediate-q1",
+            "prompt": "Welches Szenario befürchtet Prof. Richter bei übermäßiger Vorab-Regulierung?",
+            "options": [
+              "Einen Vertrauensverlust der Patientinnen in medizinische Diagnostik",
+              "Den wirtschaftlichen Rückfall Europas gegenüber internationalen Wettbewerbern",
+              "Einen Mangel an richterlicher Kontrolle über Verwaltungsbehörden",
+              "Eine zunehmende Monopolisierung europäischer Musikplattformen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "reguliert es sich am Ende schlicht aus dem globalen Wettbewerb hinaus.",
+            "explanation": "Richter warns heavy ex-ante permitting could price Europe out of global technological competition."
+          },
+          {
+            "id": "c2-capstone-l-intermediate-q2",
+            "prompt": "Wie begegnet Dr. Mai diesem wirtschaftlichen Einwand?",
+            "options": [
+              "Sie bezweifelt, dass datengetriebene Anwendungen ökonomisch bedeutsam sind.",
+              "Sie betont die Schutzgüter Gesundheit und informierte Selbstbestimmung bei sensiblen Einsätzen.",
+              "Sie fordert ein allgemeines Verbot sämtlicher medizinischer Software.",
+              "Sie schlägt vor, klinische Prüfungen vollständig ins Ausland zu verlagern."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Nur stehen in der Medizin oder Diagnostik Menschenleben und informierte Einwilligung auf dem Spiel",
+            "explanation": "She counters competitive alarmism by pointing to life-and-death stakes and patient consent in medicine."
+          },
+          {
+            "id": "c2-capstone-l-intermediate-q3",
+            "prompt": "Welchen vermittelnden Lösungsansatz bringt Prof. Becker in die Runde ein?",
+            "options": [
+              "Eine freiwillige Selbstverpflichtung sämtlicher Technologiekonzerne",
+              "Eine nach Schadenspotenzial differenzierte Regulierungsintensität",
+              "Die Übertragung sämtlicher Prüfungen an Gerichte statt Behörden",
+              "Ein fünfjähriges Testmoratorium für medizinische KI-Systeme"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Nicht das Ob der Regulierung trennt uns, sondern die Abstufung nach Risiko.",
+            "explanation": "Becker proposes risk-tiered regulation rather than an all-or-nothing binary."
+          },
+          {
+            "id": "c2-capstone-l-intermediate-q4",
+            "prompt": "Welche zusätzliche Bedingung stellt Dr. Mai abschließend für Hochrisikobereiche?",
+            "options": [
+              "Vollständige Veröffentlichung aller privaten Patientendaten zu Prüfzwecken",
+              "Klare menschliche Endverantwortung in Medizin und Rechtsprechung",
+              "Streichung behördlicher Entscheidungsfristen bei neuen Zulassungen",
+              "Gleichbehandlung von Unterhaltungs-Apps und klinischen Systemen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bei Hochrisikosystemen in Klinik und Justiz bleibt die menschliche Letztverantwortung unantastbar",
+            "explanation": "She insists human ultimate accountability must remain inviolable in high-risk clinical and judicial systems."
+          }
+        ],
+        "id": "c2-capstone-listen-intermediate-1"
+      },
+      {
+        "id": "c2-capstone-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 Hörverstehen — Interdisziplinäres Podium — Teil 2 (Gespräch)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing C2 Final Mastery Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Ökonom (Prof. Paul Richter)",
+            "gender": "male",
+            "lineDe": "Meine Damen und Herren, wenn Europa jede datengetriebene Innovation vorab durch ein dichtes Geflecht von Genehmigungen schleust, reguliert es sich am Ende schlicht aus dem globalen Wettbewerb hinaus.",
+            "lineEn": "Ladies and gentlemen, if Europe routes every data-driven innovation upfront through a dense web of permits, it will simply regulate itself out of global competition in the end."
+          },
+          {
+            "speaker": "Bioethikerin (Dr. Hannah Mai)",
+            "gender": "female",
+            "lineDe": "Dieses Wettbewerbs-Totschlagargument hören wir bei jeder neuen Technologie, Herr Richter. Nur stehen in der Medizin oder Diagnostik Menschenleben und informierte Einwilligung auf dem Spiel — keine bloßen Software-Prototypen!",
+            "lineEn": "We hear that competitive trump card with every new technology, Mr. Richter. Only in medicine or diagnostics, human lives and informed consent are at stake—not mere software prototypes!"
+          },
+          {
+            "speaker": "Verfassungsrechtler (Prof. Martin Becker)",
+            "gender": "male",
+            "lineDe": "Vielleicht verrennt sich der Streit in eine falsche Alternative: Nicht das Ob der Regulierung trennt uns, sondern die Abstufung nach Risiko. Eine Musik-Empfehlung braucht gewiss nicht dasselbe Prüfverfahren wie ein Triage-Algorithmus.",
+            "lineEn": "Perhaps the dispute runs into a false dichotomy: not whether to regulate divides us, but scaling by risk. A music recommendation certainly doesn't need the same vetting procedure as a triage algorithm."
+          },
+          {
+            "speaker": "Ökonom (Prof. Paul Richter)",
+            "gender": "male",
+            "lineDe": "Einer risikobasierten Staffelung stimme ich sofort zu — vorausgesetzt, risikoarme Anwendungen bleiben von bürokratischen Meldepflichten verschont und Aufsichtsbehörden entscheiden tatsächlich innerhalb verlässlicher Fristen.",
+            "lineEn": "A risk-based tiering gets my immediate assent—provided low-risk applications are spared bureaucratic reporting duties and regulators actually decide within reliable deadlines."
+          },
+          {
+            "speaker": "Bioethikerin (Dr. Hannah Mai)",
+            "gender": "female",
+            "lineDe": "Und vorausgesetzt, bei Hochrisikosystemen in Klinik und Justiz bleibt die menschliche Letztverantwortung unantastbar, anstatt hinter komplexen Modellen zu verschwinden.",
+            "lineEn": "And provided that in high-risk systems in clinics and courts, ultimate human accountability remains inviolable instead of vanishing behind complex models."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-listen-intermediate-2-q1",
+            "prompt": "Welches Szenario befürchtet Prof. Richter bei übermäßiger Vorab-Regulierung?",
+            "options": [
+              "Einen Vertrauensverlust der Patientinnen in medizinische Diagnostik",
+              "Den wirtschaftlichen Rückfall Europas gegenüber internationalen Wettbewerbern",
+              "Einen Mangel an richterlicher Kontrolle über Verwaltungsbehörden",
+              "Eine zunehmende Monopolisierung europäischer Musikplattformen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "reguliert es sich am Ende schlicht aus dem globalen Wettbewerb hinaus.",
+            "explanation": "Richter warns heavy ex-ante permitting could price Europe out of global technological competition."
+          },
+          {
+            "id": "c2-capstone-listen-intermediate-2-q2",
+            "prompt": "Wie begegnet Dr. Mai diesem wirtschaftlichen Einwand?",
+            "options": [
+              "Sie bezweifelt, dass datengetriebene Anwendungen ökonomisch bedeutsam sind.",
+              "Sie betont die Schutzgüter Gesundheit und informierte Selbstbestimmung bei sensiblen Einsätzen.",
+              "Sie fordert ein allgemeines Verbot sämtlicher medizinischer Software.",
+              "Sie schlägt vor, klinische Prüfungen vollständig ins Ausland zu verlagern."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Nur stehen in der Medizin oder Diagnostik Menschenleben und informierte Einwilligung auf dem Spiel",
+            "explanation": "She counters competitive alarmism by pointing to life-and-death stakes and patient consent in medicine."
+          }
+        ]
+      },
+      {
+        "id": "c2-capstone-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 Hörverstehen — Interdisziplinäres Podium — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Sprachnachricht",
+        "contextEn": "Short audio message on C2 Final Mastery Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Ökonom (Prof. Paul Richter)",
+            "gender": "male",
+            "lineDe": "Meine Damen und Herren, wenn Europa jede datengetriebene Innovation vorab durch ein dichtes Geflecht von Genehmigungen schleust, reguliert es sich am Ende schlicht aus dem globalen Wettbewerb hinaus.",
+            "lineEn": "Ladies and gentlemen, if Europe routes every data-driven innovation upfront through a dense web of permits, it will simply regulate itself out of global competition in the end."
+          },
+          {
+            "speaker": "Bioethikerin (Dr. Hannah Mai)",
+            "gender": "female",
+            "lineDe": "Dieses Wettbewerbs-Totschlagargument hören wir bei jeder neuen Technologie, Herr Richter. Nur stehen in der Medizin oder Diagnostik Menschenleben und informierte Einwilligung auf dem Spiel — keine bloßen Software-Prototypen!",
+            "lineEn": "We hear that competitive trump card with every new technology, Mr. Richter. Only in medicine or diagnostics, human lives and informed consent are at stake—not mere software prototypes!"
+          },
+          {
+            "speaker": "Verfassungsrechtler (Prof. Martin Becker)",
+            "gender": "male",
+            "lineDe": "Vielleicht verrennt sich der Streit in eine falsche Alternative: Nicht das Ob der Regulierung trennt uns, sondern die Abstufung nach Risiko. Eine Musik-Empfehlung braucht gewiss nicht dasselbe Prüfverfahren wie ein Triage-Algorithmus.",
+            "lineEn": "Perhaps the dispute runs into a false dichotomy: not whether to regulate divides us, but scaling by risk. A music recommendation certainly doesn't need the same vetting procedure as a triage algorithm."
+          },
+          {
+            "speaker": "Ökonom (Prof. Paul Richter)",
+            "gender": "male",
+            "lineDe": "Einer risikobasierten Staffelung stimme ich sofort zu — vorausgesetzt, risikoarme Anwendungen bleiben von bürokratischen Meldepflichten verschont und Aufsichtsbehörden entscheiden tatsächlich innerhalb verlässlicher Fristen.",
+            "lineEn": "A risk-based tiering gets my immediate assent—provided low-risk applications are spared bureaucratic reporting duties and regulators actually decide within reliable deadlines."
+          },
+          {
+            "speaker": "Bioethikerin (Dr. Hannah Mai)",
+            "gender": "female",
+            "lineDe": "Und vorausgesetzt, bei Hochrisikosystemen in Klinik und Justiz bleibt die menschliche Letztverantwortung unantastbar, anstatt hinter komplexen Modellen zu verschwinden.",
+            "lineEn": "And provided that in high-risk systems in clinics and courts, ultimate human accountability remains inviolable instead of vanishing behind complex models."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-listen-intermediate-3-q1",
+            "prompt": "Welchen vermittelnden Lösungsansatz bringt Prof. Becker in die Runde ein?",
+            "options": [
+              "Eine freiwillige Selbstverpflichtung sämtlicher Technologiekonzerne",
+              "Eine nach Schadenspotenzial differenzierte Regulierungsintensität",
+              "Die Übertragung sämtlicher Prüfungen an Gerichte statt Behörden",
+              "Ein fünfjähriges Testmoratorium für medizinische KI-Systeme"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Nicht das Ob der Regulierung trennt uns, sondern die Abstufung nach Risiko.",
+            "explanation": "Becker proposes risk-tiered regulation rather than an all-or-nothing binary."
+          },
+          {
+            "id": "c2-capstone-listen-intermediate-3-q2",
+            "prompt": "Welche zusätzliche Bedingung stellt Dr. Mai abschließend für Hochrisikobereiche?",
+            "options": [
+              "Vollständige Veröffentlichung aller privaten Patientendaten zu Prüfzwecken",
+              "Klare menschliche Endverantwortung in Medizin und Rechtsprechung",
+              "Streichung behördlicher Entscheidungsfristen bei neuen Zulassungen",
+              "Gleichbehandlung von Unterhaltungs-Apps und klinischen Systemen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bei Hochrisikosystemen in Klinik und Justiz bleibt die menschliche Letztverantwortung unantastbar",
+            "explanation": "She insists human ultimate accountability must remain inviolable in high-risk clinical and judicial systems."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 Hörverstehen — Ironisches Symposion",
+        "title": "Überlebt langsames Denken in einer geschwätzigen Öffentlichkeit?",
+        "contextEn": "Two seasoned literary and philosophical commentators deliver a multi-layered, ironical exchange on slow reading, public polemics, and intellectual endurance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kritiker (Dr. Georg Wolf)",
+            "gender": "male",
+            "lineDe": "Lassen Sie mich einmal den Advokaten der Resignation spielen, Frau Kern: Welchen Sinn hat noch eine dreißigseitige Differenzierung über verfassungsrechtliche Güterabwägung, wenn schon ein zwanzigsekündiger Empörungsclip die gesamte Debatte abräumt?",
+            "lineEn": "Let me play the advocate of resignation for a moment, Ms. Kern: what point is there anymore in a thirty-page nuanced analysis of constitutional balancing when a twenty-second outrage clip sweeps the whole debate?"
+          },
+          {
+            "speaker": "Philosophin (Prof. Sabine Kern)",
+            "gender": "female",
+            "lineDe": "Eine hübsche Pose der Weltverachtung, Herr Wolf — nur verwechselt sie Lautstärke mit Wirkungsdauer. Empörungsclips brennen so grell wie Streichhölzer, aber morgen kennt niemand mehr ihre Zündschnur; gründliche Argumente hingegen prägen still jene Maßstäbe, an denen selbst Polemiker am Ende gemessen werden.",
+            "lineEn": "A lovely pose of world-weariness, Mr. Wolf—only it confuses loudness with staying power. Outrage clips burn as brightly as matches, yet tomorrow no one remembers their fuse; thorough arguments, by contrast, quietly shape the very benchmarks by which even polemicists are ultimately measured."
+          },
+          {
+            "speaker": "Kritiker (Dr. Georg Wolf)",
+            "gender": "male",
+            "lineDe": "Tröstlich gesagt — bloß drohen inzwischen auch manche Redaktionen und Verlage, aus Angst vor sinkenden Klicks die langen, unbequemen Gedankengänge gar nicht erst anzufordern.",
+            "lineEn": "Comfortingly put—only meanwhile some newsrooms and publishers threaten, out of fear of falling clicks, not even to commission long, uncomfortable trains of thought in the first place."
+          },
+          {
+            "speaker": "Philosophin (Prof. Sabine Kern)",
+            "gender": "female",
+            "lineDe": "Genau dort beginnt unsere Mitverantwortung: Wenn wir langsame Lektüre nur im Elfenbeinturm feiern, bleibt sie folgenlos; holen wir ihre Schärfe hingegen verständlich, witzig und unbestechlich ins öffentliche Gespräch zurück, entdecken weit mehr Menschen die Lust am eigenen Zweifel, als es jede Quote vermuten ließe.",
+            "lineEn": "Right there our shared responsibility begins: if we celebrate slow reading only inside the ivory tower, it stays inconsequential; if instead we bring its edge back intelligibly, wittily, and incorruptibly into public conversation, far more people discover the pleasure of thinking twice than any ratings metric would suggest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-l-hard-q1",
+            "prompt": "Welche Rolle nimmt Dr. Wolf im ersten Turn ausdrücklich ein?",
+            "options": [
+              "Die eines begeisterten Befürworters kurzer Videoclips",
+              "Die eines provokativ resignierten Zweiflers am Nutzen langer Analysen",
+              "Die eines Verlegers, der ausschließlich juristische Fachbücher druckt",
+              "Die eines Gegners verfassungsrechtlicher Grundrechtsabwägung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Lassen Sie mich einmal den Advokaten der Resignation spielen",
+            "explanation": "Wolf deliberately plays devil's advocate of resignation to test whether deep nuance still matters."
+          },
+          {
+            "id": "c2-capstone-l-hard-q2",
+            "prompt": "Mit welchem Bild entkräftet Prof. Kern die angebliche Übermacht kurzer Empörung?",
+            "options": [
+              "Sie vergleicht virale Clips mit kurzlebigen Streichhölzern gegenüber nachhaltigen Maßstäben.",
+              "Sie vergleicht Empörung mit einem stetig wachsenden Strom.",
+              "Sie setzt Empörungsclips mit antiken Theaterstücken gleich.",
+              "Sie nennt schnelle Debatten einen unverzichtbaren Motor der Wissenschaft."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Empörungsclips brennen so grell wie Streichhölzer, aber morgen kennt niemand mehr ihre Zündschnur",
+            "explanation": "She contrasts brief flare-up matches with durable argumentative standards."
+          },
+          {
+            "id": "c2-capstone-l-hard-q3",
+            "prompt": "Welches institutionelle Hindernis hält Dr. Wolf der optimistischen Entgegnung vor?",
+            "options": [
+              "Fehlende Meinungsfreiheit in akademischen Zeitschriften",
+              "Die Neigung von Medienhäusern, lange Texte aus Quotensorge gar nicht mehr zu beauftragen",
+              "Zu strenge Qualitätskontrollen in öffentlichen Bibliotheken",
+              "Die mangelnde Verständlichkeit juristischer Verfassungstexte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "aus Angst vor sinkenden Klicks die langen, unbequemen Gedankengänge gar nicht erst anzufordern.",
+            "explanation": "Wolf points out structural gatekeeping when media outlets stop commissioning long, demanding essays."
+          },
+          {
+            "id": "c2-capstone-l-hard-q4",
+            "prompt": "Welche Forderung richtet Prof. Kern abschließend an Intellektuelle und Publizisten?",
+            "options": [
+              "Rückzug in rein fachwissenschaftliche Seminare ohne Medienkontakt",
+              "Anspruchsvolle Differenzierung lebendig und zugänglich in die breite Öffentlichkeit zu tragen",
+              "Verzicht auf Humor und Ironie zugunsten strenger Lehrbuchsprache",
+              "Anpassung an zwanzigsekündige Sendeformate ohne komplexe Thesen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "holen wir ihre Schärfe hingegen verständlich, witzig und unbestechlich ins öffentliche Gespräch zurück",
+            "explanation": "Rather than retreating to the ivory tower, thinkers should bring lucid, witty, incorruptible nuance back into public life."
+          }
+        ],
+        "id": "c2-capstone-listen-hard-1"
+      },
+      {
+        "id": "c2-capstone-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C2 Hörverstehen — Ironisches Symposion — Teil 2 (Gespräch)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Kurzes Gespräch",
+        "contextEn": "Short Goethe C2 dialogue practicing C2 Final Mastery Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kritiker (Dr. Georg Wolf)",
+            "gender": "male",
+            "lineDe": "Lassen Sie mich einmal den Advokaten der Resignation spielen, Frau Kern: Welchen Sinn hat noch eine dreißigseitige Differenzierung über verfassungsrechtliche Güterabwägung, wenn schon ein zwanzigsekündiger Empörungsclip die gesamte Debatte abräumt?",
+            "lineEn": "Let me play the advocate of resignation for a moment, Ms. Kern: what point is there anymore in a thirty-page nuanced analysis of constitutional balancing when a twenty-second outrage clip sweeps the whole debate?"
+          },
+          {
+            "speaker": "Philosophin (Prof. Sabine Kern)",
+            "gender": "female",
+            "lineDe": "Eine hübsche Pose der Weltverachtung, Herr Wolf — nur verwechselt sie Lautstärke mit Wirkungsdauer. Empörungsclips brennen so grell wie Streichhölzer, aber morgen kennt niemand mehr ihre Zündschnur; gründliche Argumente hingegen prägen still jene Maßstäbe, an denen selbst Polemiker am Ende gemessen werden.",
+            "lineEn": "A lovely pose of world-weariness, Mr. Wolf—only it confuses loudness with staying power. Outrage clips burn as brightly as matches, yet tomorrow no one remembers their fuse; thorough arguments, by contrast, quietly shape the very benchmarks by which even polemicists are ultimately measured."
+          },
+          {
+            "speaker": "Kritiker (Dr. Georg Wolf)",
+            "gender": "male",
+            "lineDe": "Tröstlich gesagt — bloß drohen inzwischen auch manche Redaktionen und Verlage, aus Angst vor sinkenden Klicks die langen, unbequemen Gedankengänge gar nicht erst anzufordern.",
+            "lineEn": "Comfortingly put—only meanwhile some newsrooms and publishers threaten, out of fear of falling clicks, not even to commission long, uncomfortable trains of thought in the first place."
+          },
+          {
+            "speaker": "Philosophin (Prof. Sabine Kern)",
+            "gender": "female",
+            "lineDe": "Genau dort beginnt unsere Mitverantwortung: Wenn wir langsame Lektüre nur im Elfenbeinturm feiern, bleibt sie folgenlos; holen wir ihre Schärfe hingegen verständlich, witzig und unbestechlich ins öffentliche Gespräch zurück, entdecken weit mehr Menschen die Lust am eigenen Zweifel, als es jede Quote vermuten ließe.",
+            "lineEn": "Right there our shared responsibility begins: if we celebrate slow reading only inside the ivory tower, it stays inconsequential; if instead we bring its edge back intelligibly, wittily, and incorruptibly into public conversation, far more people discover the pleasure of thinking twice than any ratings metric would suggest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-listen-hard-2-q1",
+            "prompt": "Welche Rolle nimmt Dr. Wolf im ersten Turn ausdrücklich ein?",
+            "options": [
+              "Die eines begeisterten Befürworters kurzer Videoclips",
+              "Die eines provokativ resignierten Zweiflers am Nutzen langer Analysen",
+              "Die eines Verlegers, der ausschließlich juristische Fachbücher druckt",
+              "Die eines Gegners verfassungsrechtlicher Grundrechtsabwägung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Lassen Sie mich einmal den Advokaten der Resignation spielen",
+            "explanation": "Wolf deliberately plays devil's advocate of resignation to test whether deep nuance still matters."
+          },
+          {
+            "id": "c2-capstone-listen-hard-2-q2",
+            "prompt": "Mit welchem Bild entkräftet Prof. Kern die angebliche Übermacht kurzer Empörung?",
+            "options": [
+              "Sie vergleicht virale Clips mit kurzlebigen Streichhölzern gegenüber nachhaltigen Maßstäben.",
+              "Sie vergleicht Empörung mit einem stetig wachsenden Strom.",
+              "Sie setzt Empörungsclips mit antiken Theaterstücken gleich.",
+              "Sie nennt schnelle Debatten einen unverzichtbaren Motor der Wissenschaft."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Empörungsclips brennen so grell wie Streichhölzer, aber morgen kennt niemand mehr ihre Zündschnur",
+            "explanation": "She contrasts brief flare-up matches with durable argumentative standards."
+          }
+        ]
+      },
+      {
+        "id": "c2-capstone-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C2 Hörverstehen — Ironisches Symposion — Teil 3 (Ansage / Nachricht)",
+        "title": "Goethe C2 (GDS) Meisterschaft: Sprachnachricht",
+        "contextEn": "Short audio message on C2 Final Mastery Exam.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kritiker (Dr. Georg Wolf)",
+            "gender": "male",
+            "lineDe": "Lassen Sie mich einmal den Advokaten der Resignation spielen, Frau Kern: Welchen Sinn hat noch eine dreißigseitige Differenzierung über verfassungsrechtliche Güterabwägung, wenn schon ein zwanzigsekündiger Empörungsclip die gesamte Debatte abräumt?",
+            "lineEn": "Let me play the advocate of resignation for a moment, Ms. Kern: what point is there anymore in a thirty-page nuanced analysis of constitutional balancing when a twenty-second outrage clip sweeps the whole debate?"
+          },
+          {
+            "speaker": "Philosophin (Prof. Sabine Kern)",
+            "gender": "female",
+            "lineDe": "Eine hübsche Pose der Weltverachtung, Herr Wolf — nur verwechselt sie Lautstärke mit Wirkungsdauer. Empörungsclips brennen so grell wie Streichhölzer, aber morgen kennt niemand mehr ihre Zündschnur; gründliche Argumente hingegen prägen still jene Maßstäbe, an denen selbst Polemiker am Ende gemessen werden.",
+            "lineEn": "A lovely pose of world-weariness, Mr. Wolf—only it confuses loudness with staying power. Outrage clips burn as brightly as matches, yet tomorrow no one remembers their fuse; thorough arguments, by contrast, quietly shape the very benchmarks by which even polemicists are ultimately measured."
+          },
+          {
+            "speaker": "Kritiker (Dr. Georg Wolf)",
+            "gender": "male",
+            "lineDe": "Tröstlich gesagt — bloß drohen inzwischen auch manche Redaktionen und Verlage, aus Angst vor sinkenden Klicks die langen, unbequemen Gedankengänge gar nicht erst anzufordern.",
+            "lineEn": "Comfortingly put—only meanwhile some newsrooms and publishers threaten, out of fear of falling clicks, not even to commission long, uncomfortable trains of thought in the first place."
+          },
+          {
+            "speaker": "Philosophin (Prof. Sabine Kern)",
+            "gender": "female",
+            "lineDe": "Genau dort beginnt unsere Mitverantwortung: Wenn wir langsame Lektüre nur im Elfenbeinturm feiern, bleibt sie folgenlos; holen wir ihre Schärfe hingegen verständlich, witzig und unbestechlich ins öffentliche Gespräch zurück, entdecken weit mehr Menschen die Lust am eigenen Zweifel, als es jede Quote vermuten ließe.",
+            "lineEn": "Right there our shared responsibility begins: if we celebrate slow reading only inside the ivory tower, it stays inconsequential; if instead we bring its edge back intelligibly, wittily, and incorruptibly into public conversation, far more people discover the pleasure of thinking twice than any ratings metric would suggest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c2-capstone-listen-hard-3-q1",
+            "prompt": "Welches institutionelle Hindernis hält Dr. Wolf der optimistischen Entgegnung vor?",
+            "options": [
+              "Fehlende Meinungsfreiheit in akademischen Zeitschriften",
+              "Die Neigung von Medienhäusern, lange Texte aus Quotensorge gar nicht mehr zu beauftragen",
+              "Zu strenge Qualitätskontrollen in öffentlichen Bibliotheken",
+              "Die mangelnde Verständlichkeit juristischer Verfassungstexte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "aus Angst vor sinkenden Klicks die langen, unbequemen Gedankengänge gar nicht erst anzufordern.",
+            "explanation": "Wolf points out structural gatekeeping when media outlets stop commissioning long, demanding essays."
+          },
+          {
+            "id": "c2-capstone-listen-hard-3-q2",
+            "prompt": "Welche Forderung richtet Prof. Kern abschließend an Intellektuelle und Publizisten?",
+            "options": [
+              "Rückzug in rein fachwissenschaftliche Seminare ohne Medienkontakt",
+              "Anspruchsvolle Differenzierung lebendig und zugänglich in die breite Öffentlichkeit zu tragen",
+              "Verzicht auf Humor und Ironie zugunsten strenger Lehrbuchsprache",
+              "Anpassung an zwanzigsekündige Sendeformate ohne komplexe Thesen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "holen wir ihre Schärfe hingegen verständlich, witzig und unbestechlich ins öffentliche Gespräch zurück",
+            "explanation": "Rather than retreating to the ivory tower, thinkers should bring lucid, witty, incorruptible nuance back into public life."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 GDS — Teil 1: Stilistische Umformulierung",
+        "scenarioEn": "Transform colloquial statements about public debate, expertise, and tolerance into refined C2 prose (Goethe GDS Part 1 style).",
+        "promptDe": "Formulieren Sie folgende Alltagsäußerungen in einen stilistisch geschlossenen Kommentar auf C2-Niveau um: (1) Heute wollen alle immer sofort recht haben und hassen Grautöne; (2) echte Experten geben aber auch mal zu, wenn etwas unsicher ist; (3) wir müssen wieder lernen, verschiedene Meinungen auszuhalten, ohne gleich auszurasten.",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-easy-p1",
+            "labelEn": "Address intolerance for nuance & hasty certainty",
+            "keywordsDe": [
+              "eindeutig",
+              "grauton",
+              "ambiguität",
+              "rechthaber",
+              "differenz"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-easy-p2",
+            "labelEn": "Value intellectual honesty & acknowledged uncertainty",
+            "keywordsDe": [
+              "irrtum",
+              "ungewissheit",
+              "vorbehalt",
+              "redlich",
+              "eingest"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-easy-p3",
+            "labelEn": "Advocate civil disagreement & ambiguity tolerance",
+            "keywordsDe": [
+              "konsens",
+              "widerspruch",
+              "antithese",
+              "achtung",
+              "aushalten"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 230,
+        "targetConnectors": [
+          "obgleich",
+          "hingegen",
+          "vielmehr",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der öffentlichen Debatte unserer Gegenwart wächst eine Ungeduld, die nach rascher Eindeutigkeit verlangt und gedankliche Grautöne vorschnell als bloße Ausflucht verdächtigt. Obgleich komplexe Sachverhalte selten ein schlichtes Entweder-oder erlauben, verdrängt hitzige Rechthaberei vielerorts die Bereitschaft zum ruhigen, genauen Hinsehen. Redliche Fachleute zeichnen sich hingegen gerade dadurch aus, dass sie die Grenzen ihres Wissens offen einräumen und vorläufige Befunde stets unter dem strengen Vorbehalt künftiger Korrektur formulieren. Vielmehr erweist sich geistige Reife im souveränen Umgang mit Ungewissheit sowie in einer lebendigen Toleranz gegenüber produktiver Ambiguität. Insofern bedarf eine demokratische Kultur keines harmonischen Konsenses um jeden Preis, wohl aber der Fähigkeit, auch scharfe Antithesen geduldig auszuhalten, ohne den Andersdenkenden sogleich böse Absicht zu unterstellen. Erst wo Widerspruch weder durch persönliche Polemik erstickt noch durch bequeme Gleichgültigkeit verharmlost wird, gewinnt das gemeinsame Gespräch wieder jene unterscheidungsfähige Schärfe, die tragfähige und faire Lösungen überhaupt erst vorbereitet.",
+        "id": "c2-capstone-write-easy-1"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 GDS — Teil 1: Stilistische Umformulierung",
+        "scenarioEn": "Transform colloquial statements about public debate, expertise, and tolerance into refined C2 prose (Goethe GDS Part 1 style).",
+        "promptDe": "Formulieren Sie folgende Alltagsäußerungen in einen stilistisch geschlossenen Kommentar auf C2-Niveau um: (1) Heute wollen alle immer sofort recht haben und hassen Grautöne; (2) echte Experten geben aber auch mal zu, wenn etwas unsicher ist; (3) wir müssen wieder lernen, verschiedene Meinungen auszuhalten, ohne gleich auszurasten.",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-easy-p1",
+            "labelEn": "Address intolerance for nuance & hasty certainty",
+            "keywordsDe": [
+              "eindeutig",
+              "grauton",
+              "ambiguität",
+              "rechthaber",
+              "differenz"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-easy-p2",
+            "labelEn": "Value intellectual honesty & acknowledged uncertainty",
+            "keywordsDe": [
+              "irrtum",
+              "ungewissheit",
+              "vorbehalt",
+              "redlich",
+              "eingest"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-easy-p3",
+            "labelEn": "Advocate civil disagreement & ambiguity tolerance",
+            "keywordsDe": [
+              "konsens",
+              "widerspruch",
+              "antithese",
+              "achtung",
+              "aushalten"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 230,
+        "targetConnectors": [
+          "obgleich",
+          "hingegen",
+          "vielmehr",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der öffentlichen Debatte unserer Gegenwart wächst eine Ungeduld, die nach rascher Eindeutigkeit verlangt und gedankliche Grautöne vorschnell als bloße Ausflucht verdächtigt. Obgleich komplexe Sachverhalte selten ein schlichtes Entweder-oder erlauben, verdrängt hitzige Rechthaberei vielerorts die Bereitschaft zum ruhigen, genauen Hinsehen. Redliche Fachleute zeichnen sich hingegen gerade dadurch aus, dass sie die Grenzen ihres Wissens offen einräumen und vorläufige Befunde stets unter dem strengen Vorbehalt künftiger Korrektur formulieren. Vielmehr erweist sich geistige Reife im souveränen Umgang mit Ungewissheit sowie in einer lebendigen Toleranz gegenüber produktiver Ambiguität. Insofern bedarf eine demokratische Kultur keines harmonischen Konsenses um jeden Preis, wohl aber der Fähigkeit, auch scharfe Antithesen geduldig auszuhalten, ohne den Andersdenkenden sogleich böse Absicht zu unterstellen. Erst wo Widerspruch weder durch persönliche Polemik erstickt noch durch bequeme Gleichgültigkeit verharmlost wird, gewinnt das gemeinsame Gespräch wieder jene unterscheidungsfähige Schärfe, die tragfähige und faire Lösungen überhaupt erst vorbereitet.",
+        "id": "c2-capstone-write-easy-2"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 GDS — Teil 1: Stilistische Umformulierung",
+        "scenarioEn": "Transform colloquial statements about public debate, expertise, and tolerance into refined C2 prose (Goethe GDS Part 1 style).",
+        "promptDe": "Formulieren Sie folgende Alltagsäußerungen in einen stilistisch geschlossenen Kommentar auf C2-Niveau um: (1) Heute wollen alle immer sofort recht haben und hassen Grautöne; (2) echte Experten geben aber auch mal zu, wenn etwas unsicher ist; (3) wir müssen wieder lernen, verschiedene Meinungen auszuhalten, ohne gleich auszurasten.",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-easy-p1",
+            "labelEn": "Address intolerance for nuance & hasty certainty",
+            "keywordsDe": [
+              "eindeutig",
+              "grauton",
+              "ambiguität",
+              "rechthaber",
+              "differenz"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-easy-p2",
+            "labelEn": "Value intellectual honesty & acknowledged uncertainty",
+            "keywordsDe": [
+              "irrtum",
+              "ungewissheit",
+              "vorbehalt",
+              "redlich",
+              "eingest"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-easy-p3",
+            "labelEn": "Advocate civil disagreement & ambiguity tolerance",
+            "keywordsDe": [
+              "konsens",
+              "widerspruch",
+              "antithese",
+              "achtung",
+              "aushalten"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 230,
+        "targetConnectors": [
+          "obgleich",
+          "hingegen",
+          "vielmehr",
+          "insofern"
+        ],
+        "modelAnswerDe": "In der öffentlichen Debatte unserer Gegenwart wächst eine Ungeduld, die nach rascher Eindeutigkeit verlangt und gedankliche Grautöne vorschnell als bloße Ausflucht verdächtigt. Obgleich komplexe Sachverhalte selten ein schlichtes Entweder-oder erlauben, verdrängt hitzige Rechthaberei vielerorts die Bereitschaft zum ruhigen, genauen Hinsehen. Redliche Fachleute zeichnen sich hingegen gerade dadurch aus, dass sie die Grenzen ihres Wissens offen einräumen und vorläufige Befunde stets unter dem strengen Vorbehalt künftiger Korrektur formulieren. Vielmehr erweist sich geistige Reife im souveränen Umgang mit Ungewissheit sowie in einer lebendigen Toleranz gegenüber produktiver Ambiguität. Insofern bedarf eine demokratische Kultur keines harmonischen Konsenses um jeden Preis, wohl aber der Fähigkeit, auch scharfe Antithesen geduldig auszuhalten, ohne den Andersdenkenden sogleich böse Absicht zu unterstellen. Erst wo Widerspruch weder durch persönliche Polemik erstickt noch durch bequeme Gleichgültigkeit verharmlost wird, gewinnt das gemeinsame Gespräch wieder jene unterscheidungsfähige Schärfe, die tragfähige und faire Lösungen überhaupt erst vorbereitet.",
+        "id": "c2-capstone-write-easy-3"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 GDS — Teil 2: Kritische Erörterung",
+        "scenarioEn": "Write a C2 GDS essay analyzing whether democratic resilience relies primarily on formal legal rules or on cultural habits of nuanced language and empathy.",
+        "promptDe": "Erörtern Sie für die Goethe-C2-Prüfung die Frage: ‚Reichen verfassungsrechtliche Institutionen allein aus, um eine offene Gesellschaft zu schützen, oder hängt ihr Bestand ebenso sehr von sprachlicher Differenzierung und Ambiguitätstoleranz ab?‘",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-int-p1",
+            "labelEn": "Acknowledge indispensable constitutional safeguards",
+            "keywordsDe": [
+              "verfassung",
+              "rechtsstaat",
+              "institution",
+              "norm",
+              "gewaltenteilung"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-int-p2",
+            "labelEn": "Explain limits of bare formal laws without civic culture",
+            "keywordsDe": [
+              "grenze",
+              "formel",
+              "kultur",
+              "vertrauen",
+              "entleer"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-int-p3",
+            "labelEn": "Synthesize legal framework with linguistic & ethical nuance",
+            "keywordsDe": [
+              "differenzier",
+              "ambiguität",
+              "rechnung tragen",
+              "sprache",
+              "zusammenspiel"
+            ]
+          }
+        ],
+        "minWords": 170,
+        "maxWords": 260,
+        "targetConnectors": [
+          "einerseits",
+          "indessen",
+          "gleichwohl",
+          "zumal",
+          "mithin"
+        ],
+        "modelAnswerDe": "Auf den ersten Blick liegt die Vermutung nahe, eine freiheitliche Ordnung ruhe vornehmlich auf dem festen Fundament ihrer geschriebenen Verfassung und unabhängigen Gerichte. Einerseits sind verlässliche Rechtsnormen, Gewaltenteilung und einklagbare Grundrechte tatsächlich unverzichtbare Schutzschilde gegen Mehrheitswillkür; ohne diese institutionellen Schranken bliebe jede Freiheitszusage ein unverbindliches Versprechen auf Papier. Indessen greift ein rein formales Staatsverständnis deutlich zu kurz, zumal selbst die klügsten Gesetzestexte ihre lebendige Bindungskraft verlieren, sobald das gesellschaftliche Vertrauen in ihre redliche Anwendung schwindet. Wo öffentliche Sprache in enthemmte Polemik abgleitet und politische Kontrahenten nur noch als existenzielle Feinde gezeichnet werden, drohen demokratische Verfahren von innen heraus zu einer leeren Hülle zu entleeren. Gleichwohl wäre es ebenso verfehlt, gut gemeinte moralische Appelle an die Stelle harter Rechtsgarantien zu setzen. Mithin trägt erst das wechselseitige Zusammenspiel beider Ebenen dem vollen Anspruch einer offenen Republik Rechnung: Verfassungsrechtliche Leitplanken sichern verlässlich den äußeren Rahmen, während geschulte Urteilskraft, sprachliche Fähigkeit zum Differenzieren und gelebte Ambiguitätstoleranz jenen lebendigen Konsens immer wieder neu stiften, der Institutionen vor schleichender Erstarrung bewahrt.",
+        "id": "c2-capstone-write-intermediate-1"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 GDS — Teil 2: Kritische Erörterung",
+        "scenarioEn": "Write a C2 GDS essay analyzing whether democratic resilience relies primarily on formal legal rules or on cultural habits of nuanced language and empathy.",
+        "promptDe": "Erörtern Sie für die Goethe-C2-Prüfung die Frage: ‚Reichen verfassungsrechtliche Institutionen allein aus, um eine offene Gesellschaft zu schützen, oder hängt ihr Bestand ebenso sehr von sprachlicher Differenzierung und Ambiguitätstoleranz ab?‘",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-int-p1",
+            "labelEn": "Acknowledge indispensable constitutional safeguards",
+            "keywordsDe": [
+              "verfassung",
+              "rechtsstaat",
+              "institution",
+              "norm",
+              "gewaltenteilung"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-int-p2",
+            "labelEn": "Explain limits of bare formal laws without civic culture",
+            "keywordsDe": [
+              "grenze",
+              "formel",
+              "kultur",
+              "vertrauen",
+              "entleer"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-int-p3",
+            "labelEn": "Synthesize legal framework with linguistic & ethical nuance",
+            "keywordsDe": [
+              "differenzier",
+              "ambiguität",
+              "rechnung tragen",
+              "sprache",
+              "zusammenspiel"
+            ]
+          }
+        ],
+        "minWords": 170,
+        "maxWords": 260,
+        "targetConnectors": [
+          "einerseits",
+          "indessen",
+          "gleichwohl",
+          "zumal",
+          "mithin"
+        ],
+        "modelAnswerDe": "Auf den ersten Blick liegt die Vermutung nahe, eine freiheitliche Ordnung ruhe vornehmlich auf dem festen Fundament ihrer geschriebenen Verfassung und unabhängigen Gerichte. Einerseits sind verlässliche Rechtsnormen, Gewaltenteilung und einklagbare Grundrechte tatsächlich unverzichtbare Schutzschilde gegen Mehrheitswillkür; ohne diese institutionellen Schranken bliebe jede Freiheitszusage ein unverbindliches Versprechen auf Papier. Indessen greift ein rein formales Staatsverständnis deutlich zu kurz, zumal selbst die klügsten Gesetzestexte ihre lebendige Bindungskraft verlieren, sobald das gesellschaftliche Vertrauen in ihre redliche Anwendung schwindet. Wo öffentliche Sprache in enthemmte Polemik abgleitet und politische Kontrahenten nur noch als existenzielle Feinde gezeichnet werden, drohen demokratische Verfahren von innen heraus zu einer leeren Hülle zu entleeren. Gleichwohl wäre es ebenso verfehlt, gut gemeinte moralische Appelle an die Stelle harter Rechtsgarantien zu setzen. Mithin trägt erst das wechselseitige Zusammenspiel beider Ebenen dem vollen Anspruch einer offenen Republik Rechnung: Verfassungsrechtliche Leitplanken sichern verlässlich den äußeren Rahmen, während geschulte Urteilskraft, sprachliche Fähigkeit zum Differenzieren und gelebte Ambiguitätstoleranz jenen lebendigen Konsens immer wieder neu stiften, der Institutionen vor schleichender Erstarrung bewahrt.",
+        "id": "c2-capstone-write-intermediate-2"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 GDS — Teil 2: Kritische Erörterung",
+        "scenarioEn": "Write a C2 GDS essay analyzing whether democratic resilience relies primarily on formal legal rules or on cultural habits of nuanced language and empathy.",
+        "promptDe": "Erörtern Sie für die Goethe-C2-Prüfung die Frage: ‚Reichen verfassungsrechtliche Institutionen allein aus, um eine offene Gesellschaft zu schützen, oder hängt ihr Bestand ebenso sehr von sprachlicher Differenzierung und Ambiguitätstoleranz ab?‘",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-int-p1",
+            "labelEn": "Acknowledge indispensable constitutional safeguards",
+            "keywordsDe": [
+              "verfassung",
+              "rechtsstaat",
+              "institution",
+              "norm",
+              "gewaltenteilung"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-int-p2",
+            "labelEn": "Explain limits of bare formal laws without civic culture",
+            "keywordsDe": [
+              "grenze",
+              "formel",
+              "kultur",
+              "vertrauen",
+              "entleer"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-int-p3",
+            "labelEn": "Synthesize legal framework with linguistic & ethical nuance",
+            "keywordsDe": [
+              "differenzier",
+              "ambiguität",
+              "rechnung tragen",
+              "sprache",
+              "zusammenspiel"
+            ]
+          }
+        ],
+        "minWords": 170,
+        "maxWords": 260,
+        "targetConnectors": [
+          "einerseits",
+          "indessen",
+          "gleichwohl",
+          "zumal",
+          "mithin"
+        ],
+        "modelAnswerDe": "Auf den ersten Blick liegt die Vermutung nahe, eine freiheitliche Ordnung ruhe vornehmlich auf dem festen Fundament ihrer geschriebenen Verfassung und unabhängigen Gerichte. Einerseits sind verlässliche Rechtsnormen, Gewaltenteilung und einklagbare Grundrechte tatsächlich unverzichtbare Schutzschilde gegen Mehrheitswillkür; ohne diese institutionellen Schranken bliebe jede Freiheitszusage ein unverbindliches Versprechen auf Papier. Indessen greift ein rein formales Staatsverständnis deutlich zu kurz, zumal selbst die klügsten Gesetzestexte ihre lebendige Bindungskraft verlieren, sobald das gesellschaftliche Vertrauen in ihre redliche Anwendung schwindet. Wo öffentliche Sprache in enthemmte Polemik abgleitet und politische Kontrahenten nur noch als existenzielle Feinde gezeichnet werden, drohen demokratische Verfahren von innen heraus zu einer leeren Hülle zu entleeren. Gleichwohl wäre es ebenso verfehlt, gut gemeinte moralische Appelle an die Stelle harter Rechtsgarantien zu setzen. Mithin trägt erst das wechselseitige Zusammenspiel beider Ebenen dem vollen Anspruch einer offenen Republik Rechnung: Verfassungsrechtliche Leitplanken sichern verlässlich den äußeren Rahmen, während geschulte Urteilskraft, sprachliche Fähigkeit zum Differenzieren und gelebte Ambiguitätstoleranz jenen lebendigen Konsens immer wieder neu stiften, der Institutionen vor schleichender Erstarrung bewahrt.",
+        "id": "c2-capstone-write-intermediate-3"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 GDS — Meister-Essay (Synthese)",
+        "scenarioEn": "Author a grand C2 GDS capstone essay integrating artistic freedom, scientific integrity, and historical responsibility into a coherent defense of critical reason.",
+        "promptDe": "Verfassen Sie einen anspruchsvollen Prüfungsessay zur Synthese von Kunstfreiheit, wissenschaftlicher Redlichkeit und historischer Verantwortung: ‚Was hält eine aufgeklärte Gesellschaft im Innersten zusammen, wenn absolute Gewissheiten brüchig werden?‘",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-hard-p1",
+            "labelEn": "Address the collapse of naive absolute certainties",
+            "keywordsDe": [
+              "gewissheit",
+              "zweifel",
+              "fallibil",
+              "relativ",
+              "illusion"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-hard-p2",
+            "labelEn": "Connect science, law, art & historical accountability",
+            "keywordsDe": [
+              "wissenschaft",
+              "recht",
+              "kunst",
+              "aufarbeitung",
+              "begründung"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-hard-p3",
+            "labelEn": "Formulate the quintessence of mature civic reason",
+            "keywordsDe": [
+              "quintessenz",
+              "wegweisend",
+              "rechenschaft",
+              "mündig",
+              "spannungsfeld"
+            ]
+          }
+        ],
+        "minWords": 195,
+        "maxWords": 295,
+        "targetConnectors": [
+          "wenngleich",
+          "vielmehr",
+          "insofern",
+          "demgegenüber",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "In Epochen tiefgreifender Umbrüche bricht regelmäßig die alte Hoffnung auf unumstößliche Gewissheiten auf, unter deren Schutz moralische, politische und wissenschaftliche Fragen vermeintlich ein für alle Mal entschieden waren. Wenngleich der Abschied von trügerischen Dogmen bisweilen Schwindel und Orientierungsangst auslöst, bedeutet das nüchterne Eingeständnis menschlicher Irrtumsanfälligkeit keineswegs die Preisgabe verbindlicher Maßstäbe an beliebigen Relativismus. Vielmehr zeigt sich die eigentliche Reife einer aufgeklärten Gesellschaft gerade darin, wie sie jenseits starrer Illusionen öffentlich Rechenschaft ablegt. In der Wissenschaft bewährt sich diese Haltung durch offene Falsifikation, überprüfbare Methodik und selbstkritische Fehlerkorrektur; im Verfassungsstaat durch nachvollziehbare Begründungspflichten und verhältnismäßige Güterabwägung; in Kunst und Publizistik schließlich durch jene wache Sprache, die gegen den Strich liest und historische Aufarbeitung vor hohler Routine bewahrt. Demgegenüber droht überall dort geistiger wie politischer Verfall, wo komplexe Wirklichkeit durch wohlfeile Parolen übertüncht oder kritische Gegenrede als Störung abgetan wird. Insofern erweist sich eine Haltung als wegweisend, die das produktive Spannungsfeld zwischen entschiedenem Handeln und fortwährender Selbstprüfung bewusst bejaht. Die Quintessenz demokratischer Mündigkeit liegt demzufolge nicht im Besitz unfehlbarer Wahrheiten, sondern in der gemeinsamen Disziplin, Gründe offenzulegen, Widersprüche auszuhalten und jeder neuen Generation aufs Neue verantwortbare Antworten abzuringen.",
+        "id": "c2-capstone-write-hard-1"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 GDS — Meister-Essay (Synthese)",
+        "scenarioEn": "Author a grand C2 GDS capstone essay integrating artistic freedom, scientific integrity, and historical responsibility into a coherent defense of critical reason.",
+        "promptDe": "Verfassen Sie einen anspruchsvollen Prüfungsessay zur Synthese von Kunstfreiheit, wissenschaftlicher Redlichkeit und historischer Verantwortung: ‚Was hält eine aufgeklärte Gesellschaft im Innersten zusammen, wenn absolute Gewissheiten brüchig werden?‘",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-hard-p1",
+            "labelEn": "Address the collapse of naive absolute certainties",
+            "keywordsDe": [
+              "gewissheit",
+              "zweifel",
+              "fallibil",
+              "relativ",
+              "illusion"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-hard-p2",
+            "labelEn": "Connect science, law, art & historical accountability",
+            "keywordsDe": [
+              "wissenschaft",
+              "recht",
+              "kunst",
+              "aufarbeitung",
+              "begründung"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-hard-p3",
+            "labelEn": "Formulate the quintessence of mature civic reason",
+            "keywordsDe": [
+              "quintessenz",
+              "wegweisend",
+              "rechenschaft",
+              "mündig",
+              "spannungsfeld"
+            ]
+          }
+        ],
+        "minWords": 195,
+        "maxWords": 295,
+        "targetConnectors": [
+          "wenngleich",
+          "vielmehr",
+          "insofern",
+          "demgegenüber",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "In Epochen tiefgreifender Umbrüche bricht regelmäßig die alte Hoffnung auf unumstößliche Gewissheiten auf, unter deren Schutz moralische, politische und wissenschaftliche Fragen vermeintlich ein für alle Mal entschieden waren. Wenngleich der Abschied von trügerischen Dogmen bisweilen Schwindel und Orientierungsangst auslöst, bedeutet das nüchterne Eingeständnis menschlicher Irrtumsanfälligkeit keineswegs die Preisgabe verbindlicher Maßstäbe an beliebigen Relativismus. Vielmehr zeigt sich die eigentliche Reife einer aufgeklärten Gesellschaft gerade darin, wie sie jenseits starrer Illusionen öffentlich Rechenschaft ablegt. In der Wissenschaft bewährt sich diese Haltung durch offene Falsifikation, überprüfbare Methodik und selbstkritische Fehlerkorrektur; im Verfassungsstaat durch nachvollziehbare Begründungspflichten und verhältnismäßige Güterabwägung; in Kunst und Publizistik schließlich durch jene wache Sprache, die gegen den Strich liest und historische Aufarbeitung vor hohler Routine bewahrt. Demgegenüber droht überall dort geistiger wie politischer Verfall, wo komplexe Wirklichkeit durch wohlfeile Parolen übertüncht oder kritische Gegenrede als Störung abgetan wird. Insofern erweist sich eine Haltung als wegweisend, die das produktive Spannungsfeld zwischen entschiedenem Handeln und fortwährender Selbstprüfung bewusst bejaht. Die Quintessenz demokratischer Mündigkeit liegt demzufolge nicht im Besitz unfehlbarer Wahrheiten, sondern in der gemeinsamen Disziplin, Gründe offenzulegen, Widersprüche auszuhalten und jeder neuen Generation aufs Neue verantwortbare Antworten abzuringen.",
+        "id": "c2-capstone-write-hard-2"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 GDS — Meister-Essay (Synthese)",
+        "scenarioEn": "Author a grand C2 GDS capstone essay integrating artistic freedom, scientific integrity, and historical responsibility into a coherent defense of critical reason.",
+        "promptDe": "Verfassen Sie einen anspruchsvollen Prüfungsessay zur Synthese von Kunstfreiheit, wissenschaftlicher Redlichkeit und historischer Verantwortung: ‚Was hält eine aufgeklärte Gesellschaft im Innersten zusammen, wenn absolute Gewissheiten brüchig werden?‘",
+        "requiredPoints": [
+          {
+            "id": "c2-capstone-w-hard-p1",
+            "labelEn": "Address the collapse of naive absolute certainties",
+            "keywordsDe": [
+              "gewissheit",
+              "zweifel",
+              "fallibil",
+              "relativ",
+              "illusion"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-hard-p2",
+            "labelEn": "Connect science, law, art & historical accountability",
+            "keywordsDe": [
+              "wissenschaft",
+              "recht",
+              "kunst",
+              "aufarbeitung",
+              "begründung"
+            ]
+          },
+          {
+            "id": "c2-capstone-w-hard-p3",
+            "labelEn": "Formulate the quintessence of mature civic reason",
+            "keywordsDe": [
+              "quintessenz",
+              "wegweisend",
+              "rechenschaft",
+              "mündig",
+              "spannungsfeld"
+            ]
+          }
+        ],
+        "minWords": 195,
+        "maxWords": 295,
+        "targetConnectors": [
+          "wenngleich",
+          "vielmehr",
+          "insofern",
+          "demgegenüber",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "In Epochen tiefgreifender Umbrüche bricht regelmäßig die alte Hoffnung auf unumstößliche Gewissheiten auf, unter deren Schutz moralische, politische und wissenschaftliche Fragen vermeintlich ein für alle Mal entschieden waren. Wenngleich der Abschied von trügerischen Dogmen bisweilen Schwindel und Orientierungsangst auslöst, bedeutet das nüchterne Eingeständnis menschlicher Irrtumsanfälligkeit keineswegs die Preisgabe verbindlicher Maßstäbe an beliebigen Relativismus. Vielmehr zeigt sich die eigentliche Reife einer aufgeklärten Gesellschaft gerade darin, wie sie jenseits starrer Illusionen öffentlich Rechenschaft ablegt. In der Wissenschaft bewährt sich diese Haltung durch offene Falsifikation, überprüfbare Methodik und selbstkritische Fehlerkorrektur; im Verfassungsstaat durch nachvollziehbare Begründungspflichten und verhältnismäßige Güterabwägung; in Kunst und Publizistik schließlich durch jene wache Sprache, die gegen den Strich liest und historische Aufarbeitung vor hohler Routine bewahrt. Demgegenüber droht überall dort geistiger wie politischer Verfall, wo komplexe Wirklichkeit durch wohlfeile Parolen übertüncht oder kritische Gegenrede als Störung abgetan wird. Insofern erweist sich eine Haltung als wegweisend, die das produktive Spannungsfeld zwischen entschiedenem Handeln und fortwährender Selbstprüfung bewusst bejaht. Die Quintessenz demokratischer Mündigkeit liegt demzufolge nicht im Besitz unfehlbarer Wahrheiten, sondern in der gemeinsamen Disziplin, Gründe offenzulegen, Widersprüche auszuhalten und jeder neuen Generation aufs Neue verantwortbare Antworten abzuringen.",
+        "id": "c2-capstone-write-hard-3"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 GDS — Teil 1: Strukturierter Kurzvortrag",
+        "scenarioEn": "Deliver a polished C2 GDS presentation on why ambiguity tolerance is an essential civic virtue in polarized societies.",
+        "promptDe": "Halten Sie einen strukturierten Kurzvortrag zum Thema ‚Ambiguitätstoleranz als demokratische Schlüsselkompetenz‘. Beleuchten Sie Ursachen heutiger Polarisierung, Gefahren vorschneller Eindeutigkeit sowie konkrete Bildungs- und Medienimpulse.",
+        "cueCards": [
+          "Wachsende Abneigung gegen Grautöne unter digitalem Erregungsdruck",
+          "Unterscheidung zwischen Prinzipientreue und dogmatischer Rechthaberei",
+          "Stärkung von Diskursfähigkeit in Schule, Kultur und Publizistik"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening thesis & diagnosis",
+            "patternsDe": [
+              "im mittelpunkt meines beitrags",
+              "kaum eine fähigkeit wird heute",
+              "zunächst fällt auf"
+            ]
+          },
+          {
+            "labelEn": "Clarifying key distinction",
+            "patternsDe": [
+              "dabei darf man jedoch nicht",
+              "es handelt sich keineswegs um",
+              "vielmehr befähigt sie"
+            ]
+          },
+          {
+            "labelEn": "Closing recommendation",
+            "patternsDe": [
+              "um diese kompetenz zu stärken",
+              "abschließend möchte ich betonen",
+              "erst dann gewinnt"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "Im Mittelpunkt meines Beitrags steht die Frage, warum Ambiguitätstoleranz heute zu den dringlichsten demokratischen Schlüsselkompetenzen zählt. Zunächst fällt auf, dass digitale Aufmerksamkeitslogiken komplexe Konflikte fast unweigerlich auf schrille Freund-Feind-Muster zuspitzen. Dabei darf man jedoch nicht dem Missverständnis erliegen, Toleranz gegenüber Mehrdeutigkeit bedeute Beliebigkeit oder Standpunktlosigkeit. Es handelt sich keineswegs um feiges Zögern; vielmehr befähigt sie uns dazu, auch in unübersichtlichen Lagen klar zu handeln, ohne berechtigte Gegenargumente abzuwerten. Außerdem schützt ein wacher Sinn für Grautöne vor gefährlicher Selbstgerechtigkeit, weil er die eigene Perspektive stets korrigierbar hält. Um diese Kompetenz zu stärken, brauchen wir sowohl in Schulen als auch im Qualitätsjournalismus Räume, in denen nicht der schnellste Spruch, sondern das sorgfältigste Abwägen zählt. Abschließend möchte ich betonen, dass demokratische Streitkultur genau von diesem Mut zur Unschärfe lebt.",
+        "partnerQuestionDe": "Befürchten Sie nicht, dass zu viel Verständnis für unterschiedliche Blickwinkel in Krisenlagen zu zögerlichen Halbheiten führt, wo entschiedenes Handeln gefragt wäre?",
+        "id": "c2-capstone-speak-easy-1"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 GDS — Teil 1: Strukturierter Kurzvortrag",
+        "scenarioEn": "Deliver a polished C2 GDS presentation on why ambiguity tolerance is an essential civic virtue in polarized societies.",
+        "promptDe": "Halten Sie einen strukturierten Kurzvortrag zum Thema ‚Ambiguitätstoleranz als demokratische Schlüsselkompetenz‘. Beleuchten Sie Ursachen heutiger Polarisierung, Gefahren vorschneller Eindeutigkeit sowie konkrete Bildungs- und Medienimpulse.",
+        "cueCards": [
+          "Wachsende Abneigung gegen Grautöne unter digitalem Erregungsdruck",
+          "Unterscheidung zwischen Prinzipientreue und dogmatischer Rechthaberei",
+          "Stärkung von Diskursfähigkeit in Schule, Kultur und Publizistik"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening thesis & diagnosis",
+            "patternsDe": [
+              "im mittelpunkt meines beitrags",
+              "kaum eine fähigkeit wird heute",
+              "zunächst fällt auf"
+            ]
+          },
+          {
+            "labelEn": "Clarifying key distinction",
+            "patternsDe": [
+              "dabei darf man jedoch nicht",
+              "es handelt sich keineswegs um",
+              "vielmehr befähigt sie"
+            ]
+          },
+          {
+            "labelEn": "Closing recommendation",
+            "patternsDe": [
+              "um diese kompetenz zu stärken",
+              "abschließend möchte ich betonen",
+              "erst dann gewinnt"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "Im Mittelpunkt meines Beitrags steht die Frage, warum Ambiguitätstoleranz heute zu den dringlichsten demokratischen Schlüsselkompetenzen zählt. Zunächst fällt auf, dass digitale Aufmerksamkeitslogiken komplexe Konflikte fast unweigerlich auf schrille Freund-Feind-Muster zuspitzen. Dabei darf man jedoch nicht dem Missverständnis erliegen, Toleranz gegenüber Mehrdeutigkeit bedeute Beliebigkeit oder Standpunktlosigkeit. Es handelt sich keineswegs um feiges Zögern; vielmehr befähigt sie uns dazu, auch in unübersichtlichen Lagen klar zu handeln, ohne berechtigte Gegenargumente abzuwerten. Außerdem schützt ein wacher Sinn für Grautöne vor gefährlicher Selbstgerechtigkeit, weil er die eigene Perspektive stets korrigierbar hält. Um diese Kompetenz zu stärken, brauchen wir sowohl in Schulen als auch im Qualitätsjournalismus Räume, in denen nicht der schnellste Spruch, sondern das sorgfältigste Abwägen zählt. Abschließend möchte ich betonen, dass demokratische Streitkultur genau von diesem Mut zur Unschärfe lebt.",
+        "partnerQuestionDe": "Befürchten Sie nicht, dass zu viel Verständnis für unterschiedliche Blickwinkel in Krisenlagen zu zögerlichen Halbheiten führt, wo entschiedenes Handeln gefragt wäre?",
+        "id": "c2-capstone-speak-easy-2"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C2 GDS — Teil 1: Strukturierter Kurzvortrag",
+        "scenarioEn": "Deliver a polished C2 GDS presentation on why ambiguity tolerance is an essential civic virtue in polarized societies.",
+        "promptDe": "Halten Sie einen strukturierten Kurzvortrag zum Thema ‚Ambiguitätstoleranz als demokratische Schlüsselkompetenz‘. Beleuchten Sie Ursachen heutiger Polarisierung, Gefahren vorschneller Eindeutigkeit sowie konkrete Bildungs- und Medienimpulse.",
+        "cueCards": [
+          "Wachsende Abneigung gegen Grautöne unter digitalem Erregungsdruck",
+          "Unterscheidung zwischen Prinzipientreue und dogmatischer Rechthaberei",
+          "Stärkung von Diskursfähigkeit in Schule, Kultur und Publizistik"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening thesis & diagnosis",
+            "patternsDe": [
+              "im mittelpunkt meines beitrags",
+              "kaum eine fähigkeit wird heute",
+              "zunächst fällt auf"
+            ]
+          },
+          {
+            "labelEn": "Clarifying key distinction",
+            "patternsDe": [
+              "dabei darf man jedoch nicht",
+              "es handelt sich keineswegs um",
+              "vielmehr befähigt sie"
+            ]
+          },
+          {
+            "labelEn": "Closing recommendation",
+            "patternsDe": [
+              "um diese kompetenz zu stärken",
+              "abschließend möchte ich betonen",
+              "erst dann gewinnt"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "modelTranscriptDe": "Im Mittelpunkt meines Beitrags steht die Frage, warum Ambiguitätstoleranz heute zu den dringlichsten demokratischen Schlüsselkompetenzen zählt. Zunächst fällt auf, dass digitale Aufmerksamkeitslogiken komplexe Konflikte fast unweigerlich auf schrille Freund-Feind-Muster zuspitzen. Dabei darf man jedoch nicht dem Missverständnis erliegen, Toleranz gegenüber Mehrdeutigkeit bedeute Beliebigkeit oder Standpunktlosigkeit. Es handelt sich keineswegs um feiges Zögern; vielmehr befähigt sie uns dazu, auch in unübersichtlichen Lagen klar zu handeln, ohne berechtigte Gegenargumente abzuwerten. Außerdem schützt ein wacher Sinn für Grautöne vor gefährlicher Selbstgerechtigkeit, weil er die eigene Perspektive stets korrigierbar hält. Um diese Kompetenz zu stärken, brauchen wir sowohl in Schulen als auch im Qualitätsjournalismus Räume, in denen nicht der schnellste Spruch, sondern das sorgfältigste Abwägen zählt. Abschließend möchte ich betonen, dass demokratische Streitkultur genau von diesem Mut zur Unschärfe lebt.",
+        "partnerQuestionDe": "Befürchten Sie nicht, dass zu viel Verständnis für unterschiedliche Blickwinkel in Krisenlagen zu zögerlichen Halbheiten führt, wo entschiedenes Handeln gefragt wäre?",
+        "id": "c2-capstone-speak-easy-3"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 GDS — Teil 2: Kontroverse Diskussion",
+        "scenarioEn": "Engage in a C2 GDS dialogue arguing that technological speed must remain subordinate to democratic and ethical deliberation.",
+        "promptDe": "Verteidigen Sie in einem Prüfungsgespräch die Position, dass demokratische und ethische Beratung trotz globalen Innovationswettbewerbs nicht zugunsten bloßer Geschwindigkeit ausgehebelt werden darf.",
+        "cueCards": [
+          "Reaktion auf das Argument des globalen Standort- und Tempo-Wettbewerbs",
+          "Rechtsstaatliche und bioethische Langzeitschäden überhasteter Deregulierung",
+          "Verbindung von zügiger Verfahrensorganisation mit unverzichtbarer demokratischer Kontrolle"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Addressing the competitor's urgency",
+            "patternsDe": [
+              "gewiss spielt geschwindigkeit eine rolle",
+              "doch das argument des wettbewerbsdrucks",
+              "auf dauer rächt sich"
+            ]
+          },
+          {
+            "labelEn": "Defending ethical & legal deliberation",
+            "patternsDe": [
+              "demgegenüber sichern",
+              "ohne transparente prüfung",
+              "überdies schafft gerade"
+            ]
+          },
+          {
+            "labelEn": "Pragmatic synthesis",
+            "patternsDe": [
+              "deshalb plädiere ich nicht für",
+              "sondern für schlanke verfahren",
+              "so lässt sich"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "modelTranscriptDe": "Gewiss spielt Geschwindigkeit eine wichtige Rolle im globalen Innovationswettbewerb, doch das beliebte Argument des Wettbewerbsdrucks taugt nicht als Freibrief zur Aushebelung demokratischer Kontrolle. Auf Dauer rächt sich nämlich jede überhastete Einführung sensibler Technologien, sobald Grundrechtseingriffe, Datenmissbrauch oder medizinische Schäden das Vertrauen der Bevölkerung nachhaltig zerstören. Demgegenüber sichern sorgfältige parlamentarische Beratung und unabhängige Prüfung genau jene gesellschaftliche Verlässlichkeit, ohne die selbst glänzende technische Erfindungen am berechtigten Widerstand der Öffentlichkeit scheitern. Überdies schafft gerade ein klarer rechtsstaatlicher Rahmen langfristige Planungssicherheit für verantwortliche Unternehmen und Forschungsteams. Deshalb plädiere ich nicht für lähmende Bürokratie, sondern für schlanke, digitale Verfahren mit klaren Fristen und risikobasierten Prüfstandards. Ich halte diesen Weg außerdem für wirtschaftlich klüger. So lässt sich technische Tatkraft mit ethischer Verantwortung verbinden, statt beides leichtfertig gegeneinander auszuspielen.",
+        "partnerQuestionDe": "Und wie reagieren Sie, wenn autoritäre Staaten ohne jedes ethische Prüfverfahren vollendete Tatsachen schaffen und europäische Standards dadurch faktisch unterlaufen?",
+        "id": "c2-capstone-speak-intermediate-1"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 GDS — Teil 2: Kontroverse Diskussion",
+        "scenarioEn": "Engage in a C2 GDS dialogue arguing that technological speed must remain subordinate to democratic and ethical deliberation.",
+        "promptDe": "Verteidigen Sie in einem Prüfungsgespräch die Position, dass demokratische und ethische Beratung trotz globalen Innovationswettbewerbs nicht zugunsten bloßer Geschwindigkeit ausgehebelt werden darf.",
+        "cueCards": [
+          "Reaktion auf das Argument des globalen Standort- und Tempo-Wettbewerbs",
+          "Rechtsstaatliche und bioethische Langzeitschäden überhasteter Deregulierung",
+          "Verbindung von zügiger Verfahrensorganisation mit unverzichtbarer demokratischer Kontrolle"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Addressing the competitor's urgency",
+            "patternsDe": [
+              "gewiss spielt geschwindigkeit eine rolle",
+              "doch das argument des wettbewerbsdrucks",
+              "auf dauer rächt sich"
+            ]
+          },
+          {
+            "labelEn": "Defending ethical & legal deliberation",
+            "patternsDe": [
+              "demgegenüber sichern",
+              "ohne transparente prüfung",
+              "überdies schafft gerade"
+            ]
+          },
+          {
+            "labelEn": "Pragmatic synthesis",
+            "patternsDe": [
+              "deshalb plädiere ich nicht für",
+              "sondern für schlanke verfahren",
+              "so lässt sich"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "modelTranscriptDe": "Gewiss spielt Geschwindigkeit eine wichtige Rolle im globalen Innovationswettbewerb, doch das beliebte Argument des Wettbewerbsdrucks taugt nicht als Freibrief zur Aushebelung demokratischer Kontrolle. Auf Dauer rächt sich nämlich jede überhastete Einführung sensibler Technologien, sobald Grundrechtseingriffe, Datenmissbrauch oder medizinische Schäden das Vertrauen der Bevölkerung nachhaltig zerstören. Demgegenüber sichern sorgfältige parlamentarische Beratung und unabhängige Prüfung genau jene gesellschaftliche Verlässlichkeit, ohne die selbst glänzende technische Erfindungen am berechtigten Widerstand der Öffentlichkeit scheitern. Überdies schafft gerade ein klarer rechtsstaatlicher Rahmen langfristige Planungssicherheit für verantwortliche Unternehmen und Forschungsteams. Deshalb plädiere ich nicht für lähmende Bürokratie, sondern für schlanke, digitale Verfahren mit klaren Fristen und risikobasierten Prüfstandards. Ich halte diesen Weg außerdem für wirtschaftlich klüger. So lässt sich technische Tatkraft mit ethischer Verantwortung verbinden, statt beides leichtfertig gegeneinander auszuspielen.",
+        "partnerQuestionDe": "Und wie reagieren Sie, wenn autoritäre Staaten ohne jedes ethische Prüfverfahren vollendete Tatsachen schaffen und europäische Standards dadurch faktisch unterlaufen?",
+        "id": "c2-capstone-speak-intermediate-2"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C2 GDS — Teil 2: Kontroverse Diskussion",
+        "scenarioEn": "Engage in a C2 GDS dialogue arguing that technological speed must remain subordinate to democratic and ethical deliberation.",
+        "promptDe": "Verteidigen Sie in einem Prüfungsgespräch die Position, dass demokratische und ethische Beratung trotz globalen Innovationswettbewerbs nicht zugunsten bloßer Geschwindigkeit ausgehebelt werden darf.",
+        "cueCards": [
+          "Reaktion auf das Argument des globalen Standort- und Tempo-Wettbewerbs",
+          "Rechtsstaatliche und bioethische Langzeitschäden überhasteter Deregulierung",
+          "Verbindung von zügiger Verfahrensorganisation mit unverzichtbarer demokratischer Kontrolle"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Addressing the competitor's urgency",
+            "patternsDe": [
+              "gewiss spielt geschwindigkeit eine rolle",
+              "doch das argument des wettbewerbsdrucks",
+              "auf dauer rächt sich"
+            ]
+          },
+          {
+            "labelEn": "Defending ethical & legal deliberation",
+            "patternsDe": [
+              "demgegenüber sichern",
+              "ohne transparente prüfung",
+              "überdies schafft gerade"
+            ]
+          },
+          {
+            "labelEn": "Pragmatic synthesis",
+            "patternsDe": [
+              "deshalb plädiere ich nicht für",
+              "sondern für schlanke verfahren",
+              "so lässt sich"
+            ]
+          }
+        ],
+        "minWords": 125,
+        "modelTranscriptDe": "Gewiss spielt Geschwindigkeit eine wichtige Rolle im globalen Innovationswettbewerb, doch das beliebte Argument des Wettbewerbsdrucks taugt nicht als Freibrief zur Aushebelung demokratischer Kontrolle. Auf Dauer rächt sich nämlich jede überhastete Einführung sensibler Technologien, sobald Grundrechtseingriffe, Datenmissbrauch oder medizinische Schäden das Vertrauen der Bevölkerung nachhaltig zerstören. Demgegenüber sichern sorgfältige parlamentarische Beratung und unabhängige Prüfung genau jene gesellschaftliche Verlässlichkeit, ohne die selbst glänzende technische Erfindungen am berechtigten Widerstand der Öffentlichkeit scheitern. Überdies schafft gerade ein klarer rechtsstaatlicher Rahmen langfristige Planungssicherheit für verantwortliche Unternehmen und Forschungsteams. Deshalb plädiere ich nicht für lähmende Bürokratie, sondern für schlanke, digitale Verfahren mit klaren Fristen und risikobasierten Prüfstandards. Ich halte diesen Weg außerdem für wirtschaftlich klüger. So lässt sich technische Tatkraft mit ethischer Verantwortung verbinden, statt beides leichtfertig gegeneinander auszuspielen.",
+        "partnerQuestionDe": "Und wie reagieren Sie, wenn autoritäre Staaten ohne jedes ethische Prüfverfahren vollendete Tatsachen schaffen und europäische Standards dadurch faktisch unterlaufen?",
+        "id": "c2-capstone-speak-intermediate-3"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 GDS — Finale Disputation",
+        "scenarioEn": "Deliver a tour-de-force C2 final rebuttal refuting the claim that linguistic, literary, and philosophical critique are powerless against material crises.",
+        "promptDe": "Widerlegen Sie in einer rhetorisch souveränen Schlussdisputation die These: ‚Angesichts harter ökonomischer, ökologischer und geopolitischer Krisen bleiben Sprachkritik, Literatur und Philosophie letztlich ohnmächtige Luxusbeschäftigungen.‘",
+        "cueCards": [
+          "Entkräftung einer kurzsichtigen Gegenüberstellung von Geist und harter Realpolitik",
+          "Nachweis, wie Begriffe, Narrative und Rechtsauslegung reale Machtverhältnisse formen",
+          "Schlussplädoyer für intellektuelle Wachsamkeit als Voraussetzung praktischer Orientierung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening rebuttal of false realism",
+            "patternsDe": [
+              "wer so argumentiert, hält sich",
+              "auf den ersten blick mag diese skepsis",
+              "doch gerade dieser vermeintliche realismus"
+            ]
+          },
+          {
+            "labelEn": "Demonstrating real-world power of language & thought",
+            "patternsDe": [
+              "tatsächlich beginnen fast alle",
+              "ob verfassungsauslegung, medienkritik oder",
+              "wer die sprache eines konflikts"
+            ]
+          },
+          {
+            "labelEn": "Memorable GDS closing statement",
+            "patternsDe": [
+              "weit davon entfernt, ein luxus zu sein",
+              "kurzum: ohne kritische reflexion",
+              "erst sie befähigt uns"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "modelTranscriptDe": "Auf den ersten Blick mag diese Skepsis gegenüber geistigen Disziplinen pragmatisch klingen, doch gerade dieser vermeintliche Realismus erweist sich bei näherer Betrachtung als erstaunlich kurzsichtig. Wer so argumentiert, hält sich allein an materielle Oberflächen und übersieht dabei völlig, welche reale Macht in Begriffen, Deutungsrahmen und öffentlichen Erzählungen steckt. Tatsächlich beginnen fast alle großen politischen wie gesellschaftlichen Umwälzungen damit, dass eingespielte Selbstverständlichkeiten sprachlich und gedanklich kritisch hinterfragt werden. Ob Verfassungsauslegung, Medienkritik oder Wissenschaftsethik — überall entscheiden die Genauigkeit unserer Unterscheidungen und die Redlichkeit unseres Zweifels darüber, welche konkreten Lösungen überhaupt denkbar erscheinen. Außerdem entlarven Literatur und Philosophie rechtzeitig jene verschleiernden Parolen, mit denen Krisen oft gefährlich vereinfacht werden. Weit davon entfernt, ein Luxus zu sein, bildet geistige Wachsamkeit somit das unentbehrliche Fundament kluger gesellschaftlicher Praxis. Kurzum: Ohne kritische Reflexion tappt selbst der tatkräftigste Pragmatismus im Dunkeln — erst sie befähigt uns, akuten Handlungsdruck und menschliche Maßstäbe dauerhaft zusammenzudenken.",
+        "partnerQuestionDe": "Schließt Ihre Verteidigung der kritischen Reflexion auch die Gefahr ein, dass wir vor lauter feinsinnigem Differenzieren am Ende doch den richtigen Zeitpunkt zum entschiedenen Eingreifen verpassen?",
+        "id": "c2-capstone-speak-hard-1"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 GDS — Finale Disputation",
+        "scenarioEn": "Deliver a tour-de-force C2 final rebuttal refuting the claim that linguistic, literary, and philosophical critique are powerless against material crises.",
+        "promptDe": "Widerlegen Sie in einer rhetorisch souveränen Schlussdisputation die These: ‚Angesichts harter ökonomischer, ökologischer und geopolitischer Krisen bleiben Sprachkritik, Literatur und Philosophie letztlich ohnmächtige Luxusbeschäftigungen.‘",
+        "cueCards": [
+          "Entkräftung einer kurzsichtigen Gegenüberstellung von Geist und harter Realpolitik",
+          "Nachweis, wie Begriffe, Narrative und Rechtsauslegung reale Machtverhältnisse formen",
+          "Schlussplädoyer für intellektuelle Wachsamkeit als Voraussetzung praktischer Orientierung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening rebuttal of false realism",
+            "patternsDe": [
+              "wer so argumentiert, hält sich",
+              "auf den ersten blick mag diese skepsis",
+              "doch gerade dieser vermeintliche realismus"
+            ]
+          },
+          {
+            "labelEn": "Demonstrating real-world power of language & thought",
+            "patternsDe": [
+              "tatsächlich beginnen fast alle",
+              "ob verfassungsauslegung, medienkritik oder",
+              "wer die sprache eines konflikts"
+            ]
+          },
+          {
+            "labelEn": "Memorable GDS closing statement",
+            "patternsDe": [
+              "weit davon entfernt, ein luxus zu sein",
+              "kurzum: ohne kritische reflexion",
+              "erst sie befähigt uns"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "modelTranscriptDe": "Auf den ersten Blick mag diese Skepsis gegenüber geistigen Disziplinen pragmatisch klingen, doch gerade dieser vermeintliche Realismus erweist sich bei näherer Betrachtung als erstaunlich kurzsichtig. Wer so argumentiert, hält sich allein an materielle Oberflächen und übersieht dabei völlig, welche reale Macht in Begriffen, Deutungsrahmen und öffentlichen Erzählungen steckt. Tatsächlich beginnen fast alle großen politischen wie gesellschaftlichen Umwälzungen damit, dass eingespielte Selbstverständlichkeiten sprachlich und gedanklich kritisch hinterfragt werden. Ob Verfassungsauslegung, Medienkritik oder Wissenschaftsethik — überall entscheiden die Genauigkeit unserer Unterscheidungen und die Redlichkeit unseres Zweifels darüber, welche konkreten Lösungen überhaupt denkbar erscheinen. Außerdem entlarven Literatur und Philosophie rechtzeitig jene verschleiernden Parolen, mit denen Krisen oft gefährlich vereinfacht werden. Weit davon entfernt, ein Luxus zu sein, bildet geistige Wachsamkeit somit das unentbehrliche Fundament kluger gesellschaftlicher Praxis. Kurzum: Ohne kritische Reflexion tappt selbst der tatkräftigste Pragmatismus im Dunkeln — erst sie befähigt uns, akuten Handlungsdruck und menschliche Maßstäbe dauerhaft zusammenzudenken.",
+        "partnerQuestionDe": "Schließt Ihre Verteidigung der kritischen Reflexion auch die Gefahr ein, dass wir vor lauter feinsinnigem Differenzieren am Ende doch den richtigen Zeitpunkt zum entschiedenen Eingreifen verpassen?",
+        "id": "c2-capstone-speak-hard-2"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C2 GDS — Finale Disputation",
+        "scenarioEn": "Deliver a tour-de-force C2 final rebuttal refuting the claim that linguistic, literary, and philosophical critique are powerless against material crises.",
+        "promptDe": "Widerlegen Sie in einer rhetorisch souveränen Schlussdisputation die These: ‚Angesichts harter ökonomischer, ökologischer und geopolitischer Krisen bleiben Sprachkritik, Literatur und Philosophie letztlich ohnmächtige Luxusbeschäftigungen.‘",
+        "cueCards": [
+          "Entkräftung einer kurzsichtigen Gegenüberstellung von Geist und harter Realpolitik",
+          "Nachweis, wie Begriffe, Narrative und Rechtsauslegung reale Machtverhältnisse formen",
+          "Schlussplädoyer für intellektuelle Wachsamkeit als Voraussetzung praktischer Orientierung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Opening rebuttal of false realism",
+            "patternsDe": [
+              "wer so argumentiert, hält sich",
+              "auf den ersten blick mag diese skepsis",
+              "doch gerade dieser vermeintliche realismus"
+            ]
+          },
+          {
+            "labelEn": "Demonstrating real-world power of language & thought",
+            "patternsDe": [
+              "tatsächlich beginnen fast alle",
+              "ob verfassungsauslegung, medienkritik oder",
+              "wer die sprache eines konflikts"
+            ]
+          },
+          {
+            "labelEn": "Memorable GDS closing statement",
+            "patternsDe": [
+              "weit davon entfernt, ein luxus zu sein",
+              "kurzum: ohne kritische reflexion",
+              "erst sie befähigt uns"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "modelTranscriptDe": "Auf den ersten Blick mag diese Skepsis gegenüber geistigen Disziplinen pragmatisch klingen, doch gerade dieser vermeintliche Realismus erweist sich bei näherer Betrachtung als erstaunlich kurzsichtig. Wer so argumentiert, hält sich allein an materielle Oberflächen und übersieht dabei völlig, welche reale Macht in Begriffen, Deutungsrahmen und öffentlichen Erzählungen steckt. Tatsächlich beginnen fast alle großen politischen wie gesellschaftlichen Umwälzungen damit, dass eingespielte Selbstverständlichkeiten sprachlich und gedanklich kritisch hinterfragt werden. Ob Verfassungsauslegung, Medienkritik oder Wissenschaftsethik — überall entscheiden die Genauigkeit unserer Unterscheidungen und die Redlichkeit unseres Zweifels darüber, welche konkreten Lösungen überhaupt denkbar erscheinen. Außerdem entlarven Literatur und Philosophie rechtzeitig jene verschleiernden Parolen, mit denen Krisen oft gefährlich vereinfacht werden. Weit davon entfernt, ein Luxus zu sein, bildet geistige Wachsamkeit somit das unentbehrliche Fundament kluger gesellschaftlicher Praxis. Kurzum: Ohne kritische Reflexion tappt selbst der tatkräftigste Pragmatismus im Dunkeln — erst sie befähigt uns, akuten Handlungsdruck und menschliche Maßstäbe dauerhaft zusammenzudenken.",
+        "partnerQuestionDe": "Schließt Ihre Verteidigung der kritischen Reflexion auch die Gefahr ein, dass wir vor lauter feinsinnigem Differenzieren am Ende doch den richtigen Zeitpunkt zum entschiedenen Eingreifen verpassen?",
+        "id": "c2-capstone-speak-hard-3"
+      }
+    ]
+  }
+}

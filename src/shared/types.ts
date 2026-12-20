@@ -1,6 +1,8 @@
 export const CEFR_LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 export type CefrLevel = (typeof CEFR_LEVELS)[number];
 
+export type UnitKind = "concept" | "topic" | "capstone";
+
 export const MODULE_ORDER = [
   "vocab",
   "translation",
@@ -11,8 +13,22 @@ export const MODULE_ORDER = [
 ] as const;
 export type ModuleType = (typeof MODULE_ORDER)[number];
 
+export const CONCEPT_MODULE_ORDER = ["vocab", "translation"] as const;
+export const CAPSTONE_MODULE_ORDER = [
+  "translation",
+  "reading",
+  "listening",
+  "writing",
+  "speaking",
+] as const;
+
+export const VOCAB_MODES = ["passive", "active"] as const;
+export type VocabMode = (typeof VOCAB_MODES)[number];
+
 export const TIER_ORDER = ["easy", "intermediate", "hard"] as const;
 export type DifficultyTier = (typeof TIER_ORDER)[number];
+
+export type ModuleStage = VocabMode | DifficultyTier;
 
 export const PASS_THRESHOLD = 85;
 export const CAPSTONE_TOPIC_SUFFIX = "capstone";
@@ -24,21 +40,26 @@ export interface LevelInfo {
   examName: string;
   passingRule: string;
   accentColor: string;
+  targetCumulativeVocab: number;
+  targetNewVocab: number;
 }
 
 export interface TopicManifest {
-  id: string; // e.g. "a1-01"
+  id: string; // e.g. "a1-c1", "a1-01", "a1-capstone"
   level: CefrLevel;
+  kind: UnitKind;
   order: number; // 1-based within level
   titleDe: string;
   titleEn: string;
   description: string;
   goetheFocus: string;
   isCapstone?: boolean;
+  vocabCount: number;
+  modules: readonly ModuleType[];
 }
 
 export type GermanArticle = "der" | "die" | "das" | "";
-export type PartOfSpeech = "Nomen" | "Verb" | "Adjektiv" | "Ausdruck";
+export type PartOfSpeech = "Nomen" | "Verb" | "Adjektiv" | "Ausdruck" | "Pronomen" | "Präposition";
 
 export interface VocabEntry {
   id: string;
@@ -49,10 +70,10 @@ export interface VocabEntry {
   english: string;
   exampleDe: string;
   exampleEn: string;
-  /** Sentence with `___` placeholder for hard cloze drill */
-  clozeDe: string;
-  /** Expected German word (exact case & umlauts) inside the cloze blank */
-  clozeAnswer: string;
+  /** Optional sentence with `___` placeholder */
+  clozeDe?: string;
+  /** Optional expected word inside cloze blank */
+  clozeAnswer?: string;
 }
 
 export interface TranslationItem {
@@ -62,6 +83,8 @@ export interface TranslationItem {
   acceptedAnswers: string[];
   grammarHint: string;
   keyGrammarPoint: string;
+  requiredVocabIds?: string[];
+  requiredConcepts?: string[];
 }
 
 export interface ObjectiveQuestion {
@@ -74,11 +97,13 @@ export interface ObjectiveQuestion {
 }
 
 export interface ReadingTask {
+  id: string;
   tier: DifficultyTier;
   formatLabel: string;
   title: string;
   passage: string;
   questions: ObjectiveQuestion[];
+  requiredVocabIds?: string[];
 }
 
 export interface DialogueLine {
@@ -89,6 +114,7 @@ export interface DialogueLine {
 }
 
 export interface ListeningTask {
+  id: string;
   tier: DifficultyTier;
   formatLabel: string;
   title: string;
@@ -96,6 +122,7 @@ export interface ListeningTask {
   maxReplays: number;
   dialogue: DialogueLine[];
   questions: ObjectiveQuestion[];
+  requiredVocabIds?: string[];
 }
 
 export interface RequiredPoint {
@@ -106,6 +133,7 @@ export interface RequiredPoint {
 }
 
 export interface WritingTask {
+  id: string;
   tier: DifficultyTier;
   formatLabel: string;
   scenarioEn: string;
@@ -115,6 +143,7 @@ export interface WritingTask {
   maxWords: number;
   targetConnectors: string[];
   modelAnswerDe: string;
+  requiredVocabIds?: string[];
 }
 
 export interface SpeakingTargetPhrase {
@@ -123,6 +152,7 @@ export interface SpeakingTargetPhrase {
 }
 
 export interface SpeakingTask {
+  id: string;
   tier: DifficultyTier;
   formatLabel: string;
   scenarioEn: string;
@@ -132,11 +162,13 @@ export interface SpeakingTask {
   minWords: number;
   modelTranscriptDe: string;
   partnerQuestionDe: string;
+  requiredVocabIds?: string[];
 }
 
 export interface TopicContent {
   id: string;
   level: CefrLevel;
+  kind: UnitKind;
   order: number;
   titleDe: string;
   titleEn: string;
@@ -145,20 +177,40 @@ export interface TopicContent {
   isCapstone?: boolean;
   vocab: VocabEntry[];
   translations: TranslationItem[];
-  reading: Record<DifficultyTier, ReadingTask>;
-  listening: Record<DifficultyTier, ListeningTask>;
-  writing: Record<DifficultyTier, WritingTask>;
-  speaking: Record<DifficultyTier, SpeakingTask>;
+  reading?: Record<DifficultyTier, ReadingTask[]>;
+  listening?: Record<DifficultyTier, ListeningTask[]>;
+  writing?: Record<DifficultyTier, WritingTask[]>;
+  speaking?: Record<DifficultyTier, SpeakingTask[]>;
 }
 
 export interface ProgressRecord {
   level: CefrLevel;
   topicId: string;
   moduleType: ModuleType;
-  tier: DifficultyTier;
+  tier: ModuleStage;
   bestScore: number;
   passed: boolean;
   attempts: number;
+  updatedAt: string;
+}
+
+export interface LearnedVocabRecord {
+  vocabId: string;
+  unitId: string;
+  level: CefrLevel;
+  passiveLearned: boolean;
+  activeLearned: boolean;
+  updatedAt: string;
+}
+
+export interface UnitQueueState {
+  unitId: string;
+  moduleType: ModuleType;
+  stage: ModuleStage;
+  masteredIds: string[];
+  totalCount: number;
+  firstTryCorrectCount: number;
+  attemptsCount: number;
   updatedAt: string;
 }
 
@@ -199,6 +251,8 @@ export interface UserProgressSnapshot {
   progress: ProgressRecord[];
   weakItems: WeakItemRecord[];
   achievements: AchievementBadge[];
+  learnedVocab: LearnedVocabRecord[];
+  queueStates: UnitQueueState[];
 }
 
 export interface MissedItemInput {

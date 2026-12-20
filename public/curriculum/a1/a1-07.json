@@ -1,0 +1,2998 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "kind": "topic",
+  "order": 15,
+  "titleDe": "Reisen & Verkehr",
+  "titleEn": "Travel, Transport & Directions",
+  "description": "Train announcements, buying tickets, and asking for directions.",
+  "goetheFocus": "Dative prepositions ('mit', 'nach', 'zu') & Imperative",
+  "vocab": [
+    {
+      "id": "v-a1-07-001",
+      "article": "die",
+      "word": "Reise",
+      "plural": "die Reisen",
+      "partOfSpeech": "Nomen",
+      "english": "trip / journey",
+      "exampleDe": "Die Reise ist sehr wichtig.",
+      "exampleEn": "The trip / journey is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Reise"
+    },
+    {
+      "id": "v-a1-07-002",
+      "article": "",
+      "word": "reisen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to travel",
+      "exampleDe": "Paul und Anna reisen oft.",
+      "exampleEn": "Paul and Anna often travel.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "reisen"
+    },
+    {
+      "id": "v-a1-07-003",
+      "article": "das",
+      "word": "Reisebüro",
+      "plural": "die Reisebüros",
+      "partOfSpeech": "Nomen",
+      "english": "travel agency",
+      "exampleDe": "Paul findet das Reisebüro gut.",
+      "exampleEn": "Paul thinks the travel agency is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Reisebüro"
+    },
+    {
+      "id": "v-a1-07-004",
+      "article": "der",
+      "word": "Reiseführer",
+      "plural": "die Reiseführer",
+      "partOfSpeech": "Nomen",
+      "english": "travel guide / guidebook",
+      "exampleDe": "Ich habe einen Reiseführer.",
+      "exampleEn": "I have travel guide / guidebook.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Reiseführer"
+    },
+    {
+      "id": "v-a1-07-005",
+      "article": "der",
+      "word": "Urlaub",
+      "plural": "die Urlaube",
+      "partOfSpeech": "Nomen",
+      "english": "vacation / holiday",
+      "exampleDe": "Der Urlaub ist sehr wichtig.",
+      "exampleEn": "The vacation / holiday is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Urlaub"
+    },
+    {
+      "id": "v-a1-07-006",
+      "article": "der",
+      "word": "Ausflug",
+      "plural": "die Ausflüge",
+      "partOfSpeech": "Nomen",
+      "english": "excursion / day trip",
+      "exampleDe": "Wir sprechen über den Ausflug.",
+      "exampleEn": "We are talking about the excursion / day trip.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Ausflug"
+    },
+    {
+      "id": "v-a1-07-007",
+      "article": "das",
+      "word": "Hotel",
+      "plural": "die Hotels",
+      "partOfSpeech": "Nomen",
+      "english": "hotel",
+      "exampleDe": "Paul findet das Hotel gut.",
+      "exampleEn": "Paul thinks the hotel is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Hotel"
+    },
+    {
+      "id": "v-a1-07-008",
+      "article": "die",
+      "word": "Rezeption",
+      "plural": "die Rezeptionen",
+      "partOfSpeech": "Nomen",
+      "english": "reception / front desk",
+      "exampleDe": "Ich habe eine Rezeption.",
+      "exampleEn": "I have reception / front desk.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Rezeption"
+    },
+    {
+      "id": "v-a1-07-009",
+      "article": "das",
+      "word": "Einzelzimmer",
+      "plural": "die Einzelzimmer",
+      "partOfSpeech": "Nomen",
+      "english": "single room",
+      "exampleDe": "Das Einzelzimmer ist sehr wichtig.",
+      "exampleEn": "The single room is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Einzelzimmer"
+    },
+    {
+      "id": "v-a1-07-010",
+      "article": "das",
+      "word": "Doppelzimmer",
+      "plural": "die Doppelzimmer",
+      "partOfSpeech": "Nomen",
+      "english": "double room",
+      "exampleDe": "Wir sprechen über das Doppelzimmer.",
+      "exampleEn": "We are talking about the double room.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Doppelzimmer"
+    },
+    {
+      "id": "v-a1-07-011",
+      "article": "die",
+      "word": "Halbpension",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "half board",
+      "exampleDe": "Paul findet die Halbpension gut.",
+      "exampleEn": "Paul thinks the half board is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Halbpension"
+    },
+    {
+      "id": "v-a1-07-012",
+      "article": "",
+      "word": "übernachten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stay overnight",
+      "exampleDe": "Ich übernachte gern.",
+      "exampleEn": "I like to stay overnight.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "übernachte"
+    },
+    {
+      "id": "v-a1-07-013",
+      "article": "der",
+      "word": "Koffer",
+      "plural": "die Koffer",
+      "partOfSpeech": "Nomen",
+      "english": "suitcase",
+      "exampleDe": "Der Koffer ist sehr wichtig.",
+      "exampleEn": "The suitcase is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Koffer"
+    },
+    {
+      "id": "v-a1-07-014",
+      "article": "das",
+      "word": "Gepäck",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "luggage",
+      "exampleDe": "Wir sprechen über das Gepäck.",
+      "exampleEn": "We are talking about the luggage.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Gepäck"
+    },
+    {
+      "id": "v-a1-07-015",
+      "article": "der",
+      "word": "Pass",
+      "plural": "die Pässe",
+      "partOfSpeech": "Nomen",
+      "english": "passport",
+      "exampleDe": "Paul findet den Pass gut.",
+      "exampleEn": "Paul thinks the passport is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Pass"
+    },
+    {
+      "id": "v-a1-07-016",
+      "article": "der",
+      "word": "Zoll",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "customs",
+      "exampleDe": "Der Zoll ist hier.",
+      "exampleEn": "The customs is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Zoll"
+    },
+    {
+      "id": "v-a1-07-017",
+      "article": "das",
+      "word": "Ticket",
+      "plural": "die Tickets",
+      "partOfSpeech": "Nomen",
+      "english": "ticket",
+      "exampleDe": "Das Ticket ist sehr wichtig.",
+      "exampleEn": "The ticket is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Ticket"
+    },
+    {
+      "id": "v-a1-07-018",
+      "article": "die",
+      "word": "Fahrkarte",
+      "plural": "die Fahrkarten",
+      "partOfSpeech": "Nomen",
+      "english": "transit ticket",
+      "exampleDe": "Wir sprechen über die Fahrkarte.",
+      "exampleEn": "We are talking about the transit ticket.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Fahrkarte"
+    },
+    {
+      "id": "v-a1-07-019",
+      "article": "die",
+      "word": "Karte",
+      "plural": "die Karten",
+      "partOfSpeech": "Nomen",
+      "english": "card / map / ticket",
+      "exampleDe": "Paul findet die Karte gut.",
+      "exampleEn": "Paul thinks the card / map / ticket is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Karte"
+    },
+    {
+      "id": "v-a1-07-020",
+      "article": "der",
+      "word": "Zug",
+      "plural": "die Züge",
+      "partOfSpeech": "Nomen",
+      "english": "train",
+      "exampleDe": "Ich habe einen Zug.",
+      "exampleEn": "I have train.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Zug"
+    },
+    {
+      "id": "v-a1-07-021",
+      "article": "die",
+      "word": "Bahn",
+      "plural": "die Bahnen",
+      "partOfSpeech": "Nomen",
+      "english": "railway / train",
+      "exampleDe": "Die Bahn ist sehr wichtig.",
+      "exampleEn": "The railway / train is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Bahn"
+    },
+    {
+      "id": "v-a1-07-022",
+      "article": "die",
+      "word": "S-Bahn",
+      "plural": "die S-Bahnen",
+      "partOfSpeech": "Nomen",
+      "english": "suburban train",
+      "exampleDe": "Wir sprechen über die S-Bahn.",
+      "exampleEn": "We are talking about the suburban train.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "S-Bahn"
+    },
+    {
+      "id": "v-a1-07-023",
+      "article": "die",
+      "word": "Straßenbahn",
+      "plural": "die Straßenbahnen",
+      "partOfSpeech": "Nomen",
+      "english": "tram / streetcar",
+      "exampleDe": "Paul findet die Straßenbahn gut.",
+      "exampleEn": "Paul thinks the tram / streetcar is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Straßenbahn"
+    },
+    {
+      "id": "v-a1-07-024",
+      "article": "der",
+      "word": "Bahnhof",
+      "plural": "die Bahnhöfe",
+      "partOfSpeech": "Nomen",
+      "english": "train station",
+      "exampleDe": "Ich habe einen Bahnhof.",
+      "exampleEn": "I have train station.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Bahnhof"
+    },
+    {
+      "id": "v-a1-07-025",
+      "article": "der",
+      "word": "Bahnsteig",
+      "plural": "die Bahnsteige",
+      "partOfSpeech": "Nomen",
+      "english": "platform",
+      "exampleDe": "Der Bahnsteig ist sehr wichtig.",
+      "exampleEn": "The platform is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Bahnsteig"
+    },
+    {
+      "id": "v-a1-07-026",
+      "article": "das",
+      "word": "Gleis",
+      "plural": "die Gleise",
+      "partOfSpeech": "Nomen",
+      "english": "track / platform",
+      "exampleDe": "Wir sprechen über das Gleis.",
+      "exampleEn": "We are talking about the track / platform.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Gleis"
+    },
+    {
+      "id": "v-a1-07-027",
+      "article": "der",
+      "word": "Anschluss",
+      "plural": "die Anschlüsse",
+      "partOfSpeech": "Nomen",
+      "english": "connection",
+      "exampleDe": "Paul findet den Anschluss gut.",
+      "exampleEn": "Paul thinks the connection is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Anschluss"
+    },
+    {
+      "id": "v-a1-07-028",
+      "article": "die",
+      "word": "Abfahrt",
+      "plural": "die Abfahrten",
+      "partOfSpeech": "Nomen",
+      "english": "departure",
+      "exampleDe": "Ich habe eine Abfahrt.",
+      "exampleEn": "I have departure.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Abfahrt"
+    },
+    {
+      "id": "v-a1-07-029",
+      "article": "die",
+      "word": "Ankunft",
+      "plural": "die Ankünfte",
+      "partOfSpeech": "Nomen",
+      "english": "arrival",
+      "exampleDe": "Die Ankunft ist sehr wichtig.",
+      "exampleEn": "The arrival is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Ankunft"
+    },
+    {
+      "id": "v-a1-07-030",
+      "article": "die",
+      "word": "Durchsage",
+      "plural": "die Durchsagen",
+      "partOfSpeech": "Nomen",
+      "english": "loudspeaker announcement",
+      "exampleDe": "Wir sprechen über die Durchsage.",
+      "exampleEn": "We are talking about the loudspeaker announcement.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Durchsage"
+    },
+    {
+      "id": "v-a1-07-031",
+      "article": "die",
+      "word": "Ansage",
+      "plural": "die Ansagen",
+      "partOfSpeech": "Nomen",
+      "english": "announcement",
+      "exampleDe": "Paul findet die Ansage gut.",
+      "exampleEn": "Paul thinks the announcement is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Ansage"
+    },
+    {
+      "id": "v-a1-07-032",
+      "article": "der",
+      "word": "Bus",
+      "plural": "die Busse",
+      "partOfSpeech": "Nomen",
+      "english": "bus",
+      "exampleDe": "Ich habe einen Bus.",
+      "exampleEn": "I have bus.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Bus"
+    },
+    {
+      "id": "v-a1-07-033",
+      "article": "die",
+      "word": "Haltestelle",
+      "plural": "die Haltestellen",
+      "partOfSpeech": "Nomen",
+      "english": "bus/tram stop",
+      "exampleDe": "Die Haltestelle ist sehr wichtig.",
+      "exampleEn": "The bus/tram stop is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Haltestelle"
+    },
+    {
+      "id": "v-a1-07-034",
+      "article": "",
+      "word": "halten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stop / hold",
+      "exampleDe": "Wir halten heute.",
+      "exampleEn": "We stop / hold today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "halten"
+    },
+    {
+      "id": "v-a1-07-035",
+      "article": "das",
+      "word": "Taxi",
+      "plural": "die Taxis",
+      "partOfSpeech": "Nomen",
+      "english": "taxi",
+      "exampleDe": "Paul findet das Taxi gut.",
+      "exampleEn": "Paul thinks the taxi is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Taxi"
+    },
+    {
+      "id": "v-a1-07-036",
+      "article": "das",
+      "word": "Auto",
+      "plural": "die Autos",
+      "partOfSpeech": "Nomen",
+      "english": "car",
+      "exampleDe": "Ich habe ein Auto.",
+      "exampleEn": "I have car.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Auto"
+    },
+    {
+      "id": "v-a1-07-037",
+      "article": "der",
+      "word": "Fahrer",
+      "plural": "die Fahrer",
+      "partOfSpeech": "Nomen",
+      "english": "driver",
+      "exampleDe": "Der Fahrer wohnt in Berlin.",
+      "exampleEn": "The driver lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Fahrer"
+    },
+    {
+      "id": "v-a1-07-038",
+      "article": "die",
+      "word": "Autobahn",
+      "plural": "die Autobahnen",
+      "partOfSpeech": "Nomen",
+      "english": "highway",
+      "exampleDe": "Wir sprechen über die Autobahn.",
+      "exampleEn": "We are talking about the highway.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Autobahn"
+    },
+    {
+      "id": "v-a1-07-039",
+      "article": "der",
+      "word": "Lkw",
+      "plural": "die Lkws",
+      "partOfSpeech": "Nomen",
+      "english": "truck / lorry",
+      "exampleDe": "Paul findet den Lkw gut.",
+      "exampleEn": "Paul thinks the truck / lorry is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Lkw"
+    },
+    {
+      "id": "v-a1-07-040",
+      "article": "das",
+      "word": "Fahrrad",
+      "plural": "die Fahrräder",
+      "partOfSpeech": "Nomen",
+      "english": "bicycle",
+      "exampleDe": "Ich habe ein Fahrrad.",
+      "exampleEn": "I have bicycle.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Fahrrad"
+    },
+    {
+      "id": "v-a1-07-041",
+      "article": "",
+      "word": "fliegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fly",
+      "exampleDe": "Paul und Anna fliegen oft.",
+      "exampleEn": "Paul and Anna often fly.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "fliegen"
+    },
+    {
+      "id": "v-a1-07-042",
+      "article": "der",
+      "word": "Abflug",
+      "plural": "die Abflüge",
+      "partOfSpeech": "Nomen",
+      "english": "flight departure",
+      "exampleDe": "Wir sprechen über den Abflug.",
+      "exampleEn": "We are talking about the flight departure.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Abflug"
+    },
+    {
+      "id": "v-a1-07-043",
+      "article": "der",
+      "word": "Flughafen",
+      "plural": "die Flughäfen",
+      "partOfSpeech": "Nomen",
+      "english": "airport",
+      "exampleDe": "Paul findet den Flughafen gut.",
+      "exampleEn": "Paul thinks the airport is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Flughafen"
+    },
+    {
+      "id": "v-a1-07-044",
+      "article": "das",
+      "word": "Flugzeug",
+      "plural": "die Flugzeuge",
+      "partOfSpeech": "Nomen",
+      "english": "airplane",
+      "exampleDe": "Ich habe ein Flugzeug.",
+      "exampleEn": "I have airplane.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Flugzeug"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-07-t1",
+      "tier": "easy",
+      "english": "When does the train depart?",
+      "acceptedAnswers": [
+        "Wann fährt der Zug ab?"
+      ],
+      "grammarHint": "'abfahren' splits: fährt ... ab.",
+      "keyGrammarPoint": "Separable: abfahren",
+      "requiredVocabIds": [
+        "v-a1-c7-013",
+        "v-a1-c2-007",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c4-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t2",
+      "tier": "easy",
+      "english": "The bus stops at the bus stop.",
+      "acceptedAnswers": [
+        "Der Bus hält an der Haltestelle."
+      ],
+      "grammarHint": "Stem change a -> ä: hält.",
+      "keyGrammarPoint": "halten + an",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-032",
+        "v-a1-07-034",
+        "v-a1-c1-044",
+        "v-a1-07-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t3",
+      "tier": "easy",
+      "english": "I am looking for the train station.",
+      "acceptedAnswers": [
+        "Ich suche den Bahnhof."
+      ],
+      "grammarHint": "Masculine accusative 'den Bahnhof'.",
+      "keyGrammarPoint": "Akkusativ: den Bahnhof",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c3-019",
+        "v-a1-c5-001",
+        "v-a1-07-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t4",
+      "tier": "easy",
+      "english": "Where is the suitcase?",
+      "acceptedAnswers": [
+        "Wo ist der Koffer?"
+      ],
+      "grammarHint": "'Wo' asks for location.",
+      "keyGrammarPoint": "W-Frage: Wo",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t5",
+      "tier": "easy",
+      "english": "We take a double room.",
+      "acceptedAnswers": [
+        "Wir nehmen ein Doppelzimmer.",
+        "Wir mieten ein Doppelzimmer."
+      ],
+      "grammarHint": "Double room.",
+      "keyGrammarPoint": "Vocab: Doppelzimmer",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-013",
+        "v-a1-c4-019",
+        "v-a1-07-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t6",
+      "tier": "easy",
+      "english": "The ticket is very cheap.",
+      "acceptedAnswers": [
+        "Die Fahrkarte ist sehr billig.",
+        "Das Ticket ist sehr billig."
+      ],
+      "grammarHint": "Both 'Fahrkarte' and 'Ticket' are A1.",
+      "keyGrammarPoint": "Vocab: Fahrkarte/Ticket",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c1-037",
+        "v-a1-c1-030",
+        "v-a1-03-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t7",
+      "tier": "easy",
+      "english": "She flies to Vienna tomorrow.",
+      "acceptedAnswers": [
+        "Sie fliegt morgen nach Wien."
+      ],
+      "grammarHint": "'fliegen nach' + city.",
+      "keyGrammarPoint": "nach + city",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-07-041",
+        "v-a1-c7-018",
+        "v-a1-c6-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t8",
+      "tier": "easy",
+      "english": "Where is the reception desk?",
+      "acceptedAnswers": [
+        "Wo ist die Rezeption?"
+      ],
+      "grammarHint": "'die Rezeption'.",
+      "keyGrammarPoint": "Vocab: Rezeption",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t9",
+      "tier": "easy",
+      "english": "He takes a taxi to the airport.",
+      "acceptedAnswers": [
+        "Er nimmt ein Taxi zum Flughafen."
+      ],
+      "grammarHint": "'zum' = zu dem Flughafen.",
+      "keyGrammarPoint": "zum + Flughafen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-013",
+        "v-a1-c4-019",
+        "v-a1-07-035",
+        "v-a1-c5-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t10",
+      "tier": "easy",
+      "english": "The train arrives on platform four.",
+      "acceptedAnswers": [
+        "Der Zug kommt auf Gleis vier an."
+      ],
+      "grammarHint": "'ankommen' splits; 'auf Gleis vier'.",
+      "keyGrammarPoint": "Gleis + ankommen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c1-040",
+        "v-a1-c4-001",
+        "v-a1-07-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t11",
+      "tier": "easy",
+      "english": "Is the luggage heavy?",
+      "acceptedAnswers": [
+        "Ist das Gepäck schwer?"
+      ],
+      "grammarHint": "Yes/no question starts with verb.",
+      "keyGrammarPoint": "Yes/No question",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-014",
+        "v-a1-c8-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t12",
+      "tier": "easy",
+      "english": "My bike is new.",
+      "acceptedAnswers": [
+        "Mein Fahrrad ist neu."
+      ],
+      "grammarHint": "Neuter 'mein Fahrrad'.",
+      "keyGrammarPoint": "Vocab: Fahrrad",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-07-040",
+        "v-a1-c1-037",
+        "v-a1-c8-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t13",
+      "tier": "intermediate",
+      "english": "Excuse me, which platform does the train to Munich leave from?",
+      "acceptedAnswers": [
+        "Entschuldigung, auf welchem Gleis fährt der Zug nach München ab?"
+      ],
+      "grammarHint": "Interrogative 'welchem'.",
+      "keyGrammarPoint": "welchem + Gleis",
+      "requiredVocabIds": [
+        "v-a1-c1-023",
+        "v-a1-c4-001",
+        "v-a1-c5-016",
+        "v-a1-07-026",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t14",
+      "tier": "intermediate",
+      "english": "We are staying two days at the hotel.",
+      "acceptedAnswers": [
+        "Wir übernachten zwei Tage im Hotel."
+      ],
+      "grammarHint": "'übernachten' + 'im Hotel'.",
+      "keyGrammarPoint": "übernachten + im",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-07-012",
+        "v-a1-01-003",
+        "v-a1-05-040",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t15",
+      "tier": "intermediate",
+      "english": "Can I have a single room with half board, please?",
+      "acceptedAnswers": [
+        "Kann ich bitte ein Einzelzimmer mit Halbpension haben?"
+      ],
+      "grammarHint": "Modal + 'mit Halbpension'.",
+      "keyGrammarPoint": "Einzelzimmer + Halbpension",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c1-018",
+        "v-a1-c4-019",
+        "v-a1-07-009"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t16",
+      "tier": "intermediate",
+      "english": "Our flight departure is at ten o'clock in Munich.",
+      "acceptedAnswers": [
+        "Unser Abflug ist um zehn Uhr in München."
+      ],
+      "grammarHint": "'der Abflug'.",
+      "keyGrammarPoint": "Vocab: Abflug",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-07-042",
+        "v-a1-c1-037",
+        "v-a1-c4-028",
+        "v-a1-01-011"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t17",
+      "tier": "intermediate",
+      "english": "On the motorway there are many cars and trucks.",
+      "acceptedAnswers": [
+        "Auf der Autobahn sind viele Autos und Lkw."
+      ],
+      "grammarHint": "'auf der Autobahn' (dative fem.).",
+      "keyGrammarPoint": "Autobahn + Lkw",
+      "requiredVocabIds": [
+        "v-a1-c4-001",
+        "v-a1-c5-001",
+        "v-a1-07-038",
+        "v-a1-c1-037",
+        "v-a1-c8-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t18",
+      "tier": "intermediate",
+      "english": "At the customs checkpoint you must give your passport.",
+      "acceptedAnswers": [
+        "Am Zoll müssen Sie Ihren Pass geben."
+      ],
+      "grammarHint": "Modal + formal 'Ihren Pass'.",
+      "keyGrammarPoint": "Zoll + Pass",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-07-016",
+        "v-a1-c3-002",
+        "v-a1-c1-003",
+        "v-a1-07-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t19",
+      "tier": "intermediate",
+      "english": "Do we have a connecting train in Hamburg?",
+      "acceptedAnswers": [
+        "Haben wir in Hamburg einen Anschluss?"
+      ],
+      "grammarHint": "Masculine accusative 'einen Anschluss'.",
+      "keyGrammarPoint": "Anschluss",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a1-07-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t20",
+      "tier": "intermediate",
+      "english": "Listen to the announcement on the platform! (sg. inf.)",
+      "acceptedAnswers": [
+        "Hör die Durchsage auf dem Bahnsteig!",
+        "Hör die Ansage auf dem Bahnsteig!"
+      ],
+      "grammarHint": "Imperative 'hör' + 'Durchsage/Ansage'.",
+      "keyGrammarPoint": "Imperative + Durchsage",
+      "requiredVocabIds": [
+        "v-a1-c2-011",
+        "v-a1-c5-001",
+        "v-a1-07-030",
+        "v-a1-c4-001",
+        "v-a1-07-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t21",
+      "tier": "intermediate",
+      "english": "The travel agency gave us a good travel guide.",
+      "acceptedAnswers": [
+        "Das Reisebüro hat uns einen guten Reiseführer gegeben."
+      ],
+      "grammarHint": "Perfekt of 'geben'.",
+      "keyGrammarPoint": "Reisebüro + Reiseführer",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-003",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t22",
+      "tier": "intermediate",
+      "english": "In the holidays we like to make a day trip by S-Bahn.",
+      "acceptedAnswers": [
+        "Im Urlaub machen wir gern einen Ausflug mit der S-Bahn."
+      ],
+      "grammarHint": "'mit der S-Bahn' (dative fem.).",
+      "keyGrammarPoint": "Urlaub + Ausflug",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-07-005",
+        "v-a1-c1-042",
+        "v-a1-c1-005",
+        "v-a1-c1-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t23",
+      "tier": "intermediate",
+      "english": "The tram driver is very good.",
+      "acceptedAnswers": [
+        "Der Fahrer von der Straßenbahn ist sehr gut."
+      ],
+      "grammarHint": "'der Fahrer' + 'Straßenbahn'.",
+      "keyGrammarPoint": "Fahrer + Straßenbahn",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-037",
+        "v-a1-c6-008",
+        "v-a1-07-023",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t24",
+      "tier": "intermediate",
+      "english": "Did you see the arrival time on the map? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie die Ankunft auf der Karte gesehen?"
+      ],
+      "grammarHint": "'auf der Karte' = on the map.",
+      "keyGrammarPoint": "Ankunft + Karte",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-07-029",
+        "v-a1-c4-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t25",
+      "tier": "hard",
+      "english": "Our train arrived late, so we did not get the connecting train to Berlin.",
+      "acceptedAnswers": [
+        "Unser Zug ist spät angekommen, also haben wir den Anschluss nach Berlin nicht bekommen."
+      ],
+      "grammarHint": "Perfekt of 'ankommen' uses 'ist', 'also' triggers V2.",
+      "keyGrammarPoint": "Perfekt + Anschluss",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-07-020",
+        "v-a1-c1-037",
+        "v-a1-c6-043",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t26",
+      "tier": "hard",
+      "english": "Yesterday we went to the travel agency, and then we bought two train tickets.",
+      "acceptedAnswers": [
+        "Gestern sind wir zum Reisebüro gegangen, und dann haben wir zwei Fahrkarten gekauft."
+      ],
+      "grammarHint": "Both Perfekt clauses invert cleanly.",
+      "keyGrammarPoint": "Reisebüro + Fahrkarten",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-037",
+        "v-a1-c1-005",
+        "v-a1-c5-036",
+        "v-a1-07-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t27",
+      "tier": "hard",
+      "english": "Are you flying tomorrow? Then please come to the airport two hours before departure!",
+      "acceptedAnswers": [
+        "Fliegen Sie morgen? Dann kommen Sie bitte zwei Stunden vor dem Abflug zum Flughafen!"
+      ],
+      "grammarHint": "Formal imperative after 'dann'.",
+      "keyGrammarPoint": "Abflug + Flughafen",
+      "requiredVocabIds": [
+        "v-a1-07-041",
+        "v-a1-c1-003",
+        "v-a1-c7-018",
+        "v-a1-c7-006",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t28",
+      "tier": "hard",
+      "english": "We are staying overnight in a hotel, because the single rooms are cheap.",
+      "acceptedAnswers": [
+        "Wir übernachten in einem Hotel, denn die Einzelzimmer sind billig."
+      ],
+      "grammarHint": "'denn' keeps standard SVO order.",
+      "keyGrammarPoint": "denn + Einzelzimmer",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-07-012",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t29",
+      "tier": "hard",
+      "english": "At reception I asked for the key, and the woman explained the lift.",
+      "acceptedAnswers": [
+        "An der Rezeption habe ich nach dem Schlüssel gefragt, und die Frau hat den Aufzug erklärt."
+      ],
+      "grammarHint": "Perfekt of 'fragen' and 'erklären'.",
+      "keyGrammarPoint": "Rezeption + Schlüssel",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c5-001",
+        "v-a1-07-008",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t30",
+      "tier": "hard",
+      "english": "Wait at the bus stop for bus five, because it leaves at half past eight.",
+      "acceptedAnswers": [
+        "Warten Sie an der Haltestelle auf den Bus fünf, denn der Bus fährt um halb neun ab."
+      ],
+      "grammarHint": "Formal imperative + 'auf + Akkusativ'.",
+      "keyGrammarPoint": "Haltestelle + abfahren",
+      "requiredVocabIds": [
+        "v-a1-c3-031",
+        "v-a1-c1-003",
+        "v-a1-c1-044",
+        "v-a1-c5-001",
+        "v-a1-07-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t31",
+      "tier": "hard",
+      "english": "Tomorrow morning Tom takes his suitcase and drives to the airport by taxi.",
+      "acceptedAnswers": [
+        "Morgen Vormittag nimmt Tom seinen Koffer und fährt mit dem Taxi zum Flughafen."
+      ],
+      "grammarHint": "'nehmen' stem change -> nimmt; 'mit dem Taxi'.",
+      "keyGrammarPoint": "nehmen + Taxi",
+      "requiredVocabIds": [
+        "v-a1-c7-018",
+        "v-a1-c7-042",
+        "v-a1-c2-013",
+        "v-a1-c1-037",
+        "v-a1-07-013"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t32",
+      "tier": "hard",
+      "english": "Do not drive on the motorway today, because there are many cars and trucks there!",
+      "acceptedAnswers": [
+        "Fahren Sie heute nicht auf der Autobahn, denn dort sind viele Autos und Lkw!"
+      ],
+      "grammarHint": "Formal imperative + 'denn'.",
+      "keyGrammarPoint": "Imperative + Autobahn",
+      "requiredVocabIds": [
+        "v-a1-c2-007",
+        "v-a1-c1-003",
+        "v-a1-c7-017",
+        "v-a1-c5-004",
+        "v-a1-c4-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t33",
+      "tier": "hard",
+      "english": "Every year my family travels, and we always sleep in a hotel.",
+      "acceptedAnswers": [
+        "Jedes Jahr reist meine Familie, und wir übernachten immer in einem Hotel."
+      ],
+      "grammarHint": "'reisen' regular verb.",
+      "keyGrammarPoint": "reisen + übernachten",
+      "requiredVocabIds": [
+        "v-a1-c5-012",
+        "v-a1-05-042",
+        "v-a1-07-002",
+        "v-a1-c5-007",
+        "v-a1-03-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t34",
+      "tier": "hard",
+      "english": "Where is your passport? Did you take it on the train yesterday?",
+      "acceptedAnswers": [
+        "Wo ist Ihr Pass? Haben Sie ihn gestern in den Zug mitgenommen?"
+      ],
+      "grammarHint": "Separable Perfekt 'mitgenommen'.",
+      "keyGrammarPoint": "Perfekt + Pass",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-07-015",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t35",
+      "tier": "hard",
+      "english": "Please buy your train ticket right away, because the train arrives at seven o'clock!",
+      "acceptedAnswers": [
+        "Kaufen Sie bitte Ihre Fahrkarte sofort, denn der Zug kommt um sieben Uhr an!"
+      ],
+      "grammarHint": "Formal imperative + separable 'ankommen'.",
+      "keyGrammarPoint": "Fahrkarte + ankommen",
+      "requiredVocabIds": [
+        "v-a1-c3-022",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-07-018",
+        "v-a1-c7-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-07-t36",
+      "tier": "hard",
+      "english": "The trip by bicycle was long, but all the friends liked the small hotel.",
+      "acceptedAnswers": [
+        "Die Reise mit dem Fahrrad war lang, aber allen Freunden hat das Hotel gefallen."
+      ],
+      "grammarHint": "Präteritum 'war' + dative plural 'allen Freunden'.",
+      "keyGrammarPoint": "Präteritum + gefallen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-07-002",
+        "v-a1-c4-023",
+        "v-a1-07-040",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a1-07-r-e1",
+        "tier": "easy",
+        "formatLabel": "Durchsage",
+        "title": "Zug nach München",
+        "passage": "Achtung am Bahnhof: Der Zug nach München fährt heute auf Gleis fünf! Die Abfahrt ist um elf Uhr zwanzig. Der Anschluss nach Wien fährt zehn Minuten später.",
+        "questions": [
+          {
+            "id": "a1-07-r-e1-q1",
+            "prompt": "Von welchem Gleis fährt der Zug nach München heute?",
+            "options": [
+              "Gleis zwei",
+              "Gleis drei",
+              "Gleis fünf",
+              "Gleis sieben"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf Gleis fünf!",
+            "explanation": "Platform 5."
+          },
+          {
+            "id": "a1-07-r-e1-q2",
+            "prompt": "Wann ist die Abfahrt?",
+            "options": [
+              "Um zehn Uhr zwanzig",
+              "Um elf Uhr zwanzig",
+              "Um zwölf Uhr",
+              "Um elf Uhr"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Die Abfahrt ist um elf Uhr zwanzig.",
+            "explanation": "11:20."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-r-e2",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Hotel Berlin",
+        "passage": "Herzlich willkommen im Hotel Berlin! Unsere Rezeption ist von sechs Uhr bis zwanzig Uhr geöffnet. Ein Einzelzimmer kostet sechzig Euro am Tag, ein Doppelzimmer mit Halbpension kostet hundert Euro.",
+        "questions": [
+          {
+            "id": "a1-07-r-e2-q1",
+            "prompt": "Wann ist die Rezeption geöffnet?",
+            "options": [
+              "Bis achtzehn Uhr",
+              "Bis neunzehn Uhr",
+              "Bis zwanzig Uhr",
+              "Immer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis zwanzig Uhr geöffnet.",
+            "explanation": "Until 20:00."
+          },
+          {
+            "id": "a1-07-r-e2-q2",
+            "prompt": "Was kostet ein Doppelzimmer mit Halbpension?",
+            "options": [
+              "Sechzig Euro",
+              "Achtzig Euro",
+              "Hundert Euro",
+              "Zweihundert Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "kostet hundert Euro.",
+            "explanation": "100 euros."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-r-e3",
+        "tier": "easy",
+        "formatLabel": "Brief",
+        "title": "Reise nach Hamburg",
+        "passage": "Hallo Anna! Nächste Woche mache ich mit meiner Familie eine Reise nach Hamburg. Wir fahren mit dem Zug und nehmen nur einen großen Koffer mit. Im Hotel übernachten wir drei Tage. Viele Grüße, Lisa",
+        "questions": [
+          {
+            "id": "a1-07-r-e3-q1",
+            "prompt": "Wie fährt die Familie von Lisa nach Hamburg?",
+            "options": [
+              "Mit dem Auto",
+              "Mit dem Bus",
+              "Mit dem Zug",
+              "Mit dem Flugzeug"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Wir fahren mit dem Zug",
+            "explanation": "By train."
+          },
+          {
+            "id": "a1-07-r-e3-q2",
+            "prompt": "Wie viele Tage übernachten sie im Hotel?",
+            "options": [
+              "Zwei Tage",
+              "Drei Tage",
+              "Vier Tage",
+              "Eine Woche"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "übernachten wir drei Tage.",
+            "explanation": "Three days."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-07-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "title": "Am Flughafen",
+        "passage": "Lieber Tom, ich bin jetzt am Flughafen in Frankfurt. Mein Gepäck ist schon weg, und meinen Pass habe ich am Zoll gegeben. Der Abflug nach Köln ist um vierzehn Uhr dreißig. Um siebzehn Uhr ist die Ankunft, und dann nehme ich ein Taxi zum Hotel. Bis bald! Paul",
+        "questions": [
+          {
+            "id": "a1-07-r-m1-q1",
+            "prompt": "Wo hat Paul seinen Pass gegeben?",
+            "options": [
+              "An der Rezeption",
+              "Im Hotel",
+              "Am Zoll",
+              "Im Taxi"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "meinen Pass habe ich am Zoll gegeben.",
+            "explanation": "At customs."
+          },
+          {
+            "id": "a1-07-r-m1-q2",
+            "prompt": "Wie fährt Paul vom Flughafen zum Hotel?",
+            "options": [
+              "Mit der S-Bahn",
+              "Mit dem Bus",
+              "Mit dem Taxi",
+              "Mit dem Fahrrad"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nehme ich ein Taxi zum Hotel.",
+            "explanation": "By taxi."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Prospekt",
+        "title": "Ausflug mit dem Bus",
+        "passage": "Unser Reisebüro hat am Samstag einen schönen Ausflug nach Köln! Abfahrt ist um acht Uhr am Bahnhof, Haltestelle zwei. Im Preis von dreißig Euro sind der Bus, ein Reiseführer und das Essen am Mittag. Kinder unter zehn Jahren zahlen nur fünfzehn Euro. Bis Freitag im Laden!",
+        "questions": [
+          {
+            "id": "a1-07-r-m2-q1",
+            "prompt": "Wo fährt der Bus am Samstag ab?",
+            "options": [
+              "Am Flughafen",
+              "Am Hotel",
+              "Am Bahnhof",
+              "Auf der Autobahn"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "am Bahnhof, Haltestelle zwei.",
+            "explanation": "At the train station."
+          },
+          {
+            "id": "a1-07-r-m2-q2",
+            "prompt": "Was ist im Preis von dreißig Euro?",
+            "options": [
+              "Ein Einzelzimmer",
+              "Der Bus, ein Reiseführer und das Essen",
+              "Nur die Fahrkarte",
+              "Ein Fahrrad"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "der Bus, ein Reiseführer und das Essen",
+            "explanation": "Bus, guide, and lunch."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Notiz",
+        "title": "Fahrrad oder Straßenbahn?",
+        "passage": "Maria arbeitet in der Stadt und wohnt fünf Kilometer weit weg. Am Morgen fährt sie gern mit dem Fahrrad, denn das kostet nichts. Aber heute ist das Fahrrad kaputt, also nimmt sie die Straßenbahn. Sie kauft eine Fahrkarte für zwei Euro fünfzig Cent.",
+        "questions": [
+          {
+            "id": "a1-07-r-m3-q1",
+            "prompt": "Wie fährt Maria oft zur Arbeit?",
+            "options": [
+              "Mit dem Taxi",
+              "Mit dem Auto",
+              "Mit dem Fahrrad",
+              "Mit der S-Bahn"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "fährt sie gern mit dem Fahrrad",
+            "explanation": "By bicycle."
+          },
+          {
+            "id": "a1-07-r-m3-q2",
+            "prompt": "Was kostet die Fahrkarte für die Straßenbahn?",
+            "options": [
+              "Zwei Euro",
+              "Zwei Euro fünfzig",
+              "Drei Euro",
+              "Fünf Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für zwei Euro fünfzig",
+            "explanation": "2.50 euros."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-07-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Eine lange Reise",
+        "passage": "Am Montag wollten Max und Sara mit dem Auto zu ihren Eltern fahren. Aber auf der Autobahn waren so viele Lkw und Autos! Sie sind sehr langsam gefahren und sind sehr spät um neunzehn Uhr angekommen. In ihrem nächsten Urlaub fahren sie also lieber mit der Bahn. Im Zug können sie lesen, Kaffee trinken und ruhig bleiben.",
+        "questions": [
+          {
+            "id": "a1-07-r-h1-q1",
+            "prompt": "Warum sind Max und Sara spät angekommen?",
+            "options": [
+              "Das Auto war kaputt",
+              "Sie haben gewartet",
+              "Viele Lkw und Autos auf der Autobahn",
+              "Sie haben lange geschlafen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "waren so viele Lkw und Autos!",
+            "explanation": "Traffic with trucks and cars."
+          },
+          {
+            "id": "a1-07-r-h1-q2",
+            "prompt": "Wie wollen sie im nächsten Urlaub reisen?",
+            "options": [
+              "Mit dem Flugzeug",
+              "Mit der Bahn",
+              "Mit dem Taxi",
+              "Mit dem Bus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "fahren sie also lieber mit der Bahn.",
+            "explanation": "By train."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-r-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Kein Doppelzimmer frei",
+        "passage": "Liebe Frau Anna! Vielen Dank für Ihre Frage. Vom ersten bis zum vierten Tag im Urlaub haben wir leider kein Doppelzimmer mit Balkon mehr frei. Aber wir können Ihnen zwei Einzelzimmer mit Dusche im dritten Stock geben. Jedes Zimmer kostet mit Frühstück siebzig Euro am Tag. Möchten Sie diese Zimmer nehmen? Viele Grüße! Hotel Stadt",
+        "questions": [
+          {
+            "id": "a1-07-r-h2-q1",
+            "prompt": "Was hat das Hotel nicht mehr frei?",
+            "options": [
+              "Ein Einzelzimmer",
+              "Eine Küche",
+              "Ein Doppelzimmer mit Balkon",
+              "Einen Aufzug"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "kein Doppelzimmer mit Balkon mehr frei.",
+            "explanation": "No double room with balcony."
+          },
+          {
+            "id": "a1-07-r-h2-q2",
+            "prompt": "In welchem Stock sind die zwei Einzelzimmer?",
+            "options": [
+              "Im ersten Stock",
+              "Im zweiten Stock",
+              "Im dritten Stock",
+              "Im vierten Stock"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im dritten Stock",
+            "explanation": "Third floor."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-r-h3",
+        "tier": "hard",
+        "formatLabel": "Schild",
+        "title": "Auf der Straße und am Bahnhof",
+        "passage": "In unserer Stadt gibt es viele Busse und eine S-Bahn. Mit einer Karte für einen Tag können Sie am Morgen und am Abend alle Busse und die Straßenbahn nehmen. Die Karte bekommen Sie am Kiosk oder beim Fahrer im Bus. Wichtig: Am Sonntag fahren die Busse nur alle dreißig Minuten, aber am Samstag alle zehn Minuten!",
+        "questions": [
+          {
+            "id": "a1-07-r-h3-q1",
+            "prompt": "Wo kann man die Karte für einen Tag kaufen?",
+            "options": [
+              "Nur im Reisebüro",
+              "An der Rezeption",
+              "Am Kiosk oder beim Fahrer",
+              "Am Flughafen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "am Kiosk oder beim Fahrer im Bus.",
+            "explanation": "Kiosk or driver."
+          },
+          {
+            "id": "a1-07-r-h3-q2",
+            "prompt": "Wie fahren die Busse am Sonntag?",
+            "options": [
+              "Alle zehn Minuten",
+              "Alle zwanzig Minuten",
+              "Alle dreißig Minuten",
+              "Nie"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "alle dreißig Minuten",
+            "explanation": "Every 30 minutes."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a1-07-l-e1",
+        "tier": "easy",
+        "formatLabel": "Durchsage",
+        "title": "Auf Gleis zwei",
+        "contextEn": "Train platform announcement.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Achtung am Gleis zwei: Der Zug aus Köln kommt heute zwanzig Minuten später an.",
+            "lineEn": "Train from Cologne is 20 min later."
+          },
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Ihre Anschlüsse nach Hamburg warten auf Gleis vier.",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-e1-q1",
+            "prompt": "Wo kommt der Zug aus Köln an?",
+            "options": [
+              "Auf Gleis eins",
+              "Auf Gleis zwei",
+              "Auf Gleis drei",
+              "Auf Gleis vier"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Achtung am Gleis zwei",
+            "explanation": "Platform 2."
+          },
+          {
+            "id": "a1-07-l-e1-q2",
+            "prompt": "Auf welchem Gleis warten die Anschlüsse nach Hamburg?",
+            "options": [
+              "Gleis eins",
+              "Gleis zwei",
+              "Gleis drei",
+              "Gleis vier"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "warten auf Gleis vier.",
+            "explanation": "Platform 4."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-l-e2",
+        "tier": "easy",
+        "formatLabel": "Am Schalter",
+        "title": "Zimmer im Hotel",
+        "contextEn": "Checking in at hotel reception.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Gast",
+            "gender": "male",
+            "lineDe": "Guten Tag! Ich möchte ein Einzelzimmer für zwei Tage, bitte.",
+            "lineEn": "Single room for two days."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Gern! Hier ist Ihr Schlüssel für Zimmer zwölf im zweiten Stock. Der Aufzug ist links.",
+            "lineEn": "Key for room 12, 2nd floor, lift on the left."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-e2-q1",
+            "prompt": "Was für ein Zimmer möchte der Gast?",
+            "options": [
+              "Ein Doppelzimmer",
+              "Ein Einzelzimmer",
+              "Ein Apartment",
+              "Eine Wohnung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein Einzelzimmer",
+            "explanation": "Single room."
+          },
+          {
+            "id": "a1-07-l-e2-q2",
+            "prompt": "Wo ist der Aufzug?",
+            "options": [
+              "Rechts",
+              "Links",
+              "Unten",
+              "Draußen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Der Aufzug ist links.",
+            "explanation": "On the left."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-l-e3",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Taxi oder Bus?",
+        "contextEn": "Choosing transport to the station.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Wann fährt unser Bus zum Bahnhof ab?",
+            "lineEn": "When does the bus leave?"
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "In fünf Minuten! Aber wir haben drei schwere Koffer. Nehmen wir lieber ein Taxi!",
+            "lineEn": "Let's take a taxi instead."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-e3-q1",
+            "prompt": "Wie viele Koffer haben Anna und Paul?",
+            "options": [
+              "Einen",
+              "Zwei",
+              "Drei",
+              "Vier"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "drei schwere Koffer.",
+            "explanation": "Three suitcases."
+          },
+          {
+            "id": "a1-07-l-e3-q2",
+            "prompt": "Was nehmen sie zum Bahnhof?",
+            "options": [
+              "Den Bus",
+              "Die S-Bahn",
+              "Das Taxi",
+              "Das Fahrrad"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Nehmen wir lieber ein Taxi!",
+            "explanation": "A taxi."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-07-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Durchsage",
+        "title": "Am Flughafen",
+        "contextEn": "Boarding gate announcement.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Liebe Gäste, der Abflug von unserem Flugzeug nach Wien beginnt gleich.",
+            "lineEn": "Please go to exit 4 with passport and ticket."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Bitte gehen Sie jetzt zum Ausgang vier und bringen Sie Ihren Pass und Ihr Ticket!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-m1-q1",
+            "prompt": "Wohin fliegt das Flugzeug?",
+            "options": [
+              "Nach Berlin",
+              "Nach Hamburg",
+              "Nach Wien",
+              "Nach Köln"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nach Wien",
+            "explanation": "To Vienna."
+          },
+          {
+            "id": "a1-07-l-m1-q2",
+            "prompt": "Was müssen die Gäste haben?",
+            "options": [
+              "Nur den Pass",
+              "Nur Essen",
+              "Pass und Ticket",
+              "Den Koffer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ihren Pass und Ihr Ticket!",
+            "explanation": "Passport and ticket."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Im Reisebüro",
+        "contextEn": "Booking a trip at a travel agency.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Guten Tag! Wir möchten im Urlaub nach Salzburg fliegen. Was kostet ein Hotel mit Halbpension für eine Woche?",
+            "lineEn": "Cost of Salzburg trip?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Mit Flugzeug und Doppelzimmer kostet diese Reise für drei Tage zweihundert Euro.",
+            "lineEn": "Price details."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-m2-q1",
+            "prompt": "Wohin möchte der Kunde im Urlaub?",
+            "options": [
+              "Nach Wien",
+              "Nach Salzburg",
+              "Nach Köln",
+              "Nach Berlin"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nach Salzburg fliegen.",
+            "explanation": "Salzburg."
+          },
+          {
+            "id": "a1-07-l-m2-q2",
+            "prompt": "Was möchte der Kunde im Hotel?",
+            "options": [
+              "Nur Frühstück",
+              "Halbpension",
+              "Nur Mittag",
+              "Kein Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Hotel mit Halbpension",
+            "explanation": "Half board."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "An der Haltestelle",
+        "contextEn": "Asking about the tram at a stop.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Entschuldigung, hält hier die Straßenbahn sieben in die Stadt?",
+            "lineEn": "Does tram 7 stop here?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Nein, hier hält nur der Bus. Für die Straßenbahn gehen Sie bitte fünfzig Meter geradeaus und dann nach rechts!",
+            "lineEn": "Go 50m straight, then right."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-m3-q1",
+            "prompt": "Welche Straßenbahn sucht die Frau?",
+            "options": [
+              "Fünf",
+              "Sechs",
+              "Sieben",
+              "Acht"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Straßenbahn sieben",
+            "explanation": "Tram 7."
+          },
+          {
+            "id": "a1-07-l-m3-q2",
+            "prompt": "Wohin soll die Frau gehen?",
+            "options": [
+              "Nach links",
+              "Geradeaus und nach rechts",
+              "Zurück zum Bahnhof",
+              "In den Bus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "geradeaus und dann nach rechts!",
+            "explanation": "Straight then right."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-07-l-h1",
+        "tier": "hard",
+        "formatLabel": "Ansage",
+        "title": "Ansage im Zug",
+        "contextEn": "Train conductor announcement before arrival.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Liebe Gäste! In fünf Minuten kommen wir am Bahnhof Frankfurt an!",
+            "lineEn": "Arriving in Frankfurt."
+          },
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Bitte nehmen Sie alle Koffer und Ihr Gepäck mit. Ihr Anschluss nach Köln fährt auf Gleis acht um vierzehn Uhr zehn ab. Vielen Dank für Ihre Reise mit uns!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-h1-q1",
+            "prompt": "Wann kommt der Zug in Frankfurt an?",
+            "options": [
+              "In zwei Minuten",
+              "In fünf Minuten",
+              "In zehn Minuten",
+              "In fünfzehn Minuten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "In fünf Minuten",
+            "explanation": "In five minutes."
+          },
+          {
+            "id": "a1-07-l-h1-q2",
+            "prompt": "Wann fährt der Anschluss nach Köln?",
+            "options": [
+              "Um dreizehn Uhr",
+              "Um vierzehn Uhr",
+              "Um vierzehn Uhr zehn",
+              "Um fünfzehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "um vierzehn Uhr zehn",
+            "explanation": "14:10."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Kein Platz im Bus",
+        "contextEn": "Two travelers talk about luggage on a bus trip.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Sieh, Lisa, alle Plätze im Bus sind besetzt! Wo stehen unsere großen Koffer?",
+            "lineEn": "Where do we put our suitcases?"
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Der Fahrer öffnet gleich unten am Bus. Dort ist viel Platz für Gepäck. Unsere kleinen Taschen nehmen wir mit auf unsere Plätze oben.",
+            "lineEn": "Driver puts luggage underneath."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-h2-q1",
+            "prompt": "Wo stehen die großen Koffer?",
+            "options": [
+              "Auf die Plätze",
+              "Unten am Bus",
+              "In ein Taxi",
+              "Auf die Straße"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "unten am Bus",
+            "explanation": "Underneath the bus."
+          },
+          {
+            "id": "a1-07-l-h2-q2",
+            "prompt": "Was nehmen Tim und Lisa mit nach oben?",
+            "options": [
+              "Alle Koffer",
+              "Die kleinen Taschen",
+              "Die Fahrräder",
+              "Nichts"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Unsere kleinen Taschen",
+            "explanation": "Small bags."
+          }
+        ]
+      },
+      {
+        "id": "a1-07-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Hotel oder Apartment?",
+        "contextEn": "Choosing accommodation for a week.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Suchen wir für den Urlaub ein kleines Hotel mit Halbpension oder ein Apartment?",
+            "lineEn": "Hotel or apartment?"
+          },
+          {
+            "speaker": "Maria",
+            "gender": "female",
+            "lineDe": "Im Hotel bekommen wir das Frühstück und das Essen am Abend! Ein Apartment hat eine Küche, aber im Urlaub möchte ich Pause machen.",
+            "lineEn": "Hotel has meals, I want a break."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a1-07-l-h3-q1",
+            "prompt": "Was möchte Maria im Urlaub machen?",
+            "options": [
+              "Viel fahren",
+              "Pause machen",
+              "Arbeiten",
+              "Möbel kaufen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im Urlaub möchte ich Pause machen.",
+            "explanation": "Take a break."
+          },
+          {
+            "id": "a1-07-l-h3-q2",
+            "prompt": "Was gefällt Maria am Hotel?",
+            "options": [
+              "Es hat einen Garten",
+              "Frühstück und das Essen am Abend",
+              "Es kostet nichts",
+              "Es hat keinen Aufzug"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Frühstück und das Essen am Abend!",
+            "explanation": "Meals included."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a1-07-w-e1",
+        "tier": "easy",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Ask a hotel for a single room.",
+        "promptDe": "Schreiben Sie an ein Hotel: Was für ein Zimmer möchten Sie? Für wie viele Tage? Mit Frühstück oder Halbpension?",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-e1-p1",
+            "labelEn": "Request room type",
+            "keywordsDe": [
+              "einzelzimmer",
+              "doppelzimmer",
+              "zimmer"
+            ]
+          },
+          {
+            "id": "a1-07-w-e1-p2",
+            "labelEn": "State duration",
+            "keywordsDe": [
+              "tage",
+              "tag",
+              "woche"
+            ]
+          },
+          {
+            "id": "a1-07-w-e1-p3",
+            "labelEn": "Mention meal option",
+            "keywordsDe": [
+              "frühstück",
+              "halbpension"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "für",
+          "mit"
+        ],
+        "modelAnswerDe": "Guten Tag! Ich möchte bitte ein Einzelzimmer für drei Tage im Urlaub nehmen. Ich nehme das Zimmer gern mit Halbpension. Wie hoch ist der Preis? Vielen Dank! Lukas Karl."
+      },
+      {
+        "id": "a1-07-w-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend when your train arrives.",
+        "promptDe": "Schreiben Sie an Paul: Wann kommt Ihr Zug an? Auf welchem Gleis? Wo treffen Sie Paul?",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-e2-p1",
+            "labelEn": "Mention train & arrival",
+            "keywordsDe": [
+              "zug",
+              "ankommen",
+              "komme",
+              "uhr"
+            ]
+          },
+          {
+            "id": "a1-07-w-e2-p2",
+            "labelEn": "Mention platform or meeting spot",
+            "keywordsDe": [
+              "gleis",
+              "bahnhof",
+              "eingang"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "um",
+          "auf"
+        ],
+        "modelAnswerDe": "Hallo Paul! Mein Zug aus Köln kommt heute um vierzehn Uhr dreißig auf Gleis vier an. Ich habe einen großen Koffer mit. Bitte warte am Eingang vom Bahnhof auf mich! Bis gleich, Tom."
+      },
+      {
+        "id": "a1-07-w-e3",
+        "tier": "easy",
+        "formatLabel": "Karte",
+        "scenarioEn": "Write a short holiday message from Munich.",
+        "promptDe": "Sie machen Urlaub in München. Schreiben Sie an Anna: Wie fahren Sie? Wie ist das Hotel? Was machen Sie?",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-e3-p1",
+            "labelEn": "Mention transport or hotel",
+            "keywordsDe": [
+              "hotel",
+              "zug",
+              "bus",
+              "auto",
+              "urlaub"
+            ]
+          },
+          {
+            "id": "a1-07-w-e3-p2",
+            "labelEn": "Mention activity",
+            "keywordsDe": [
+              "ausflug",
+              "fahrrad",
+              "stadt",
+              "essen"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "maxWords": 35,
+        "targetConnectors": [
+          "und",
+          "aber",
+          "in"
+        ],
+        "modelAnswerDe": "Liebe Anna! Ich mache jetzt Urlaub in München und bin mit dem Zug gefahren. Mein Hotel ist sehr ruhig, und heute machen wir einen Ausflug mit dem Fahrrad durch die Stadt. Viele Grüße! Sara."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-07-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Anfrage",
+        "scenarioEn": "Ask a travel agency about a trip to Vienna.",
+        "promptDe": "Sie möchten nach Wien reisen. Schreiben Sie an das Reisebüro: Wie möchten Sie reisen? Wann? Fragen Sie nach Ticket und Preis.",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-m1-p1",
+            "labelEn": "Mention destination and travel",
+            "keywordsDe": [
+              "wien",
+              "reise",
+              "zug",
+              "flugzeug",
+              "fliegen"
+            ]
+          },
+          {
+            "id": "a1-07-w-m1-p2",
+            "labelEn": "Ask about ticket/price",
+            "keywordsDe": [
+              "ticket",
+              "fahrkarte",
+              "preis",
+              "kostet"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "oder",
+          "wie",
+          "für"
+        ],
+        "modelAnswerDe": "Liebe Damen und Herren, ich möchte für eine Woche eine Reise nach Wien machen. Fahren Ihre Gäste lieber mit der Bahn, oder fliegen wir mit dem Flugzeug? Was kostet die Fahrkarte zusammen mit einem Doppelzimmer im Hotel? Vielen Dank für eine Antwort! Anna Peter."
+      },
+      {
+        "id": "a1-07-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "scenarioEn": "Explain to a friend that your train arrived late.",
+        "promptDe": "Sie kommen später am Bahnhof an. Schreiben Sie an Ihren Freund Max: Warum kommen Sie spät? Wann ist die Ankunft? Was soll Max machen?",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-m2-p1",
+            "labelEn": "Explain missed connection",
+            "keywordsDe": [
+              "zug",
+              "anschluss",
+              "spät",
+              "gewartet"
+            ]
+          },
+          {
+            "id": "a1-07-w-m2-p2",
+            "labelEn": "Give arrival time",
+            "keywordsDe": [
+              "ankunft",
+              "uhr",
+              "bahnhof",
+              "gleis"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "also",
+          "um"
+        ],
+        "modelAnswerDe": "Hallo Max, ich komme heute leider zu spät! Mein erster Zug ist nicht pünktlich gefahren, also habe ich den Anschluss in Frankfurt nicht bekommen. Die neue Ankunft ist leider um achtzehn Uhr zwanzig auf Gleis zwei. Geh bitte noch in ein Café und trink einen Kaffee! Bis später, Paul."
+      },
+      {
+        "id": "a1-07-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Give directions from the hotel to the bus stop.",
+        "promptDe": "Ein Gast fragt an der Rezeption nach der Haltestelle. Schreiben Sie ihm kurz den Plan.",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-m3-p1",
+            "labelEn": "Mention exit/street",
+            "keywordsDe": [
+              "ausgang",
+              "straße",
+              "links",
+              "rechts",
+              "geradeaus"
+            ]
+          },
+          {
+            "id": "a1-07-w-m3-p2",
+            "labelEn": "Mention bus/tram stop",
+            "keywordsDe": [
+              "haltestelle",
+              "bus",
+              "straßenbahn"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "maxWords": 42,
+        "targetConnectors": [
+          "und",
+          "dann",
+          "an"
+        ],
+        "modelAnswerDe": "Lieber Gast, gehen Sie bitte durch den Ausgang rechts auf die Straße. Gehen Sie hundert Meter geradeaus bis zum Kiosk und dann nach links. Dort sehen Sie sofort die Haltestelle für den Bus drei und die Straßenbahn zum Bahnhof! Gute Reise!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-07-w-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about a past trip to another city.",
+        "promptDe": "Schreiben Sie über eine Reise: Wohin sind Sie gefahren? Wie lange haben Sie im Hotel übernachtet? Was hat Ihnen gut gefallen?",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-h1-p1",
+            "labelEn": "Destination and transport in Perfekt",
+            "keywordsDe": [
+              "gefahren",
+              "geflogen",
+              "gereist"
+            ]
+          },
+          {
+            "id": "a1-07-w-h1-p2",
+            "labelEn": "Hotel and stay",
+            "keywordsDe": [
+              "hotel",
+              "übernachtet",
+              "einzelzimmer",
+              "doppelzimmer"
+            ]
+          },
+          {
+            "id": "a1-07-w-h1-p3",
+            "labelEn": "Evaluation",
+            "keywordsDe": [
+              "gefallen",
+              "schön",
+              "ruhig",
+              "gut"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "und",
+          "dann",
+          "denn",
+          "aber"
+        ],
+        "modelAnswerDe": "Im letzten Urlaub bin ich mit meiner Schwester nach Berlin gefahren. Wir haben die Bahn genommen, denn im Zug hat man immer viel Platz für das Gepäck. In Berlin haben wir fünf Tage in einem ruhigen Hotel übernachtet und jeden Morgen einen langen Ausflug durch die Stadt gemacht. Die Reise hat uns sehr gut gefallen!"
+      },
+      {
+        "id": "a1-07-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Cancel a hotel reservation politely.",
+        "promptDe": "Sie können eine Reise nicht machen. Schreiben Sie an das Hotel: Wann wollten Sie kommen? Warum kommen Sie nicht? Fragen Sie nach einer anderen Woche.",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-h2-p1",
+            "labelEn": "Give days/room",
+            "keywordsDe": [
+              "doppelzimmer",
+              "einzelzimmer",
+              "hotel",
+              "tage"
+            ]
+          },
+          {
+            "id": "a1-07-w-h2-p2",
+            "labelEn": "Explain cannot come",
+            "keywordsDe": [
+              "leider",
+              "kann nicht",
+              "arbeit",
+              "zeit"
+            ]
+          },
+          {
+            "id": "a1-07-w-h2-p3",
+            "labelEn": "Polite closing / ask next week",
+            "keywordsDe": [
+              "entschuldigung",
+              "woche",
+              "danke"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "leider",
+          "denn",
+          "aber",
+          "also"
+        ],
+        "modelAnswerDe": "Liebe Damen und Herren, für diese Woche wollte ich ein Doppelzimmer mit Halbpension in Ihrem Hotel nehmen. Leider muss ich viel für meine Arbeit fahren, also kann ich diese Reise nicht machen. Entschuldigung für das Problem! Können wir das Zimmer vielleicht in der nächsten Woche für drei Tage nehmen? Vielen Dank, Lukas."
+      },
+      {
+        "id": "a1-07-w-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Compare traveling by car and by train.",
+        "promptDe": "Auto oder Zug? Schreiben Sie einen Text: Was ist gut am Auto? Was ist gut am Zug? Wie fahren Sie lieber?",
+        "requiredPoints": [
+          {
+            "id": "a1-07-w-h3-p1",
+            "labelEn": "Compare car and motorway",
+            "keywordsDe": [
+              "auto",
+              "autobahn",
+              "lkw",
+              "fahrer"
+            ]
+          },
+          {
+            "id": "a1-07-w-h3-p2",
+            "labelEn": "Compare train and ticket",
+            "keywordsDe": [
+              "zug",
+              "bahn",
+              "fahrkarte",
+              "bahnhof"
+            ]
+          },
+          {
+            "id": "a1-07-w-h3-p3",
+            "labelEn": "State preference",
+            "keywordsDe": [
+              "lieber",
+              "ich fahre",
+              "gut"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "aber",
+          "denn",
+          "oder",
+          "und"
+        ],
+        "modelAnswerDe": "Oft ist eine Reise mit dem Auto gut, denn man kann viele Koffer mitnehmen und leicht halten. Aber auf der Autobahn fahren oft zu viele Lkw und Autos. Mit der Bahn fährt man ruhig von Bahnhof zu Bahnhof, und eine Fahrkarte am Tag ist oft günstig. Ich fahre also lieber mit dem Zug!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a1-07-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about your favorite transport.",
+        "promptDe": "Sprechen Sie über das Thema 'Reise mit Zug oder Auto'.",
+        "cueCards": [
+          "Zug",
+          "Bus",
+          "Auto",
+          "Fahrrad"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name transport",
+            "patternsDe": [
+              "zug",
+              "bus",
+              "auto",
+              "fahrrad"
+            ]
+          },
+          {
+            "labelEn": "Say where/why",
+            "patternsDe": [
+              "arbeit",
+              "stadt",
+              "bahnhof",
+              "billig",
+              "gut"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Ich fahre am liebsten mit dem Fahrrad zur Arbeit, und am Wochenende nehme ich oft den Zug.",
+        "partnerQuestionDe": "Fahren Sie oft mit dem Bus?"
+      },
+      {
+        "id": "a1-07-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about booking a hotel room.",
+        "promptDe": "Sprechen Sie über das Thema 'Hotel im Urlaub'.",
+        "cueCards": [
+          "Hotel",
+          "Rezeption",
+          "Einzelzimmer",
+          "Frühstück"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention hotel/room",
+            "patternsDe": [
+              "hotel",
+              "einzelzimmer",
+              "doppelzimmer"
+            ]
+          },
+          {
+            "labelEn": "Mention breakfast/reception",
+            "patternsDe": [
+              "frühstück",
+              "halbpension",
+              "rezeption"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Im Urlaub nehme ich ein Einzelzimmer im Hotel, und ich möchte gern Frühstück oder Halbpension.",
+        "partnerQuestionDe": "Wie viele Tage bleiben Sie im Hotel?"
+      },
+      {
+        "id": "a1-07-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask for the train platform at a station.",
+        "promptDe": "Sie sind am Bahnhof. Fragen Sie nach Ihrem Zug und Gleis.",
+        "cueCards": [
+          "Bahnhof",
+          "Zug",
+          "Gleis",
+          "Abfahrt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask about train/platform",
+            "patternsDe": [
+              "zug",
+              "gleis",
+              "abfahrt"
+            ]
+          },
+          {
+            "labelEn": "Be polite",
+            "patternsDe": [
+              "entschuldigung",
+              "bitte",
+              "danke"
+            ]
+          }
+        ],
+        "minWords": 16,
+        "modelTranscriptDe": "Entschuldigung, ich suche den Zug nach Hamburg! Wann ist die Abfahrt, und auf welchem Gleis fährt er ab?",
+        "partnerQuestionDe": "Haben Sie schon eine Fahrkarte gekauft?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a1-07-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Describe what you pack in your suitcase.",
+        "promptDe": "Sie machen einen Ausflug. Was nehmen Sie in Ihrem Koffer mit?",
+        "cueCards": [
+          "Koffer",
+          "Kleidung",
+          "Pass",
+          "Ticket"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention suitcase/items",
+            "patternsDe": [
+              "koffer",
+              "kleidung",
+              "schuhe",
+              "pass",
+              "ticket"
+            ]
+          },
+          {
+            "labelEn": "Explain trip",
+            "patternsDe": [
+              "reise",
+              "urlaub",
+              "flugzeug",
+              "zug"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Für meine Reise nehme ich einen großen Koffer mit Kleidung und guten Schuhen mit. Aber in meiner kleinen Tasche habe ich immer den Pass und das Ticket.",
+        "partnerQuestionDe": "Brauchen Sie für Ihre Reise auch einen Reiseführer?"
+      },
+      {
+        "id": "a1-07-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Ask at the hotel reception about half board and the lift.",
+        "promptDe": "Sie sind an der Rezeption. Fragen Sie nach Halbpension und dem Aufzug.",
+        "cueCards": [
+          "Rezeption",
+          "Schlüssel",
+          "Halbpension",
+          "Aufzug"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask at reception",
+            "patternsDe": [
+              "rezeption",
+              "schlüssel",
+              "zimmer"
+            ]
+          },
+          {
+            "labelEn": "Ask about meals/lift",
+            "patternsDe": [
+              "halbpension",
+              "essen",
+              "aufzug"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Guten Tag! Ich möchte gern meinen Schlüssel nehmen, und ich habe eine Frage zur Halbpension: Wann gibt es Essen, und wo ist bitte der Aufzug?",
+        "partnerQuestionDe": "In welchem Stock ist Ihr Zimmer?"
+      },
+      {
+        "id": "a1-07-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Train vs. Airplane for a trip.",
+        "promptDe": "Fahren Sie lieber mit dem Zug oder fliegen Sie mit dem Flugzeug?",
+        "cueCards": [
+          "Zug",
+          "Flugzeug",
+          "Flughafen",
+          "billig"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare train & plane",
+            "patternsDe": [
+              "zug",
+              "flugzeug"
+            ]
+          },
+          {
+            "labelEn": "Give reason",
+            "patternsDe": [
+              "aber",
+              "billig",
+              "schnell",
+              "gepäck",
+              "fliegen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "modelTranscriptDe": "Ich fahre lieber mit dem Zug, und ich finde den Bahnhof in der Stadt sehr gut. Das Flugzeug ist schnell, aber am Flughafen muss man am Zoll oft lange warten.",
+        "partnerQuestionDe": "Waren Sie schon oft am Flughafen?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a1-07-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a holiday trip.",
+        "promptDe": "Erzählen Sie von Ihrem letzten Urlaub: Wohin sind Sie gereist? Wie sind Sie gefahren? Wo haben Sie übernachtet?",
+        "cueCards": [
+          "Urlaub",
+          "Reise",
+          "Hotel",
+          "Ausflug"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past trip in Perfekt",
+            "patternsDe": [
+              "gereist",
+              "gefahren",
+              "geflogen",
+              "übernachtet"
+            ]
+          },
+          {
+            "labelEn": "Details on hotel/excursion",
+            "patternsDe": [
+              "hotel",
+              "ausflug",
+              "stadt",
+              "familie"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Im letzten Jahr bin ich mit meiner Familie nach Hamburg gereist, und wir haben die S-Bahn viel benutzt. Wir haben fünf Tage in einem guten Hotel übernachtet, und am Samstag haben wir einen langen Ausflug gemacht.",
+        "partnerQuestionDe": "Was haben Sie auf dem Ausflug gesehen?"
+      },
+      {
+        "id": "a1-07-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan a weekend excursion together by bus or bike.",
+        "promptDe": "Planen Sie mit Ihrem Partner einen Ausflug am Sonntag: Wohin fahren Sie? Wie fahren Sie? Was nehmen Sie mit?",
+        "cueCards": [
+          "Ausflug",
+          "Bus",
+          "Fahrrad",
+          "Haltestelle"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Suggest destination & transport",
+            "patternsDe": [
+              "ausflug",
+              "bus",
+              "fahrrad",
+              "bahn"
+            ]
+          },
+          {
+            "labelEn": "Mention schedule/items",
+            "patternsDe": [
+              "abfahrt",
+              "uhr",
+              "haltestelle",
+              "essen"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Ich möchte am Sonntag einen Ausflug zu einem kleinen Dorf machen, und wir können mit dem Bus ab Bahnhof fahren! Die Abfahrt ist um neun Uhr an der Haltestelle eins, aber möchtest du vielleicht lieber mit dem Fahrrad fahren?",
+        "partnerQuestionDe": "Wie viele Kilometer fahren wir mit dem Fahrrad?"
+      },
+      {
+        "id": "a1-07-s-h3",
+        "tier": "hard",
+        "formatLabel": "Problem",
+        "scenarioEn": "Solve a missed connection problem at the station.",
+        "promptDe": "Ihr Zug ist zu spät und der Anschluss ist weg. Was machen Sie am Bahnhof?",
+        "cueCards": [
+          "Bahnhof",
+          "Anschluss",
+          "Rezeption",
+          "Ticket"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explain problem",
+            "patternsDe": [
+              "zug",
+              "anschluss",
+              "spät",
+              "weg"
+            ]
+          },
+          {
+            "labelEn": "Propose solution",
+            "patternsDe": [
+              "fragen",
+              "fahrkarte",
+              "warten",
+              "hotel"
+            ]
+          }
+        ],
+        "minWords": 28,
+        "modelTranscriptDe": "Mein Zug ist leider zu spät angekommen, und mein Anschluss ist schon weg! Aber ich frage am Bahnhof am Schalter nach dem nächsten Zug und der Fahrkarte, und dann warte ich im Café.",
+        "partnerQuestionDe": "Mussten Sie schon einmal im Bahnhof auf den nächsten Zug warten?"
+      }
+    ]
+  }
+}

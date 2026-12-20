@@ -1,12 +1,27 @@
-import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, CheckCircle2, FileText, Headphones, Play, Square, Volume2, XCircle } from "lucide-react";
-import { PASS_THRESHOLD, type DifficultyTier, type MissedItemInput, type TopicContent } from "../../shared/types.ts";
+import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  ArrowLeft,
+  CheckCircle2,
+  FileText,
+  Headphones,
+  Play,
+  Square,
+  Volume2,
+  XCircle,
+} from "lucide-react";
+import {
+  PASS_THRESHOLD,
+  type DifficultyTier,
+  type MissedItemInput,
+  type TopicContent,
+} from "../../shared/types.ts";
 import {
   getSpeechCapabilities,
   playGermanDialogue,
   stopGermanSpeech,
   type DialoguePlaybackController,
 } from "../utils/speech.ts";
+import { ExplanationToggle } from "./ExplanationToggle.tsx";
 
 interface ListeningRunnerProps {
   topic: TopicContent;
@@ -15,13 +30,20 @@ interface ListeningRunnerProps {
   onComplete: (score: number, missedItems: MissedItemInput[]) => Promise<void>;
 }
 
-export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRunnerProps) {
-  const task = topic.listening[tier];
+export function ListeningRunner({
+  topic,
+  tier,
+  onBack,
+  onComplete,
+}: ListeningRunnerProps) {
+  const tasks = topic.listening?.[tier] ?? [];
   const caps = getSpeechCapabilities();
 
+  const [activeIdx, setActiveIdx] = useState(0);
+  const [focusedQIdx, setFocusedQIdx] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [activeLineIdx, setActiveLineIdx] = useState<number>(-1);
-  const [playsUsed, setPlaysUsed] = useState(0);
+  const [playsByTask, setPlaysByTask] = useState<Record<string, number>>({});
   const [rate, setRate] = useState<0.8 | 1.0>(1.0);
   const [examMode, setExamMode] = useState(false);
   const [showTranscript, setShowTranscript] = useState(!caps.hasSynthesis);
@@ -37,10 +59,30 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
     };
   }, []);
 
-  const replaysRemaining = Math.max(0, task.maxReplays - playsUsed);
-  const playBlocked = examMode && replaysRemaining <= 0 && !submitted;
+  useEffect(() => {
+    setFocusedQIdx(0);
+  }, [activeIdx]);
 
-  const handleTogglePlay = () => {
+  const task = tasks[activeIdx];
+  const allQuestions = tasks.flatMap((t) => t.questions);
+  const allAnswered =
+    allQuestions.length > 0 &&
+    allQuestions.every((q) => typeof selected[q.id] === "number");
+
+  const switchClip = useCallback((idx: number) => {
+    controllerRef.current?.stop();
+    stopGermanSpeech();
+    setIsPlaying(false);
+    setActiveLineIdx(-1);
+    setActiveIdx(idx);
+  }, []);
+
+  const playsUsed = task ? playsByTask[task.id] ?? 0 : 0;
+  const replaysRemaining = task ? Math.max(0, task.maxReplays - playsUsed) : 0;
+  const playBlocked = Boolean(task && examMode && replaysRemaining <= 0 && !submitted);
+
+  const handleTogglePlay = useCallback(() => {
+    if (!task) return;
     if (isPlaying) {
       controllerRef.current?.stop();
       setIsPlaying(false);
@@ -49,7 +91,7 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
     }
     if (playBlocked) return;
 
-    setPlaysUsed((n) => n + 1);
+    setPlaysByTask((prev) => ({ ...prev, [task.id]: (prev[task.id] ?? 0) + 1 }));
     setIsPlaying(true);
     controllerRef.current = playGermanDialogue(task.dialogue, {
       rate,
@@ -59,11 +101,9 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
         setActiveLineIdx(-1);
       },
     });
-  };
+  }, [isPlaying, playBlocked, rate, task]);
 
-  const allAnswered = task.questions.every((q) => typeof selected[q.id] === "number");
-
-  const handleSubmit = async () => {
+  const handleSubmit = useCallback(async () => {
     controllerRef.current?.stop();
     setIsPlaying(false);
     setActiveLineIdx(-1);
@@ -71,22 +111,96 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
 
     let correct = 0;
     const missed: MissedItemInput[] = [];
-    for (const q of task.questions) {
-      if (selected[q.id] === q.correctIndex) {
-        correct += 1;
-      } else {
-        missed.push({
-          itemKey: `${topic.id}:listening:${tier}:${q.id}`,
-          promptText: q.prompt,
-          expectedAnswer: q.options[q.correctIndex] ?? "",
-        });
+    for (const t of tasks) {
+      for (const q of t.questions) {
+        if (selected[q.id] === q.correctIndex) {
+          correct += 1;
+        } else {
+          missed.push({
+            itemKey: `${topic.id}:listening:${tier}:${q.id}`,
+            promptText: q.prompt,
+            expectedAnswer: q.options[q.correctIndex] ?? "",
+          });
+        }
       }
     }
 
     setSubmitted(true);
-    const score = Math.round((correct / Math.max(1, task.questions.length)) * 100);
+    const score = Math.round((correct / Math.max(1, allQuestions.length)) * 100);
     await onComplete(score, missed);
-  };
+  }, [allQuestions.length, onComplete, selected, tasks, tier, topic.id]);
+
+  useEffect(() => {
+    if (!task) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA")) return;
+
+      if (e.key.toLowerCase() === "l") {
+        e.preventDefault();
+        handleTogglePlay();
+        return;
+      }
+      if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        switchClip(Math.max(0, activeIdx - 1));
+        return;
+      }
+      if (e.key === "ArrowRight") {
+        e.preventDefault();
+        switchClip(Math.min(tasks.length - 1, activeIdx + 1));
+        return;
+      }
+
+      if (!submitted) {
+        const optIdx = ["1", "2", "3", "4"].indexOf(e.key);
+        const qList = task.questions;
+        const targetQ = qList[focusedQIdx] ?? qList[0];
+        if (optIdx !== -1 && targetQ && targetQ.options[optIdx] !== undefined) {
+          e.preventDefault();
+          setSelected((prev) => ({ ...prev, [targetQ.id]: optIdx }));
+          if (focusedQIdx < qList.length - 1) {
+            setFocusedQIdx((idx) => Math.min(qList.length - 1, idx + 1));
+          }
+          return;
+        }
+        if (e.key === "Enter") {
+          e.preventDefault();
+          if (activeIdx < tasks.length - 1 && qList.every((q) => typeof selected[q.id] === "number")) {
+            switchClip(activeIdx + 1);
+          } else if (allAnswered) {
+            void handleSubmit();
+          }
+        }
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [
+    activeIdx,
+    allAnswered,
+    focusedQIdx,
+    handleSubmit,
+    handleTogglePlay,
+    selected,
+    submitted,
+    switchClip,
+    task,
+    tasks.length,
+  ]);
+
+  if (!task) {
+    return (
+      <div className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <button type="button" onClick={onBack} className="text-sm font-semibold underline">
+          Back to Topic
+        </button>
+        <p className="mt-4 text-sm text-slate-500">No listening tasks found for this tier.</p>
+      </div>
+    );
+  }
 
   return (
     <div className="mx-auto max-w-4xl space-y-6">
@@ -104,7 +218,37 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
         </button>
 
         <span className="rounded-xl bg-slate-200 px-3 py-1.5 font-mono text-xs font-bold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
-          Hören (Listening) • {tier.toUpperCase()} • ≥ {PASS_THRESHOLD}%
+          Hören (Listening) • {tier.toUpperCase()} • {tasks.length} Clips • ≥ {PASS_THRESHOLD}%
+        </span>
+      </div>
+
+      {/* Clip Switcher */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          {tasks.map((t, idx) => {
+            const answered = t.questions.every((q) => typeof selected[q.id] === "number");
+            const isCurrent = idx === activeIdx;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                onClick={() => switchClip(idx)}
+                className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                  isCurrent
+                    ? "border-indigo-600 bg-indigo-600 text-white"
+                    : answered
+                      ? "border-emerald-300 bg-emerald-50 text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-300"
+                      : "border-slate-200 bg-white text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+                }`}
+              >
+                <span>Clip {idx + 1} of {tasks.length}</span>
+                {answered && <CheckCircle2 className="h-3.5 w-3.5" />}
+              </button>
+            );
+          })}
+        </div>
+        <span className="text-[11px] text-slate-500 dark:text-slate-400">
+          Shortcuts: L Play/Stop • 1–4 Answer • ←/→ Switch Clip • Enter Next/Submit
         </span>
       </div>
 
@@ -148,6 +292,7 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
                     ? "Replay Audio"
                     : "Play German Audio"}
             </span>
+            <kbd className="rounded bg-slate-950/15 px-1.5 py-0.5 font-mono text-[10px]">L</kbd>
           </button>
 
           <div className="flex rounded-xl bg-white/10 p-1 text-xs font-semibold">
@@ -195,15 +340,8 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
             </span>
           </div>
         )}
-
-        {!caps.hasSynthesis && (
-          <p className="mt-3 text-xs text-amber-300">
-            Browser Text-to-Speech is unavailable in this environment — transcript is shown below.
-          </p>
-        )}
       </div>
 
-      {/* Collapsible Transcript */}
       {showTranscript && (
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
           <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500">
@@ -239,20 +377,33 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
       {/* Listening Questions */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
         <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-          Listening Comprehension ({task.questions.length} Questions)
+          Clip {activeIdx + 1} Comprehension
         </h2>
 
         <div className="mt-4 space-y-5">
-          {task.questions.map((q, idx) => {
+          {task.questions.map((q, qIdx) => {
             const userChoice = selected[q.id];
             const isCorrect = submitted && userChoice === q.correctIndex;
+            const isFocused = !submitted && qIdx === focusedQIdx;
 
             return (
               <div
                 key={q.id}
-                className="rounded-2xl border border-slate-200 bg-slate-50/60 p-4 dark:border-slate-800 dark:bg-slate-950/50"
+                onClick={() => setFocusedQIdx(qIdx)}
+                className={`rounded-2xl border p-4 transition ${
+                  isFocused
+                    ? "border-indigo-400 bg-indigo-50/30 dark:border-indigo-600 dark:bg-indigo-950/20"
+                    : "border-slate-200 bg-slate-50/60 dark:border-slate-800 dark:bg-slate-950/50"
+                }`}
               >
-                <div className="text-xs font-semibold text-slate-500">Item {idx + 1}</div>
+                <div className="flex items-center justify-between text-[11px] font-semibold text-slate-500">
+                  <span>Item {qIdx + 1}</span>
+                  {isFocused && (
+                    <span className="text-indigo-600 dark:text-indigo-400">
+                      Active (Keys 1–4)
+                    </span>
+                  )}
+                </div>
                 <p className="mt-1 text-sm font-bold text-slate-900 dark:text-white">{q.prompt}</p>
                 <div className="mt-3 grid gap-2 sm:grid-cols-2">
                   {q.options.map((opt, optIdx) => {
@@ -277,12 +428,18 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
                         key={optIdx}
                         type="button"
                         disabled={submitted}
-                        onClick={() =>
-                          setSelected((prev) => ({ ...prev, [q.id]: optIdx }))
-                        }
-                        className={`rounded-xl border px-3.5 py-2.5 text-left text-xs font-semibold transition sm:text-sm ${style}`}
+                        onClick={() => {
+                          setFocusedQIdx(qIdx);
+                          setSelected((prev) => ({ ...prev, [q.id]: optIdx }));
+                        }}
+                        className={`flex items-center gap-2 rounded-xl border px-3.5 py-2.5 text-left text-xs font-semibold transition sm:text-sm ${style}`}
                       >
-                        {opt}
+                        {isFocused && (
+                          <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-500 dark:bg-slate-800 dark:text-slate-300">
+                            {optIdx + 1}
+                          </kbd>
+                        )}
+                        <span>{opt}</span>
                       </button>
                     );
                   })}
@@ -290,18 +447,23 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
 
                 {submitted && (
                   <div
-                    className={`mt-3 flex items-start gap-2 rounded-xl p-2.5 text-xs ${
+                    className={`mt-3 rounded-xl p-2.5 text-xs ${
                       isCorrect
                         ? "bg-emerald-50 text-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200"
                         : "bg-rose-50 text-rose-900 dark:bg-rose-950/40 dark:text-rose-200"
                     }`}
                   >
-                    {isCorrect ? (
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-                    ) : (
-                      <XCircle className="mt-0.5 h-4 w-4 shrink-0" />
-                    )}
-                    <span>{q.explanation}</span>
+                    <div className="flex items-center gap-1.5 font-bold">
+                      {isCorrect ? (
+                        <CheckCircle2 className="h-4 w-4 shrink-0" />
+                      ) : (
+                        <XCircle className="h-4 w-4 shrink-0" />
+                      )}
+                      <span>{isCorrect ? "Richtig!" : "Falsch"}</span>
+                    </div>
+                    <ExplanationToggle enableShortcutKey={false} className="mt-2.5">
+                      <p>{q.explanation}</p>
+                    </ExplanationToggle>
                   </div>
                 )}
               </div>
@@ -309,18 +471,28 @@ export function ListeningRunner({ topic, tier, onBack, onComplete }: ListeningRu
           })}
         </div>
 
-        {!submitted && (
-          <div className="mt-6 flex justify-end">
+        <div className="mt-6 flex items-center justify-between gap-3">
+          {activeIdx < tasks.length - 1 && (
+            <button
+              type="button"
+              onClick={() => switchClip(Math.min(tasks.length - 1, activeIdx + 1))}
+              className="rounded-xl border border-slate-200 bg-slate-100 px-4 py-2.5 text-xs font-bold text-slate-800 hover:bg-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            >
+              Next Clip ({activeIdx + 2}/{tasks.length}) →
+            </button>
+          )}
+
+          {!submitted && (
             <button
               type="button"
               disabled={!allAnswered}
               onClick={() => void handleSubmit()}
-              className="rounded-xl bg-indigo-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
+              className="ml-auto rounded-xl bg-indigo-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
             >
-              Submit Hören Answers
+              Submit All {tasks.length} Clips
             </button>
-          </div>
-        )}
+          )}
+        </div>
       </div>
     </div>
   );

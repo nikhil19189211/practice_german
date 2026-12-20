@@ -1,0 +1,5386 @@
+{
+  "id": "b1-c1",
+  "level": "B1",
+  "kind": "concept",
+  "order": 1,
+  "titleDe": "Konzept 1: Präteritum & Plusquamperfekt",
+  "titleEn": "Past Tenses in Depth",
+  "description": "Präteritum for narratives and Plusquamperfekt (hatte/war + Partizip II) with nachdem.",
+  "goetheFocus": "Präteritum narrative forms & nachdem + Plusquamperfekt",
+  "vocab": [
+    {
+      "id": "v-b1-c1-001",
+      "article": "",
+      "word": "anfangs",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at first / initially",
+      "exampleDe": "Wir arbeiten anfangs in Berlin.",
+      "exampleEn": "We work (at first / initially) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "anfangs"
+    },
+    {
+      "id": "v-b1-c1-002",
+      "article": "",
+      "word": "bisher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "so far / until now",
+      "exampleDe": "Wir arbeiten bisher in Berlin.",
+      "exampleEn": "We work (so far / until now) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "bisher"
+    },
+    {
+      "id": "v-b1-c1-003",
+      "article": "",
+      "word": "bereits",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "already (formal)",
+      "exampleDe": "Wir arbeiten bereits in Berlin.",
+      "exampleEn": "We work (already (formal)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "bereits"
+    },
+    {
+      "id": "v-b1-c1-004",
+      "article": "",
+      "word": "eben",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "just now / simply",
+      "exampleDe": "Wir arbeiten eben in Berlin.",
+      "exampleEn": "We work (just now / simply) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "eben"
+    },
+    {
+      "id": "v-b1-c1-005",
+      "article": "",
+      "word": "inzwischen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "meanwhile / in the meantime",
+      "exampleDe": "Wir arbeiten inzwischen in Berlin.",
+      "exampleEn": "We work (meanwhile / in the meantime) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "inzwischen"
+    },
+    {
+      "id": "v-b1-c1-006",
+      "article": "",
+      "word": "mittlerweile",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "meanwhile / by now",
+      "exampleDe": "Wir arbeiten mittlerweile in Berlin.",
+      "exampleEn": "We work (meanwhile / by now) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "mittlerweile"
+    },
+    {
+      "id": "v-b1-c1-007",
+      "article": "",
+      "word": "kürzlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "recently",
+      "exampleDe": "Wir arbeiten kürzlich in Berlin.",
+      "exampleEn": "We work (recently) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "kürzlich"
+    },
+    {
+      "id": "v-b1-c1-008",
+      "article": "",
+      "word": "neulich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "the other day / recently",
+      "exampleDe": "Wir arbeiten neulich in Berlin.",
+      "exampleEn": "We work (the other day / recently) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "neulich"
+    },
+    {
+      "id": "v-b1-c1-009",
+      "article": "",
+      "word": "vorhin",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "a moment ago",
+      "exampleDe": "Wir arbeiten vorhin in Berlin.",
+      "exampleEn": "We work (a moment ago) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "vorhin"
+    },
+    {
+      "id": "v-b1-c1-010",
+      "article": "",
+      "word": "nachher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "afterwards",
+      "exampleDe": "Wir arbeiten nachher in Berlin.",
+      "exampleEn": "We work (afterwards) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nachher"
+    },
+    {
+      "id": "v-b1-c1-011",
+      "article": "",
+      "word": "danach",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "after that",
+      "exampleDe": "Wir arbeiten danach in Berlin.",
+      "exampleEn": "We work (after that) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "danach"
+    },
+    {
+      "id": "v-b1-c1-012",
+      "article": "",
+      "word": "hinterher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "afterwards / later",
+      "exampleDe": "Wir arbeiten hinterher in Berlin.",
+      "exampleEn": "We work (afterwards / later) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "hinterher"
+    },
+    {
+      "id": "v-b1-c1-013",
+      "article": "",
+      "word": "längst",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "long ago / long since",
+      "exampleDe": "Wir arbeiten längst in Berlin.",
+      "exampleEn": "We work (long ago / long since) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "längst"
+    },
+    {
+      "id": "v-b1-c1-014",
+      "article": "",
+      "word": "ewig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "eternal / forever",
+      "exampleDe": "Das Zimmer ist ewig.",
+      "exampleEn": "The room is eternal / forever.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "ewig"
+    },
+    {
+      "id": "v-b1-c1-015",
+      "article": "",
+      "word": "jedes Mal",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "every time",
+      "exampleDe": "Er fragt jedes Mal.",
+      "exampleEn": "He asks every time.",
+      "clozeDe": "Er fragt jedes ___.",
+      "clozeAnswer": "Mal"
+    },
+    {
+      "id": "v-b1-c1-016",
+      "article": "",
+      "word": "diesmal",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "this time",
+      "exampleDe": "Wir arbeiten diesmal in Berlin.",
+      "exampleEn": "We work (this time) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "diesmal"
+    },
+    {
+      "id": "v-b1-c1-017",
+      "article": "",
+      "word": "jemals",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "ever",
+      "exampleDe": "Wir arbeiten jemals in Berlin.",
+      "exampleEn": "We work (ever) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "jemals"
+    },
+    {
+      "id": "v-b1-c1-018",
+      "article": "",
+      "word": "jederzeit",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "anytime",
+      "exampleDe": "Wir arbeiten jederzeit in Berlin.",
+      "exampleEn": "We work (anytime) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "jederzeit"
+    },
+    {
+      "id": "v-b1-c1-019",
+      "article": "",
+      "word": "dauernd",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "constantly / continuous",
+      "exampleDe": "Das Zimmer ist dauernd.",
+      "exampleEn": "The room is constantly / continuous.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "dauernd"
+    },
+    {
+      "id": "v-b1-c1-020",
+      "article": "",
+      "word": "ständig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "constantly / permanent",
+      "exampleDe": "Es ist ständig.",
+      "exampleEn": "It is constantly / permanent.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "ständig"
+    },
+    {
+      "id": "v-b1-c1-021",
+      "article": "",
+      "word": "ursprünglich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "originally",
+      "exampleDe": "Das ist sehr ursprünglich.",
+      "exampleEn": "That is very originally.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "ursprünglich"
+    },
+    {
+      "id": "v-b1-c1-022",
+      "article": "die",
+      "word": "Vergangenheit",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "the past",
+      "exampleDe": "Wir sprechen über die Vergangenheit.",
+      "exampleEn": "We are talking about the the past.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Vergangenheit"
+    },
+    {
+      "id": "v-b1-c1-023",
+      "article": "die",
+      "word": "Zukunft",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "the future",
+      "exampleDe": "Paul findet die Zukunft gut.",
+      "exampleEn": "Paul thinks the the future is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Zukunft"
+    },
+    {
+      "id": "v-b1-c1-024",
+      "article": "",
+      "word": "zukünftig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "future / in future",
+      "exampleDe": "Das Zimmer ist zukünftig.",
+      "exampleEn": "The room is future / in future.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "zukünftig"
+    },
+    {
+      "id": "v-b1-c1-025",
+      "article": "der",
+      "word": "Zeitpunkt",
+      "plural": "die Zeitpunkte",
+      "partOfSpeech": "Nomen",
+      "english": "point in time / moment",
+      "exampleDe": "Der Zeitpunkt ist sehr wichtig.",
+      "exampleEn": "The point in time / moment is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Zeitpunkt"
+    },
+    {
+      "id": "v-b1-c1-026",
+      "article": "die",
+      "word": "Dauer",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "duration",
+      "exampleDe": "Wir sprechen über die Dauer.",
+      "exampleEn": "We are talking about the duration.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Dauer"
+    },
+    {
+      "id": "v-b1-c1-027",
+      "article": "der",
+      "word": "Augenblick",
+      "plural": "die Augenblicke",
+      "partOfSpeech": "Nomen",
+      "english": "moment / instant",
+      "exampleDe": "Paul findet den Augenblick gut.",
+      "exampleEn": "Paul thinks the moment / instant is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Augenblick"
+    },
+    {
+      "id": "v-b1-c1-028",
+      "article": "das",
+      "word": "Ereignis",
+      "plural": "die Ereignisse",
+      "partOfSpeech": "Nomen",
+      "english": "event / incident",
+      "exampleDe": "Ich habe ein Ereignis.",
+      "exampleEn": "I have event / incident.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Ereignis"
+    },
+    {
+      "id": "v-b1-c1-029",
+      "article": "das",
+      "word": "Erlebnis",
+      "plural": "die Erlebnisse",
+      "partOfSpeech": "Nomen",
+      "english": "experience / adventure",
+      "exampleDe": "Das Erlebnis ist sehr wichtig.",
+      "exampleEn": "The experience / adventure is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Erlebnis"
+    },
+    {
+      "id": "v-b1-c1-030",
+      "article": "",
+      "word": "sich ereignen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to happen / occur",
+      "exampleDe": "Ich ereigne mich oft.",
+      "exampleEn": "I often happen / occur.",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "ereigne"
+    },
+    {
+      "id": "v-b1-c1-031",
+      "article": "",
+      "word": "geschehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to happen / take place",
+      "exampleDe": "Wir geschehen heute.",
+      "exampleEn": "We happen / take place today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "geschehen"
+    },
+    {
+      "id": "v-b1-c1-032",
+      "article": "",
+      "word": "vorkommen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to occur / happen / seem",
+      "exampleDe": "Ich komme heute vor.",
+      "exampleEn": "I occur / happen / seem today.",
+      "clozeDe": "Ich ___ heute vor.",
+      "clozeAnswer": "komme"
+    },
+    {
+      "id": "v-b1-c1-033",
+      "article": "",
+      "word": "entstehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to arise / come into being",
+      "exampleDe": "Ich entstehe gern.",
+      "exampleEn": "I like to arise / come inbeing.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "entstehe"
+    },
+    {
+      "id": "v-b1-c1-034",
+      "article": "",
+      "word": "erleben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to experience",
+      "exampleDe": "Wir erleben heute.",
+      "exampleEn": "We experience today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "erleben"
+    },
+    {
+      "id": "v-b1-c1-035",
+      "article": "",
+      "word": "erfahren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to find out / experience",
+      "exampleDe": "Paul und Anna erfahren oft.",
+      "exampleEn": "Paul and Anna often find out / experience.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "erfahren"
+    },
+    {
+      "id": "v-b1-c1-036",
+      "article": "",
+      "word": "entdecken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to discover",
+      "exampleDe": "Ich entdecke gern.",
+      "exampleEn": "I like to discover.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "entdecke"
+    },
+    {
+      "id": "v-b1-c1-037",
+      "article": "",
+      "word": "erfinden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to invent",
+      "exampleDe": "Wir erfinden heute.",
+      "exampleEn": "We invent today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "erfinden"
+    },
+    {
+      "id": "v-b1-c1-038",
+      "article": "",
+      "word": "erkennen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to recognize",
+      "exampleDe": "Paul und Anna erkennen oft.",
+      "exampleEn": "Paul and Anna often recognize.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "erkennen"
+    },
+    {
+      "id": "v-b1-c1-039",
+      "article": "",
+      "word": "verschwinden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to disappear",
+      "exampleDe": "Ich verschwinde gern.",
+      "exampleEn": "I like to disappear.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verschwinde"
+    },
+    {
+      "id": "v-b1-c1-040",
+      "article": "",
+      "word": "begegnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to encounter / meet",
+      "exampleDe": "Wir begegnen heute.",
+      "exampleEn": "We encounter / meet today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "begegnen"
+    },
+    {
+      "id": "v-b1-c1-041",
+      "article": "",
+      "word": "verbringen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to spend (time)",
+      "exampleDe": "Paul und Anna verbringen oft.",
+      "exampleEn": "Paul and Anna often spend (time).",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verbringen"
+    },
+    {
+      "id": "v-b1-c1-042",
+      "article": "",
+      "word": "aufwachen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to wake up",
+      "exampleDe": "Ich wache heute auf.",
+      "exampleEn": "I wake up today.",
+      "clozeDe": "Ich ___ heute auf.",
+      "clozeAnswer": "wache"
+    },
+    {
+      "id": "v-b1-c1-043",
+      "article": "",
+      "word": "rennen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sprint / run fast",
+      "exampleDe": "Wir rennen heute.",
+      "exampleEn": "We sprint / run fast today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "rennen"
+    },
+    {
+      "id": "v-b1-c1-044",
+      "article": "",
+      "word": "fliehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to flee",
+      "exampleDe": "Paul und Anna fliehen oft.",
+      "exampleEn": "Paul and Anna often flee.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "fliehen"
+    },
+    {
+      "id": "v-b1-c1-045",
+      "article": "",
+      "word": "stürzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fall / tumble",
+      "exampleDe": "Ich stürze gern.",
+      "exampleEn": "I like to fall / tumble.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "stürze"
+    },
+    {
+      "id": "v-b1-c1-046",
+      "article": "",
+      "word": "schreien",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to shout / scream",
+      "exampleDe": "Wir schreien heute.",
+      "exampleEn": "We shout / scream today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "schreien"
+    },
+    {
+      "id": "v-b1-c1-047",
+      "article": "",
+      "word": "schweigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stay silent",
+      "exampleDe": "Paul und Anna schweigen oft.",
+      "exampleEn": "Paul and Anna often stay silent.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "schweigen"
+    },
+    {
+      "id": "v-b1-c1-048",
+      "article": "",
+      "word": "atmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to breathe",
+      "exampleDe": "Ich atme gern.",
+      "exampleEn": "I like to breathe.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "atme"
+    },
+    {
+      "id": "v-b1-c1-049",
+      "article": "",
+      "word": "frieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to freeze / feel cold",
+      "exampleDe": "Wir frieren heute.",
+      "exampleEn": "We freeze / feel cold today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "frieren"
+    },
+    {
+      "id": "v-b1-c1-050",
+      "article": "",
+      "word": "gießen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pour / water",
+      "exampleDe": "Paul und Anna gießen oft.",
+      "exampleEn": "Paul and Anna often pour / water.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "gießen"
+    },
+    {
+      "id": "v-b1-c1-051",
+      "article": "",
+      "word": "fließen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to flow",
+      "exampleDe": "Ich fließe gern.",
+      "exampleEn": "I like to flow.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "fließe"
+    },
+    {
+      "id": "v-b1-c1-052",
+      "article": "",
+      "word": "sinken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sink / drop",
+      "exampleDe": "Wir sinken heute.",
+      "exampleEn": "We sink / drop today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "sinken"
+    },
+    {
+      "id": "v-b1-c1-053",
+      "article": "",
+      "word": "steigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to rise / climb",
+      "exampleDe": "Paul und Anna steigen oft.",
+      "exampleEn": "Paul and Anna often rise / climb.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "steigen"
+    },
+    {
+      "id": "v-b1-c1-054",
+      "article": "",
+      "word": "wachsen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to grow",
+      "exampleDe": "Ich wachse gern.",
+      "exampleEn": "I like to grow.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "wachse"
+    },
+    {
+      "id": "v-b1-c1-055",
+      "article": "",
+      "word": "klingen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sound",
+      "exampleDe": "Wir klingen heute.",
+      "exampleEn": "We sound today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "klingen"
+    },
+    {
+      "id": "v-b1-c1-056",
+      "article": "",
+      "word": "werfen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to throw",
+      "exampleDe": "Paul und Anna werfen oft.",
+      "exampleEn": "Paul and Anna often throw.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "werfen"
+    },
+    {
+      "id": "v-b1-c1-057",
+      "article": "",
+      "word": "greifen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to grab / reach",
+      "exampleDe": "Ich greife gern.",
+      "exampleEn": "I like to grab / reach.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "greife"
+    },
+    {
+      "id": "v-b1-c1-058",
+      "article": "",
+      "word": "fangen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to catch",
+      "exampleDe": "Wir fangen heute.",
+      "exampleEn": "We catch today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "fangen"
+    },
+    {
+      "id": "v-b1-c1-059",
+      "article": "",
+      "word": "treten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to step / kick",
+      "exampleDe": "Paul und Anna treten oft.",
+      "exampleEn": "Paul and Anna often step / kick.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "treten"
+    },
+    {
+      "id": "v-b1-c1-060",
+      "article": "",
+      "word": "schlagen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to hit / beat",
+      "exampleDe": "Ich schlage gern.",
+      "exampleEn": "I like to hit / beat.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schlage"
+    },
+    {
+      "id": "v-b1-c1-061",
+      "article": "",
+      "word": "brechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to break",
+      "exampleDe": "Wir brechen heute.",
+      "exampleEn": "We break today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "brechen"
+    },
+    {
+      "id": "v-b1-c1-062",
+      "article": "",
+      "word": "stoßen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to push / bump",
+      "exampleDe": "Paul und Anna stoßen oft.",
+      "exampleEn": "Paul and Anna often push / bump.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "stoßen"
+    },
+    {
+      "id": "v-b1-c1-063",
+      "article": "",
+      "word": "schieben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to push (move)",
+      "exampleDe": "Ich schiebe gern.",
+      "exampleEn": "I like to push (move).",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schiebe"
+    },
+    {
+      "id": "v-b1-c1-064",
+      "article": "",
+      "word": "brennen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to burn",
+      "exampleDe": "Wir brennen heute.",
+      "exampleEn": "We burn today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "brennen"
+    },
+    {
+      "id": "v-b1-c1-065",
+      "article": "",
+      "word": "beißen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to bite",
+      "exampleDe": "Paul und Anna beißen oft.",
+      "exampleEn": "Paul and Anna often bite.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "beißen"
+    },
+    {
+      "id": "v-b1-c1-066",
+      "article": "",
+      "word": "stechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to sting / prick",
+      "exampleDe": "Ich steche gern.",
+      "exampleEn": "I like to sting / prick.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "steche"
+    },
+    {
+      "id": "v-b1-c1-067",
+      "article": "",
+      "word": "wiegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to weigh",
+      "exampleDe": "Wir wiegen heute.",
+      "exampleEn": "We weigh today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "wiegen"
+    },
+    {
+      "id": "v-b1-c1-068",
+      "article": "",
+      "word": "abmachen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to agree on / take off",
+      "exampleDe": "Ich mache heute ab.",
+      "exampleEn": "I agree on / take off today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "mache"
+    },
+    {
+      "id": "v-b1-c1-069",
+      "article": "",
+      "word": "abnehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to lose weight / take off",
+      "exampleDe": "Ich nehme heute ab.",
+      "exampleEn": "I lose weight / take off today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "nehme"
+    },
+    {
+      "id": "v-b1-c1-070",
+      "article": "",
+      "word": "abwärts",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "downwards",
+      "exampleDe": "Wir arbeiten abwärts in Berlin.",
+      "exampleEn": "We work (downwards) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "abwärts"
+    },
+    {
+      "id": "v-b1-c1-071",
+      "article": "",
+      "word": "aufwärts",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "upwards",
+      "exampleDe": "Wir arbeiten aufwärts in Berlin.",
+      "exampleEn": "We work (upwards) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "aufwärts"
+    },
+    {
+      "id": "v-b1-c1-072",
+      "article": "",
+      "word": "anhaben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to wear / have on",
+      "exampleDe": "Ich habe heute an.",
+      "exampleEn": "I wear / have on today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "habe"
+    },
+    {
+      "id": "v-b1-c1-073",
+      "article": "",
+      "word": "aufhalten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to hold open / delay / stay",
+      "exampleDe": "Ich halte heute auf.",
+      "exampleEn": "I hold open / delay / stay today.",
+      "clozeDe": "Ich ___ heute auf.",
+      "clozeAnswer": "halte"
+    },
+    {
+      "id": "v-b1-c1-074",
+      "article": "",
+      "word": "aufheben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pick up / keep",
+      "exampleDe": "Ich hebe heute auf.",
+      "exampleEn": "I pick up / keep today.",
+      "clozeDe": "Ich ___ heute auf.",
+      "clozeAnswer": "hebe"
+    },
+    {
+      "id": "v-b1-c1-075",
+      "article": "",
+      "word": "ausfallen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to be canceled / turn out",
+      "exampleDe": "Ich falle heute aus.",
+      "exampleEn": "I be canceled / turn out today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "falle"
+    },
+    {
+      "id": "v-b1-c1-076",
+      "article": "",
+      "word": "ausrichten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pass on a message",
+      "exampleDe": "Ich richte heute aus.",
+      "exampleEn": "I pass on a message today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "richte"
+    },
+    {
+      "id": "v-b1-c1-077",
+      "article": "",
+      "word": "behalten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to keep / retain",
+      "exampleDe": "Paul und Anna behalten oft.",
+      "exampleEn": "Paul and Anna often keep / retain.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "behalten"
+    },
+    {
+      "id": "v-b1-c1-078",
+      "article": "",
+      "word": "bemerken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to notice / remark",
+      "exampleDe": "Ich bemerke gern.",
+      "exampleEn": "I like to notice / remark.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bemerke"
+    },
+    {
+      "id": "v-b1-c1-079",
+      "article": "",
+      "word": "besitzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to own / possess",
+      "exampleDe": "Wir besitzen heute.",
+      "exampleEn": "We own / possess today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "besitzen"
+    },
+    {
+      "id": "v-b1-c1-080",
+      "article": "",
+      "word": "besorgen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to get / take care of",
+      "exampleDe": "Paul und Anna besorgen oft.",
+      "exampleEn": "Paul and Anna often get / take care of.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "besorgen"
+    },
+    {
+      "id": "v-b1-c1-081",
+      "article": "",
+      "word": "begleiten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to accompany",
+      "exampleDe": "Ich begleite gern.",
+      "exampleEn": "I like to accompany.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "begleite"
+    },
+    {
+      "id": "v-b1-c1-082",
+      "article": "",
+      "word": "darstellen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to depict / represent",
+      "exampleDe": "Wir darstellen heute.",
+      "exampleEn": "We depict / represent today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "darstellen"
+    },
+    {
+      "id": "v-b1-c1-083",
+      "article": "",
+      "word": "drehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to turn / film",
+      "exampleDe": "Paul und Anna drehen oft.",
+      "exampleEn": "Paul and Anna often turn / film.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "drehen"
+    },
+    {
+      "id": "v-b1-c1-084",
+      "article": "",
+      "word": "eilen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to hurry / be urgent",
+      "exampleDe": "Ich eile gern.",
+      "exampleEn": "I like to hurry / be urgent.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "eile"
+    },
+    {
+      "id": "v-b1-c1-085",
+      "article": "",
+      "word": "einfallen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to occur / come to mind",
+      "exampleDe": "Ich falle heute ein.",
+      "exampleEn": "I occur / come mind today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "falle"
+    },
+    {
+      "id": "v-b1-c1-086",
+      "article": "",
+      "word": "einnehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to take (medicine) / earn",
+      "exampleDe": "Ich nehme heute ein.",
+      "exampleEn": "I take (medicine) / earn today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "nehme"
+    },
+    {
+      "id": "v-b1-c1-087",
+      "article": "",
+      "word": "eintreten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to enter / join",
+      "exampleDe": "Ich trete heute ein.",
+      "exampleEn": "I enter / join today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "trete"
+    },
+    {
+      "id": "v-b1-c1-088",
+      "article": "",
+      "word": "empfangen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to receive / welcome",
+      "exampleDe": "Wir empfangen heute.",
+      "exampleEn": "We receive / welcome today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "empfangen"
+    },
+    {
+      "id": "v-b1-c1-089",
+      "article": "",
+      "word": "erhalten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to receive / preserve",
+      "exampleDe": "Paul und Anna erhalten oft.",
+      "exampleEn": "Paul and Anna often receive / preserve.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "erhalten"
+    },
+    {
+      "id": "v-b1-c1-090",
+      "article": "",
+      "word": "fassen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to catch / grasp",
+      "exampleDe": "Ich fasse gern.",
+      "exampleEn": "I like to catch / grasp.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "fasse"
+    },
+    {
+      "id": "v-b1-c1-091",
+      "article": "",
+      "word": "festhalten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to hold tightly",
+      "exampleDe": "Ich halte heute fest.",
+      "exampleEn": "I hold tightly today.",
+      "clozeDe": "Ich ___ heute fest.",
+      "clozeAnswer": "halte"
+    },
+    {
+      "id": "v-b1-c1-092",
+      "article": "",
+      "word": "festlegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to set / fix (date)",
+      "exampleDe": "Ich lege heute fest.",
+      "exampleEn": "I set / fix (date) today.",
+      "clozeDe": "Ich ___ heute fest.",
+      "clozeAnswer": "lege"
+    },
+    {
+      "id": "v-b1-c1-093",
+      "article": "",
+      "word": "festsetzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fix / schedule officially",
+      "exampleDe": "Ich setze heute fest.",
+      "exampleEn": "I fix / schedule officially today.",
+      "clozeDe": "Ich ___ heute fest.",
+      "clozeAnswer": "setze"
+    },
+    {
+      "id": "v-b1-c1-094",
+      "article": "",
+      "word": "feststehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to be certain / fixed",
+      "exampleDe": "Ich stehe heute fest.",
+      "exampleEn": "I be certain / fixed today.",
+      "clozeDe": "Ich ___ heute fest.",
+      "clozeAnswer": "stehe"
+    },
+    {
+      "id": "v-b1-c1-095",
+      "article": "",
+      "word": "feststellen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to notice / determine",
+      "exampleDe": "Ich stelle heute fest.",
+      "exampleEn": "I notice / determine today.",
+      "clozeDe": "Ich ___ heute fest.",
+      "clozeAnswer": "stelle"
+    },
+    {
+      "id": "v-b1-c1-096",
+      "article": "",
+      "word": "folgen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to follow",
+      "exampleDe": "Ich folge gern.",
+      "exampleEn": "I like to follow.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "folge"
+    },
+    {
+      "id": "v-b1-c1-097",
+      "article": "",
+      "word": "fortsetzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to continue",
+      "exampleDe": "Ich setze heute fort.",
+      "exampleEn": "I continue today.",
+      "clozeDe": "Ich ___ heute fort.",
+      "clozeAnswer": "setze"
+    },
+    {
+      "id": "v-b1-c1-098",
+      "article": "",
+      "word": "gelten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to be valid / count",
+      "exampleDe": "Paul und Anna gelten oft.",
+      "exampleEn": "Paul and Anna often be valid / count.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "gelten"
+    },
+    {
+      "id": "v-b1-c1-099",
+      "article": "",
+      "word": "genießen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to enjoy",
+      "exampleDe": "Ich genieße gern.",
+      "exampleEn": "I like to enjoy.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "genieße"
+    },
+    {
+      "id": "v-b1-c1-100",
+      "article": "",
+      "word": "gucken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to look / peek (colloquial)",
+      "exampleDe": "Wir gucken heute.",
+      "exampleEn": "We look / peek (colloquial) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "gucken"
+    },
+    {
+      "id": "v-b1-c1-101",
+      "article": "",
+      "word": "heben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to lift",
+      "exampleDe": "Paul und Anna heben oft.",
+      "exampleEn": "Paul and Anna often lift.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "heben"
+    },
+    {
+      "id": "v-b1-c1-102",
+      "article": "",
+      "word": "herausfinden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to find out",
+      "exampleDe": "Ich finde heute heraus.",
+      "exampleEn": "I find out today.",
+      "clozeDe": "Ich ___ heute heraus.",
+      "clozeAnswer": "finde"
+    },
+    {
+      "id": "v-b1-c1-103",
+      "article": "",
+      "word": "hinterlassen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to leave behind (message)",
+      "exampleDe": "Ich terlasse heute hin.",
+      "exampleEn": "I leave behind (message) today.",
+      "clozeDe": "Ich ___ heute hin.",
+      "clozeAnswer": "terlasse"
+    },
+    {
+      "id": "v-b1-c1-104",
+      "article": "",
+      "word": "klären",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to clarify / resolve",
+      "exampleDe": "Paul und Anna klären oft.",
+      "exampleEn": "Paul and Anna often clarify / resolve.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "klären"
+    },
+    {
+      "id": "v-b1-c1-105",
+      "article": "",
+      "word": "lächeln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to smile",
+      "exampleDe": "Wir lächeln gut.",
+      "exampleEn": "We smile well.",
+      "clozeDe": "Wir ___ gut.",
+      "clozeAnswer": "lächeln"
+    },
+    {
+      "id": "v-b1-c1-106",
+      "article": "",
+      "word": "messen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to measure",
+      "exampleDe": "Wir messen heute.",
+      "exampleEn": "We measure today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "messen"
+    },
+    {
+      "id": "v-b1-c1-107",
+      "article": "",
+      "word": "sich nähern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to approach",
+      "exampleDe": "Ich nähere mich oft.",
+      "exampleEn": "I often approach.",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "nähere"
+    },
+    {
+      "id": "v-b1-c1-108",
+      "article": "",
+      "word": "schauen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to look / watch",
+      "exampleDe": "Ich schaue gern.",
+      "exampleEn": "I like to look / watch.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "schaue"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-c1-t1",
+      "tier": "easy",
+      "english": "Initially I lived in Berlin.",
+      "acceptedAnswers": [
+        "Anfangs wohnte ich in Berlin."
+      ],
+      "grammarHint": "Präteritum of 'wohnen': 'wohnte'.",
+      "keyGrammarPoint": "Präteritum: wohnen",
+      "requiredVocabIds": [
+        "v-b1-c1-001",
+        "v-a1-c2-017",
+        "v-a1-c1-001",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t2",
+      "tier": "easy",
+      "english": "They lived yesterday.",
+      "acceptedAnswers": [
+        "Sie wohnten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'wohnten'.",
+      "keyGrammarPoint": "Präteritum (Pl): wohnen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-017",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t3",
+      "tier": "easy",
+      "english": "Previously he lived every day.",
+      "acceptedAnswers": [
+        "Früher wohnte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'wohnte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): wohnen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-017",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t4",
+      "tier": "easy",
+      "english": "Recently I worked well.",
+      "acceptedAnswers": [
+        "Kürzlich arbeitete ich gut."
+      ],
+      "grammarHint": "Präteritum of 'arbeiten': 'arbeitete'.",
+      "keyGrammarPoint": "Präteritum: arbeiten",
+      "requiredVocabIds": [
+        "v-b1-c1-007",
+        "v-a1-c2-019",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t5",
+      "tier": "easy",
+      "english": "They worked yesterday.",
+      "acceptedAnswers": [
+        "Sie arbeiteten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'arbeiteten'.",
+      "keyGrammarPoint": "Präteritum (Pl): arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t6",
+      "tier": "easy",
+      "english": "Previously he worked every day.",
+      "acceptedAnswers": [
+        "Früher arbeitete er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'arbeitete'.",
+      "keyGrammarPoint": "Präteritum (er/sie): arbeiten",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-019",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t7",
+      "tier": "easy",
+      "english": "Recently I learned well.",
+      "acceptedAnswers": [
+        "Kürzlich lernte ich gut."
+      ],
+      "grammarHint": "Präteritum of 'lernen': 'lernte'.",
+      "keyGrammarPoint": "Präteritum: lernen",
+      "requiredVocabIds": [
+        "v-b1-c1-007",
+        "v-a1-c2-018",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t8",
+      "tier": "easy",
+      "english": "They learned yesterday.",
+      "acceptedAnswers": [
+        "Sie lernten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'lernten'.",
+      "keyGrammarPoint": "Präteritum (Pl): lernen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-018",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t9",
+      "tier": "easy",
+      "english": "Previously he learned every day.",
+      "acceptedAnswers": [
+        "Früher lernte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'lernte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): lernen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-018",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t10",
+      "tier": "easy",
+      "english": "Back then she asked it.",
+      "acceptedAnswers": [
+        "Damals fragte sie es."
+      ],
+      "grammarHint": "Präteritum of 'fragen': 'fragte'.",
+      "keyGrammarPoint": "Präteritum: fragen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-043",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t11",
+      "tier": "easy",
+      "english": "They asked yesterday.",
+      "acceptedAnswers": [
+        "Sie fragten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'fragten'.",
+      "keyGrammarPoint": "Präteritum (Pl): fragen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-043",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t12",
+      "tier": "easy",
+      "english": "Previously he asked every day.",
+      "acceptedAnswers": [
+        "Früher fragte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'fragte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): fragen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-043",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t13",
+      "tier": "easy",
+      "english": "Back then she answered it.",
+      "acceptedAnswers": [
+        "Damals antwortete sie es."
+      ],
+      "grammarHint": "Präteritum of 'antworten': 'antwortete'.",
+      "keyGrammarPoint": "Präteritum: antworten",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-044",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t14",
+      "tier": "easy",
+      "english": "They answered yesterday.",
+      "acceptedAnswers": [
+        "Sie antworteten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'antworteten'.",
+      "keyGrammarPoint": "Präteritum (Pl): antworten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-044",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t15",
+      "tier": "easy",
+      "english": "Previously he answered every day.",
+      "acceptedAnswers": [
+        "Früher antwortete er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'antwortete'.",
+      "keyGrammarPoint": "Präteritum (er/sie): antworten",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-044",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t16",
+      "tier": "easy",
+      "english": "Back then she bought it.",
+      "acceptedAnswers": [
+        "Damals kaufte sie es."
+      ],
+      "grammarHint": "Präteritum of 'kaufen': 'kaufte'.",
+      "keyGrammarPoint": "Präteritum: kaufen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-022",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t17",
+      "tier": "easy",
+      "english": "They bought yesterday.",
+      "acceptedAnswers": [
+        "Sie kauften gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'kauften'.",
+      "keyGrammarPoint": "Präteritum (Pl): kaufen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-022",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t18",
+      "tier": "easy",
+      "english": "Previously he bought every day.",
+      "acceptedAnswers": [
+        "Früher kaufte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'kaufte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): kaufen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-022",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t19",
+      "tier": "easy",
+      "english": "Back then she waited it.",
+      "acceptedAnswers": [
+        "Damals wartete sie."
+      ],
+      "grammarHint": "Präteritum of 'warten': 'wartete'.",
+      "keyGrammarPoint": "Präteritum: warten",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-031",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t20",
+      "tier": "easy",
+      "english": "They waited yesterday.",
+      "acceptedAnswers": [
+        "Sie warteten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'warteten'.",
+      "keyGrammarPoint": "Präteritum (Pl): warten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-031",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t21",
+      "tier": "easy",
+      "english": "Previously he waited every day.",
+      "acceptedAnswers": [
+        "Früher wartete er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'wartete'.",
+      "keyGrammarPoint": "Präteritum (er/sie): warten",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-031",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t22",
+      "tier": "easy",
+      "english": "Back then she played it.",
+      "acceptedAnswers": [
+        "Damals spielte sie."
+      ],
+      "grammarHint": "Präteritum of 'spielen': 'spielte'.",
+      "keyGrammarPoint": "Präteritum: spielen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-06-005",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t23",
+      "tier": "easy",
+      "english": "They played yesterday.",
+      "acceptedAnswers": [
+        "Sie spielten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'spielten'.",
+      "keyGrammarPoint": "Präteritum (Pl): spielen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-06-005",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t24",
+      "tier": "easy",
+      "english": "Previously he played every day.",
+      "acceptedAnswers": [
+        "Früher spielte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'spielte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): spielen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-06-005",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t25",
+      "tier": "easy",
+      "english": "Back then she looked for it.",
+      "acceptedAnswers": [
+        "Damals suchte sie es."
+      ],
+      "grammarHint": "Präteritum of 'suchen': 'suchte'.",
+      "keyGrammarPoint": "Präteritum: suchen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-019",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t26",
+      "tier": "easy",
+      "english": "They looked for yesterday.",
+      "acceptedAnswers": [
+        "Sie suchten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'suchten'.",
+      "keyGrammarPoint": "Präteritum (Pl): suchen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-019",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t27",
+      "tier": "easy",
+      "english": "Previously he looked for every day.",
+      "acceptedAnswers": [
+        "Früher suchte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'suchte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): suchen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-019",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t28",
+      "tier": "easy",
+      "english": "Back then she visited it.",
+      "acceptedAnswers": [
+        "Damals besuchte sie es."
+      ],
+      "grammarHint": "Präteritum of 'besuchen': 'besuchte'.",
+      "keyGrammarPoint": "Präteritum: besuchen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c8-035",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t29",
+      "tier": "easy",
+      "english": "They visited yesterday.",
+      "acceptedAnswers": [
+        "Sie besuchten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'besuchten'.",
+      "keyGrammarPoint": "Präteritum (Pl): besuchen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c8-035",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t30",
+      "tier": "easy",
+      "english": "Previously he visited every day.",
+      "acceptedAnswers": [
+        "Früher besuchte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'besuchte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): besuchen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c8-035",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t31",
+      "tier": "easy",
+      "english": "Back then she told it.",
+      "acceptedAnswers": [
+        "Damals erzählte sie es."
+      ],
+      "grammarHint": "Präteritum of 'erzählen': 'erzählte'.",
+      "keyGrammarPoint": "Präteritum: erzählen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c8-033",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t32",
+      "tier": "easy",
+      "english": "They told yesterday.",
+      "acceptedAnswers": [
+        "Sie erzählten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'erzählten'.",
+      "keyGrammarPoint": "Präteritum (Pl): erzählen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c8-033",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t33",
+      "tier": "easy",
+      "english": "Previously he told every day.",
+      "acceptedAnswers": [
+        "Früher erzählte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'erzählte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): erzählen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c8-033",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t34",
+      "tier": "easy",
+      "english": "Back then she loved it.",
+      "acceptedAnswers": [
+        "Damals liebte sie es."
+      ],
+      "grammarHint": "Präteritum of 'lieben': 'liebte'.",
+      "keyGrammarPoint": "Präteritum: lieben",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-06-026",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t35",
+      "tier": "easy",
+      "english": "They loved yesterday.",
+      "acceptedAnswers": [
+        "Sie liebten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'liebten'.",
+      "keyGrammarPoint": "Präteritum (Pl): lieben",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-06-026",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t36",
+      "tier": "easy",
+      "english": "Previously he loved every day.",
+      "acceptedAnswers": [
+        "Früher liebte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'liebte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): lieben",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-06-026",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t37",
+      "tier": "easy",
+      "english": "Back then she hoped it.",
+      "acceptedAnswers": [
+        "Damals hoffte sie es."
+      ],
+      "grammarHint": "Präteritum of 'hoffen': 'hoffte'.",
+      "keyGrammarPoint": "Präteritum: hoffen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a2-c3-030",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t38",
+      "tier": "easy",
+      "english": "They hoped yesterday.",
+      "acceptedAnswers": [
+        "Sie hofften gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'hofften'.",
+      "keyGrammarPoint": "Präteritum (Pl): hoffen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a2-c3-030",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t39",
+      "tier": "easy",
+      "english": "Previously he hoped every day.",
+      "acceptedAnswers": [
+        "Früher hoffte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'hoffte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): hoffen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a2-c3-030",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t40",
+      "tier": "easy",
+      "english": "Back then she thanked it.",
+      "acceptedAnswers": [
+        "Damals dankte sie."
+      ],
+      "grammarHint": "Präteritum of 'danken': 'dankte'.",
+      "keyGrammarPoint": "Präteritum: danken",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-025",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t41",
+      "tier": "easy",
+      "english": "They thanked yesterday.",
+      "acceptedAnswers": [
+        "Sie dankten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'dankten'.",
+      "keyGrammarPoint": "Präteritum (Pl): danken",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-025",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t42",
+      "tier": "easy",
+      "english": "Previously he thanked every day.",
+      "acceptedAnswers": [
+        "Früher dankte er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'dankte'.",
+      "keyGrammarPoint": "Präteritum (er/sie): danken",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-025",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t43",
+      "tier": "easy",
+      "english": "Back then she opened it.",
+      "acceptedAnswers": [
+        "Damals öffnete sie es."
+      ],
+      "grammarHint": "Präteritum of 'öffnen': 'öffnete'.",
+      "keyGrammarPoint": "Präteritum: öffnen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c3-032",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t44",
+      "tier": "easy",
+      "english": "They opened yesterday.",
+      "acceptedAnswers": [
+        "Sie öffneten gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'öffneten'.",
+      "keyGrammarPoint": "Präteritum (Pl): öffnen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-032",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t45",
+      "tier": "easy",
+      "english": "Previously he opened every day.",
+      "acceptedAnswers": [
+        "Früher öffnete er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'öffnete'.",
+      "keyGrammarPoint": "Präteritum (er/sie): öffnen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c3-032",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t46",
+      "tier": "easy",
+      "english": "Back then she came it.",
+      "acceptedAnswers": [
+        "Damals kam sie."
+      ],
+      "grammarHint": "Präteritum of 'kommen': 'kam'.",
+      "keyGrammarPoint": "Präteritum: kommen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-b1-c1-032",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t47",
+      "tier": "easy",
+      "english": "They came yesterday.",
+      "acceptedAnswers": [
+        "Sie kamen gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'kamen'.",
+      "keyGrammarPoint": "Präteritum (Pl): kommen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-b1-c1-032",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t48",
+      "tier": "easy",
+      "english": "Previously he came every day.",
+      "acceptedAnswers": [
+        "Früher kam er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'kam'.",
+      "keyGrammarPoint": "Präteritum (er/sie): kommen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-b1-c1-032",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t49",
+      "tier": "easy",
+      "english": "Back then she went it.",
+      "acceptedAnswers": [
+        "Damals ging sie."
+      ],
+      "grammarHint": "Präteritum of 'gehen': 'ging'.",
+      "keyGrammarPoint": "Präteritum: gehen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-041",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t50",
+      "tier": "easy",
+      "english": "They went yesterday.",
+      "acceptedAnswers": [
+        "Sie gingen gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'gingen'.",
+      "keyGrammarPoint": "Präteritum (Pl): gehen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-041",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t51",
+      "tier": "easy",
+      "english": "Previously he went every day.",
+      "acceptedAnswers": [
+        "Früher ging er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'ging'.",
+      "keyGrammarPoint": "Präteritum (er/sie): gehen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-041",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t52",
+      "tier": "easy",
+      "english": "Back then she drove it.",
+      "acceptedAnswers": [
+        "Damals fuhr sie."
+      ],
+      "grammarHint": "Präteritum of 'fahren': 'fuhr'.",
+      "keyGrammarPoint": "Präteritum: fahren",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-007",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t53",
+      "tier": "easy",
+      "english": "They drove yesterday.",
+      "acceptedAnswers": [
+        "Sie fuhren gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'fuhren'.",
+      "keyGrammarPoint": "Präteritum (Pl): fahren",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-007",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t54",
+      "tier": "easy",
+      "english": "Previously he drove every day.",
+      "acceptedAnswers": [
+        "Früher fuhr er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'fuhr'.",
+      "keyGrammarPoint": "Präteritum (er/sie): fahren",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-007",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t55",
+      "tier": "easy",
+      "english": "Back then she read it.",
+      "acceptedAnswers": [
+        "Damals las sie es."
+      ],
+      "grammarHint": "Präteritum of 'lesen': 'las'.",
+      "keyGrammarPoint": "Präteritum: lesen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-008",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t56",
+      "tier": "easy",
+      "english": "They read yesterday.",
+      "acceptedAnswers": [
+        "Sie lasen gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'lasen'.",
+      "keyGrammarPoint": "Präteritum (Pl): lesen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-008",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t57",
+      "tier": "easy",
+      "english": "Previously he read every day.",
+      "acceptedAnswers": [
+        "Früher las er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'las'.",
+      "keyGrammarPoint": "Präteritum (er/sie): lesen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-008",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t58",
+      "tier": "easy",
+      "english": "Back then she wrote it.",
+      "acceptedAnswers": [
+        "Damals schrieb sie es."
+      ],
+      "grammarHint": "Präteritum of 'schreiben': 'schrieb'.",
+      "keyGrammarPoint": "Präteritum: schreiben",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-009",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t59",
+      "tier": "easy",
+      "english": "They wrote yesterday.",
+      "acceptedAnswers": [
+        "Sie schrieben gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'schrieben'.",
+      "keyGrammarPoint": "Präteritum (Pl): schreiben",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-009",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t60",
+      "tier": "easy",
+      "english": "Previously he wrote every day.",
+      "acceptedAnswers": [
+        "Früher schrieb er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'schrieb'.",
+      "keyGrammarPoint": "Präteritum (er/sie): schreiben",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-009",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t61",
+      "tier": "easy",
+      "english": "Back then she spoke it.",
+      "acceptedAnswers": [
+        "Damals sprach sie es."
+      ],
+      "grammarHint": "Präteritum of 'sprechen': 'sprach'.",
+      "keyGrammarPoint": "Präteritum: sprechen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-004",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t62",
+      "tier": "easy",
+      "english": "They spoke yesterday.",
+      "acceptedAnswers": [
+        "Sie sprachen gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'sprachen'.",
+      "keyGrammarPoint": "Präteritum (Pl): sprechen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-004",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t63",
+      "tier": "easy",
+      "english": "Previously he spoke every day.",
+      "acceptedAnswers": [
+        "Früher sprach er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'sprach'.",
+      "keyGrammarPoint": "Präteritum (er/sie): sprechen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-004",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t64",
+      "tier": "easy",
+      "english": "Back then she saw it.",
+      "acceptedAnswers": [
+        "Damals sah sie es."
+      ],
+      "grammarHint": "Präteritum of 'sehen': 'sah'.",
+      "keyGrammarPoint": "Präteritum: sehen",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-010",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t65",
+      "tier": "easy",
+      "english": "They saw yesterday.",
+      "acceptedAnswers": [
+        "Sie sahen gestern."
+      ],
+      "grammarHint": "Plural Präteritum ends in '-en': 'sahen'.",
+      "keyGrammarPoint": "Präteritum (Pl): sehen",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-010",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t66",
+      "tier": "easy",
+      "english": "Previously he saw every day.",
+      "acceptedAnswers": [
+        "Früher sah er jeden Tag."
+      ],
+      "grammarHint": "3rd sg Präteritum matches 1st sg: 'sah'.",
+      "keyGrammarPoint": "Präteritum (er/sie): sehen",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c2-010",
+        "v-a1-c1-002",
+        "v-a1-c5-012",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t67",
+      "tier": "easy",
+      "english": "Back then she gave it.",
+      "acceptedAnswers": [
+        "Damals gab sie es."
+      ],
+      "grammarHint": "Präteritum of 'geben': 'gab'.",
+      "keyGrammarPoint": "Präteritum: geben",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-012",
+        "v-a1-c1-003",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t68",
+      "tier": "intermediate",
+      "english": "He had already read the book.",
+      "acceptedAnswers": [
+        "Er hatte das Buch bereits gelesen."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t69",
+      "tier": "intermediate",
+      "english": "I had already read the book.",
+      "acceptedAnswers": [
+        "Ich hatte das Buch bereits gelesen."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t70",
+      "tier": "intermediate",
+      "english": "We had already read the book.",
+      "acceptedAnswers": [
+        "Wir hatten das Buch bereits gelesen."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t71",
+      "tier": "intermediate",
+      "english": "He had long worked there.",
+      "acceptedAnswers": [
+        "Er hatte dort längst gearbeitet."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c6-025",
+        "v-b1-c1-013",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t72",
+      "tier": "intermediate",
+      "english": "I had long worked there.",
+      "acceptedAnswers": [
+        "Ich hatte dort längst gearbeitet."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c6-025",
+        "v-b1-c1-013",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t73",
+      "tier": "intermediate",
+      "english": "We had long worked there.",
+      "acceptedAnswers": [
+        "Wir hatten dort längst gearbeitet."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c6-025",
+        "v-b1-c1-013",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t74",
+      "tier": "intermediate",
+      "english": "He had already written the email.",
+      "acceptedAnswers": [
+        "Er hatte die E-Mail schon geschrieben."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t75",
+      "tier": "intermediate",
+      "english": "I had already written the email.",
+      "acceptedAnswers": [
+        "Ich hatte die E-Mail schon geschrieben."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t76",
+      "tier": "intermediate",
+      "english": "We had already written the email.",
+      "acceptedAnswers": [
+        "Wir hatten die E-Mail schon geschrieben."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t77",
+      "tier": "intermediate",
+      "english": "He had recently bought the house.",
+      "acceptedAnswers": [
+        "Er hatte kürzlich das Haus gekauft."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-b1-c1-007",
+        "v-a1-c5-001",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t78",
+      "tier": "intermediate",
+      "english": "I had recently bought the house.",
+      "acceptedAnswers": [
+        "Ich hatte kürzlich das Haus gekauft."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-b1-c1-007",
+        "v-a1-c5-001",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t79",
+      "tier": "intermediate",
+      "english": "We had recently bought the house.",
+      "acceptedAnswers": [
+        "Wir hatten kürzlich das Haus gekauft."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-b1-c1-007",
+        "v-a1-c5-001",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t80",
+      "tier": "intermediate",
+      "english": "He had already eaten.",
+      "acceptedAnswers": [
+        "Er hatte bereits gegessen."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-b1-c1-003",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t81",
+      "tier": "intermediate",
+      "english": "I had already eaten.",
+      "acceptedAnswers": [
+        "Ich hatte bereits gegessen."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-b1-c1-003",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t82",
+      "tier": "intermediate",
+      "english": "We had already eaten.",
+      "acceptedAnswers": [
+        "Wir hatten bereits gegessen."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-b1-c1-003",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t83",
+      "tier": "intermediate",
+      "english": "He had already spoken with Paul.",
+      "acceptedAnswers": [
+        "Er hatte schon mit Paul gesprochen."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t84",
+      "tier": "intermediate",
+      "english": "I had already spoken with Paul.",
+      "acceptedAnswers": [
+        "Ich hatte schon mit Paul gesprochen."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t85",
+      "tier": "intermediate",
+      "english": "We had already spoken with Paul.",
+      "acceptedAnswers": [
+        "Wir hatten schon mit Paul gesprochen."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t86",
+      "tier": "intermediate",
+      "english": "He had already found the key.",
+      "acceptedAnswers": [
+        "Er hatte den Schlüssel bereits gefunden."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t87",
+      "tier": "intermediate",
+      "english": "I had already found the key.",
+      "acceptedAnswers": [
+        "Ich hatte den Schlüssel bereits gefunden."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t88",
+      "tier": "intermediate",
+      "english": "We had already found the key.",
+      "acceptedAnswers": [
+        "Wir hatten den Schlüssel bereits gefunden."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t89",
+      "tier": "intermediate",
+      "english": "He had slept long.",
+      "acceptedAnswers": [
+        "Er hatte lange geschlafen."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t90",
+      "tier": "intermediate",
+      "english": "I had slept long.",
+      "acceptedAnswers": [
+        "Ich hatte lange geschlafen."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t91",
+      "tier": "intermediate",
+      "english": "We had slept long.",
+      "acceptedAnswers": [
+        "Wir hatten lange geschlafen."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t92",
+      "tier": "intermediate",
+      "english": "He had waited a long time.",
+      "acceptedAnswers": [
+        "Er hatte lange gewartet."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c8-016",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t93",
+      "tier": "intermediate",
+      "english": "I had waited a long time.",
+      "acceptedAnswers": [
+        "Ich hatte lange gewartet."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c8-016",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t94",
+      "tier": "intermediate",
+      "english": "We had waited a long time.",
+      "acceptedAnswers": [
+        "Wir hatten lange gewartet."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c8-016",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t95",
+      "tier": "intermediate",
+      "english": "He had previously visited Hamburg.",
+      "acceptedAnswers": [
+        "Er hatte vorher Hamburg besucht."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a2-c4-003",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t96",
+      "tier": "intermediate",
+      "english": "I had previously visited Hamburg.",
+      "acceptedAnswers": [
+        "Ich hatte vorher Hamburg besucht."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a2-c4-003",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t97",
+      "tier": "intermediate",
+      "english": "We had previously visited Hamburg.",
+      "acceptedAnswers": [
+        "Wir hatten vorher Hamburg besucht."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a2-c4-003",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t98",
+      "tier": "intermediate",
+      "english": "He had told everything.",
+      "acceptedAnswers": [
+        "Er hatte alles erzählt."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c5-013",
+        "v-a1-c8-033"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t99",
+      "tier": "intermediate",
+      "english": "I had told everything.",
+      "acceptedAnswers": [
+        "Ich hatte alles erzählt."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c5-013",
+        "v-a1-c8-033"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t100",
+      "tier": "intermediate",
+      "english": "We had told everything.",
+      "acceptedAnswers": [
+        "Wir hatten alles erzählt."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c5-013",
+        "v-a1-c8-033"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t101",
+      "tier": "intermediate",
+      "english": "He had helped her.",
+      "acceptedAnswers": [
+        "Er hatte ihr geholfen."
+      ],
+      "grammarHint": "Plusquamperfekt = hatte + Partizip II.",
+      "keyGrammarPoint": "Plusquamperfekt (hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c1-072",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t102",
+      "tier": "intermediate",
+      "english": "I had helped her.",
+      "acceptedAnswers": [
+        "Ich hatte ihr geholfen."
+      ],
+      "grammarHint": "1st sg Plusquamperfekt: 'ich hatte ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich hatte)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-b1-c1-072",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t103",
+      "tier": "intermediate",
+      "english": "We had helped her.",
+      "acceptedAnswers": [
+        "Wir hatten ihr geholfen."
+      ],
+      "grammarHint": "1st plural: 'wir hatten ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (wir hatten)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-b1-c1-072",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t104",
+      "tier": "intermediate",
+      "english": "She had already arrived.",
+      "acceptedAnswers": [
+        "Sie war bereits angekommen."
+      ],
+      "grammarHint": "Plusquamperfekt with movement/state change = 'war + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (war)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-b1-c1-003",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t105",
+      "tier": "intermediate",
+      "english": "I had already arrived.",
+      "acceptedAnswers": [
+        "Ich war bereits angekommen."
+      ],
+      "grammarHint": "'ich war ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich war)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-b1-c1-003",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t106",
+      "tier": "intermediate",
+      "english": "They had already arrived.",
+      "acceptedAnswers": [
+        "Sie waren bereits angekommen."
+      ],
+      "grammarHint": "Plural: 'sie waren ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (sie waren)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-b1-c1-003",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t107",
+      "tier": "intermediate",
+      "english": "She had long moved to Vienna.",
+      "acceptedAnswers": [
+        "Sie war längst nach Wien umgezogen."
+      ],
+      "grammarHint": "Plusquamperfekt with movement/state change = 'war + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (war)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-b1-c1-013",
+        "v-a1-c6-007",
+        "v-a1-c4-028"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t108",
+      "tier": "intermediate",
+      "english": "I had long moved to Vienna.",
+      "acceptedAnswers": [
+        "Ich war längst nach Wien umgezogen."
+      ],
+      "grammarHint": "'ich war ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich war)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-b1-c1-013",
+        "v-a1-c6-007",
+        "v-a1-c4-028"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t109",
+      "tier": "intermediate",
+      "english": "They had long moved to Vienna.",
+      "acceptedAnswers": [
+        "Sie waren längst nach Wien umgezogen."
+      ],
+      "grammarHint": "Plural: 'sie waren ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (sie waren)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-b1-c1-013",
+        "v-a1-c6-007",
+        "v-a1-c4-028"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t110",
+      "tier": "intermediate",
+      "english": "She had previously driven to Munich.",
+      "acceptedAnswers": [
+        "Sie war vorher nach München gefahren."
+      ],
+      "grammarHint": "Plusquamperfekt with movement/state change = 'war + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (war)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a2-c4-003",
+        "v-a1-c6-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t111",
+      "tier": "intermediate",
+      "english": "I had previously driven to Munich.",
+      "acceptedAnswers": [
+        "Ich war vorher nach München gefahren."
+      ],
+      "grammarHint": "'ich war ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich war)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a2-c4-003",
+        "v-a1-c6-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t112",
+      "tier": "intermediate",
+      "english": "They had previously driven to Munich.",
+      "acceptedAnswers": [
+        "Sie waren vorher nach München gefahren."
+      ],
+      "grammarHint": "Plural: 'sie waren ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (sie waren)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a2-c4-003",
+        "v-a1-c6-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t113",
+      "tier": "intermediate",
+      "english": "She had already gone home.",
+      "acceptedAnswers": [
+        "Sie war schon nach Hause gegangen."
+      ],
+      "grammarHint": "Plusquamperfekt with movement/state change = 'war + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (war)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-007",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t114",
+      "tier": "intermediate",
+      "english": "I had already gone home.",
+      "acceptedAnswers": [
+        "Ich war schon nach Hause gegangen."
+      ],
+      "grammarHint": "'ich war ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich war)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-007",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t115",
+      "tier": "intermediate",
+      "english": "They had already gone home.",
+      "acceptedAnswers": [
+        "Sie waren schon nach Hause gegangen."
+      ],
+      "grammarHint": "Plural: 'sie waren ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (sie waren)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-007",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t116",
+      "tier": "intermediate",
+      "english": "She had remained in Cologne.",
+      "acceptedAnswers": [
+        "Sie war in Köln geblieben."
+      ],
+      "grammarHint": "Plusquamperfekt with movement/state change = 'war + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (war)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t117",
+      "tier": "intermediate",
+      "english": "I had remained in Cologne.",
+      "acceptedAnswers": [
+        "Ich war in Köln geblieben."
+      ],
+      "grammarHint": "'ich war ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich war)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t118",
+      "tier": "intermediate",
+      "english": "They had remained in Cologne.",
+      "acceptedAnswers": [
+        "Sie waren in Köln geblieben."
+      ],
+      "grammarHint": "Plural: 'sie waren ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (sie waren)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t119",
+      "tier": "intermediate",
+      "english": "She had already gone into the city.",
+      "acceptedAnswers": [
+        "Sie war schon in die Stadt gegangen."
+      ],
+      "grammarHint": "Plusquamperfekt with movement/state change = 'war + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (war)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t120",
+      "tier": "intermediate",
+      "english": "I had already gone into the city.",
+      "acceptedAnswers": [
+        "Ich war schon in die Stadt gegangen."
+      ],
+      "grammarHint": "'ich war ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (ich war)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t121",
+      "tier": "intermediate",
+      "english": "They had already gone into the city.",
+      "acceptedAnswers": [
+        "Sie waren schon in die Stadt gegangen."
+      ],
+      "grammarHint": "Plural: 'sie waren ... + Partizip II'.",
+      "keyGrammarPoint": "Plusquamperfekt (sie waren)",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t122",
+      "tier": "intermediate",
+      "english": "Just a moment ago Paul came.",
+      "acceptedAnswers": [
+        "Vorhin kam Paul."
+      ],
+      "grammarHint": "'vorhin' (a moment ago) + Präteritum.",
+      "keyGrammarPoint": "vorhin + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-009",
+        "v-b1-c1-032"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t123",
+      "tier": "intermediate",
+      "english": "In the meantime they came together.",
+      "acceptedAnswers": [
+        "Inzwischen kamen sie zusammen."
+      ],
+      "grammarHint": "'inzwischen' + plural Präteritum.",
+      "keyGrammarPoint": "inzwischen + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-005",
+        "v-b1-c1-032",
+        "v-a1-c1-003",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t124",
+      "tier": "intermediate",
+      "english": "Just a moment ago Paul went.",
+      "acceptedAnswers": [
+        "Vorhin ging Paul."
+      ],
+      "grammarHint": "'vorhin' (a moment ago) + Präteritum.",
+      "keyGrammarPoint": "vorhin + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-009",
+        "v-a1-c1-041"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t125",
+      "tier": "intermediate",
+      "english": "In the meantime they went together.",
+      "acceptedAnswers": [
+        "Inzwischen gingen sie zusammen."
+      ],
+      "grammarHint": "'inzwischen' + plural Präteritum.",
+      "keyGrammarPoint": "inzwischen + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-005",
+        "v-a1-c1-041",
+        "v-a1-c1-003",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t126",
+      "tier": "intermediate",
+      "english": "Just a moment ago Paul drove.",
+      "acceptedAnswers": [
+        "Vorhin fuhr Paul."
+      ],
+      "grammarHint": "'vorhin' (a moment ago) + Präteritum.",
+      "keyGrammarPoint": "vorhin + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-009",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t127",
+      "tier": "intermediate",
+      "english": "In the meantime they drove together.",
+      "acceptedAnswers": [
+        "Inzwischen fuhren sie zusammen."
+      ],
+      "grammarHint": "'inzwischen' + plural Präteritum.",
+      "keyGrammarPoint": "inzwischen + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-005",
+        "v-a1-c2-007",
+        "v-a1-c1-003",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t128",
+      "tier": "intermediate",
+      "english": "Just a moment ago Paul read.",
+      "acceptedAnswers": [
+        "Vorhin las Paul."
+      ],
+      "grammarHint": "'vorhin' (a moment ago) + Präteritum.",
+      "keyGrammarPoint": "vorhin + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-009",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t129",
+      "tier": "intermediate",
+      "english": "In the meantime they read together.",
+      "acceptedAnswers": [
+        "Inzwischen lasen sie zusammen."
+      ],
+      "grammarHint": "'inzwischen' + plural Präteritum.",
+      "keyGrammarPoint": "inzwischen + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-005",
+        "v-a1-c2-008",
+        "v-a1-c1-003",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t130",
+      "tier": "intermediate",
+      "english": "Just a moment ago Paul wrote.",
+      "acceptedAnswers": [
+        "Vorhin schrieb Paul."
+      ],
+      "grammarHint": "'vorhin' (a moment ago) + Präteritum.",
+      "keyGrammarPoint": "vorhin + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-009",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t131",
+      "tier": "intermediate",
+      "english": "In the meantime they wrote together.",
+      "acceptedAnswers": [
+        "Inzwischen schrieben sie zusammen."
+      ],
+      "grammarHint": "'inzwischen' + plural Präteritum.",
+      "keyGrammarPoint": "inzwischen + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-005",
+        "v-a1-c2-009",
+        "v-a1-c1-003",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t132",
+      "tier": "intermediate",
+      "english": "Just a moment ago Paul spoke.",
+      "acceptedAnswers": [
+        "Vorhin sprach Paul."
+      ],
+      "grammarHint": "'vorhin' (a moment ago) + Präteritum.",
+      "keyGrammarPoint": "vorhin + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-009",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t133",
+      "tier": "intermediate",
+      "english": "In the meantime they spoke together.",
+      "acceptedAnswers": [
+        "Inzwischen sprachen sie zusammen."
+      ],
+      "grammarHint": "'inzwischen' + plural Präteritum.",
+      "keyGrammarPoint": "inzwischen + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-005",
+        "v-a1-c2-004",
+        "v-a1-c1-003",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t134",
+      "tier": "intermediate",
+      "english": "Just a moment ago Paul saw.",
+      "acceptedAnswers": [
+        "Vorhin sah Paul."
+      ],
+      "grammarHint": "'vorhin' (a moment ago) + Präteritum.",
+      "keyGrammarPoint": "vorhin + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-009",
+        "v-a1-c2-010"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t135",
+      "tier": "hard",
+      "english": "In the meantime, the situation had long changed.",
+      "acceptedAnswers": [
+        "Inzwischen hatte sich die Situation längst geändert."
+      ],
+      "grammarHint": "Plusquamperfekt reflexive with 'inzwischen' and 'längst'.",
+      "keyGrammarPoint": "inzwischen + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-005",
+        "v-b1-c1-072",
+        "v-b1-c1-107",
+        "v-a1-c5-001",
+        "v-a2-c7-027"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t136",
+      "tier": "hard",
+      "english": "Originally he wanted to stay in Basel, then he went to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wollte er in Basel bleiben, danach ging er nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + Präteritum + 'danach'.",
+      "keyGrammarPoint": "ursprünglich / danach",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c3-003",
+        "v-a1-c1-002",
+        "v-a1-c6-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t137",
+      "tier": "hard",
+      "english": "Afterwards we spoke about the wonderful experience.",
+      "acceptedAnswers": [
+        "Hinterher sprachen wir über das schöne Erlebnis."
+      ],
+      "grammarHint": "'hinterher' + Präteritum 'sprachen'.",
+      "keyGrammarPoint": "hinterher + Präteritum",
+      "requiredVocabIds": [
+        "v-b1-c1-012",
+        "v-a1-c2-004",
+        "v-a1-c1-005",
+        "v-a1-c6-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t138",
+      "tier": "hard",
+      "english": "The event took place a short time ago, everyone had waited forever.",
+      "acceptedAnswers": [
+        "Das Ereignis passierte vorhin, alle hatten ewig gewartet."
+      ],
+      "grammarHint": "Präteritum + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c1-028",
+        "v-a2-c4-034",
+        "v-b1-c1-009",
+        "v-a1-c5-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t139",
+      "tier": "hard",
+      "english": "So far nobody had noticed it, only just now we saw the mistake.",
+      "acceptedAnswers": [
+        "Bisher hatte niemand es bemerkt, eben sahen wir den Fehler."
+      ],
+      "grammarHint": "Plusquamperfekt ('bisher') + Präteritum ('eben').",
+      "keyGrammarPoint": "bisher + eben",
+      "requiredVocabIds": [
+        "v-b1-c1-002",
+        "v-b1-c1-072",
+        "v-a2-c1-015",
+        "v-a1-c1-004",
+        "v-b1-c1-078"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t140",
+      "tier": "hard",
+      "english": "Every time she came back, he had already cooked the meal.",
+      "acceptedAnswers": [
+        "Jedes Mal kam sie zurück, er hatte bereits das Essen gekocht."
+      ],
+      "grammarHint": "Combine narrative Präteritum and Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-015",
+        "v-b1-c1-032",
+        "v-a1-c1-003",
+        "v-a1-c6-035",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t141",
+      "tier": "hard",
+      "english": "When Anna arrived, Lukas had already read the book.",
+      "acceptedAnswers": [
+        "Als Anna ankam, hatte Lukas das Buch bereits gelesen."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t142",
+      "tier": "hard",
+      "english": "In the meantime Anna had already arrived, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Anna bereits angekommen, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-b1-c1-003",
+        "v-a1-c4-005",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t143",
+      "tier": "hard",
+      "english": "Originally Anna lived in Dresden, recently Anna drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Anna in Dresden, neulich fuhr Anna nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t144",
+      "tier": "hard",
+      "english": "This time Anna had already waited forever, when the train arrived.",
+      "acceptedAnswers": [
+        "Diesmal hatte Anna schon ewig gewartet, als der Zug ankam."
+      ],
+      "grammarHint": "Use Plusquamperfekt for the prior waiting before 'als'.",
+      "keyGrammarPoint": "Plusquamperfekt + als",
+      "requiredVocabIds": [
+        "v-b1-c1-016",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-b1-c1-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t145",
+      "tier": "hard",
+      "english": "Nobody had ever seen that, even Paul stayed calm!",
+      "acceptedAnswers": [
+        "Niemand hatte das jemals gesehen, sogar Paul blieb ruhig!"
+      ],
+      "grammarHint": "'jemals' + Plusquamperfekt.",
+      "keyGrammarPoint": "jemals + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c1-015",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-b1-c1-017",
+        "v-a1-c2-010"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t146",
+      "tier": "hard",
+      "english": "Previously Anna had already read the book, later Anna went into the city.",
+      "acceptedAnswers": [
+        "Vorher hatte Anna das Buch bereits gelesen, später ging Anna in die Stadt."
+      ],
+      "grammarHint": "Prior action (Plusquamperfekt) before later action (Präteritum).",
+      "keyGrammarPoint": "vorher + später",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t147",
+      "tier": "hard",
+      "english": "At that time Anna came fast, because Anna had already arrived.",
+      "acceptedAnswers": [
+        "Damals kam Anna schnell, denn Anna war bereits angekommen."
+      ],
+      "grammarHint": "Präteritum + 'denn' + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-b1-c1-032",
+        "v-a1-c8-019",
+        "v-a1-c7-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t148",
+      "tier": "hard",
+      "english": "Afterwards Anna visited Paul, because he had already slept.",
+      "acceptedAnswers": [
+        "Danach besuchte Anna Paul, denn er hatte schon geschlafen."
+      ],
+      "grammarHint": "Präteritum ('besuchte') + 'denn' + Plusquamperfekt ('hatte geschlafen').",
+      "keyGrammarPoint": "danach + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-011",
+        "v-a1-c8-035",
+        "v-a1-c7-004",
+        "v-a1-c1-002",
+        "v-b1-c1-072"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t149",
+      "tier": "hard",
+      "english": "Yesterday Anna read the book that I had bought recently.",
+      "acceptedAnswers": [
+        "Gestern las Anna das Buch, das ich kürzlich gekauft hatte."
+      ],
+      "grammarHint": "Präteritum 'las' + Plusquamperfekt.",
+      "keyGrammarPoint": "las + gekauft hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t150",
+      "tier": "hard",
+      "english": "When Paul arrived, Lukas had long worked there.",
+      "acceptedAnswers": [
+        "Als Paul ankam, hatte Lukas dort längst gearbeitet."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-a1-c6-025",
+        "v-b1-c1-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t151",
+      "tier": "hard",
+      "english": "In the meantime Paul had long moved to Vienna, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Paul längst nach Wien umgezogen, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-b1-c1-013",
+        "v-a1-c6-007",
+        "v-a1-c4-028"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t152",
+      "tier": "hard",
+      "english": "Originally Paul lived in Dresden, recently Paul drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Paul in Dresden, neulich fuhr Paul nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t153",
+      "tier": "hard",
+      "english": "This time Paul had already waited forever, when the train arrived.",
+      "acceptedAnswers": [
+        "Diesmal hatte Paul schon ewig gewartet, als der Zug ankam."
+      ],
+      "grammarHint": "Use Plusquamperfekt for the prior waiting before 'als'.",
+      "keyGrammarPoint": "Plusquamperfekt + als",
+      "requiredVocabIds": [
+        "v-b1-c1-016",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-b1-c1-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t154",
+      "tier": "hard",
+      "english": "Previously Paul had long worked there, later Paul went into the city.",
+      "acceptedAnswers": [
+        "Vorher hatte Paul dort längst gearbeitet, später ging Paul in die Stadt."
+      ],
+      "grammarHint": "Prior action (Plusquamperfekt) before later action (Präteritum).",
+      "keyGrammarPoint": "vorher + später",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-b1-c1-072",
+        "v-a1-c6-025",
+        "v-b1-c1-013",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t155",
+      "tier": "hard",
+      "english": "At that time Paul went fast, because Paul had long moved to Vienna.",
+      "acceptedAnswers": [
+        "Damals ging Paul schnell, denn Paul war längst nach Wien umgezogen."
+      ],
+      "grammarHint": "Präteritum + 'denn' + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c1-041",
+        "v-a1-c8-019",
+        "v-a1-c7-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t156",
+      "tier": "hard",
+      "english": "Afterwards Paul visited Paul, because he had already slept.",
+      "acceptedAnswers": [
+        "Danach besuchte Paul Paul, denn er hatte schon geschlafen."
+      ],
+      "grammarHint": "Präteritum ('besuchte') + 'denn' + Plusquamperfekt ('hatte geschlafen').",
+      "keyGrammarPoint": "danach + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-011",
+        "v-a1-c8-035",
+        "v-a1-c7-004",
+        "v-a1-c1-002",
+        "v-b1-c1-072"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t157",
+      "tier": "hard",
+      "english": "Yesterday Paul read the book that I had bought recently.",
+      "acceptedAnswers": [
+        "Gestern las Paul das Buch, das ich kürzlich gekauft hatte."
+      ],
+      "grammarHint": "Präteritum 'las' + Plusquamperfekt.",
+      "keyGrammarPoint": "las + gekauft hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t158",
+      "tier": "hard",
+      "english": "When Lisa arrived, Lukas had already written the email.",
+      "acceptedAnswers": [
+        "Als Lisa ankam, hatte Lukas die E-Mail schon geschrieben."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-10-034"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t159",
+      "tier": "hard",
+      "english": "In the meantime Lisa had previously driven to Munich, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Lisa vorher nach München gefahren, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-a2-c4-003",
+        "v-a1-c6-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t160",
+      "tier": "hard",
+      "english": "Originally Lisa lived in Dresden, recently Lisa drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Lisa in Dresden, neulich fuhr Lisa nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t161",
+      "tier": "hard",
+      "english": "This time Lisa had already waited forever, when the train arrived.",
+      "acceptedAnswers": [
+        "Diesmal hatte Lisa schon ewig gewartet, als der Zug ankam."
+      ],
+      "grammarHint": "Use Plusquamperfekt for the prior waiting before 'als'.",
+      "keyGrammarPoint": "Plusquamperfekt + als",
+      "requiredVocabIds": [
+        "v-b1-c1-016",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-b1-c1-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t162",
+      "tier": "hard",
+      "english": "Previously Lisa had already written the email, later Lisa went into the city.",
+      "acceptedAnswers": [
+        "Vorher hatte Lisa die E-Mail schon geschrieben, später ging Lisa in die Stadt."
+      ],
+      "grammarHint": "Prior action (Plusquamperfekt) before later action (Präteritum).",
+      "keyGrammarPoint": "vorher + später",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t163",
+      "tier": "hard",
+      "english": "At that time Lisa drove fast, because Lisa had previously driven to Munich.",
+      "acceptedAnswers": [
+        "Damals fuhr Lisa schnell, denn Lisa war vorher nach München gefahren."
+      ],
+      "grammarHint": "Präteritum + 'denn' + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-007",
+        "v-a1-c8-019",
+        "v-a1-c7-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t164",
+      "tier": "hard",
+      "english": "Afterwards Lisa visited Paul, because he had already slept.",
+      "acceptedAnswers": [
+        "Danach besuchte Lisa Paul, denn er hatte schon geschlafen."
+      ],
+      "grammarHint": "Präteritum ('besuchte') + 'denn' + Plusquamperfekt ('hatte geschlafen').",
+      "keyGrammarPoint": "danach + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-011",
+        "v-a1-c8-035",
+        "v-a1-c7-004",
+        "v-a1-c1-002",
+        "v-b1-c1-072"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t165",
+      "tier": "hard",
+      "english": "Yesterday Lisa read the book that I had bought recently.",
+      "acceptedAnswers": [
+        "Gestern las Lisa das Buch, das ich kürzlich gekauft hatte."
+      ],
+      "grammarHint": "Präteritum 'las' + Plusquamperfekt.",
+      "keyGrammarPoint": "las + gekauft hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t166",
+      "tier": "hard",
+      "english": "When Lukas arrived, Lukas had recently bought the house.",
+      "acceptedAnswers": [
+        "Als Lukas ankam, hatte Lukas kürzlich das Haus gekauft."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-b1-c1-007",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t167",
+      "tier": "hard",
+      "english": "In the meantime Lukas had already gone home, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Lukas schon nach Hause gegangen, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-007",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t168",
+      "tier": "hard",
+      "english": "Originally Lukas lived in Dresden, recently Lukas drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Lukas in Dresden, neulich fuhr Lukas nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t169",
+      "tier": "hard",
+      "english": "This time Lukas had already waited forever, when the train arrived.",
+      "acceptedAnswers": [
+        "Diesmal hatte Lukas schon ewig gewartet, als der Zug ankam."
+      ],
+      "grammarHint": "Use Plusquamperfekt for the prior waiting before 'als'.",
+      "keyGrammarPoint": "Plusquamperfekt + als",
+      "requiredVocabIds": [
+        "v-b1-c1-016",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-b1-c1-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t170",
+      "tier": "hard",
+      "english": "Previously Lukas had recently bought the house, later Lukas went into the city.",
+      "acceptedAnswers": [
+        "Vorher hatte Lukas kürzlich das Haus gekauft, später ging Lukas in die Stadt."
+      ],
+      "grammarHint": "Prior action (Plusquamperfekt) before later action (Präteritum).",
+      "keyGrammarPoint": "vorher + später",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-b1-c1-072",
+        "v-b1-c1-007",
+        "v-a1-c5-001",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t171",
+      "tier": "hard",
+      "english": "At that time Lukas read fast, because Lukas had already gone home.",
+      "acceptedAnswers": [
+        "Damals las Lukas schnell, denn Lukas war schon nach Hause gegangen."
+      ],
+      "grammarHint": "Präteritum + 'denn' + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-008",
+        "v-a1-c8-019",
+        "v-a1-c7-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t172",
+      "tier": "hard",
+      "english": "Afterwards Lukas visited Paul, because he had already slept.",
+      "acceptedAnswers": [
+        "Danach besuchte Lukas Paul, denn er hatte schon geschlafen."
+      ],
+      "grammarHint": "Präteritum ('besuchte') + 'denn' + Plusquamperfekt ('hatte geschlafen').",
+      "keyGrammarPoint": "danach + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-011",
+        "v-a1-c8-035",
+        "v-a1-c7-004",
+        "v-a1-c1-002",
+        "v-b1-c1-072"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t173",
+      "tier": "hard",
+      "english": "Yesterday Lukas read the book that I had bought recently.",
+      "acceptedAnswers": [
+        "Gestern las Lukas das Buch, das ich kürzlich gekauft hatte."
+      ],
+      "grammarHint": "Präteritum 'las' + Plusquamperfekt.",
+      "keyGrammarPoint": "las + gekauft hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t174",
+      "tier": "hard",
+      "english": "When Sara arrived, Lukas had already eaten.",
+      "acceptedAnswers": [
+        "Als Sara ankam, hatte Lukas bereits gegessen."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-b1-c1-003",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t175",
+      "tier": "hard",
+      "english": "In the meantime Sara had remained in Cologne, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Sara in Köln geblieben, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c2-024",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t176",
+      "tier": "hard",
+      "english": "Originally Sara lived in Dresden, recently Sara drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Sara in Dresden, neulich fuhr Sara nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t177",
+      "tier": "hard",
+      "english": "This time Sara had already waited forever, when the train arrived.",
+      "acceptedAnswers": [
+        "Diesmal hatte Sara schon ewig gewartet, als der Zug ankam."
+      ],
+      "grammarHint": "Use Plusquamperfekt for the prior waiting before 'als'.",
+      "keyGrammarPoint": "Plusquamperfekt + als",
+      "requiredVocabIds": [
+        "v-b1-c1-016",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-b1-c1-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t178",
+      "tier": "hard",
+      "english": "Previously Sara had already eaten, later Sara went into the city.",
+      "acceptedAnswers": [
+        "Vorher hatte Sara bereits gegessen, später ging Sara in die Stadt."
+      ],
+      "grammarHint": "Prior action (Plusquamperfekt) before later action (Präteritum).",
+      "keyGrammarPoint": "vorher + später",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-b1-c1-072",
+        "v-b1-c1-003",
+        "v-a1-c2-005",
+        "v-a1-c6-043"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t179",
+      "tier": "hard",
+      "english": "At that time Sara wrote fast, because Sara had remained in Cologne.",
+      "acceptedAnswers": [
+        "Damals schrieb Sara schnell, denn Sara war in Köln geblieben."
+      ],
+      "grammarHint": "Präteritum + 'denn' + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-009",
+        "v-a1-c8-019",
+        "v-a1-c7-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t180",
+      "tier": "hard",
+      "english": "Afterwards Sara visited Paul, because he had already slept.",
+      "acceptedAnswers": [
+        "Danach besuchte Sara Paul, denn er hatte schon geschlafen."
+      ],
+      "grammarHint": "Präteritum ('besuchte') + 'denn' + Plusquamperfekt ('hatte geschlafen').",
+      "keyGrammarPoint": "danach + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-011",
+        "v-a1-c8-035",
+        "v-a1-c7-004",
+        "v-a1-c1-002",
+        "v-b1-c1-072"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t181",
+      "tier": "hard",
+      "english": "Yesterday Sara read the book that I had bought recently.",
+      "acceptedAnswers": [
+        "Gestern las Sara das Buch, das ich kürzlich gekauft hatte."
+      ],
+      "grammarHint": "Präteritum 'las' + Plusquamperfekt.",
+      "keyGrammarPoint": "las + gekauft hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t182",
+      "tier": "hard",
+      "english": "When Tom arrived, Lukas had already spoken with Paul.",
+      "acceptedAnswers": [
+        "Als Tom ankam, hatte Lukas schon mit Paul gesprochen."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t183",
+      "tier": "hard",
+      "english": "In the meantime Tom had already gone into the city, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Tom schon in die Stadt gegangen, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c6-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t184",
+      "tier": "hard",
+      "english": "Originally Tom lived in Dresden, recently Tom drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Tom in Dresden, neulich fuhr Tom nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t185",
+      "tier": "hard",
+      "english": "This time Tom had already waited forever, when the train arrived.",
+      "acceptedAnswers": [
+        "Diesmal hatte Tom schon ewig gewartet, als der Zug ankam."
+      ],
+      "grammarHint": "Use Plusquamperfekt for the prior waiting before 'als'.",
+      "keyGrammarPoint": "Plusquamperfekt + als",
+      "requiredVocabIds": [
+        "v-b1-c1-016",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-b1-c1-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t186",
+      "tier": "hard",
+      "english": "Previously Tom had already spoken with Paul, later Tom went into the city.",
+      "acceptedAnswers": [
+        "Vorher hatte Tom schon mit Paul gesprochen, später ging Tom in die Stadt."
+      ],
+      "grammarHint": "Prior action (Plusquamperfekt) before later action (Präteritum).",
+      "keyGrammarPoint": "vorher + später",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t187",
+      "tier": "hard",
+      "english": "At that time Tom spoke fast, because Tom had already gone into the city.",
+      "acceptedAnswers": [
+        "Damals sprach Tom schnell, denn Tom war schon in die Stadt gegangen."
+      ],
+      "grammarHint": "Präteritum + 'denn' + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-004",
+        "v-a1-c8-019",
+        "v-a1-c7-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t188",
+      "tier": "hard",
+      "english": "Afterwards Tom visited Paul, because he had already slept.",
+      "acceptedAnswers": [
+        "Danach besuchte Tom Paul, denn er hatte schon geschlafen."
+      ],
+      "grammarHint": "Präteritum ('besuchte') + 'denn' + Plusquamperfekt ('hatte geschlafen').",
+      "keyGrammarPoint": "danach + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-011",
+        "v-a1-c8-035",
+        "v-a1-c7-004",
+        "v-a1-c1-002",
+        "v-b1-c1-072"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t189",
+      "tier": "hard",
+      "english": "Yesterday Tom read the book that I had bought recently.",
+      "acceptedAnswers": [
+        "Gestern las Tom das Buch, das ich kürzlich gekauft hatte."
+      ],
+      "grammarHint": "Präteritum 'las' + Plusquamperfekt.",
+      "keyGrammarPoint": "las + gekauft hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t190",
+      "tier": "hard",
+      "english": "When Eva arrived, Lukas had already found the key.",
+      "acceptedAnswers": [
+        "Als Eva ankam, hatte Lukas den Schlüssel bereits gefunden."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t191",
+      "tier": "hard",
+      "english": "In the meantime Eva had already arrived, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Eva bereits angekommen, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-b1-c1-003",
+        "v-a1-c4-005",
+        "v-a1-c7-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t192",
+      "tier": "hard",
+      "english": "Originally Eva lived in Dresden, recently Eva drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Eva in Dresden, neulich fuhr Eva nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t193",
+      "tier": "hard",
+      "english": "This time Eva had already waited forever, when the train arrived.",
+      "acceptedAnswers": [
+        "Diesmal hatte Eva schon ewig gewartet, als der Zug ankam."
+      ],
+      "grammarHint": "Use Plusquamperfekt for the prior waiting before 'als'.",
+      "keyGrammarPoint": "Plusquamperfekt + als",
+      "requiredVocabIds": [
+        "v-b1-c1-016",
+        "v-b1-c1-072",
+        "v-a1-c7-026",
+        "v-b1-c1-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t194",
+      "tier": "hard",
+      "english": "Previously Eva had already found the key, later Eva went into the city.",
+      "acceptedAnswers": [
+        "Vorher hatte Eva den Schlüssel bereits gefunden, später ging Eva in die Stadt."
+      ],
+      "grammarHint": "Prior action (Plusquamperfekt) before later action (Präteritum).",
+      "keyGrammarPoint": "vorher + später",
+      "requiredVocabIds": [
+        "v-a2-c4-003",
+        "v-b1-c1-072",
+        "v-a1-c5-001",
+        "v-a1-02-026",
+        "v-b1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t195",
+      "tier": "hard",
+      "english": "At that time Eva saw fast, because Eva had already arrived.",
+      "acceptedAnswers": [
+        "Damals sah Eva schnell, denn Eva war bereits angekommen."
+      ],
+      "grammarHint": "Präteritum + 'denn' + Plusquamperfekt.",
+      "keyGrammarPoint": "Präteritum + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c4-001",
+        "v-a1-c2-010",
+        "v-a1-c8-019",
+        "v-a1-c7-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t196",
+      "tier": "hard",
+      "english": "Afterwards Eva visited Paul, because he had already slept.",
+      "acceptedAnswers": [
+        "Danach besuchte Eva Paul, denn er hatte schon geschlafen."
+      ],
+      "grammarHint": "Präteritum ('besuchte') + 'denn' + Plusquamperfekt ('hatte geschlafen').",
+      "keyGrammarPoint": "danach + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-011",
+        "v-a1-c8-035",
+        "v-a1-c7-004",
+        "v-a1-c1-002",
+        "v-b1-c1-072"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t197",
+      "tier": "hard",
+      "english": "Yesterday Eva read the book that I had bought recently.",
+      "acceptedAnswers": [
+        "Gestern las Eva das Buch, das ich kürzlich gekauft hatte."
+      ],
+      "grammarHint": "Präteritum 'las' + Plusquamperfekt.",
+      "keyGrammarPoint": "las + gekauft hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t198",
+      "tier": "hard",
+      "english": "When Max arrived, Lukas had slept long.",
+      "acceptedAnswers": [
+        "Als Max ankam, hatte Lukas lange geschlafen."
+      ],
+      "grammarHint": "'als' (single past event) + Präteritum; prior action in Plusquamperfekt!",
+      "keyGrammarPoint": "als + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-a2-c5-001",
+        "v-a1-c4-005",
+        "v-b1-c1-072",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t199",
+      "tier": "hard",
+      "english": "In the meantime Max had long moved to Vienna, so we went home afterwards.",
+      "acceptedAnswers": [
+        "Mittlerweile war Max längst nach Wien umgezogen, also gingen wir nachher nach Hause."
+      ],
+      "grammarHint": "'mittlerweile' + Plusquamperfekt, then 'also' + Präteritum.",
+      "keyGrammarPoint": "mittlerweile + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c1-006",
+        "v-a1-c1-037",
+        "v-b1-c1-013",
+        "v-a1-c6-007",
+        "v-a1-c4-028"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    },
+    {
+      "id": "b1-c1-t200",
+      "tier": "hard",
+      "english": "Originally Max lived in Dresden, recently Max drove to Berlin.",
+      "acceptedAnswers": [
+        "Ursprünglich wohnte Max in Dresden, neulich fuhr Max nach Berlin."
+      ],
+      "grammarHint": "'ursprünglich' + 'neulich' in Präteritum.",
+      "keyGrammarPoint": "ursprünglich + neulich",
+      "requiredVocabIds": [
+        "v-b1-c1-021",
+        "v-a1-c2-017",
+        "v-a1-c6-001",
+        "v-b1-c1-008",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c1"
+      ]
+    }
+  ]
+}

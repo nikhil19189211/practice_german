@@ -1,62 +1,184 @@
-import type { AchievementBadge, CefrLevel, LevelInfo, TopicManifest } from "./types.ts";
+import {
+  CAPSTONE_MODULE_ORDER,
+  CONCEPT_MODULE_ORDER,
+  MODULE_ORDER,
+  type AchievementBadge,
+  type CefrLevel,
+  type LevelInfo,
+  type TopicManifest,
+} from "./types.ts";
 
 export const LEVEL_INFO: Record<CefrLevel, LevelInfo> = {
   A1: {
     level: "A1",
     title: "Start Deutsch 1",
-    subtitle: "Concrete everyday basics & survival communication",
+    subtitle: "8 Core Grammar Concepts + 10 Topics • Basic greetings, introductions & everyday needs",
     examName: "Goethe-Zertifikat A1",
-    passingRule: "Complete all 10 topics + A1 Capstone at ≥ 85%",
+    passingRule: "Master all 8 concepts, 10 topics & A1 Capstone",
     accentColor: "#4F46E5",
+    targetCumulativeVocab: 796,
+    targetNewVocab: 796,
   },
   A2: {
     level: "A2",
     title: "Elementary Routine",
-    subtitle: "Daily exchanges, shopping, services & personal stories",
+    subtitle: "7 Grammar Concepts + 10 Topics • Routine errands, family/work & direct exchanges",
     examName: "Goethe-Zertifikat A2",
-    passingRule: "Complete all 10 topics + A2 Capstone at ≥ 85%",
+    passingRule: "Master all 7 concepts, 10 topics & A2 Capstone",
     accentColor: "#0EA5E9",
+    targetCumulativeVocab: 1473,
+    targetNewVocab: 677,
   },
   B1: {
     level: "B1",
     title: "Independent User",
-    subtitle: "Opinions, travel, work & connected everyday discourse",
+    subtitle: "8 Grammar Concepts + 8 Topics • Everyday work/school/travel & opinions",
     examName: "Goethe-Zertifikat B1",
-    passingRule: "Complete all 8 topics + B1 Capstone at ≥ 85%",
+    passingRule: "Master all 8 concepts, 8 topics & B1 Capstone",
     accentColor: "#10B981",
+    targetCumulativeVocab: 3201,
+    targetNewVocab: 1728,
   },
   B2: {
     level: "B2",
     title: "Upper Intermediate",
-    subtitle: "Abstract debates, professional life & media analysis",
+    subtitle: "7 Grammar Concepts + 6 Topics • Detailed arguments, pros/cons & fluent discussion",
     examName: "Goethe-Zertifikat B2",
-    passingRule: "Complete all 6 topics + B2 Capstone at ≥ 85%",
+    passingRule: "Master all 7 concepts, 6 topics & B2 Capstone",
     accentColor: "#F59E0B",
+    targetCumulativeVocab: 3277,
+    targetNewVocab: 76,
   },
   C1: {
     level: "C1",
     title: "Advanced Fluency",
-    subtitle: "Complex academic, geopolitical & ethical argumentation",
+    subtitle: "5 Grammar Concepts + 6 Topics • Academic/professional precision & complex nuance",
     examName: "Goethe-Zertifikat C1",
-    passingRule: "Complete all 6 topics + C1 Capstone at ≥ 85%",
+    passingRule: "Master all 5 concepts, 6 topics & C1 Capstone",
     accentColor: "#EC4899",
+    targetCumulativeVocab: 3345,
+    targetNewVocab: 68,
   },
   C2: {
     level: "C2",
     title: "Großes Deutsches Sprachdiplom",
-    subtitle: "Near-native nuance, rhetoric & literary mastery",
+    subtitle: "4 Stylistic Concepts + 6 Topics • Idioms, subtle tone & near-native mastery",
     examName: "Goethe-Zertifikat C2 (GDS)",
-    passingRule: "Complete all 6 topics + C2 Final Mastery at ≥ 85%",
+    passingRule: "Master all 4 concepts, 6 topics & C2 Final Mastery",
     accentColor: "#8B5CF6",
+    targetCumulativeVocab: 3409,
+    targetNewVocab: 64,
   },
 };
 
-export const TOPIC_MANIFEST: TopicManifest[] = [
-  // A1 (10 official Themenbereiche + Capstone)
+type RawUnitSpec = Omit<TopicManifest, "order" | "modules" | "vocabCount"> & { vocabCount?: number };
+
+function buildLevelManifest(level: CefrLevel, units: RawUnitSpec[]): TopicManifest[] {
+  const newVocab = LEVEL_INFO[level].targetNewVocab;
+  const nonCapstoneCount = units.filter((u) => u.kind !== "capstone").length;
+  const baseCount = Math.floor(newVocab / nonCapstoneCount);
+  const remainder = newVocab % nonCapstoneCount;
+
+  let nonCapIdx = 0;
+  return units.map((u, idx) => {
+    const isCapstone = u.kind === "capstone";
+    const vocabCount =
+      u.vocabCount ?? (isCapstone ? 0 : baseCount + (nonCapIdx++ < remainder ? 1 : 0));
+    const modules =
+      u.kind === "concept"
+        ? CONCEPT_MODULE_ORDER
+        : isCapstone
+          ? CAPSTONE_MODULE_ORDER
+          : MODULE_ORDER;
+    return {
+      ...u,
+      order: idx + 1,
+      vocabCount,
+      modules,
+      isCapstone: isCapstone || undefined,
+    };
+  });
+}
+
+const A1_UNITS: RawUnitSpec[] = [
+  // A1 Concepts (8)
+  {
+    id: "a1-c1",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 1: Personalpronomen",
+    titleEn: "Personal Pronouns (Nom, Akk, Dat Intro)",
+    description: "Nominative (ich, du, er/sie/es, wir, ihr, sie/Sie) plus intro to accusative (mich, dich, ihn...) and basic dative (mir, dir, ihm...).",
+    goetheFocus: "ich/du/er/sie/es/wir/ihr/Sie, mich/dich/ihn/sie, mir/dir/ihm",
+  },
+  {
+    id: "a1-c2",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 2: Hilfs- & Kernverben",
+    titleEn: "Auxiliary & Core Verbs (Präsens)",
+    description: "Present tense of haben and sein, plus regular and common stem-changing verbs (essen, fahren, sprechen).",
+    goetheFocus: "haben, sein, Präsens conjugation & vowel stem changes",
+  },
+  {
+    id: "a1-c3",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 3: Modalverben",
+    titleEn: "Modal Verbs & Sentence Bracket",
+    description: "Present tense of können, möchten, müssen, wollen, dürfen, sollen with the infinitive at the end.",
+    goetheFocus: "Modal verb in position 2 + infinitive at clause end (Satzklammer)",
+  },
+  {
+    id: "a1-c4",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 4: Trennbare Verben & Imperativ",
+    titleEn: "Separable Verbs & Imperative",
+    description: "Prefixes that split (aufstehen → Ich stehe auf) and basic commands (du / ihr / Sie).",
+    goetheFocus: "Separable prefixes at end of clause & du/ihr/Sie imperatives",
+  },
+  {
+    id: "a1-c5",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 5: Nomen, Artikel & Verneinung",
+    titleEn: "Nouns, Articles & Negation",
+    description: "Gender (der, die, das), singular/plural patterns, definite/indefinite articles, possessive articles (mein, dein...), and nicht vs. kein.",
+    goetheFocus: "der/die/das, ein/eine, mein/dein, nicht vs. kein",
+  },
+  {
+    id: "a1-c6",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 6: Kasus & Präpositionen",
+    titleEn: "Cases & Basic Prepositions",
+    description: "Nominative and accusative objects, time prepositions (um, am, im), and common place/direction prepositions (in, nach, zu, aus, bei, mit).",
+    goetheFocus: "Nominative vs. Accusative, um/am/im, in/nach/zu/aus/bei/mit",
+  },
+  {
+    id: "a1-c7",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 7: Wortstellung & Fragen",
+    titleEn: "Word Order, Questions & Connectors",
+    description: "Verb-second (V2) statements, yes/no questions, W-questions (wer, was, wo, wann, wie), and basic connectors (und, aber, oder, denn).",
+    goetheFocus: "V2 rule, Ja/Nein-Fragen, W-Fragen & und/aber/oder/denn",
+  },
+  {
+    id: "a1-c8",
+    level: "A1",
+    kind: "concept",
+    titleDe: "Konzept 8: Vergangenheit (Perfekt Intro)",
+    titleEn: "Intro Past Tense (Perfekt, war, hatte)",
+    description: "Perfekt with haben/sein for everyday verbs, plus war and hatte (Präteritum).",
+    goetheFocus: "haben/sein + Partizip II, war & hatte",
+  },
+  // A1 Topics (10 + Capstone)
   {
     id: "a1-01",
     level: "A1",
-    order: 1,
+    kind: "topic",
     titleDe: "Persönliche Angaben & Alltag",
     titleEn: "Personal Info & Daily Routine",
     description: "Greetings, introductions, numbers, origin, family, and telling time.",
@@ -65,7 +187,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-02",
     level: "A1",
-    order: 2,
+    kind: "topic",
     titleDe: "Wohnen & Haus",
     titleEn: "Housing, Rooms & Furniture",
     description: "Describing apartments, rooms, furniture, and basic rental ads.",
@@ -74,7 +196,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-03",
     level: "A1",
-    order: 3,
+    kind: "topic",
     titleDe: "Einkaufen & Geld",
     titleEn: "Shopping, Prices & Clothes",
     description: "Asking prices, supermarket items, clothing, and payment methods.",
@@ -83,7 +205,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-04",
     level: "A1",
-    order: 4,
+    kind: "topic",
     titleDe: "Essen & Trinken",
     titleEn: "Food, Drinks & Restaurants",
     description: "Ordering in cafés, favorite meals, groceries, and simple recipes.",
@@ -92,7 +214,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-05",
     level: "A1",
-    order: 5,
+    kind: "topic",
     titleDe: "Arbeit & Beruf",
     titleEn: "Work, Professions & Schedules",
     description: "Talking about jobs, workplace schedules, and simple office tasks.",
@@ -101,7 +223,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-06",
     level: "A1",
-    order: 6,
+    kind: "topic",
     titleDe: "Freizeit, Hobbys & Sport",
     titleEn: "Leisure, Hobbies & Invitations",
     description: "Weekend plans, sports, cinema, and inviting friends politely.",
@@ -110,7 +232,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-07",
     level: "A1",
-    order: 7,
+    kind: "topic",
     titleDe: "Reisen & Verkehr",
     titleEn: "Travel, Transport & Directions",
     description: "Train announcements, buying tickets, and asking for directions.",
@@ -119,7 +241,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-08",
     level: "A1",
-    order: 8,
+    kind: "topic",
     titleDe: "Gesundheit & Körper",
     titleEn: "Health, Body Parts & Doctor",
     description: "Describing symptoms, making appointments, and pharmacy visits.",
@@ -128,7 +250,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-09",
     level: "A1",
-    order: 9,
+    kind: "topic",
     titleDe: "Wetter, Jahreszeiten & Natur",
     titleEn: "Weather, Seasons & Nature",
     description: "Weather forecasts, months, seasons, and outdoor activities.",
@@ -137,7 +259,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-10",
     level: "A1",
-    order: 10,
+    kind: "topic",
     titleDe: "Post, Bank & Kommunikation",
     titleEn: "Post, Banking & Appointments",
     description: "Filling forms, phone calls, sending parcels, and short emails.",
@@ -146,19 +268,84 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a1-capstone",
     level: "A1",
-    order: 11,
+    kind: "capstone",
     titleDe: "Goethe A1 Prüfungssimulation",
     titleEn: "A1 Capstone Mock Exam",
     description: "Full Start Deutsch 1 synthesis across all skills to unlock A2.",
     goetheFocus: "Integrated A1 exam mastery (≥ 85% unlocks A2)",
-    isCapstone: true,
   },
+];
 
-  // A2 (10 official Themenbereiche + Capstone)
+const A2_UNITS: RawUnitSpec[] = [
+  // A2 Concepts (7)
+  {
+    id: "a2-c1",
+    level: "A2",
+    kind: "concept",
+    titleDe: "Konzept 1: Dativ-Erweiterung",
+    titleEn: "Dative Case Expansion",
+    description: "Dative articles, dative pronouns, dative verbs (helfen, gefallen, gehören), and combining dative + accusative objects.",
+    goetheFocus: "dem/der/den+n, mir/dir/ihm/ihr/uns, dative verbs & Dativ+Akkusativ",
+  },
+  {
+    id: "a2-c2",
+    level: "A2",
+    kind: "concept",
+    titleDe: "Konzept 2: Wechselpräpositionen",
+    titleEn: "Two-Way Prepositions",
+    description: "an, auf, hinter, in, neben, über, unter, vor, zwischen (dative for location, accusative for direction).",
+    goetheFocus: "Wo? (+ Dativ) vs. Wohin? (+ Akkusativ)",
+  },
+  {
+    id: "a2-c3",
+    level: "A2",
+    kind: "concept",
+    titleDe: "Konzept 3: Reflexive Verben",
+    titleEn: "Reflexive Verbs",
+    description: "Everyday routines with accusative/dative reflexive pronouns (sich duschen, sich freuen, sich etwas ansehen).",
+    goetheFocus: "mich/dich/sich/uns/euch vs. mir/dir/sich with dative objects",
+  },
+  {
+    id: "a2-c4",
+    level: "A2",
+    kind: "concept",
+    titleDe: "Konzept 4: Vergangenheit & Zukunft",
+    titleEn: "Past & Future Forms",
+    description: "Full Perfekt coverage, Präteritum of modal verbs (konnte, musste, wollte), and Futur I (werden + infinitive).",
+    goetheFocus: "Perfekt irregular/separable, Präteritum modals & Futur I",
+  },
+  {
+    id: "a2-c5",
+    level: "A2",
+    kind: "concept",
+    titleDe: "Konzept 5: Komparativ & Superlativ",
+    titleEn: "Comparisons (als / wie)",
+    description: "Comparative and superlative forms (schneller, am schnellsten) with als and wie.",
+    goetheFocus: "so ... wie, -er + als, am ...-sten & irregular comparisons",
+  },
+  {
+    id: "a2-c6",
+    level: "A2",
+    kind: "concept",
+    titleDe: "Konzept 6: Adjektivdeklination",
+    titleEn: "Adjective Endings",
+    description: "Declension after definite, indefinite, and zero articles (nominative, accusative, dative).",
+    goetheFocus: "Adjective endings after der/ein/zero articles",
+  },
+  {
+    id: "a2-c7",
+    level: "A2",
+    kind: "concept",
+    titleDe: "Konzept 7: Nebensätze",
+    titleEn: "Subordinate Clauses & Indirect Questions",
+    description: "Verb-final clauses with weil, dass, wenn, obwohl, plus indirect questions (ob and W-words).",
+    goetheFocus: "Verb-final order with weil/dass/wenn/obwohl/ob/W-words",
+  },
+  // A2 Topics (10 + Capstone)
   {
     id: "a2-01",
     level: "A2",
-    order: 1,
+    kind: "topic",
     titleDe: "Familie, Freunde & Kontakte",
     titleEn: "Family, Friends & Celebrations",
     description: "Talking about relationships, parties, invitations, and biographies.",
@@ -167,7 +354,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-02",
     level: "A2",
-    order: 2,
+    kind: "topic",
     titleDe: "Wohnen, Umzug & Nachbarschaft",
     titleEn: "Moving House & Neighborhood",
     description: "Viewing apartments, reporting issues to landlords, and neighbors.",
@@ -176,7 +363,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-03",
     level: "A2",
-    order: 3,
+    kind: "topic",
     titleDe: "Einkaufen, Dienstleistungen & Reklamation",
     titleEn: "Shopping, Services & Complaints",
     description: "Exchanging defective items, comparing products, and receipts.",
@@ -185,7 +372,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-04",
     level: "A2",
-    order: 4,
+    kind: "topic",
     titleDe: "Ernährung, Kochen & Ausgehen",
     titleEn: "Nutrition, Cooking & Dining Out",
     description: "Reserving tables, dietary preferences, recipes, and tipping.",
@@ -194,7 +381,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-05",
     level: "A2",
-    order: 5,
+    kind: "topic",
     titleDe: "Ausbildung, Schule & Arbeit",
     titleEn: "Education, Training & Office Routine",
     description: "School memories, apprenticeships, teamwork, and work calls.",
@@ -203,7 +390,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-06",
     level: "A2",
-    order: 6,
+    kind: "topic",
     titleDe: "Medien, Internet & Freizeit",
     titleEn: "Media, Internet & Cultural Events",
     description: "Online bookings, streaming habits, cinema reviews, and smartphones.",
@@ -212,7 +399,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-07",
     level: "A2",
-    order: 7,
+    kind: "topic",
     titleDe: "Urlaub, Mobilität & Unterkunft",
     titleEn: "Holidays, Mobility & Hotels",
     description: "Booking hotels, train delays, travel problems, and holiday stories.",
@@ -221,7 +408,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-08",
     level: "A2",
-    order: 8,
+    kind: "topic",
     titleDe: "Gesundheit, Sport & Wohlbefinden",
     titleEn: "Health, Fitness & Wellbeing",
     description: "Healthy routines, sports injuries, pharmacy advice, and sick leave.",
@@ -230,7 +417,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-09",
     level: "A2",
-    order: 9,
+    kind: "topic",
     titleDe: "Kleidung, Aussehen & Charakter",
     titleEn: "Clothing, Appearance & Character",
     description: "Describing outfits, personality traits, and lost property.",
@@ -239,7 +426,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-10",
     level: "A2",
-    order: 10,
+    kind: "topic",
     titleDe: "Ämter, Bank & Behörden",
     titleEn: "Offices, Banking & Registrations",
     description: "City registration (Anmeldung), opening bank accounts, and official notices.",
@@ -248,19 +435,93 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "a2-capstone",
     level: "A2",
-    order: 11,
+    kind: "capstone",
     titleDe: "Goethe A2 Prüfungssimulation",
     titleEn: "A2 Capstone Mock Exam",
     description: "Comprehensive A2 exam simulation across all 4 Goethe modules.",
     goetheFocus: "Integrated A2 exam mastery (≥ 85% unlocks B1)",
-    isCapstone: true,
   },
+];
 
-  // B1 (8 official Themenbereiche + Capstone)
+const B1_UNITS: RawUnitSpec[] = [
+  // B1 Concepts (8)
+  {
+    id: "b1-c1",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 1: Präteritum & Plusquamperfekt",
+    titleEn: "Past Tenses in Depth",
+    description: "Präteritum for narratives and Plusquamperfekt (hatte/war + Partizip II) with nachdem.",
+    goetheFocus: "Präteritum narrative forms & nachdem + Plusquamperfekt",
+  },
+  {
+    id: "b1-c2",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 2: Genitiv",
+    titleEn: "Genitive Case & Prepositions",
+    description: "Genitive articles, noun endings (-s/-es), and prepositions (wegen, trotz, während, statt).",
+    goetheFocus: "des/der/eines, -(e)s endings & wegen/trotz/während/statt",
+  },
+  {
+    id: "b1-c3",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 3: Relativsätze",
+    titleEn: "Relative Clauses",
+    description: "Relative pronouns across nominative, accusative, dative, genitive, and with prepositions.",
+    goetheFocus: "der/die/das/den/dem/denen/dessen/deren & prepositional relatives",
+  },
+  {
+    id: "b1-c4",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 4: Infinitiv mit zu",
+    titleEn: "Infinitive Clauses with zu",
+    description: "zu + infinitive, um ... zu, ohne ... zu, and (an)statt ... zu.",
+    goetheFocus: "Infinitiv + zu, um...zu, ohne...zu & (an)statt...zu",
+  },
+  {
+    id: "b1-c5",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 5: Passiv (Vorgangspassiv)",
+    titleEn: "Passive Voice",
+    description: "werden + Partizip II in present and simple past, plus passive with modal verbs.",
+    goetheFocus: "wird/wurde + Partizip II & modal + Partizip II + werden",
+  },
+  {
+    id: "b1-c6",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 6: Konjunktiv II",
+    titleEn: "Subjunctive II (Konjunktiv II)",
+    description: "Polite requests, wishes, and unreal conditions (würde, hätte, wäre, könnte, sollte).",
+    goetheFocus: "würde + Infinitiv, hätte, wäre, könnte, sollte",
+  },
+  {
+    id: "b1-c7",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 7: Verben mit Präpositionen",
+    titleEn: "Verbs with Fixed Prepositions",
+    description: "Patterns like warten auf + Akk., denken an + Akk., and pronominal adverbs (darauf, worauf).",
+    goetheFocus: "Fixed verb-preposition cases & da-/wo- compounds",
+  },
+  {
+    id: "b1-c8",
+    level: "B1",
+    kind: "concept",
+    titleDe: "Konzept 8: Zeit- & Logikkonnektoren",
+    titleEn: "Time & Logical Connectors",
+    description: "als vs. wenn vs. wann, bevor, während, seit(dem), bis, and two-part connectors (entweder ... oder, nicht nur ... sondern auch).",
+    goetheFocus: "als/wenn/wann, bevor/während/seitdem/bis & double connectors",
+  },
+  // B1 Topics (8 + Capstone)
   {
     id: "b1-01",
     level: "B1",
-    order: 1,
+    kind: "topic",
     titleDe: "Bildung, Lernen & Studium",
     titleEn: "Education, Learning & University",
     description: "Comparing school systems, language learning strategies, and exams.",
@@ -269,7 +530,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-02",
     level: "B1",
-    order: 2,
+    kind: "topic",
     titleDe: "Arbeitswelt & Bewerbung",
     titleEn: "Workplace, Applications & Career",
     description: "Writing cover letters, home office debates, and work-life balance.",
@@ -278,7 +539,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-03",
     level: "B1",
-    order: 3,
+    kind: "topic",
     titleDe: "Medien, Digitalisierung & Technik",
     titleEn: "Media, Digital Life & Tech",
     description: "Social media habits, screen time, online privacy, and news literacy.",
@@ -287,7 +548,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-04",
     level: "B1",
-    order: 4,
+    kind: "topic",
     titleDe: "Umwelt, Klima & Stadtleben",
     titleEn: "Environment, Climate & Urban Living",
     description: "Recycling, public transit vs cars, energy saving, and city vs village.",
@@ -296,7 +557,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-05",
     level: "B1",
-    order: 5,
+    kind: "topic",
     titleDe: "Gesellschaft, Generationen & Zusammenleben",
     titleEn: "Society, Generations & Coexistence",
     description: "Multi-generational living, gender roles, volunteering, and traditions.",
@@ -305,7 +566,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-06",
     level: "B1",
-    order: 6,
+    kind: "topic",
     titleDe: "Reisen, Kultur & Veranstaltungen",
     titleEn: "Travel, Culture & Public Events",
     description: "Sustainable tourism, museum reviews, festivals, and culture shock.",
@@ -314,7 +575,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-07",
     level: "B1",
-    order: 7,
+    kind: "topic",
     titleDe: "Gesundheit, Ernährung & Lifestyle",
     titleEn: "Health, Nutrition & Lifestyle",
     description: "Stress prevention, vegetarian trends, sleep science, and sports clubs.",
@@ -323,7 +584,7 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-08",
     level: "B1",
-    order: 8,
+    kind: "topic",
     titleDe: "Konsum, Finanzen & Verbraucherrechte",
     titleEn: "Consumerism, Finance & Rights",
     description: "Online contracts, warranty claims, minimalism, and budgeting.",
@@ -332,19 +593,92 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b1-capstone",
     level: "B1",
-    order: 9,
+    kind: "capstone",
     titleDe: "Goethe B1 Prüfungssimulation",
     titleEn: "B1 Capstone Mock Exam",
     description: "Full B1 exam simulation covering independent discourse & forums.",
     goetheFocus: "Integrated B1 exam mastery (≥ 85% unlocks B2)",
-    isCapstone: true,
   },
+];
 
-  // B2 (6 official Themenbereiche + Capstone)
+const B2_UNITS: RawUnitSpec[] = [
+  // B2 Concepts (7)
+  {
+    id: "b2-c1",
+    level: "B2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 1: Zustandspassiv & Passiversatz",
+    titleEn: "Extended Passive Forms",
+    description: "State passive (Zustandspassiv: sein + Partizip II) and passive alternatives (sich lassen, -bar, man).",
+    goetheFocus: "sein + Partizip II, sich lassen + Inf., -bar/-lich adjectives",
+  },
+  {
+    id: "b2-c2",
+    level: "B2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 2: Konjunktiv II Vergangenheit",
+    titleEn: "Past Subjunctive II",
+    description: "Unreal past regrets and hypotheticals (hätte/wäre + Partizip II, modal verbs in past Konjunktiv II).",
+    goetheFocus: "hätte/wäre + Partizip II & hätte + Infinitiv + Modalverb",
+  },
+  {
+    id: "b2-c3",
+    level: "B2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 3: Subjektive Modalverben",
+    titleEn: "Subjective Modal Verbs",
+    description: "Expressing likelihood or hearsay (Er muss krank sein, Sie soll reich sein).",
+    goetheFocus: "müssen/dürften/könnten (assumption) vs. sollen/wollen (hearsay)",
+  },
+  {
+    id: "b2-c4",
+    level: "B2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 4: Partizipialkonstruktionen",
+    titleEn: "Participle Constructions",
+    description: "Partizip I and II used as adjectives (die lachende Frau, das gelöste Problem) and extended participial attributes.",
+    goetheFocus: "Partizip I/II attribute endings & extended left-branching attributes",
+  },
+  {
+    id: "b2-c5",
+    level: "B2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 5: Nomen-Verb-Verbindungen",
+    titleEn: "Noun-Verb Combinations",
+    description: "Formal pairs like eine Entscheidung treffen or in Betracht ziehen.",
+    goetheFocus: "Funktionsverbgefüge (eine Rolle spielen, zur Verfügung stehen)",
+  },
+  {
+    id: "b2-c6",
+    level: "B2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 6: Komplexe Nebensätze & Präpositionen",
+    titleEn: "Concessive, Consecutive & Modal Clauses",
+    description: "sodass, indem, dadurch dass, je ... desto, als ob, and advanced prepositions (infolge, anhand, aufgrund).",
+    goetheFocus: "sodass/indem/je...desto/als ob & genitive prepositions",
+  },
+  {
+    id: "b2-c7",
+    level: "B2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 7: Satzbau & TeKaMoLo",
+    titleEn: "Sentence-Order Nuance (TeKaMoLo)",
+    description: "Flexible midfield ordering of pronouns, definite/indefinite nouns, and negation placement.",
+    goetheFocus: "Temporal-Kausal-Modal-Lokal, pronoun order & Satznegation",
+  },
+  // B2 Topics (6 + Capstone)
   {
     id: "b2-01",
     level: "B2",
-    order: 1,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Arbeitsmarkt, Globalisierung & Automatisierung",
     titleEn: "Labor Market, Globalization & Automation",
     description: "AI in the office, four-day workweek, remote teams, and skill shifts.",
@@ -353,7 +687,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b2-02",
     level: "B2",
-    order: 2,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Wissenschaft, Forschung & Technik",
     titleEn: "Science, Research & Energy Transition",
     description: "Renewable grids, genetic research, space tech, and data ethics.",
@@ -362,7 +697,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b2-03",
     level: "B2",
-    order: 3,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Politik, Recht & Gesellschaft",
     titleEn: "Politics, Law & Demographic Change",
     description: "Civic participation, pension reform, urban housing policy, and rights.",
@@ -371,7 +707,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b2-04",
     level: "B2",
-    order: 4,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Kultur, Kunst & Medienkritik",
     titleEn: "Culture, Art & Media Criticism",
     description: "Algorithmic news bubbles, public broadcasting, censorship, and art funding.",
@@ -380,7 +717,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b2-05",
     level: "B2",
-    order: 5,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Psychologie, Bildung & Lebenslanges Lernen",
     titleEn: "Psychology, Education & Lifelong Learning",
     description: "Burnout prevention, intrinsic motivation, digital classrooms, and resilience.",
@@ -389,7 +727,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b2-06",
     level: "B2",
-    order: 6,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Medizin, Gesundheitssystem & Bioethik",
     titleEn: "Medicine, Healthcare & Bioethics",
     description: "Telemedicine, hospital staffing, preventive care, and AI diagnostics.",
@@ -398,19 +737,72 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "b2-capstone",
     level: "B2",
-    order: 7,
+    kind: "capstone",
     titleDe: "Goethe B2 Prüfungssimulation",
     titleEn: "B2 Capstone Mock Exam",
     description: "Full B2 exam simulation with forum argumentation & formal complaint.",
     goetheFocus: "Integrated B2 exam mastery (≥ 85% unlocks C1)",
-    isCapstone: true,
   },
+];
 
-  // C1 (6 official Themenbereiche + Capstone)
+const C1_UNITS: RawUnitSpec[] = [
+  // C1 Concepts (5)
+  {
+    id: "c1-c1",
+    level: "C1",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 1: Konjunktiv I (Indirekte Rede)",
+    titleEn: "Subjunctive I & Indirect Speech",
+    description: "Indirect speech in journalism and formal reporting, including fallback rules to Konjunktiv II and würde.",
+    goetheFocus: "sei/habe/könne/werde + Konjunktiv II/würde fallback",
+  },
+  {
+    id: "c1-c2",
+    level: "C1",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 2: Nominalisierung & Verbalisierung",
+    titleEn: "Nominalization & Verbalization",
+    description: "Turning full subordinate clauses into compact noun phrases and unpacking them back into clauses.",
+    goetheFocus: "Nominalstil ↔ Verbalstil transformations with prepositions",
+  },
+  {
+    id: "c1-c3",
+    level: "C1",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 3: Modalität, Futur II & Partikeln",
+    titleEn: "Complex Modal Nuances & Particles",
+    description: "Epistemic modality, Futur II for assumptions about the past (Er wird es vergessen haben), and modal particles (doch, halt, eben, ja, wohl).",
+    goetheFocus: "Futur II assumptions, epistemic modals & modal particles",
+  },
+  {
+    id: "c1-c4",
+    level: "C1",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 4: Fortgeschrittene Syntax",
+    titleEn: "Advanced Syntax & Fronting",
+    description: "Participial clauses replacing adverbial clauses, ellipsis, and emphatic fronting (Vorfeld focus).",
+    goetheFocus: "Participial clauses, ellipsis & Vorfeld focus",
+  },
+  {
+    id: "c1-c5",
+    level: "C1",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 5: Gehobene Konnektoren",
+    titleEn: "Register-Specific Connectors",
+    description: "Formal discourse markers (insofern, zumal, wenngleich, ungeachtet, geschweige denn).",
+    goetheFocus: "insofern/zumal/wenngleich/ungeachtet/geschweige denn",
+  },
+  // C1 Topics (6 + Capstone)
   {
     id: "c1-01",
     level: "C1",
-    order: 1,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Geopolitik, Migration & Internationale Beziehungen",
     titleEn: "Geopolitics, Migration & Diplomacy",
     description: "Global supply resilience, skilled labor migration, and multilateralism.",
@@ -419,7 +811,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c1-02",
     level: "C1",
-    order: 2,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Philosophie, Ethik & Künstliche Intelligenz",
     titleEn: "Philosophy, Ethics & AI Governance",
     description: "Algorithmic accountability, autonomy, and moral responsibility.",
@@ -428,7 +821,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c1-03",
     level: "C1",
-    order: 3,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Wirtschaft, Finanzmärkte & Zukunft der Arbeit",
     titleEn: "Macroeconomics, Finance & Future of Work",
     description: "Inflation dynamics, corporate ESG accountability, and productivity.",
@@ -437,7 +831,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c1-04",
     level: "C1",
-    order: 4,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Kulturkritik, Sprache & Literatur",
     titleEn: "Cultural Criticism, Language & Literature",
     description: "Anglicisms, linguistic identity, canon debates, and digital reading.",
@@ -446,7 +841,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c1-05",
     level: "C1",
-    order: 5,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Globale Nachhaltigkeit & Stadtplanung",
     titleEn: "Global Sustainability & Urban Design",
     description: "Circular economy, heat-resilient cities, and climate litigation.",
@@ -455,7 +851,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c1-06",
     level: "C1",
-    order: 6,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Recht, Medienmacht & Demokratie",
     titleEn: "Law, Media Power & Democracy",
     description: "Platform regulation, judicial independence, and disinformation resilience.",
@@ -464,19 +861,62 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c1-capstone",
     level: "C1",
-    order: 7,
+    kind: "capstone",
     titleDe: "Goethe C1 Prüfungssimulation",
     titleEn: "C1 Capstone Mock Exam",
     description: "Full C1 academic synthesis & structured debate exam.",
     goetheFocus: "Integrated C1 exam mastery (≥ 85% unlocks C2)",
-    isCapstone: true,
   },
+];
 
-  // C2 (6 official Themenbereiche + Capstone)
+const C2_UNITS: RawUnitSpec[] = [
+  // C2 Concepts (4)
+  {
+    id: "c2-c1",
+    level: "C2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 1: Grammatik-Synthese (C2)",
+    titleEn: "Full Grammar Synthesis (No New Core Rules)",
+    description: "Every case, tense, and mood is already introduced by C1; C2 shifts to precision and stylistic control.",
+    goetheFocus: "Cross-structural accuracy & nuanced tense/mood selection",
+  },
+  {
+    id: "c2-c2",
+    level: "C2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 2: Registerwechsel",
+    titleEn: "Register Shifting",
+    description: "Moving effortlessly between colloquial spoken German, neutral standard prose, academic writing, and literary style.",
+    goetheFocus: "Umgangssprache ↔ Standardsprache ↔ Wissenschafts-/Literatursprache",
+  },
+  {
+    id: "c2-c3",
+    level: "C2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 3: Redewendungen & Subtext",
+    titleEn: "Idioms & Fixed Expressions",
+    description: "Nuanced collocations, proverbs, irony, understatement, and subtle connotations of modal particles.",
+    goetheFocus: "Idiomatik, Sprichwörter, Untertreibung & Nuancen",
+  },
+  {
+    id: "c2-c4",
+    level: "C2",
+    kind: "concept",
+    vocabCount: 4,
+    titleDe: "Konzept 4: Komplexe Textkohäsion",
+    titleEn: "Complex Text Cohesion",
+    description: "Editing dense, nested sentences for rhythm, emphasis, and implicit meaning without losing clarity.",
+    goetheFocus: "Rhetorical cadence, thematic progression & implicit cohesion",
+  },
+  // C2 Topics (6 + Capstone)
   {
     id: "c2-01",
     level: "C2",
-    order: 1,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Literaturanalyse & Sprachstilistik",
     titleEn: "Literary Analysis & Stylistics",
     description: "Unadapted prose, unreliable narrators, metaphor, and register nuance.",
@@ -485,7 +925,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c2-02",
     level: "C2",
-    order: 2,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Philosophie, Erkenntnistheorie & Rhetorik",
     titleEn: "Philosophy, Epistemology & Rhetoric",
     description: "Critique of knowledge, dialectic reasoning, and persuasive discourse.",
@@ -494,7 +935,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c2-03",
     level: "C2",
-    order: 3,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Recht, Verfassung & Gesellschaftstheorie",
     titleEn: "Constitutional Law & Social Theory",
     description: "Fundamental rights balancing, institutional legitimacy, and legal prose.",
@@ -503,7 +945,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c2-04",
     level: "C2",
-    order: 4,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Wissenschaftstheorie & Medizinethik",
     titleEn: "Philosophy of Science & Medical Ethics",
     description: "Paradigm shifts, clinical autonomy, and reproducibility crises.",
@@ -512,7 +955,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c2-05",
     level: "C2",
-    order: 5,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Kulturgeschichte, Kunstkritik & Ästhetik",
     titleEn: "Cultural History & Aesthetics",
     description: "Museum curation, architectural heritage, and modernist aesthetics.",
@@ -521,7 +965,8 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c2-06",
     level: "C2",
-    order: 6,
+    kind: "topic",
+    vocabCount: 8,
     titleDe: "Wirtschaftspolitik, Zeitgeschichte & Publizistik",
     titleEn: "Economic Policy, History & Journalism",
     description: "Historical memory, industrial transformation, and investigative essays.",
@@ -530,25 +975,33 @@ export const TOPIC_MANIFEST: TopicManifest[] = [
   {
     id: "c2-capstone",
     level: "C2",
-    order: 7,
+    kind: "capstone",
     titleDe: "Goethe C2 (GDS) Meisterschaft",
     titleEn: "C2 Final Mastery Exam",
     description: "Grand Goethe C2 Großes Deutsches Sprachdiplom simulation.",
     goetheFocus: "Near-native C2 mastery across all four exam pillars",
-    isCapstone: true,
   },
+];
+
+export const TOPIC_MANIFEST: TopicManifest[] = [
+  ...buildLevelManifest("A1", A1_UNITS),
+  ...buildLevelManifest("A2", A2_UNITS),
+  ...buildLevelManifest("B1", B1_UNITS),
+  ...buildLevelManifest("B2", B2_UNITS),
+  ...buildLevelManifest("C1", C1_UNITS),
+  ...buildLevelManifest("C2", C2_UNITS),
 ];
 
 export const ACHIEVEMENT_CATALOG: AchievementBadge[] = [
   {
     id: "first-pass",
     title: "Erster Schritt",
-    description: "Pass your first module tier with at least 85%.",
+    description: "Complete your first concept or module stage.",
   },
   {
     id: "topic-master",
     title: "Themen-Meister",
-    description: "Complete all 6 modules and 3 tiers of an entire Goethe topic.",
+    description: "Complete all modules of an entire Goethe topic.",
   },
   {
     id: "streak-3",
@@ -568,32 +1021,32 @@ export const ACHIEVEMENT_CATALOG: AchievementBadge[] = [
   {
     id: "level-a1",
     title: "Start Deutsch 1 Ready",
-    description: "Pass all A1 topics and the A1 Capstone at ≥ 85%.",
+    description: "Pass all A1 concepts, topics, and the A1 Capstone.",
   },
   {
     id: "level-a2",
     title: "Goethe A2 Ready",
-    description: "Pass all A2 topics and the A2 Capstone at ≥ 85%.",
+    description: "Pass all A2 concepts, topics, and the A2 Capstone.",
   },
   {
     id: "level-b1",
     title: "Goethe B1 Independent",
-    description: "Pass all B1 topics and the B1 Capstone at ≥ 85%.",
+    description: "Pass all B1 concepts, topics, and the B1 Capstone.",
   },
   {
     id: "level-b2",
     title: "Goethe B2 Professional",
-    description: "Pass all B2 topics and the B2 Capstone at ≥ 85%.",
+    description: "Pass all B2 concepts, topics, and the B2 Capstone.",
   },
   {
     id: "level-c1",
     title: "Goethe C1 Scholar",
-    description: "Pass all C1 topics and the C1 Capstone at ≥ 85%.",
+    description: "Pass all C1 concepts, topics, and the C1 Capstone.",
   },
   {
     id: "level-c2",
     title: "Goethe C2 GDS Meister",
-    description: "Conquer all levels from A1 to C2 with ≥ 85% mastery.",
+    description: "Conquer all levels from A1 to C2.",
   },
 ];
 
@@ -603,4 +1056,10 @@ export function getTopicsForLevel(level: CefrLevel): TopicManifest[] {
 
 export function getTopicById(topicId: string): TopicManifest | undefined {
   return TOPIC_MANIFEST.find((t) => t.id === topicId);
+}
+
+export function getUnitsBefore(unitId: string): TopicManifest[] {
+  const idx = TOPIC_MANIFEST.findIndex((t) => t.id === unitId);
+  if (idx <= 0) return [];
+  return TOPIC_MANIFEST.slice(0, idx);
 }

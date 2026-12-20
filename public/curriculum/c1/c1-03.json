@@ -1,0 +1,2140 @@
+{
+  "id": "c1-03",
+  "level": "C1",
+  "kind": "topic",
+  "order": 8,
+  "titleDe": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit",
+  "titleEn": "Macroeconomics, Finance & Future of Work",
+  "description": "Inflation dynamics, corporate ESG accountability, and productivity.",
+  "goetheFocus": "Extended participial phrases & statistical graph commentary",
+  "vocab": [
+    {
+      "id": "c1-03-v1",
+      "article": "der",
+      "word": "Konjunkturzyklus",
+      "plural": "die Konjunkturzyklen",
+      "partOfSpeech": "Nomen",
+      "english": "economic / business cycle",
+      "exampleDe": "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.",
+      "exampleEn": "Investment decisions must be planned for the long term beyond the current economic cycle.",
+      "clozeDe": "Nach jedem boomenden Aufschwung folgt im klassischen ___ eine Phase spürbarer Abkühlung.",
+      "clozeAnswer": "Konjunkturzyklus"
+    },
+    {
+      "id": "c1-03-v2",
+      "article": "die",
+      "word": "Rendite",
+      "plural": "die Renditen",
+      "partOfSpeech": "Nomen",
+      "english": "return on investment, yield",
+      "exampleDe": "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+      "exampleEn": "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+      "clozeDe": "Kurzfristig lockt zwar eine hohe ___, doch langfristig fallen Klimarisiken stark ins Gewicht.",
+      "clozeAnswer": "Rendite"
+    },
+    {
+      "id": "c1-03-v3",
+      "article": "der",
+      "word": "Indikator",
+      "plural": "die Indikatoren",
+      "partOfSpeech": "Nomen",
+      "english": "economic indicator",
+      "exampleDe": "Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck.",
+      "exampleEn": "Core inflation serves central banks as a reliable indicator of persistent price pressure.",
+      "clozeDe": "Der Einkaufsmanagerindex dient Analysten häufig als frühzeitiger ___ für kommende Auftragseingänge.",
+      "clozeAnswer": "Indikator"
+    },
+    {
+      "id": "c1-03-v4",
+      "article": "die",
+      "word": "Kennzahl",
+      "plural": "die Kennzahlen",
+      "partOfSpeech": "Nomen",
+      "english": "key metric, performance figure",
+      "exampleDe": "Nachhaltigkeitsberichte müssen neben Finanzdaten künftig auch überprüfbare ökologische Kennzahlen ausweisen.",
+      "exampleEn": "Sustainability reports must in future disclose verifiable ecological metrics alongside financial data.",
+      "clozeDe": "Ohne standardisierte Methodik bleibt jede im Geschäftsbericht genannte ___ nur bedingt vergleichbar.",
+      "clozeAnswer": "Kennzahl"
+    },
+    {
+      "id": "c1-03-v5",
+      "article": "",
+      "word": "stagnieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stagnate",
+      "exampleDe": "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.",
+      "exampleEn": "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+      "clozeDe": "Bleiben digitale Infrastrukturinvestitionen aus, werden die Reallöhne auf absehbare Zeit ___.",
+      "clozeAnswer": "stagnieren"
+    },
+    {
+      "id": "c1-03-v6",
+      "article": "",
+      "word": "subventionieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to subsidize",
+      "exampleDe": "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.",
+      "exampleEn": "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+      "clozeDe": "Es wäre fiskalisch verfehlt, dauerhaft unrentable Energiequellen aus Steuergeldern zu ___.",
+      "clozeAnswer": "subventionieren"
+    },
+    {
+      "id": "c1-03-v7",
+      "article": "",
+      "word": "konjunkturell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "cyclical, macroeconomic",
+      "exampleDe": "Ökonomen unterscheiden strikt zwischen einer vorübergehenden konjunkturellen Delle und einem strukturellen Umbruch.",
+      "exampleEn": "Economists strictly distinguish between a temporary cyclical dip and a structural upheaval.",
+      "clozeDe": "Nicht jeder Rückgang der Bauaufträge ist bloß ___ bedingt; oft wirken hohe Materialkosten strukturell fort.",
+      "clozeAnswer": "konjunkturell"
+    },
+    {
+      "id": "c1-03-v8",
+      "article": "",
+      "word": "zu Buche schlagen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to have a noticeable financial impact, show up on the balance sheet",
+      "exampleDe": "Höhere Finanzierungskosten dürften im kommenden Geschäftsjahr deutlich in den Bilanzen zu Buche schlagen.",
+      "exampleEn": "Higher financing costs are likely to show up noticeably on balance sheets in the coming fiscal year.",
+      "clozeDe": "Verzögerte Lieferungen und teurere Kredite werden im vierten Quartal negativ ___.",
+      "clozeAnswer": "zu Buche schlagen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "c1-03-tr-e1",
+      "tier": "easy",
+      "english": "According to the chart, investments in renewable energy recorded an increase of twelve percentage points.",
+      "acceptedAnswers": [
+        "Laut Grafik verzeichneten Investitionen in erneuerbare Energien einen Anstieg um zwölf Prozentpunkte.",
+        "Der Grafik zufolge verzeichneten Investitionen in erneuerbare Energien einen Anstieg um zwölf Prozentpunkte."
+      ],
+      "grammarHint": "Use 'verzeichnen + einen Anstieg um ... Prozentpunkte' for precise statistical description.",
+      "keyGrammarPoint": "Statistical graph commentary ('Prozentpunkte')"
+    },
+    {
+      "id": "c1-03-tr-e2",
+      "tier": "easy",
+      "english": "The steadily rising financing costs burden medium-sized industrial firms.",
+      "acceptedAnswers": [
+        "Die stetig steigenden Finanzierungskosten belasten mittelständische Industrieunternehmen.",
+        "Die kontinuierlich steigenden Finanzierungskosten belasten mittelständische Industriebetriebe."
+      ],
+      "grammarHint": "Place the Partizip I ('steigenden') with its adverb ('stetig') directly before the noun.",
+      "keyGrammarPoint": "Present participial attribute (Partizip I)"
+    },
+    {
+      "id": "c1-03-tr-e3",
+      "tier": "easy",
+      "english": "Whereas industrial output declined slightly, the service sector expanded noticeably.",
+      "acceptedAnswers": [
+        "Während die Industrieproduktion leicht zurückging, wuchs der Dienstleistungssektor spürbar.",
+        "Während die Industrieproduktion geringfügig sank, expandierte der Dienstleistungssektor deutlich."
+      ],
+      "grammarHint": "Contrast two statistical developments using adversative 'während'.",
+      "keyGrammarPoint": "Adversative trend contrast ('während')"
+    },
+    {
+      "id": "c1-03-tr-i1",
+      "tier": "intermediate",
+      "english": "The inflation persisting for months is dampening private households' propensity to consume.",
+      "acceptedAnswers": [
+        "Die seit Monaten anhaltende Inflation dämpft die Konsumneigung privater Haushalte.",
+        "Die über Monate hinweg anhaltende Inflation bremst die Konsumbereitschaft privater Haushalte."
+      ],
+      "grammarHint": "Build an extended Partizip I attribute ('seit Monaten anhaltende') inside the noun phrase.",
+      "keyGrammarPoint": "Extended Partizip I attribute"
+    },
+    {
+      "id": "c1-03-tr-i2",
+      "tier": "intermediate",
+      "english": "The sustainability report presented by the executive board yesterday still lacks independently audited metrics.",
+      "acceptedAnswers": [
+        "Dem gestern vom Vorstand vorgelegten Nachhaltigkeitsbericht fehlen noch unabhängig geprüfte Kennzahlen.",
+        "Der gestern vom Vorstand vorgelegte Nachhaltigkeitsbericht weist noch keine unabhängig geprüften Kennzahlen auf."
+      ],
+      "grammarHint": "Place the time and agent ('gestern vom Vorstand') before the Partizip II ('vorgelegten').",
+      "keyGrammarPoint": "Extended Partizip II attribute with agent"
+    },
+    {
+      "id": "c1-03-tr-i3",
+      "tier": "intermediate",
+      "english": "In contrast, productivity in digitally advanced sectors shows a markedly upward trend.",
+      "acceptedAnswers": [
+        "Demgegenüber weist die Produktivität in digital fortgeschrittenen Branchen einen deutlich steigenden Trend auf.",
+        "Demgegenüber zeigt die Produktivität in digital gut aufgestellten Branchen eine klar aufwärtsgerichtete Entwicklung."
+      ],
+      "grammarHint": "Lead the sentence with 'demgegenüber' (inverted word order) and use 'aufweisen'.",
+      "keyGrammarPoint": "Statistical comparison with 'demgegenüber'"
+    },
+    {
+      "id": "c1-03-tr-h1",
+      "tier": "hard",
+      "english": "The willingness to invest, which had declined sharply as a result of restrictive monetary policy, is recovering only gradually.",
+      "acceptedAnswers": [
+        "Die infolge der restriktiven Geldpolitik deutlich gesunkene Investitionsbereitschaft erholt sich nur allmählich.",
+        "Die aufgrund der restriktiven Geldpolitik stark gesunkene Investitionsbereitschaft erholt sich erst allmählich."
+      ],
+      "grammarHint": "Convert the English relative clause into a pre-nominal extended Partizip II attribute ('die infolge ... gesunkene Investitionsbereitschaft').",
+      "keyGrammarPoint": "Multi-layered extended participial attribute"
+    },
+    {
+      "id": "c1-03-tr-h2",
+      "tier": "hard",
+      "english": "Should structural reforms fail to materialize, the costs of an aging workforce will hit public budgets hard.",
+      "acceptedAnswers": [
+        "Bleiben strukturelle Reformen aus, werden die Kosten einer alternden Erwerbsbevölkerung die öffentlichen Haushalte hart treffen.",
+        "Sollten strukturelle Reformen ausbleiben, dürften die Kosten einer alternden Belegschaft bei den öffentlichen Haushalten stark zu Buche schlagen."
+      ],
+      "grammarHint": "Use a V1 conditional without 'wenn' ('Bleiben ... aus' / 'Sollten ... ausbleiben').",
+      "keyGrammarPoint": "V1 conditional + economic idiom"
+    },
+    {
+      "id": "c1-03-tr-h3",
+      "tier": "hard",
+      "english": "The percentage of employees working exclusively remotely fell by four percentage points compared with the previous year.",
+      "acceptedAnswers": [
+        "Der Anteil der ausschließlich mobil arbeitenden Beschäftigten sank im Vergleich zum Vorjahr um vier Prozentpunkte.",
+        "Der Anteil der ausschließlich im Homeoffice tätigen Beschäftigten ging gegenüber dem Vorjahr um vier Prozentpunkte zurück."
+      ],
+      "grammarHint": "Nest the Partizip I phrase ('ausschließlich mobil arbeitenden') after 'der Anteil der ...' in the genitive.",
+      "keyGrammarPoint": "Genitive extended participial attribute in data commentary"
+    },
+    {
+      "id": "c1-03-tr-10",
+      "tier": "easy",
+      "english": "Investment decisions must be planned for the long term beyond the current economic cycle.",
+      "acceptedAnswers": [
+        "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden."
+      ],
+      "grammarHint": "Use \"der Konjunkturzyklus\" (Nomen).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v1"
+      ]
+    },
+    {
+      "id": "c1-03-tr-11",
+      "tier": "intermediate",
+      "english": "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+      "acceptedAnswers": [
+        "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich."
+      ],
+      "grammarHint": "Use \"die Rendite\" (Nomen).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v2"
+      ]
+    },
+    {
+      "id": "c1-03-tr-12",
+      "tier": "hard",
+      "english": "Core inflation serves central banks as a reliable indicator of persistent price pressure.",
+      "acceptedAnswers": [
+        "Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck."
+      ],
+      "grammarHint": "Use \"der Indikator\" (Nomen).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v3"
+      ]
+    },
+    {
+      "id": "c1-03-tr-13",
+      "tier": "easy",
+      "english": "Sustainability reports must in future disclose verifiable ecological metrics alongside financial data.",
+      "acceptedAnswers": [
+        "Nachhaltigkeitsberichte müssen neben Finanzdaten künftig auch überprüfbare ökologische Kennzahlen ausweisen."
+      ],
+      "grammarHint": "Use \"die Kennzahl\" (Nomen).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v4"
+      ]
+    },
+    {
+      "id": "c1-03-tr-14",
+      "tier": "intermediate",
+      "english": "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+      "acceptedAnswers": [
+        "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren."
+      ],
+      "grammarHint": "Use \"stagnieren\" (Verb).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v5"
+      ]
+    },
+    {
+      "id": "c1-03-tr-15",
+      "tier": "hard",
+      "english": "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+      "acceptedAnswers": [
+        "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen."
+      ],
+      "grammarHint": "Use \"subventionieren\" (Verb).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v6"
+      ]
+    },
+    {
+      "id": "c1-03-tr-16",
+      "tier": "easy",
+      "english": "Economists strictly distinguish between a temporary cyclical dip and a structural upheaval.",
+      "acceptedAnswers": [
+        "Ökonomen unterscheiden strikt zwischen einer vorübergehenden konjunkturellen Delle und einem strukturellen Umbruch."
+      ],
+      "grammarHint": "Use \"konjunkturell\" (Adjektiv).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v7"
+      ]
+    },
+    {
+      "id": "c1-03-tr-17",
+      "tier": "intermediate",
+      "english": "Higher financing costs are likely to show up noticeably on balance sheets in the coming fiscal year.",
+      "acceptedAnswers": [
+        "Höhere Finanzierungskosten dürften im kommenden Geschäftsjahr deutlich in den Bilanzen zu Buche schlagen."
+      ],
+      "grammarHint": "Use \"zu Buche schlagen\" (Ausdruck).",
+      "keyGrammarPoint": "Macroeconomics, Finance & Future of Work",
+      "requiredVocabIds": [
+        "c1-03-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Finanzkommentar",
+        "title": "ESG-Berichtspflichten zwischen Glaubwürdigkeit und Bürokratie",
+        "passage": "Immer mehr institutionelle Anleger richten ihre Kapitalflüsse an sogenannten ESG-Kriterien aus, die Umweltverträglichkeit, soziale Standards und verantwortungsvolle Unternehmensführung bewerten. Ursprünglich als freiwillige Orientierung gestartet, greifen inzwischen strenge europäische Offenlegungspflichten, die auch größere Mittelständler zur detaillierten Erhebung ökologischer Kennzahlen verpflichten. Befürworter argumentieren, erst verlässliche Vergleichsdaten lenkten Investitionen dorthin, wo tatsächliche Emissionsreduktionen erzielt würden, und dämmten so irreführendes Greenwashing ein. Auf Seiten vieler Betriebe sorgt die Fülle an Nachweispflichten jedoch für erheblichen Unmut. Besonders kleinere Zulieferer klagen darüber, dass aufwendige Prüfberichte Personal binden und die Verwaltungskosten spürbar nach oben treiben, während große Konzerne spezialisierte Beratungsabteilungen unterhalten können. Entscheidend für den Erfolg nachhaltiger Finanzmärkte dürfte daher sein, ob künftige Prüfstandards schlank und digital gebündelt werden, ohne zentrale Umweltziele zu verwässern.",
+        "questions": [
+          {
+            "id": "c1-03-rd-e1",
+            "prompt": "What shift has occurred regarding ESG disclosure requirements?",
+            "options": [
+              "They evolved from voluntary benchmarks into binding European reporting duties.",
+              "They apply exclusively to publicly owned banks.",
+              "They were abolished to lower corporate administrative expenses.",
+              "They focus solely on short-term quarterly shareholder dividends."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Ursprünglich als freiwillige Orientierung gestartet, greifen inzwischen strenge europäische Offenlegungspflichten, die auch größere Mittelständler zur detaillierten Erhebung ökologischer Kennzahlen verpflichten.",
+            "explanation": "ESG norms shifted from optional guidelines to strict statutory reporting obligations."
+          },
+          {
+            "id": "c1-03-rd-e2",
+            "prompt": "How do supporters justify standardized sustainability metrics?",
+            "options": [
+              "They guarantee higher short-term stock yields.",
+              "They channel capital to genuine emission cuts and curb greenwashing.",
+              "They exempt factories from environmental inspections.",
+              "They reduce the need for external financial audits."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Befürworter argumentieren, erst verlässliche Vergleichsdaten lenkten Investitionen dorthin, wo tatsächliche Emissionsreduktionen erzielt würden, und dämmten so irreführendes Greenwashing ein.",
+            "explanation": "Comparable metrics steer capital toward verifiable impact and counter misleading claims."
+          },
+          {
+            "id": "c1-03-rd-e3",
+            "prompt": "Why do smaller suppliers criticize the current reporting rules?",
+            "options": [
+              "They lack digital internet connections.",
+              "They are excluded from all European investment funds.",
+              "Costly reporting ties up staff and raises overhead unlike in large corporations with specialist teams.",
+              "Consumers boycott companies that publish ecological data."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Besonders kleinere Zulieferer klagen darüber, dass aufwendige Prüfberichte Personal binden und die Verwaltungskosten spürbar nach oben treiben, während große Konzerne spezialisierte Beratungsabteilungen unterhalten können.",
+            "explanation": "Administrative burdens hit smaller suppliers disproportionately compared with large corporations."
+          },
+          {
+            "id": "c1-03-rd-e4",
+            "prompt": "What determines the long-term success of sustainable finance according to the conclusion?",
+            "options": [
+              "Lowering environmental targets for industrial exporters",
+              "Banning institutional investors from bond markets",
+              "Increasing manual paper audits for mid-sized firms",
+              "Streamlining and digitizing audit standards without diluting environmental goals"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Entscheidend für den Erfolg nachhaltiger Finanzmärkte dürfte daher sein, ob künftige Prüfstandards schlank und digital gebündelt werden, ohne zentrale Umweltziele zu verwässern.",
+            "explanation": "Success hinges on lean, digital reporting standards that preserve substantive climate goals."
+          }
+        ],
+        "id": "c1-03-read-easy-1"
+      },
+      {
+        "id": "c1-03-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Finanzkommentar — Teil 2 (Kurznachricht)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wirtschaft, Finanzmärkte & Zukunft der Arbeit\" üben wir heute wichtige Wörter: der Konjunkturzyklus, die Rendite, der Indikator, die Kennzahl. Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden. Außerdem sagt man oft: Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+        "questions": [
+          {
+            "id": "c1-03-read-easy-2-q1",
+            "prompt": "Which statement matches \"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\"?",
+            "options": [
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.",
+            "explanation": "\"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\" means \"Investment decisions must be planned for the long term beyond the current economic cycle.\"."
+          },
+          {
+            "id": "c1-03-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+            "explanation": "The second sentence states: \"Rising key interest rates significantly alter the expected yield of risky corporate bonds.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-03-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Lesen · Finanzkommentar — Teil 3 (Aushang / Hinweis)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Wichtige Information",
+        "passage": "Hinweis zu \"Wirtschaft, Finanzmärkte & Zukunft der Arbeit\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren. Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen. Wichtige Begriffe hierfür sind stagnieren und subventionieren und konjunkturell und zu Buche schlagen.",
+        "questions": [
+          {
+            "id": "c1-03-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "All appointments are canceled.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.",
+            "explanation": "\"Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.\" translates to \"Despite rising employment figures, overall economic productivity threatens to stagnate.\"."
+          },
+          {
+            "id": "c1-03-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.",
+            "explanation": "\"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\" means \"The state should subsidize green key technologies for a limited time instead of propping up outdated structures.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Arbeitsmarkt- und Produktivitätsanalyse",
+        "title": "Hybride Arbeit und das Produktivitätsparadoxon",
+        "passage": "Seit sich ortsflexible Arbeitsmodelle in wissensintensiven Branchen etabliert haben, debattieren Ökonomen über deren Einfluss auf die gesamtwirtschaftliche Produktivität. Kurzfristige Erhebungen wiesen während der ersten Umstellungsphase häufig Effizienzgewinne aus, weil wegfallende Pendelzeiten und störungsfreies Arbeiten zu Hause die individuelle Ausbringung erhöhten. Über mehrere Konjunkturzyklen betrachtet zeichnet sich jedoch ein differenzierteres Bild ab: Während routinisierte Einzeltätigkeiten im Homeoffice problemlos erledigt werden können, leiden spontaner Wissensaustausch, Einarbeitung jüngerer Kolleginnen und zufällige Innovationsimpulse unter dauerhafter räumlicher Trennung. Gleichzeitig weisen Daten auf ein weiteres Phänomen hin: Unternehmen, die in den vergangenen Jahren zwar in Videokonferenztechnik, kaum aber in automatisierte Arbeitsabläufe und Weiterbildung investiert haben, verzeichnen stagnierende Produktivitätskennzahlen. Nicht der Arbeitsort allein entscheidet folglich über wirtschaftliche Leistungsfähigkeit, sondern die bewusste Verknüpfung von Präsenzphasen für kreative Kooperation mit digitaler Autonomie bei konzentrierter Einzelarbeit.",
+        "questions": [
+          {
+            "id": "c1-03-rd-i1",
+            "prompt": "Why did early surveys often report short-term productivity gains from remote work?",
+            "options": [
+              "Eliminated commutes and uninterrupted individual work initially boosted output.",
+              "Companies lengthened daily contractual working hours.",
+              "Wages were tied directly to webcam activity.",
+              "Firms closed all physical headquarters immediately."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Kurzfristige Erhebungen wiesen während der ersten Umstellungsphase häufig Effizienzgewinne aus, weil wegfallende Pendelzeiten und störungsfreies Arbeiten zu Hause die individuelle Ausbringung erhöhten.",
+            "explanation": "Saved commute time and quiet focus improved individual routine output at first."
+          },
+          {
+            "id": "c1-03-rd-i2",
+            "prompt": "Which functions suffer over time under permanent physical separation?",
+            "options": [
+              "Individual spreadsheet entry and invoicing",
+              "Spontaneous knowledge sharing, onboarding of junior staff, and serendipitous innovation",
+              "Payroll processing and tax compliance",
+              "Automated server maintenance"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Während routinisierte Einzeltätigkeiten im Homeoffice problemlos erledigt werden können, leiden spontaner Wissensaustausch, Einarbeitung jüngerer Kolleginnen und zufällige Innovationsimpulse unter dauerhafter räumlicher Trennung.",
+            "explanation": "Collaborative learning, mentoring, and unplanned creative exchange decline without shared presence."
+          },
+          {
+            "id": "c1-03-rd-i3",
+            "prompt": "Why do some firms still see stagnating productivity despite buying video tools?",
+            "options": [
+              "Because employees dislike flexible schedules",
+              "Because software licenses became unaffordable",
+              "Because they neglected investments in workflow automation and staff training",
+              "Because office rents tripled simultaneously"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Unternehmen, die in den vergangenen Jahren zwar in Videokonferenztechnik, kaum aber in automatisierte Arbeitsabläufe und Weiterbildung investiert haben, verzeichnen stagnierende Produktivitätskennzahlen.",
+            "explanation": "Mere communication hardware without deeper process and skill investments fails to lift productivity."
+          },
+          {
+            "id": "c1-03-rd-i4",
+            "prompt": "What workplace arrangement does the analysis endorse in its conclusion?",
+            "options": [
+              "A strict five-day return-to-office mandate",
+              "Full remote contracts across every industry",
+              "Replacing junior hires with external consultants",
+              "Combining in-person phases for creative collaboration with remote autonomy for focused tasks"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "sondern die bewusste Verknüpfung von Präsenzphasen für kreative Kooperation mit digitaler Autonomie bei konzentrierter Einzelarbeit.",
+            "explanation": "Intentional hybrid design pairs collaborative office time with focused independent remote work."
+          }
+        ],
+        "id": "c1-03-read-intermediate-1"
+      },
+      {
+        "id": "c1-03-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Arbeitsmarkt- und Produktivitätsanalyse — Teil 2 (Kurznachricht)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wirtschaft, Finanzmärkte & Zukunft der Arbeit\" üben wir heute wichtige Wörter: der Konjunkturzyklus, die Rendite, der Indikator, die Kennzahl. Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden. Außerdem sagt man oft: Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+        "questions": [
+          {
+            "id": "c1-03-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\"?",
+            "options": [
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.",
+            "explanation": "\"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\" means \"Investment decisions must be planned for the long term beyond the current economic cycle.\"."
+          },
+          {
+            "id": "c1-03-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+            "explanation": "The second sentence states: \"Rising key interest rates significantly alter the expected yield of risky corporate bonds.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-03-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Lesen · Arbeitsmarkt- und Produktivitätsanalyse — Teil 3 (Aushang / Hinweis)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Wichtige Information",
+        "passage": "Hinweis zu \"Wirtschaft, Finanzmärkte & Zukunft der Arbeit\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren. Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen. Wichtige Begriffe hierfür sind stagnieren und subventionieren und konjunkturell und zu Buche schlagen.",
+        "questions": [
+          {
+            "id": "c1-03-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "All appointments are canceled.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.",
+            "explanation": "\"Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.\" translates to \"Despite rising employment figures, overall economic productivity threatens to stagnate.\"."
+          },
+          {
+            "id": "c1-03-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.",
+            "explanation": "\"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\" means \"The state should subsidize green key technologies for a limited time instead of propping up outdated structures.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Makroökonomischer Fachartikel",
+        "title": "Geldpolitik im Zielkonflikt: Preisstabilität versus Transformationsfinanzierung",
+        "passage": "Zentralbanken sehen sich derzeit mit einer historisch seltenen Konstellation konfrontiert. Jahrzehntelang erlaubte niedrige Inflation eine expansive Geldpolitik, durch die sowohl Staatsanleihen als auch private Infrastrukturprojekte zu minimalen Zinsen finanziert werden konnten. Nachdem Energiepreisschocks und angespannte Arbeitsmärkte jedoch eine hartnäckige Teuerung ausgelöst hatten, hoben Notenbanken die Leitzinsen entschlossen an, um Inflationserwartungen wieder fest zu verankern. Diese restriktive Geldpolitik wirkt allerdings als zweischneidiges Schwert: Während sie spekulative Überhitzungen dämpft, verteuert sie gleichzeitig kapitalintensive Investitionen in Stromnetze, Bahnstrecken und Dekarbonisierung erheblich, die über Jahrzehnte abgeschrieben werden müssen. Ökonomen warnen vor einem politischen Dilemma, sollte die Finanzpolitik versuchen, jeden Zinseffekt durch neue Subventionen zu neutralisieren – denn damit heizte der Staat genau jene Nachfrage wieder an, die die Notenbank abzukühlen versucht. Auswege liegen wohl kaum in politischem Druck auf unabhängige Zentralbanken, sondern in gezielteren steuerlichen Anreizen sowie einer Entbürokratisierung privater Kapitalmobilisierung.",
+        "questions": [
+          {
+            "id": "c1-03-rd-h1",
+            "prompt": "Why could central banks previously sustain ultra-low interest rates for years?",
+            "options": [
+              "Low inflation allowed cheap financing of sovereign bonds and infrastructure.",
+              "Labor markets suffered from chronic oversupply of engineers.",
+              "Private banks refused to issue long-term mortgages.",
+              "Energy costs were fixed by international law."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Jahrzehntelang erlaubte niedrige Inflation eine expansive Geldpolitik, durch die sowohl Staatsanleihen als auch private Infrastrukturprojekte zu minimalen Zinsen finanziert werden konnten.",
+            "explanation": "Persisting low inflation previously enabled inexpensive public and private borrowing."
+          },
+          {
+            "id": "c1-03-rd-h2",
+            "prompt": "Why is restrictive monetary policy described as a double-edged sword?",
+            "options": [
+              "It raises exports while eliminating tax revenues.",
+              "It curbs speculative overheating yet sharply increases financing costs for long-term green infrastructure.",
+              "It lowers consumer prices only in the agricultural sector.",
+              "It forces central banks to print more currency."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Während sie spekulative Überhitzungen dämpft, verteuert sie gleichzeitig kapitalintensive Investitionen in Stromnetze, Bahnstrecken und Dekarbonisierung erheblich",
+            "explanation": "Higher interest rates cool inflation but hit capital-intensive transition projects with long payback periods."
+          },
+          {
+            "id": "c1-03-rd-h3",
+            "prompt": "What risk arises if governments offset every interest rate hike with broad subsidies?",
+            "options": [
+              "Commercial banks stop accepting private deposits.",
+              "Energy grids immediately shut down.",
+              "Fiscal stimulus reignites the very demand inflation the central bank aims to cool.",
+              "Corporate bond yields drop below zero automatically."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "sollte die Finanzpolitik versuchen, jeden Zinseffekt durch neue Subventionen zu neutralisieren – denn damit heizte der Staat genau jene Nachfrage wieder an, die die Notenbank abzukühlen versucht.",
+            "explanation": "Undoing monetary tightening via fiscal subsidies works at cross-purposes with inflation control."
+          },
+          {
+            "id": "c1-03-rd-h4",
+            "prompt": "What approach does the author recommend instead of pressuring central banks?",
+            "options": [
+              "Abolishing central bank independence during recessions",
+              "Nationalizing all commercial construction lenders",
+              "Suspending railway and grid upgrades for ten years",
+              "Targeted tax incentives and cutting red tape to mobilize private capital"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Auswege liegen wohl kaum in politischem Druck auf unabhängige Zentralbanken, sondern in gezielteren steuerlichen Anreizen sowie einer Entbürokratisierung privater Kapitalmobilisierung.",
+            "explanation": "Targeted fiscal incentives and streamlined private capital deployment preserve price-stability mandates."
+          }
+        ],
+        "id": "c1-03-read-hard-1"
+      },
+      {
+        "id": "c1-03-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Makroökonomischer Fachartikel — Teil 2 (Kurznachricht)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Wirtschaft, Finanzmärkte & Zukunft der Arbeit\" üben wir heute wichtige Wörter: der Konjunkturzyklus, die Rendite, der Indikator, die Kennzahl. Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden. Außerdem sagt man oft: Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+        "questions": [
+          {
+            "id": "c1-03-read-hard-2-q1",
+            "prompt": "Which statement matches \"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\"?",
+            "options": [
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.",
+            "explanation": "\"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\" means \"Investment decisions must be planned for the long term beyond the current economic cycle.\"."
+          },
+          {
+            "id": "c1-03-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+            "explanation": "The second sentence states: \"Rising key interest rates significantly alter the expected yield of risky corporate bonds.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-03-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Lesen · Makroökonomischer Fachartikel — Teil 3 (Aushang / Hinweis)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Wichtige Information",
+        "passage": "Hinweis zu \"Wirtschaft, Finanzmärkte & Zukunft der Arbeit\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren. Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen. Wichtige Begriffe hierfür sind stagnieren und subventionieren und konjunkturell und zu Buche schlagen.",
+        "questions": [
+          {
+            "id": "c1-03-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "All appointments are canceled.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.",
+            "explanation": "\"Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.\" translates to \"Despite rising employment figures, overall economic productivity threatens to stagnate.\"."
+          },
+          {
+            "id": "c1-03-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.",
+            "explanation": "\"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\" means \"The state should subsidize green key technologies for a limited time instead of propping up outdated structures.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Finanzpodcast",
+        "title": "Zinswende und Investitionszurückhaltung im Mittelstand",
+        "contextEn": "Host Jana Krüger speaks with capital-markets analyst Markus Lehner about recent quarterly investment data.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Jana Krüger",
+            "gender": "female",
+            "lineDe": "Herr Lehner, die gestern veröffentlichten Kennzahlen zeigen einen Rückgang der privaten Ausrüstungsinvestitionen um drei Prozentpunkte. Überrascht Sie dieser Knick?",
+            "lineEn": "Mr. Lehner, the metrics published yesterday show a decline in private equipment investment of three percentage points. Does this dip surprise you?"
+          },
+          {
+            "speaker": "Markus Lehner",
+            "gender": "male",
+            "lineDe": "Kaum, Frau Krüger. Nach der raschen Zinswende schlagen teurere Unternehmenskredite nun mit voller Verzögerung in den Investitionsbudgets zu Buche.",
+            "lineEn": "Hardly, Ms. Krüger. After the rapid rate turnaround, more expensive corporate loans are now hitting investment budgets with full lag."
+          },
+          {
+            "speaker": "Jana Krüger",
+            "gender": "female",
+            "lineDe": "Sind denn alle Branchen gleichermaßen von dieser Zurückhaltung betroffen?",
+            "lineEn": "Are all sectors equally affected by this restraint?"
+          },
+          {
+            "speaker": "Markus Lehner",
+            "gender": "male",
+            "lineDe": "Nein, im Wohnungsbau stagniert das Neugeschäft fast völlig, während die seit Monaten laufende Digitalisierung von Logistikzentren weiterhin ordentliche Renditen verspricht.",
+            "lineEn": "No, in residential construction new business is almost completely stagnating, whereas the months-long digitization of logistics centers continues to promise decent returns."
+          },
+          {
+            "speaker": "Jana Krüger",
+            "gender": "female",
+            "lineDe": "Es verschiebt sich also weniger die Bereitschaft zur Modernisierung überhaupt, sondern vielmehr der Fokus auf Projekte mit schneller Amortisation.",
+            "lineEn": "So it is less the willingness to modernize as such that is shifting, and rather the focus onto projects with rapid payback."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-ls-e1",
+            "prompt": "What statistical change did the newly released metrics indicate?",
+            "options": [
+              "Private equipment investment dropped by three percentage points.",
+              "Consumer wages increased by three percent.",
+              "Logistics investments fell to zero.",
+              "Residential construction grew by twelve percent."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "die gestern veröffentlichten Kennzahlen zeigen einen Rückgang der privaten Ausrüstungsinvestitionen um drei Prozentpunkte.",
+            "explanation": "Jana Krüger cites a three-percentage-point drop in equipment investment."
+          },
+          {
+            "id": "c1-03-ls-e2",
+            "prompt": "Why is Markus Lehner unsurprised by this drop?",
+            "options": [
+              "Because tax authorities delayed quarterly filings",
+              "Because costlier corporate loans after rate hikes now hit budgets with a lag",
+              "Because logistics firms stopped ordering trucks",
+              "Because interest rates fell below historical lows"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Nach der raschen Zinswende schlagen teurere Unternehmenskredite nun mit voller Verzögerung in den Investitionsbudgets zu Buche.",
+            "explanation": "Monetary tightening reaches corporate capital budgets with a delay."
+          },
+          {
+            "id": "c1-03-ls-e3",
+            "prompt": "Which contrast between sectors does Lehner highlight?",
+            "options": [
+              "Logistics is stagnating while residential housing booms.",
+              "Both sectors stopped hiring skilled engineers.",
+              "Residential building stagnates, while logistics digitization still offers solid returns.",
+              "Only public rail operators receive corporate loans."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im Wohnungsbau stagniert das Neugeschäft fast völlig, während die seit Monaten laufende Digitalisierung von Logistikzentren weiterhin ordentliche Renditen verspricht.",
+            "explanation": "Higher borrowing costs freeze housing construction while logistics automation remains profitable."
+          },
+          {
+            "id": "c1-03-ls-e4",
+            "prompt": "How does Jana Krüger summarize the corporate investment shift?",
+            "options": [
+              "Firms are abandoning digital modernization altogether.",
+              "Banks no longer assess payback horizons.",
+              "Long-term housing projects outperform software.",
+              "Firms are favoring modernization projects that pay back quickly."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "sondern vielmehr der Fokus auf Projekte mit schneller Amortisation.",
+            "explanation": "Capital moves selectively toward fast-payback efficiency upgrades."
+          }
+        ],
+        "id": "c1-03-listen-easy-1"
+      },
+      {
+        "id": "c1-03-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Finanzpodcast — Teil 2 (Gespräch)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Macroeconomics, Finance & Future of Work.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.",
+            "lineEn": "Investment decisions must be planned for the long term beyond the current economic cycle."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+            "lineEn": "Rising key interest rates significantly alter the expected yield of risky corporate bonds."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\"."
+          },
+          {
+            "id": "c1-03-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-03-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Hören · Finanzpodcast — Teil 3 (Ansage / Nachricht)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Sprachnachricht",
+        "contextEn": "Short audio message on Macroeconomics, Finance & Future of Work.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.",
+            "lineEn": "Despite rising employment figures, overall economic productivity threatens to stagnate."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.",
+            "lineEn": "The state should subsidize green key technologies for a limited time instead of propping up outdated structures."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "The museum opens at midnight.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.\"."
+          },
+          {
+            "id": "c1-03-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "No food is allowed.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Wirtschaftsforum",
+        "title": "Nachhaltigkeitsberichte: Wettbewerbsvorteil oder Überforderung?",
+        "contextEn": "Moderator Tobias Graf discusses European ESG reporting obligations with sustainability auditor Dr. Clara Sommer and mid-sized manufacturer Frank Möller.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Tobias Graf",
+            "gender": "male",
+            "lineDe": "Herr Möller, Ihr Maschinenbaubetrieb beschäftigt dreihundert Mitarbeitende. Warum kritisieren Sie die neuen ESG-Berichtspflichten so scharf?",
+            "lineEn": "Mr. Möller, your mechanical engineering firm employs three hundred people. Why do you criticize the new ESG reporting obligations so sharply?"
+          },
+          {
+            "speaker": "Frank Möller",
+            "gender": "male",
+            "lineDe": "Nicht die Ziele stören mich, sondern der enorme Erhebungsaufwand. Wenn selbst unsere Hausbank von uns Hunderte Detaildaten verlangt, bindet das Ingenieure in Excel-Tabellen.",
+            "lineEn": "It is not the goals that bother me, but the enormous data-collection effort. When even our principal bank demands hundreds of detailed figures from us, that ties up engineers in spreadsheets."
+          },
+          {
+            "speaker": "Dr. Clara Sommer",
+            "gender": "female",
+            "lineDe": "Den Frust über uneinheitliche Fragebögen verstehe ich vollkommen. Andererseits zeigen unsere Analysen, dass dokumentierte Einsparziele mittelständischen Firmen oft günstigere Kreditkonditionen sichern.",
+            "lineEn": "I completely understand the frustration over inconsistent questionnaires. On the other hand, our analyses show that documented reduction targets often secure better loan terms for mid-sized firms."
+          },
+          {
+            "speaker": "Frank Möller",
+            "gender": "male",
+            "lineDe": "Das gilt vielleicht für Großserien, aber bei Einzelanfertigungen variiert jeder Auftrag. Eine pauschale Kennzahl verfehlt da die betriebliche Realität.",
+            "lineEn": "That may apply to mass production, yet in custom manufacturing every order varies. A blanket metric misses operational reality there."
+          },
+          {
+            "speaker": "Tobias Graf",
+            "gender": "male",
+            "lineDe": "Wie ließe sich dieser Konflikt zwischen Vergleichbarkeit und Praxistauglichkeit entschärfen, Frau Dr. Sommer?",
+            "lineEn": "How could this conflict between comparability and practicality be defused, Dr. Sommer?"
+          },
+          {
+            "speaker": "Dr. Clara Sommer",
+            "gender": "female",
+            "lineDe": "Durch einen einheitlichen digitalen Kerndatensatz für Banken und Behörden – sodass Unternehmen Werte nur einmal erfassen und nicht mehrfach umrechnen müssen.",
+            "lineEn": "Through a uniform digital core data set for banks and authorities—so companies only record figures once instead of converting them repeatedly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-ls-i1",
+            "prompt": "What specifically bothers Frank Möller about ESG rules?",
+            "options": [
+              "Heavy data-collection requirements pulling engineers into administrative spreadsheets",
+              "The environmental goals themselves",
+              "Lack of demand for German machinery abroad",
+              "Low wages for sustainability auditors"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nicht die Ziele stören mich, sondern der enorme Erhebungsaufwand. Wenn selbst unsere Hausbank von uns Hunderte Detaildaten verlangt, bindet das Ingenieure in Excel-Tabellen.",
+            "explanation": "He supports the climate goals but objects to redundant administrative data demands."
+          },
+          {
+            "id": "c1-03-ls-i2",
+            "prompt": "What financial advantage does Dr. Sommer attribute to verified ESG targets?",
+            "options": [
+              "Automatic exemption from corporate income tax",
+              "Often more favorable credit terms from lenders",
+              "Guaranteed state bailouts during downturns",
+              "Higher short-term export tariffs"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass dokumentierte Einsparziele mittelständischen Firmen oft günstigere Kreditkonditionen sichern.",
+            "explanation": "Clear emissions documentation can lower financing spreads."
+          },
+          {
+            "id": "c1-03-ls-i3",
+            "prompt": "Why does Möller question blanket sustainability indicators for his company?",
+            "options": [
+              "His factory already runs on zero electricity.",
+              "Customers never ask about energy efficiency.",
+              "Custom single-unit manufacturing varies widely from order to order.",
+              "Banks refuse to read PDF sustainability reports."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bei Einzelanfertigungen variiert jeder Auftrag. Eine pauschale Kennzahl verfehlt da die betriebliche Realität.",
+            "explanation": "Bespoke engineering projects cannot easily be reduced to mass-production benchmarks."
+          },
+          {
+            "id": "c1-03-ls-i4",
+            "prompt": "What practical solution does Dr. Sommer propose?",
+            "options": [
+              "Eliminating bank sustainability checks for ten years",
+              "Hiring external consultants for every small order",
+              "Replacing digital filings with annual interviews",
+              "A single standardized digital core data set shared across banks and regulators"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "Durch einen einheitlichen digitalen Kerndatensatz für Banken und Behörden – sodass Unternehmen Werte nur einmal erfassen und nicht mehrfach umrechnen müssen.",
+            "explanation": "'Once-only' standardized digital metrics avoid repetitive recalculation."
+          }
+        ],
+        "id": "c1-03-listen-intermediate-1"
+      },
+      {
+        "id": "c1-03-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Wirtschaftsforum — Teil 2 (Gespräch)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Macroeconomics, Finance & Future of Work.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.",
+            "lineEn": "Investment decisions must be planned for the long term beyond the current economic cycle."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+            "lineEn": "Rising key interest rates significantly alter the expected yield of risky corporate bonds."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\"."
+          },
+          {
+            "id": "c1-03-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-03-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Hören · Wirtschaftsforum — Teil 3 (Ansage / Nachricht)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Sprachnachricht",
+        "contextEn": "Short audio message on Macroeconomics, Finance & Future of Work.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.",
+            "lineEn": "Despite rising employment figures, overall economic productivity threatens to stagnate."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.",
+            "lineEn": "The state should subsidize green key technologies for a limited time instead of propping up outdated structures."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "The museum opens at midnight.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.\"."
+          },
+          {
+            "id": "c1-03-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "No food is allowed.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Volkswirtschaftliche Vorlesung",
+        "title": "Demografische Verknappung, Lohnentwicklung und Produktivität",
+        "contextEn": "Prof. Dr. Matthias Arnold discusses with doctoral researcher Elena Kraus how demographic shrinkage reshapes labor bargaining and capital investment.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Prof. Dr. Matthias Arnold",
+            "gender": "male",
+            "lineDe": "Frau Kraus, häufig wird befürchtet, dass steigende Tariflöhne bei schrumpfender Erwerbsbevölkerung unweigerlich eine Lohn-Preis-Spirale auslösen. Teilen Sie diese Diagnose?",
+            "lineEn": "Ms. Kraus, it is often feared that rising collective wages amid a shrinking workforce will inevitably trigger a wage-price spiral. Do you share this diagnosis?"
+          },
+          {
+            "speaker": "Elena Kraus",
+            "gender": "female",
+            "lineDe": "So pauschal lässt sich das empirisch kaum halten. Entscheidend ist, ob höhere Lohnkosten durch Investitionen in arbeitssparende Automatisierung aufgefangen werden.",
+            "lineEn": "In such sweeping terms, that can hardly be upheld empirically. What matters is whether higher labor costs are absorbed by investments in labor-saving automation."
+          },
+          {
+            "speaker": "Prof. Dr. Matthias Arnold",
+            "gender": "male",
+            "lineDe": "Sie meinen also, Arbeitskräfteknappheit könnte – historisch betrachtet – sogar ein produktivitätssteigernder Treiber gewesen sein?",
+            "lineEn": "You mean, then, that labor scarcity could—historically speaking—even have been a productivity-boosting driver?"
+          },
+          {
+            "speaker": "Elena Kraus",
+            "gender": "female",
+            "lineDe": "Durchaus. Solange Arbeitskraft billig verfügbar schien, unterblieben mancherorts überfällige Prozessreformen. Verknappte Arbeitsmärkte zwingen Betriebe nun zur Modernisierung.",
+            "lineEn": "Indeed. As long as labor seemed cheaply available, overdue process reforms were omitted in some places. Tight labor markets now force businesses to modernize."
+          },
+          {
+            "speaker": "Prof. Dr. Matthias Arnold",
+            "gender": "male",
+            "lineDe": "Gilt das allerdings auch für personenbezogene Dienstleistungen wie Pflege oder Bildung, wo Automatisierung engere Grenzen hat?",
+            "lineEn": "Does that also apply, however, to personal services like care or education, where automation faces narrower limits?"
+          },
+          {
+            "speaker": "Elena Kraus",
+            "gender": "female",
+            "lineDe": "Dort stoßen technische Einsparungen rasch an Grenzen – weshalb dort steigende relative Preise unvermeidlich erscheinen und umso stärkere Produktivitätsgewinne in der Industrie nötig sind.",
+            "lineEn": "There, technical savings quickly hit limits—which is why rising relative prices appear inevitable there, making all the stronger productivity gains in industry necessary."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-ls-h1",
+            "prompt": "Why does Elena Kraus reject an automatic link between higher wages and a wage-price spiral?",
+            "options": [
+              "Because investments in labor-saving automation can offset higher wage bills.",
+              "Because unions never negotiate wages during demographic decline.",
+              "Because corporate profits always absorb 100% of wage increases.",
+              "Because consumer prices depend solely on exchange rates."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Entscheidend ist, ob höhere Lohnkosten durch Investitionen in arbeitssparende Automatisierung aufgefangen werden.",
+            "explanation": "Productivity-enhancing automation keeps unit labor costs in check."
+          },
+          {
+            "id": "c1-03-ls-h2",
+            "prompt": "How can labor scarcity indirectly promote modernization according to Kraus?",
+            "options": [
+              "By forcing firms to cut R&D budgets",
+              "By removing the incentive to postpone overdue process reforms when labor was cheap",
+              "By eliminating vocational training programs",
+              "By lowering interest rates automatically"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Solange Arbeitskraft billig verfügbar schien, unterblieben mancherorts überfällige Prozessreformen. Verknappte Arbeitsmärkte zwingen Betriebe nun zur Modernisierung.",
+            "explanation": "Scarce labor pushes companies to invest in efficiency upgrades they had deferred."
+          },
+          {
+            "id": "c1-03-ls-h3",
+            "prompt": "Which nuance does Prof. Arnold introduce regarding care and education?",
+            "options": [
+              "They can be fully outsourced abroad.",
+              "They employ almost no skilled personnel.",
+              "They face stricter technical limits on automation.",
+              "They show higher profit margins than manufacturing."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Gilt das allerdings auch für personenbezogene Dienstleistungen wie Pflege oder Bildung, wo Automatisierung engere Grenzen hat?",
+            "explanation": "Personal human-contact services resist pure labor-saving automation (Baumol's cost disease)."
+          },
+          {
+            "id": "c1-03-ls-h4",
+            "prompt": "What macroeconomic implication does Kraus draw for personal services?",
+            "options": [
+              "Public budgets should cut care funding.",
+              "Schools must replace teachers with algorithms.",
+              "Industrial productivity gains have no effect on public budgets.",
+              "Rising relative prices in care/education require even stronger productivity gains in industry."
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "weshalb dort steigende relative Preise unvermeidlich erscheinen und umso stärkere Produktivitätsgewinne in der Industrie nötig sind.",
+            "explanation": "Industrial productivity growth must help finance rising relative costs in non-automatable services."
+          }
+        ],
+        "id": "c1-03-listen-hard-1"
+      },
+      {
+        "id": "c1-03-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Volkswirtschaftliche Vorlesung — Teil 2 (Gespräch)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Kurzes Gespräch",
+        "contextEn": "Short Goethe C1 dialogue practicing Macroeconomics, Finance & Future of Work.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.",
+            "lineEn": "Investment decisions must be planned for the long term beyond the current economic cycle."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+            "lineEn": "Rising key interest rates significantly alter the expected yield of risky corporate bonds."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Investitionsentscheidungen müssen über den aktuellen Konjunkturzyklus hinaus langfristig geplant werden.\"."
+          },
+          {
+            "id": "c1-03-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "Rising key interest rates significantly alter the expected yield of risky corporate bonds.",
+              "Investment decisions must be planned for the long term beyond the current economic cycle.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.\"."
+          }
+        ]
+      },
+      {
+        "id": "c1-03-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Hören · Volkswirtschaftliche Vorlesung — Teil 3 (Ansage / Nachricht)",
+        "title": "Wirtschaft, Finanzmärkte & Zukunft der Arbeit: Sprachnachricht",
+        "contextEn": "Short audio message on Macroeconomics, Finance & Future of Work.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.",
+            "lineEn": "Despite rising employment figures, overall economic productivity threatens to stagnate."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.",
+            "lineEn": "The state should subsidize green key technologies for a limited time instead of propping up outdated structures."
+          }
+        ],
+        "questions": [
+          {
+            "id": "c1-03-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "The museum opens at midnight.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Trotz steigender Beschäftigungszahlen droht die gesamtwirtschaftliche Produktivität zu stagnieren.\"."
+          },
+          {
+            "id": "c1-03-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "Despite rising employment figures, overall economic productivity threatens to stagnate.",
+              "No food is allowed.",
+              "The state should subsidize green key technologies for a limited time instead of propping up outdated structures.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Der Staat sollte grüne Schlüsseltechnologien zeitlich befristet subventionieren, statt veraltete Strukturen zu stützen.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Grafikauswertung & Kommentar",
+        "scenarioEn": "Interpret statistical trends on hybrid work vs office collaboration and write a balanced corporate recommendation.",
+        "promptDe": "Aus einer Branchenerhebung geht hervor, dass der Anteil rein mobiler Arbeitsplätze im Jahresvergleich um vier Prozentpunkte auf 18 Prozent gesunken ist, während hybride Modelle (zwei bis drei Bürotage) auf 56 Prozent stiegen. Erläutern Sie diesen Trend und bewerten Sie Vor- und Nachteile hybrider Arbeitsmodelle.",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-e-p1",
+            "labelEn": "Summarize the statistical shift accurately",
+            "keywordsDe": [
+              "prozentpunkte",
+              "prozent",
+              "gesunken",
+              "gestiegen",
+              "anteil"
+            ]
+          },
+          {
+            "id": "c1-03-wr-e-p2",
+            "labelEn": "Explain advantages of remote vs office phases",
+            "keywordsDe": [
+              "pendelzeit",
+              "wissensaustausch",
+              "einzelarbeit",
+              "einarbeitung"
+            ]
+          },
+          {
+            "id": "c1-03-wr-e-p3",
+            "labelEn": "Evaluate long-term productivity & leadership requirements",
+            "keywordsDe": [
+              "produktivität",
+              "präsenz",
+              "kooperation",
+              "führung"
+            ]
+          }
+        ],
+        "minWords": 120,
+        "maxWords": 195,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "allerdings",
+          "folglich"
+        ],
+        "modelAnswerDe": "Die vorliegenden Erhebungsdaten dokumentieren eine klare Konsolidierung der betrieblichen Arbeitsorganisation nach den jüngsten Umstellungsjahren. Während der Anteil ausschließlich mobil arbeitender Beschäftigter um vier Prozentpunkte auf 18 Prozent sank, verzeichneten strukturierte Hybridmodelle mit zwei bis drei Präsenztagen einen deutlichen Zuwachs auf 56 Prozent. Demgegenüber verlieren sowohl starre Vollzeit-Präsenzpflichten als auch völlige räumliche Entgrenzung spürbar an Boden. Dieser Trend spiegelt die praxisnahe Erkenntnis wider, dass konzentrierte Einzelarbeit ohne lange Pendelzeiten zu Hause oft effizienter gelingt, jedoch spontaner Wissensaustausch und die systematische Einarbeitung jüngerer Fachkräfte unter dauerhafter Abwesenheit leiden. Allerdings steigt die Produktivität nicht allein durch neue Büroregeln, sondern nur dann, wenn Betriebe gemeinsame Präsenzphasen gezielt für kreative Kooperation nutzen und Führungskräfte klare Arbeitsergebnisse statt bloßer Anwesenheit bewerten. Folglich bietet ein bewusst gestaltetes Hybridmodell den tragfähigsten Kompromiss zwischen individueller Zeitsouveränität und unternehmerischer Innovationskraft.",
+        "id": "c1-03-write-easy-1"
+      },
+      {
+        "id": "c1-03-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Grafikauswertung & Kommentar — Aufgabe 2",
+        "scenarioEn": "Interpret statistical trends on hybrid work vs office collaboration and write a balanced corporate recommendation. (Variation 2: include \"return on investment, yield\")",
+        "promptDe": "Aus einer Branchenerhebung geht hervor, dass der Anteil rein mobiler Arbeitsplätze im Jahresvergleich um vier Prozentpunkte auf 18 Prozent gesunken ist, während hybride Modelle (zwei bis drei Bürotage) auf 56 Prozent stiegen. Erläutern Sie diesen Trend und bewerten Sie Vor- und Nachteile hybrider Arbeitsmodelle.\nZusatzpunkt: Verwenden Sie das Wort \"Rendite\" (return on investment, yield).",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-e-p1",
+            "labelEn": "Summarize the statistical shift accurately",
+            "keywordsDe": [
+              "prozentpunkte",
+              "prozent",
+              "gesunken",
+              "gestiegen",
+              "anteil"
+            ]
+          },
+          {
+            "id": "c1-03-wr-e-p2",
+            "labelEn": "Explain advantages of remote vs office phases",
+            "keywordsDe": [
+              "pendelzeit",
+              "wissensaustausch",
+              "einzelarbeit",
+              "einarbeitung"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Rendite\" (return on investment, yield) in context",
+            "keywordsDe": [
+              "rendite",
+              "prozentpunkte",
+              "prozent",
+              "gesunken",
+              "gestiegen",
+              "anteil"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "allerdings",
+          "folglich"
+        ],
+        "modelAnswerDe": "Die vorliegenden Erhebungsdaten dokumentieren eine klare Konsolidierung der betrieblichen Arbeitsorganisation nach den jüngsten Umstellungsjahren. Während der Anteil ausschließlich mobil arbeitender Beschäftigter um vier Prozentpunkte auf 18 Prozent sank, verzeichneten strukturierte Hybridmodelle mit zwei bis drei Präsenztagen einen deutlichen Zuwachs auf 56 Prozent. Demgegenüber verlieren sowohl starre Vollzeit-Präsenzpflichten als auch völlige räumliche Entgrenzung spürbar an Boden. Dieser Trend spiegelt die praxisnahe Erkenntnis wider, dass konzentrierte Einzelarbeit ohne lange Pendelzeiten zu Hause oft effizienter gelingt, jedoch spontaner Wissensaustausch und die systematische Einarbeitung jüngerer Fachkräfte unter dauerhafter Abwesenheit leiden. Allerdings steigt die Produktivität nicht allein durch neue Büroregeln, sondern nur dann, wenn Betriebe gemeinsame Präsenzphasen gezielt für kreative Kooperation nutzen und Führungskräfte klare Arbeitsergebnisse statt bloßer Anwesenheit bewerten. Folglich bietet ein bewusst gestaltetes Hybridmodell den tragfähigsten Kompromiss zwischen individueller Zeitsouveränität und unternehmerischer Innovationskraft. Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich."
+      },
+      {
+        "id": "c1-03-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Schreiben · Grafikauswertung & Kommentar — Aufgabe 3",
+        "scenarioEn": "Interpret statistical trends on hybrid work vs office collaboration and write a balanced corporate recommendation. (Variation 3: include \"economic indicator\")",
+        "promptDe": "Aus einer Branchenerhebung geht hervor, dass der Anteil rein mobiler Arbeitsplätze im Jahresvergleich um vier Prozentpunkte auf 18 Prozent gesunken ist, während hybride Modelle (zwei bis drei Bürotage) auf 56 Prozent stiegen. Erläutern Sie diesen Trend und bewerten Sie Vor- und Nachteile hybrider Arbeitsmodelle.\nZusatzpunkt: Verwenden Sie das Wort \"Indikator\" (economic indicator).",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-e-p1",
+            "labelEn": "Summarize the statistical shift accurately",
+            "keywordsDe": [
+              "prozentpunkte",
+              "prozent",
+              "gesunken",
+              "gestiegen",
+              "anteil"
+            ]
+          },
+          {
+            "id": "c1-03-wr-e-p2",
+            "labelEn": "Explain advantages of remote vs office phases",
+            "keywordsDe": [
+              "pendelzeit",
+              "wissensaustausch",
+              "einzelarbeit",
+              "einarbeitung"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Indikator\" (economic indicator) in context",
+            "keywordsDe": [
+              "indikator",
+              "prozentpunkte",
+              "prozent",
+              "gesunken",
+              "gestiegen",
+              "anteil"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 220,
+        "targetConnectors": [
+          "während",
+          "demgegenüber",
+          "allerdings",
+          "folglich"
+        ],
+        "modelAnswerDe": "Die vorliegenden Erhebungsdaten dokumentieren eine klare Konsolidierung der betrieblichen Arbeitsorganisation nach den jüngsten Umstellungsjahren. Während der Anteil ausschließlich mobil arbeitender Beschäftigter um vier Prozentpunkte auf 18 Prozent sank, verzeichneten strukturierte Hybridmodelle mit zwei bis drei Präsenztagen einen deutlichen Zuwachs auf 56 Prozent. Demgegenüber verlieren sowohl starre Vollzeit-Präsenzpflichten als auch völlige räumliche Entgrenzung spürbar an Boden. Dieser Trend spiegelt die praxisnahe Erkenntnis wider, dass konzentrierte Einzelarbeit ohne lange Pendelzeiten zu Hause oft effizienter gelingt, jedoch spontaner Wissensaustausch und die systematische Einarbeitung jüngerer Fachkräfte unter dauerhafter Abwesenheit leiden. Allerdings steigt die Produktivität nicht allein durch neue Büroregeln, sondern nur dann, wenn Betriebe gemeinsame Präsenzphasen gezielt für kreative Kooperation nutzen und Führungskräfte klare Arbeitsergebnisse statt bloßer Anwesenheit bewerten. Folglich bietet ein bewusst gestaltetes Hybridmodell den tragfähigsten Kompromiss zwischen individueller Zeitsouveränität und unternehmerischer Innovationskraft. Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Analytischer Bericht",
+        "scenarioEn": "Write an analytical C1 essay assessing mandatory ESG sustainability reporting for mid-sized European businesses.",
+        "promptDe": "Verbindliche ESG-Berichtspflichten sollen Investitionen in nachhaltige Wirtschaftsweisen lenken, werden vom Mittelstand jedoch häufig als bürokratische Überlastung kritisiert. Wägen Sie beide Positionen ab und skizzieren Sie praxisnahe Entlastungen.",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-i-p1",
+            "labelEn": "Explain investor rationale & anti-greenwashing purpose",
+            "keywordsDe": [
+              "esg",
+              "kennzahlen",
+              "greenwashing",
+              "rendite",
+              "anleger"
+            ]
+          },
+          {
+            "id": "c1-03-wr-i-p2",
+            "labelEn": "Detail administrative burdens on mid-sized suppliers",
+            "keywordsDe": [
+              "mittelstand",
+              "bürokratie",
+              "zulieferer",
+              "verwaltungskosten",
+              "aufwand"
+            ]
+          },
+          {
+            "id": "c1-03-wr-i-p3",
+            "labelEn": "Propose unified digital core metrics",
+            "keywordsDe": [
+              "standardisiert",
+              "digital",
+              "kerndatensatz",
+              "schlank"
+            ]
+          }
+        ],
+        "minWords": 145,
+        "maxWords": 225,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "gleichwohl",
+          "infolgedessen"
+        ],
+        "modelAnswerDe": "Die Einführung europaweiter ESG-Berichtspflichten markiert einen tiefgreifenden institutionellen Wandel auf den internationalen Finanzmärkten. Einerseits benötigen Geschäftsbanken und institutionelle Anleger belastbare, nachprüfbare und vergleichbare ökologische Kennzahlen, um seriöse Klimastrategien vom bloßen Greenwashing zu trennen und langfristige Rendite- sowie finanzielle Übergangsrisiken verlässlich einzupreisen. Andererseits schlägt der erhebliche Erhebungsaufwand gerade im gewerblichen Mittelstand spürbar negativ zu Buche: Kleinere industrielle Zulieferer verfügen meist über keine eigenen Compliance-Abteilungen und müssen oft widersprüchliche Fragebögen für verschiedene Kreditinstitute und Großkunden gleichzeitig ausfüllen, was erhebliche Verwaltungskosten verursacht und dringend benötigtes technisches Fachpersonal bindet. Gleichwohl wäre eine Rückkehr zu bloß unverbindlichen Absichtserklärungen wirtschaftspolitisch verfehlt, da nachhaltige Transformation ohne geprüfte Transparenz kaum Vertrauen gewinnt. Infolgedessen sollte der Gesetzgeber die Nachweispflichten konsequent verschlanken: Ein einmalig erfasster, standardisierter digitaler Kerndatensatz, auf den Finanzinstitute wie Aufsichtsbehörden gleichermaßen zugreifen dürfen, würde den bürokratischen Aufwand spürbar senken, ohne ehrgeizige ökologische Leitziele zu verwässern.",
+        "id": "c1-03-write-intermediate-1"
+      },
+      {
+        "id": "c1-03-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Analytischer Bericht — Aufgabe 2",
+        "scenarioEn": "Write an analytical C1 essay assessing mandatory ESG sustainability reporting for mid-sized European businesses. (Variation 2: include \"return on investment, yield\")",
+        "promptDe": "Verbindliche ESG-Berichtspflichten sollen Investitionen in nachhaltige Wirtschaftsweisen lenken, werden vom Mittelstand jedoch häufig als bürokratische Überlastung kritisiert. Wägen Sie beide Positionen ab und skizzieren Sie praxisnahe Entlastungen.\nZusatzpunkt: Verwenden Sie das Wort \"Rendite\" (return on investment, yield).",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-i-p1",
+            "labelEn": "Explain investor rationale & anti-greenwashing purpose",
+            "keywordsDe": [
+              "esg",
+              "kennzahlen",
+              "greenwashing",
+              "rendite",
+              "anleger"
+            ]
+          },
+          {
+            "id": "c1-03-wr-i-p2",
+            "labelEn": "Detail administrative burdens on mid-sized suppliers",
+            "keywordsDe": [
+              "mittelstand",
+              "bürokratie",
+              "zulieferer",
+              "verwaltungskosten",
+              "aufwand"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Rendite\" (return on investment, yield) in context",
+            "keywordsDe": [
+              "rendite",
+              "esg",
+              "kennzahlen",
+              "greenwashing",
+              "rendite",
+              "anleger"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "gleichwohl",
+          "infolgedessen"
+        ],
+        "modelAnswerDe": "Die Einführung europaweiter ESG-Berichtspflichten markiert einen tiefgreifenden institutionellen Wandel auf den internationalen Finanzmärkten. Einerseits benötigen Geschäftsbanken und institutionelle Anleger belastbare, nachprüfbare und vergleichbare ökologische Kennzahlen, um seriöse Klimastrategien vom bloßen Greenwashing zu trennen und langfristige Rendite- sowie finanzielle Übergangsrisiken verlässlich einzupreisen. Andererseits schlägt der erhebliche Erhebungsaufwand gerade im gewerblichen Mittelstand spürbar negativ zu Buche: Kleinere industrielle Zulieferer verfügen meist über keine eigenen Compliance-Abteilungen und müssen oft widersprüchliche Fragebögen für verschiedene Kreditinstitute und Großkunden gleichzeitig ausfüllen, was erhebliche Verwaltungskosten verursacht und dringend benötigtes technisches Fachpersonal bindet. Gleichwohl wäre eine Rückkehr zu bloß unverbindlichen Absichtserklärungen wirtschaftspolitisch verfehlt, da nachhaltige Transformation ohne geprüfte Transparenz kaum Vertrauen gewinnt. Infolgedessen sollte der Gesetzgeber die Nachweispflichten konsequent verschlanken: Ein einmalig erfasster, standardisierter digitaler Kerndatensatz, auf den Finanzinstitute wie Aufsichtsbehörden gleichermaßen zugreifen dürfen, würde den bürokratischen Aufwand spürbar senken, ohne ehrgeizige ökologische Leitziele zu verwässern. Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich."
+      },
+      {
+        "id": "c1-03-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Schreiben · Analytischer Bericht — Aufgabe 3",
+        "scenarioEn": "Write an analytical C1 essay assessing mandatory ESG sustainability reporting for mid-sized European businesses. (Variation 3: include \"economic indicator\")",
+        "promptDe": "Verbindliche ESG-Berichtspflichten sollen Investitionen in nachhaltige Wirtschaftsweisen lenken, werden vom Mittelstand jedoch häufig als bürokratische Überlastung kritisiert. Wägen Sie beide Positionen ab und skizzieren Sie praxisnahe Entlastungen.\nZusatzpunkt: Verwenden Sie das Wort \"Indikator\" (economic indicator).",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-i-p1",
+            "labelEn": "Explain investor rationale & anti-greenwashing purpose",
+            "keywordsDe": [
+              "esg",
+              "kennzahlen",
+              "greenwashing",
+              "rendite",
+              "anleger"
+            ]
+          },
+          {
+            "id": "c1-03-wr-i-p2",
+            "labelEn": "Detail administrative burdens on mid-sized suppliers",
+            "keywordsDe": [
+              "mittelstand",
+              "bürokratie",
+              "zulieferer",
+              "verwaltungskosten",
+              "aufwand"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Indikator\" (economic indicator) in context",
+            "keywordsDe": [
+              "indikator",
+              "esg",
+              "kennzahlen",
+              "greenwashing",
+              "rendite",
+              "anleger"
+            ]
+          }
+        ],
+        "minWords": 140,
+        "maxWords": 250,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "gleichwohl",
+          "infolgedessen"
+        ],
+        "modelAnswerDe": "Die Einführung europaweiter ESG-Berichtspflichten markiert einen tiefgreifenden institutionellen Wandel auf den internationalen Finanzmärkten. Einerseits benötigen Geschäftsbanken und institutionelle Anleger belastbare, nachprüfbare und vergleichbare ökologische Kennzahlen, um seriöse Klimastrategien vom bloßen Greenwashing zu trennen und langfristige Rendite- sowie finanzielle Übergangsrisiken verlässlich einzupreisen. Andererseits schlägt der erhebliche Erhebungsaufwand gerade im gewerblichen Mittelstand spürbar negativ zu Buche: Kleinere industrielle Zulieferer verfügen meist über keine eigenen Compliance-Abteilungen und müssen oft widersprüchliche Fragebögen für verschiedene Kreditinstitute und Großkunden gleichzeitig ausfüllen, was erhebliche Verwaltungskosten verursacht und dringend benötigtes technisches Fachpersonal bindet. Gleichwohl wäre eine Rückkehr zu bloß unverbindlichen Absichtserklärungen wirtschaftspolitisch verfehlt, da nachhaltige Transformation ohne geprüfte Transparenz kaum Vertrauen gewinnt. Infolgedessen sollte der Gesetzgeber die Nachweispflichten konsequent verschlanken: Ein einmalig erfasster, standardisierter digitaler Kerndatensatz, auf den Finanzinstitute wie Aufsichtsbehörden gleichermaßen zugreifen dürfen, würde den bürokratischen Aufwand spürbar senken, ohne ehrgeizige ökologische Leitziele zu verwässern. Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Makroökonomische Erörterung",
+        "scenarioEn": "Write a comprehensive Goethe C1 essay analyzing the tension between monetary tightening against inflation and public financing of green transformation.",
+        "promptDe": "Hohe Leitzinsen bekämpfen die Inflation, verteuern jedoch gleichzeitig Investitionen in Klimaschutz und Infrastruktur. Erörtern Sie diesen makroökonomischen Zielkonflikt und diskutieren Sie finanzpolitische Auswege.",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-h-p1",
+            "labelEn": "Analyze impact of restrictive monetary policy",
+            "keywordsDe": [
+              "leitzins",
+              "geldpolitik",
+              "inflation",
+              "finanzierungskosten",
+              "zu buche"
+            ]
+          },
+          {
+            "id": "c1-03-wr-h-p2",
+            "labelEn": "Explain risk of broad inflationary subsidies",
+            "keywordsDe": [
+              "subvention",
+              "nachfrage",
+              "konjunktur",
+              "zielkonflikt"
+            ]
+          },
+          {
+            "id": "c1-03-wr-h-p3",
+            "labelEn": "Propose targeted fiscal & regulatory capital mobilization",
+            "keywordsDe": [
+              "anreiz",
+              "kapital",
+              "bürokratie",
+              "zentralbank",
+              "unabhängig"
+            ]
+          }
+        ],
+        "minWords": 170,
+        "maxWords": 255,
+        "targetConnectors": [
+          "während",
+          "nichtsdestoweniger",
+          "hingegen",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Nach Jahren historisch niedriger Zinsen stehen Notenbanken und Finanzministerien gegenwärtig in einem überaus empfindlichen makroökonomischen Zielkonflikt. Während eine restriktive Geldpolitik über entschlossene Leitzinserhöhungen unverzichtbar bleibt, um hartnäckige Inflationserwartungen dauerhaft einzufangen und weitere Kaufkraftverluste gerade bei geringeren Einkommen zu begrenzen, schlagen die gestiegenen Finanzierungskosten bei kapitalintensiven Transformationsprojekten besonders stark zu Buche. Gerade langfristige Investitionen in überregionale Stromnetze, elektrifizierten Schienenverkehr, kommunale Wärmenetze und industrielle Dekarbonisierung geraten durch höhere Kreditkosten unter akuten Rentabilitätsdruck oder werden um mehrere Jahre verschoben. Nichtsdestoweniger erwiese sich ein politischer Eingriff in die Unabhängigkeit der Zentralbanken als hochgradig kontraproduktiv, da jeder Verlust geldpolitischer Glaubwürdigkeit langfristige Marktzinsen nur weiter in die Höhe triebe. Problematisch sind hingegen auch breit gestreute staatliche Subventionen nach dem Gießkannenprinzip, weil sie zusätzliche gesamtwirtschaftliche Nachfrage erzeugen, knappe Baukapazitäten weiter verknappen und damit der Teuerungsbekämpfung unmittelbar zuwiderlaufen. Demzufolge sollte die Finanzpolitik den Schwerpunkt gezielt verlagern: Statt konjunkturpolitisch breit zu subventionieren, gilt es, langwierige Genehmigungsverfahren radikal zu entbürokratisieren und privates Kapital über verlässliche steuerliche Abschreibungsanreize wirksam in produktive Zukunftsprojekte zu lenken.",
+        "id": "c1-03-write-hard-1"
+      },
+      {
+        "id": "c1-03-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Makroökonomische Erörterung — Aufgabe 2",
+        "scenarioEn": "Write a comprehensive Goethe C1 essay analyzing the tension between monetary tightening against inflation and public financing of green transformation. (Variation 2: include \"return on investment, yield\")",
+        "promptDe": "Hohe Leitzinsen bekämpfen die Inflation, verteuern jedoch gleichzeitig Investitionen in Klimaschutz und Infrastruktur. Erörtern Sie diesen makroökonomischen Zielkonflikt und diskutieren Sie finanzpolitische Auswege.\nZusatzpunkt: Verwenden Sie das Wort \"Rendite\" (return on investment, yield).",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-h-p1",
+            "labelEn": "Analyze impact of restrictive monetary policy",
+            "keywordsDe": [
+              "leitzins",
+              "geldpolitik",
+              "inflation",
+              "finanzierungskosten",
+              "zu buche"
+            ]
+          },
+          {
+            "id": "c1-03-wr-h-p2",
+            "labelEn": "Explain risk of broad inflationary subsidies",
+            "keywordsDe": [
+              "subvention",
+              "nachfrage",
+              "konjunktur",
+              "zielkonflikt"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Rendite\" (return on investment, yield) in context",
+            "keywordsDe": [
+              "rendite",
+              "leitzins",
+              "geldpolitik",
+              "inflation",
+              "finanzierungskosten",
+              "zu buche"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "während",
+          "nichtsdestoweniger",
+          "hingegen",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Nach Jahren historisch niedriger Zinsen stehen Notenbanken und Finanzministerien gegenwärtig in einem überaus empfindlichen makroökonomischen Zielkonflikt. Während eine restriktive Geldpolitik über entschlossene Leitzinserhöhungen unverzichtbar bleibt, um hartnäckige Inflationserwartungen dauerhaft einzufangen und weitere Kaufkraftverluste gerade bei geringeren Einkommen zu begrenzen, schlagen die gestiegenen Finanzierungskosten bei kapitalintensiven Transformationsprojekten besonders stark zu Buche. Gerade langfristige Investitionen in überregionale Stromnetze, elektrifizierten Schienenverkehr, kommunale Wärmenetze und industrielle Dekarbonisierung geraten durch höhere Kreditkosten unter akuten Rentabilitätsdruck oder werden um mehrere Jahre verschoben. Nichtsdestoweniger erwiese sich ein politischer Eingriff in die Unabhängigkeit der Zentralbanken als hochgradig kontraproduktiv, da jeder Verlust geldpolitischer Glaubwürdigkeit langfristige Marktzinsen nur weiter in die Höhe triebe. Problematisch sind hingegen auch breit gestreute staatliche Subventionen nach dem Gießkannenprinzip, weil sie zusätzliche gesamtwirtschaftliche Nachfrage erzeugen, knappe Baukapazitäten weiter verknappen und damit der Teuerungsbekämpfung unmittelbar zuwiderlaufen. Demzufolge sollte die Finanzpolitik den Schwerpunkt gezielt verlagern: Statt konjunkturpolitisch breit zu subventionieren, gilt es, langwierige Genehmigungsverfahren radikal zu entbürokratisieren und privates Kapital über verlässliche steuerliche Abschreibungsanreize wirksam in produktive Zukunftsprojekte zu lenken. Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich."
+      },
+      {
+        "id": "c1-03-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Schreiben · Makroökonomische Erörterung — Aufgabe 3",
+        "scenarioEn": "Write a comprehensive Goethe C1 essay analyzing the tension between monetary tightening against inflation and public financing of green transformation. (Variation 3: include \"economic indicator\")",
+        "promptDe": "Hohe Leitzinsen bekämpfen die Inflation, verteuern jedoch gleichzeitig Investitionen in Klimaschutz und Infrastruktur. Erörtern Sie diesen makroökonomischen Zielkonflikt und diskutieren Sie finanzpolitische Auswege.\nZusatzpunkt: Verwenden Sie das Wort \"Indikator\" (economic indicator).",
+        "requiredPoints": [
+          {
+            "id": "c1-03-wr-h-p1",
+            "labelEn": "Analyze impact of restrictive monetary policy",
+            "keywordsDe": [
+              "leitzins",
+              "geldpolitik",
+              "inflation",
+              "finanzierungskosten",
+              "zu buche"
+            ]
+          },
+          {
+            "id": "c1-03-wr-h-p2",
+            "labelEn": "Explain risk of broad inflationary subsidies",
+            "keywordsDe": [
+              "subvention",
+              "nachfrage",
+              "konjunktur",
+              "zielkonflikt"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Indikator\" (economic indicator) in context",
+            "keywordsDe": [
+              "indikator",
+              "leitzins",
+              "geldpolitik",
+              "inflation",
+              "finanzierungskosten",
+              "zu buche"
+            ]
+          }
+        ],
+        "minWords": 165,
+        "maxWords": 280,
+        "targetConnectors": [
+          "während",
+          "nichtsdestoweniger",
+          "hingegen",
+          "demzufolge"
+        ],
+        "modelAnswerDe": "Nach Jahren historisch niedriger Zinsen stehen Notenbanken und Finanzministerien gegenwärtig in einem überaus empfindlichen makroökonomischen Zielkonflikt. Während eine restriktive Geldpolitik über entschlossene Leitzinserhöhungen unverzichtbar bleibt, um hartnäckige Inflationserwartungen dauerhaft einzufangen und weitere Kaufkraftverluste gerade bei geringeren Einkommen zu begrenzen, schlagen die gestiegenen Finanzierungskosten bei kapitalintensiven Transformationsprojekten besonders stark zu Buche. Gerade langfristige Investitionen in überregionale Stromnetze, elektrifizierten Schienenverkehr, kommunale Wärmenetze und industrielle Dekarbonisierung geraten durch höhere Kreditkosten unter akuten Rentabilitätsdruck oder werden um mehrere Jahre verschoben. Nichtsdestoweniger erwiese sich ein politischer Eingriff in die Unabhängigkeit der Zentralbanken als hochgradig kontraproduktiv, da jeder Verlust geldpolitischer Glaubwürdigkeit langfristige Marktzinsen nur weiter in die Höhe triebe. Problematisch sind hingegen auch breit gestreute staatliche Subventionen nach dem Gießkannenprinzip, weil sie zusätzliche gesamtwirtschaftliche Nachfrage erzeugen, knappe Baukapazitäten weiter verknappen und damit der Teuerungsbekämpfung unmittelbar zuwiderlaufen. Demzufolge sollte die Finanzpolitik den Schwerpunkt gezielt verlagern: Statt konjunkturpolitisch breit zu subventionieren, gilt es, langwierige Genehmigungsverfahren radikal zu entbürokratisieren und privates Kapital über verlässliche steuerliche Abschreibungsanreize wirksam in produktive Zukunftsprojekte zu lenken. Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Grafik- und Trendvortrag",
+        "scenarioEn": "Summarize key productivity indicators of hybrid work in a crisp C1 presentation.",
+        "promptDe": "Präsentieren Sie die wirtschaftlichen Auswirkungen hybrider Arbeitsmodelle und erklären Sie, welche organisatorischen Bedingungen für nachhaltige Produktivität nötig sind.",
+        "cueCards": [
+          "Aktuellen Trend zu hybriden Modellen beschreiben",
+          "Unterschied zwischen Einzelarbeit und Teamkooperation hervorheben",
+          "Konsequenzen für Führung und Investitionen ableiten"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Report statistical shift",
+            "patternsDe": [
+              "aus den aktuellen zahlen geht hervor",
+              "im jahresvergleich zeigt sich",
+              "die daten belegen deutlich"
+            ]
+          },
+          {
+            "labelEn": "Distinguish task types",
+            "patternsDe": [
+              "dabei muss man differenzieren",
+              "ein deutlicher unterschied besteht zwischen",
+              "während routinetätigkeiten"
+            ]
+          },
+          {
+            "labelEn": "State managerial takeaway",
+            "patternsDe": [
+              "entscheidend bleibt deshalb",
+              "für unternehmen bedeutet dies",
+              "ausschlaggebend ist nicht"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Aus den aktuellen Zahlen geht hervor, dass sich hybride Arbeitsmodelle gegenüber extremen Lösungen klar durchsetzen. Während Routinetätigkeiten zu Hause dank fehlender Pendelzeiten oft schneller erledigt werden, leidet auf Dauer die spontane Zusammenarbeit im Team. Außerdem gerät die Einarbeitung neuer Kolleginnen ins Stocken, wenn gemeinsame Bürotage völlig fehlen. Entscheidend bleibt deshalb meiner Meinung nach, dass Betriebe nicht bloß über starre Anwesenheitspflichten streiten, sondern Arbeitsabläufe sinnvoll organisieren. Zuerst sollten feste Präsenzzeiten für kreative Projektplanung vereinbart werden, und zusätzlich müssen Unternehmen gezielt in digitale Prozesse und Weiterbildung investieren, damit Produktivität langfristig spürbar steigt.",
+        "partnerQuestionDe": "Droht bei freiwilligen Präsenztagen nicht eine ungleiche Behandlung zwischen Mitarbeitenden mit langen Arbeitswegen und solchen vor Ort?",
+        "id": "c1-03-speak-easy-1"
+      },
+      {
+        "id": "c1-03-speak-easy-2",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Grafik- und Trendvortrag — Teil 2",
+        "scenarioEn": "Summarize key productivity indicators of hybrid work in a crisp C1 presentation. (Part 2)",
+        "promptDe": "Präsentieren Sie die wirtschaftlichen Auswirkungen hybrider Arbeitsmodelle und erklären Sie, welche organisatorischen Bedingungen für nachhaltige Produktivität nötig sind. Beziehen Sie auch \"Rendite\" (return on investment, yield) ein.",
+        "cueCards": [
+          "Aktuellen Trend zu hybriden Modellen beschreiben",
+          "Unterschied zwischen Einzelarbeit und Teamkooperation hervorheben",
+          "Konsequenzen für Führung und Investitionen ableiten",
+          "Rendite"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Report statistical shift",
+            "patternsDe": [
+              "aus den aktuellen zahlen geht hervor",
+              "im jahresvergleich zeigt sich",
+              "die daten belegen deutlich"
+            ]
+          },
+          {
+            "labelEn": "Distinguish task types",
+            "patternsDe": [
+              "dabei muss man differenzieren",
+              "ein deutlicher unterschied besteht zwischen",
+              "während routinetätigkeiten"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Rendite\" (return on investment, yield)",
+            "patternsDe": [
+              "rendite"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Aus den aktuellen Zahlen geht hervor, dass sich hybride Arbeitsmodelle gegenüber extremen Lösungen klar durchsetzen. Während Routinetätigkeiten zu Hause dank fehlender Pendelzeiten oft schneller erledigt werden, leidet auf Dauer die spontane Zusammenarbeit im Team. Außerdem gerät die Einarbeitung neuer Kolleginnen ins Stocken, wenn gemeinsame Bürotage völlig fehlen. Entscheidend bleibt deshalb meiner Meinung nach, dass Betriebe nicht bloß über starre Anwesenheitspflichten streiten, sondern Arbeitsabläufe sinnvoll organisieren. Zuerst sollten feste Präsenzzeiten für kreative Projektplanung vereinbart werden, und zusätzlich müssen Unternehmen gezielt in digitale Prozesse und Weiterbildung investieren, damit Produktivität langfristig spürbar steigt. Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+        "partnerQuestionDe": "Droht bei freiwilligen Präsenztagen nicht eine ungleiche Behandlung zwischen Mitarbeitenden mit langen Arbeitswegen und solchen vor Ort?"
+      },
+      {
+        "id": "c1-03-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Goethe C1 Sprechen · Grafik- und Trendvortrag — Teil 3",
+        "scenarioEn": "Summarize key productivity indicators of hybrid work in a crisp C1 presentation. (Part 3)",
+        "promptDe": "Präsentieren Sie die wirtschaftlichen Auswirkungen hybrider Arbeitsmodelle und erklären Sie, welche organisatorischen Bedingungen für nachhaltige Produktivität nötig sind. Beziehen Sie auch \"Indikator\" (economic indicator) ein.",
+        "cueCards": [
+          "Aktuellen Trend zu hybriden Modellen beschreiben",
+          "Unterschied zwischen Einzelarbeit und Teamkooperation hervorheben",
+          "Konsequenzen für Führung und Investitionen ableiten",
+          "Indikator"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Report statistical shift",
+            "patternsDe": [
+              "aus den aktuellen zahlen geht hervor",
+              "im jahresvergleich zeigt sich",
+              "die daten belegen deutlich"
+            ]
+          },
+          {
+            "labelEn": "Distinguish task types",
+            "patternsDe": [
+              "dabei muss man differenzieren",
+              "ein deutlicher unterschied besteht zwischen",
+              "während routinetätigkeiten"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Indikator\" (economic indicator)",
+            "patternsDe": [
+              "indikator"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Aus den aktuellen Zahlen geht hervor, dass sich hybride Arbeitsmodelle gegenüber extremen Lösungen klar durchsetzen. Während Routinetätigkeiten zu Hause dank fehlender Pendelzeiten oft schneller erledigt werden, leidet auf Dauer die spontane Zusammenarbeit im Team. Außerdem gerät die Einarbeitung neuer Kolleginnen ins Stocken, wenn gemeinsame Bürotage völlig fehlen. Entscheidend bleibt deshalb meiner Meinung nach, dass Betriebe nicht bloß über starre Anwesenheitspflichten streiten, sondern Arbeitsabläufe sinnvoll organisieren. Zuerst sollten feste Präsenzzeiten für kreative Projektplanung vereinbart werden, und zusätzlich müssen Unternehmen gezielt in digitale Prozesse und Weiterbildung investieren, damit Produktivität langfristig spürbar steigt. Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck.",
+        "partnerQuestionDe": "Droht bei freiwilligen Präsenztagen nicht eine ungleiche Behandlung zwischen Mitarbeitenden mit langen Arbeitswegen und solchen vor Ort?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Wirtschaftspolitische Stellungnahme",
+        "scenarioEn": "Weigh short-term shareholder returns against mandatory corporate ESG accountability in a C1 exam conversation.",
+        "promptDe": "Diskutieren Sie, ob strenge ESG-Berichtspflichten den Mittelstand eher belasten oder langfristig wettbewerbsfähiger machen.",
+        "cueCards": [
+          "Kurzfristige Verwaltungskosten realistisch einordnen",
+          "Langfristigen Nutzen für Finanzierung und Markenvertrauen darstellen",
+          "Wege zur Entbürokratisierung vorschlagen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Acknowledge cost pressure",
+            "patternsDe": [
+              "nicht von der hand zu weisen ist",
+              "durchaus verständlich erscheint die kritik",
+              "kurzfristig betrachtet belastet"
+            ]
+          },
+          {
+            "labelEn": "Present long-term strategic gain",
+            "patternsDe": [
+              "auf mittlere sicht hingegen",
+              "langfristig zahlt sich dies aus",
+              "dem steht allerdings der vorteil gegenüber"
+            ]
+          },
+          {
+            "labelEn": "Offer concrete simplification",
+            "patternsDe": [
+              "abhilfe schaffen könnte",
+              "ein pragmatischer ansatz wäre",
+              "sinnvoll ließe sich dies lösen"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Ich möchte die Diskussion über verbindliche ESG-Berichte möglichst ausgewogen führen. Nicht von der Hand zu weisen ist, dass vielfältige Fragebögen kleinere Industrieunternehmen personell stark belasten und spürbare zusätzliche Verwaltungskosten verursachen. Auf mittlere Sicht hingegen eröffnet eine verlässliche Dokumentation ökologischer Kennzahlen oft deutlich günstigere Kreditkonditionen, weil Geschäftsbanken Umwelt- und Übergangsrisiken immer strenger in ihre Zinsmodelle einpreisen. Deshalb würde ein völliger Verzicht auf einheitliche Standards am Ende gerade exportorientierte Betriebe schwächen. Ein pragmatischer Ansatz wäre ein einziger standardisierter digitaler Kerndatensatz, den Aufsichtsbehörden und Finanzinstitute gemeinsam nutzen. Außerdem könnten Branchenverbände einfache digitale Vorlagen entwickeln, damit Mittelständler ihre knappen personellen Ressourcen und Energie wieder effizient für echte technische Innovationen einsetzen können.",
+        "partnerQuestionDe": "Wie verhindern wir, dass kleinere Zulieferer indirekt von Großkonzernen gezwungen werden, deren gesamte Berichtslast unbezahlt zu übernehmen?",
+        "id": "c1-03-speak-intermediate-1"
+      },
+      {
+        "id": "c1-03-speak-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Wirtschaftspolitische Stellungnahme — Teil 2",
+        "scenarioEn": "Weigh short-term shareholder returns against mandatory corporate ESG accountability in a C1 exam conversation. (Part 2)",
+        "promptDe": "Diskutieren Sie, ob strenge ESG-Berichtspflichten den Mittelstand eher belasten oder langfristig wettbewerbsfähiger machen. Beziehen Sie auch \"Rendite\" (return on investment, yield) ein.",
+        "cueCards": [
+          "Kurzfristige Verwaltungskosten realistisch einordnen",
+          "Langfristigen Nutzen für Finanzierung und Markenvertrauen darstellen",
+          "Wege zur Entbürokratisierung vorschlagen",
+          "Rendite"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Acknowledge cost pressure",
+            "patternsDe": [
+              "nicht von der hand zu weisen ist",
+              "durchaus verständlich erscheint die kritik",
+              "kurzfristig betrachtet belastet"
+            ]
+          },
+          {
+            "labelEn": "Present long-term strategic gain",
+            "patternsDe": [
+              "auf mittlere sicht hingegen",
+              "langfristig zahlt sich dies aus",
+              "dem steht allerdings der vorteil gegenüber"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Rendite\" (return on investment, yield)",
+            "patternsDe": [
+              "rendite"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Ich möchte die Diskussion über verbindliche ESG-Berichte möglichst ausgewogen führen. Nicht von der Hand zu weisen ist, dass vielfältige Fragebögen kleinere Industrieunternehmen personell stark belasten und spürbare zusätzliche Verwaltungskosten verursachen. Auf mittlere Sicht hingegen eröffnet eine verlässliche Dokumentation ökologischer Kennzahlen oft deutlich günstigere Kreditkonditionen, weil Geschäftsbanken Umwelt- und Übergangsrisiken immer strenger in ihre Zinsmodelle einpreisen. Deshalb würde ein völliger Verzicht auf einheitliche Standards am Ende gerade exportorientierte Betriebe schwächen. Ein pragmatischer Ansatz wäre ein einziger standardisierter digitaler Kerndatensatz, den Aufsichtsbehörden und Finanzinstitute gemeinsam nutzen. Außerdem könnten Branchenverbände einfache digitale Vorlagen entwickeln, damit Mittelständler ihre knappen personellen Ressourcen und Energie wieder effizient für echte technische Innovationen einsetzen können. Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+        "partnerQuestionDe": "Wie verhindern wir, dass kleinere Zulieferer indirekt von Großkonzernen gezwungen werden, deren gesamte Berichtslast unbezahlt zu übernehmen?"
+      },
+      {
+        "id": "c1-03-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Goethe C1 Sprechen · Wirtschaftspolitische Stellungnahme — Teil 3",
+        "scenarioEn": "Weigh short-term shareholder returns against mandatory corporate ESG accountability in a C1 exam conversation. (Part 3)",
+        "promptDe": "Diskutieren Sie, ob strenge ESG-Berichtspflichten den Mittelstand eher belasten oder langfristig wettbewerbsfähiger machen. Beziehen Sie auch \"Indikator\" (economic indicator) ein.",
+        "cueCards": [
+          "Kurzfristige Verwaltungskosten realistisch einordnen",
+          "Langfristigen Nutzen für Finanzierung und Markenvertrauen darstellen",
+          "Wege zur Entbürokratisierung vorschlagen",
+          "Indikator"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Acknowledge cost pressure",
+            "patternsDe": [
+              "nicht von der hand zu weisen ist",
+              "durchaus verständlich erscheint die kritik",
+              "kurzfristig betrachtet belastet"
+            ]
+          },
+          {
+            "labelEn": "Present long-term strategic gain",
+            "patternsDe": [
+              "auf mittlere sicht hingegen",
+              "langfristig zahlt sich dies aus",
+              "dem steht allerdings der vorteil gegenüber"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Indikator\" (economic indicator)",
+            "patternsDe": [
+              "indikator"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Ich möchte die Diskussion über verbindliche ESG-Berichte möglichst ausgewogen führen. Nicht von der Hand zu weisen ist, dass vielfältige Fragebögen kleinere Industrieunternehmen personell stark belasten und spürbare zusätzliche Verwaltungskosten verursachen. Auf mittlere Sicht hingegen eröffnet eine verlässliche Dokumentation ökologischer Kennzahlen oft deutlich günstigere Kreditkonditionen, weil Geschäftsbanken Umwelt- und Übergangsrisiken immer strenger in ihre Zinsmodelle einpreisen. Deshalb würde ein völliger Verzicht auf einheitliche Standards am Ende gerade exportorientierte Betriebe schwächen. Ein pragmatischer Ansatz wäre ein einziger standardisierter digitaler Kerndatensatz, den Aufsichtsbehörden und Finanzinstitute gemeinsam nutzen. Außerdem könnten Branchenverbände einfache digitale Vorlagen entwickeln, damit Mittelständler ihre knappen personellen Ressourcen und Energie wieder effizient für echte technische Innovationen einsetzen können. Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck.",
+        "partnerQuestionDe": "Wie verhindern wir, dass kleinere Zulieferer indirekt von Großkonzernen gezwungen werden, deren gesamte Berichtslast unbezahlt zu übernehmen?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Ökonomische Kontroverse",
+        "scenarioEn": "Defend a coherent economic policy mix that fights inflation without derailing green industrial investment.",
+        "promptDe": "Verteidigen Sie in der Prüfungsdiskussion eine Strategie, mit der Preisstabilität gewahrt und dennoch dringende Investitionen in Dekarbonisierung finanziert werden können.",
+        "cueCards": [
+          "Unabhängigkeit der Geldpolitik begründen",
+          "Inflationäre Wirkung ungezielter Subventionen kritisieren",
+          "Gezielte steuerliche und regulatorische Hebel verteidigen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Defend monetary credibility",
+            "patternsDe": [
+              "an der stabilitätsorientierung der notenbank",
+              "unverzichtbar für verlässliche preise",
+              "würde die zentralbank politisiert"
+            ]
+          },
+          {
+            "labelEn": "Critique broad fiscal spending",
+            "patternsDe": [
+              "als wenig zielführend erweist sich",
+              "kontraproduktiv wäre es jedoch",
+              "genau hier liegt der widerspruch"
+            ]
+          },
+          {
+            "labelEn": "Articulate targeted structural policy",
+            "patternsDe": [
+              "stichhaltiger erscheint mir eine politik",
+              "anstelle breiter gießkannen",
+              "wirkungsvoller wäre eine kombination aus"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "modelTranscriptDe": "In diesem wirtschaftspolitischen Zielkonflikt halte ich an einer klaren Aufgabenverteilung zwischen Notenbank und Regierung fest. Unverzichtbar für verlässliche Preise bleibt eine politisch unabhängige Zentralbank, denn sobald Inflationserwartungen außer Kontrolle geraten, verteuern sich langfristige Investitionskredite für alle Branchen erst recht dramatisch. Kontraproduktiv wäre es jedoch, wenn der Staat jede Zinserhöhung mit breiten Subventionen ausgliche, weil zusätzliche Nachfrage die Teuerung unnötig verlängert. Stattdessen sollten öffentliche Haushalte ihre begrenzten Mittel streng nach langfristiger Wirksamkeit priorisieren. Wirkungsvoller wäre eine Kombination aus radikal beschleunigten Genehmigungen und gezielten steuerlichen Abschreibungsanreizen für produktive Zukunftsinvestitionen, weil Industrieunternehmen dadurch verlässliche Planungssicherheit erhalten, ohne den privaten Konsum anzuheizen. Außerdem können verlässliche CO2-Preissignale privates Kapital meiner Meinung nach viel treffsicherer in grüne Technologien lenken als teure kurzfristige Notprogramme.",
+        "partnerQuestionDe": "Können steuerliche Abschreibungen tatsächlich rasch genug wirken, wenn mittelständische Betriebe aktuell gar keine Gewinne erzielen, mit denen sie Steuern verrechnen könnten?",
+        "id": "c1-03-speak-hard-1"
+      },
+      {
+        "id": "c1-03-speak-hard-2",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Ökonomische Kontroverse — Teil 2",
+        "scenarioEn": "Defend a coherent economic policy mix that fights inflation without derailing green industrial investment. (Part 2)",
+        "promptDe": "Verteidigen Sie in der Prüfungsdiskussion eine Strategie, mit der Preisstabilität gewahrt und dennoch dringende Investitionen in Dekarbonisierung finanziert werden können. Beziehen Sie auch \"Rendite\" (return on investment, yield) ein.",
+        "cueCards": [
+          "Unabhängigkeit der Geldpolitik begründen",
+          "Inflationäre Wirkung ungezielter Subventionen kritisieren",
+          "Gezielte steuerliche und regulatorische Hebel verteidigen",
+          "Rendite"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Defend monetary credibility",
+            "patternsDe": [
+              "an der stabilitätsorientierung der notenbank",
+              "unverzichtbar für verlässliche preise",
+              "würde die zentralbank politisiert"
+            ]
+          },
+          {
+            "labelEn": "Critique broad fiscal spending",
+            "patternsDe": [
+              "als wenig zielführend erweist sich",
+              "kontraproduktiv wäre es jedoch",
+              "genau hier liegt der widerspruch"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Rendite\" (return on investment, yield)",
+            "patternsDe": [
+              "rendite"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "In diesem wirtschaftspolitischen Zielkonflikt halte ich an einer klaren Aufgabenverteilung zwischen Notenbank und Regierung fest. Unverzichtbar für verlässliche Preise bleibt eine politisch unabhängige Zentralbank, denn sobald Inflationserwartungen außer Kontrolle geraten, verteuern sich langfristige Investitionskredite für alle Branchen erst recht dramatisch. Kontraproduktiv wäre es jedoch, wenn der Staat jede Zinserhöhung mit breiten Subventionen ausgliche, weil zusätzliche Nachfrage die Teuerung unnötig verlängert. Stattdessen sollten öffentliche Haushalte ihre begrenzten Mittel streng nach langfristiger Wirksamkeit priorisieren. Wirkungsvoller wäre eine Kombination aus radikal beschleunigten Genehmigungen und gezielten steuerlichen Abschreibungsanreizen für produktive Zukunftsinvestitionen, weil Industrieunternehmen dadurch verlässliche Planungssicherheit erhalten, ohne den privaten Konsum anzuheizen. Außerdem können verlässliche CO2-Preissignale privates Kapital meiner Meinung nach viel treffsicherer in grüne Technologien lenken als teure kurzfristige Notprogramme. Steigende Leitzinsen verändern die erwartete Rendite riskanter Unternehmensanleihen erheblich.",
+        "partnerQuestionDe": "Können steuerliche Abschreibungen tatsächlich rasch genug wirken, wenn mittelständische Betriebe aktuell gar keine Gewinne erzielen, mit denen sie Steuern verrechnen könnten?"
+      },
+      {
+        "id": "c1-03-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Goethe C1 Sprechen · Ökonomische Kontroverse — Teil 3",
+        "scenarioEn": "Defend a coherent economic policy mix that fights inflation without derailing green industrial investment. (Part 3)",
+        "promptDe": "Verteidigen Sie in der Prüfungsdiskussion eine Strategie, mit der Preisstabilität gewahrt und dennoch dringende Investitionen in Dekarbonisierung finanziert werden können. Beziehen Sie auch \"Indikator\" (economic indicator) ein.",
+        "cueCards": [
+          "Unabhängigkeit der Geldpolitik begründen",
+          "Inflationäre Wirkung ungezielter Subventionen kritisieren",
+          "Gezielte steuerliche und regulatorische Hebel verteidigen",
+          "Indikator"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Defend monetary credibility",
+            "patternsDe": [
+              "an der stabilitätsorientierung der notenbank",
+              "unverzichtbar für verlässliche preise",
+              "würde die zentralbank politisiert"
+            ]
+          },
+          {
+            "labelEn": "Critique broad fiscal spending",
+            "patternsDe": [
+              "als wenig zielführend erweist sich",
+              "kontraproduktiv wäre es jedoch",
+              "genau hier liegt der widerspruch"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Indikator\" (economic indicator)",
+            "patternsDe": [
+              "indikator"
+            ]
+          }
+        ],
+        "minWords": 111,
+        "modelTranscriptDe": "In diesem wirtschaftspolitischen Zielkonflikt halte ich an einer klaren Aufgabenverteilung zwischen Notenbank und Regierung fest. Unverzichtbar für verlässliche Preise bleibt eine politisch unabhängige Zentralbank, denn sobald Inflationserwartungen außer Kontrolle geraten, verteuern sich langfristige Investitionskredite für alle Branchen erst recht dramatisch. Kontraproduktiv wäre es jedoch, wenn der Staat jede Zinserhöhung mit breiten Subventionen ausgliche, weil zusätzliche Nachfrage die Teuerung unnötig verlängert. Stattdessen sollten öffentliche Haushalte ihre begrenzten Mittel streng nach langfristiger Wirksamkeit priorisieren. Wirkungsvoller wäre eine Kombination aus radikal beschleunigten Genehmigungen und gezielten steuerlichen Abschreibungsanreizen für produktive Zukunftsinvestitionen, weil Industrieunternehmen dadurch verlässliche Planungssicherheit erhalten, ohne den privaten Konsum anzuheizen. Außerdem können verlässliche CO2-Preissignale privates Kapital meiner Meinung nach viel treffsicherer in grüne Technologien lenken als teure kurzfristige Notprogramme. Die Kerninflation gilt Zentralbanken als verlässlicher Indikator für den anhaltenden Preisdruck.",
+        "partnerQuestionDe": "Können steuerliche Abschreibungen tatsächlich rasch genug wirken, wenn mittelständische Betriebe aktuell gar keine Gewinne erzielen, mit denen sie Steuern verrechnen könnten?"
+      }
+    ]
+  }
+}

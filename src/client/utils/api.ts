@@ -1,11 +1,12 @@
 import type {
   CefrLevel,
-  DifficultyTier,
   MissedItemInput,
+  ModuleStage,
   ModuleType,
   ProgressRecord,
   SubmitOutcome,
   UserProgressSnapshot,
+  VocabMode,
 } from "../../shared/types.ts";
 
 async function apiJson<T>(url: string, init?: RequestInit): Promise<T> {
@@ -61,11 +62,39 @@ export async function submitModuleScore(payload: {
   level: CefrLevel;
   topicId: string;
   moduleType: ModuleType;
-  tier: DifficultyTier;
+  tier: ModuleStage;
   score: number;
   missedItems: MissedItemInput[];
+  masteredVocabIds?: string[];
 }): Promise<SubmitOutcome> {
   return apiJson("/api/progress/submit", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function recordVocabMasteryApi(payload: {
+  vocabIds: string[];
+  unitId: string;
+  level: CefrLevel;
+  mode: VocabMode;
+}): Promise<{ snapshot: UserProgressSnapshot }> {
+  return apiJson("/api/vocab/master", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function saveQueueStateApi(payload: {
+  unitId: string;
+  moduleType: ModuleType;
+  stage: ModuleStage;
+  masteredIds: string[];
+  totalCount: number;
+  firstTryCorrectCount: number;
+  attemptsCount: number;
+}): Promise<{ snapshot: UserProgressSnapshot }> {
+  return apiJson("/api/queue/save", {
     method: "POST",
     body: JSON.stringify(payload),
   });

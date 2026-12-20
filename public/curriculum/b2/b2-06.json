@@ -1,0 +1,2200 @@
+{
+  "id": "b2-06",
+  "level": "B2",
+  "kind": "topic",
+  "order": 13,
+  "titleDe": "Medizin, Gesundheitssystem & Bioethik",
+  "titleEn": "Medicine, Healthcare & Bioethics",
+  "description": "Telemedicine, hospital staffing, preventive care, and AI diagnostics.",
+  "goetheFocus": "Complex prepositional phrases ('angesichts', 'infolge', 'anlässlich')",
+  "vocab": [
+    {
+      "id": "b2-06-v1",
+      "article": "die",
+      "word": "Videosprechstunde",
+      "plural": "die Videosprechstunden",
+      "partOfSpeech": "Nomen",
+      "english": "video medical consultation",
+      "exampleDe": "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.",
+      "exampleEn": "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+      "clozeDe": "In ländlichen Regionen spart eine ärztliche ___ vielen Patientinnen lange Anfahrtswege.",
+      "clozeAnswer": "Videosprechstunde"
+    },
+    {
+      "id": "b2-06-v2",
+      "article": "der",
+      "word": "Versorgungsengpass",
+      "plural": "die Versorgungsengpässe",
+      "partOfSpeech": "Nomen",
+      "english": "healthcare / supply bottleneck",
+      "exampleDe": "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+      "exampleEn": "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+      "clozeDe": "Um künftige ___ bei Antibiotika zu vermeiden, soll ein Teil der Produktion wieder nach Europa verlagert werden.",
+      "clozeAnswer": "Versorgungsengpässe"
+    },
+    {
+      "id": "b2-06-v3",
+      "article": "die",
+      "word": "Vorsorgeuntersuchung",
+      "plural": "die Vorsorgeuntersuchungen",
+      "partOfSpeech": "Nomen",
+      "english": "preventive check-up / screening",
+      "exampleDe": "Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen.",
+      "exampleEn": "Regular preventive check-ups make it possible to detect serious illnesses at an early stage.",
+      "clozeDe": "Die gesetzlichen Krankenkassen übernehmen die Kosten für jährliche ___ ab einem bestimmten Alter.",
+      "clozeAnswer": "Vorsorgeuntersuchungen"
+    },
+    {
+      "id": "b2-06-v4",
+      "article": "die",
+      "word": "Pflegekraft",
+      "plural": "die Pflegekräfte",
+      "partOfSpeech": "Nomen",
+      "english": "nurse / care worker",
+      "exampleDe": "Auf vielen Krankenhausstationen müssen wenige Pflegekräfte sich gleichzeitig um zu viele Patientinnen kümmern.",
+      "exampleEn": "On many hospital wards, a few nurses have to care for too many patients simultaneously.",
+      "clozeDe": "Bessere Schichtpläne und angemessene Gehälter sind nötig, um erfahrene ___ langfristig im Beruf zu halten.",
+      "clozeAnswer": "Pflegekräfte"
+    },
+    {
+      "id": "b2-06-v5",
+      "article": "der",
+      "word": "Befund",
+      "plural": "die Befunde",
+      "partOfSpeech": "Nomen",
+      "english": "medical finding / test result",
+      "exampleDe": "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.",
+      "exampleEn": "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+      "clozeDe": "Der elektronische Arztbrief sorgt dafür, dass wichtige ___ rascher vom Facharzt an die Hausärztin gelangen.",
+      "clozeAnswer": "Befunde"
+    },
+    {
+      "id": "b2-06-v6",
+      "article": "",
+      "word": "diagnostizieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to diagnose",
+      "exampleDe": "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.",
+      "exampleEn": "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+      "clozeDe": "Eine spezialisierte Software hilft Radiologinnen dabei, feine Gewebeveränderungen früher zu ___.",
+      "clozeAnswer": "diagnostizieren"
+    },
+    {
+      "id": "b2-06-v7",
+      "article": "",
+      "word": "präventiv",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "preventive",
+      "exampleDe": "Präventive Maßnahmen wie Impfungen, Bewegungsprogramme und gesunde Ernährung senken langfristig die Behandlungskosten.",
+      "exampleEn": "Preventive measures such as vaccinations, exercise programs, and healthy nutrition reduce treatment costs long-term.",
+      "clozeDe": "Gesundheitsökonomen fordern mehr Investitionen in ___ Programme statt reiner Reparaturmedizin.",
+      "clozeAnswer": "präventive"
+    },
+    {
+      "id": "b2-06-v8",
+      "article": "",
+      "word": "auf dem Spiel stehen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "to be at stake",
+      "exampleDe": "Bei überfüllten Notaufnahmen steht im Ernstfall nicht nur die Zufriedenheit, sondern das Wohl der Patienten auf dem Spiel.",
+      "exampleEn": "In overcrowded emergency rooms, in serious cases not only satisfaction but patients' wellbeing is at stake.",
+      "clozeDe": "Wenn sensible Gesundheitsdaten unzureichend gesichert werden, steht das Vertrauen der Bevölkerung auf dem ___.",
+      "clozeAnswer": "Spiel"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b2-06-tr-1",
+      "tier": "easy",
+      "english": "In view of the shortage of doctors, telemedicine is becoming more important.",
+      "acceptedAnswers": [
+        "Angesichts des Ärztemangels wird Telemedizin wichtiger.",
+        "Angesichts des Ärztemangels gewinnt die Telemedizin an Bedeutung.",
+        "Angesichts des Mangels an Ärztinnen und Ärzten wird die Telemedizin wichtiger."
+      ],
+      "grammarHint": "Use the complex preposition 'angesichts + Genitiv' ('des Ärztemangels').",
+      "keyGrammarPoint": "Komplexe Präposition: angesichts + Genitiv"
+    },
+    {
+      "id": "b2-06-tr-2",
+      "tier": "easy",
+      "english": "As a result of high stress, many nurses change professions.",
+      "acceptedAnswers": [
+        "Infolge der hohen Belastung wechseln viele Pflegekräfte den Beruf.",
+        "Infolge der starken Belastung wechseln viele Pflegekräfte ihren Beruf."
+      ],
+      "grammarHint": "Start with 'Infolge + Genitiv' ('Infolge der hohen Belastung...').",
+      "keyGrammarPoint": "Komplexe Präposition: infolge + Genitiv"
+    },
+    {
+      "id": "b2-06-tr-3",
+      "tier": "easy",
+      "english": "On the occasion of World Health Day, clinics inform about prevention.",
+      "acceptedAnswers": [
+        "Anlässlich des Weltgesundheitstags informieren Kliniken über Prävention.",
+        "Anlässlich des Weltgesundheitstages informieren Kliniken über Vorsorge."
+      ],
+      "grammarHint": "Use 'anlässlich + Genitiv' ('Anlässlich des Weltgesundheitstags...').",
+      "keyGrammarPoint": "Komplexe Präposition: anlässlich + Genitiv"
+    },
+    {
+      "id": "b2-06-tr-4",
+      "tier": "intermediate",
+      "english": "With the help of AI diagnostics, doctors can detect findings earlier.",
+      "acceptedAnswers": [
+        "Mithilfe der KI-Diagnostik können Ärztinnen und Ärzte Befunde früher erkennen.",
+        "Mithilfe von KI-Diagnostik können Ärzte Befunde früher erkennen.",
+        "Mithilfe künstlicher Intelligenz können Ärztinnen Befunde früher feststellen."
+      ],
+      "grammarHint": "Use 'mithilfe + Genitiv' ('Mithilfe der KI-Diagnostik...').",
+      "keyGrammarPoint": "Präposition: mithilfe + Genitiv"
+    },
+    {
+      "id": "b2-06-tr-5",
+      "tier": "intermediate",
+      "english": "Due to the acute staffing shortage, several wards had to be closed.",
+      "acceptedAnswers": [
+        "Aufgrund des akuten Personalmangels mussten mehrere Stationen geschlossen werden.",
+        "Wegen des akuten Personalmangels mussten mehrere Stationen geschlossen werden."
+      ],
+      "grammarHint": "Use 'Aufgrund + Genitiv' with strong masculine adjective ending ('des akuten Personalmangels').",
+      "keyGrammarPoint": "aufgrund + Genitiv mit Adjektivdeklination"
+    },
+    {
+      "id": "b2-06-tr-6",
+      "tier": "intermediate",
+      "english": "Despite clear warnings, preventive check-ups are often postponed.",
+      "acceptedAnswers": [
+        "Trotz deutlicher Warnungen werden Vorsorgeuntersuchungen oft verschoben.",
+        "Ungeachtet deutlicher Warnungen werden Vorsorgeuntersuchungen häufig verschoben."
+      ],
+      "grammarHint": "Use 'trotz' or 'ungeachtet' + Genitive plural ('deutlicher Warnungen').",
+      "keyGrammarPoint": "Konzessive Genitivpräposition (Plural)"
+    },
+    {
+      "id": "b2-06-tr-7",
+      "tier": "hard",
+      "english": "Regardless of the high costs, hospital hygiene must never be neglected.",
+      "acceptedAnswers": [
+        "Ungeachtet der hohen Kosten darf die Krankenhaushygiene niemals vernachlässigt werden.",
+        "Ungeachtet der hohen Kosten darf die Hygiene im Krankenhaus nie vernachlässigt werden."
+      ],
+      "grammarHint": "Use elevated concessive preposition 'Ungeachtet + Genitiv' ('der hohen Kosten').",
+      "keyGrammarPoint": "Konzessive Präposition: ungeachtet + Genitiv"
+    },
+    {
+      "id": "b2-06-tr-8",
+      "tier": "hard",
+      "english": "Outdated paperwork should be reduced in favor of direct patient care.",
+      "acceptedAnswers": [
+        "Veralteter Papierkram sollte zugunsten der direkten Patientenversorgung abgebaut werden.",
+        "Überflüssige Bürokratie sollte zugunsten direkter Patientenbetreuung reduziert werden."
+      ],
+      "grammarHint": "Use 'zugunsten + Genitiv' ('in favor of').",
+      "keyGrammarPoint": "Präposition: zugunsten + Genitiv"
+    },
+    {
+      "id": "b2-06-tr-9",
+      "tier": "hard",
+      "english": "In view of aging societies, preventive medicine is to be prioritized.",
+      "acceptedAnswers": [
+        "Angesichts alternder Gesellschaften ist die Präventivmedizin vorrangig zu fördern.",
+        "Angesichts einer alternden Gesellschaft ist präventive Medizin zu priorisieren.",
+        "Angesichts alternder Gesellschaften muss präventive Medizin Vorrang erhalten."
+      ],
+      "grammarHint": "Combine 'Angesichts + Genitiv' with 'sein + zu + Infinitiv'.",
+      "keyGrammarPoint": "angesichts + Genitiv & Passiversatz"
+    },
+    {
+      "id": "b2-06-tr-10",
+      "tier": "easy",
+      "english": "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+      "acceptedAnswers": [
+        "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an."
+      ],
+      "grammarHint": "Use \"die Videosprechstunde\" (Nomen).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v1"
+      ]
+    },
+    {
+      "id": "b2-06-tr-11",
+      "tier": "intermediate",
+      "english": "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+      "acceptedAnswers": [
+        "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen."
+      ],
+      "grammarHint": "Use \"der Versorgungsengpass\" (Nomen).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v2"
+      ]
+    },
+    {
+      "id": "b2-06-tr-12",
+      "tier": "hard",
+      "english": "Regular preventive check-ups make it possible to detect serious illnesses at an early stage.",
+      "acceptedAnswers": [
+        "Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen."
+      ],
+      "grammarHint": "Use \"die Vorsorgeuntersuchung\" (Nomen).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v3"
+      ]
+    },
+    {
+      "id": "b2-06-tr-13",
+      "tier": "easy",
+      "english": "On many hospital wards, a few nurses have to care for too many patients simultaneously.",
+      "acceptedAnswers": [
+        "Auf vielen Krankenhausstationen müssen wenige Pflegekräfte sich gleichzeitig um zu viele Patientinnen kümmern."
+      ],
+      "grammarHint": "Use \"die Pflegekraft\" (Nomen).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v4"
+      ]
+    },
+    {
+      "id": "b2-06-tr-14",
+      "tier": "intermediate",
+      "english": "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+      "acceptedAnswers": [
+        "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten."
+      ],
+      "grammarHint": "Use \"der Befund\" (Nomen).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v5"
+      ]
+    },
+    {
+      "id": "b2-06-tr-15",
+      "tier": "hard",
+      "english": "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+      "acceptedAnswers": [
+        "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher."
+      ],
+      "grammarHint": "Use \"diagnostizieren\" (Verb).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v6"
+      ]
+    },
+    {
+      "id": "b2-06-tr-16",
+      "tier": "easy",
+      "english": "Preventive measures such as vaccinations, exercise programs, and healthy nutrition reduce treatment costs long-term.",
+      "acceptedAnswers": [
+        "Präventive Maßnahmen wie Impfungen, Bewegungsprogramme und gesunde Ernährung senken langfristig die Behandlungskosten."
+      ],
+      "grammarHint": "Use \"präventiv\" (Adjektiv).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v7"
+      ]
+    },
+    {
+      "id": "b2-06-tr-17",
+      "tier": "intermediate",
+      "english": "In overcrowded emergency rooms, in serious cases not only satisfaction but patients' wellbeing is at stake.",
+      "acceptedAnswers": [
+        "Bei überfüllten Notaufnahmen steht im Ernstfall nicht nur die Zufriedenheit, sondern das Wohl der Patienten auf dem Spiel."
+      ],
+      "grammarHint": "Use \"auf dem Spiel stehen\" (Ausdruck).",
+      "keyGrammarPoint": "Medicine, Healthcare & Bioethics",
+      "requiredVocabIds": [
+        "b2-06-v8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Gesundheitsmagazin",
+        "title": "Telemedizin auf dem Land: Schnelle Hilfe per Bildschirm?",
+        "passage": "In vielen ländlichen Regionen schließen kleine Arztpraxen, weil sich nach dem Ruhestand erfahrener Medizinerinnen kaum Nachfolger finden. Für ältere oder weniger mobile Menschen bedeutet das oft weite Wege bis in die nächste Kreisstadt. Abhilfe verspricht die sogenannte Videosprechstunde: Per Tablet oder Smartphone besprechen Patientinnen ihre Symptome direkt mit einer Ärztin, erhalten eine erste Einschätzung und bekommen bei Bedarf das elektronische Rezept direkt auf ihre Gesundheitskarte geladen. Besonders bei chronischen Erkrankungen, Hautausschlägen oder der Besprechung von Laborbefunden spart dieses Verfahren Zeit und reduziert zugleich das Ansteckungsrisiko im vollen Wartezimmer. Dennoch betonen Hausärzte die Grenzen der digitalen Behandlung. Sobald eine körperliche Untersuchung notwendig ist – etwa das Abhören der Lunge oder das Abtasten des Bauches –, bleibt der persönliche Praxisbesuch unersetzbar. Außerdem verfügen nicht alle Seniorinnen über eine stabile Internetverbindung oder ausreichend digitale Sicherheit im Umgang mit Videoprogrammen.",
+        "questions": [
+          {
+            "id": "b2-06-r-easy-1",
+            "prompt": "Warum verschlechtert sich die medizinische Versorgung auf dem Land vielerorts?",
+            "options": [
+              "Weil Krankenhäuser keine elektronischen Rezepte akzeptieren.",
+              "Weil für ältere Praxisinhaberinnen oft keine Nachfolge gefunden wird.",
+              "Weil jüngere Menschen häufiger in Kreisstädte ziehen.",
+              "Weil gesetzliche Krankenkassen Videosprechstunden verbieten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil sich nach dem Ruhestand erfahrener Medizinerinnen kaum Nachfolger finden",
+            "explanation": "Rural clinics close because retiring physicians struggle to find successors."
+          },
+          {
+            "id": "b2-06-r-easy-2",
+            "prompt": "Für welche Anliegen eignet sich die Videosprechstunde laut Artikel besonders gut?",
+            "options": [
+              "Für akute Notfälle und das Abhören der Lunge.",
+              "Für das Besprechen von Befunden und Kontrollgespräche bei chronischen Leiden.",
+              "Für chirurgische Nachsorgen ohne medizinisches Personal.",
+              "Für sämtliche Erstuntersuchungen im Kindesalter."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Besonders bei chronischen Erkrankungen, Hautausschlägen oder der Besprechung von Laborbefunden spart dieses Verfahren Zeit",
+            "explanation": "Video consultations work well for chronic follow-ups, skin rashes, and reviewing lab results."
+          },
+          {
+            "id": "b2-06-r-easy-3",
+            "prompt": "Welchen hygienischen Vorteil bietet die digitale Sprechstunde?",
+            "options": [
+              "Patientinnen brauchen weniger Medikamente.",
+              "Die Ansteckungsgefahr im Wartezimmer sinkt.",
+              "Die Arztpraxen müssen seltener gereinigt werden.",
+              "Laborwerte lassen sich direkt am Bildschirm messen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "reduziert zugleich das Ansteckungsrisiko im vollen Wartezimmer",
+            "explanation": "Telemedicine reduces the risk of infection in crowded waiting rooms."
+          },
+          {
+            "id": "b2-06-r-easy-4",
+            "prompt": "Wann stößt die Videosprechstunde eindeutig an Grenzen?",
+            "options": [
+              "Bei der Ausstellung eines elektronischen Rezepts.",
+              "Wenn die Ärztin körperlich untersuchen muss oder die Technik fehlt.",
+              "Immer dann, wenn Medikamente länger eingenommen werden.",
+              "Sobald Patientinnen jünger als dreißig Jahre sind."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Sobald eine körperliche Untersuchung notwendig ist – etwa das Abhören der Lunge oder das Abtasten des Bauches –, bleibt der persönliche Praxisbesuch unersetzbar.",
+            "explanation": "Physical examinations (e.g., listening to lungs) still require in-person visits, and weak rural internet or low digital confidence hinder seniors."
+          }
+        ],
+        "id": "b2-06-read-easy-1"
+      },
+      {
+        "id": "b2-06-read-easy-2",
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Gesundheitsmagazin — Teil 2 (Kurznachricht)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Medizin, Gesundheitssystem & Bioethik\" üben wir heute wichtige Wörter: die Videosprechstunde, der Versorgungsengpass, die Vorsorgeuntersuchung, die Pflegekraft. Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an. Außerdem sagt man oft: Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+        "questions": [
+          {
+            "id": "b2-06-read-easy-2-q1",
+            "prompt": "Which statement matches \"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\"?",
+            "options": [
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.",
+            "explanation": "\"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\" means \"For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.\"."
+          },
+          {
+            "id": "b2-06-read-easy-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+            "explanation": "The second sentence states: \"In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-06-read-easy-3",
+        "tier": "easy",
+        "formatLabel": "Lesen Teil 1 · Gesundheitsmagazin — Teil 3 (Aushang / Hinweis)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Wichtige Information",
+        "passage": "Hinweis zu \"Medizin, Gesundheitssystem & Bioethik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (easy). Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten. Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher. Wichtige Begriffe hierfür sind der Befund und diagnostizieren und präventiv und auf dem Spiel stehen.",
+        "questions": [
+          {
+            "id": "b2-06-read-easy-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "All appointments are canceled.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.",
+            "explanation": "\"Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.\" translates to \"After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.\"."
+          },
+          {
+            "id": "b2-06-read-easy-3-q2",
+            "prompt": "Which meaning corresponds to \"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.",
+            "explanation": "\"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\" means \"With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 5 · Patienteninformation",
+        "title": "Aufklärungsbogen und Datenschutz bei KI-gestützter Diagnostik",
+        "passage": "Patienteninformation des Universitätsklinikums zur radiologischen Bildanalyse:\n1. Funktionsweise: Bei der Auswertung von Röntgen- und MRT-Aufnahmen setzt unsere Klinik ergänzend eine zertifizierte Analysesoftware ein. Diese erkennt kleinste Auffälligkeiten im Gewebe und markiert verdächtige Bereiche für das ärztliche Team.\n2. Ärztliche Letztverantwortung: Die Software stellt ausdrücklich keine eigenständige Diagnose. Jeder Befund wird von mindestens einer Fachärztin für Radiologie geprüft, interpretiert und persönlich unterschrieben. Bei abweichenden Einschätzungen entscheidet ausschließlich das medizinische Personal.\n3. Einwilligung und Datensicherheit: Die Einbindung der Analysesoftware erfolgt freiwillig und nur nach schriftlicher Einwilligung. Lehnen Patientinnen die digitale Voranalyse ab, entstehen ihnen dadurch keinerlei Nachteile bei Wartezeit oder Behandlungsqualität. Sämtliche Bilddaten werden vor der Verarbeitung pseudonymisiert und verbleiben auf geschützten Klinikservern innerhalb Deutschlands; eine Weitergabe an Versicherungen oder kommerzielle Unternehmen ist ausgeschlossen.",
+        "questions": [
+          {
+            "id": "b2-06-r-intermediate-1",
+            "prompt": "Welche Aufgabe übernimmt die Analysesoftware in der Radiologie?",
+            "options": [
+              "Sie erstellt eigenständige Diagnosen ohne ärztliche Kontrolle.",
+              "Sie hebt verdächtige Gewebeveränderungen zur Unterstützung der Ärztinnen hervor.",
+              "Sie versendet Befunde direkt per Smartphone an Krankenkassen.",
+              "Sie bestimmt die Reihenfolge der Operationstermine."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Diese erkennt kleinste Auffälligkeiten im Gewebe und markiert verdächtige Bereiche für das ärztliche Team.",
+            "explanation": "Point 1 explains the software flags subtle abnormalities to assist the medical team."
+          },
+          {
+            "id": "b2-06-r-intermediate-2",
+            "prompt": "Wer trägt laut Punkt 2 die endgültige medizinische Entscheidung?",
+            "options": [
+              "Die Klinikleitung gemeinsam mit dem Softwarehersteller.",
+              "Eine Fachärztin für Radiologie nach persönlicher Prüfung.",
+              "Der Patient nach Ansicht der markierten Bilder.",
+              "Ein automatischer Algorithmus bei eindeutigen Werten."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Jeder Befund wird von mindestens einer Fachärztin für Radiologie geprüft, interpretiert und persönlich unterschrieben.",
+            "explanation": "Point 2 makes clear that specialist radiologists bear final responsibility and resolve any disagreement."
+          },
+          {
+            "id": "b2-06-r-intermediate-3",
+            "prompt": "Was passiert, wenn Patientinnen der Nutzung der KI-Software widersprechen?",
+            "options": [
+              "Sie müssen eine längere Wartezeit auf ihren Befund einplanen.",
+              "Sie werden an eine andere Klinik überwiesen.",
+              "Ihre Behandlung und Wartezeit bleiben vollständig gleich.",
+              "Sie müssen eine zusätzliche Bearbeitungsgebühr zahlen."
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Lehnen Patientinnen die digitale Voranalyse ab, entstehen ihnen dadurch keinerlei Nachteile bei Wartezeit oder Behandlungsqualität.",
+            "explanation": "Participation is voluntary, and declining incurs no disadvantages in wait time or care quality."
+          },
+          {
+            "id": "b2-06-r-intermediate-4",
+            "prompt": "Wo werden die pseudonymisierten Bilddaten gespeichert?",
+            "options": [
+              "Auf internationalen Servern des Softwareanbieters.",
+              "Auf gesicherten Servern der Klinik in Deutschland.",
+              "Bei der zuständigen Krankenversicherung.",
+              "Auf einem USB-Stick für den Hausarzt."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "verbleiben auf geschützten Klinikservern innerhalb Deutschlands",
+            "explanation": "Point 3 states data are pseudonymized and remain on protected hospital servers within Germany."
+          }
+        ],
+        "id": "b2-06-read-intermediate-1"
+      },
+      {
+        "id": "b2-06-read-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 5 · Patienteninformation — Teil 2 (Kurznachricht)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Medizin, Gesundheitssystem & Bioethik\" üben wir heute wichtige Wörter: die Videosprechstunde, der Versorgungsengpass, die Vorsorgeuntersuchung, die Pflegekraft. Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an. Außerdem sagt man oft: Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+        "questions": [
+          {
+            "id": "b2-06-read-intermediate-2-q1",
+            "prompt": "Which statement matches \"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\"?",
+            "options": [
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.",
+            "explanation": "\"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\" means \"For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.\"."
+          },
+          {
+            "id": "b2-06-read-intermediate-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+            "explanation": "The second sentence states: \"In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-06-read-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Lesen Teil 5 · Patienteninformation — Teil 3 (Aushang / Hinweis)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Wichtige Information",
+        "passage": "Hinweis zu \"Medizin, Gesundheitssystem & Bioethik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (intermediate). Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten. Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher. Wichtige Begriffe hierfür sind der Befund und diagnostizieren und präventiv und auf dem Spiel stehen.",
+        "questions": [
+          {
+            "id": "b2-06-read-intermediate-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "All appointments are canceled.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.",
+            "explanation": "\"Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.\" translates to \"After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.\"."
+          },
+          {
+            "id": "b2-06-read-intermediate-3-q2",
+            "prompt": "Which meaning corresponds to \"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.",
+            "explanation": "\"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\" means \"With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 3 · Medizinethischer Kommentar",
+        "title": "Kliniken am Limit: Wie lässt sich gute Pflege dauerhaft finanzieren?",
+        "passage": "Angesichts überlasteter Stationen und zahlreicher unbesetzter Pflegestellen steht das deutsche Gesundheitssystem vor einer tiefgreifenden Strukturfrage. Seit Jahren beklagen Pflegekräfte, dass ökonomische Fallpauschalen Kliniken dazu verleiten, möglichst viele lukrative Eingriffe durchzuführen, während sprechende Medizin und persönliche Betreuung im Zeitdruck untergehen. Infolge dieser einseitigen Ausrichtung wandern erfahrene Fachkräfte in Teilzeit oder andere Branchen ab, was die Versorgung für verbleibende Teams weiter verschärft. Gleichzeitig steigen durch eine älter werdende Gesellschaft und teure Spitzentherapien die Gesamtausgaben unaufhörlich. Medizinethiker warnen eindringlich vor einer rein betriebswirtschaftlichen Logik am Krankenbett: Wenn Krankenhäuser wie gewinnorientierte Fabriken gesteuert werden, steht letztlich das Vertrauensverhältnis zwischen Personal und Patientinnen auf dem Spiel. Eine zukunftsfähige Reform müsste deshalb zweigleisig ansetzen: Erstens sollte die Vorhaltung von Betten und Personal unabhängig von reinen Fallzahlen finanziert werden; zweitens ließen sich durch gezielte Prävention sowie eine engere Verzahnung ambulanter und stationärer Versorgung zahlreiche vermeidbare Klinikaufenthalte einsparen.",
+        "questions": [
+          {
+            "id": "b2-06-r-hard-1",
+            "prompt": "Welche Fehlanreize kritisiert der Artikel am System der Fallpauschalen?",
+            "options": [
+              "Kliniken lehnen moderne technische Geräte aus Kostengründen ab.",
+              "Wirtschaftlich attraktive Operationen erhalten Vorrang vor persönlicher Zuwendung.",
+              "Ärzte verdienen deutlich weniger als das Verwaltungspersonal.",
+              "Patientinnen bleiben grundsätzlich länger im Krankenhaus als nötig."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass ökonomische Fallpauschalen Kliniken dazu verleiten, möglichst viele lukrative Eingriffe durchzuführen, während sprechende Medizin und persönliche Betreuung im Zeitdruck untergehen",
+            "explanation": "Case-based flat fees incentivize profitable procedures at the expense of time-intensive communication and personal care."
+          },
+          {
+            "id": "b2-06-r-hard-2",
+            "prompt": "Wie reagiert ein Teil der Pflegekräfte auf diese Arbeitsbedingungen?",
+            "options": [
+              "Sie fordern längere zwölfstündige Schichtmodelle.",
+              "Sie reduzieren ihre Stunden oder verlassen den Pflegeberuf.",
+              "Sie wechseln überwiegend in die medizinische Forschung.",
+              "Sie lehnen jede Zusammenarbeit mit ambulanten Praxen ab."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wandern erfahrene Fachkräfte in Teilzeit oder andere Branchen ab",
+            "explanation": "Experienced nurses shift to part-time or leave the profession altogether, worsening staff shortages."
+          },
+          {
+            "id": "b2-06-r-hard-3",
+            "prompt": "Was steht laut Medizinethikern bei einer rein marktwirtschaftlichen Steuerung auf dem Spiel?",
+            "options": [
+              "Die Geschwindigkeit bei der Entwicklung neuer Impfstoffe.",
+              "Das Vertrauen zwischen Pflegepersonal, Ärzten und Patientinnen.",
+              "Die Zahl der privaten Krankenversicherungen.",
+              "Der Bau neuer Klinikgebäude in ländlichen Regionen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "steht letztlich das Vertrauensverhältnis zwischen Personal und Patientinnen auf dem Spiel",
+            "explanation": "Medical ethicists warn that factory-style profit logic undermines patient-staff trust."
+          },
+          {
+            "id": "b2-06-r-hard-4",
+            "prompt": "Welche zwei Reformschritte schlägt der Kommentar vor?",
+            "options": [
+              "Die Privatisierung aller Kliniken und höhere Zuzahlungen.",
+              "Grundfinanzierung für Vorhaltekosten sowie stärkere Prävention und Vernetzung.",
+              "Den Verzicht auf kostenintensive Therapien für ältere Menschen.",
+              "Die Einführung verpflichtender Überstunden in Notaufnahmen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sollte die Vorhaltung von Betten und Personal unabhängig von reinen Fallzahlen finanziert werden; zweitens ließen sich durch gezielte Prävention sowie eine engere Verzahnung ambulanter und stationärer Versorgung",
+            "explanation": "The author recommends funding standby capacity independently of case counts plus boosting prevention and outpatient-inpatient coordination."
+          }
+        ],
+        "id": "b2-06-read-hard-1"
+      },
+      {
+        "id": "b2-06-read-hard-2",
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 3 · Medizinethischer Kommentar — Teil 2 (Kurznachricht)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Praxisnotiz",
+        "passage": "Hallo zusammen! Im Thema \"Medizin, Gesundheitssystem & Bioethik\" üben wir heute wichtige Wörter: die Videosprechstunde, der Versorgungsengpass, die Vorsorgeuntersuchung, die Pflegekraft. Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an. Außerdem sagt man oft: Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+        "questions": [
+          {
+            "id": "b2-06-read-hard-2-q1",
+            "prompt": "Which statement matches \"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\"?",
+            "options": [
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "Nothing is mentioned about this.",
+              "The office is closed all week."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.",
+            "explanation": "\"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\" means \"For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.\"."
+          },
+          {
+            "id": "b2-06-read-hard-2-q2",
+            "prompt": "What is also stated in the message?",
+            "options": [
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "Nobody is coming today.",
+              "Only Tuesday is possible."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+            "explanation": "The second sentence states: \"In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-06-read-hard-3",
+        "tier": "hard",
+        "formatLabel": "Lesen Teil 3 · Medizinethischer Kommentar — Teil 3 (Aushang / Hinweis)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Wichtige Information",
+        "passage": "Hinweis zu \"Medizin, Gesundheitssystem & Bioethik\": Bitte beachten Sie folgende Beispiele für die Goethe-Prüfung (hard). Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten. Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher. Wichtige Begriffe hierfür sind der Befund und diagnostizieren und präventiv und auf dem Spiel stehen.",
+        "questions": [
+          {
+            "id": "b2-06-read-hard-3-q1",
+            "prompt": "What does the first example in the notice communicate?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "All appointments are canceled.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "No registration is needed."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.",
+            "explanation": "\"Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.\" translates to \"After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.\"."
+          },
+          {
+            "id": "b2-06-read-hard-3-q2",
+            "prompt": "Which meaning corresponds to \"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\"?",
+            "options": [
+              "Everything is free of charge.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "The train is delayed by two hours."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.",
+            "explanation": "\"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\" means \"With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Praxisgespräch",
+        "title": "Erfahrungen mit dem elektronischen Rezept und der Videosprechstunde",
+        "contextEn": "Two patients, Frau Becker and Herr Yılmaz, chat while leaving a pharmacy about digital healthcare tools.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau Becker",
+            "gender": "female",
+            "lineDe": "Herr Yılmaz, das ging heute in der Apotheke ja ungewöhnlich schnell! Haben Sie auch schon das elektronische Rezept benutzt?",
+            "lineEn": "Mr. Yılmaz, that went unusually fast at the pharmacy today! Have you already used the electronic prescription too?"
+          },
+          {
+            "speaker": "Herr Yılmaz",
+            "gender": "male",
+            "lineDe": "Ja, zum ersten Mal! Ich hatte gestern nur eine kurze Videosprechstunde wegen meiner Blutdruckwerte, und meine Ärztin hat das Rezept direkt digital freigeschaltet.",
+            "lineEn": "Yes, for the first time! Yesterday I only had a short video consultation about my blood pressure readings, and my doctor activated the prescription digitally right away."
+          },
+          {
+            "speaker": "Frau Becker",
+            "gender": "female",
+            "lineDe": "Wie praktisch! Ich war erst skeptisch, weil ich mich mit Apps nicht so gut auskenne, aber hier hat einfach meine normale Gesundheitskarte gereicht.",
+            "lineEn": "How practical! I was skeptical at first because I'm not very familiar with apps, but here my regular health insurance card was completely enough."
+          },
+          {
+            "speaker": "Herr Yılmaz",
+            "gender": "male",
+            "lineDe": "Stimmt, nur bei einem neuen Schmerzmittel meinte die Ärztin, ich solle nächste Woche trotzdem persönlich zur Untersuchung vorbeikommen.",
+            "lineEn": "True, though for a new painkiller the doctor said I should still come by in person for an examination next week."
+          },
+          {
+            "speaker": "Frau Becker",
+            "gender": "female",
+            "lineDe": "Das finde ich beruhigend: Für Routinesachen spart man Zeit, aber wenn etwas unklar ist, schaut eben doch ein Mensch direkt hin.",
+            "lineEn": "I find that reassuring: for routine matters you save time, yet whenever something is unclear, a person still takes a direct look."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-l-easy-1",
+            "prompt": "Warum musste Herr Yılmaz gestern nicht persönlich in die Arztpraxis fahren?",
+            "options": [
+              "Die Praxis war wegen Urlaub geschlossen.",
+              "Er konnte seine Blutdruckwerte in einer Videosprechstunde besprechen.",
+              "Die Apotheke hat sein Rezept automatisch verlängert.",
+              "Ein Krankenpfleger hat ihn zu Hause besucht."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ich hatte gestern nur eine kurze Videosprechstunde wegen meiner Blutdruckwerte",
+            "explanation": "Herr Yılmaz used a video consultation to discuss his blood pressure and get his e-prescription."
+          },
+          {
+            "id": "b2-06-l-easy-2",
+            "prompt": "Was hat Frau Becker am E-Rezept positiv überrascht?",
+            "options": [
+              "Dass sie die Medikamente kostenlos erhalten hat.",
+              "Dass sie keine spezielle Smartphone-App brauchte, sondern ihre Karte genügte.",
+              "Dass die Apotheke direkt nach Hause liefert.",
+              "Dass kein Arztgespräch mehr nötig war."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "hier hat einfach meine normale Gesundheitskarte gereicht",
+            "explanation": "Although initially skeptical about apps, Frau Becker found her regular health card sufficed at the pharmacy."
+          },
+          {
+            "id": "b2-06-l-easy-3",
+            "prompt": "Weshalb soll Herr Yılmaz kommende Woche doch in die Praxis gehen?",
+            "options": [
+              "Um seine Gesundheitskarte neu registrieren zu lassen.",
+              "Für eine persönliche Untersuchung wegen anhaltender Beschwerden.",
+              "Weil das digitale Rezept technisch fehlgeschlagen ist.",
+              "Um einen neuen Impfpass abzuholen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ich solle nächste Woche trotzdem persönlich zur Untersuchung vorbeikommen",
+            "explanation": "Because he needed a new pain medication, the doctor asked him to come in person for an exam."
+          },
+          {
+            "id": "b2-06-l-easy-4",
+            "prompt": "Worauf einigen sich beide im Fazit über digitale Medizin?",
+            "options": [
+              "Sie ersetzt langfristig alle Hausarztpraxen.",
+              "Sie eignet sich für Routineabläufe, ersetzt aber keine persönlichen Untersuchungen bei Unklarheiten.",
+              "Sie ist für ältere Menschen grundsätzlich zu kompliziert.",
+              "Sie führt häufig zu langen Schlangen in Apotheken."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Für Routinesachen spart man Zeit, aber wenn etwas unklar ist, schaut eben doch ein Mensch direkt hin.",
+            "explanation": "Frau Becker sums up that digital tools save time for routine cases while in-person exams stay crucial when unclear."
+          }
+        ],
+        "id": "b2-06-listen-easy-1"
+      },
+      {
+        "id": "b2-06-listen-easy-2",
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Praxisgespräch — Teil 2 (Gespräch)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing Medicine, Healthcare & Bioethics.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.",
+            "lineEn": "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+            "lineEn": "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-listen-easy-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\"."
+          },
+          {
+            "id": "b2-06-listen-easy-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-06-listen-easy-3",
+        "tier": "easy",
+        "formatLabel": "Hören Teil 1 · Praxisgespräch — Teil 3 (Ansage / Nachricht)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Sprachnachricht",
+        "contextEn": "Short audio message on Medicine, Healthcare & Bioethics.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.",
+            "lineEn": "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.",
+            "lineEn": "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-listen-easy-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "The museum opens at midnight.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.\"."
+          },
+          {
+            "id": "b2-06-listen-easy-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "No food is allowed.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\"."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 2 · Gesundheitsmagazin",
+        "title": "Warum Prävention oft zu kurz kommt",
+        "contextEn": "A health radio host speaks with preventive medicine specialist Dr. Sabine Hartmann about why early screenings are underused.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Frau Dr. Hartmann, gesetzliche Kassen finanzieren viele Vorsorgeuntersuchungen, dennoch geht weniger als die Hälfte der Berechtigten regelmäßig hin. Woran liegt das?",
+            "lineEn": "Dr. Hartmann, public health insurers fund many preventive check-ups, yet less than half of eligible people attend regularly. Why is that?"
+          },
+          {
+            "speaker": "Dr. Hartmann",
+            "gender": "female",
+            "lineDe": "Erstens fürchten viele Menschen schlechte Befunde und schieben Termine auf, solange sie keine akuten Schmerzen spüren. Zweitens fehlt im Arbeitsalltag oft schlicht die Zeit für Arztbesuche tagsüber.",
+            "lineEn": "First, many people fear bad test results and postpone appointments as long as they feel no acute pain. Second, during the workday there is often simply no time for daytime doctor visits."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Manche Kassen bieten Bonuspunkte für Check-ups an. Bringen solche Anreize tatsächlich etwas?",
+            "lineEn": "Some insurers offer bonus points for check-ups. Do such incentives actually achieve anything?"
+          },
+          {
+            "speaker": "Dr. Hartmann",
+            "gender": "female",
+            "lineDe": "Sie motivieren vor allem jene, die ohnehin gesundheitsbewusst leben. Viel wirksamer wären persönliche Einladungsbriefe mit konkreten Terminvorschlägen sowie betriebliche Gesundheitsangebote direkt am Arbeitsplatz.",
+            "lineEn": "They mainly motivate those who already live health-consciously. Far more effective would be personal invitation letters with concrete appointment suggestions as well as workplace health offers directly on site."
+          },
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Und lohnt sich präventive Medizin auch volkswirtschaftlich?",
+            "lineEn": "And does preventive medicine also pay off economically?"
+          },
+          {
+            "speaker": "Dr. Hartmann",
+            "gender": "female",
+            "lineDe": "Eindeutig ja! Eine früh erkannte Erkrankung lässt sich meist schonend ambulant behandeln, anstatt dass Jahre später kostspielige Klinikaufenthalte nötig werden.",
+            "lineEn": "Clearly yes! An illness detected early can usually be treated gently on an outpatient basis instead of requiring costly hospital stays years later."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-l-intermediate-1",
+            "prompt": "Welche beiden Gründe nennt Dr. Hartmann dafür, dass Vorsorgetermine ausgelassen werden?",
+            "options": [
+              "Hohe Zuzahlungen und unfreundliche Praxisteams.",
+              "Angst vor unerwünschten Diagnosen und Zeitmangel während der Arbeitszeit.",
+              "Zu geringe Qualität der Laboruntersuchungen und weite Wege.",
+              "Unklare Informationen in medizinischen Fachzeitschriften."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Erstens fürchten viele Menschen schlechte Befunde und schieben Termine auf, solange sie keine akuten Schmerzen spüren. Zweitens fehlt im Arbeitsalltag oft schlicht die Zeit für Arztbesuche tagsüber.",
+            "explanation": "People fear unfavorable findings when feeling fine, and struggle to fit daytime appointments into work schedules."
+          },
+          {
+            "id": "b2-06-l-intermediate-2",
+            "prompt": "Wie beurteilt die Ärztin Bonussysteme der Krankenkassen?",
+            "options": [
+              "Sie erreichen vor allem Menschen, die ohnehin regelmäßig zur Vorsorge gehen.",
+              "Sie verdoppeln die Teilnahmequote innerhalb eines Jahres.",
+              "Sie führen oft zu unnötigen Doppeluntersuchungen.",
+              "Sie sollten durch Geldstrafen ersetzt werden."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "Sie motivieren vor allem jene, die ohnehin gesundheitsbewusst leben.",
+            "explanation": "Bonus points primarily reach people who are already health-conscious rather than new target groups."
+          },
+          {
+            "id": "b2-06-l-intermediate-3",
+            "prompt": "Welche Maßnahmen hält Dr. Hartmann für wirksamer?",
+            "options": [
+              "Höhere Versicherungsbeiträge für Ungeprüfte.",
+              "Direkte Einladungen mit Terminvorschlag und Checks am Arbeitsplatz.",
+              "Werbespots im Abendfernsehen.",
+              "Kostenlose Medikamente nach jedem Arztbesuch."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "persönliche Einladungsbriefe mit konkreten Terminvorschlägen sowie betriebliche Gesundheitsangebote direkt am Arbeitsplatz",
+            "explanation": "Concrete appointment invitations and workplace screenings lower everyday barriers effectively."
+          },
+          {
+            "id": "b2-06-l-intermediate-4",
+            "prompt": "Warum zahlt sich Prävention laut dem Interview finanziell aus?",
+            "options": [
+              "Weil Früherkennung spätere teure Krankenhausbehandlungen oft verhindert.",
+              "Weil Patientinnen dann weniger Urlaubstage nehmen.",
+              "Weil Arztpraxen weniger Personal benötigen.",
+              "Weil Laboruntersuchungen deutlich billiger geworden sind."
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "lässt sich meist schonend ambulant behandeln, anstatt dass Jahre später kostspielige Klinikaufenthalte nötig werden",
+            "explanation": "Early-stage outpatient treatment prevents expensive hospital stays down the road."
+          }
+        ],
+        "id": "b2-06-listen-intermediate-1"
+      },
+      {
+        "id": "b2-06-listen-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 2 · Gesundheitsmagazin — Teil 2 (Gespräch)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing Medicine, Healthcare & Bioethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.",
+            "lineEn": "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+            "lineEn": "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-listen-intermediate-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\"."
+          },
+          {
+            "id": "b2-06-listen-intermediate-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-06-listen-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Hören Teil 2 · Gesundheitsmagazin — Teil 3 (Ansage / Nachricht)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Sprachnachricht",
+        "contextEn": "Short audio message on Medicine, Healthcare & Bioethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.",
+            "lineEn": "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.",
+            "lineEn": "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-listen-intermediate-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "The museum opens at midnight.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.\"."
+          },
+          {
+            "id": "b2-06-listen-intermediate-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "No food is allowed.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\"."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Ethik-Podium",
+        "title": "Darf eine KI über medizinische Dringlichkeit mitentscheiden?",
+        "contextEn": "Moderator Leonie Stein hosts a bioethics debate between emergency physician Dr. Markus Wolf and medical ethicist Prof. Eva Lind.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Leonie Stein",
+            "gender": "female",
+            "lineDe": "Willkommen zu unserer Debatte. Herr Dr. Wolf, in überfüllten Notaufnahmen testen erste Kliniken KI-Systeme, die Patientinnen nach Dringlichkeit vorsortieren. Ist das verantwortbar?",
+            "lineEn": "Welcome to our debate. Dr. Wolf, in overcrowded emergency rooms the first hospitals are testing AI systems that pre-sort patients by urgency. Is that responsible?"
+          },
+          {
+            "speaker": "Dr. Wolf",
+            "gender": "male",
+            "lineDe": "Angesichts unseres akuten Personalmangels kann eine strukturierte Ersteinschätzung lebensrettend sein. Wenn ein Algorithmus versteckte Warnzeichen in Blutwerten und Vitaldaten blitzschnell erkennt, übersehen wir seltener stille Notfälle.",
+            "lineEn": "In view of our acute staffing shortage, a structured initial assessment can be lifesaving. If an algorithm detects hidden warning signs in blood values and vital signs at lightning speed, we overlook silent emergencies less often."
+          },
+          {
+            "speaker": "Prof. Lind",
+            "gender": "female",
+            "lineDe": "Als Warnsignal im Hintergrund befürworte ich das durchaus, Herr Wolf. Problematisch wird es jedoch, sobald wir Menschen eine Prioritätszahl blind glauben oder Trainingsdaten bestimmte Gruppen benachteiligen.",
+            "lineEn": "As a warning signal in the background I certainly support that, Mr. Wolf. However, it becomes problematic as soon as we humans blindly trust a priority score or training data disadvantage certain groups."
+          },
+          {
+            "speaker": "Dr. Wolf",
+            "gender": "male",
+            "lineDe": "Da bin ich völlig bei Ihnen! Eine Patientin mit untypischen Symptomen – etwa Frauen bei Herzinfarkten – darf nicht durch historische Verzerrungen in den Daten falsch eingestuft werden.",
+            "lineEn": "I am completely with you there! A patient with atypical symptoms—such as women during heart attacks—must not be misclassified due to historical biases in the data."
+          },
+          {
+            "speaker": "Prof. Lind",
+            "gender": "female",
+            "lineDe": "Deshalb braucht jede medizinische KI zwei feste Leitplanken: volle Nachvollziehbarkeit ihrer Kriterien und die unantastbare Pflicht, dass ein Mensch die Entscheidung im direkten Gespräch überprüft.",
+            "lineEn": "Therefore every medical AI needs two firm guardrails: full traceability of its criteria and the inviolable duty that a human reviews the decision in direct conversation."
+          },
+          {
+            "speaker": "Leonie Stein",
+            "gender": "female",
+            "lineDe": "Technik bleibt also ein scharfes Instrument der Diagnostik – solange Empathie und Verantwortung in ärztlicher Hand liegen.",
+            "lineEn": "Technology thus remains a sharp diagnostic instrument—as long as empathy and responsibility stay in physicians' hands."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-l-hard-1",
+            "prompt": "Welchen Nutzen sieht Notfallmediziner Dr. Wolf in einer KI-Vorsortierung?",
+            "options": [
+              "Sie ersetzt Nachtschichten in kleinen Notaufnahmen vollständig.",
+              "Sie entdeckt kritische Muster in Messwerten schneller und reduziert übersehene Notfälle.",
+              "Sie führt automatisch die ersten Blutuntersuchungen durch.",
+              "Sie senkt die Zahl der Patientinnen mit leichten Beschwerden."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Wenn ein Algorithmus versteckte Warnzeichen in Blutwerten und Vitaldaten blitzschnell erkennt, übersehen wir seltener stille Notfälle.",
+            "explanation": "Dr. Wolf highlights fast detection of subtle vital/lab warning signs during staffing shortages."
+          },
+          {
+            "id": "b2-06-l-hard-2",
+            "prompt": "Welches Risiko kritisiert Ethikerin Prof. Lind?",
+            "options": [
+              "Dass ältere Patienten zu häufig ins Krankenhaus kommen.",
+              "Dass blindes Vertrauen und verzerrte Trainingsdaten einzelne Gruppen benachteiligen.",
+              "Dass Notärzte keine eigenen Computerkenntnisse besitzen.",
+              "Dass Versicherungen höhere Beiträge für KI-Kliniken verlangen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sobald wir Menschen eine Prioritätszahl blind glauben oder Trainingsdaten bestimmte Gruppen benachteiligen",
+            "explanation": "Prof. Lind warns against blindly trusting scores and perpetuating biases present in training data."
+          },
+          {
+            "id": "b2-06-l-hard-3",
+            "prompt": "Welches konkrete Beispiel für Verzerrungen nennt Dr. Wolf?",
+            "options": [
+              "Fehlende Blutdruckdaten bei Sportlern.",
+              "Untypische Herzinfarktsymptome bei Frauen in historischen Datensätzen.",
+              "Sprachprobleme an der Klinikrezeption.",
+              "Verspätete Überweisungen aus ländlichen Praxen."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "etwa Frauen bei Herzinfarkten – darf nicht durch historische Verzerrungen in den Daten falsch eingestuft werden",
+            "explanation": "Dr. Wolf agrees by citing atypical heart-attack symptoms in women that biased historical datasets could misclassify."
+          },
+          {
+            "id": "b2-06-l-hard-4",
+            "prompt": "Welche zwei Bedingungen formuliert Prof. Lind für den Einsatz medizinischer KI?",
+            "options": [
+              "Verzicht auf Notfallpauschalen und kürzere Wartezeiten.",
+              "Nachvollziehbare Kriterien und verpflichtende menschliche Prüfung im Gespräch.",
+              "Nutzung ausschließlich bei freiwilligen Vorsorgeuntersuchungen.",
+              "Jährliche Abstimmung durch den Krankenhausbetriebsrat."
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "volle Nachvollziehbarkeit ihrer Kriterien und die unantastbare Pflicht, dass ein Mensch die Entscheidung im direkten Gespräch überprüft",
+            "explanation": "She demands transparent criteria plus mandatory human verification via direct patient interaction."
+          }
+        ],
+        "id": "b2-06-listen-hard-1"
+      },
+      {
+        "id": "b2-06-listen-hard-2",
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Ethik-Podium — Teil 2 (Gespräch)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Kurzes Gespräch",
+        "contextEn": "Short Goethe B2 dialogue practicing Medicine, Healthcare & Bioethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.",
+            "lineEn": "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation."
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.",
+            "lineEn": "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-listen-hard-2-q1",
+            "prompt": "What does Lena say?",
+            "options": [
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "She cannot come today.",
+              "She lives in Zurich."
+            ],
+            "correctIndex": 0,
+            "explanation": "Lena says: \"Für die Verlängerung eines Rezepts oder einfache Nachfragen bietet die Hausarztpraxis nun eine Videosprechstunde an.\"."
+          },
+          {
+            "id": "b2-06-listen-hard-2-q2",
+            "prompt": "What does Tim respond?",
+            "options": [
+              "He needs a new passport.",
+              "In winter, noticeable supply bottlenecks unfortunately occurred for several important pediatric medications.",
+              "For renewing a prescription or simple follow-up questions, the GP practice now offers a video consultation.",
+              "He prefers to stay inside."
+            ],
+            "correctIndex": 1,
+            "explanation": "Tim says: \"Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen.\"."
+          }
+        ]
+      },
+      {
+        "id": "b2-06-listen-hard-3",
+        "tier": "hard",
+        "formatLabel": "Hören Teil 4 · Ethik-Podium — Teil 3 (Ansage / Nachricht)",
+        "title": "Medizin, Gesundheitssystem & Bioethik: Sprachnachricht",
+        "contextEn": "Short audio message on Medicine, Healthcare & Bioethics.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "male",
+            "lineDe": "Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.",
+            "lineEn": "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient."
+          },
+          {
+            "speaker": "Sprecherin",
+            "gender": "female",
+            "lineDe": "Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.",
+            "lineEn": "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b2-06-listen-hard-3-q1",
+            "prompt": "What is the first detail in the message?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "The museum opens at midnight.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "The train is canceled."
+            ],
+            "correctIndex": 0,
+            "explanation": "The message starts with: \"Nach der Auswertung der Laborwerte besprach die Ärztin den unauffälligen Befund ausführlich mit dem Patienten.\"."
+          },
+          {
+            "id": "b2-06-listen-hard-3-q2",
+            "prompt": "What is mentioned next?",
+            "options": [
+              "After evaluating the lab values, the doctor discussed the unremarkable finding in detail with the patient.",
+              "No food is allowed.",
+              "With the help of modern imaging, rare tumors can be diagnosed much more precisely today than in the past.",
+              "Payment is only in cash."
+            ],
+            "correctIndex": 2,
+            "explanation": "Next it states: \"Mithilfe moderner Bildgebung lassen sich seltene Tumore heute wesentlich präziser diagnostizieren als früher.\"."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag",
+        "scenarioEn": "In an online health forum, readers are debating whether digital video consultations can replace traditional doctor visits.",
+        "promptDe": "Verfassen Sie einen Forumsbeitrag zum Thema 'Videosprechstunde in der Hausarztpraxis'. Stellen Sie Vorteile für Patientinnen dar, weisen Sie auf medizinische oder technische Grenzen hin und schildern Sie Ihre persönliche Position.",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-easy-p1",
+            "labelEn": "Explain advantages of telemedicine (time, rural access, infection safety)",
+            "keywordsDe": [
+              "videosprechstunde",
+              "zeit",
+              "rezept",
+              "befund",
+              "ländlich"
+            ]
+          },
+          {
+            "id": "b2-06-w-easy-p2",
+            "labelEn": "Mention physical or technical limitations",
+            "keywordsDe": [
+              "untersuchung",
+              "grenze",
+              "persönlich",
+              "internet",
+              "ältere"
+            ]
+          },
+          {
+            "id": "b2-06-w-easy-p3",
+            "labelEn": "State balanced opinion on how both formats work together",
+            "keywordsDe": [
+              "meiner meinung",
+              "ergänzung",
+              "kombination",
+              "sinnvoll",
+              "ersetzen"
+            ]
+          }
+        ],
+        "minWords": 95,
+        "maxWords": 170,
+        "targetConnectors": [
+          "angesichts",
+          "dennoch",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Angesichts überfüllter Arztpraxen und weiter Anfahrtswege auf dem Land bietet die Videosprechstunde aus meiner Sicht enorme praktische Vorteile. Patientinnen können einfache Nachfragen, Folgerezepte oder unauffällige Befunde bequem von zu Hause aus klären und verringern außerdem das Ansteckungsrisiko im vollen Wartezimmer deutlich. Dennoch darf digitale Medizin den persönlichen Kontakt nicht vollständig ersetzen, weil eine sorgfältige körperliche Untersuchung per Kamera unmöglich ist und gerade ältere Menschen oft mit schwachem Internet oder technischen Hürden kämpfen. Meiner Meinung nach ist Telemedizin deshalb vor allem als sinnvolle Ergänzung zu bewerten, während unklare Beschwerden weiterhin direkt vor Ort abgeklärt werden sollten.",
+        "id": "b2-06-write-easy-1"
+      },
+      {
+        "id": "b2-06-write-easy-2",
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag — Aufgabe 2",
+        "scenarioEn": "In an online health forum, readers are debating whether digital video consultations can replace traditional doctor visits. (Variation 2: include \"healthcare / supply bottleneck\")",
+        "promptDe": "Verfassen Sie einen Forumsbeitrag zum Thema 'Videosprechstunde in der Hausarztpraxis'. Stellen Sie Vorteile für Patientinnen dar, weisen Sie auf medizinische oder technische Grenzen hin und schildern Sie Ihre persönliche Position.\nZusatzpunkt: Verwenden Sie das Wort \"Versorgungsengpass\" (healthcare / supply bottleneck).",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-easy-p1",
+            "labelEn": "Explain advantages of telemedicine (time, rural access, infection safety)",
+            "keywordsDe": [
+              "videosprechstunde",
+              "zeit",
+              "rezept",
+              "befund",
+              "ländlich"
+            ]
+          },
+          {
+            "id": "b2-06-w-easy-p2",
+            "labelEn": "Mention physical or technical limitations",
+            "keywordsDe": [
+              "untersuchung",
+              "grenze",
+              "persönlich",
+              "internet",
+              "ältere"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Versorgungsengpass\" (healthcare / supply bottleneck) in context",
+            "keywordsDe": [
+              "versorgungsengpass",
+              "videosprechstunde",
+              "zeit",
+              "rezept",
+              "befund",
+              "ländlich"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "maxWords": 195,
+        "targetConnectors": [
+          "angesichts",
+          "dennoch",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Angesichts überfüllter Arztpraxen und weiter Anfahrtswege auf dem Land bietet die Videosprechstunde aus meiner Sicht enorme praktische Vorteile. Patientinnen können einfache Nachfragen, Folgerezepte oder unauffällige Befunde bequem von zu Hause aus klären und verringern außerdem das Ansteckungsrisiko im vollen Wartezimmer deutlich. Dennoch darf digitale Medizin den persönlichen Kontakt nicht vollständig ersetzen, weil eine sorgfältige körperliche Untersuchung per Kamera unmöglich ist und gerade ältere Menschen oft mit schwachem Internet oder technischen Hürden kämpfen. Meiner Meinung nach ist Telemedizin deshalb vor allem als sinnvolle Ergänzung zu bewerten, während unklare Beschwerden weiterhin direkt vor Ort abgeklärt werden sollten. Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen."
+      },
+      {
+        "id": "b2-06-write-easy-3",
+        "tier": "easy",
+        "formatLabel": "Schreiben Teil 1 · Forumsbeitrag — Aufgabe 3",
+        "scenarioEn": "In an online health forum, readers are debating whether digital video consultations can replace traditional doctor visits. (Variation 3: include \"preventive check-up / screening\")",
+        "promptDe": "Verfassen Sie einen Forumsbeitrag zum Thema 'Videosprechstunde in der Hausarztpraxis'. Stellen Sie Vorteile für Patientinnen dar, weisen Sie auf medizinische oder technische Grenzen hin und schildern Sie Ihre persönliche Position.\nZusatzpunkt: Verwenden Sie das Wort \"Vorsorgeuntersuchung\" (preventive check-up / screening).",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-easy-p1",
+            "labelEn": "Explain advantages of telemedicine (time, rural access, infection safety)",
+            "keywordsDe": [
+              "videosprechstunde",
+              "zeit",
+              "rezept",
+              "befund",
+              "ländlich"
+            ]
+          },
+          {
+            "id": "b2-06-w-easy-p2",
+            "labelEn": "Mention physical or technical limitations",
+            "keywordsDe": [
+              "untersuchung",
+              "grenze",
+              "persönlich",
+              "internet",
+              "ältere"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Vorsorgeuntersuchung\" (preventive check-up / screening) in context",
+            "keywordsDe": [
+              "vorsorgeuntersuchung",
+              "videosprechstunde",
+              "zeit",
+              "rezept",
+              "befund",
+              "ländlich"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "maxWords": 195,
+        "targetConnectors": [
+          "angesichts",
+          "dennoch",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Angesichts überfüllter Arztpraxen und weiter Anfahrtswege auf dem Land bietet die Videosprechstunde aus meiner Sicht enorme praktische Vorteile. Patientinnen können einfache Nachfragen, Folgerezepte oder unauffällige Befunde bequem von zu Hause aus klären und verringern außerdem das Ansteckungsrisiko im vollen Wartezimmer deutlich. Dennoch darf digitale Medizin den persönlichen Kontakt nicht vollständig ersetzen, weil eine sorgfältige körperliche Untersuchung per Kamera unmöglich ist und gerade ältere Menschen oft mit schwachem Internet oder technischen Hürden kämpfen. Meiner Meinung nach ist Telemedizin deshalb vor allem als sinnvolle Ergänzung zu bewerten, während unklare Beschwerden weiterhin direkt vor Ort abgeklärt werden sollten. Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen."
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 2 · Formeller Vorschlag",
+        "scenarioEn": "As an employee representative, write a formal proposal to your company's health management and insurer to expand workplace preventive check-ups.",
+        "promptDe": "Schreiben Sie eine formelle E-Mail an das betriebliche Gesundheitsmanagement. Begründen Sie den Nutzen präventiver Angebote angesichts steigender Fehlzeiten, nennen Sie Hürden bisheriger Vorsorge und schlagen Sie konkrete Vorsorgetage im Betrieb vor.",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-intermediate-p1",
+            "labelEn": "Explain importance of prevention due to stress/absenteeism",
+            "keywordsDe": [
+              "präventiv",
+              "vorsorge",
+              "krankheit",
+              "fehlzeit",
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "b2-06-w-intermediate-p2",
+            "labelEn": "Identify barriers keeping staff from external check-ups",
+            "keywordsDe": [
+              "zeitmangel",
+              "arbeitszeit",
+              "termin",
+              "hürde",
+              "aufschieben"
+            ]
+          },
+          {
+            "id": "b2-06-w-intermediate-p3",
+            "labelEn": "Propose concrete on-site check-up days during work hours",
+            "keywordsDe": [
+              "vorsorgetag",
+              "vor ort",
+              "schlage vor",
+              "untersuchung",
+              "unterstütz"
+            ]
+          }
+        ],
+        "minWords": 115,
+        "maxWords": 195,
+        "targetConnectors": [
+          "infolge",
+          "darüber hinaus",
+          "anstatt",
+          "sodass"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren des Gesundheitsmanagements, infolge der hohen Arbeitsbelastung in den vergangenen Monaten beobachten wir in mehreren Abteilungen leider zunehmende gesundheitliche Beschwerden und längere krankheitsbedingte Fehlzeiten. Obwohl viele Beschäftigte den Wert medizinischer Vorsorge kennen, werden reguläre Vorsorgeuntersuchungen aus Zeitmangel im Alltag häufig aufgeschoben, weil Arzttermine tagsüber kaum mit festen Schichten vereinbar sind. Darüber hinaus schreckt die lange Wartezeit auf Facharzttermine viele Kolleginnen ab. Anstatt auf teure Behandlungen nach einer Erkrankung zu warten, schlage ich vor, zweimal jährlich freiwillige Gesundheitstage direkt vor Ort im Betrieb einzurichten. Mobile Ärzteteams könnten während der regulären Arbeitszeit kurze präventive Checks sowie individuelle Beratung anbieten, sodass möglichst viele Mitarbeitende unkompliziert teilnehmen können. Für eine rasche Rückmeldung zu diesem Vorschlag danke ich Ihnen sehr.",
+        "id": "b2-06-write-intermediate-1"
+      },
+      {
+        "id": "b2-06-write-intermediate-2",
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 2 · Formeller Vorschlag — Aufgabe 2",
+        "scenarioEn": "As an employee representative, write a formal proposal to your company's health management and insurer to expand workplace preventive check-ups. (Variation 2: include \"healthcare / supply bottleneck\")",
+        "promptDe": "Schreiben Sie eine formelle E-Mail an das betriebliche Gesundheitsmanagement. Begründen Sie den Nutzen präventiver Angebote angesichts steigender Fehlzeiten, nennen Sie Hürden bisheriger Vorsorge und schlagen Sie konkrete Vorsorgetage im Betrieb vor.\nZusatzpunkt: Verwenden Sie das Wort \"Versorgungsengpass\" (healthcare / supply bottleneck).",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-intermediate-p1",
+            "labelEn": "Explain importance of prevention due to stress/absenteeism",
+            "keywordsDe": [
+              "präventiv",
+              "vorsorge",
+              "krankheit",
+              "fehlzeit",
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "b2-06-w-intermediate-p2",
+            "labelEn": "Identify barriers keeping staff from external check-ups",
+            "keywordsDe": [
+              "zeitmangel",
+              "arbeitszeit",
+              "termin",
+              "hürde",
+              "aufschieben"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Versorgungsengpass\" (healthcare / supply bottleneck) in context",
+            "keywordsDe": [
+              "versorgungsengpass",
+              "präventiv",
+              "vorsorge",
+              "krankheit",
+              "fehlzeit",
+              "gesundheit"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "maxWords": 220,
+        "targetConnectors": [
+          "infolge",
+          "darüber hinaus",
+          "anstatt",
+          "sodass"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren des Gesundheitsmanagements, infolge der hohen Arbeitsbelastung in den vergangenen Monaten beobachten wir in mehreren Abteilungen leider zunehmende gesundheitliche Beschwerden und längere krankheitsbedingte Fehlzeiten. Obwohl viele Beschäftigte den Wert medizinischer Vorsorge kennen, werden reguläre Vorsorgeuntersuchungen aus Zeitmangel im Alltag häufig aufgeschoben, weil Arzttermine tagsüber kaum mit festen Schichten vereinbar sind. Darüber hinaus schreckt die lange Wartezeit auf Facharzttermine viele Kolleginnen ab. Anstatt auf teure Behandlungen nach einer Erkrankung zu warten, schlage ich vor, zweimal jährlich freiwillige Gesundheitstage direkt vor Ort im Betrieb einzurichten. Mobile Ärzteteams könnten während der regulären Arbeitszeit kurze präventive Checks sowie individuelle Beratung anbieten, sodass möglichst viele Mitarbeitende unkompliziert teilnehmen können. Für eine rasche Rückmeldung zu diesem Vorschlag danke ich Ihnen sehr. Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen."
+      },
+      {
+        "id": "b2-06-write-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Schreiben Teil 2 · Formeller Vorschlag — Aufgabe 3",
+        "scenarioEn": "As an employee representative, write a formal proposal to your company's health management and insurer to expand workplace preventive check-ups. (Variation 3: include \"preventive check-up / screening\")",
+        "promptDe": "Schreiben Sie eine formelle E-Mail an das betriebliche Gesundheitsmanagement. Begründen Sie den Nutzen präventiver Angebote angesichts steigender Fehlzeiten, nennen Sie Hürden bisheriger Vorsorge und schlagen Sie konkrete Vorsorgetage im Betrieb vor.\nZusatzpunkt: Verwenden Sie das Wort \"Vorsorgeuntersuchung\" (preventive check-up / screening).",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-intermediate-p1",
+            "labelEn": "Explain importance of prevention due to stress/absenteeism",
+            "keywordsDe": [
+              "präventiv",
+              "vorsorge",
+              "krankheit",
+              "fehlzeit",
+              "gesundheit"
+            ]
+          },
+          {
+            "id": "b2-06-w-intermediate-p2",
+            "labelEn": "Identify barriers keeping staff from external check-ups",
+            "keywordsDe": [
+              "zeitmangel",
+              "arbeitszeit",
+              "termin",
+              "hürde",
+              "aufschieben"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Vorsorgeuntersuchung\" (preventive check-up / screening) in context",
+            "keywordsDe": [
+              "vorsorgeuntersuchung",
+              "präventiv",
+              "vorsorge",
+              "krankheit",
+              "fehlzeit",
+              "gesundheit"
+            ]
+          }
+        ],
+        "minWords": 110,
+        "maxWords": 220,
+        "targetConnectors": [
+          "infolge",
+          "darüber hinaus",
+          "anstatt",
+          "sodass"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren des Gesundheitsmanagements, infolge der hohen Arbeitsbelastung in den vergangenen Monaten beobachten wir in mehreren Abteilungen leider zunehmende gesundheitliche Beschwerden und längere krankheitsbedingte Fehlzeiten. Obwohl viele Beschäftigte den Wert medizinischer Vorsorge kennen, werden reguläre Vorsorgeuntersuchungen aus Zeitmangel im Alltag häufig aufgeschoben, weil Arzttermine tagsüber kaum mit festen Schichten vereinbar sind. Darüber hinaus schreckt die lange Wartezeit auf Facharzttermine viele Kolleginnen ab. Anstatt auf teure Behandlungen nach einer Erkrankung zu warten, schlage ich vor, zweimal jährlich freiwillige Gesundheitstage direkt vor Ort im Betrieb einzurichten. Mobile Ärzteteams könnten während der regulären Arbeitszeit kurze präventive Checks sowie individuelle Beratung anbieten, sodass möglichst viele Mitarbeitende unkompliziert teilnehmen können. Für eine rasche Rückmeldung zu diesem Vorschlag danke ich Ihnen sehr. Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen."
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 2 · Formelle Beschwerde",
+        "scenarioEn": "During a relative's hospital stay, staff shortages led to uncommunicated delays, unexplained test results, and inadequate discharge instructions. Write a formal complaint to hospital management.",
+        "promptDe": "Verfassen Sie eine formelle Beschwerde an die Klinikleitung bzw. das Beschwerdemanagement eines Krankenhauses. Schildern Sie die unzureichende Kommunikation über Befunde und lange Wartezeiten, würdigen Sie zwar den Einsatz überlasteter Pflegekräfte, fordern Sie aber organisatorische Verbesserungen.",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-hard-p1",
+            "labelEn": "Describe communication failure around test findings and delays",
+            "keywordsDe": [
+              "befund",
+              "wartezeit",
+              "kommunikation",
+              "auskunft",
+              "entlassung"
+            ]
+          },
+          {
+            "id": "b2-06-w-hard-p2",
+            "labelEn": "Acknowledge dedicated nurses despite structural staffing shortage",
+            "keywordsDe": [
+              "pflegekräfte",
+              "personalmangel",
+              "bemüh",
+              "überlast",
+              "respekt"
+            ]
+          },
+          {
+            "id": "b2-06-w-hard-p3",
+            "labelEn": "Demand concrete organizational remedies and written feedback",
+            "keywordsDe": [
+              "abhilfe",
+              "stellungnahme",
+              "organisation",
+              "gespräch",
+              "erwarte"
+            ]
+          }
+        ],
+        "minWords": 135,
+        "maxWords": 220,
+        "targetConnectors": [
+          "ungeachtet",
+          "infolge",
+          "dennoch",
+          "zugunsten"
+        ],
+        "modelAnswerDe": "Sehr geehrte Klinikleitung, sehr geehrtes Beschwerdemanagement, hiermit möchte ich mich förmlich über die organisatorischen Abläufe während des stationären Aufenthalts meiner Mutter vom zehnten bis vierzehnten Oktober beschweren. Ungeachtet mehrerer freundlicher Nachfragen erhielten weder sie noch wir als Angehörige über zwei Tage hinweg eine verständliche Auskunft zu wichtigen Befunden. Bei der Entlassung lagen zudem unvollständige Unterlagen vor, während wir über vier Stunden ohne Erklärung warten mussten. Mir ist durchaus bewusst, dass infolge des akuten Personalmangels die Pflegekräfte auf Ihrer Station unter extremer Überlastung arbeiten und sich dennoch rührend um einzelne Patientinnen bemüht haben. Gerade zugunsten einer sicheren Versorgung und zur Entlastung des Teams darf mangelnde Kommunikation jedoch nicht zur Regel werden. Ich erwarte daher bis Ende des Monats eine schriftliche Stellungnahme sowie konkrete Maßnahmen zur Abhilfe, etwa feste tägliche Sprechzeiten für Angehörige und ein verbindliches Entlassungsprotokoll.",
+        "id": "b2-06-write-hard-1"
+      },
+      {
+        "id": "b2-06-write-hard-2",
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 2 · Formelle Beschwerde — Aufgabe 2",
+        "scenarioEn": "During a relative's hospital stay, staff shortages led to uncommunicated delays, unexplained test results, and inadequate discharge instructions. Write a formal complaint to hospital management. (Variation 2: include \"healthcare / supply bottleneck\")",
+        "promptDe": "Verfassen Sie eine formelle Beschwerde an die Klinikleitung bzw. das Beschwerdemanagement eines Krankenhauses. Schildern Sie die unzureichende Kommunikation über Befunde und lange Wartezeiten, würdigen Sie zwar den Einsatz überlasteter Pflegekräfte, fordern Sie aber organisatorische Verbesserungen.\nZusatzpunkt: Verwenden Sie das Wort \"Versorgungsengpass\" (healthcare / supply bottleneck).",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-hard-p1",
+            "labelEn": "Describe communication failure around test findings and delays",
+            "keywordsDe": [
+              "befund",
+              "wartezeit",
+              "kommunikation",
+              "auskunft",
+              "entlassung"
+            ]
+          },
+          {
+            "id": "b2-06-w-hard-p2",
+            "labelEn": "Acknowledge dedicated nurses despite structural staffing shortage",
+            "keywordsDe": [
+              "pflegekräfte",
+              "personalmangel",
+              "bemüh",
+              "überlast",
+              "respekt"
+            ]
+          },
+          {
+            "id": "pt-2",
+            "labelEn": "Use \"Versorgungsengpass\" (healthcare / supply bottleneck) in context",
+            "keywordsDe": [
+              "versorgungsengpass",
+              "befund",
+              "wartezeit",
+              "kommunikation",
+              "auskunft",
+              "entlassung"
+            ]
+          }
+        ],
+        "minWords": 130,
+        "maxWords": 245,
+        "targetConnectors": [
+          "ungeachtet",
+          "infolge",
+          "dennoch",
+          "zugunsten"
+        ],
+        "modelAnswerDe": "Sehr geehrte Klinikleitung, sehr geehrtes Beschwerdemanagement, hiermit möchte ich mich förmlich über die organisatorischen Abläufe während des stationären Aufenthalts meiner Mutter vom zehnten bis vierzehnten Oktober beschweren. Ungeachtet mehrerer freundlicher Nachfragen erhielten weder sie noch wir als Angehörige über zwei Tage hinweg eine verständliche Auskunft zu wichtigen Befunden. Bei der Entlassung lagen zudem unvollständige Unterlagen vor, während wir über vier Stunden ohne Erklärung warten mussten. Mir ist durchaus bewusst, dass infolge des akuten Personalmangels die Pflegekräfte auf Ihrer Station unter extremer Überlastung arbeiten und sich dennoch rührend um einzelne Patientinnen bemüht haben. Gerade zugunsten einer sicheren Versorgung und zur Entlastung des Teams darf mangelnde Kommunikation jedoch nicht zur Regel werden. Ich erwarte daher bis Ende des Monats eine schriftliche Stellungnahme sowie konkrete Maßnahmen zur Abhilfe, etwa feste tägliche Sprechzeiten für Angehörige und ein verbindliches Entlassungsprotokoll. Im Winter kam es bei mehreren wichtigen Kinderarzneimitteln leider zu spürbaren Versorgungsengpässen."
+      },
+      {
+        "id": "b2-06-write-hard-3",
+        "tier": "hard",
+        "formatLabel": "Schreiben Teil 2 · Formelle Beschwerde — Aufgabe 3",
+        "scenarioEn": "During a relative's hospital stay, staff shortages led to uncommunicated delays, unexplained test results, and inadequate discharge instructions. Write a formal complaint to hospital management. (Variation 3: include \"preventive check-up / screening\")",
+        "promptDe": "Verfassen Sie eine formelle Beschwerde an die Klinikleitung bzw. das Beschwerdemanagement eines Krankenhauses. Schildern Sie die unzureichende Kommunikation über Befunde und lange Wartezeiten, würdigen Sie zwar den Einsatz überlasteter Pflegekräfte, fordern Sie aber organisatorische Verbesserungen.\nZusatzpunkt: Verwenden Sie das Wort \"Vorsorgeuntersuchung\" (preventive check-up / screening).",
+        "requiredPoints": [
+          {
+            "id": "b2-06-w-hard-p1",
+            "labelEn": "Describe communication failure around test findings and delays",
+            "keywordsDe": [
+              "befund",
+              "wartezeit",
+              "kommunikation",
+              "auskunft",
+              "entlassung"
+            ]
+          },
+          {
+            "id": "b2-06-w-hard-p2",
+            "labelEn": "Acknowledge dedicated nurses despite structural staffing shortage",
+            "keywordsDe": [
+              "pflegekräfte",
+              "personalmangel",
+              "bemüh",
+              "überlast",
+              "respekt"
+            ]
+          },
+          {
+            "id": "pt-3",
+            "labelEn": "Use \"Vorsorgeuntersuchung\" (preventive check-up / screening) in context",
+            "keywordsDe": [
+              "vorsorgeuntersuchung",
+              "befund",
+              "wartezeit",
+              "kommunikation",
+              "auskunft",
+              "entlassung"
+            ]
+          }
+        ],
+        "minWords": 130,
+        "maxWords": 245,
+        "targetConnectors": [
+          "ungeachtet",
+          "infolge",
+          "dennoch",
+          "zugunsten"
+        ],
+        "modelAnswerDe": "Sehr geehrte Klinikleitung, sehr geehrtes Beschwerdemanagement, hiermit möchte ich mich förmlich über die organisatorischen Abläufe während des stationären Aufenthalts meiner Mutter vom zehnten bis vierzehnten Oktober beschweren. Ungeachtet mehrerer freundlicher Nachfragen erhielten weder sie noch wir als Angehörige über zwei Tage hinweg eine verständliche Auskunft zu wichtigen Befunden. Bei der Entlassung lagen zudem unvollständige Unterlagen vor, während wir über vier Stunden ohne Erklärung warten mussten. Mir ist durchaus bewusst, dass infolge des akuten Personalmangels die Pflegekräfte auf Ihrer Station unter extremer Überlastung arbeiten und sich dennoch rührend um einzelne Patientinnen bemüht haben. Gerade zugunsten einer sicheren Versorgung und zur Entlastung des Teams darf mangelnde Kommunikation jedoch nicht zur Regel werden. Ich erwarte daher bis Ende des Monats eine schriftliche Stellungnahme sowie konkrete Maßnahmen zur Abhilfe, etwa feste tägliche Sprechzeiten für Angehörige und ein verbindliches Entlassungsprotokoll. Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Present opportunities and limits of telemedicine for rural and urban patients.",
+        "promptDe": "Halten Sie einen kurzen Vortrag zum Thema 'Telemedizin und Videosprechstunden'. Erklären Sie typische Einsatzmöglichkeiten, wägen Sie Vorteile und Grenzen ab und ziehen Sie ein Fazit.",
+        "cueCards": [
+          "Einsatzmöglichkeiten der Videosprechstunde nennen",
+          "Vorteile und technische/medizinische Grenzen abwägen",
+          "Persönliche Bewertung formulieren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Describing telemedicine uses",
+            "patternsDe": [
+              "videosprechstunde",
+              "rezept",
+              "befund",
+              "ländlich",
+              "zuerst"
+            ]
+          },
+          {
+            "labelEn": "Weighing limits and barriers",
+            "patternsDe": [
+              "grenze",
+              "körperlich",
+              "untersuchung",
+              "allerdings",
+              "ältere"
+            ]
+          },
+          {
+            "labelEn": "Giving concluding stance",
+            "patternsDe": [
+              "ergänzung",
+              "meiner meinung",
+              "sinnvoll",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 75,
+        "modelTranscriptDe": "In meinem Kurzvortrag beschäftige ich mich mit den Chancen und Grenzen der Telemedizin. Zuerst hilft eine Videosprechstunde besonders in ländlichen Regionen, wenn man ein Rezept verlängern oder einfache Befunde besprechen möchte, und spart zusätzlich viel Wartezeit. Allerdings gibt es klare Grenzen, weil eine körperliche Untersuchung am Bildschirm unmöglich bleibt und manche ältere Menschen unsicher mit neuer Technik umgehen. Meiner Meinung nach ist die Videosprechstunde deshalb eine sehr sinnvolle Ergänzung, sollte den persönlichen Arztbesuch bei akuten Beschwerden aber niemals verdrängen.",
+        "partnerQuestionDe": "Würden Sie persönlich bei einem unbekannten Arzt eine erste Diagnose per Video akzeptieren?",
+        "id": "b2-06-speak-easy-1"
+      },
+      {
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Present opportunities and limits of telemedicine for rural and urban patients.",
+        "promptDe": "Halten Sie einen kurzen Vortrag zum Thema 'Telemedizin und Videosprechstunden'. Erklären Sie typische Einsatzmöglichkeiten, wägen Sie Vorteile und Grenzen ab und ziehen Sie ein Fazit.",
+        "cueCards": [
+          "Einsatzmöglichkeiten der Videosprechstunde nennen",
+          "Vorteile und technische/medizinische Grenzen abwägen",
+          "Persönliche Bewertung formulieren"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Describing telemedicine uses",
+            "patternsDe": [
+              "videosprechstunde",
+              "rezept",
+              "befund",
+              "ländlich",
+              "zuerst"
+            ]
+          },
+          {
+            "labelEn": "Weighing limits and barriers",
+            "patternsDe": [
+              "grenze",
+              "körperlich",
+              "untersuchung",
+              "allerdings",
+              "ältere"
+            ]
+          },
+          {
+            "labelEn": "Giving concluding stance",
+            "patternsDe": [
+              "ergänzung",
+              "meiner meinung",
+              "sinnvoll",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 75,
+        "modelTranscriptDe": "In meinem Kurzvortrag beschäftige ich mich mit den Chancen und Grenzen der Telemedizin. Zuerst hilft eine Videosprechstunde besonders in ländlichen Regionen, wenn man ein Rezept verlängern oder einfache Befunde besprechen möchte, und spart zusätzlich viel Wartezeit. Allerdings gibt es klare Grenzen, weil eine körperliche Untersuchung am Bildschirm unmöglich bleibt und manche ältere Menschen unsicher mit neuer Technik umgehen. Meiner Meinung nach ist die Videosprechstunde deshalb eine sehr sinnvolle Ergänzung, sollte den persönlichen Arztbesuch bei akuten Beschwerden aber niemals verdrängen.",
+        "partnerQuestionDe": "Würden Sie persönlich bei einem unbekannten Arzt eine erste Diagnose per Video akzeptieren?",
+        "id": "b2-06-speak-easy-2"
+      },
+      {
+        "id": "b2-06-speak-easy-3",
+        "tier": "easy",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag — Teil 3",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Present opportunities and limits of telemedicine for rural and urban patients. (Part 3)",
+        "promptDe": "Halten Sie einen kurzen Vortrag zum Thema 'Telemedizin und Videosprechstunden'. Erklären Sie typische Einsatzmöglichkeiten, wägen Sie Vorteile und Grenzen ab und ziehen Sie ein Fazit. Beziehen Sie auch \"Vorsorgeuntersuchung\" (preventive check-up / screening) ein.",
+        "cueCards": [
+          "Einsatzmöglichkeiten der Videosprechstunde nennen",
+          "Vorteile und technische/medizinische Grenzen abwägen",
+          "Persönliche Bewertung formulieren",
+          "Vorsorgeuntersuchung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Describing telemedicine uses",
+            "patternsDe": [
+              "videosprechstunde",
+              "rezept",
+              "befund",
+              "ländlich",
+              "zuerst"
+            ]
+          },
+          {
+            "labelEn": "Weighing limits and barriers",
+            "patternsDe": [
+              "grenze",
+              "körperlich",
+              "untersuchung",
+              "allerdings",
+              "ältere"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Vorsorgeuntersuchung\" (preventive check-up / screening)",
+            "patternsDe": [
+              "vorsorgeuntersuchung"
+            ]
+          }
+        ],
+        "minWords": 71,
+        "modelTranscriptDe": "In meinem Kurzvortrag beschäftige ich mich mit den Chancen und Grenzen der Telemedizin. Zuerst hilft eine Videosprechstunde besonders in ländlichen Regionen, wenn man ein Rezept verlängern oder einfache Befunde besprechen möchte, und spart zusätzlich viel Wartezeit. Allerdings gibt es klare Grenzen, weil eine körperliche Untersuchung am Bildschirm unmöglich bleibt und manche ältere Menschen unsicher mit neuer Technik umgehen. Meiner Meinung nach ist die Videosprechstunde deshalb eine sehr sinnvolle Ergänzung, sollte den persönlichen Arztbesuch bei akuten Beschwerden aber niemals verdrängen. Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen.",
+        "partnerQuestionDe": "Würden Sie persönlich bei einem unbekannten Arzt eine erste Diagnose per Video akzeptieren?"
+      }
+    ],
+    "intermediate": [
+      {
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Discuss reasons for hospital nursing shortages and measures to improve working conditions.",
+        "promptDe": "Präsentieren Sie das Thema 'Attraktive Arbeitsbedingungen im Gesundheitswesen'. Beschreiben Sie Ursachen für den Mangel an Pflegekräften und erläutern Sie wirksame Lösungsansätze.",
+        "cueCards": [
+          "Ursachen für Überlastung in Kliniken benennen",
+          "Folgen für Patientinnen und Teams erklären",
+          "Konkrete Reformvorschläge vorstellen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identifying causes of shortage",
+            "patternsDe": [
+              "pflegekräfte",
+              "schicht",
+              "überlast",
+              "personalmangel",
+              "infolge"
+            ]
+          },
+          {
+            "labelEn": "Explaining consequences",
+            "patternsDe": [
+              "qualität",
+              "teilzeit",
+              "vertrauen",
+              "auf dem spiel",
+              "deshalb"
+            ]
+          },
+          {
+            "labelEn": "Presenting reform proposals",
+            "patternsDe": [
+              "entlast",
+              "bürokratie",
+              "gehalt",
+              "sollte",
+              "lösung"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Ich möchte heute darüber sprechen, warum immer mehr Pflegekräfte in deutschen Krankenhäusern fehlen und wie sich diese Lage ändern lässt. Infolge unregelmäßiger Schichten, hoher psychischer Belastung und überbordender Dokumentationspflichten wechseln viele Fachkräfte in Teilzeit oder verlassen den Beruf ganz. Dadurch leidet nicht nur das bestehende Team, sondern langfristig steht auch das Vertrauen und die Qualität der Behandlung auf dem Spiel. Eine wirksame Lösung sollte deshalb deutlich über höhere Gehälter hinausgehen: Kliniken müssen verlässliche Dienstpläne garantieren, unnötige Bürokratie abbauen und internationale Kolleginnen beim Spracherwerb sowie der beruflichen Anerkennung besser unterstützen.",
+        "partnerQuestionDe": "Welche Rolle könnte digitale Technik im Krankenhaus spielen, um Pflegekräfte im Alltag zu entlasten?",
+        "id": "b2-06-speak-intermediate-1"
+      },
+      {
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Discuss reasons for hospital nursing shortages and measures to improve working conditions.",
+        "promptDe": "Präsentieren Sie das Thema 'Attraktive Arbeitsbedingungen im Gesundheitswesen'. Beschreiben Sie Ursachen für den Mangel an Pflegekräften und erläutern Sie wirksame Lösungsansätze.",
+        "cueCards": [
+          "Ursachen für Überlastung in Kliniken benennen",
+          "Folgen für Patientinnen und Teams erklären",
+          "Konkrete Reformvorschläge vorstellen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identifying causes of shortage",
+            "patternsDe": [
+              "pflegekräfte",
+              "schicht",
+              "überlast",
+              "personalmangel",
+              "infolge"
+            ]
+          },
+          {
+            "labelEn": "Explaining consequences",
+            "patternsDe": [
+              "qualität",
+              "teilzeit",
+              "vertrauen",
+              "auf dem spiel",
+              "deshalb"
+            ]
+          },
+          {
+            "labelEn": "Presenting reform proposals",
+            "patternsDe": [
+              "entlast",
+              "bürokratie",
+              "gehalt",
+              "sollte",
+              "lösung"
+            ]
+          }
+        ],
+        "minWords": 90,
+        "modelTranscriptDe": "Ich möchte heute darüber sprechen, warum immer mehr Pflegekräfte in deutschen Krankenhäusern fehlen und wie sich diese Lage ändern lässt. Infolge unregelmäßiger Schichten, hoher psychischer Belastung und überbordender Dokumentationspflichten wechseln viele Fachkräfte in Teilzeit oder verlassen den Beruf ganz. Dadurch leidet nicht nur das bestehende Team, sondern langfristig steht auch das Vertrauen und die Qualität der Behandlung auf dem Spiel. Eine wirksame Lösung sollte deshalb deutlich über höhere Gehälter hinausgehen: Kliniken müssen verlässliche Dienstpläne garantieren, unnötige Bürokratie abbauen und internationale Kolleginnen beim Spracherwerb sowie der beruflichen Anerkennung besser unterstützen.",
+        "partnerQuestionDe": "Welche Rolle könnte digitale Technik im Krankenhaus spielen, um Pflegekräfte im Alltag zu entlasten?",
+        "id": "b2-06-speak-intermediate-2"
+      },
+      {
+        "id": "b2-06-speak-intermediate-3",
+        "tier": "intermediate",
+        "formatLabel": "Sprechen Teil 1 · Kurzvortrag — Teil 3",
+        "scenarioEn": "Goethe B2 Sprechen Teil 1: Discuss reasons for hospital nursing shortages and measures to improve working conditions. (Part 3)",
+        "promptDe": "Präsentieren Sie das Thema 'Attraktive Arbeitsbedingungen im Gesundheitswesen'. Beschreiben Sie Ursachen für den Mangel an Pflegekräften und erläutern Sie wirksame Lösungsansätze. Beziehen Sie auch \"Vorsorgeuntersuchung\" (preventive check-up / screening) ein.",
+        "cueCards": [
+          "Ursachen für Überlastung in Kliniken benennen",
+          "Folgen für Patientinnen und Teams erklären",
+          "Konkrete Reformvorschläge vorstellen",
+          "Vorsorgeuntersuchung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Identifying causes of shortage",
+            "patternsDe": [
+              "pflegekräfte",
+              "schicht",
+              "überlast",
+              "personalmangel",
+              "infolge"
+            ]
+          },
+          {
+            "labelEn": "Explaining consequences",
+            "patternsDe": [
+              "qualität",
+              "teilzeit",
+              "vertrauen",
+              "auf dem spiel",
+              "deshalb"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Vorsorgeuntersuchung\" (preventive check-up / screening)",
+            "patternsDe": [
+              "vorsorgeuntersuchung"
+            ]
+          }
+        ],
+        "minWords": 86,
+        "modelTranscriptDe": "Ich möchte heute darüber sprechen, warum immer mehr Pflegekräfte in deutschen Krankenhäusern fehlen und wie sich diese Lage ändern lässt. Infolge unregelmäßiger Schichten, hoher psychischer Belastung und überbordender Dokumentationspflichten wechseln viele Fachkräfte in Teilzeit oder verlassen den Beruf ganz. Dadurch leidet nicht nur das bestehende Team, sondern langfristig steht auch das Vertrauen und die Qualität der Behandlung auf dem Spiel. Eine wirksame Lösung sollte deshalb deutlich über höhere Gehälter hinausgehen: Kliniken müssen verlässliche Dienstpläne garantieren, unnötige Bürokratie abbauen und internationale Kolleginnen beim Spracherwerb sowie der beruflichen Anerkennung besser unterstützen. Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen.",
+        "partnerQuestionDe": "Welche Rolle könnte digitale Technik im Krankenhaus spielen, um Pflegekräfte im Alltag zu entlasten?"
+      }
+    ],
+    "hard": [
+      {
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Strukturierte Debatte",
+        "scenarioEn": "Goethe B2 Sprechen Teil 2: Debate the ethical boundaries of using AI diagnostics and triage tools in hospitals.",
+        "promptDe": "Diskutieren Sie die Streitfrage: 'Wie weit darf Künstliche Intelligenz bei medizinischen Diagnosen und in der Notaufnahme eingesetzt werden?' Wägen Sie Effizienz und Sicherheit gegen ethische Risiken ab.",
+        "cueCards": [
+          "Chancen schneller KI-Auswertung bei Befunden betonen",
+          "Ethische Risiken und fehlerhafte Daten benennen",
+          "Verbindliche ärztliche Verantwortung einfordern"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlighting diagnostic speed",
+            "patternsDe": [
+              "diagnost",
+              "befund",
+              "schnell",
+              "fehler",
+              "angesichts"
+            ]
+          },
+          {
+            "labelEn": "Raising bioethical concerns",
+            "patternsDe": [
+              "ethik",
+              "daten",
+              "benachteilig",
+              "vertrauen",
+              "risiko"
+            ]
+          },
+          {
+            "labelEn": "Insisting on human accountability",
+            "patternsDe": [
+              "verantwortung",
+              "ärzt",
+              "entscheidung",
+              "meiner meinung",
+              "kontrolle"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Angesichts personell überfüllter Kliniken bietet Künstliche Intelligenz in der modernen Medizin ohne Zweifel beeindruckende Chancen, doch wir müssen hierfür klare ethische Grenzen ziehen. Einerseits können spezialisierte Programme komplexe Röntgenbilder und Laborwerte extrem schnell auswerten, gefährliche Befunde frühzeitig markieren und so menschliche Flüchtigkeitsfehler im Arbeitsstress spürbar verringern. Andererseits birgt eine automatische Vorsortierung erhebliche Risiken, sobald verzerrte Trainingsdaten bestimmte Patientengruppen systematisch benachteiligen oder wenn unter großem Zeitdruck blind auf eine Prioritätszahl vertraut wird. Meiner Meinung nach darf eine Maschine deshalb niemals eigenständig über medizinische Behandlungsprioritäten entscheiden. Die volle Verantwortung sowie die persönliche Aufklärung im Gespräch müssen unter strenger Kontrolle stets in ärztlicher Hand bleiben.",
+        "partnerQuestionDe": "Sollten Patientinnen ein ausdrückliches Recht haben, eine rein ärztliche Bewertung ohne KI-Analyse zu verlangen?",
+        "id": "b2-06-speak-hard-1"
+      },
+      {
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Strukturierte Debatte",
+        "scenarioEn": "Goethe B2 Sprechen Teil 2: Debate the ethical boundaries of using AI diagnostics and triage tools in hospitals.",
+        "promptDe": "Diskutieren Sie die Streitfrage: 'Wie weit darf Künstliche Intelligenz bei medizinischen Diagnosen und in der Notaufnahme eingesetzt werden?' Wägen Sie Effizienz und Sicherheit gegen ethische Risiken ab.",
+        "cueCards": [
+          "Chancen schneller KI-Auswertung bei Befunden betonen",
+          "Ethische Risiken und fehlerhafte Daten benennen",
+          "Verbindliche ärztliche Verantwortung einfordern"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlighting diagnostic speed",
+            "patternsDe": [
+              "diagnost",
+              "befund",
+              "schnell",
+              "fehler",
+              "angesichts"
+            ]
+          },
+          {
+            "labelEn": "Raising bioethical concerns",
+            "patternsDe": [
+              "ethik",
+              "daten",
+              "benachteilig",
+              "vertrauen",
+              "risiko"
+            ]
+          },
+          {
+            "labelEn": "Insisting on human accountability",
+            "patternsDe": [
+              "verantwortung",
+              "ärzt",
+              "entscheidung",
+              "meiner meinung",
+              "kontrolle"
+            ]
+          }
+        ],
+        "minWords": 105,
+        "modelTranscriptDe": "Angesichts personell überfüllter Kliniken bietet Künstliche Intelligenz in der modernen Medizin ohne Zweifel beeindruckende Chancen, doch wir müssen hierfür klare ethische Grenzen ziehen. Einerseits können spezialisierte Programme komplexe Röntgenbilder und Laborwerte extrem schnell auswerten, gefährliche Befunde frühzeitig markieren und so menschliche Flüchtigkeitsfehler im Arbeitsstress spürbar verringern. Andererseits birgt eine automatische Vorsortierung erhebliche Risiken, sobald verzerrte Trainingsdaten bestimmte Patientengruppen systematisch benachteiligen oder wenn unter großem Zeitdruck blind auf eine Prioritätszahl vertraut wird. Meiner Meinung nach darf eine Maschine deshalb niemals eigenständig über medizinische Behandlungsprioritäten entscheiden. Die volle Verantwortung sowie die persönliche Aufklärung im Gespräch müssen unter strenger Kontrolle stets in ärztlicher Hand bleiben.",
+        "partnerQuestionDe": "Sollten Patientinnen ein ausdrückliches Recht haben, eine rein ärztliche Bewertung ohne KI-Analyse zu verlangen?",
+        "id": "b2-06-speak-hard-2"
+      },
+      {
+        "id": "b2-06-speak-hard-3",
+        "tier": "hard",
+        "formatLabel": "Sprechen Teil 2 · Strukturierte Debatte — Teil 3",
+        "scenarioEn": "Goethe B2 Sprechen Teil 2: Debate the ethical boundaries of using AI diagnostics and triage tools in hospitals. (Part 3)",
+        "promptDe": "Diskutieren Sie die Streitfrage: 'Wie weit darf Künstliche Intelligenz bei medizinischen Diagnosen und in der Notaufnahme eingesetzt werden?' Wägen Sie Effizienz und Sicherheit gegen ethische Risiken ab. Beziehen Sie auch \"Vorsorgeuntersuchung\" (preventive check-up / screening) ein.",
+        "cueCards": [
+          "Chancen schneller KI-Auswertung bei Befunden betonen",
+          "Ethische Risiken und fehlerhafte Daten benennen",
+          "Verbindliche ärztliche Verantwortung einfordern",
+          "Vorsorgeuntersuchung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Highlighting diagnostic speed",
+            "patternsDe": [
+              "diagnost",
+              "befund",
+              "schnell",
+              "fehler",
+              "angesichts"
+            ]
+          },
+          {
+            "labelEn": "Raising bioethical concerns",
+            "patternsDe": [
+              "ethik",
+              "daten",
+              "benachteilig",
+              "vertrauen",
+              "risiko"
+            ]
+          },
+          {
+            "labelEn": "Mention \"Vorsorgeuntersuchung\" (preventive check-up / screening)",
+            "patternsDe": [
+              "vorsorgeuntersuchung"
+            ]
+          }
+        ],
+        "minWords": 101,
+        "modelTranscriptDe": "Angesichts personell überfüllter Kliniken bietet Künstliche Intelligenz in der modernen Medizin ohne Zweifel beeindruckende Chancen, doch wir müssen hierfür klare ethische Grenzen ziehen. Einerseits können spezialisierte Programme komplexe Röntgenbilder und Laborwerte extrem schnell auswerten, gefährliche Befunde frühzeitig markieren und so menschliche Flüchtigkeitsfehler im Arbeitsstress spürbar verringern. Andererseits birgt eine automatische Vorsortierung erhebliche Risiken, sobald verzerrte Trainingsdaten bestimmte Patientengruppen systematisch benachteiligen oder wenn unter großem Zeitdruck blind auf eine Prioritätszahl vertraut wird. Meiner Meinung nach darf eine Maschine deshalb niemals eigenständig über medizinische Behandlungsprioritäten entscheiden. Die volle Verantwortung sowie die persönliche Aufklärung im Gespräch müssen unter strenger Kontrolle stets in ärztlicher Hand bleiben. Regelmäßige Vorsorgeuntersuchungen ermöglichen es, schwere Erkrankungen bereits im Frühstadium zu erkennen.",
+        "partnerQuestionDe": "Sollten Patientinnen ein ausdrückliches Recht haben, eine rein ärztliche Bewertung ohne KI-Analyse zu verlangen?"
+      }
+    ]
+  }
+}

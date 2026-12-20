@@ -1,0 +1,3569 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "kind": "topic",
+  "order": 9,
+  "titleDe": "Bildung, Lernen & Studium",
+  "titleEn": "Education, Learning & University",
+  "description": "Comparing school systems, language learning strategies, and exams.",
+  "goetheFocus": "Relative clauses (der/die/das/denen) & 'obwohl' concessions",
+  "vocab": [
+    {
+      "id": "v-b1-01-001",
+      "article": "die",
+      "word": "Krippe",
+      "plural": "die Krippen",
+      "partOfSpeech": "Nomen",
+      "english": "daycare / nursery",
+      "exampleDe": "Die Krippe ist sehr wichtig.",
+      "exampleEn": "The daycare / nursery is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Krippe"
+    },
+    {
+      "id": "v-b1-01-002",
+      "article": "die",
+      "word": "Kita",
+      "plural": "die Kitas",
+      "partOfSpeech": "Nomen",
+      "english": "daycare center (Kita)",
+      "exampleDe": "Wir sprechen über die Kita.",
+      "exampleEn": "We are talking about the daycare center (Kita).",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Kita"
+    },
+    {
+      "id": "v-b1-01-003",
+      "article": "die",
+      "word": "Grundschule",
+      "plural": "die Grundschulen",
+      "partOfSpeech": "Nomen",
+      "english": "elementary school",
+      "exampleDe": "Paul findet die Grundschule gut.",
+      "exampleEn": "Paul thinks the elementary school is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Grundschule"
+    },
+    {
+      "id": "v-b1-01-004",
+      "article": "die",
+      "word": "Mittelschule",
+      "plural": "die Mittelschulen",
+      "partOfSpeech": "Nomen",
+      "english": "middle school",
+      "exampleDe": "Ich habe eine Mittelschule.",
+      "exampleEn": "I have middle school.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Mittelschule"
+    },
+    {
+      "id": "v-b1-01-005",
+      "article": "die",
+      "word": "Realschule",
+      "plural": "die Realschulen",
+      "partOfSpeech": "Nomen",
+      "english": "secondary modern school",
+      "exampleDe": "Die Realschule ist sehr wichtig.",
+      "exampleEn": "The secondary modern school is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Realschule"
+    },
+    {
+      "id": "v-b1-01-006",
+      "article": "die",
+      "word": "Gesamtschule",
+      "plural": "die Gesamtschulen",
+      "partOfSpeech": "Nomen",
+      "english": "comprehensive school",
+      "exampleDe": "Wir sprechen über die Gesamtschule.",
+      "exampleEn": "We are talking about the comprehensive school.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Gesamtschule"
+    },
+    {
+      "id": "v-b1-01-007",
+      "article": "die",
+      "word": "Berufsschule",
+      "plural": "die Berufsschulen",
+      "partOfSpeech": "Nomen",
+      "english": "vocational school",
+      "exampleDe": "Paul findet die Berufsschule gut.",
+      "exampleEn": "Paul thinks the vocational school is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Berufsschule"
+    },
+    {
+      "id": "v-b1-01-008",
+      "article": "die",
+      "word": "Sonderschule",
+      "plural": "die Sonderschulen",
+      "partOfSpeech": "Nomen",
+      "english": "special-needs school",
+      "exampleDe": "Ich habe eine Sonderschule.",
+      "exampleEn": "I have special-needs school.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Sonderschule"
+    },
+    {
+      "id": "v-b1-01-009",
+      "article": "das",
+      "word": "Gymnasium",
+      "plural": "die Gymnasien",
+      "partOfSpeech": "Nomen",
+      "english": "academic high school",
+      "exampleDe": "Das Gymnasium ist sehr wichtig.",
+      "exampleEn": "The academic high school is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Gymnasium"
+    },
+    {
+      "id": "v-b1-01-010",
+      "article": "die",
+      "word": "Hochschule",
+      "plural": "die Hochschulen",
+      "partOfSpeech": "Nomen",
+      "english": "university / college",
+      "exampleDe": "Wir sprechen über die Hochschule.",
+      "exampleEn": "We are talking about the university / college.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Hochschule"
+    },
+    {
+      "id": "v-b1-01-011",
+      "article": "die",
+      "word": "Volkshochschule",
+      "plural": "die Volkshochschulen",
+      "partOfSpeech": "Nomen",
+      "english": "adult education center",
+      "exampleDe": "Paul findet die Volkshochschule gut.",
+      "exampleEn": "Paul thinks the adult education center is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Volkshochschule"
+    },
+    {
+      "id": "v-b1-01-012",
+      "article": "die",
+      "word": "Matura",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "high school diploma (AT/CH)",
+      "exampleDe": "Die Matura ist hier.",
+      "exampleEn": "The high school diploma (AT/CH) is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Matura"
+    },
+    {
+      "id": "v-b1-01-013",
+      "article": "die",
+      "word": "Philosophie",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "philosophy",
+      "exampleDe": "Die Philosophie ist sehr wichtig.",
+      "exampleEn": "The philosophy is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Philosophie"
+    },
+    {
+      "id": "v-b1-01-014",
+      "article": "",
+      "word": "befriedigend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "satisfactory (grade 3)",
+      "exampleDe": "Das Zimmer ist befriedigend.",
+      "exampleEn": "The room is satisfactory (grade 3).",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "befriedigend"
+    },
+    {
+      "id": "v-b1-01-015",
+      "article": "",
+      "word": "mangelhaft",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "poor / deficient (grade 5)",
+      "exampleDe": "Es ist mangelhaft.",
+      "exampleEn": "It is poor / deficient (grade 5).",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "mangelhaft"
+    },
+    {
+      "id": "v-b1-01-016",
+      "article": "",
+      "word": "ungenügend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "unsatisfactory / failing (grade 6)",
+      "exampleDe": "Das ist sehr ungenügend.",
+      "exampleEn": "That is very unsatisfactory / failing (grade 6).",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "ungenügend"
+    },
+    {
+      "id": "v-b1-01-017",
+      "article": "",
+      "word": "genügend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "sufficient (grade AT/CH)",
+      "exampleDe": "Diese Idee ist genügend.",
+      "exampleEn": "This idea is sufficient (grade AT/CH).",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "genügend"
+    },
+    {
+      "id": "v-b1-01-018",
+      "article": "das",
+      "word": "Semester",
+      "plural": "die Semester",
+      "partOfSpeech": "Nomen",
+      "english": "semester",
+      "exampleDe": "Wir sprechen über das Semester.",
+      "exampleEn": "We are talking about the semester.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Semester"
+    },
+    {
+      "id": "v-b1-01-019",
+      "article": "das",
+      "word": "Seminar",
+      "plural": "die Seminare",
+      "partOfSpeech": "Nomen",
+      "english": "seminar",
+      "exampleDe": "Paul findet das Seminar gut.",
+      "exampleEn": "Paul thinks the seminar is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Seminar"
+    },
+    {
+      "id": "v-b1-01-020",
+      "article": "das",
+      "word": "Diplom",
+      "plural": "die Diplome",
+      "partOfSpeech": "Nomen",
+      "english": "diploma / degree",
+      "exampleDe": "Ich habe ein Diplom.",
+      "exampleEn": "I have diploma / degree.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Diplom"
+    },
+    {
+      "id": "v-b1-01-021",
+      "article": "das",
+      "word": "Zertifikat",
+      "plural": "die Zertifikate",
+      "partOfSpeech": "Nomen",
+      "english": "certificate",
+      "exampleDe": "Das Zertifikat ist sehr wichtig.",
+      "exampleEn": "The certificate is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Zertifikat"
+    },
+    {
+      "id": "v-b1-01-022",
+      "article": "die",
+      "word": "Urkunde",
+      "plural": "die Urkunden",
+      "partOfSpeech": "Nomen",
+      "english": "official certificate / deed",
+      "exampleDe": "Wir sprechen über die Urkunde.",
+      "exampleEn": "We are talking about the official certificate / deed.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Urkunde"
+    },
+    {
+      "id": "v-b1-01-023",
+      "article": "der",
+      "word": "Professor",
+      "plural": "die Professoren",
+      "partOfSpeech": "Nomen",
+      "english": "professor",
+      "exampleDe": "Der Professor hilft mir heute.",
+      "exampleEn": "The professor is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Professor"
+    },
+    {
+      "id": "v-b1-01-024",
+      "article": "der",
+      "word": "Wissenschaftler",
+      "plural": "die Wissenschaftler",
+      "partOfSpeech": "Nomen",
+      "english": "scientist / scholar",
+      "exampleDe": "Wir besuchen den Wissenschaftler.",
+      "exampleEn": "We are visiting the scientist / scholar.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Wissenschaftler"
+    },
+    {
+      "id": "v-b1-01-025",
+      "article": "die",
+      "word": "Wissenschaft",
+      "plural": "die Wissenschaften",
+      "partOfSpeech": "Nomen",
+      "english": "science",
+      "exampleDe": "Die Wissenschaft ist sehr wichtig.",
+      "exampleEn": "The science is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Wissenschaft"
+    },
+    {
+      "id": "v-b1-01-026",
+      "article": "die",
+      "word": "Forschung",
+      "plural": "die Forschungen",
+      "partOfSpeech": "Nomen",
+      "english": "research",
+      "exampleDe": "Wir sprechen über die Forschung.",
+      "exampleEn": "We are talking about the research.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Forschung"
+    },
+    {
+      "id": "v-b1-01-027",
+      "article": "das",
+      "word": "Wissen",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "knowledge",
+      "exampleDe": "Paul findet das Wissen gut.",
+      "exampleEn": "Paul thinks the knowledge is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Wissen"
+    },
+    {
+      "id": "v-b1-01-028",
+      "article": "die",
+      "word": "Intelligenz",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "intelligence",
+      "exampleDe": "Die Intelligenz ist hier.",
+      "exampleEn": "The intelligence is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Intelligenz"
+    },
+    {
+      "id": "v-b1-01-029",
+      "article": "die",
+      "word": "Fortbildung",
+      "plural": "die Fortbildungen",
+      "partOfSpeech": "Nomen",
+      "english": "advanced training",
+      "exampleDe": "Die Fortbildung ist sehr wichtig.",
+      "exampleEn": "The advanced training is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Fortbildung"
+    },
+    {
+      "id": "v-b1-01-030",
+      "article": "die",
+      "word": "Weiterbildung",
+      "plural": "die Weiterbildungen",
+      "partOfSpeech": "Nomen",
+      "english": "continuing education",
+      "exampleDe": "Wir sprechen über die Weiterbildung.",
+      "exampleEn": "We are talking about the continuing education.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Weiterbildung"
+    },
+    {
+      "id": "v-b1-01-031",
+      "article": "die",
+      "word": "Lehre",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "apprenticeship / doctrine",
+      "exampleDe": "Paul findet die Lehre gut.",
+      "exampleEn": "Paul thinks the apprenticeship / doctrine is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Lehre"
+    },
+    {
+      "id": "v-b1-01-032",
+      "article": "die",
+      "word": "Lehrstelle",
+      "plural": "die Lehrstellen",
+      "partOfSpeech": "Nomen",
+      "english": "apprenticeship position",
+      "exampleDe": "Ich habe eine Lehrstelle.",
+      "exampleEn": "I have apprenticeship position.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Lehrstelle"
+    },
+    {
+      "id": "v-b1-01-033",
+      "article": "der",
+      "word": "Lehrling",
+      "plural": "die Lehrlinge",
+      "partOfSpeech": "Nomen",
+      "english": "apprentice",
+      "exampleDe": "Wir besuchen den Lehrling.",
+      "exampleEn": "We are visiting the apprentice.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Lehrling"
+    },
+    {
+      "id": "v-b1-01-034",
+      "article": "der",
+      "word": "Azubi",
+      "plural": "die Azubis",
+      "partOfSpeech": "Nomen",
+      "english": "trainee / apprentice (short)",
+      "exampleDe": "Der Azubi wohnt in Berlin.",
+      "exampleEn": "The trainee / apprentice (short) lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Azubi"
+    },
+    {
+      "id": "v-b1-01-035",
+      "article": "der",
+      "word": "Studierende",
+      "plural": "die Studierenden",
+      "partOfSpeech": "Nomen",
+      "english": "university student (gender-neutral)",
+      "exampleDe": "Der Studierende hilft mir heute.",
+      "exampleEn": "The university student (gender-neutral) is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Studierende"
+    },
+    {
+      "id": "v-b1-01-036",
+      "article": "der",
+      "word": "Lerner",
+      "plural": "die Lerner",
+      "partOfSpeech": "Nomen",
+      "english": "learner",
+      "exampleDe": "Wir besuchen den Lerner.",
+      "exampleEn": "We are visiting the learner.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Lerner"
+    },
+    {
+      "id": "v-b1-01-037",
+      "article": "der",
+      "word": "Kursleiter",
+      "plural": "die Kursleiter",
+      "partOfSpeech": "Nomen",
+      "english": "course instructor",
+      "exampleDe": "Der Kursleiter wohnt in Berlin.",
+      "exampleEn": "The course instructor lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Kursleiter"
+    },
+    {
+      "id": "v-b1-01-038",
+      "article": "der",
+      "word": "Intensivkurs",
+      "plural": "die Intensivkurse",
+      "partOfSpeech": "Nomen",
+      "english": "intensive course",
+      "exampleDe": "Wir sprechen über den Intensivkurs.",
+      "exampleEn": "We are talking about the intensive course.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Intensivkurs"
+    },
+    {
+      "id": "v-b1-01-039",
+      "article": "",
+      "word": "intensiv",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "intensive",
+      "exampleDe": "Das Zimmer ist intensiv.",
+      "exampleEn": "The room is intensive.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "intensiv"
+    },
+    {
+      "id": "v-b1-01-040",
+      "article": "die",
+      "word": "Nachhilfe",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "tutoring",
+      "exampleDe": "Die Nachhilfe ist hier.",
+      "exampleEn": "The tutoring is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Nachhilfe"
+    },
+    {
+      "id": "v-b1-01-041",
+      "article": "das",
+      "word": "Referat",
+      "plural": "die Referate",
+      "partOfSpeech": "Nomen",
+      "english": "presentation / report",
+      "exampleDe": "Das Referat ist sehr wichtig.",
+      "exampleEn": "The presentation / report is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Referat"
+    },
+    {
+      "id": "v-b1-01-042",
+      "article": "die",
+      "word": "Präsentation",
+      "plural": "die Präsentationen",
+      "partOfSpeech": "Nomen",
+      "english": "presentation",
+      "exampleDe": "Wir sprechen über die Präsentation.",
+      "exampleEn": "We are talking about the presentation.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Präsentation"
+    },
+    {
+      "id": "v-b1-01-043",
+      "article": "",
+      "word": "präsentieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to present",
+      "exampleDe": "Wir präsentieren heute.",
+      "exampleEn": "We present today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "präsentieren"
+    },
+    {
+      "id": "v-b1-01-044",
+      "article": "die",
+      "word": "Folie",
+      "plural": "die Folien",
+      "partOfSpeech": "Nomen",
+      "english": "slide / foil",
+      "exampleDe": "Ich habe eine Folie.",
+      "exampleEn": "I have slide / foil.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Folie"
+    },
+    {
+      "id": "v-b1-01-045",
+      "article": "das",
+      "word": "Hilfsmittel",
+      "plural": "die Hilfsmittel",
+      "partOfSpeech": "Nomen",
+      "english": "aid / reference tool",
+      "exampleDe": "Das Hilfsmittel ist sehr wichtig.",
+      "exampleEn": "The aid / reference tool is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Hilfsmittel"
+    },
+    {
+      "id": "v-b1-01-046",
+      "article": "das",
+      "word": "Lexikon",
+      "plural": "die Lexika",
+      "partOfSpeech": "Nomen",
+      "english": "encyclopedia",
+      "exampleDe": "Wir sprechen über das Lexikon.",
+      "exampleEn": "We are talking about the encyclopedia.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Lexikon"
+    },
+    {
+      "id": "v-b1-01-047",
+      "article": "die",
+      "word": "Übung",
+      "plural": "die Übungen",
+      "partOfSpeech": "Nomen",
+      "english": "exercise / practice",
+      "exampleDe": "Paul findet die Übung gut.",
+      "exampleEn": "Paul thinks the exercise / practice is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Übung"
+    },
+    {
+      "id": "v-b1-01-048",
+      "article": "die",
+      "word": "Klassenarbeit",
+      "plural": "die Klassenarbeiten",
+      "partOfSpeech": "Nomen",
+      "english": "class test (DE)",
+      "exampleDe": "Ich habe eine Klassenarbeit.",
+      "exampleEn": "I have class test (DE).",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Klassenarbeit"
+    },
+    {
+      "id": "v-b1-01-049",
+      "article": "die",
+      "word": "Schularbeit",
+      "plural": "die Schularbeiten",
+      "partOfSpeech": "Nomen",
+      "english": "school exam (AT)",
+      "exampleDe": "Die Schularbeit ist sehr wichtig.",
+      "exampleEn": "The school exam (AT) is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Schularbeit"
+    },
+    {
+      "id": "v-b1-01-050",
+      "article": "die",
+      "word": "Wiederholung",
+      "plural": "die Wiederholungen",
+      "partOfSpeech": "Nomen",
+      "english": "repetition / retake",
+      "exampleDe": "Wir sprechen über die Wiederholung.",
+      "exampleEn": "We are talking about the repetition / retake.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Wiederholung"
+    },
+    {
+      "id": "v-b1-01-051",
+      "article": "die",
+      "word": "Aussprache",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "pronunciation",
+      "exampleDe": "Paul findet die Aussprache gut.",
+      "exampleEn": "Paul thinks the pronunciation is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Aussprache"
+    },
+    {
+      "id": "v-b1-01-052",
+      "article": "die",
+      "word": "Fremdsprache",
+      "plural": "die Fremdsprachen",
+      "partOfSpeech": "Nomen",
+      "english": "foreign language",
+      "exampleDe": "Ich habe eine Fremdsprache.",
+      "exampleEn": "I have foreign language.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Fremdsprache"
+    },
+    {
+      "id": "v-b1-01-053",
+      "article": "die",
+      "word": "Muttersprache",
+      "plural": "die Muttersprachen",
+      "partOfSpeech": "Nomen",
+      "english": "native language",
+      "exampleDe": "Die Muttersprache ist sehr wichtig.",
+      "exampleEn": "The native language is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Muttersprache"
+    },
+    {
+      "id": "v-b1-01-054",
+      "article": "die",
+      "word": "Zweitsprache",
+      "plural": "die Zweitsprachen",
+      "partOfSpeech": "Nomen",
+      "english": "second language",
+      "exampleDe": "Wir sprechen über die Zweitsprache.",
+      "exampleEn": "We are talking about the second language.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Zweitsprache"
+    },
+    {
+      "id": "v-b1-01-055",
+      "article": "der",
+      "word": "Dialekt",
+      "plural": "die Dialekte",
+      "partOfSpeech": "Nomen",
+      "english": "dialect",
+      "exampleDe": "Paul findet den Dialekt gut.",
+      "exampleEn": "Paul thinks the dialect is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Dialekt"
+    },
+    {
+      "id": "v-b1-01-056",
+      "article": "das",
+      "word": "Alphabet",
+      "plural": "die Alphabete",
+      "partOfSpeech": "Nomen",
+      "english": "alphabet",
+      "exampleDe": "Ich habe ein Alphabet.",
+      "exampleEn": "I have alphabet.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Alphabet"
+    },
+    {
+      "id": "v-b1-01-057",
+      "article": "die",
+      "word": "Schrift",
+      "plural": "die Schriften",
+      "partOfSpeech": "Nomen",
+      "english": "handwriting / script",
+      "exampleDe": "Die Schrift ist sehr wichtig.",
+      "exampleEn": "The handwriting / script is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Schrift"
+    },
+    {
+      "id": "v-b1-01-058",
+      "article": "der",
+      "word": "Vortrag",
+      "plural": "die Vorträge",
+      "partOfSpeech": "Nomen",
+      "english": "lecture / talk",
+      "exampleDe": "Wir sprechen über den Vortrag.",
+      "exampleEn": "We are talking about the lecture / talk.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Vortrag"
+    },
+    {
+      "id": "v-b1-01-059",
+      "article": "das",
+      "word": "Institut",
+      "plural": "die Institute",
+      "partOfSpeech": "Nomen",
+      "english": "institute",
+      "exampleDe": "Paul findet das Institut gut.",
+      "exampleEn": "Paul thinks the institute is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Institut"
+    },
+    {
+      "id": "v-b1-01-060",
+      "article": "das",
+      "word": "Modul",
+      "plural": "die Module",
+      "partOfSpeech": "Nomen",
+      "english": "module",
+      "exampleDe": "Ich habe ein Modul.",
+      "exampleEn": "I have module.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Modul"
+    },
+    {
+      "id": "v-b1-01-061",
+      "article": "die",
+      "word": "Struktur",
+      "plural": "die Strukturen",
+      "partOfSpeech": "Nomen",
+      "english": "structure",
+      "exampleDe": "Die Struktur ist sehr wichtig.",
+      "exampleEn": "The structure is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Struktur"
+    },
+    {
+      "id": "v-b1-01-062",
+      "article": "der",
+      "word": "Textaufbau",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "text structure",
+      "exampleDe": "Wir sprechen über den Textaufbau.",
+      "exampleEn": "We are talking about the text structure.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Textaufbau"
+    },
+    {
+      "id": "v-b1-01-063",
+      "article": "die",
+      "word": "Einleitung",
+      "plural": "die Einleitungen",
+      "partOfSpeech": "Nomen",
+      "english": "introduction",
+      "exampleDe": "Paul findet die Einleitung gut.",
+      "exampleEn": "Paul thinks the introduction is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Einleitung"
+    },
+    {
+      "id": "v-b1-01-064",
+      "article": "der",
+      "word": "Abschnitt",
+      "plural": "die Abschnitte",
+      "partOfSpeech": "Nomen",
+      "english": "paragraph / section",
+      "exampleDe": "Ich habe einen Abschnitt.",
+      "exampleEn": "I have paragraph / section.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Abschnitt"
+    },
+    {
+      "id": "v-b1-01-065",
+      "article": "die",
+      "word": "Zeile",
+      "plural": "die Zeilen",
+      "partOfSpeech": "Nomen",
+      "english": "line (text)",
+      "exampleDe": "Die Zeile ist sehr wichtig.",
+      "exampleEn": "The line (text) is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Zeile"
+    },
+    {
+      "id": "v-b1-01-066",
+      "article": "die",
+      "word": "Überschrift",
+      "plural": "die Überschriften",
+      "partOfSpeech": "Nomen",
+      "english": "headline / heading",
+      "exampleDe": "Wir sprechen über die Überschrift.",
+      "exampleEn": "We are talking about the headline / heading.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Überschrift"
+    },
+    {
+      "id": "v-b1-01-067",
+      "article": "die",
+      "word": "Reihenfolge",
+      "plural": "die Reihenfolgen",
+      "partOfSpeech": "Nomen",
+      "english": "sequence / order",
+      "exampleDe": "Paul findet die Reihenfolge gut.",
+      "exampleEn": "Paul thinks the sequence / order is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Reihenfolge"
+    },
+    {
+      "id": "v-b1-01-068",
+      "article": "die",
+      "word": "Methode",
+      "plural": "die Methoden",
+      "partOfSpeech": "Nomen",
+      "english": "method",
+      "exampleDe": "Ich habe eine Methode.",
+      "exampleEn": "I have method.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Methode"
+    },
+    {
+      "id": "v-b1-01-069",
+      "article": "die",
+      "word": "Theorie",
+      "plural": "die Theorien",
+      "partOfSpeech": "Nomen",
+      "english": "theory",
+      "exampleDe": "Die Theorie ist sehr wichtig.",
+      "exampleEn": "The theory is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Theorie"
+    },
+    {
+      "id": "v-b1-01-070",
+      "article": "",
+      "word": "theoretisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "theoretical",
+      "exampleDe": "Es ist theoretisch.",
+      "exampleEn": "It is theoretical.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "theoretisch"
+    },
+    {
+      "id": "v-b1-01-071",
+      "article": "der",
+      "word": "Fortschritt",
+      "plural": "die Fortschritte",
+      "partOfSpeech": "Nomen",
+      "english": "progress",
+      "exampleDe": "Paul findet den Fortschritt gut.",
+      "exampleEn": "Paul thinks the progress is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Fortschritt"
+    },
+    {
+      "id": "v-b1-01-072",
+      "article": "die",
+      "word": "Leistung",
+      "plural": "die Leistungen",
+      "partOfSpeech": "Nomen",
+      "english": "achievement / performance",
+      "exampleDe": "Ich habe eine Leistung.",
+      "exampleEn": "I have achievement / performance.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Leistung"
+    },
+    {
+      "id": "v-b1-01-073",
+      "article": "",
+      "word": "leisten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to achieve / afford",
+      "exampleDe": "Wir leisten heute.",
+      "exampleEn": "We achieve / afford today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "leisten"
+    },
+    {
+      "id": "v-b1-01-074",
+      "article": "",
+      "word": "loben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to praise",
+      "exampleDe": "Paul und Anna loben oft.",
+      "exampleEn": "Paul and Anna often praise.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "loben"
+    },
+    {
+      "id": "v-b1-01-075",
+      "article": "",
+      "word": "korrigieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to correct",
+      "exampleDe": "Ich korrigiere gern.",
+      "exampleEn": "I like to correct.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "korrigiere"
+    },
+    {
+      "id": "v-b1-01-076",
+      "article": "",
+      "word": "ergänzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to complete / add",
+      "exampleDe": "Wir ergänzen heute.",
+      "exampleEn": "We complete / add today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "ergänzen"
+    },
+    {
+      "id": "v-b1-01-077",
+      "article": "",
+      "word": "lösen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to solve",
+      "exampleDe": "Paul und Anna lösen oft.",
+      "exampleEn": "Paul and Anna often solve.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "lösen"
+    },
+    {
+      "id": "v-b1-01-078",
+      "article": "",
+      "word": "zuordnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to match / assign",
+      "exampleDe": "Ich ordne heute zu.",
+      "exampleEn": "I match / assign today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "ordne"
+    },
+    {
+      "id": "v-b1-01-079",
+      "article": "",
+      "word": "unterstreichen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to underline",
+      "exampleDe": "Wir unterstreichen heute.",
+      "exampleEn": "We underline today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "unterstreichen"
+    },
+    {
+      "id": "v-b1-01-080",
+      "article": "",
+      "word": "nachschlagen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to look up (in book)",
+      "exampleDe": "Ich schlage heute nach.",
+      "exampleEn": "I look up (in book) today.",
+      "clozeDe": "Ich ___ heute nach.",
+      "clozeAnswer": "schlage"
+    },
+    {
+      "id": "v-b1-01-081",
+      "article": "",
+      "word": "abschreiben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to copy (cheat)",
+      "exampleDe": "Ich schreibe heute ab.",
+      "exampleEn": "I copy (cheat) today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "schreibe"
+    },
+    {
+      "id": "v-b1-01-082",
+      "article": "",
+      "word": "vorlesen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to read aloud",
+      "exampleDe": "Ich lese heute vor.",
+      "exampleEn": "I read aloud today.",
+      "clozeDe": "Ich ___ heute vor.",
+      "clozeAnswer": "lese"
+    },
+    {
+      "id": "v-b1-01-083",
+      "article": "",
+      "word": "zusammenfassen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to summarize",
+      "exampleDe": "Ich fasse heute zusammen.",
+      "exampleEn": "I summarize today.",
+      "clozeDe": "Ich ___ heute zusammen.",
+      "clozeAnswer": "fasse"
+    },
+    {
+      "id": "v-b1-01-084",
+      "article": "",
+      "word": "erstellen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to create / draw up",
+      "exampleDe": "Ich erstelle gern.",
+      "exampleEn": "I like to create / draw up.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "erstelle"
+    },
+    {
+      "id": "v-b1-01-085",
+      "article": "",
+      "word": "unterrichten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to teach",
+      "exampleDe": "Wir unterrichten heute.",
+      "exampleEn": "We teach today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "unterrichten"
+    },
+    {
+      "id": "v-b1-01-086",
+      "article": "",
+      "word": "mündlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "oral",
+      "exampleDe": "Das ist sehr mündlich.",
+      "exampleEn": "That is very oral.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "mündlich"
+    },
+    {
+      "id": "v-b1-01-087",
+      "article": "",
+      "word": "fließend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "fluent / running (water)",
+      "exampleDe": "Diese Idee ist fließend.",
+      "exampleEn": "This idea is fluent / running (water).",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "fließend"
+    },
+    {
+      "id": "v-b1-01-088",
+      "article": "die",
+      "word": "Stufe",
+      "plural": "die Stufen",
+      "partOfSpeech": "Nomen",
+      "english": "step / level",
+      "exampleDe": "Ich habe eine Stufe.",
+      "exampleEn": "I have step / level.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Stufe"
+    },
+    {
+      "id": "v-b1-01-089",
+      "article": "das",
+      "word": "Kapitel",
+      "plural": "die Kapitel",
+      "partOfSpeech": "Nomen",
+      "english": "chapter",
+      "exampleDe": "Das Kapitel ist sehr wichtig.",
+      "exampleEn": "The chapter is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Kapitel"
+    },
+    {
+      "id": "v-b1-01-090",
+      "article": "der",
+      "word": "Kuli",
+      "plural": "die Kulis",
+      "partOfSpeech": "Nomen",
+      "english": "ballpoint pen (short)",
+      "exampleDe": "Wir sprechen über den Kuli.",
+      "exampleEn": "We are talking about the ballpoint pen (short).",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Kuli"
+    },
+    {
+      "id": "v-b1-01-091",
+      "article": "die",
+      "word": "Liste",
+      "plural": "die Listen",
+      "partOfSpeech": "Nomen",
+      "english": "list",
+      "exampleDe": "Paul findet die Liste gut.",
+      "exampleEn": "Paul thinks the list is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Liste"
+    },
+    {
+      "id": "v-b1-01-092",
+      "article": "die",
+      "word": "Mappe",
+      "plural": "die Mappen",
+      "partOfSpeech": "Nomen",
+      "english": "folder / portfolio",
+      "exampleDe": "Ich habe eine Mappe.",
+      "exampleEn": "I have folder / portfolio.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Mappe"
+    },
+    {
+      "id": "v-b1-01-093",
+      "article": "der",
+      "word": "Ordner",
+      "plural": "die Ordner",
+      "partOfSpeech": "Nomen",
+      "english": "binder / folder",
+      "exampleDe": "Der Ordner ist sehr wichtig.",
+      "exampleEn": "The binder / folder is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Ordner"
+    },
+    {
+      "id": "v-b1-01-094",
+      "article": "der",
+      "word": "Terminkalender",
+      "plural": "die Terminkalender",
+      "partOfSpeech": "Nomen",
+      "english": "appointment planner",
+      "exampleDe": "Wir sprechen über den Terminkalender.",
+      "exampleEn": "We are talking about the appointment planner.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Terminkalender"
+    },
+    {
+      "id": "v-b1-01-095",
+      "article": "die",
+      "word": "Teilnahme",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "participation",
+      "exampleDe": "Paul findet die Teilnahme gut.",
+      "exampleEn": "Paul thinks the participation is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Teilnahme"
+    },
+    {
+      "id": "v-b1-01-096",
+      "article": "der",
+      "word": "Teilnehmer",
+      "plural": "die Teilnehmer",
+      "partOfSpeech": "Nomen",
+      "english": "participant",
+      "exampleDe": "Wir besuchen den Teilnehmer.",
+      "exampleEn": "We are visiting the participant.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Teilnehmer"
+    },
+    {
+      "id": "v-b1-01-097",
+      "article": "die",
+      "word": "Frist",
+      "plural": "die Fristen",
+      "partOfSpeech": "Nomen",
+      "english": "deadline",
+      "exampleDe": "Die Frist ist sehr wichtig.",
+      "exampleEn": "The deadline is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Frist"
+    },
+    {
+      "id": "v-b1-01-098",
+      "article": "der",
+      "word": "Kreis",
+      "plural": "die Kreise",
+      "partOfSpeech": "Nomen",
+      "english": "circle / district",
+      "exampleDe": "Wir sprechen über den Kreis.",
+      "exampleEn": "We are talking about the circle / district.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Kreis"
+    },
+    {
+      "id": "v-b1-01-099",
+      "article": "das",
+      "word": "Kreuz",
+      "plural": "die Kreuze",
+      "partOfSpeech": "Nomen",
+      "english": "cross",
+      "exampleDe": "Paul findet das Kreuz gut.",
+      "exampleEn": "Paul thinks the cross is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Kreuz"
+    },
+    {
+      "id": "v-b1-01-100",
+      "article": "der",
+      "word": "Tagesablauf",
+      "plural": "die Tagesabläufe",
+      "partOfSpeech": "Nomen",
+      "english": "daily routine",
+      "exampleDe": "Ich habe einen Tagesablauf.",
+      "exampleEn": "I have daily routine.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Tagesablauf"
+    },
+    {
+      "id": "v-b1-01-101",
+      "article": "die",
+      "word": "Länge",
+      "plural": "die Längen",
+      "partOfSpeech": "Nomen",
+      "english": "length",
+      "exampleDe": "Die Länge ist sehr wichtig.",
+      "exampleEn": "The length is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Länge"
+    },
+    {
+      "id": "v-b1-01-102",
+      "article": "die",
+      "word": "Höhe",
+      "plural": "die Höhen",
+      "partOfSpeech": "Nomen",
+      "english": "height / altitude",
+      "exampleDe": "Wir sprechen über die Höhe.",
+      "exampleEn": "We are talking about the height / altitude.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Höhe"
+    },
+    {
+      "id": "v-b1-01-103",
+      "article": "die",
+      "word": "Vase",
+      "plural": "die Vasen",
+      "partOfSpeech": "Nomen",
+      "english": "vase",
+      "exampleDe": "Paul findet die Vase gut.",
+      "exampleEn": "Paul thinks the vase is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Vase"
+    },
+    {
+      "id": "v-b1-01-104",
+      "article": "der",
+      "word": "Hammer",
+      "plural": "die Hämmer",
+      "partOfSpeech": "Nomen",
+      "english": "hammer",
+      "exampleDe": "Ich habe einen Hammer.",
+      "exampleEn": "I have hammer.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Hammer"
+    },
+    {
+      "id": "v-b1-01-105",
+      "article": "der",
+      "word": "Nagel",
+      "plural": "die Nägel",
+      "partOfSpeech": "Nomen",
+      "english": "nail (hardware/finger)",
+      "exampleDe": "Der Nagel ist sehr wichtig.",
+      "exampleEn": "The nail (hardware/finger) is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Nagel"
+    },
+    {
+      "id": "v-b1-01-106",
+      "article": "die",
+      "word": "Zange",
+      "plural": "die Zangen",
+      "partOfSpeech": "Nomen",
+      "english": "pliers",
+      "exampleDe": "Wir sprechen über die Zange.",
+      "exampleEn": "We are talking about the pliers.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Zange"
+    },
+    {
+      "id": "v-b1-01-107",
+      "article": "das",
+      "word": "Werkzeug",
+      "plural": "die Werkzeuge",
+      "partOfSpeech": "Nomen",
+      "english": "tool",
+      "exampleDe": "Paul findet das Werkzeug gut.",
+      "exampleEn": "Paul thinks the tool is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Werkzeug"
+    },
+    {
+      "id": "v-b1-01-108",
+      "article": "die",
+      "word": "Leiter",
+      "plural": "die Leitern",
+      "partOfSpeech": "Nomen",
+      "english": "ladder",
+      "exampleDe": "Ich habe eine Leiter.",
+      "exampleEn": "I have ladder.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Leiter"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-01-t1",
+      "tier": "easy",
+      "english": "My daughter has been going to primary school since September.",
+      "acceptedAnswers": [
+        "Meine Tochter geht seit September in die Grundschule."
+      ],
+      "grammarHint": "'seit' + present tense.",
+      "keyGrammarPoint": "Grundschule",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-03-041",
+        "v-a1-c1-041",
+        "v-a1-c1-037",
+        "v-a1-09-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t2",
+      "tier": "easy",
+      "english": "After the Gymnasium he wants to study at a university of applied sciences.",
+      "acceptedAnswers": [
+        "Nach dem Gymnasium möchte er an einer Hochschule studieren."
+      ],
+      "grammarHint": "'Gymnasium', 'Hochschule'.",
+      "keyGrammarPoint": "Gymnasium + Hochschule",
+      "requiredVocabIds": [
+        "v-b1-01-080",
+        "v-a1-c5-001",
+        "v-b1-01-009",
+        "v-a1-c3-004",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t3",
+      "tier": "easy",
+      "english": "The professor praised the student for the good presentation.",
+      "acceptedAnswers": [
+        "Der Professor hat den Studierenden für das gute Referat gelobt."
+      ],
+      "grammarHint": "'Professor', 'Referat', 'loben'.",
+      "keyGrammarPoint": "Professor + Referat",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-01-023",
+        "v-a1-c1-038",
+        "v-b1-01-035",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t4",
+      "tier": "easy",
+      "english": "Please underline the heading in the first paragraph! (formal)",
+      "acceptedAnswers": [
+        "Unterstreichen Sie bitte die Überschrift im ersten Abschnitt!"
+      ],
+      "grammarHint": "'unterstreichen' (inseparable).",
+      "keyGrammarPoint": "Abschnitt + Überschrift",
+      "requiredVocabIds": [
+        "v-b1-01-079",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c5-001",
+        "v-b1-01-066"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t5",
+      "tier": "easy",
+      "english": "Where can I look up this foreign word?",
+      "acceptedAnswers": [
+        "Wo kann ich dieses fremde Wort nachschlagen?"
+      ],
+      "grammarHint": "'nachschlagen' = to look up.",
+      "keyGrammarPoint": "nachschlagen",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c5-011",
+        "v-a1-c3-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t6",
+      "tier": "easy",
+      "english": "Her German pronunciation is almost fluent.",
+      "acceptedAnswers": [
+        "Ihre deutsche Aussprache ist fast fließend."
+      ],
+      "grammarHint": "'Aussprache', 'fließend'.",
+      "keyGrammarPoint": "Aussprache + fließend",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-08-037",
+        "v-b1-01-051",
+        "v-a1-c1-037",
+        "v-a2-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t7",
+      "tier": "intermediate",
+      "english": "During the intensive course we made huge progress in our second language.",
+      "acceptedAnswers": [
+        "Während des Intensivkurses haben wir große Fortschritte in unserer Zweitsprache gemacht."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Fortschritt",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-b1-01-038",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t8",
+      "tier": "intermediate",
+      "english": "You have to submit the folder before the deadline ends.",
+      "acceptedAnswers": [
+        "Sie müssen die Mappe abgeben, bevor die Frist endet."
+      ],
+      "grammarHint": "'bevor' + verb-final; 'Mappe', 'Frist'.",
+      "keyGrammarPoint": "bevor + Frist",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-002",
+        "v-a1-c5-001",
+        "v-b1-01-092",
+        "v-a1-c4-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t9",
+      "tier": "intermediate",
+      "english": "Because she wants to improve her grades, she takes private tutoring twice a week.",
+      "acceptedAnswers": [
+        "Weil sie ihre Noten verbessern möchte, nimmt sie zweimal in der Woche Nachhilfe."
+      ],
+      "grammarHint": "'Nachhilfe', 'verbessern'.",
+      "keyGrammarPoint": "Nachhilfe + verbessern",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-003",
+        "v-a2-05-026",
+        "v-b1-c2-081",
+        "v-a1-c3-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t10",
+      "tier": "intermediate",
+      "english": "The scientist gave an exciting lecture about modern research and philosophy.",
+      "acceptedAnswers": [
+        "Der Wissenschaftler hat einen spannenden Vortrag über moderne Forschung und Philosophie gehalten."
+      ],
+      "grammarHint": "Vortrag halten = give lecture.",
+      "keyGrammarPoint": "Forschung + Vortrag",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-01-024",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a2-01-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t11",
+      "tier": "intermediate",
+      "english": "Although the class test was demanding, most participants received a certificate.",
+      "acceptedAnswers": [
+        "Obwohl die Klassenarbeit anstrengend war, haben die meisten Teilnehmer ein Zertifikat erhalten."
+      ],
+      "grammarHint": "'obwohl' concession + 'erhalten'.",
+      "keyGrammarPoint": "obwohl + Zertifikat",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c5-001",
+        "v-b1-01-048",
+        "v-b1-c4-022",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t12",
+      "tier": "intermediate",
+      "english": "Do not copy from your neighbor during the written assignment! (sg. inf.)",
+      "acceptedAnswers": [
+        "Schreib während der Schularbeit nicht von deinem Nachbarn ab!"
+      ],
+      "grammarHint": "'abschreiben' splits: schreib ... ab.",
+      "keyGrammarPoint": "Schularbeit + abschreiben",
+      "requiredVocabIds": [
+        "v-b1-01-081",
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-b1-01-049",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t13",
+      "tier": "hard",
+      "english": "In order to complete further training, the apprentice stayed at the vocational school until five.",
+      "acceptedAnswers": [
+        "Um die Weiterbildung abzuschließen, ist der Lehrling bis fünf Uhr in der Berufsschule geblieben."
+      ],
+      "grammarHint": "'um ... zu + Infinitiv'.",
+      "keyGrammarPoint": "um ... zu + Weiterbildung",
+      "requiredVocabIds": [
+        "v-a1-c4-028",
+        "v-a1-c5-001",
+        "v-b1-01-030",
+        "v-a2-05-039",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t14",
+      "tier": "hard",
+      "english": "Instead of summarizing the whole chapter, read out only the introduction!",
+      "acceptedAnswers": [
+        "Statt das ganze Kapitel zusammenzufassen, lies nur die Einleitung vor!"
+      ],
+      "grammarHint": "'statt ... zu' + 'zusammenfassen' + 'vorlesen'.",
+      "keyGrammarPoint": "statt ... zu + Einleitung",
+      "requiredVocabIds": [
+        "v-a2-c4-035",
+        "v-a1-c5-001",
+        "v-a2-c5-007",
+        "v-b1-01-089",
+        "v-b1-01-083"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t15",
+      "tier": "hard",
+      "english": "The course instructor whose method helped us most is teaching at the adult education center.",
+      "acceptedAnswers": [
+        "Der Kursleiter, dessen Methode uns am meisten geholfen hat, unterrichtet an der Volkshochschule."
+      ],
+      "grammarHint": "Genitive relative pronoun 'dessen'.",
+      "keyGrammarPoint": "Relativsatz: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-01-037",
+        "v-b1-01-068",
+        "v-a1-c1-005",
+        "v-a1-c6-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t16",
+      "tier": "hard",
+      "english": "Not only the theory in the seminar, but also the oral exercises were very useful.",
+      "acceptedAnswers": [
+        "Nicht nur die Theorie im Seminar, sondern auch die mündlichen Übungen waren sehr nützlich."
+      ],
+      "grammarHint": "Two-part connector 'nicht nur ... sondern auch'.",
+      "keyGrammarPoint": "nicht nur ... sondern auch",
+      "requiredVocabIds": [
+        "v-a1-c5-004",
+        "v-a1-c7-028",
+        "v-a1-c5-001",
+        "v-b1-01-069",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t17",
+      "tier": "hard",
+      "english": "After the child had attended the daycare, she learned the alphabet very quickly.",
+      "acceptedAnswers": [
+        "Nachdem das Kind die Kita besucht hatte, hat es das Alphabet sehr schnell gelernt."
+      ],
+      "grammarHint": "Plusquamperfekt 'hatte besucht' with 'nachdem'.",
+      "keyGrammarPoint": "nachdem + Plusquamperfekt",
+      "requiredVocabIds": [
+        "v-b1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-b1-01-002",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-01-t18",
+      "tier": "hard",
+      "english": "Would you check the order of the sentences before you hand in the folder?",
+      "acceptedAnswers": [
+        "Würden Sie die Reihenfolge der Sätze überprüfen, bevor Sie den Ordner abgeben?"
+      ],
+      "grammarHint": "Polite Konjunktiv II 'würden' + 'bevor'.",
+      "keyGrammarPoint": "Konjunktiv II + Reihenfolge",
+      "requiredVocabIds": [
+        "v-a1-c2-001",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-b1-01-067",
+        "v-a1-c5-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "b1-01-r-e1",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Intensivkurs an der Volkshochschule",
+        "passage": "Lernen Sie schnell Deutsch an unserer Volkshochschule! Ab Montag beginnt ein neuer Intensivkurs für Teilnehmer auf Stufe drei. Jeden Tag üben wir die Aussprache, mündliche Gespräche und wichtige Strukturen. Bitte bringen Sie einen Ordner, einen Kuli und ein kleines Lexikon mit. Anmeldung bis Freitag im Institut!",
+        "questions": [
+          {
+            "id": "b1-01-r-e1-q1",
+            "prompt": "Für welche Stufe ist der neue Intensivkurs?",
+            "options": [
+              "Stufe eins",
+              "Stufe zwei",
+              "Stufe drei",
+              "Stufe vier"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für Teilnehmer auf Stufe drei.",
+            "explanation": "Level B1."
+          },
+          {
+            "id": "b1-01-r-e1-q2",
+            "prompt": "Was sollen die Teilnehmer unter anderem mitbringen?",
+            "options": [
+              "Ein Werkzeug",
+              "Einen Ordner, einen Kuli und ein Lexikon",
+              "Eine Vase",
+              "Einen Hammer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einen Ordner, einen Kuli und ein kleines Lexikon mit.",
+            "explanation": "Folder, pen, lexicon."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Referat am Donnerstag",
+        "passage": "Lieber Max! Ich brauche dringend deinen Rat für mein Referat in Philosophie am Donnerstag! Ich habe schon eine klare Einleitung und zwei Abschnitte über das Thema geschrieben, aber meine Präsentation braucht noch bessere Überschriften und ein paar schöne Folien. Können wir heute um sechzehn Uhr in der Bibliothek üben? Deine Lena",
+        "questions": [
+          {
+            "id": "b1-01-r-e2-q1",
+            "prompt": "Für welches Fach schreibt Lena das Referat?",
+            "options": [
+              "Mathematik",
+              "Philosophie",
+              "Geschichte",
+              "Physik"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Referat in Philosophie",
+            "explanation": "Philosophy."
+          },
+          {
+            "id": "b1-01-r-e2-q2",
+            "prompt": "Was braucht ihre Präsentation noch?",
+            "options": [
+              "Ein Zertifikat",
+              "Bessere Überschriften und schöne Folien",
+              "Eine Frist",
+              "Einen Dialekt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bessere Überschriften und ein paar schöne Folien.",
+            "explanation": "Better headings & slides."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Nach der Mittelschule",
+        "passage": "Meine Schwester Julia hat im Juni die Mittelschule mit der Note 'befriedigend' abgeschlossen. Sie wollte kein Gymnasium besuchen, sondern lieber eine praktische Lehre als Mechaniker machen! Jetzt geht sie zweimal in der Woche in die Berufsschule und lernt jeden Tag direkt in der Werkstatt.",
+        "questions": [
+          {
+            "id": "b1-01-r-e3-q1",
+            "prompt": "Wie war von Julia Note beim Ende?",
+            "options": [
+              "Ungenügend",
+              "Mangelhaft",
+              "Befriedigend",
+              "Genügend"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "mit der Note 'befriedigend' abgeschlossen.",
+            "explanation": "Satisfactory."
+          },
+          {
+            "id": "b1-01-r-e3-q2",
+            "prompt": "Wohin geht Julia zweimal in der Woche?",
+            "options": [
+              "In die Kita",
+              "In die Gesamtschule",
+              "In die Berufsschule",
+              "In die Krippe"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "zweimal in der Woche in die Berufsschule",
+            "explanation": "Vocational school."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-01-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Eine gute Methode zum Lernen von Sprachen",
+        "passage": "Viele Lerner wünschen sich, dass sie eine Fremdsprache möglichst schnell und fließend sprechen können. Doch wie gelingt das? Wissenschaftler in der Forschung haben herausgefunden, dass tägliche Wiederholung viel besser ist als langes Lernen vor einer Klassenarbeit! Wenn man abends zehn Minuten einen kurzen Text laut vorliest und fremde Wörter im Lexikon nachschlägt, macht man jede Woche deutliche Fortschritte.",
+        "questions": [
+          {
+            "id": "b1-01-r-m1-q1",
+            "prompt": "Was haben Wissenschaftler herausgefunden?",
+            "options": [
+              "Man braucht ein teures Diplom",
+              "Tägliche Wiederholung ist besser als langes Lernen vor einer Arbeit",
+              "Dialekte sind immer einfach",
+              "Lesen hilft nie"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "dass tägliche Wiederholung viel besser ist als langes Lernen vor einer Klassenarbeit!",
+            "explanation": "Daily repetition."
+          },
+          {
+            "id": "b1-01-r-m1-q2",
+            "prompt": "Wie lange soll man abends laut vorlesen?",
+            "options": [
+              "Fünf Minuten",
+              "Zehn Minuten",
+              "Dreißig Minuten",
+              "Eine Stunde"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zehn Minuten",
+            "explanation": "Ten minutes."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Weiterbildung für junge Lehrer",
+        "passage": "Sehr geehrte Frau Peter! Vielen Dank für Ihr Interesse an unserer Fortbildung für junge Kursleiter. Unser Seminar findet im nächsten Monat von Montag bis Freitag statt, und am Ende bekommen alle ein offizielles Zertifikat. Während des Kurses diskutieren wir moderne Methoden für den Unterricht und prüfen, welche Hilfsmittel besonders sinnvoll sind. Bitte beachten Sie die Frist für Ihre Anmeldung am vierten Mai! Viele Grüße, Ihr Institut",
+        "questions": [
+          {
+            "id": "b1-01-r-m2-q1",
+            "prompt": "Was erhalten die Teilnehmer am Ende des Seminars?",
+            "options": [
+              "Ein Abitur",
+              "Ein offizielles Zertifikat",
+              "Geld",
+              "Eine Mappe"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein offizielles Zertifikat.",
+            "explanation": "Certificate."
+          },
+          {
+            "id": "b1-01-r-m2-q2",
+            "prompt": "Wann endet die Frist für die Anmeldung?",
+            "options": [
+              "Am ersten Mai",
+              "Am dritten Mai",
+              "Am vierten Mai",
+              "Am ersten Juni"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "am vierten Mai!",
+            "explanation": "May 20."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "title": "Lernen in verschiedenen Schulen",
+        "passage": "In Österreich und Deutschland gibt es nach der Grundschule verschiedene Wege: Manche Kinder besuchen eine Realschule oder eine Gesamtschule, während andere direkt auf das Gymnasium gehen, um später die Matura oder das Abitur zu machen. Außerdem gibt es auch die Sonderschule für Kinder, die spezielle Hilfe brauchen. Das Ziel aller Schulen ist jedoch dasselbe: Jeder junge Mensch soll sein Wissen vergrößern und seine Fähigkeiten entdecken!",
+        "questions": [
+          {
+            "id": "b1-01-r-m3-q1",
+            "prompt": "Warum gehen manche Schüler auf das Gymnasium?",
+            "options": [
+              "Um Handwerker zu werden",
+              "Um später Matura oder Abitur zu machen",
+              "Um die Krippe zu besuchen",
+              "Um keine Prüfungen zu schreiben"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "um später die Matura oder das Abitur zu machen.",
+            "explanation": "Matura or Abitur."
+          },
+          {
+            "id": "b1-01-r-m3-q2",
+            "prompt": "Für wen gibt es die Sonderschule?",
+            "options": [
+              "Für Professoren",
+              "Für Kinder, die Hilfe brauchen",
+              "Für Studierende",
+              "Für Lehrlinge"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für Kinder, die spezielle Hilfe brauchen.",
+            "explanation": "Children needing special help."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-01-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Der Vortrag über Textaufbau",
+        "passage": "Letzten Mittwoch hielt ein bekannter Professor an unserer Hochschule einen Vortrag darüber, wie man theoretische Texte richtig schreibt. Er erklärte, dass ein klarer Textaufbau schon vor dem ersten Satz beginnt! Zuerst sollte man seine Gedanken in einer Liste ordnen und danach eine klare Reihenfolge festlegen. Wenn die Einleitung das Thema genau vorstellt und jeder Abschnitt nur eine Idee hat, versteht man alles leicht.",
+        "questions": [
+          {
+            "id": "b1-01-r-h1-q1",
+            "prompt": "Wann beginnt nach dem Professor ein klarer Textaufbau?",
+            "options": [
+              "Nach dem Schluss",
+              "Schon vor dem ersten Satz",
+              "Erst bei der Prüfung",
+              "Am Ende vom Kapitel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "schon vor dem ersten Satz beginnt!",
+            "explanation": "Before first sentence."
+          },
+          {
+            "id": "b1-01-r-h1-q2",
+            "prompt": "Mit was soll man nach dem Professor zuerst beginnen?",
+            "options": [
+              "Mit dem Abschreiben",
+              "Seine Gedanken in einer Liste ordnen",
+              "Mit der Aussprache",
+              "Mit einer Klassenarbeit"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "seine Gedanken in einer Liste ordnen",
+            "explanation": "Organize thoughts in a list."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Nachhilfe und Leistung",
+        "passage": "Lieber Tom! Du hast mir geschrieben, dass dein Sohn in Chemie leider 'mangelhaft' bekommen hat, obwohl er jeden Abend lange lernt. Mach dir keine Sorgen! Oft liegt das Problem nicht an kleiner Intelligenz, sondern an der falschen Methode. Ich schlage vor, dass er für einige Wochen Nachhilfe bei einem erfahrenen Studierenden nimmt! Wenn er lernt, die Kapitel zusammenzufassen und tägliche Übungen zu machen, wird seine Leistung bestimmt schnell steigen!",
+        "questions": [
+          {
+            "id": "b1-01-r-h2-q1",
+            "prompt": "Welche Note hat von Tom Sohn in Chemie bekommen?",
+            "options": [
+              "Genügend",
+              "Befriedigend",
+              "Mangelhaft",
+              "Ungenügend"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "'mangelhaft' bekommen hat",
+            "explanation": "Mangelhaft."
+          },
+          {
+            "id": "b1-01-r-h2-q2",
+            "prompt": "An was liegt das Problem nach dem Freund oft?",
+            "options": [
+              "An zu wenig Zeit",
+              "An der falschen Methode",
+              "An der Berufsschule",
+              "Am Terminkalender"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "an der falschen Methode.",
+            "explanation": "Wrong method."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-r-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Dialekt und Sprache",
+        "passage": "In vielen Regionen sprechen Kinder zu Hause zuerst einen eigenen Dialekt als ihre erste Muttersprache. Wenn sie dann in die Krippe oder in die Grundschule kommen, lernen sie oft die offizielle Schrift und die allgemeine Aussprache der deutschen Sprache. Manche Leute meinen zwar, ein Dialekt sei schlecht, doch Wissenschaftler beweisen das Gegenteil: Wer sowohl Dialekt als auch Deutsch fließend spricht, schafft ein besseres Gefühl für Sprachen!",
+        "questions": [
+          {
+            "id": "b1-01-r-h3-q1",
+            "prompt": "Was lernen viele Kinder oft erst in der Grundschule?",
+            "options": [
+              "Ihre erste Muttersprache",
+              "Die offizielle Schrift und allgemeine Aussprache",
+              "Nur Mathematik",
+              "Einen Beruf"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die offizielle Schrift und die allgemeine Aussprache",
+            "explanation": "Writing & standard pronunciation."
+          },
+          {
+            "id": "b1-01-r-h3-q2",
+            "prompt": "Was beweisen Wissenschaftler über Menschen mit Dialekt?",
+            "options": [
+              "Sie haben Nachteile",
+              "Sie schaffen ein besseres Gefühl für Sprachen",
+              "Sie lernen langsamer",
+              "Sie mögen keine Bücher"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "schafft ein besseres Gefühl für Sprachen!",
+            "explanation": "Better feeling for languages."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "b1-01-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Seminar",
+        "title": "Referat vorbereiten",
+        "contextEn": "Student asks professor for presentation tips.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Student",
+            "gender": "male",
+            "lineDe": "Entschuldigung, Herr Professor! Wie lange darf mein Referat morgen im Seminar dauern?",
+            "lineEn": "How long may my presentation be tomorrow?"
+          },
+          {
+            "speaker": "Professor",
+            "gender": "male",
+            "lineDe": "Ungefähr fünfzehn Minuten, inklusive zehn Minuten für Fragen der Studierenden. Vergessen Sie Ihre Folien nicht!",
+            "lineEn": "About 15 min including 10 min Q&A, bring slides."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-e1-q1",
+            "prompt": "Wie lange darf das Referat dauern?",
+            "options": [
+              "Zehn Minuten",
+              "Fünfzehn Minuten",
+              "Zwanzig Minuten",
+              "Dreißig Minuten"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ungefähr fünfzehn Minuten",
+            "explanation": "15 minutes."
+          },
+          {
+            "id": "b1-01-l-e1-q2",
+            "prompt": "Was soll der Student nicht vergessen?",
+            "options": [
+              "Sein Lexikon",
+              "Seine Folien",
+              "Einen Hammer",
+              "Seine Mappe"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Vergessen Sie Ihre Folien nicht!",
+            "explanation": "Slides."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-l-e2",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Der Kurs an der Volkshochschule",
+        "contextEn": "Checking an intensive course schedule.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Besuchst du gerade einen Kurs für Französisch als Zweitsprache, Paul?",
+            "lineEn": "Taking French course?"
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Ja, ich mache einen Intensivkurs an der Volkshochschule! Jeden Tag haben wir drei Stunden Übungen für Strukturen und Aussprache.",
+            "lineEn": "Intensive course at VHS, 3 hrs daily."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-e2-q1",
+            "prompt": "Wo macht Paul den Intensivkurs?",
+            "options": [
+              "Auf dem Gymnasium",
+              "An der Volkshochschule",
+              "In der Berufsschule",
+              "An der Hochschule"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "an der Volkshochschule!",
+            "explanation": "VHS."
+          },
+          {
+            "id": "b1-01-l-e2-q2",
+            "prompt": "Wie viele Stunden haben sie jeden Tag Übungen?",
+            "options": [
+              "Eine Stunde",
+              "Zwei Stunden",
+              "Drei Stunden",
+              "Vier Stunden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "drei Stunden Übungen",
+            "explanation": "3 hours."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-l-e3",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Werkzeug im Kurs",
+        "contextEn": "Borrowing a tool for a workshop.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Lehrling",
+            "gender": "male",
+            "lineDe": "Herr Thomas, hast du einen Hammer und eine Zange für mich? Ich muss diese alte Kiste reparieren.",
+            "lineEn": "Got hammer and pliers?"
+          },
+          {
+            "speaker": "Thomas",
+            "gender": "male",
+            "lineDe": "Schau in meinen Kasten neben der Leiter! Da liegen auch noch lange Nägel dort.",
+            "lineEn": "Look in toolbox next to ladder; nails inside too."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-e3-q1",
+            "prompt": "Was braucht der Lehrling?",
+            "options": [
+              "Eine Vase und ein Kreuz",
+              "Einen Hammer und eine Zange",
+              "Einen Kuli",
+              "Ein Lexikon"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einen Hammer und eine Zange",
+            "explanation": "Hammer & pliers."
+          },
+          {
+            "id": "b1-01-l-e3-q2",
+            "prompt": "Wo liegt das Werkzeug?",
+            "options": [
+              "Auf dem Stuhl",
+              "Neben der Leiter",
+              "Vor dem Institut",
+              "Im Keller"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "neben der Leiter!",
+            "explanation": "Next to ladder."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-01-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Vor der Klassenarbeit",
+        "contextEn": "Comparing study methods.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Nein, morgen schreiben wir die große Klassenarbeit in Geschichte! Bist du schon fertig mit der Wiederholung?",
+            "lineEn": "History test tomorrow, done reviewing?"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Noch nicht ganz! Ich habe gestern jedes Kapitel im Terminkalender notiert und fasse heute Nachmittag die wichtigsten Zahlen zusammen. Komm doch mit in die Bibliothek, dort können wir den Text zusammen lösen!",
+            "lineEn": "Summarizing chapters, come to library."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-m1-q1",
+            "prompt": "In welchem Fach schreiben sie morgen die Klassenarbeit?",
+            "options": [
+              "Philosophie",
+              "Geschichte",
+              "Biologie",
+              "Mathematik"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Klassenarbeit in Geschichte!",
+            "explanation": "History."
+          },
+          {
+            "id": "b1-01-l-m1-q2",
+            "prompt": "Was macht Max heute Nachmittag?",
+            "options": [
+              "Er geht in die Kita",
+              "Er fasst die wichtigsten Zahlen zusammen",
+              "Er schreibt ab",
+              "Er arbeitet mit der Zange"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "fasse heute Nachmittag die wichtigsten Zahlen zusammen.",
+            "explanation": "Summarizes numbers."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Interview",
+        "title": "Ein Azubi über seine Lehre",
+        "contextEn": "Apprentice describing vocational school.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Lukas, du bist jetzt im zweiten Jahr als Azubi. Macht dir die Lehre noch genauso viel Spaß wie am Anfang?",
+            "lineEn": "Still enjoy apprenticeship?"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Ja, sogar noch mehr! Mein Chef lobt meine Leistung oft, obwohl die Arbeit manchmal anstrengend ist. In der Berufsschule hatten wir letzte Woche sogar ein spannendes Thema über moderne Werkzeuge!",
+            "lineEn": "Boss praises performance, interesting topic on tools."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-m2-q1",
+            "prompt": "In welchem Jahr seiner Lehre ist Lukas?",
+            "options": [
+              "Im ersten Jahr",
+              "Im zweiten Jahr",
+              "Im dritten Jahr",
+              "Er ist fertig"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "im zweiten Jahr als Azubi.",
+            "explanation": "Second year."
+          },
+          {
+            "id": "b1-01-l-m2-q2",
+            "prompt": "Wer lobt seine Leistung oft?",
+            "options": [
+              "Der Professor",
+              "Sein Chef",
+              "Der Kursleiter",
+              "Seine Eltern"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Chef lobt meine Leistung oft",
+            "explanation": "His boss."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Telefon",
+        "title": "Frist für die Anmeldung",
+        "contextEn": "Checking registration deadline.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Guten Tag! Ich möchte mich für die Weiterbildung für Kursleiter anmelden, aber ich bin nicht sicher, ob die Frist schon vorbei ist?",
+            "lineEn": "Is registration deadline over?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Nein, Sie haben noch bis Freitag um siebzehn Uhr Zeit! Bitte schicken Sie uns Ihr Diplom oder Ihre Urkunde per E-Mail, damit wir Ihre Stufe prüfen können.",
+            "lineEn": "Until Friday 17:00; email diploma/certificate."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-m3-q1",
+            "prompt": "Bis wann hat Tim noch Zeit für die Anmeldung?",
+            "options": [
+              "Bis Mittwoch",
+              "Bis Donnerstag",
+              "Bis Freitag um siebzehn Uhr",
+              "Bis Montag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis Freitag um siebzehn Uhr Zeit!",
+            "explanation": "Until Friday 17:00."
+          },
+          {
+            "id": "b1-01-l-m3-q2",
+            "prompt": "Warum muss er sein Diplom oder seine Urkunde schicken?",
+            "options": [
+              "Für das Gehalt",
+              "Damit sie seine Stufe prüfen können",
+              "Für ein Stipendium",
+              "Für die Matura"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "damit wir Ihre Stufe prüfen können.",
+            "explanation": "To check his level."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-01-l-h1",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Theorie oder Praxis?",
+        "contextEn": "Debating university vs vocational training.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Viele Eltern denken heute, dass nur ein Studium an einer Hochschule oder Universität zu einer guten Zukunft führt.",
+            "lineEn": "Parents think only university leads to good future."
+          },
+          {
+            "speaker": "Karl",
+            "gender": "male",
+            "lineDe": "Das stimmt zwar oft für Berufe in der Wissenschaft oder Forschung, aber nicht für jeden! Ein junger Mensch, der eine gute Lehrstelle sucht und später eine Weiterbildung macht, erreicht oft schneller eine tolle Stelle und muss nicht viele Jahre nur Theorie lernen.",
+            "lineEn": "Vocational path + further training gets great positions without years of pure theory."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-h1-q1",
+            "prompt": "Für welche Berufe ist laut Karl ein Studium an einer Hochschule nötig?",
+            "options": [
+              "Für Handwerker",
+              "Für Berufe in der Wissenschaft oder Forschung",
+              "Für Kursleiter",
+              "Für alle"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für Berufe in der Wissenschaft oder Forschung",
+            "explanation": "Science or research."
+          },
+          {
+            "id": "b1-01-l-h1-q2",
+            "prompt": "Was erreicht man laut Karl mit einer Lehrstelle und Weiterbildung?",
+            "options": [
+              "Mehr Freizeit",
+              "Oft schneller eine tolle Stelle",
+              "Keine Arbeit",
+              "Ein Zertifikat"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "erreicht oft schneller eine tolle Stelle",
+            "explanation": "Great position faster."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-l-h2",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Prüfung der Arbeit",
+        "contextEn": "Instructor gives feedback on student paper.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Kursleiter",
+            "gender": "male",
+            "lineDe": "Sabine, ich habe deinen Text gestern gründlich korrigiert. Dein Wissen zum Thema ist wirklich ausgezeichnet, und deine Gründe sind sehr vernünftig!",
+            "lineEn": "Content is excellent."
+          },
+          {
+            "speaker": "Sabine",
+            "gender": "female",
+            "lineDe": "Danke! Wo gab es denn noch Fehler? Ich habe mir doch so viel Mühe bei der Reihenfolge und den Details gegeben!",
+            "lineEn": "Where were the mistakes?"
+          },
+          {
+            "speaker": "Kursleiter",
+            "gender": "male",
+            "lineDe": "Eigentlich nur wenig: In Zeile zwölf fehlt die Überschrift über dem dritten Abschnitt, und am Schluss solltest du die Ergebnisse noch klarer zusammenfassen. Mit dieser Änderung ist es eine perfekte Leistung!",
+            "lineEn": "Missing heading in line 12, summarize more clearly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-h2-q1",
+            "prompt": "Was findet der Kursleiter an von Sabine Text ausgezeichnet?",
+            "options": [
+              "Nur die Schrift",
+              "Ihr Wissen zum Thema und vernünftige Gründe",
+              "Die Folien",
+              "Die Länge"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Dein Wissen zum Thema ist wirklich ausgezeichnet",
+            "explanation": "Knowledge & reasonable arguments."
+          },
+          {
+            "id": "b1-01-l-h2-q2",
+            "prompt": "Was fehlt in Zeile zwölf?",
+            "options": [
+              "Ein Punkt",
+              "Ein Bild",
+              "Die Überschrift über dem dritten Abschnitt",
+              "Die Einleitung"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "In Zeile zwölf fehlt die Überschrift über dem dritten Abschnitt",
+            "explanation": "Heading above 3rd section."
+          }
+        ]
+      },
+      {
+        "id": "b1-01-l-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Krippe und Kita heute",
+        "contextEn": "Discussing early childhood education.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "In der modernen Stadt ist ein Platz in einer guten Krippe oder Kita für viele Familien absolut nötig.",
+            "lineEn": "Nursery/daycare vital before primary school."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Kinder lernen dort nicht nur erste Lieder und Spiele, sondern üben auch zusammen mit anderen Kindern gutes Verhalten, bevor sie mit sechs Jahren in die Grundschule kommen!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-01-l-h3-q1",
+            "prompt": "Mit welchem Alter kommen die Kinder in die Grundschule?",
+            "options": [
+              "Mit vier Jahren",
+              "Mit fünf Jahren",
+              "Mit sechs Jahren",
+              "Mit sieben Jahren"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "mit sechs Jahren in die Grundschule",
+            "explanation": "Age 6."
+          },
+          {
+            "id": "b1-01-l-h3-q2",
+            "prompt": "Was lernen die Kinder in Krippe und Kita außer Liedern und Spielen?",
+            "options": [
+              "Fremdsprachen",
+              "Gutes Verhalten mit anderen Kindern",
+              "Philosophie",
+              "Rechnen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mit anderen Kindern gutes Verhalten",
+            "explanation": "Social behavior."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "b1-01-w-e1",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to a course center asking about an intensive language course.",
+        "promptDe": "Sie interessieren sich für einen Intensivkurs. Schreiben Sie an die Volkshochschule: Welche Stufe möchten Sie? Wann beginnt der Kurs?",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-e1-p1",
+            "labelEn": "State course & level",
+            "keywordsDe": [
+              "intensivkurs",
+              "volkshochschule",
+              "stufe",
+              "fremdsprache"
+            ]
+          },
+          {
+            "id": "b1-01-w-e1-p2",
+            "labelEn": "Ask schedule & certificate",
+            "keywordsDe": [
+              "beginnt",
+              "uhr",
+              "frist",
+              "zertifikat",
+              "anmeldung"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Ich möchte bald an einem Intensivkurs in Ihrer Volkshochschule teilnehmen, weil ich meine Kenntnisse auf Aussprache verbessern will! Wann beginnt der nächste Kurs, und bis wann gilt die Frist für die Anmeldung? Bekommt man am Ende ein offizielles Zertifikat? Vielen Dank, Paul."
+      },
+      {
+        "id": "b1-01-w-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Give study tips to a friend who has trouble with German pronunciation.",
+        "promptDe": "Ihr Freund findet deutsche Aussprache schwierig. Schreiben Sie ihm: Was soll er machen?",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-e2-p1",
+            "labelEn": "Address pronunciation & practice",
+            "keywordsDe": [
+              "aussprache",
+              "übung",
+              "übungen",
+              "vorlesen",
+              "wiederholung",
+              "fließend"
+            ]
+          },
+          {
+            "id": "b1-01-w-e2-p2",
+            "labelEn": "Suggest tools",
+            "keywordsDe": [
+              "lexikon",
+              "nachschlagen",
+              "hören",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "wenn"
+        ],
+        "modelAnswerDe": "Lieber Tom! Wenn dir die Aussprache noch schwierig ist, habe ich eine gute Methode für dich: Lies jeden Abend zehn Minuten aus einem kleinen Buch laut vor! Außerdem hilft tägliche Wiederholung sehr, wenn du neue Wörter im Lexikon nachschlägst! So sprichst du bald fließend Deutsch!"
+      },
+      {
+        "id": "b1-01-w-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Explain to a classmate what to bring for preparing a group presentation.",
+        "promptDe": "Sie bereiten zusammen ein Referat vor. Schreiben Sie an Anna: Was muss jede Person mitbringen?",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-e3-p1",
+            "labelEn": "Mention presentation items",
+            "keywordsDe": [
+              "referat",
+              "präsentation",
+              "folie",
+              "folien",
+              "mappe",
+              "ordner"
+            ]
+          },
+          {
+            "id": "b1-01-w-e3-p2",
+            "labelEn": "Give time/place",
+            "keywordsDe": [
+              "bibliothek",
+              "uhr",
+              "morgen",
+              "einleitung"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "und",
+          "um",
+          "damit"
+        ],
+        "modelAnswerDe": "Liebe Anna! Für die Vorbereitung von unserem Referat treffen wir uns morgen um fünfzehn Uhr in der Bibliothek. Bitte bring die Mappe mit unseren Notizen und einen Kuli mit, damit wir sofort die Einleitung und drei schöne Folien erstellen können! Bis morgen, Lena."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-01-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about your school education and plans for the future.",
+        "promptDe": "Erzählen Sie über Ihre Schule (Grundschule, Gymnasium/Realschule) und was Sie nach dem Ende vorhaben.",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-m1-p1",
+            "labelEn": "Mention school types",
+            "keywordsDe": [
+              "grundschule",
+              "gymnasium",
+              "realschule",
+              "mittelschule",
+              "gesamtschule",
+              "berufsschule"
+            ]
+          },
+          {
+            "id": "b1-01-w-m1-p2",
+            "labelEn": "Describe future goal",
+            "keywordsDe": [
+              "weiterbildung",
+              "hochschule",
+              "lehre",
+              "lehrstelle",
+              "studium"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "nachdem",
+          "weil",
+          "deshalb",
+          "obwohl"
+        ],
+        "modelAnswerDe": "Nachdem ich vier Jahre die Grundschule besucht hatte, bin ich auf das Gymnasium gegangen. Obwohl Mathematik und Chemie manchmal anstrengend waren, hat mir das Lernen meistens Spaß gemacht! Jetzt habe ich das Abitur abgeschlossen und plane, an einer Hochschule zu studieren, weil ich später in der Forschung arbeiten möchte."
+      },
+      {
+        "id": "b1-01-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to a professor asking for feedback on your seminar paper or presentation.",
+        "promptDe": "Sie haben Ihr Referat gehalten. Schreiben Sie Ihrem Professor: Bitten Sie um seine Meinung zu Textaufbau und Leistung.",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-m2-p1",
+            "labelEn": "Refer to seminar & lecture/paper",
+            "keywordsDe": [
+              "professor",
+              "seminar",
+              "referat",
+              "vortrag",
+              "textaufbau",
+              "abschnitt"
+            ]
+          },
+          {
+            "id": "b1-01-w-m2-p2",
+            "labelEn": "Ask for evaluation",
+            "keywordsDe": [
+              "leistung",
+              "korrigieren",
+              "fortschritt",
+              "dankbar",
+              "erfahren"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "weil",
+          "ob",
+          "damit",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Sehr geehrter Herr Professor! Vielen Dank, dass Sie mein Referat gestern im Seminar so aufmerksam gehört haben! Ich möchte mich sehr bemühen, meine schriftlichen Arbeiten zu verbessern, deshalb wollte ich fragen, ob der Textaufbau und die Einleitung klar genug waren? Außerdem bin ich für jeden Hinweis sehr dankbar, um bei der nächsten Leistung noch größere Fortschritte zu machen!"
+      },
+      {
+        "id": "b1-01-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "scenarioEn": "Answer a friend who failed a class test and feels disappointed.",
+        "promptDe": "Ihr Freund hatte 'ungenügend' in einer Klassenarbeit und ist enttäuscht. Machen Sie ihm Mut und empfehlen Sie Nachhilfe.",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-m3-p1",
+            "labelEn": "Acknowledge disappointment",
+            "keywordsDe": [
+              "ungenügend",
+              "mangelhaft",
+              "klassenarbeit",
+              "enttäuscht",
+              "note"
+            ]
+          },
+          {
+            "id": "b1-01-w-m3-p2",
+            "labelEn": "Suggest tutoring & plan",
+            "keywordsDe": [
+              "nachhilfe",
+              "wiederholung",
+              "übung",
+              "lernen",
+              "gelingen"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "obwohl",
+          "weil",
+          "deshalb",
+          "statt"
+        ],
+        "modelAnswerDe": "Lieber Lukas! Ich verstehe gut, dass du nach dieser Klassenarbeit enttäuscht bist, obwohl du so viel gelernt hast! Statt allein aufzugeben, solltest du für ein paar Wochen Nachhilfe nehmen. Ich bin sicher, dass es dir beim nächsten Mal gelingt, weil eine andere Methode dir hilft, die schwierigen Kapitel besser zu lösen!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-01-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Apply for a further training scholarship or workshop explaining your motivation.",
+        "promptDe": "Sie möchten an einer Weiterbildung teilnehmen. Schreiben Sie eine höfliche Begründung an das Institut.",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-h1-p1",
+            "labelEn": "State goal & training",
+            "keywordsDe": [
+              "weiterbildung",
+              "fortbildung",
+              "institut",
+              "zertifikat",
+              "teilnahme"
+            ]
+          },
+          {
+            "id": "b1-01-w-h1-p2",
+            "labelEn": "Explain motivation & impact",
+            "keywordsDe": [
+              "lehrstelle",
+              "wissen",
+              "fähigkeit",
+              "methoden",
+              "leisten",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "weil",
+          "um",
+          "obwohl",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Heute bewerbe ich mich um einen Platz in Ihrer Weiterbildung für moderne Methoden im Unterricht. Nachdem ich vor drei Jahren meine Lehre abgeschlossen hatte, habe ich bereits viel Erfahrung gesammelt. Um mein theoretisches Wissen zu vergrößern und bessere Leistungen im Team zu zeigen, ist dieses Seminar ideal für mich! Außerdem bin ich überzeugt, dass ich nach dem Zertifikat noch besser arbeiten kann."
+      },
+      {
+        "id": "b1-01-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Discuss whether a university degree or vocational apprenticeship offers better career security today.",
+        "promptDe": "Hochschule oder praktische Lehre? Schreiben Sie eine kurze Gespräch über beide Wege mit Vor- und Nachteilen.",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-h2-p1",
+            "labelEn": "Compare university vs apprenticeship",
+            "keywordsDe": [
+              "hochschule",
+              "lehre",
+              "lehrstelle",
+              "azubi",
+              "studierende",
+              "theorie"
+            ]
+          },
+          {
+            "id": "b1-01-w-h2-p2",
+            "labelEn": "Use balanced B1 connectors",
+            "keywordsDe": [
+              "einerseits",
+              "andererseits",
+              "obwohl",
+              "während",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "während",
+          "obwohl",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Heute stehen viele Jugendliche vor der Entscheidung zwischen einer Hochschule und einer praktischen Lehre. Einerseits eröffnet ein Studium an der Universität spannende Möglichkeiten in der Wissenschaft und Forschung, obwohl man mehrere Semester lang oft nur wenig Geld verdient. Andererseits lernen Azubis in einer Berufsschule genau das, was täglich gebraucht wird! Deshalb lohnt es sich, vorher gründlich über die eigenen Fähigkeiten nachzudenken!"
+      },
+      {
+        "id": "b1-01-w-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Discuss the role of bilingual education and keeping dialects alive in schools.",
+        "promptDe": "Fremdsprachen in der Grundschule und Dialekte in der Region: Schreiben Sie Ihre persönliche Meinung.",
+        "requiredPoints": [
+          {
+            "id": "b1-01-w-h3-p1",
+            "labelEn": "Discuss foreign languages & dialects",
+            "keywordsDe": [
+              "fremdsprache",
+              "muttersprache",
+              "zweitsprache",
+              "dialekt",
+              "grundschule"
+            ]
+          },
+          {
+            "id": "b1-01-w-h3-p2",
+            "labelEn": "Give well-reasoned conclusion",
+            "keywordsDe": [
+              "einerseits",
+              "andererseits",
+              "deshalb",
+              "trotzdem",
+              "wichtig"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "je",
+          "desto",
+          "einerseits",
+          "andererseits",
+          "trotzdem"
+        ],
+        "modelAnswerDe": "Je früher Kinder eine zweite Sprache in der Grundschule lernen, desto leichter schaffen sie eine natürliche Aussprache! Einerseits ist es natürlich erforderlich, dass alle Schüler die offizielle Schrift sicher lernen, um im Leben Fortschritt zu haben. Andererseits ist ein regionaler Dialekt ein wertvoller Teil unserer Heimat! Trotzdem sollte der Unterricht zeigen, dass beide Formen ihren eigenen Platz haben."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "b1-01-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about your favorite way to practice a foreign language.",
+        "promptDe": "Wie lernen Sie am liebsten eine Fremdsprache?",
+        "cueCards": [
+          "Fremdsprache",
+          "Aussprache",
+          "Lexikon",
+          "Übung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention language methods",
+            "patternsDe": [
+              "fremdsprache",
+              "aussprache",
+              "lexikon",
+              "übung",
+              "wiederholung"
+            ]
+          },
+          {
+            "labelEn": "Explain benefit",
+            "patternsDe": [
+              "fließend",
+              "fortschritt",
+              "weil",
+              "mündlich"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Ich lerne meine Fremdsprache gern mit täglichen Übungen und schlage neue Wörter sofort im Lexikon nach. Deshalb mache ich schnelle Fortschritte bei der Aussprache!",
+        "partnerQuestionDe": "Wie viele Stunden üben Sie pro Woche?"
+      },
+      {
+        "id": "b1-01-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about tools and order at school or workshop.",
+        "promptDe": "Sprechen Sie über Ordnung und Hilfsmittel beim Lernen.",
+        "cueCards": [
+          "Ordner",
+          "Mappe",
+          "Terminkalender",
+          "Liste"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention organization tools",
+            "patternsDe": [
+              "ordner",
+              "mappe",
+              "terminkalender",
+              "liste",
+              "kuli"
+            ]
+          },
+          {
+            "labelEn": "Explain why helpful",
+            "patternsDe": [
+              "frist",
+              "tagesablauf",
+              "vergessen",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Ich schreibe jede Frist sofort in meinen Terminkalender und lege alle Blätter sauber in einen Ordner, weil ich dann nichts vergesse!",
+        "partnerQuestionDe": "Benutzen Sie verschiedene Farben beim Unterstreichen?"
+      },
+      {
+        "id": "b1-01-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a classmate to help review for a class test.",
+        "promptDe": "Sie haben bald eine Klassenarbeit. Bitten Sie Ihren Partner um zusammen Wiederholung.",
+        "cueCards": [
+          "Klassenarbeit",
+          "Wiederholung",
+          "Kapitel",
+          "lösen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention test & chapters",
+            "patternsDe": [
+              "klassenarbeit",
+              "wiederholung",
+              "kapitel",
+              "übung"
+            ]
+          },
+          {
+            "labelEn": "Propose studying",
+            "patternsDe": [
+              "könnten",
+              "zusammen",
+              "lösen",
+              "nachschlagen"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Am Freitag schreiben wir die Klassenarbeit! Könnten wir heute Nachmittag zusammen das dritte Kapitel wiederholen und ein paar Aufgaben lösen?",
+        "partnerQuestionDe": "Hast du auch alle Notizen in deiner Mappe dabei?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-01-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare school types or learning in a course vs. alone.",
+        "promptDe": "Lernen Sie lieber allein mit einem Buch oder mit einem Kursleiter in einer Gruppe?",
+        "cueCards": [
+          "Kursleiter",
+          "Seminar",
+          "Fortschritt",
+          "mündlich"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare solo vs group",
+            "patternsDe": [
+              "kursleiter",
+              "seminar",
+              "teilnehmer",
+              "allein"
+            ]
+          },
+          {
+            "labelEn": "Explain preference",
+            "patternsDe": [
+              "mündlich",
+              "aussprache",
+              "fortschritt",
+              "weil",
+              "obwohl"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Ich lerne viel lieber in einem Seminar mit einem guten Kursleiter, weil man dort mündlich üben kann! Obwohl man zu Hause auch viel lesen kann, korrigiert im Kurs sofort jemand meine Aussprache.",
+        "partnerQuestionDe": "Wie groß sollte eine gute Gruppe sein?"
+      },
+      {
+        "id": "b1-01-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Discuss preparing a joint presentation with a partner.",
+        "promptDe": "Sie und Ihr Partner halten zusammen ein Referat. Planen Sie Textaufbau, Einleitung, Folien und Zeit.",
+        "cueCards": [
+          "Referat",
+          "Präsentation",
+          "Einleitung",
+          "Folie"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Divide structure & slides",
+            "patternsDe": [
+              "referat",
+              "präsentation",
+              "einleitung",
+              "abschnitt",
+              "folie"
+            ]
+          },
+          {
+            "labelEn": "Coordinate workflow",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "reihenfolge",
+              "zusammenfassen",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Für unser Referat könnten wir zuerst zusammen eine klare Reihenfolge festlegen! Ich mache die Einleitung und fasse den ersten Abschnitt zusammen, und außerdem erstellst du schöne Folien für die Präsentation!",
+        "partnerQuestionDe": "Wie lange darf unser Vortrag insgesamt dauern?"
+      },
+      {
+        "id": "b1-01-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Should further training be free for all workers?",
+        "promptDe": "Sollten Kurse zur Weiterbildung und Fortbildung für alle kostenlos sein?",
+        "cueCards": [
+          "Weiterbildung",
+          "Fortbildung",
+          "Zertifikat",
+          "finanziell"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give clear opinion",
+            "patternsDe": [
+              "weiterbildung",
+              "fortbildung",
+              "zertifikat",
+              "finanziell"
+            ]
+          },
+          {
+            "labelEn": "Justify view",
+            "patternsDe": [
+              "weil",
+              "dass",
+              "deshalb",
+              "vorteil",
+              "lernen"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Meiner Meinung nach sollte jede Weiterbildung möglichst günstig oder kostenlos sein, weil nicht jeder das Geld dafür hat! Außerdem haben Firmen einen großen Vorteil, wenn ihre Leute neue Fähigkeiten und ein Zertifikat bekommen.",
+        "partnerQuestionDe": "Welche Fortbildung würden Sie gern selbst einmal besuchen?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-01-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a challenging exam, paper, or project from your education.",
+        "promptDe": "Erzählen Sie genau: Wann hatten Sie eine schwierige Schularbeit oder ein großes Referat? Wie haben Sie es gelöst?",
+        "cueCards": [
+          "Prüfung",
+          "Aufgabe",
+          "Mühe",
+          "Leistung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past narrative & Plusquamperfekt/Perfekt",
+            "patternsDe": [
+              "hatte",
+              "geübt",
+              "vorbereitet",
+              "gelöst",
+              "gelungen"
+            ]
+          },
+          {
+            "labelEn": "Reflect with connectors",
+            "patternsDe": [
+              "obwohl",
+              "nachdem",
+              "trotzdem",
+              "deshalb",
+              "stolz"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Vor zwei Jahren musste ich auf dem Gymnasium ein langes Referat über Wissenschaft halten! Nachdem ich mir zwei Wochen lang viel Mühe gegeben und jede Autor überprüft hatte, war die Präsentation endlich fertig. Obwohl ich am Anfang sehr nervös war, hat der Lehrer meine Leistung gelobt, und ich war ziemlich stolz!",
+        "partnerQuestionDe": "Was war bei diesem Vortrag die größte Schwierigkeit?"
+      },
+      {
+        "id": "b1-01-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan an international language exchange or study group at school.",
+        "promptDe": "Sie möchten eine Gruppe für Fremdsprachen am Institut gründen. Planen Sie Plan, Hilfsmittel und Plakate.",
+        "cueCards": [
+          "Institut",
+          "Muttersprache",
+          "Zweitsprache",
+          "Plakat"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Define goals & resources",
+            "patternsDe": [
+              "fremdsprache",
+              "muttersprache",
+              "zweitsprache",
+              "institut",
+              "hilfsmittel"
+            ]
+          },
+          {
+            "labelEn": "Structure organization",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "planen",
+              "einladen",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Ich möchte in unserem Institut ein Treffen für Fremdsprachen organisieren! Zuerst könnten wir ein Plakat hängen, um neue Teilnehmer einzuladen. Außerdem brauchen wir einen ruhigen Raum, damit jeder seine Muttersprache vorstellen und mit anderen mündlich üben kann!",
+        "partnerQuestionDe": "Welcher Tag im Terminkalender passt für das erste Treffen am besten?"
+      },
+      {
+        "id": "b1-01-s-h3",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Discuss whether grades accurately measure intelligence and ability.",
+        "promptDe": "Zeigen Noten wirklich die Intelligenz und die Fähigkeiten eines Menschen?",
+        "cueCards": [
+          "Note",
+          "Intelligenz",
+          "Fähigkeit",
+          "gerecht"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Debate grades vs ability",
+            "patternsDe": [
+              "note",
+              "noten",
+              "intelligenz",
+              "fähigkeit",
+              "gerecht",
+              "theoretisch"
+            ]
+          },
+          {
+            "labelEn": "Use nuanced B1 markers",
+            "patternsDe": [
+              "einerseits",
+              "andererseits",
+              "obwohl",
+              "meiner meinung",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Meiner Meinung nach zeigen Noten nur einen Teil der Leistung! Einerseits sind schriftliche Tests nützlich, um theoretisches Wissen zu prüfen. Andererseits können manche Menschen praktisch und kreativ arbeiten, obwohl sie bei einer schnellen Klassenarbeit nervös sind! Deshalb sind Noten nicht immer völlig gerecht.",
+        "partnerQuestionDe": "Wie könnte man Leistungen in der Schule fairer prüfen?"
+      }
+    ]
+  }
+}

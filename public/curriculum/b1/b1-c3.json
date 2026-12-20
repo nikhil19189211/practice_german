@@ -1,0 +1,5510 @@
+{
+  "id": "b1-c3",
+  "level": "B1",
+  "kind": "concept",
+  "order": 3,
+  "titleDe": "Konzept 3: Relativsätze",
+  "titleEn": "Relative Clauses",
+  "description": "Relative pronouns across nominative, accusative, dative, genitive, and with prepositions.",
+  "goetheFocus": "der/die/das/den/dem/denen/dessen/deren & prepositional relatives",
+  "vocab": [
+    {
+      "id": "v-b1-c3-001",
+      "article": "",
+      "word": "derselbe",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "the same",
+      "exampleDe": "Wir arbeiten derselbe in Berlin.",
+      "exampleEn": "We work (the same) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "derselbe"
+    },
+    {
+      "id": "v-b1-c3-002",
+      "article": "",
+      "word": "solche",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "such",
+      "exampleDe": "Wir arbeiten solche in Berlin.",
+      "exampleEn": "We work (such) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "solche"
+    },
+    {
+      "id": "v-b1-c3-003",
+      "article": "",
+      "word": "einzig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "only / single",
+      "exampleDe": "Mein Freund ist einzig.",
+      "exampleEn": "My friend is only / single.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "einzig"
+    },
+    {
+      "id": "v-b1-c3-004",
+      "article": "",
+      "word": "irgendein",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "some / any",
+      "exampleDe": "Wir arbeiten irgendein in Berlin.",
+      "exampleEn": "We work (some / any) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "irgendein"
+    },
+    {
+      "id": "v-b1-c3-005",
+      "article": "",
+      "word": "irgendwann",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "sometime / eventually",
+      "exampleDe": "Wir arbeiten irgendwann in Berlin.",
+      "exampleEn": "We work (sometime / eventually) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "irgendwann"
+    },
+    {
+      "id": "v-b1-c3-006",
+      "article": "",
+      "word": "nirgendwo",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "nowhere (nirgendwo)",
+      "exampleDe": "Wir arbeiten nirgendwo in Berlin.",
+      "exampleEn": "We work (nowhere (nirgendwo)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nirgendwo"
+    },
+    {
+      "id": "v-b1-c3-007",
+      "article": "",
+      "word": "mehrere",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "several",
+      "exampleDe": "Wir arbeiten mehrere in Berlin.",
+      "exampleEn": "We work (several) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "mehrere"
+    },
+    {
+      "id": "v-b1-c3-008",
+      "article": "",
+      "word": "sämtliche",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "all / every single",
+      "exampleDe": "Wir arbeiten sämtliche in Berlin.",
+      "exampleEn": "We work (all / every single) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "sämtliche"
+    },
+    {
+      "id": "v-b1-c3-009",
+      "article": "",
+      "word": "selber",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "oneself (colloquial)",
+      "exampleDe": "Wir arbeiten selber in Berlin.",
+      "exampleEn": "We work (oneself (colloquial)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "selber"
+    },
+    {
+      "id": "v-b1-c3-010",
+      "article": "",
+      "word": "einander",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "each other",
+      "exampleDe": "Wir arbeiten einander in Berlin.",
+      "exampleEn": "We work (each other) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "einander"
+    },
+    {
+      "id": "v-b1-c3-011",
+      "article": "",
+      "word": "miteinander",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "with each other",
+      "exampleDe": "Wir arbeiten miteinander in Berlin.",
+      "exampleEn": "We work (with each other) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "miteinander"
+    },
+    {
+      "id": "v-b1-c3-012",
+      "article": "",
+      "word": "voneinander",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "from each other",
+      "exampleDe": "Wir arbeiten voneinander in Berlin.",
+      "exampleEn": "We work (from each other) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "voneinander"
+    },
+    {
+      "id": "v-b1-c3-013",
+      "article": "",
+      "word": "auseinander",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "apart / from one another",
+      "exampleDe": "Wir arbeiten auseinander in Berlin.",
+      "exampleEn": "We work (apart / from one another) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "auseinander"
+    },
+    {
+      "id": "v-b1-c3-014",
+      "article": "",
+      "word": "durcheinander",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "mixed up / in confusion",
+      "exampleDe": "Wir arbeiten durcheinander in Berlin.",
+      "exampleEn": "We work (mixed up / in confusion) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "durcheinander"
+    },
+    {
+      "id": "v-b1-c3-015",
+      "article": "",
+      "word": "worüber",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "about what",
+      "exampleDe": "Wir arbeiten worüber in Berlin.",
+      "exampleEn": "We work (about what) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "worüber"
+    },
+    {
+      "id": "v-b1-c3-016",
+      "article": "",
+      "word": "worum",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "what about",
+      "exampleDe": "Wir arbeiten worum in Berlin.",
+      "exampleEn": "We work (what about) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "worum"
+    },
+    {
+      "id": "v-b1-c3-017",
+      "article": "",
+      "word": "sogenannt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "so-called",
+      "exampleDe": "Diese Idee ist sogenannt.",
+      "exampleEn": "This idea is so-called.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "sogenannt"
+    },
+    {
+      "id": "v-b1-c3-018",
+      "article": "",
+      "word": "ähnlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "similar",
+      "exampleDe": "Mein Freund ist ähnlich.",
+      "exampleEn": "My friend is similar.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "ähnlich"
+    },
+    {
+      "id": "v-b1-c3-019",
+      "article": "",
+      "word": "genauso",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "just as / equally",
+      "exampleDe": "Wir arbeiten genauso in Berlin.",
+      "exampleEn": "We work (just as / equally) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "genauso"
+    },
+    {
+      "id": "v-b1-c3-020",
+      "article": "",
+      "word": "unterschiedlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "varying / different",
+      "exampleDe": "Es ist unterschiedlich.",
+      "exampleEn": "It is varying / different.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "unterschiedlich"
+    },
+    {
+      "id": "v-b1-c3-021",
+      "article": "",
+      "word": "folgend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "following",
+      "exampleDe": "Das ist sehr folgend.",
+      "exampleEn": "That is very following.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "folgend"
+    },
+    {
+      "id": "v-b1-c3-022",
+      "article": "",
+      "word": "allgemein",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "general / in general",
+      "exampleDe": "Diese Idee ist allgemein.",
+      "exampleEn": "This idea is general / in general.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "allgemein"
+    },
+    {
+      "id": "v-b1-c3-023",
+      "article": "",
+      "word": "speziell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "special / specific",
+      "exampleDe": "Mein Freund ist speziell.",
+      "exampleEn": "My friend is special / specific.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "speziell"
+    },
+    {
+      "id": "v-b1-c3-024",
+      "article": "",
+      "word": "individuell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "individual",
+      "exampleDe": "Das Zimmer ist individuell.",
+      "exampleEn": "The room is individual.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "individuell"
+    },
+    {
+      "id": "v-b1-c3-025",
+      "article": "",
+      "word": "eindeutig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "clear / unambiguous",
+      "exampleDe": "Es ist eindeutig.",
+      "exampleEn": "It is clear / unambiguous.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "eindeutig"
+    },
+    {
+      "id": "v-b1-c3-026",
+      "article": "",
+      "word": "seltsam",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "strange / odd",
+      "exampleDe": "Das ist sehr seltsam.",
+      "exampleEn": "That is very strange / odd.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "seltsam"
+    },
+    {
+      "id": "v-b1-c3-027",
+      "article": "",
+      "word": "merkwürdig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "peculiar / strange",
+      "exampleDe": "Diese Idee ist merkwürdig.",
+      "exampleEn": "This idea is peculiar / strange.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "merkwürdig"
+    },
+    {
+      "id": "v-b1-c3-028",
+      "article": "",
+      "word": "ungewöhnlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "unusual",
+      "exampleDe": "Mein Freund ist ungewöhnlich.",
+      "exampleEn": "My friend is unusual.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "ungewöhnlich"
+    },
+    {
+      "id": "v-b1-c3-029",
+      "article": "",
+      "word": "unglaublich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "unbelievable",
+      "exampleDe": "Das Zimmer ist unglaublich.",
+      "exampleEn": "The room is unbelievable.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "unglaublich"
+    },
+    {
+      "id": "v-b1-c3-030",
+      "article": "",
+      "word": "unheimlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "eerie / awfully",
+      "exampleDe": "Es ist unheimlich.",
+      "exampleEn": "It is eerie / awfully.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "unheimlich"
+    },
+    {
+      "id": "v-b1-c3-031",
+      "article": "",
+      "word": "wunderschön",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "gorgeous / wonderful",
+      "exampleDe": "Das ist sehr wunderschön.",
+      "exampleEn": "That is very gorgeous / wonderful.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "wunderschön"
+    },
+    {
+      "id": "v-b1-c3-032",
+      "article": "",
+      "word": "wahnsinnig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "crazy / insanely",
+      "exampleDe": "Diese Idee ist wahnsinnig.",
+      "exampleEn": "This idea is crazy / insanely.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "wahnsinnig"
+    },
+    {
+      "id": "v-b1-c3-033",
+      "article": "",
+      "word": "verrückt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "crazy",
+      "exampleDe": "Mein Freund ist verrückt.",
+      "exampleEn": "My friend is crazy.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "verrückt"
+    },
+    {
+      "id": "v-b1-c3-034",
+      "article": "",
+      "word": "peinlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "embarrassing",
+      "exampleDe": "Das Zimmer ist peinlich.",
+      "exampleEn": "The room is embarrassing.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "peinlich"
+    },
+    {
+      "id": "v-b1-c3-035",
+      "article": "",
+      "word": "angenehm",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "pleasant",
+      "exampleDe": "Es ist angenehm.",
+      "exampleEn": "It is pleasant.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "angenehm"
+    },
+    {
+      "id": "v-b1-c3-036",
+      "article": "",
+      "word": "begeistert",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "enthusiastic / thrilled",
+      "exampleDe": "Das ist sehr begeistert.",
+      "exampleEn": "That is very enthusiastic / thrilled.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "begeistert"
+    },
+    {
+      "id": "v-b1-c3-037",
+      "article": "",
+      "word": "gespannt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "curious / excited",
+      "exampleDe": "Diese Idee ist gespannt.",
+      "exampleEn": "This idea is curious / excited.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "gespannt"
+    },
+    {
+      "id": "v-b1-c3-038",
+      "article": "",
+      "word": "stolz",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "proud",
+      "exampleDe": "Mein Freund ist stolz.",
+      "exampleEn": "My friend is proud.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "stolz"
+    },
+    {
+      "id": "v-b1-c3-039",
+      "article": "",
+      "word": "dankbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "grateful",
+      "exampleDe": "Das Zimmer ist dankbar.",
+      "exampleEn": "The room is grateful.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "dankbar"
+    },
+    {
+      "id": "v-b1-c3-040",
+      "article": "",
+      "word": "höflich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "polite",
+      "exampleDe": "Es ist höflich.",
+      "exampleEn": "It is polite.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "höflich"
+    },
+    {
+      "id": "v-b1-c3-041",
+      "article": "",
+      "word": "frech",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "cheeky / rude",
+      "exampleDe": "Das ist sehr frech.",
+      "exampleEn": "That is very cheeky / rude.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "frech"
+    },
+    {
+      "id": "v-b1-c3-042",
+      "article": "",
+      "word": "ehrlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "honest",
+      "exampleDe": "Diese Idee ist ehrlich.",
+      "exampleEn": "This idea is honest.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "ehrlich"
+    },
+    {
+      "id": "v-b1-c3-043",
+      "article": "",
+      "word": "treu",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "loyal / faithful",
+      "exampleDe": "Mein Freund ist treu.",
+      "exampleEn": "My friend is loyal / faithful.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "treu"
+    },
+    {
+      "id": "v-b1-c3-044",
+      "article": "",
+      "word": "zuverlässig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "reliable",
+      "exampleDe": "Das Zimmer ist zuverlässig.",
+      "exampleEn": "The room is reliable.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "zuverlässig"
+    },
+    {
+      "id": "v-b1-c3-045",
+      "article": "",
+      "word": "vernünftig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "reasonable / sensible",
+      "exampleDe": "Es ist vernünftig.",
+      "exampleEn": "It is reasonable / sensible.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "vernünftig"
+    },
+    {
+      "id": "v-b1-c3-046",
+      "article": "",
+      "word": "neugierig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "curious",
+      "exampleDe": "Das ist sehr neugierig.",
+      "exampleEn": "That is very curious.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "neugierig"
+    },
+    {
+      "id": "v-b1-c3-047",
+      "article": "",
+      "word": "ängstlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "anxious / timid",
+      "exampleDe": "Diese Idee ist ängstlich.",
+      "exampleEn": "This idea is anxious / timid.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "ängstlich"
+    },
+    {
+      "id": "v-b1-c3-048",
+      "article": "",
+      "word": "wütend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "furious",
+      "exampleDe": "Mein Freund ist wütend.",
+      "exampleEn": "My friend is furious.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "wütend"
+    },
+    {
+      "id": "v-b1-c3-049",
+      "article": "",
+      "word": "enttäuscht",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "disappointed",
+      "exampleDe": "Das Zimmer ist enttäuscht.",
+      "exampleEn": "The room is disappointed.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "enttäuscht"
+    },
+    {
+      "id": "v-b1-c3-050",
+      "article": "",
+      "word": "mutig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "brave / courageous",
+      "exampleDe": "Es ist mutig.",
+      "exampleEn": "It is brave / courageous.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "mutig"
+    },
+    {
+      "id": "v-b1-c3-051",
+      "article": "",
+      "word": "tolerant",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "tolerant",
+      "exampleDe": "Das ist sehr tolerant.",
+      "exampleEn": "That is very tolerant.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "tolerant"
+    },
+    {
+      "id": "v-b1-c3-052",
+      "article": "",
+      "word": "fair",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "fair",
+      "exampleDe": "Diese Idee ist fair.",
+      "exampleEn": "This idea is fair.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "fair"
+    },
+    {
+      "id": "v-b1-c3-053",
+      "article": "",
+      "word": "optimistisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "optimistic",
+      "exampleDe": "Mein Freund ist optimistisch.",
+      "exampleEn": "My friend is optimistic.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "optimistisch"
+    },
+    {
+      "id": "v-b1-c3-054",
+      "article": "",
+      "word": "positiv",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "positive",
+      "exampleDe": "Das Zimmer ist positiv.",
+      "exampleEn": "The room is positive.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "positiv"
+    },
+    {
+      "id": "v-b1-c3-055",
+      "article": "",
+      "word": "negativ",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "negative",
+      "exampleDe": "Es ist negativ.",
+      "exampleEn": "It is negative.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "negativ"
+    },
+    {
+      "id": "v-b1-c3-056",
+      "article": "",
+      "word": "alternativ",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "alternative (adj)",
+      "exampleDe": "Das ist sehr alternativ.",
+      "exampleEn": "That is very alternative (adj).",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "alternativ"
+    },
+    {
+      "id": "v-b1-c3-057",
+      "article": "die",
+      "word": "Alternative",
+      "plural": "die Alternativen",
+      "partOfSpeech": "Nomen",
+      "english": "alternative (noun)",
+      "exampleDe": "Die Alternative ist sehr wichtig.",
+      "exampleEn": "The alternative (noun) is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Alternative"
+    },
+    {
+      "id": "v-b1-c3-058",
+      "article": "",
+      "word": "aufmerksam",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "attentive",
+      "exampleDe": "Mein Freund ist aufmerksam.",
+      "exampleEn": "My friend is attentive.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "aufmerksam"
+    },
+    {
+      "id": "v-b1-c3-059",
+      "article": "",
+      "word": "ausgezeichnet",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "excellent",
+      "exampleDe": "Das Zimmer ist ausgezeichnet.",
+      "exampleEn": "The room is excellent.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "ausgezeichnet"
+    },
+    {
+      "id": "v-b1-c3-060",
+      "article": "",
+      "word": "befreit",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "exempt / freed",
+      "exampleDe": "Es ist befreit.",
+      "exampleEn": "It is exempt / freed.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "befreit"
+    },
+    {
+      "id": "v-b1-c3-061",
+      "article": "",
+      "word": "begrenzt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "limited",
+      "exampleDe": "Das ist sehr begrenzt.",
+      "exampleEn": "That is very limited.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "begrenzt"
+    },
+    {
+      "id": "v-b1-c3-062",
+      "article": "",
+      "word": "bestimmt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "certain / definite",
+      "exampleDe": "Diese Idee ist bestimmt.",
+      "exampleEn": "This idea is certain / definite.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "bestimmt"
+    },
+    {
+      "id": "v-b1-c3-063",
+      "article": "",
+      "word": "dicht",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "dense / airtight",
+      "exampleDe": "Mein Freund ist dicht.",
+      "exampleEn": "My friend is dense / airtight.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "dicht"
+    },
+    {
+      "id": "v-b1-c3-064",
+      "article": "",
+      "word": "doppelt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "double / twice",
+      "exampleDe": "Das Zimmer ist doppelt.",
+      "exampleEn": "The room is double / twice.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "doppelt"
+    },
+    {
+      "id": "v-b1-c3-065",
+      "article": "",
+      "word": "eckig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "angular / square",
+      "exampleDe": "Es ist eckig.",
+      "exampleEn": "It is angular / square.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "eckig"
+    },
+    {
+      "id": "v-b1-c3-066",
+      "article": "",
+      "word": "einheitlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "uniform / standardized",
+      "exampleDe": "Das ist sehr einheitlich.",
+      "exampleEn": "That is very uniform / standardized.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "einheitlich"
+    },
+    {
+      "id": "v-b1-c3-067",
+      "article": "",
+      "word": "elegant",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "elegant",
+      "exampleDe": "Diese Idee ist elegant.",
+      "exampleEn": "This idea is elegant.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "elegant"
+    },
+    {
+      "id": "v-b1-c3-068",
+      "article": "",
+      "word": "ernst",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "serious",
+      "exampleDe": "Mein Freund ist ernst.",
+      "exampleEn": "My friend is serious.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "ernst"
+    },
+    {
+      "id": "v-b1-c3-069",
+      "article": "",
+      "word": "ernsthaft",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "earnestly / serious",
+      "exampleDe": "Das Zimmer ist ernsthaft.",
+      "exampleEn": "The room is earnestly / serious.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "ernsthaft"
+    },
+    {
+      "id": "v-b1-c3-070",
+      "article": "",
+      "word": "extra",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "extra / specially",
+      "exampleDe": "Wir arbeiten extra in Berlin.",
+      "exampleEn": "We work (extra / specially) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "extra"
+    },
+    {
+      "id": "v-b1-c3-071",
+      "article": "",
+      "word": "extrem",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "extreme",
+      "exampleDe": "Das ist sehr extrem.",
+      "exampleEn": "That is very extreme.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "extrem"
+    },
+    {
+      "id": "v-b1-c3-072",
+      "article": "",
+      "word": "farbig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "colored",
+      "exampleDe": "Diese Idee ist farbig.",
+      "exampleEn": "This idea is colored.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "farbig"
+    },
+    {
+      "id": "v-b1-c3-073",
+      "article": "",
+      "word": "flach",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "flat / shallow",
+      "exampleDe": "Mein Freund ist flach.",
+      "exampleEn": "My friend is flat / shallow.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "flach"
+    },
+    {
+      "id": "v-b1-c3-074",
+      "article": "",
+      "word": "fröhlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "cheerful / merry",
+      "exampleDe": "Das Zimmer ist fröhlich.",
+      "exampleEn": "The room is cheerful / merry.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "fröhlich"
+    },
+    {
+      "id": "v-b1-c3-075",
+      "article": "",
+      "word": "gemütlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "cozy / comfortable",
+      "exampleDe": "Es ist gemütlich.",
+      "exampleEn": "It is cozy / comfortable.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "gemütlich"
+    },
+    {
+      "id": "v-b1-c3-076",
+      "article": "",
+      "word": "gerecht",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "just / fair",
+      "exampleDe": "Das ist sehr gerecht.",
+      "exampleEn": "That is very just / fair.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "gerecht"
+    },
+    {
+      "id": "v-b1-c3-077",
+      "article": "",
+      "word": "gering",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "low / slight",
+      "exampleDe": "Diese Idee ist gering.",
+      "exampleEn": "This idea is low / slight.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "gering"
+    },
+    {
+      "id": "v-b1-c3-078",
+      "article": "",
+      "word": "gründlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "thorough",
+      "exampleDe": "Mein Freund ist gründlich.",
+      "exampleEn": "My friend is thorough.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "gründlich"
+    },
+    {
+      "id": "v-b1-c3-079",
+      "article": "",
+      "word": "haltbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "durable / having shelf life",
+      "exampleDe": "Das Zimmer ist haltbar.",
+      "exampleEn": "The room is durable / having shelf life.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "haltbar"
+    },
+    {
+      "id": "v-b1-c3-080",
+      "article": "",
+      "word": "heimlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "secret / secretly",
+      "exampleDe": "Es ist heimlich.",
+      "exampleEn": "It is secret / secretly.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "heimlich"
+    },
+    {
+      "id": "v-b1-c3-081",
+      "article": "",
+      "word": "ideal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "ideal",
+      "exampleDe": "Das ist sehr ideal.",
+      "exampleEn": "That is very ideal.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "ideal"
+    },
+    {
+      "id": "v-b1-c3-082",
+      "article": "",
+      "word": "knapp",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "scarce / just under",
+      "exampleDe": "Diese Idee ist knapp.",
+      "exampleEn": "This idea is scarce / just under.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "knapp"
+    },
+    {
+      "id": "v-b1-c3-083",
+      "article": "",
+      "word": "komplett",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "complete",
+      "exampleDe": "Mein Freund ist komplett.",
+      "exampleEn": "My friend is complete.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "komplett"
+    },
+    {
+      "id": "v-b1-c3-084",
+      "article": "",
+      "word": "kompliziert",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "complicated",
+      "exampleDe": "Das Zimmer ist kompliziert.",
+      "exampleEn": "The room is complicated.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "kompliziert"
+    },
+    {
+      "id": "v-b1-c3-085",
+      "article": "",
+      "word": "korrekt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "correct",
+      "exampleDe": "Es ist korrekt.",
+      "exampleEn": "It is correct.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "korrekt"
+    },
+    {
+      "id": "v-b1-c3-086",
+      "article": "",
+      "word": "kräftig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "strong / hearty",
+      "exampleDe": "Das ist sehr kräftig.",
+      "exampleEn": "That is very strong / hearty.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "kräftig"
+    },
+    {
+      "id": "v-b1-c3-087",
+      "article": "",
+      "word": "künstlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "artificial",
+      "exampleDe": "Diese Idee ist künstlich.",
+      "exampleEn": "This idea is artificial.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "künstlich"
+    },
+    {
+      "id": "v-b1-c3-088",
+      "article": "",
+      "word": "locker",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "loose / relaxed",
+      "exampleDe": "Mein Freund ist locker.",
+      "exampleEn": "My friend is loose / relaxed.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "locker"
+    },
+    {
+      "id": "v-b1-c3-089",
+      "article": "",
+      "word": "maximal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "maximum",
+      "exampleDe": "Das Zimmer ist maximal.",
+      "exampleEn": "The room is maximum.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "maximal"
+    },
+    {
+      "id": "v-b1-c3-090",
+      "article": "",
+      "word": "menschlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "human",
+      "exampleDe": "Es ist menschlich.",
+      "exampleEn": "It is human.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "menschlich"
+    },
+    {
+      "id": "v-b1-c3-091",
+      "article": "",
+      "word": "minimal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "minimal",
+      "exampleDe": "Das ist sehr minimal.",
+      "exampleEn": "That is very minimal.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "minimal"
+    },
+    {
+      "id": "v-b1-c3-092",
+      "article": "",
+      "word": "national",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "national",
+      "exampleDe": "Diese Idee ist national.",
+      "exampleEn": "This idea is national.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "national"
+    },
+    {
+      "id": "v-b1-c3-093",
+      "article": "",
+      "word": "niedrig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "low",
+      "exampleDe": "Mein Freund ist niedrig.",
+      "exampleEn": "My friend is low.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "niedrig"
+    },
+    {
+      "id": "v-b1-c3-094",
+      "article": "",
+      "word": "offiziell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "official",
+      "exampleDe": "Das Zimmer ist offiziell.",
+      "exampleEn": "The room is official.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "offiziell"
+    },
+    {
+      "id": "v-b1-c3-095",
+      "article": "",
+      "word": "ordentlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "tidy / proper",
+      "exampleDe": "Es ist ordentlich.",
+      "exampleEn": "It is tidy / proper.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "ordentlich"
+    },
+    {
+      "id": "v-b1-c3-096",
+      "article": "",
+      "word": "parallel",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "parallel",
+      "exampleDe": "Das ist sehr parallel.",
+      "exampleEn": "That is very parallel.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "parallel"
+    },
+    {
+      "id": "v-b1-c3-097",
+      "article": "",
+      "word": "perfekt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "perfect",
+      "exampleDe": "Diese Idee ist perfekt.",
+      "exampleEn": "This idea is perfect.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "perfekt"
+    },
+    {
+      "id": "v-b1-c3-098",
+      "article": "",
+      "word": "persönlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "personal",
+      "exampleDe": "Mein Freund ist persönlich.",
+      "exampleEn": "My friend is personal.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "persönlich"
+    },
+    {
+      "id": "v-b1-c3-099",
+      "article": "",
+      "word": "prima",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "great / splendid",
+      "exampleDe": "Das Zimmer ist prima.",
+      "exampleEn": "The room is great / splendid.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "prima"
+    },
+    {
+      "id": "v-b1-c3-100",
+      "article": "",
+      "word": "realistisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "realistic",
+      "exampleDe": "Es ist realistisch.",
+      "exampleEn": "It is realistic.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "realistisch"
+    },
+    {
+      "id": "v-b1-c3-101",
+      "article": "",
+      "word": "riesig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "huge / gigantic",
+      "exampleDe": "Das ist sehr riesig.",
+      "exampleEn": "That is very huge / gigantic.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "riesig"
+    },
+    {
+      "id": "v-b1-c3-102",
+      "article": "",
+      "word": "schief",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "crooked / tilted",
+      "exampleDe": "Diese Idee ist schief.",
+      "exampleEn": "This idea is crooked / tilted.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "schief"
+    },
+    {
+      "id": "v-b1-c3-103",
+      "article": "",
+      "word": "schlank",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "slim / slender",
+      "exampleDe": "Mein Freund ist schlank.",
+      "exampleEn": "My friend is slim / slender.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "schlank"
+    },
+    {
+      "id": "v-b1-c3-104",
+      "article": "",
+      "word": "schmal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "narrow",
+      "exampleDe": "Das Zimmer ist schmal.",
+      "exampleEn": "The room is narrow.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "schmal"
+    },
+    {
+      "id": "v-b1-c3-105",
+      "article": "",
+      "word": "selbstverständlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "self-evident / of course",
+      "exampleDe": "Es ist selbstverständlich.",
+      "exampleEn": "It is self-evident / of course.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "selbstverständlich"
+    },
+    {
+      "id": "v-b1-c3-106",
+      "article": "",
+      "word": "sichtbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "visible",
+      "exampleDe": "Das ist sehr sichtbar.",
+      "exampleEn": "That is very visible.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "sichtbar"
+    },
+    {
+      "id": "v-b1-c3-107",
+      "article": "",
+      "word": "sparsam",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "thrifty / economical",
+      "exampleDe": "Diese Idee ist sparsam.",
+      "exampleEn": "This idea is thrifty / economical.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "sparsam"
+    },
+    {
+      "id": "v-b1-c3-108",
+      "article": "",
+      "word": "spitz",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "pointed / sharp",
+      "exampleDe": "Mein Freund ist spitz.",
+      "exampleEn": "My friend is pointed / sharp.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "spitz"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-c3-t1",
+      "tier": "easy",
+      "english": "That is the man who is here today.",
+      "acceptedAnswers": [
+        "Das ist der Mann, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Mann' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-017",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t2",
+      "tier": "easy",
+      "english": "I see the man whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Mann, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t3",
+      "tier": "easy",
+      "english": "Here is the man that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Mann, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t4",
+      "tier": "easy",
+      "english": "That is the man who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Mann, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-017",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t5",
+      "tier": "easy",
+      "english": "That is the woman who is here today.",
+      "acceptedAnswers": [
+        "Das ist die Frau, die heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'die Frau' is 'die'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-018",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t6",
+      "tier": "easy",
+      "english": "I see the woman whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe die Frau, die du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'die'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t7",
+      "tier": "easy",
+      "english": "Here is the woman that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist die Frau, die ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t8",
+      "tier": "easy",
+      "english": "That is the woman who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist die Frau, die aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-018",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t9",
+      "tier": "easy",
+      "english": "That is the child who is here today.",
+      "acceptedAnswers": [
+        "Das ist das Kind, das heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'das Kind' is 'das'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-019",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t10",
+      "tier": "easy",
+      "english": "I see the child whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe das Kind, das du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'das'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t11",
+      "tier": "easy",
+      "english": "Here is the child that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist das Kind, das ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t12",
+      "tier": "easy",
+      "english": "That is the child who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist das Kind, das aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-019",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t13",
+      "tier": "easy",
+      "english": "That is the book that is here today.",
+      "acceptedAnswers": [
+        "Das ist das Buch, das heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'das Buch' is 'das'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-029",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t14",
+      "tier": "easy",
+      "english": "I see the book that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe das Buch, das du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'das'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t15",
+      "tier": "easy",
+      "english": "Here is the book that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist das Buch, das ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t16",
+      "tier": "easy",
+      "english": "That is the book that comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist das Buch, das aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-029",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t17",
+      "tier": "easy",
+      "english": "That is the film that is here today.",
+      "acceptedAnswers": [
+        "Das ist der Film, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Film' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-032",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t18",
+      "tier": "easy",
+      "english": "I see the film that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Film, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-06-032",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t19",
+      "tier": "easy",
+      "english": "Here is the film that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Film, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-06-032",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t20",
+      "tier": "easy",
+      "english": "That is the film that comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Film, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-032",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t21",
+      "tier": "easy",
+      "english": "That is the city that is here today.",
+      "acceptedAnswers": [
+        "Das ist die Stadt, die heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'die Stadt' is 'die'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-038",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t22",
+      "tier": "easy",
+      "english": "I see the city that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe die Stadt, die du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'die'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t23",
+      "tier": "easy",
+      "english": "Here is the city that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist die Stadt, die ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t24",
+      "tier": "easy",
+      "english": "That is the city that comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist die Stadt, die aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-038",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t25",
+      "tier": "easy",
+      "english": "That is the friend who is here today.",
+      "acceptedAnswers": [
+        "Das ist der Freund, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Freund' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-013",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t26",
+      "tier": "easy",
+      "english": "I see the friend whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Freund, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-06-013",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t27",
+      "tier": "easy",
+      "english": "Here is the friend that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Freund, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-06-013",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t28",
+      "tier": "easy",
+      "english": "That is the friend who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Freund, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-013",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t29",
+      "tier": "easy",
+      "english": "That is the apartment that is here today.",
+      "acceptedAnswers": [
+        "Das ist die Wohnung, die heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'die Wohnung' is 'die'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-002",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t30",
+      "tier": "easy",
+      "english": "I see the apartment that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe die Wohnung, die du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'die'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t31",
+      "tier": "easy",
+      "english": "Here is the apartment that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist die Wohnung, die ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t32",
+      "tier": "easy",
+      "english": "That is the apartment that comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist die Wohnung, die aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-002",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t33",
+      "tier": "easy",
+      "english": "That is the teacher who is here today.",
+      "acceptedAnswers": [
+        "Das ist der Lehrer, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Lehrer' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-013",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t34",
+      "tier": "easy",
+      "english": "I see the teacher whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Lehrer, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-05-013",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t35",
+      "tier": "easy",
+      "english": "Here is the teacher that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Lehrer, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-013",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t36",
+      "tier": "easy",
+      "english": "That is the teacher who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Lehrer, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-013",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t37",
+      "tier": "easy",
+      "english": "That is the colleague who is here today.",
+      "acceptedAnswers": [
+        "Das ist der Kollege, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Kollege' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-008",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t38",
+      "tier": "easy",
+      "english": "I see the colleague whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Kollege, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-05-008",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t39",
+      "tier": "easy",
+      "english": "Here is the colleague that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Kollege, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-008",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t40",
+      "tier": "easy",
+      "english": "That is the colleague who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Kollege, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-008",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t41",
+      "tier": "easy",
+      "english": "That is the student who is here today.",
+      "acceptedAnswers": [
+        "Das ist der Student, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Student' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-018",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t42",
+      "tier": "easy",
+      "english": "I see the student whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Student, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-05-018",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t43",
+      "tier": "easy",
+      "english": "Here is the student that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Student, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-018",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t44",
+      "tier": "easy",
+      "english": "That is the student who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Student, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-018",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t45",
+      "tier": "easy",
+      "english": "That is the neighbor who is here today.",
+      "acceptedAnswers": [
+        "Das ist der Nachbar, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Nachbar' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a2-01-010",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t46",
+      "tier": "easy",
+      "english": "I see the neighbor whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Nachbar, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a2-01-010",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t47",
+      "tier": "easy",
+      "english": "Here is the neighbor that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Nachbar, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a2-01-010",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t48",
+      "tier": "easy",
+      "english": "That is the neighbor who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Nachbar, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a2-01-010",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t49",
+      "tier": "easy",
+      "english": "That is the doctor who is here today.",
+      "acceptedAnswers": [
+        "Das ist der Arzt, der heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'der Arzt' is 'der'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-08-002",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t50",
+      "tier": "easy",
+      "english": "I see the doctor whom you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe den Arzt, den du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'den'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-08-002",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t51",
+      "tier": "easy",
+      "english": "Here is the doctor that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist der Arzt, den ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-08-002",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t52",
+      "tier": "easy",
+      "english": "That is the doctor who comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist der Arzt, der aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-08-002",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t53",
+      "tier": "easy",
+      "english": "That is the hotel that is here today.",
+      "acceptedAnswers": [
+        "Das ist das Hotel, das heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'das Hotel' is 'das'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-07-007",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t54",
+      "tier": "easy",
+      "english": "I see the hotel that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe das Hotel, das du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'das'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-07-007",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t55",
+      "tier": "easy",
+      "english": "Here is the hotel that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist das Hotel, das ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-007",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t56",
+      "tier": "easy",
+      "english": "That is the hotel that comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist das Hotel, das aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-07-007",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t57",
+      "tier": "easy",
+      "english": "That is the house that is here today.",
+      "acceptedAnswers": [
+        "Das ist das Haus, das heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'das Haus' is 'das'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-001",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t58",
+      "tier": "easy",
+      "english": "I see the house that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe das Haus, das du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'das'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t59",
+      "tier": "easy",
+      "english": "Here is the house that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist das Haus, das ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t60",
+      "tier": "easy",
+      "english": "That is the house that comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist das Haus, das aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-001",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t61",
+      "tier": "easy",
+      "english": "That is the room that is here today.",
+      "acceptedAnswers": [
+        "Das ist das Zimmer, das heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'das Zimmer' is 'das'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-004",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t62",
+      "tier": "easy",
+      "english": "I see the room that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe das Zimmer, das du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'das'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t63",
+      "tier": "easy",
+      "english": "Here is the room that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist das Zimmer, das ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t64",
+      "tier": "easy",
+      "english": "That is the room that comes from Berlin.",
+      "acceptedAnswers": [
+        "Das ist das Zimmer, das aus Berlin kommt."
+      ],
+      "grammarHint": "Relative pronoun agrees in gender/number with its antecedent.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-004",
+        "v-a1-c4-012",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t65",
+      "tier": "easy",
+      "english": "That is the newspaper that is here today.",
+      "acceptedAnswers": [
+        "Das ist die Zeitung, die heute hier ist."
+      ],
+      "grammarHint": "Nominative relative pronoun for 'die Zeitung' is 'die'; verb goes to the end.",
+      "keyGrammarPoint": "Relativsatz (Nom)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-030",
+        "v-a1-c7-017",
+        "v-a1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t66",
+      "tier": "easy",
+      "english": "I see the newspaper that you know. (sg. inf.)",
+      "acceptedAnswers": [
+        "Ich sehe die Zeitung, die du kennst."
+      ],
+      "grammarHint": "Accusative relative pronoun is 'die'.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-010",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-008"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t67",
+      "tier": "easy",
+      "english": "Here is the newspaper that I find very interesting.",
+      "acceptedAnswers": [
+        "Hier ist die Zeitung, die ich sehr interessant finde."
+      ],
+      "grammarHint": "Relative clause puts 'finde' at the end.",
+      "keyGrammarPoint": "Relativsatz (Akk)",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t68",
+      "tier": "intermediate",
+      "english": "That is the man whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Mann, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-017",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t69",
+      "tier": "intermediate",
+      "english": "Here is the man with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Mann, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t70",
+      "tier": "intermediate",
+      "english": "I know the man whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Mann, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t71",
+      "tier": "intermediate",
+      "english": "That is the man about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Mann, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-017",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t72",
+      "tier": "intermediate",
+      "english": "That is the woman whom I help.",
+      "acceptedAnswers": [
+        "Das ist die Frau, der ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'der'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-018",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t73",
+      "tier": "intermediate",
+      "english": "Here is the woman with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist die Frau, mit der ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit der'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t74",
+      "tier": "intermediate",
+      "english": "I know the woman whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne die Frau, der Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t75",
+      "tier": "intermediate",
+      "english": "That is the woman about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist die Frau, über die wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-018",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t76",
+      "tier": "intermediate",
+      "english": "That is the child whom I help.",
+      "acceptedAnswers": [
+        "Das ist das Kind, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-019",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t77",
+      "tier": "intermediate",
+      "english": "Here is the child with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist das Kind, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t78",
+      "tier": "intermediate",
+      "english": "I know the child whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne das Kind, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t79",
+      "tier": "intermediate",
+      "english": "That is the child about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist das Kind, über das wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-019",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t80",
+      "tier": "intermediate",
+      "english": "That is the book whom I help.",
+      "acceptedAnswers": [
+        "Das ist das Buch, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-029",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t81",
+      "tier": "intermediate",
+      "english": "Here is the book with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist das Buch, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t82",
+      "tier": "intermediate",
+      "english": "I know the book whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne das Buch, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t83",
+      "tier": "intermediate",
+      "english": "That is the book about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist das Buch, über das wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-029",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t84",
+      "tier": "intermediate",
+      "english": "That is the film whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Film, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-032",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t85",
+      "tier": "intermediate",
+      "english": "Here is the film with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Film, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-06-032",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t86",
+      "tier": "intermediate",
+      "english": "I know the film whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Film, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-06-032",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t87",
+      "tier": "intermediate",
+      "english": "That is the film about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Film, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-032",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t88",
+      "tier": "intermediate",
+      "english": "That is the city whom I help.",
+      "acceptedAnswers": [
+        "Das ist die Stadt, der ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'der'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-038",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t89",
+      "tier": "intermediate",
+      "english": "Here is the city with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist die Stadt, mit der ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit der'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t90",
+      "tier": "intermediate",
+      "english": "I know the city whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne die Stadt, der Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t91",
+      "tier": "intermediate",
+      "english": "That is the city about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist die Stadt, über die wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-038",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t92",
+      "tier": "intermediate",
+      "english": "That is the friend whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Freund, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-013",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t93",
+      "tier": "intermediate",
+      "english": "Here is the friend with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Freund, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-06-013",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t94",
+      "tier": "intermediate",
+      "english": "I know the friend whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Freund, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-06-013",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t95",
+      "tier": "intermediate",
+      "english": "That is the friend about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Freund, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-013",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t96",
+      "tier": "intermediate",
+      "english": "That is the apartment whom I help.",
+      "acceptedAnswers": [
+        "Das ist die Wohnung, der ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'der'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-002",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t97",
+      "tier": "intermediate",
+      "english": "Here is the apartment with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist die Wohnung, mit der ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit der'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t98",
+      "tier": "intermediate",
+      "english": "I know the apartment whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne die Wohnung, der Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t99",
+      "tier": "intermediate",
+      "english": "That is the apartment about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist die Wohnung, über die wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-002",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t100",
+      "tier": "intermediate",
+      "english": "That is the teacher whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Lehrer, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-013",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t101",
+      "tier": "intermediate",
+      "english": "Here is the teacher with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Lehrer, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-013",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t102",
+      "tier": "intermediate",
+      "english": "I know the teacher whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Lehrer, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-05-013",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t103",
+      "tier": "intermediate",
+      "english": "That is the teacher about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Lehrer, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-013",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t104",
+      "tier": "intermediate",
+      "english": "That is the colleague whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Kollege, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-008",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t105",
+      "tier": "intermediate",
+      "english": "Here is the colleague with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Kollege, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-008",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t106",
+      "tier": "intermediate",
+      "english": "I know the colleague whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Kollege, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-05-008",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t107",
+      "tier": "intermediate",
+      "english": "That is the colleague about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Kollege, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-008",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t108",
+      "tier": "intermediate",
+      "english": "That is the student whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Student, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-018",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t109",
+      "tier": "intermediate",
+      "english": "Here is the student with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Student, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-018",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t110",
+      "tier": "intermediate",
+      "english": "I know the student whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Student, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-05-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t111",
+      "tier": "intermediate",
+      "english": "That is the student about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Student, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-018",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t112",
+      "tier": "intermediate",
+      "english": "That is the neighbor whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Nachbar, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a2-01-010",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t113",
+      "tier": "intermediate",
+      "english": "Here is the neighbor with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Nachbar, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a2-01-010",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t114",
+      "tier": "intermediate",
+      "english": "I know the neighbor whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Nachbar, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a2-01-010",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t115",
+      "tier": "intermediate",
+      "english": "That is the neighbor about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Nachbar, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a2-01-010",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t116",
+      "tier": "intermediate",
+      "english": "That is the doctor whom I help.",
+      "acceptedAnswers": [
+        "Das ist der Arzt, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-08-002",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t117",
+      "tier": "intermediate",
+      "english": "Here is the doctor with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist der Arzt, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-08-002",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t118",
+      "tier": "intermediate",
+      "english": "I know the doctor whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne den Arzt, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-08-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t119",
+      "tier": "intermediate",
+      "english": "That is the doctor about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist der Arzt, über den wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-08-002",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t120",
+      "tier": "intermediate",
+      "english": "That is the hotel whom I help.",
+      "acceptedAnswers": [
+        "Das ist das Hotel, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-07-007",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t121",
+      "tier": "intermediate",
+      "english": "Here is the hotel with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist das Hotel, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-007",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t122",
+      "tier": "intermediate",
+      "english": "I know the hotel whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne das Hotel, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-07-007",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t123",
+      "tier": "intermediate",
+      "english": "That is the hotel about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist das Hotel, über das wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-07-007",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t124",
+      "tier": "intermediate",
+      "english": "That is the house whom I help.",
+      "acceptedAnswers": [
+        "Das ist das Haus, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-001",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t125",
+      "tier": "intermediate",
+      "english": "Here is the house with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist das Haus, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t126",
+      "tier": "intermediate",
+      "english": "I know the house whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne das Haus, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t127",
+      "tier": "intermediate",
+      "english": "That is the house about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist das Haus, über das wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-001",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t128",
+      "tier": "intermediate",
+      "english": "That is the room whom I help.",
+      "acceptedAnswers": [
+        "Das ist das Zimmer, dem ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'dem'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-004",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t129",
+      "tier": "intermediate",
+      "english": "Here is the room with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist das Zimmer, mit dem ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit dem'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t130",
+      "tier": "intermediate",
+      "english": "I know the room whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne das Zimmer, dem Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t131",
+      "tier": "intermediate",
+      "english": "That is the room about whom we spoke.",
+      "acceptedAnswers": [
+        "Das ist das Zimmer, über das wir gesprochen haben."
+      ],
+      "grammarHint": "'sprechen über + Akk' -> preposition + relative pronoun.",
+      "keyGrammarPoint": "über + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-004",
+        "v-a1-c6-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t132",
+      "tier": "intermediate",
+      "english": "That is the newspaper whom I help.",
+      "acceptedAnswers": [
+        "Das ist die Zeitung, der ich helfe."
+      ],
+      "grammarHint": "'helfen' requires DATIVE -> 'der'.",
+      "keyGrammarPoint": "Relativsatz (Dativ)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-030",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t133",
+      "tier": "intermediate",
+      "english": "Here is the newspaper with whom I spoke.",
+      "acceptedAnswers": [
+        "Hier ist die Zeitung, mit der ich gesprochen habe."
+      ],
+      "grammarHint": "Preposition comes right before the dative relative pronoun: 'mit der'.",
+      "keyGrammarPoint": "Prep + Relativpronomen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t134",
+      "tier": "intermediate",
+      "english": "I know the newspaper whom you thanked. (formal)",
+      "acceptedAnswers": [
+        "Ich kenne die Zeitung, der Sie gedankt haben."
+      ],
+      "grammarHint": "'danken' requires dative relative pronoun.",
+      "keyGrammarPoint": "danken + Relativ (Dat)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t135",
+      "tier": "hard",
+      "english": "That is the man whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Mann, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-017",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t136",
+      "tier": "hard",
+      "english": "Here is the man whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Mann, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t137",
+      "tier": "hard",
+      "english": "That is the woman whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist die Frau, deren Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('deren').",
+      "keyGrammarPoint": "Relativ (Genitiv): deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-018",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t138",
+      "tier": "hard",
+      "english": "Here is the woman whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist die Frau, deren Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'deren' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: deren",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t139",
+      "tier": "hard",
+      "english": "That is the child whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist das Kind, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-019",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t140",
+      "tier": "hard",
+      "english": "Here is the child whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist das Kind, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t141",
+      "tier": "hard",
+      "english": "That is the book whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist das Buch, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-029",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t142",
+      "tier": "hard",
+      "english": "Here is the book whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist das Buch, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t143",
+      "tier": "hard",
+      "english": "That is the film whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Film, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-032",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t144",
+      "tier": "hard",
+      "english": "Here is the film whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Film, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-06-032",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t145",
+      "tier": "hard",
+      "english": "That is the city whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist die Stadt, deren Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('deren').",
+      "keyGrammarPoint": "Relativ (Genitiv): deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-038",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t146",
+      "tier": "hard",
+      "english": "Here is the city whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist die Stadt, deren Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'deren' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: deren",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t147",
+      "tier": "hard",
+      "english": "That is the friend whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Freund, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-06-013",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t148",
+      "tier": "hard",
+      "english": "Here is the friend whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Freund, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-06-013",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t149",
+      "tier": "hard",
+      "english": "That is the apartment whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist die Wohnung, deren Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('deren').",
+      "keyGrammarPoint": "Relativ (Genitiv): deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-002",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t150",
+      "tier": "hard",
+      "english": "Here is the apartment whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist die Wohnung, deren Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'deren' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: deren",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-002",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t151",
+      "tier": "hard",
+      "english": "That is the teacher whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Lehrer, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-013",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t152",
+      "tier": "hard",
+      "english": "Here is the teacher whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Lehrer, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-013",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t153",
+      "tier": "hard",
+      "english": "That is the colleague whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Kollege, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-008",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t154",
+      "tier": "hard",
+      "english": "Here is the colleague whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Kollege, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-008",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t155",
+      "tier": "hard",
+      "english": "That is the student whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Student, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-05-018",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t156",
+      "tier": "hard",
+      "english": "Here is the student whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Student, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-05-018",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t157",
+      "tier": "hard",
+      "english": "That is the neighbor whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Nachbar, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a2-01-010",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t158",
+      "tier": "hard",
+      "english": "Here is the neighbor whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Nachbar, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a2-01-010",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t159",
+      "tier": "hard",
+      "english": "That is the doctor whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist der Arzt, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-08-002",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t160",
+      "tier": "hard",
+      "english": "Here is the doctor whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist der Arzt, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-08-002",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t161",
+      "tier": "hard",
+      "english": "That is the hotel whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist das Hotel, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-07-007",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t162",
+      "tier": "hard",
+      "english": "Here is the hotel whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist das Hotel, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-07-007",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t163",
+      "tier": "hard",
+      "english": "That is the house whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist das Haus, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-001",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t164",
+      "tier": "hard",
+      "english": "Here is the house whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist das Haus, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t165",
+      "tier": "hard",
+      "english": "That is the room whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist das Zimmer, dessen Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('dessen').",
+      "keyGrammarPoint": "Relativ (Genitiv): dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-02-004",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t166",
+      "tier": "hard",
+      "english": "Here is the room whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist das Zimmer, dessen Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'dessen' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: dessen",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-02-004",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t167",
+      "tier": "hard",
+      "english": "That is the newspaper whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist die Zeitung, deren Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('deren').",
+      "keyGrammarPoint": "Relativ (Genitiv): deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-c5-030",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t168",
+      "tier": "hard",
+      "english": "Here is the newspaper whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist die Zeitung, deren Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'deren' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: deren",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-03-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t169",
+      "tier": "hard",
+      "english": "That is the bag whose name I forgot.",
+      "acceptedAnswers": [
+        "Das ist die Tasche, deren Namen ich vergessen habe."
+      ],
+      "grammarHint": "Genitive relative pronoun: masc/neut uses 'dessen', fem/pl uses 'deren' ('deren').",
+      "keyGrammarPoint": "Relativ (Genitiv): deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-a1-03-020",
+        "v-a1-c5-026",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t170",
+      "tier": "hard",
+      "english": "Here is the bag whose bag lies on the table.",
+      "acceptedAnswers": [
+        "Hier ist die Tasche, deren Tasche auf dem Tisch liegt."
+      ],
+      "grammarHint": "'deren' replaces 'his/her/its/their' inside the relative clause.",
+      "keyGrammarPoint": "Genitiv relative: deren",
+      "requiredVocabIds": [
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-03-020",
+        "v-a1-c4-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t171",
+      "tier": "hard",
+      "english": "The colleagues whose ideas we compare help each other.",
+      "acceptedAnswers": [
+        "Die Kollegen, deren Ideen wir vergleichen, helfen einander."
+      ],
+      "grammarHint": "Plural genitive relative pronoun is 'deren' + 'einander'.",
+      "keyGrammarPoint": "deren + einander",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-008",
+        "v-a2-c7-024",
+        "v-a1-c1-005",
+        "v-a2-c5-005"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t172",
+      "tier": "hard",
+      "english": "What he is talking about is really strange and unusual.",
+      "acceptedAnswers": [
+        "Worüber er spricht, ist wirklich seltsam und ungewöhnlich."
+      ],
+      "grammarHint": "Prepositional compound 'worüber' introduces an indirect/free relative clause.",
+      "keyGrammarPoint": "worüber",
+      "requiredVocabIds": [
+        "v-b1-c3-015",
+        "v-a1-c1-002",
+        "v-a1-c2-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t173",
+      "tier": "hard",
+      "english": "That is the exact same place where we met.",
+      "acceptedAnswers": [
+        "Das ist derselbe Ort, an dem wir uns getroffen haben."
+      ],
+      "grammarHint": "'derselbe' + prepositional relative 'an dem'.",
+      "keyGrammarPoint": "derselbe + an dem",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-b1-c3-001",
+        "v-a1-c5-042",
+        "v-a1-c1-044"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t174",
+      "tier": "hard",
+      "english": "Such people, who help each other, are wonderful.",
+      "acceptedAnswers": [
+        "Solche Menschen, die einander helfen, sind wunderbar."
+      ],
+      "grammarHint": "'solche' + plural relative.",
+      "keyGrammarPoint": "solche + die",
+      "requiredVocabIds": [
+        "v-b1-c3-002",
+        "v-a1-c5-022",
+        "v-a1-c5-001",
+        "v-b1-c3-010",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t175",
+      "tier": "hard",
+      "english": "There is no single book that explains this topic clearly.",
+      "acceptedAnswers": [
+        "Es gibt kein einziges Buch, das dieses Thema eindeutig erklärt."
+      ],
+      "grammarHint": "'einzig' + neuter relative 'das'.",
+      "keyGrammarPoint": "einzig + das",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c2-012",
+        "v-a1-c5-003",
+        "v-b1-c3-003",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t176",
+      "tier": "hard",
+      "english": "Everything that happened yesterday was unbelievable.",
+      "acceptedAnswers": [
+        "Alles, was gestern passiert ist, war unglaublich."
+      ],
+      "grammarHint": "'alles, was' + Perfekt + 'unglaublich'.",
+      "keyGrammarPoint": "alles, was",
+      "requiredVocabIds": [
+        "v-a1-c5-013",
+        "v-a1-c7-008",
+        "v-a1-c8-001",
+        "v-a2-c4-034",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t177",
+      "tier": "hard",
+      "english": "Somewhere there must be someone who understands this.",
+      "acceptedAnswers": [
+        "Irgendwann muss jemand kommen, der das versteht."
+      ],
+      "grammarHint": "'irgendwann' + 'jemand, der'.",
+      "keyGrammarPoint": "irgendwann + der",
+      "requiredVocabIds": [
+        "v-b1-c3-005",
+        "v-a1-c3-002",
+        "v-a2-c1-014",
+        "v-a1-c1-040",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t178",
+      "tier": "hard",
+      "english": "Several friends who do not know each other are working together.",
+      "acceptedAnswers": [
+        "Mehrere Freunde, die sich nicht kennen, arbeiten miteinander."
+      ],
+      "grammarHint": "'mehrere' + 'miteinander'.",
+      "keyGrammarPoint": "mehrere + miteinander",
+      "requiredVocabIds": [
+        "v-b1-c3-007",
+        "v-a1-06-013",
+        "v-a1-c5-001",
+        "v-a1-c1-012",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t179",
+      "tier": "hard",
+      "english": "Nowhere did I find the key that I had lost.",
+      "acceptedAnswers": [
+        "Nirgendwo fand ich den Schlüssel, den ich verloren hatte."
+      ],
+      "grammarHint": "'nirgendwo' + Präteritum + Plusquamperfekt relative.",
+      "keyGrammarPoint": "nirgendwo + Relativ",
+      "requiredVocabIds": [
+        "v-b1-c3-006",
+        "v-a1-c2-014",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t180",
+      "tier": "hard",
+      "english": "All things that lie on the table belong to someone.",
+      "acceptedAnswers": [
+        "Sämtliche Sachen, die auf dem Tisch liegen, gehören jemandem."
+      ],
+      "grammarHint": "'sämtliche' + plural relative.",
+      "keyGrammarPoint": "sämtliche",
+      "requiredVocabIds": [
+        "v-b1-c3-008",
+        "v-a2-03-007",
+        "v-a1-c5-001",
+        "v-a1-c4-001",
+        "v-a1-02-018"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t181",
+      "tier": "hard",
+      "english": "The man whose work I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Der mann, dessen Arbeit mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c2-019",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t182",
+      "tier": "hard",
+      "english": "The man whose plan I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Der mann, dessen Plan mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c5-043",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t183",
+      "tier": "hard",
+      "english": "The man whose question I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Der mann, dessen Frage mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-043",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t184",
+      "tier": "hard",
+      "english": "The man whose answer I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Der mann, dessen Antwort mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-044",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t185",
+      "tier": "hard",
+      "english": "The man whose city I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Der mann, dessen Stadt mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c5-038",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t186",
+      "tier": "hard",
+      "english": "The man whose room I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Der mann, dessen Zimmer mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-02-004",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t187",
+      "tier": "hard",
+      "english": "The woman whose work I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Die frau, deren Arbeit mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'deren'.",
+      "keyGrammarPoint": "Embedded Genitiv: deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c2-019",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t188",
+      "tier": "hard",
+      "english": "The woman whose plan I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Die frau, deren Plan mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'deren'.",
+      "keyGrammarPoint": "Embedded Genitiv: deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c5-043",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t189",
+      "tier": "hard",
+      "english": "The woman whose question I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Die frau, deren Frage mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'deren'.",
+      "keyGrammarPoint": "Embedded Genitiv: deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-043",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t190",
+      "tier": "hard",
+      "english": "The woman whose answer I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Die frau, deren Antwort mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'deren'.",
+      "keyGrammarPoint": "Embedded Genitiv: deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-044",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t191",
+      "tier": "hard",
+      "english": "The woman whose city I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Die frau, deren Stadt mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'deren'.",
+      "keyGrammarPoint": "Embedded Genitiv: deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c5-038",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t192",
+      "tier": "hard",
+      "english": "The woman whose room I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Die frau, deren Zimmer mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'deren'.",
+      "keyGrammarPoint": "Embedded Genitiv: deren",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-02-004",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t193",
+      "tier": "hard",
+      "english": "The child whose work I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das kind, dessen Arbeit mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-019",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t194",
+      "tier": "hard",
+      "english": "The child whose plan I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das kind, dessen Plan mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c5-043",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t195",
+      "tier": "hard",
+      "english": "The child whose question I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das kind, dessen Frage mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c1-043",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t196",
+      "tier": "hard",
+      "english": "The child whose answer I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das kind, dessen Antwort mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c1-044",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t197",
+      "tier": "hard",
+      "english": "The child whose city I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das kind, dessen Stadt mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c5-038",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t198",
+      "tier": "hard",
+      "english": "The child whose room I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das kind, dessen Zimmer mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-02-004",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t199",
+      "tier": "hard",
+      "english": "The book whose work I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das buch, dessen Arbeit mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-019",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    },
+    {
+      "id": "b1-c3-t200",
+      "tier": "hard",
+      "english": "The book whose plan I like lives in Hamburg.",
+      "acceptedAnswers": [
+        "Das buch, dessen Plan mir gut passt, wohnt in Hamburg."
+      ],
+      "grammarHint": "Embedded genitive relative clause with 'dessen'.",
+      "keyGrammarPoint": "Embedded Genitiv: dessen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c5-043",
+        "v-a1-c1-001",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a2-c7",
+        "b1-c3"
+      ]
+    }
+  ]
+}

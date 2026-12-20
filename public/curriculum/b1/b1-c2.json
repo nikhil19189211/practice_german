@@ -1,0 +1,5705 @@
+{
+  "id": "b1-c2",
+  "level": "B1",
+  "kind": "concept",
+  "order": 2,
+  "titleDe": "Konzept 2: Genitiv",
+  "titleEn": "Genitive Case & Prepositions",
+  "description": "Genitive articles, noun endings (-s/-es), and prepositions (wegen, trotz, während, statt).",
+  "goetheFocus": "des/der/eines, -(e)s endings & wegen/trotz/während/statt",
+  "vocab": [
+    {
+      "id": "v-b1-c2-001",
+      "article": "",
+      "word": "trotz",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "despite / in spite of",
+      "exampleDe": "Trotz des Tages lernen wir.",
+      "exampleEn": "Despite / in spite of the day we learn.",
+      "clozeDe": "___ des Tages lernen wir.",
+      "clozeAnswer": "Trotz"
+    },
+    {
+      "id": "v-b1-c2-002",
+      "article": "",
+      "word": "trotzdem",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "nevertheless / anyway",
+      "exampleDe": "Wir arbeiten trotzdem in Berlin.",
+      "exampleEn": "We work (nevertheless / anyway) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "trotzdem"
+    },
+    {
+      "id": "v-b1-c2-003",
+      "article": "",
+      "word": "während",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "during / while",
+      "exampleDe": "Während des Tages lernen wir.",
+      "exampleEn": "During / while the day we learn.",
+      "clozeDe": "___ des Tages lernen wir.",
+      "clozeAnswer": "Während"
+    },
+    {
+      "id": "v-b1-c2-004",
+      "article": "",
+      "word": "statt",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "instead of",
+      "exampleDe": "Wir bleiben statt Berlin.",
+      "exampleEn": "We stay (instead of) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "statt"
+    },
+    {
+      "id": "v-b1-c2-005",
+      "article": "",
+      "word": "innerhalb",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "within / inside of",
+      "exampleDe": "Wir bleiben innerhalb Berlin.",
+      "exampleEn": "We stay (within / inside of) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "innerhalb"
+    },
+    {
+      "id": "v-b1-c2-006",
+      "article": "",
+      "word": "entlang",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "along",
+      "exampleDe": "Wir bleiben entlang Berlin.",
+      "exampleEn": "We stay (along) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "entlang"
+    },
+    {
+      "id": "v-b1-c2-007",
+      "article": "",
+      "word": "einschließlich",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "including",
+      "exampleDe": "Wir bleiben einschließlich Berlin.",
+      "exampleEn": "We stay (including) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "einschließlich"
+    },
+    {
+      "id": "v-b1-c2-008",
+      "article": "",
+      "word": "ausschließlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "exclusively",
+      "exampleDe": "Mein Freund ist ausschließlich.",
+      "exampleEn": "My friend is exclusively.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "ausschließlich"
+    },
+    {
+      "id": "v-b1-c2-009",
+      "article": "",
+      "word": "deswegen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "because of that / therefore",
+      "exampleDe": "Wir arbeiten deswegen in Berlin.",
+      "exampleEn": "We work (because of that / therefore) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "deswegen"
+    },
+    {
+      "id": "v-b1-c2-010",
+      "article": "",
+      "word": "weshalb",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "why / for which reason",
+      "exampleDe": "Wir arbeiten weshalb in Berlin.",
+      "exampleEn": "We work (why / for which reason) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "weshalb"
+    },
+    {
+      "id": "v-b1-c2-011",
+      "article": "",
+      "word": "wieso",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "why / how come",
+      "exampleDe": "Wir arbeiten wieso in Berlin.",
+      "exampleEn": "We work (why / how come) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "wieso"
+    },
+    {
+      "id": "v-b1-c2-012",
+      "article": "der",
+      "word": "Grund",
+      "plural": "die Gründe",
+      "partOfSpeech": "Nomen",
+      "english": "reason / ground",
+      "exampleDe": "Ich habe einen Grund.",
+      "exampleEn": "I have reason / ground.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Grund"
+    },
+    {
+      "id": "v-b1-c2-013",
+      "article": "die",
+      "word": "Ursache",
+      "plural": "die Ursachen",
+      "partOfSpeech": "Nomen",
+      "english": "cause",
+      "exampleDe": "Die Ursache ist sehr wichtig.",
+      "exampleEn": "The cause is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Ursache"
+    },
+    {
+      "id": "v-b1-c2-014",
+      "article": "die",
+      "word": "Folge",
+      "plural": "die Folgen",
+      "partOfSpeech": "Nomen",
+      "english": "consequence / episode",
+      "exampleDe": "Wir sprechen über die Folge.",
+      "exampleEn": "We are talking about the consequence / episode.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Folge"
+    },
+    {
+      "id": "v-b1-c2-015",
+      "article": "die",
+      "word": "Wirkung",
+      "plural": "die Wirkungen",
+      "partOfSpeech": "Nomen",
+      "english": "effect / impact",
+      "exampleDe": "Paul findet die Wirkung gut.",
+      "exampleEn": "Paul thinks the effect / impact is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Wirkung"
+    },
+    {
+      "id": "v-b1-c2-016",
+      "article": "der",
+      "word": "Einfluss",
+      "plural": "die Einflüsse",
+      "partOfSpeech": "Nomen",
+      "english": "influence",
+      "exampleDe": "Ich habe einen Einfluss.",
+      "exampleEn": "I have influence.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Einfluss"
+    },
+    {
+      "id": "v-b1-c2-017",
+      "article": "",
+      "word": "beeinflussen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to influence",
+      "exampleDe": "Paul und Anna beeinflussen oft.",
+      "exampleEn": "Paul and Anna often influence.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "beeinflussen"
+    },
+    {
+      "id": "v-b1-c2-018",
+      "article": "der",
+      "word": "Zweck",
+      "plural": "die Zwecke",
+      "partOfSpeech": "Nomen",
+      "english": "purpose",
+      "exampleDe": "Wir sprechen über den Zweck.",
+      "exampleEn": "We are talking about the purpose.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Zweck"
+    },
+    {
+      "id": "v-b1-c2-019",
+      "article": "die",
+      "word": "Absicht",
+      "plural": "die Absichten",
+      "partOfSpeech": "Nomen",
+      "english": "intention",
+      "exampleDe": "Paul findet die Absicht gut.",
+      "exampleEn": "Paul thinks the intention is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Absicht"
+    },
+    {
+      "id": "v-b1-c2-020",
+      "article": "der",
+      "word": "Zusammenhang",
+      "plural": "die Zusammenhänge",
+      "partOfSpeech": "Nomen",
+      "english": "connection / context",
+      "exampleDe": "Ich habe einen Zusammenhang.",
+      "exampleEn": "I have connection / context.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Zusammenhang"
+    },
+    {
+      "id": "v-b1-c2-021",
+      "article": "der",
+      "word": "Vergleich",
+      "plural": "die Vergleiche",
+      "partOfSpeech": "Nomen",
+      "english": "comparison",
+      "exampleDe": "Der Vergleich ist sehr wichtig.",
+      "exampleEn": "The comparison is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Vergleich"
+    },
+    {
+      "id": "v-b1-c2-022",
+      "article": "der",
+      "word": "Gegensatz",
+      "plural": "die Gegensätze",
+      "partOfSpeech": "Nomen",
+      "english": "contrast / opposite",
+      "exampleDe": "Wir sprechen über den Gegensatz.",
+      "exampleEn": "We are talking about the contrast / opposite.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Gegensatz"
+    },
+    {
+      "id": "v-b1-c2-023",
+      "article": "die",
+      "word": "Ausnahme",
+      "plural": "die Ausnahmen",
+      "partOfSpeech": "Nomen",
+      "english": "exception",
+      "exampleDe": "Paul findet die Ausnahme gut.",
+      "exampleEn": "Paul thinks the exception is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Ausnahme"
+    },
+    {
+      "id": "v-b1-c2-024",
+      "article": "der",
+      "word": "Vorteil",
+      "plural": "die Vorteile",
+      "partOfSpeech": "Nomen",
+      "english": "advantage",
+      "exampleDe": "Ich habe einen Vorteil.",
+      "exampleEn": "I have advantage.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Vorteil"
+    },
+    {
+      "id": "v-b1-c2-025",
+      "article": "der",
+      "word": "Nachteil",
+      "plural": "die Nachteile",
+      "partOfSpeech": "Nomen",
+      "english": "disadvantage",
+      "exampleDe": "Der Nachteil ist sehr wichtig.",
+      "exampleEn": "The disadvantage is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Nachteil"
+    },
+    {
+      "id": "v-b1-c2-026",
+      "article": "der",
+      "word": "Beweis",
+      "plural": "die Beweise",
+      "partOfSpeech": "Nomen",
+      "english": "proof / evidence",
+      "exampleDe": "Wir sprechen über den Beweis.",
+      "exampleEn": "We are talking about the proof / evidence.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Beweis"
+    },
+    {
+      "id": "v-b1-c2-027",
+      "article": "",
+      "word": "beweisen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to prove",
+      "exampleDe": "Ich beweise gern.",
+      "exampleEn": "I like to prove.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "beweise"
+    },
+    {
+      "id": "v-b1-c2-028",
+      "article": "der",
+      "word": "Zweifel",
+      "plural": "die Zweifel",
+      "partOfSpeech": "Nomen",
+      "english": "doubt",
+      "exampleDe": "Ich habe einen Zweifel.",
+      "exampleEn": "I have doubt.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Zweifel"
+    },
+    {
+      "id": "v-b1-c2-029",
+      "article": "",
+      "word": "zweifeln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to doubt",
+      "exampleDe": "Paul und Anna zweifeln oft.",
+      "exampleEn": "Paul and Anna often doubt.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "zweifeln"
+    },
+    {
+      "id": "v-b1-c2-030",
+      "article": "die",
+      "word": "Tatsache",
+      "plural": "die Tatsachen",
+      "partOfSpeech": "Nomen",
+      "english": "fact",
+      "exampleDe": "Wir sprechen über die Tatsache.",
+      "exampleEn": "We are talking about the fact.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Tatsache"
+    },
+    {
+      "id": "v-b1-c2-031",
+      "article": "",
+      "word": "tatsächlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "actually / in fact",
+      "exampleDe": "Das ist sehr tatsächlich.",
+      "exampleEn": "That is very actually / in fact.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "tatsächlich"
+    },
+    {
+      "id": "v-b1-c2-032",
+      "article": "die",
+      "word": "Wirklichkeit",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "reality (Wirklichkeit)",
+      "exampleDe": "Die Wirklichkeit ist hier.",
+      "exampleEn": "The reality (Wirklichkeit) is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Wirklichkeit"
+    },
+    {
+      "id": "v-b1-c2-033",
+      "article": "die",
+      "word": "Realität",
+      "plural": "die Realitäten",
+      "partOfSpeech": "Nomen",
+      "english": "reality (Realität)",
+      "exampleDe": "Die Realität ist sehr wichtig.",
+      "exampleEn": "The reality (Realität) is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Realität"
+    },
+    {
+      "id": "v-b1-c2-034",
+      "article": "die",
+      "word": "Wahrheit",
+      "plural": "die Wahrheiten",
+      "partOfSpeech": "Nomen",
+      "english": "truth",
+      "exampleDe": "Wir sprechen über die Wahrheit.",
+      "exampleEn": "We are talking about the truth.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Wahrheit"
+    },
+    {
+      "id": "v-b1-c2-035",
+      "article": "das",
+      "word": "Geheimnis",
+      "plural": "die Geheimnisse",
+      "partOfSpeech": "Nomen",
+      "english": "secret",
+      "exampleDe": "Paul findet das Geheimnis gut.",
+      "exampleEn": "Paul thinks the secret is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Geheimnis"
+    },
+    {
+      "id": "v-b1-c2-036",
+      "article": "",
+      "word": "geheim",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "secret",
+      "exampleDe": "Das ist sehr geheim.",
+      "exampleEn": "That is very secret.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "geheim"
+    },
+    {
+      "id": "v-b1-c2-037",
+      "article": "das",
+      "word": "Verhalten",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "behavior",
+      "exampleDe": "Das Verhalten ist sehr wichtig.",
+      "exampleEn": "The behavior is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Verhalten"
+    },
+    {
+      "id": "v-b1-c2-038",
+      "article": "",
+      "word": "sich verhalten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to behave",
+      "exampleDe": "Ich verhalte mich oft.",
+      "exampleEn": "I often behave.",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "verhalte"
+    },
+    {
+      "id": "v-b1-c2-039",
+      "article": "die",
+      "word": "Beziehung",
+      "plural": "die Beziehungen",
+      "partOfSpeech": "Nomen",
+      "english": "relationship",
+      "exampleDe": "Paul findet die Beziehung gut.",
+      "exampleEn": "Paul thinks the relationship is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Beziehung"
+    },
+    {
+      "id": "v-b1-c2-040",
+      "article": "das",
+      "word": "Verhältnis",
+      "plural": "die Verhältnisse",
+      "partOfSpeech": "Nomen",
+      "english": "relationship / circumstances",
+      "exampleDe": "Ich habe ein Verhältnis.",
+      "exampleEn": "I have relationship / circumstances.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Verhältnis"
+    },
+    {
+      "id": "v-b1-c2-041",
+      "article": "die",
+      "word": "Stimmung",
+      "plural": "die Stimmungen",
+      "partOfSpeech": "Nomen",
+      "english": "mood / atmosphere",
+      "exampleDe": "Die Stimmung ist sehr wichtig.",
+      "exampleEn": "The mood / atmosphere is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Stimmung"
+    },
+    {
+      "id": "v-b1-c2-042",
+      "article": "der",
+      "word": "Eindruck",
+      "plural": "die Eindrücke",
+      "partOfSpeech": "Nomen",
+      "english": "impression",
+      "exampleDe": "Wir sprechen über den Eindruck.",
+      "exampleEn": "We are talking about the impression.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Eindruck"
+    },
+    {
+      "id": "v-b1-c2-043",
+      "article": "der",
+      "word": "Ausdruck",
+      "plural": "die Ausdrücke",
+      "partOfSpeech": "Nomen",
+      "english": "expression / printout",
+      "exampleDe": "Paul findet den Ausdruck gut.",
+      "exampleEn": "Paul thinks the expression / printout is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Ausdruck"
+    },
+    {
+      "id": "v-b1-c2-044",
+      "article": "die",
+      "word": "Bedeutung",
+      "plural": "die Bedeutungen",
+      "partOfSpeech": "Nomen",
+      "english": "meaning / importance",
+      "exampleDe": "Ich habe eine Bedeutung.",
+      "exampleEn": "I have meaning / importance.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Bedeutung"
+    },
+    {
+      "id": "v-b1-c2-045",
+      "article": "der",
+      "word": "Wert",
+      "plural": "die Werte",
+      "partOfSpeech": "Nomen",
+      "english": "value / worth",
+      "exampleDe": "Der Wert ist sehr wichtig.",
+      "exampleEn": "The value / worth is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Wert"
+    },
+    {
+      "id": "v-b1-c2-046",
+      "article": "",
+      "word": "wert",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "worth",
+      "exampleDe": "Das ist sehr wert.",
+      "exampleEn": "That is very worth.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "wert"
+    },
+    {
+      "id": "v-b1-c2-047",
+      "article": "",
+      "word": "wertvoll",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "valuable",
+      "exampleDe": "Diese Idee ist wertvoll.",
+      "exampleEn": "This idea is valuable.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "wertvoll"
+    },
+    {
+      "id": "v-b1-c2-048",
+      "article": "",
+      "word": "wertlos",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "worthless",
+      "exampleDe": "Mein Freund ist wertlos.",
+      "exampleEn": "My friend is worthless.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "wertlos"
+    },
+    {
+      "id": "v-b1-c2-049",
+      "article": "das",
+      "word": "Original",
+      "plural": "die Originale",
+      "partOfSpeech": "Nomen",
+      "english": "original (noun)",
+      "exampleDe": "Das Original ist sehr wichtig.",
+      "exampleEn": "The original (noun) is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Original"
+    },
+    {
+      "id": "v-b1-c2-050",
+      "article": "",
+      "word": "original",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "original (adjective)",
+      "exampleDe": "Es ist original.",
+      "exampleEn": "It is original (adjective).",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "original"
+    },
+    {
+      "id": "v-b1-c2-051",
+      "article": "das",
+      "word": "Detail",
+      "plural": "die Details",
+      "partOfSpeech": "Nomen",
+      "english": "detail",
+      "exampleDe": "Paul findet das Detail gut.",
+      "exampleEn": "Paul thinks the detail is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Detail"
+    },
+    {
+      "id": "v-b1-c2-052",
+      "article": "die",
+      "word": "Einzelheit",
+      "plural": "die Einzelheiten",
+      "partOfSpeech": "Nomen",
+      "english": "particular / detail",
+      "exampleDe": "Ich habe eine Einzelheit.",
+      "exampleEn": "I have particular / detail.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Einzelheit"
+    },
+    {
+      "id": "v-b1-c2-053",
+      "article": "",
+      "word": "außen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "outside / on the exterior",
+      "exampleDe": "Wir arbeiten außen in Berlin.",
+      "exampleEn": "We work (outside / on the exterior) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "außen"
+    },
+    {
+      "id": "v-b1-c2-054",
+      "article": "",
+      "word": "äußerlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "external / outward",
+      "exampleDe": "Das Zimmer ist äußerlich.",
+      "exampleEn": "The room is external / outward.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "äußerlich"
+    },
+    {
+      "id": "v-b1-c2-055",
+      "article": "",
+      "word": "innen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "inside / indoors",
+      "exampleDe": "Wir arbeiten innen in Berlin.",
+      "exampleEn": "We work (inside / indoors) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "innen"
+    },
+    {
+      "id": "v-b1-c2-056",
+      "article": "",
+      "word": "mitten",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in the middle (of)",
+      "exampleDe": "Wir arbeiten mitten in Berlin.",
+      "exampleEn": "We work (in the middle (of)) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "mitten"
+    },
+    {
+      "id": "v-b1-c2-057",
+      "article": "",
+      "word": "hierher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "over here / to this place",
+      "exampleDe": "Wir arbeiten hierher in Berlin.",
+      "exampleEn": "We work (over here / to this place) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "hierher"
+    },
+    {
+      "id": "v-b1-c2-058",
+      "article": "",
+      "word": "quer",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "across / diagonal",
+      "exampleDe": "Mein Freund ist quer.",
+      "exampleEn": "My friend is across / diagonal.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "quer"
+    },
+    {
+      "id": "v-b1-c2-059",
+      "article": "",
+      "word": "senkrecht",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "vertical",
+      "exampleDe": "Das Zimmer ist senkrecht.",
+      "exampleEn": "The room is vertical.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "senkrecht"
+    },
+    {
+      "id": "v-b1-c2-060",
+      "article": "",
+      "word": "waagerecht",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "horizontal",
+      "exampleDe": "Es ist waagerecht.",
+      "exampleEn": "It is horizontal.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "waagerecht"
+    },
+    {
+      "id": "v-b1-c2-061",
+      "article": "",
+      "word": "rückwärts",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "backwards",
+      "exampleDe": "Wir arbeiten rückwärts in Berlin.",
+      "exampleEn": "We work (backwards) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "rückwärts"
+    },
+    {
+      "id": "v-b1-c2-062",
+      "article": "",
+      "word": "vorder",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "front (e.g. vordere Reihe)",
+      "exampleDe": "Diese Idee ist vorder.",
+      "exampleEn": "This idea is front (e.g. vordere Reihe).",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "vorder"
+    },
+    {
+      "id": "v-b1-c2-063",
+      "article": "",
+      "word": "rechtzeitig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "on time / in good time",
+      "exampleDe": "Mein Freund ist rechtzeitig.",
+      "exampleEn": "My friend is on time / in good time.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "rechtzeitig"
+    },
+    {
+      "id": "v-b1-c2-064",
+      "article": "",
+      "word": "spätestens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at the latest",
+      "exampleDe": "Wir arbeiten spätestens in Berlin.",
+      "exampleEn": "We work (at the latest) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "spätestens"
+    },
+    {
+      "id": "v-b1-c2-065",
+      "article": "",
+      "word": "nochmals",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "once again",
+      "exampleDe": "Wir arbeiten nochmals in Berlin.",
+      "exampleEn": "We work (once again) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nochmals"
+    },
+    {
+      "id": "v-b1-c2-066",
+      "article": "",
+      "word": "normalerweise",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "normally",
+      "exampleDe": "Wir arbeiten normalerweise in Berlin.",
+      "exampleEn": "We work (normally) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "normalerweise"
+    },
+    {
+      "id": "v-b1-c2-067",
+      "article": "",
+      "word": "häufig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "frequent",
+      "exampleDe": "Diese Idee ist häufig.",
+      "exampleEn": "This idea is frequent.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "häufig"
+    },
+    {
+      "id": "v-b1-c2-068",
+      "article": "",
+      "word": "übrig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "left over / remaining",
+      "exampleDe": "Mein Freund ist übrig.",
+      "exampleEn": "My friend is left over / remaining.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "übrig"
+    },
+    {
+      "id": "v-b1-c2-069",
+      "article": "",
+      "word": "zusätzlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "additional",
+      "exampleDe": "Das Zimmer ist zusätzlich.",
+      "exampleEn": "The room is additional.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "zusätzlich"
+    },
+    {
+      "id": "v-b1-c2-070",
+      "article": "",
+      "word": "inklusive",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "including",
+      "exampleDe": "Wir bleiben inklusive Berlin.",
+      "exampleEn": "We stay (including) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "inklusive"
+    },
+    {
+      "id": "v-b1-c2-071",
+      "article": "",
+      "word": "per",
+      "plural": "",
+      "partOfSpeech": "Präposition",
+      "english": "by / via",
+      "exampleDe": "Wir bleiben per Berlin.",
+      "exampleEn": "We stay (by / via) Berlin.",
+      "clozeDe": "Wir bleiben ___ Berlin.",
+      "clozeAnswer": "per"
+    },
+    {
+      "id": "v-b1-c2-072",
+      "article": "",
+      "word": "nebenbei",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "on the side / besides",
+      "exampleDe": "Wir arbeiten nebenbei in Berlin.",
+      "exampleEn": "We work (on the side / besides) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "nebenbei"
+    },
+    {
+      "id": "v-b1-c2-073",
+      "article": "",
+      "word": "schießen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to shoot",
+      "exampleDe": "Wir schießen heute.",
+      "exampleEn": "We shoot today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "schießen"
+    },
+    {
+      "id": "v-b1-c2-074",
+      "article": "",
+      "word": "stecken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to put / stick / be in",
+      "exampleDe": "Paul und Anna stecken oft.",
+      "exampleEn": "Paul and Anna often put / stick / be in.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "stecken"
+    },
+    {
+      "id": "v-b1-c2-075",
+      "article": "",
+      "word": "stinken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stink",
+      "exampleDe": "Ich stinke gern.",
+      "exampleEn": "I like to stink.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "stinke"
+    },
+    {
+      "id": "v-b1-c2-076",
+      "article": "",
+      "word": "stoppen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stop (vehicle/action)",
+      "exampleDe": "Wir stoppen heute.",
+      "exampleEn": "We stop (vehicle/action) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "stoppen"
+    },
+    {
+      "id": "v-b1-c2-077",
+      "article": "",
+      "word": "umdrehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to turn around / over",
+      "exampleDe": "Ich drehe heute um.",
+      "exampleEn": "I turn around / over today.",
+      "clozeDe": "Ich ___ heute um.",
+      "clozeAnswer": "drehe"
+    },
+    {
+      "id": "v-b1-c2-078",
+      "article": "",
+      "word": "unterbrechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to interrupt",
+      "exampleDe": "Ich unterbreche gern.",
+      "exampleEn": "I like to interrupt.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "unterbreche"
+    },
+    {
+      "id": "v-b1-c2-079",
+      "article": "",
+      "word": "unterscheiden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to distinguish",
+      "exampleDe": "Wir unterscheiden heute.",
+      "exampleEn": "We distinguish today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "unterscheiden"
+    },
+    {
+      "id": "v-b1-c2-080",
+      "article": "",
+      "word": "verursachen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to cause",
+      "exampleDe": "Paul und Anna verursachen oft.",
+      "exampleEn": "Paul and Anna often cause.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verursachen"
+    },
+    {
+      "id": "v-b1-c2-081",
+      "article": "",
+      "word": "verbessern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to improve",
+      "exampleDe": "Ich verbessere gern.",
+      "exampleEn": "I like to improve.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verbessere"
+    },
+    {
+      "id": "v-b1-c2-082",
+      "article": "",
+      "word": "verbinden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to connect / bandage",
+      "exampleDe": "Wir verbinden heute.",
+      "exampleEn": "We connect / bandage today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "verbinden"
+    },
+    {
+      "id": "v-b1-c2-083",
+      "article": "",
+      "word": "verbrauchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to consume / use up",
+      "exampleDe": "Paul und Anna verbrauchen oft.",
+      "exampleEn": "Paul and Anna often consume / use up.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verbrauchen"
+    },
+    {
+      "id": "v-b1-c2-084",
+      "article": "",
+      "word": "verbrennen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to burn (up)",
+      "exampleDe": "Ich verbrenne gern.",
+      "exampleEn": "I like to burn (up).",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verbrenne"
+    },
+    {
+      "id": "v-b1-c2-085",
+      "article": "",
+      "word": "verlaufen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to get lost (walking)",
+      "exampleDe": "Wir verlaufen heute.",
+      "exampleEn": "We get lost (walking) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "verlaufen"
+    },
+    {
+      "id": "v-b1-c2-086",
+      "article": "",
+      "word": "verstecken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to hide",
+      "exampleDe": "Paul und Anna verstecken oft.",
+      "exampleEn": "Paul and Anna often hide.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verstecken"
+    },
+    {
+      "id": "v-b1-c2-087",
+      "article": "",
+      "word": "winken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to wave",
+      "exampleDe": "Ich winke gern.",
+      "exampleEn": "I like to wave.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "winke"
+    },
+    {
+      "id": "v-b1-c2-088",
+      "article": "",
+      "word": "wirken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to take effect / seem",
+      "exampleDe": "Wir wirken heute.",
+      "exampleEn": "We take effect / seem today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "wirken"
+    },
+    {
+      "id": "v-b1-c2-089",
+      "article": "",
+      "word": "zunehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to increase / gain weight",
+      "exampleDe": "Ich nehme heute zu.",
+      "exampleEn": "I increase / gain weight today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "nehme"
+    },
+    {
+      "id": "v-b1-c2-090",
+      "article": "",
+      "word": "zugehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to close (shut)",
+      "exampleDe": "Ich gehe heute zu.",
+      "exampleEn": "I close (shut) today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "gehe"
+    },
+    {
+      "id": "v-b1-c2-091",
+      "article": "",
+      "word": "zurechtkommen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to manage / cope",
+      "exampleDe": "Ich rechtkomme heute zu.",
+      "exampleEn": "I manage / cope today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "rechtkomme"
+    },
+    {
+      "id": "v-b1-c2-092",
+      "article": "der",
+      "word": "Fleck",
+      "plural": "die Flecken",
+      "partOfSpeech": "Nomen",
+      "english": "stain / spot",
+      "exampleDe": "Ich habe einen Fleck.",
+      "exampleEn": "I have stain / spot.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Fleck"
+    },
+    {
+      "id": "v-b1-c2-093",
+      "article": "der",
+      "word": "Schmuck",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "jewelry",
+      "exampleDe": "Der Schmuck ist sehr wichtig.",
+      "exampleEn": "The jewelry is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Schmuck"
+    },
+    {
+      "id": "v-b1-c2-094",
+      "article": "das",
+      "word": "Kostüm",
+      "plural": "die Kostüme",
+      "partOfSpeech": "Nomen",
+      "english": "costume / suit",
+      "exampleDe": "Wir sprechen über das Kostüm.",
+      "exampleEn": "We are talking about the costume / suit.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Kostüm"
+    },
+    {
+      "id": "v-b1-c2-095",
+      "article": "die",
+      "word": "Figur",
+      "plural": "die Figuren",
+      "partOfSpeech": "Nomen",
+      "english": "figure / game piece",
+      "exampleDe": "Paul findet die Figur gut.",
+      "exampleEn": "Paul thinks the figure / game piece is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Figur"
+    },
+    {
+      "id": "v-b1-c2-096",
+      "article": "die",
+      "word": "Frisur",
+      "plural": "die Frisuren",
+      "partOfSpeech": "Nomen",
+      "english": "hairstyle",
+      "exampleDe": "Ich habe eine Frisur.",
+      "exampleEn": "I have hairstyle.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Frisur"
+    },
+    {
+      "id": "v-b1-c2-097",
+      "article": "der",
+      "word": "Salon",
+      "plural": "die Salons",
+      "partOfSpeech": "Nomen",
+      "english": "hair salon / lounge",
+      "exampleDe": "Der Salon ist sehr wichtig.",
+      "exampleEn": "The hair salon / lounge is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Salon"
+    },
+    {
+      "id": "v-b1-c2-098",
+      "article": "der",
+      "word": "Hut",
+      "plural": "die Hüte",
+      "partOfSpeech": "Nomen",
+      "english": "hat",
+      "exampleDe": "Wir sprechen über den Hut.",
+      "exampleEn": "We are talking about the hat.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Hut"
+    },
+    {
+      "id": "v-b1-c2-099",
+      "article": "die",
+      "word": "Socke",
+      "plural": "die Socken",
+      "partOfSpeech": "Nomen",
+      "english": "sock",
+      "exampleDe": "Paul findet die Socke gut.",
+      "exampleEn": "Paul thinks the sock is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Socke"
+    },
+    {
+      "id": "v-b1-c2-100",
+      "article": "der",
+      "word": "Strumpf",
+      "plural": "die Strümpfe",
+      "partOfSpeech": "Nomen",
+      "english": "stocking / sock",
+      "exampleDe": "Ich habe einen Strumpf.",
+      "exampleEn": "I have stocking / sock.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Strumpf"
+    },
+    {
+      "id": "v-b1-c2-101",
+      "article": "der",
+      "word": "Bikini",
+      "plural": "die Bikinis",
+      "partOfSpeech": "Nomen",
+      "english": "bikini",
+      "exampleDe": "Der Bikini ist sehr wichtig.",
+      "exampleEn": "The bikini is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Bikini"
+    },
+    {
+      "id": "v-b1-c2-102",
+      "article": "",
+      "word": "chic",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "chic / stylish",
+      "exampleDe": "Diese Idee ist chic.",
+      "exampleEn": "This idea is chic / stylish.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "chic"
+    },
+    {
+      "id": "v-b1-c2-103",
+      "article": "das",
+      "word": "Tuch",
+      "plural": "die Tücher",
+      "partOfSpeech": "Nomen",
+      "english": "cloth / scarf",
+      "exampleDe": "Paul findet das Tuch gut.",
+      "exampleEn": "Paul thinks the cloth / scarf is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Tuch"
+    },
+    {
+      "id": "v-b1-c2-104",
+      "article": "das",
+      "word": "Taschentuch",
+      "plural": "die Taschentücher",
+      "partOfSpeech": "Nomen",
+      "english": "tissue / handkerchief",
+      "exampleDe": "Ich habe ein Taschentuch.",
+      "exampleEn": "I have tissue / handkerchief.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Taschentuch"
+    },
+    {
+      "id": "v-b1-c2-105",
+      "article": "das",
+      "word": "Trinkgeld",
+      "plural": "die Trinkgelder",
+      "partOfSpeech": "Nomen",
+      "english": "tip / gratuity",
+      "exampleDe": "Das Trinkgeld ist sehr wichtig.",
+      "exampleEn": "The tip / gratuity is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Trinkgeld"
+    },
+    {
+      "id": "v-b1-c2-106",
+      "article": "die",
+      "word": "Vermittlung",
+      "plural": "die Vermittlungen",
+      "partOfSpeech": "Nomen",
+      "english": "placement / operator / agency",
+      "exampleDe": "Wir sprechen über die Vermittlung.",
+      "exampleEn": "We are talking about the placement / operator / agency.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Vermittlung"
+    },
+    {
+      "id": "v-b1-c2-107",
+      "article": "",
+      "word": "finanzieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to finance",
+      "exampleDe": "Paul und Anna finanzieren oft.",
+      "exampleEn": "Paul and Anna often finance.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "finanzieren"
+    },
+    {
+      "id": "v-b1-c2-108",
+      "article": "",
+      "word": "finanziell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "financial",
+      "exampleDe": "Mein Freund ist finanziell.",
+      "exampleEn": "My friend is financial.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "finanziell"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-c2-t1",
+      "tier": "easy",
+      "english": "Because of the man we stay here.",
+      "acceptedAnswers": [
+        "Wegen des Mannes bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'des Mannes'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t2",
+      "tier": "easy",
+      "english": "Despite the man he is working.",
+      "acceptedAnswers": [
+        "Trotz des Mannes arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'des Mannes'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t3",
+      "tier": "easy",
+      "english": "The advantage of the man is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil des Mannes ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c5-017",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t4",
+      "tier": "easy",
+      "english": "The reason for the man is clear.",
+      "acceptedAnswers": [
+        "Der Grund des Mannes ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c5-017",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t5",
+      "tier": "easy",
+      "english": "Because of the day we stay here.",
+      "acceptedAnswers": [
+        "Wegen des Tages bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'des Tages'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-05-040",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t6",
+      "tier": "easy",
+      "english": "Despite the day he is working.",
+      "acceptedAnswers": [
+        "Trotz des Tages arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'des Tages'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-05-040",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t7",
+      "tier": "easy",
+      "english": "During the day she is learning.",
+      "acceptedAnswers": [
+        "Während des Tages lernt sie."
+      ],
+      "grammarHint": "'während' + genitive ('des Tages').",
+      "keyGrammarPoint": "Genitiv: während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-05-040",
+        "v-a1-c2-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t8",
+      "tier": "easy",
+      "english": "The advantage of the day is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil des Tages ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-05-040",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t9",
+      "tier": "easy",
+      "english": "The reason for the day is clear.",
+      "acceptedAnswers": [
+        "Der Grund des Tages ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-05-040",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t10",
+      "tier": "easy",
+      "english": "Because of the child we stay here.",
+      "acceptedAnswers": [
+        "Wegen des Kindes bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'des Kindes'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t11",
+      "tier": "easy",
+      "english": "Despite the child he is working.",
+      "acceptedAnswers": [
+        "Trotz des Kindes arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'des Kindes'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t12",
+      "tier": "easy",
+      "english": "The advantage of the child is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil des Kindes ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c5-019",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t13",
+      "tier": "easy",
+      "english": "The reason for the child is clear.",
+      "acceptedAnswers": [
+        "Der Grund des Kindes ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c5-019",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t14",
+      "tier": "easy",
+      "english": "Because of the year we stay here.",
+      "acceptedAnswers": [
+        "Wegen des Jahres bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'des Jahres'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-05-042",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t15",
+      "tier": "easy",
+      "english": "Despite the year he is working.",
+      "acceptedAnswers": [
+        "Trotz des Jahres arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'des Jahres'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-05-042",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t16",
+      "tier": "easy",
+      "english": "During the year she is learning.",
+      "acceptedAnswers": [
+        "Während des Jahres lernt sie."
+      ],
+      "grammarHint": "'während' + genitive ('des Jahres').",
+      "keyGrammarPoint": "Genitiv: während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-05-042",
+        "v-a1-c2-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t17",
+      "tier": "easy",
+      "english": "The advantage of the year is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil des Jahres ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-05-042",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t18",
+      "tier": "easy",
+      "english": "The reason for the year is clear.",
+      "acceptedAnswers": [
+        "Der Grund des Jahres ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-05-042",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t19",
+      "tier": "easy",
+      "english": "Because of the house we stay here.",
+      "acceptedAnswers": [
+        "Wegen des Hauses bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'des Hauses'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t20",
+      "tier": "easy",
+      "english": "Despite the house he is working.",
+      "acceptedAnswers": [
+        "Trotz des Hauses arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'des Hauses'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-02-001",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t21",
+      "tier": "easy",
+      "english": "The advantage of the house is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil des Hauses ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t22",
+      "tier": "easy",
+      "english": "The reason for the house is clear.",
+      "acceptedAnswers": [
+        "Der Grund des Hauses ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-02-001",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t23",
+      "tier": "easy",
+      "english": "Because of the weather we stay here.",
+      "acceptedAnswers": [
+        "Wegen des Wetters bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'des Wetters'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-09-001",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t24",
+      "tier": "easy",
+      "english": "Despite the weather he is working.",
+      "acceptedAnswers": [
+        "Trotz des Wetters arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'des Wetters'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-09-001",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t25",
+      "tier": "easy",
+      "english": "During the weather she is learning.",
+      "acceptedAnswers": [
+        "Während des Wetters lernt sie."
+      ],
+      "grammarHint": "'während' + genitive ('des Wetters').",
+      "keyGrammarPoint": "Genitiv: während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-09-001",
+        "v-a1-c2-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t26",
+      "tier": "easy",
+      "english": "The advantage of the weather is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil des Wetters ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-09-001",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t27",
+      "tier": "easy",
+      "english": "The reason for the weather is clear.",
+      "acceptedAnswers": [
+        "Der Grund des Wetters ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-09-001",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t28",
+      "tier": "easy",
+      "english": "Because of the city we stay here.",
+      "acceptedAnswers": [
+        "Wegen der Stadt bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'der Stadt'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t29",
+      "tier": "easy",
+      "english": "Despite the city he is working.",
+      "acceptedAnswers": [
+        "Trotz der Stadt arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'der Stadt'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t30",
+      "tier": "easy",
+      "english": "The advantage of the city is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil der Stadt ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t31",
+      "tier": "easy",
+      "english": "The reason for the city is clear.",
+      "acceptedAnswers": [
+        "Der Grund der Stadt ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t32",
+      "tier": "easy",
+      "english": "Because of the woman we stay here.",
+      "acceptedAnswers": [
+        "Wegen der Frau bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'der Frau'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t33",
+      "tier": "easy",
+      "english": "Despite the woman he is working.",
+      "acceptedAnswers": [
+        "Trotz der Frau arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'der Frau'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t34",
+      "tier": "easy",
+      "english": "The advantage of the woman is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil der Frau ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c5-018",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t35",
+      "tier": "easy",
+      "english": "The reason for the woman is clear.",
+      "acceptedAnswers": [
+        "Der Grund der Frau ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c5-018",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t36",
+      "tier": "easy",
+      "english": "Because of the work we stay here.",
+      "acceptedAnswers": [
+        "Wegen der Arbeit bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'der Arbeit'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c2-019",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t37",
+      "tier": "easy",
+      "english": "Despite the work he is working.",
+      "acceptedAnswers": [
+        "Trotz der Arbeit arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'der Arbeit'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t38",
+      "tier": "easy",
+      "english": "During the work she is learning.",
+      "acceptedAnswers": [
+        "Während der Arbeit lernt sie."
+      ],
+      "grammarHint": "'während' + genitive ('der Arbeit').",
+      "keyGrammarPoint": "Genitiv: während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c2-019",
+        "v-a1-c2-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t39",
+      "tier": "easy",
+      "english": "The advantage of the work is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil der Arbeit ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c2-019",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t40",
+      "tier": "easy",
+      "english": "The reason for the work is clear.",
+      "acceptedAnswers": [
+        "Der Grund der Arbeit ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c2-019",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t41",
+      "tier": "easy",
+      "english": "Because of the time we stay here.",
+      "acceptedAnswers": [
+        "Wegen der Zeit bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'der Zeit'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c6-040",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t42",
+      "tier": "easy",
+      "english": "Despite the time he is working.",
+      "acceptedAnswers": [
+        "Trotz der Zeit arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'der Zeit'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c6-040",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t43",
+      "tier": "easy",
+      "english": "During the time she is learning.",
+      "acceptedAnswers": [
+        "Während der Zeit lernt sie."
+      ],
+      "grammarHint": "'während' + genitive ('der Zeit').",
+      "keyGrammarPoint": "Genitiv: während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c6-040",
+        "v-a1-c2-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t44",
+      "tier": "easy",
+      "english": "The advantage of the time is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil der Zeit ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c6-040",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t45",
+      "tier": "easy",
+      "english": "The reason for the time is clear.",
+      "acceptedAnswers": [
+        "Der Grund der Zeit ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c6-040",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t46",
+      "tier": "easy",
+      "english": "Because of the week we stay here.",
+      "acceptedAnswers": [
+        "Wegen der Woche bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'der Woche'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-05-041",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t47",
+      "tier": "easy",
+      "english": "Despite the week he is working.",
+      "acceptedAnswers": [
+        "Trotz der Woche arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'der Woche'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-05-041",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t48",
+      "tier": "easy",
+      "english": "During the week she is learning.",
+      "acceptedAnswers": [
+        "Während der Woche lernt sie."
+      ],
+      "grammarHint": "'während' + genitive ('der Woche').",
+      "keyGrammarPoint": "Genitiv: während",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-05-041",
+        "v-a1-c2-018",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t49",
+      "tier": "easy",
+      "english": "The advantage of the week is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil der Woche ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-05-041",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t50",
+      "tier": "easy",
+      "english": "The reason for the week is clear.",
+      "acceptedAnswers": [
+        "Der Grund der Woche ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-05-041",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t51",
+      "tier": "easy",
+      "english": "Because of the parents we stay here.",
+      "acceptedAnswers": [
+        "Wegen der Eltern bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'der Eltern'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-03-037",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t52",
+      "tier": "easy",
+      "english": "Despite the parents he is working.",
+      "acceptedAnswers": [
+        "Trotz der Eltern arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'der Eltern'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-03-037",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t53",
+      "tier": "easy",
+      "english": "The advantage of the parents is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil der Eltern ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-03-037",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t54",
+      "tier": "easy",
+      "english": "The reason for the parents is clear.",
+      "acceptedAnswers": [
+        "Der Grund der Eltern ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-03-037",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t55",
+      "tier": "easy",
+      "english": "Because of my father we stay here.",
+      "acceptedAnswers": [
+        "Wegen meines Vaters bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'meines Vaters'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-007",
+        "v-a1-03-039",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t56",
+      "tier": "easy",
+      "english": "Despite my father he is working.",
+      "acceptedAnswers": [
+        "Trotz meines Vaters arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'meines Vaters'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-007",
+        "v-a1-03-039",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t57",
+      "tier": "easy",
+      "english": "The advantage of my father is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil meines Vaters ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c5-007",
+        "v-a1-03-039",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t58",
+      "tier": "easy",
+      "english": "The reason for my father is clear.",
+      "acceptedAnswers": [
+        "Der Grund meines Vaters ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c5-007",
+        "v-a1-03-039",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t59",
+      "tier": "easy",
+      "english": "Because of my mother we stay here.",
+      "acceptedAnswers": [
+        "Wegen meiner Mutter bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'meiner Mutter'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-007",
+        "v-a1-03-038",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t60",
+      "tier": "easy",
+      "english": "Despite my mother he is working.",
+      "acceptedAnswers": [
+        "Trotz meiner Mutter arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'meiner Mutter'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-007",
+        "v-a1-03-038",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t61",
+      "tier": "easy",
+      "english": "The advantage of my mother is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil meiner Mutter ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c5-007",
+        "v-a1-03-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t62",
+      "tier": "easy",
+      "english": "The reason for my mother is clear.",
+      "acceptedAnswers": [
+        "Der Grund meiner Mutter ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c5-007",
+        "v-a1-03-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t63",
+      "tier": "easy",
+      "english": "Because of our friend we stay here.",
+      "acceptedAnswers": [
+        "Wegen unseres Freundes bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'unseres Freundes'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-009",
+        "v-a1-06-013",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t64",
+      "tier": "easy",
+      "english": "Despite our friend he is working.",
+      "acceptedAnswers": [
+        "Trotz unseres Freundes arbeitet er."
+      ],
+      "grammarHint": "'trotz' governs genitive: 'unseres Freundes'.",
+      "keyGrammarPoint": "Genitiv: trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-009",
+        "v-a1-06-013",
+        "v-a1-c2-019",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t65",
+      "tier": "easy",
+      "english": "The advantage of our friend is clear.",
+      "acceptedAnswers": [
+        "Der Vorteil unseres Freundes ist klar."
+      ],
+      "grammarHint": "Noun-noun possession puts the second noun in genitive.",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-024",
+        "v-a1-c5-009",
+        "v-a1-06-013",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t66",
+      "tier": "easy",
+      "english": "The reason for our friend is clear.",
+      "acceptedAnswers": [
+        "Der Grund unseres Freundes ist klar."
+      ],
+      "grammarHint": "'der Grund + Genitiv' (noun-noun attribute).",
+      "keyGrammarPoint": "Genitiv attribute",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-012",
+        "v-a1-c5-009",
+        "v-a1-06-013",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t67",
+      "tier": "easy",
+      "english": "Because of this summer we stay here.",
+      "acceptedAnswers": [
+        "Wegen dieses Sommers bleiben wir hier."
+      ],
+      "grammarHint": "Genitive preposition 'wegen' + 'dieses Sommers'.",
+      "keyGrammarPoint": "Genitiv: wegen",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-011",
+        "v-a1-09-010",
+        "v-a1-c2-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t68",
+      "tier": "intermediate",
+      "english": "Despite the bad weather, they came.",
+      "acceptedAnswers": [
+        "Trotz des schlechten Wetters sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t69",
+      "tier": "intermediate",
+      "english": "Because of the bad weather, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des schlechten Wetters sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t70",
+      "tier": "intermediate",
+      "english": "During the bad weather, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des schlechten Wetters ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t71",
+      "tier": "intermediate",
+      "english": "The effect of the bad weather was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des schlechten Wetters war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t72",
+      "tier": "intermediate",
+      "english": "Despite the long journey, they came.",
+      "acceptedAnswers": [
+        "Trotz der langen Reise sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t73",
+      "tier": "intermediate",
+      "english": "Because of the long journey, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen der langen Reise sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t74",
+      "tier": "intermediate",
+      "english": "During the long journey, nobody went outside.",
+      "acceptedAnswers": [
+        "Während der langen Reise ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t75",
+      "tier": "intermediate",
+      "english": "The effect of the long journey was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung der langen Reise war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t76",
+      "tier": "intermediate",
+      "english": "Despite the high price, they came.",
+      "acceptedAnswers": [
+        "Trotz des hohen Preises sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t77",
+      "tier": "intermediate",
+      "english": "Because of the high price, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des hohen Preises sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t78",
+      "tier": "intermediate",
+      "english": "During the high price, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des hohen Preises ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t79",
+      "tier": "intermediate",
+      "english": "The effect of the high price was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des hohen Preises war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t80",
+      "tier": "intermediate",
+      "english": "Despite the new book, they came.",
+      "acceptedAnswers": [
+        "Trotz des neuen Buches sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t81",
+      "tier": "intermediate",
+      "english": "Because of the new book, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des neuen Buches sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t82",
+      "tier": "intermediate",
+      "english": "During the new book, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des neuen Buches ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t83",
+      "tier": "intermediate",
+      "english": "The effect of the new book was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des neuen Buches war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t84",
+      "tier": "intermediate",
+      "english": "Despite the heavy rain, they came.",
+      "acceptedAnswers": [
+        "Trotz des starken Regens sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t85",
+      "tier": "intermediate",
+      "english": "Because of the heavy rain, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des starken Regens sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t86",
+      "tier": "intermediate",
+      "english": "During the heavy rain, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des starken Regens ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t87",
+      "tier": "intermediate",
+      "english": "The effect of the heavy rain was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des starken Regens war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t88",
+      "tier": "intermediate",
+      "english": "Despite the difficult situation, they came.",
+      "acceptedAnswers": [
+        "Trotz der schwierigen Situation sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t89",
+      "tier": "intermediate",
+      "english": "Because of the difficult situation, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen der schwierigen Situation sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t90",
+      "tier": "intermediate",
+      "english": "During the difficult situation, nobody went outside.",
+      "acceptedAnswers": [
+        "Während der schwierigen Situation ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t91",
+      "tier": "intermediate",
+      "english": "The effect of the difficult situation was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung der schwierigen Situation war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t92",
+      "tier": "intermediate",
+      "english": "Despite our short break, they came.",
+      "acceptedAnswers": [
+        "Trotz unserer kurzen Pause sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t93",
+      "tier": "intermediate",
+      "english": "Because of our short break, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen unserer kurzen Pause sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t94",
+      "tier": "intermediate",
+      "english": "During our short break, nobody went outside.",
+      "acceptedAnswers": [
+        "Während unserer kurzen Pause ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t95",
+      "tier": "intermediate",
+      "english": "The effect of our short break was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung unserer kurzen Pause war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t96",
+      "tier": "intermediate",
+      "english": "Despite his big mistake, they came.",
+      "acceptedAnswers": [
+        "Trotz des großen Fehlers sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t97",
+      "tier": "intermediate",
+      "english": "Because of his big mistake, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des großen Fehlers sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t98",
+      "tier": "intermediate",
+      "english": "During his big mistake, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des großen Fehlers ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t99",
+      "tier": "intermediate",
+      "english": "The effect of his big mistake was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des großen Fehlers war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t100",
+      "tier": "intermediate",
+      "english": "Despite the big city, they came.",
+      "acceptedAnswers": [
+        "Trotz der großen Stadt sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t101",
+      "tier": "intermediate",
+      "english": "Because of the big city, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen der großen Stadt sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t102",
+      "tier": "intermediate",
+      "english": "During the big city, nobody went outside.",
+      "acceptedAnswers": [
+        "Während der großen Stadt ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t103",
+      "tier": "intermediate",
+      "english": "The effect of the big city was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung der großen Stadt war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t104",
+      "tier": "intermediate",
+      "english": "Despite the nice summer, they came.",
+      "acceptedAnswers": [
+        "Trotz des schönen Sommers sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t105",
+      "tier": "intermediate",
+      "english": "Because of the nice summer, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des schönen Sommers sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t106",
+      "tier": "intermediate",
+      "english": "During the nice summer, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des schönen Sommers ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t107",
+      "tier": "intermediate",
+      "english": "The effect of the nice summer was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des schönen Sommers war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t108",
+      "tier": "intermediate",
+      "english": "Despite the cold winter, they came.",
+      "acceptedAnswers": [
+        "Trotz des kalten Winters sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t109",
+      "tier": "intermediate",
+      "english": "Because of the cold winter, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des kalten Winters sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t110",
+      "tier": "intermediate",
+      "english": "During the cold winter, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des kalten Winters ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t111",
+      "tier": "intermediate",
+      "english": "The effect of the cold winter was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des kalten Winters war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t112",
+      "tier": "intermediate",
+      "english": "Despite the cheap hotel, they came.",
+      "acceptedAnswers": [
+        "Trotz des billigen Hotels sind sie gekommen."
+      ],
+      "grammarHint": "Adjectives after ANY genitive article ('des/der/eines') ALWAYS end in '-en'!",
+      "keyGrammarPoint": "Genitiv adjective: -en",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t113",
+      "tier": "intermediate",
+      "english": "Because of the cheap hotel, we stayed at home.",
+      "acceptedAnswers": [
+        "Wegen des billigen Hotels sind wir zu Hause geblieben."
+      ],
+      "grammarHint": "'wegen' + genitive article + '-en' adjective.",
+      "keyGrammarPoint": "wegen + Genitiv adj",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-001",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t114",
+      "tier": "intermediate",
+      "english": "During the cheap hotel, nobody went outside.",
+      "acceptedAnswers": [
+        "Während des billigen Hotels ging niemand nach draußen."
+      ],
+      "grammarHint": "'während' + genitive.",
+      "keyGrammarPoint": "während + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-003",
+        "v-a1-c5-001",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-b1-c2-090"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t115",
+      "tier": "intermediate",
+      "english": "The effect of the cheap hotel was strong.",
+      "acceptedAnswers": [
+        "Die Wirkung des billigen Hotels war stark."
+      ],
+      "grammarHint": "Genitive noun chain with '-en' adjective ending.",
+      "keyGrammarPoint": "Genitiv chain",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-015",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t116",
+      "tier": "intermediate",
+      "english": "Within a week you will receive the answer. (formal)",
+      "acceptedAnswers": [
+        "Innerhalb einer Woche bekommen Sie die Antwort."
+      ],
+      "grammarHint": "'innerhalb' takes genitive ('einer Woche').",
+      "keyGrammarPoint": "innerhalb + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-005",
+        "v-a1-c5-002",
+        "v-a1-05-041",
+        "v-a1-c3-026",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t117",
+      "tier": "intermediate",
+      "english": "Instead of a long letter, he wrote a short message.",
+      "acceptedAnswers": [
+        "Statt eines langen Briefes schrieb er eine kurze Nachricht."
+      ],
+      "grammarHint": "'statt eines langen Briefes'.",
+      "keyGrammarPoint": "statt + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-004",
+        "v-a1-c5-002",
+        "v-a1-c8-016",
+        "v-a1-10-003",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t118",
+      "tier": "intermediate",
+      "english": "Including breakfast, the room costs ninety euros.",
+      "acceptedAnswers": [
+        "Einschließlich des Frühstücks kostet das Zimmer neunzig Euro."
+      ],
+      "grammarHint": "'einschließlich' takes genitive.",
+      "keyGrammarPoint": "einschließlich + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-007",
+        "v-a1-c5-001",
+        "v-a1-04-002",
+        "v-a1-03-012",
+        "v-a1-02-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t119",
+      "tier": "intermediate",
+      "english": "Excluding Sundays, the shop is open daily.",
+      "acceptedAnswers": [
+        "Ausschließlich der Sonntage ist das Geschäft täglich geöffnet."
+      ],
+      "grammarHint": "'ausschließlich' + genitive plural.",
+      "keyGrammarPoint": "ausschließlich + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c7-039",
+        "v-a1-c1-037",
+        "v-a1-03-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t120",
+      "tier": "intermediate",
+      "english": "He walks along the street.",
+      "acceptedAnswers": [
+        "Er geht die Straße entlang."
+      ],
+      "grammarHint": "'entlang' placed after the noun takes accusative.",
+      "keyGrammarPoint": "entlang (postposition)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-b1-c2-090",
+        "v-a1-c5-001",
+        "v-a1-c5-040",
+        "v-b1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t121",
+      "tier": "intermediate",
+      "english": "Why didn't you come? That is why I stayed.",
+      "acceptedAnswers": [
+        "Wieso bist du nicht gekommen? Deswegen bin ich geblieben."
+      ],
+      "grammarHint": "'wieso' (why) and 'deswegen' (that is why, V2).",
+      "keyGrammarPoint": "wieso / deswegen",
+      "requiredVocabIds": [
+        "v-b1-c2-011",
+        "v-a1-c1-037",
+        "v-a1-c1-008",
+        "v-a1-c5-004",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t122",
+      "tier": "intermediate",
+      "english": "For what reason did she call?",
+      "acceptedAnswers": [
+        "Aus welchem Grund hat sie angerufen?"
+      ],
+      "grammarHint": "'aus welchem Grund' asks for the reason.",
+      "keyGrammarPoint": "Grund",
+      "requiredVocabIds": [
+        "v-a1-c4-012",
+        "v-a1-c5-016",
+        "v-b1-c2-012",
+        "v-a1-c1-038",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t123",
+      "tier": "intermediate",
+      "english": "Instead of the man, I take the bike.",
+      "acceptedAnswers": [
+        "Statt des Mannes nehme ich das Fahrrad."
+      ],
+      "grammarHint": "'statt' + genitive.",
+      "keyGrammarPoint": "statt + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-004",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-b1-c2-089",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t124",
+      "tier": "intermediate",
+      "english": "That is the consequence of the man.",
+      "acceptedAnswers": [
+        "Das ist die Folge des Mannes."
+      ],
+      "grammarHint": "'die Folge + Genitiv'.",
+      "keyGrammarPoint": "Genitiv: Folge",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-b1-c2-014",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t125",
+      "tier": "intermediate",
+      "english": "Nevertheless, he comes despite the man.",
+      "acceptedAnswers": [
+        "Trotzdem kommt er trotz des Mannes."
+      ],
+      "grammarHint": "'trotzdem' (V2 adverb) vs 'trotz' (preposition).",
+      "keyGrammarPoint": "trotzdem vs trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-002",
+        "v-a1-c1-040",
+        "v-a1-c1-002",
+        "v-b1-c2-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t126",
+      "tier": "intermediate",
+      "english": "Instead of the day, I take the bike.",
+      "acceptedAnswers": [
+        "Statt des Tages nehme ich das Fahrrad."
+      ],
+      "grammarHint": "'statt' + genitive.",
+      "keyGrammarPoint": "statt + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-004",
+        "v-a1-c5-001",
+        "v-a1-05-040",
+        "v-b1-c2-089",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t127",
+      "tier": "intermediate",
+      "english": "That is the consequence of the day.",
+      "acceptedAnswers": [
+        "Das ist die Folge des Tages."
+      ],
+      "grammarHint": "'die Folge + Genitiv'.",
+      "keyGrammarPoint": "Genitiv: Folge",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-b1-c2-014",
+        "v-a1-05-040"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t128",
+      "tier": "intermediate",
+      "english": "Nevertheless, he comes despite the day.",
+      "acceptedAnswers": [
+        "Trotzdem kommt er trotz des Tages."
+      ],
+      "grammarHint": "'trotzdem' (V2 adverb) vs 'trotz' (preposition).",
+      "keyGrammarPoint": "trotzdem vs trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-002",
+        "v-a1-c1-040",
+        "v-a1-c1-002",
+        "v-b1-c2-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t129",
+      "tier": "intermediate",
+      "english": "Instead of the child, I take the bike.",
+      "acceptedAnswers": [
+        "Statt des Kindes nehme ich das Fahrrad."
+      ],
+      "grammarHint": "'statt' + genitive.",
+      "keyGrammarPoint": "statt + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-004",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-b1-c2-089",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t130",
+      "tier": "intermediate",
+      "english": "That is the consequence of the child.",
+      "acceptedAnswers": [
+        "Das ist die Folge des Kindes."
+      ],
+      "grammarHint": "'die Folge + Genitiv'.",
+      "keyGrammarPoint": "Genitiv: Folge",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-b1-c2-014",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t131",
+      "tier": "intermediate",
+      "english": "Nevertheless, he comes despite the child.",
+      "acceptedAnswers": [
+        "Trotzdem kommt er trotz des Kindes."
+      ],
+      "grammarHint": "'trotzdem' (V2 adverb) vs 'trotz' (preposition).",
+      "keyGrammarPoint": "trotzdem vs trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-002",
+        "v-a1-c1-040",
+        "v-a1-c1-002",
+        "v-b1-c2-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t132",
+      "tier": "intermediate",
+      "english": "Instead of the year, I take the bike.",
+      "acceptedAnswers": [
+        "Statt des Jahres nehme ich das Fahrrad."
+      ],
+      "grammarHint": "'statt' + genitive.",
+      "keyGrammarPoint": "statt + Genitiv",
+      "requiredVocabIds": [
+        "v-b1-c2-004",
+        "v-a1-c5-001",
+        "v-a1-05-042",
+        "v-b1-c2-089",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t133",
+      "tier": "intermediate",
+      "english": "That is the consequence of the year.",
+      "acceptedAnswers": [
+        "Das ist die Folge des Jahres."
+      ],
+      "grammarHint": "'die Folge + Genitiv'.",
+      "keyGrammarPoint": "Genitiv: Folge",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c1-037",
+        "v-b1-c2-014",
+        "v-a1-05-042"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t134",
+      "tier": "intermediate",
+      "english": "Nevertheless, he comes despite the year.",
+      "acceptedAnswers": [
+        "Trotzdem kommt er trotz des Jahres."
+      ],
+      "grammarHint": "'trotzdem' (V2 adverb) vs 'trotz' (preposition).",
+      "keyGrammarPoint": "trotzdem vs trotz",
+      "requiredVocabIds": [
+        "v-b1-c2-002",
+        "v-a1-c1-040",
+        "v-a1-c1-002",
+        "v-b1-c2-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t135",
+      "tier": "hard",
+      "english": "There is no doubt about this fact: the cause of the problem is clear.",
+      "acceptedAnswers": [
+        "An dieser Tatsache gibt es keinen Zweifel: die Ursache des Problems ist klar."
+      ],
+      "grammarHint": "'die Ursache des Problems' (genitive).",
+      "keyGrammarPoint": "Ursache + Genitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c5-011",
+        "v-b1-c2-030",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t136",
+      "tier": "hard",
+      "english": "Despite the big disadvantages, we see a clear advantage of this solution.",
+      "acceptedAnswers": [
+        "Trotz der großen Nachteile sehen wir einen klaren Vorteil dieser Lösung."
+      ],
+      "grammarHint": "Genitive plural 'trotz der großen Nachteile'.",
+      "keyGrammarPoint": "trotz + Genitiv Plural",
+      "requiredVocabIds": [
+        "v-b1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-c8-014",
+        "v-b1-c2-025",
+        "v-a1-c2-010"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t137",
+      "tier": "hard",
+      "english": "In contrast to last year, the situation of the city is better.",
+      "acceptedAnswers": [
+        "Im Gegensatz zum letzten Jahr ist die Situation der Stadt besser."
+      ],
+      "grammarHint": "'im Gegensatz zu' + genitive 'der Stadt'.",
+      "keyGrammarPoint": "Gegensatz + Genitiv",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-b1-c2-022",
+        "v-a1-c5-036",
+        "v-a1-c8-026",
+        "v-a1-05-042"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t138",
+      "tier": "hard",
+      "english": "Without exception, everyone had to wait inside the house because of the rain.",
+      "acceptedAnswers": [
+        "Ohne Ausnahme mussten alle wegen des Regens im Haus warten."
+      ],
+      "grammarHint": "'wegen des Regens' (masculine genitive).",
+      "keyGrammarPoint": "wegen + Genitiv",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-b1-c2-023",
+        "v-a1-c3-002",
+        "v-a1-c5-013",
+        "v-a2-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t139",
+      "tier": "hard",
+      "english": "The cause of the bad weather was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des schlechten Wetters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t140",
+      "tier": "hard",
+      "english": "The cause of the long journey was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache der langen Reise war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t141",
+      "tier": "hard",
+      "english": "The cause of the high price was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des hohen Preises war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t142",
+      "tier": "hard",
+      "english": "The cause of the new book was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des neuen Buches war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t143",
+      "tier": "hard",
+      "english": "The cause of the heavy rain was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des starken Regens war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t144",
+      "tier": "hard",
+      "english": "The cause of the difficult situation was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache der schwierigen Situation war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t145",
+      "tier": "hard",
+      "english": "The cause of our short break was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache unserer kurzen Pause war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t146",
+      "tier": "hard",
+      "english": "The cause of his big mistake was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des großen Fehlers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t147",
+      "tier": "hard",
+      "english": "The cause of the big city was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache der großen Stadt war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t148",
+      "tier": "hard",
+      "english": "The cause of the nice summer was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des schönen Sommers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t149",
+      "tier": "hard",
+      "english": "The cause of the cold winter was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des kalten Winters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t150",
+      "tier": "hard",
+      "english": "The cause of the cheap hotel was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die ursache des billigen Hotels war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-013",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t151",
+      "tier": "hard",
+      "english": "The consequence of the bad weather was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des schlechten Wetters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t152",
+      "tier": "hard",
+      "english": "The consequence of the long journey was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge der langen Reise war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t153",
+      "tier": "hard",
+      "english": "The consequence of the high price was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des hohen Preises war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t154",
+      "tier": "hard",
+      "english": "The consequence of the new book was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des neuen Buches war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t155",
+      "tier": "hard",
+      "english": "The consequence of the heavy rain was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des starken Regens war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t156",
+      "tier": "hard",
+      "english": "The consequence of the difficult situation was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge der schwierigen Situation war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t157",
+      "tier": "hard",
+      "english": "The consequence of our short break was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge unserer kurzen Pause war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t158",
+      "tier": "hard",
+      "english": "The consequence of his big mistake was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des großen Fehlers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t159",
+      "tier": "hard",
+      "english": "The consequence of the big city was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge der großen Stadt war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t160",
+      "tier": "hard",
+      "english": "The consequence of the nice summer was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des schönen Sommers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t161",
+      "tier": "hard",
+      "english": "The consequence of the cold winter was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des kalten Winters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t162",
+      "tier": "hard",
+      "english": "The consequence of the cheap hotel was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die folge des billigen Hotels war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-014",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t163",
+      "tier": "hard",
+      "english": "The influence of the bad weather was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des schlechten Wetters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t164",
+      "tier": "hard",
+      "english": "The influence of the long journey was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss der langen Reise war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t165",
+      "tier": "hard",
+      "english": "The influence of the high price was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des hohen Preises war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t166",
+      "tier": "hard",
+      "english": "The influence of the new book was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des neuen Buches war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t167",
+      "tier": "hard",
+      "english": "The influence of the heavy rain was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des starken Regens war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t168",
+      "tier": "hard",
+      "english": "The influence of the difficult situation was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss der schwierigen Situation war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t169",
+      "tier": "hard",
+      "english": "The influence of our short break was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss unserer kurzen Pause war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t170",
+      "tier": "hard",
+      "english": "The influence of his big mistake was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des großen Fehlers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t171",
+      "tier": "hard",
+      "english": "The influence of the big city was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss der großen Stadt war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t172",
+      "tier": "hard",
+      "english": "The influence of the nice summer was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des schönen Sommers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t173",
+      "tier": "hard",
+      "english": "The influence of the cold winter was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des kalten Winters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t174",
+      "tier": "hard",
+      "english": "The influence of the cheap hotel was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der einfluss des billigen Hotels war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-016",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t175",
+      "tier": "hard",
+      "english": "The purpose of the bad weather was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des schlechten Wetters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t176",
+      "tier": "hard",
+      "english": "The purpose of the long journey was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck der langen Reise war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t177",
+      "tier": "hard",
+      "english": "The purpose of the high price was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des hohen Preises war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t178",
+      "tier": "hard",
+      "english": "The purpose of the new book was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des neuen Buches war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t179",
+      "tier": "hard",
+      "english": "The purpose of the heavy rain was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des starken Regens war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t180",
+      "tier": "hard",
+      "english": "The purpose of the difficult situation was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck der schwierigen Situation war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t181",
+      "tier": "hard",
+      "english": "The purpose of our short break was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck unserer kurzen Pause war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t182",
+      "tier": "hard",
+      "english": "The purpose of his big mistake was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des großen Fehlers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t183",
+      "tier": "hard",
+      "english": "The purpose of the big city was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck der großen Stadt war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t184",
+      "tier": "hard",
+      "english": "The purpose of the nice summer was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des schönen Sommers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t185",
+      "tier": "hard",
+      "english": "The purpose of the cold winter was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des kalten Winters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t186",
+      "tier": "hard",
+      "english": "The purpose of the cheap hotel was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der zweck des billigen Hotels war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-018",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t187",
+      "tier": "hard",
+      "english": "The intention of the bad weather was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des schlechten Wetters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t188",
+      "tier": "hard",
+      "english": "The intention of the long journey was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht der langen Reise war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t189",
+      "tier": "hard",
+      "english": "The intention of the high price was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des hohen Preises war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c3-038",
+        "v-a1-03-009",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t190",
+      "tier": "hard",
+      "english": "The intention of the new book was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des neuen Buches war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c8-011",
+        "v-a1-c5-029",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t191",
+      "tier": "hard",
+      "english": "The intention of the heavy rain was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des starken Regens war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a2-c5-019",
+        "v-a1-09-004",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t192",
+      "tier": "hard",
+      "english": "The intention of the difficult situation was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht der schwierigen Situation war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a2-c7-020",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t193",
+      "tier": "hard",
+      "english": "The intention of our short break was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht unserer kurzen Pause war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c5-009",
+        "v-a1-c8-018",
+        "v-a1-05-032"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t194",
+      "tier": "hard",
+      "english": "The intention of his big mistake was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des großen Fehlers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c8-014",
+        "v-a1-05-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t195",
+      "tier": "hard",
+      "english": "The intention of the big city was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht der großen Stadt war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c8-014",
+        "v-a1-c5-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t196",
+      "tier": "hard",
+      "english": "The intention of the nice summer was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des schönen Sommers war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-c8-024",
+        "v-a1-09-010",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t197",
+      "tier": "hard",
+      "english": "The intention of the cold winter was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des kalten Winters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a2-c3-036",
+        "v-a1-09-012",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t198",
+      "tier": "hard",
+      "english": "The intention of the cheap hotel was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Die absicht des billigen Hotels war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-019",
+        "v-a1-03-013",
+        "v-a1-07-007",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t199",
+      "tier": "hard",
+      "english": "The proof of the bad weather was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der beweis des schlechten Wetters war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-027",
+        "v-a1-c1-032",
+        "v-a1-09-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    },
+    {
+      "id": "b1-c2-t200",
+      "tier": "hard",
+      "english": "The proof of the long journey was clear, therefore we waited inside.",
+      "acceptedAnswers": [
+        "Der beweis der langen Reise war klar, deswegen warteten wir drinnen."
+      ],
+      "grammarHint": "Genitive attribute + 'deswegen' (V2).",
+      "keyGrammarPoint": "Genitiv + deswegen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-c2-027",
+        "v-a1-c8-016",
+        "v-a1-07-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c5",
+        "a2-c2",
+        "b1-c2"
+      ]
+    }
+  ]
+}

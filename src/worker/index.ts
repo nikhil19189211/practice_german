@@ -14,18 +14,21 @@ import {
   getUserSnapshot,
   importGuestTopicOneProgress,
   recordModuleSubmission,
+  recordVocabWordMastery,
   resolveWeakItem,
+  saveUnitQueueState,
   updateDailyGoal,
 } from "./db.ts";
+import { getStagesForModule } from "../shared/progression.ts";
 import {
   CEFR_LEVELS,
   MODULE_ORDER,
-  TIER_ORDER,
   type CefrLevel,
-  type DifficultyTier,
   type MissedItemInput,
+  type ModuleStage,
   type ModuleType,
   type ProgressRecord,
+  type VocabMode,
 } from "../shared/types.ts";
 
 const app = new Hono<{ Bindings: Env }>();
@@ -171,7 +174,7 @@ app.post("/api/auth/logout", (c) => {
 app.post("/api/progress/submit", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) {
-    return c.json({ error: "Sign in to save progress beyond A1 Topic 1." }, 401);
+    return c.json({ error: "Sign in to save progress beyond A1 Concept 1." }, 401);
   }
 
   const body = await c.req.json<{
@@ -181,6 +184,7 @@ app.post("/api/progress/submit", async (c) => {
     tier?: string;
     score?: number;
     missedItems?: MissedItemInput[];
+    masteredVocabIds?: string[];
   }>();
 
   if (
@@ -190,7 +194,7 @@ app.post("/api/progress/submit", async (c) => {
     !body.moduleType ||
     !MODULE_ORDER.includes(body.moduleType as ModuleType) ||
     !body.tier ||
-    !TIER_ORDER.includes(body.tier as DifficultyTier) ||
+    !getStagesForModule(body.moduleType as ModuleType).includes(body.tier as ModuleStage) ||
     typeof body.score !== "number"
   ) {
     return c.json({ error: "Invalid submission payload." }, 400);
@@ -201,9 +205,10 @@ app.post("/api/progress/submit", async (c) => {
     level: body.level as CefrLevel,
     topicId: body.topicId,
     moduleType: body.moduleType as ModuleType,
-    tier: body.tier as DifficultyTier,
+    tier: body.tier as ModuleStage,
     score: body.score,
     missedItems: Array.isArray(body.missedItems) ? body.missedItems : [],
+    masteredVocabIds: Array.isArray(body.masteredVocabIds) ? body.masteredVocabIds : undefined,
   });
 
   if (!outcome.ok) {
@@ -211,6 +216,79 @@ app.post("/api/progress/submit", async (c) => {
   }
 
   return c.json(outcome.data);
+});
+
+app.post("/api/vocab/master", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Authentication required." }, 401);
+
+  const body = await c.req.json<{
+    vocabIds?: string[];
+    unitId?: string;
+    level?: string;
+    mode?: string;
+  }>();
+
+  if (
+    !Array.isArray(body.vocabIds) ||
+    !body.unitId ||
+    !body.level ||
+    !CEFR_LEVELS.includes(body.level as CefrLevel) ||
+    (body.mode !== "passive" && body.mode !== "active")
+  ) {
+    return c.json({ error: "Invalid vocab mastery payload." }, 400);
+  }
+
+  await recordVocabWordMastery(c.env.DB, {
+    userId,
+    vocabIds: body.vocabIds,
+    unitId: body.unitId,
+    level: body.level as CefrLevel,
+    mode: body.mode as VocabMode,
+  });
+
+  const snapshot = await getUserSnapshot(c.env.DB, userId);
+  return c.json({ snapshot });
+});
+
+app.post("/api/queue/save", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Authentication required." }, 401);
+
+  const body = await c.req.json<{
+    unitId?: string;
+    moduleType?: string;
+    stage?: string;
+    masteredIds?: string[];
+    totalCount?: number;
+    firstTryCorrectCount?: number;
+    attemptsCount?: number;
+  }>();
+
+  if (
+    !body.unitId ||
+    !body.moduleType ||
+    !MODULE_ORDER.includes(body.moduleType as ModuleType) ||
+    !body.stage ||
+    !getStagesForModule(body.moduleType as ModuleType).includes(body.stage as ModuleStage) ||
+    !Array.isArray(body.masteredIds)
+  ) {
+    return c.json({ error: "Invalid queue state payload." }, 400);
+  }
+
+  await saveUnitQueueState(c.env.DB, {
+    userId,
+    unitId: body.unitId,
+    moduleType: body.moduleType as ModuleType,
+    stage: body.stage as ModuleStage,
+    masteredIds: body.masteredIds,
+    totalCount: body.totalCount ?? body.masteredIds.length,
+    firstTryCorrectCount: body.firstTryCorrectCount ?? 0,
+    attemptsCount: body.attemptsCount ?? 0,
+  });
+
+  const snapshot = await getUserSnapshot(c.env.DB, userId);
+  return c.json({ snapshot });
 });
 
 app.post("/api/weak-items/resolve", async (c) => {

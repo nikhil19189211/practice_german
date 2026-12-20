@@ -1,0 +1,4893 @@
+{
+  "id": "a2-c7",
+  "level": "A2",
+  "kind": "concept",
+  "order": 7,
+  "titleDe": "Konzept 7: Nebensätze",
+  "titleEn": "Subordinate Clauses & Indirect Questions",
+  "description": "Verb-final clauses with weil, dass, wenn, obwohl, plus indirect questions (ob and W-words).",
+  "goetheFocus": "Verb-final order with weil/dass/wenn/obwohl/ob/W-words",
+  "vocab": [
+    {
+      "id": "v-a2-c7-001",
+      "article": "",
+      "word": "dass",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "that (subordinating conjunction)",
+      "exampleDe": "Ich weiß, dass Anna heute kommt.",
+      "exampleEn": "I know that Anna is coming today.",
+      "clozeDe": "Ich weiß, ___ Anna heute kommt.",
+      "clozeAnswer": "dass"
+    },
+    {
+      "id": "v-a2-c7-002",
+      "article": "",
+      "word": "weil",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "because (subordinating)",
+      "exampleDe": "Wir lernen gut, weil wir Zeit haben.",
+      "exampleEn": "(because (subordinating)) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "weil"
+    },
+    {
+      "id": "v-a2-c7-003",
+      "article": "",
+      "word": "wenn",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "if / when (whenever)",
+      "exampleDe": "Wir lernen gut, wenn wir Zeit haben.",
+      "exampleEn": "(if / when (whenever)) ...",
+      "clozeDe": "Wir lernen gut, ___ wir Zeit haben.",
+      "clozeAnswer": "wenn"
+    },
+    {
+      "id": "v-a2-c7-004",
+      "article": "",
+      "word": "deshalb",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "therefore / that's why",
+      "exampleDe": "Wir arbeiten deshalb in Berlin.",
+      "exampleEn": "We work (therefore / that's why) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "deshalb"
+    },
+    {
+      "id": "v-a2-c7-005",
+      "article": "",
+      "word": "außerdem",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "moreover / besides",
+      "exampleDe": "Wir arbeiten außerdem in Berlin.",
+      "exampleEn": "We work (moreover / besides) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "außerdem"
+    },
+    {
+      "id": "v-a2-c7-006",
+      "article": "",
+      "word": "sonst",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "otherwise / else",
+      "exampleDe": "Wir arbeiten sonst in Berlin.",
+      "exampleEn": "We work (otherwise / else) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "sonst"
+    },
+    {
+      "id": "v-a2-c7-007",
+      "article": "",
+      "word": "doch",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "yes (contradicting) / after all",
+      "exampleDe": "Wir arbeiten doch in Berlin.",
+      "exampleEn": "We work (yes (contradicting) / after all) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "doch"
+    },
+    {
+      "id": "v-a2-c7-008",
+      "article": "",
+      "word": "eigentlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "actually / really",
+      "exampleDe": "Wir arbeiten eigentlich in Berlin.",
+      "exampleEn": "We work (actually / really) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "eigentlich"
+    },
+    {
+      "id": "v-a2-c7-009",
+      "article": "",
+      "word": "egal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "all the same / doesn't matter",
+      "exampleDe": "Das Zimmer ist egal.",
+      "exampleEn": "The room is all the same / doesn't matter.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "egal"
+    },
+    {
+      "id": "v-a2-c7-010",
+      "article": "",
+      "word": "erst",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "only / not until / first",
+      "exampleDe": "Wir arbeiten erst in Berlin.",
+      "exampleEn": "We work (only / not until / first) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "erst"
+    },
+    {
+      "id": "v-a2-c7-011",
+      "article": "",
+      "word": "hoffentlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "hopefully",
+      "exampleDe": "Wir arbeiten hoffentlich in Berlin.",
+      "exampleEn": "We work (hopefully) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "hoffentlich"
+    },
+    {
+      "id": "v-a2-c7-012",
+      "article": "",
+      "word": "unbedingt",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "definitely / absolutely",
+      "exampleDe": "Wir arbeiten unbedingt in Berlin.",
+      "exampleEn": "We work (definitely / absolutely) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "unbedingt"
+    },
+    {
+      "id": "v-a2-c7-013",
+      "article": "",
+      "word": "wahrscheinlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "probably",
+      "exampleDe": "Mein Freund ist wahrscheinlich.",
+      "exampleEn": "My friend is probably.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "wahrscheinlich"
+    },
+    {
+      "id": "v-a2-c7-014",
+      "article": "",
+      "word": "wirklich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "really / truly",
+      "exampleDe": "Das Zimmer ist wirklich.",
+      "exampleEn": "The room is really / truly.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "wirklich"
+    },
+    {
+      "id": "v-a2-c7-015",
+      "article": "",
+      "word": "wahr",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "true",
+      "exampleDe": "Es ist wahr.",
+      "exampleEn": "It is true.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "wahr"
+    },
+    {
+      "id": "v-a2-c7-016",
+      "article": "",
+      "word": "sicher",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "sure / safe",
+      "exampleDe": "Das ist sehr sicher.",
+      "exampleEn": "That is very sure / safe.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "sicher"
+    },
+    {
+      "id": "v-a2-c7-017",
+      "article": "",
+      "word": "typisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "typical",
+      "exampleDe": "Diese Idee ist typisch.",
+      "exampleEn": "This idea is typical.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "typisch"
+    },
+    {
+      "id": "v-a2-c7-018",
+      "article": "",
+      "word": "schade",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "a pity",
+      "exampleDe": "Mein Freund ist schade.",
+      "exampleEn": "My friend is a pity.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "schade"
+    },
+    {
+      "id": "v-a2-c7-019",
+      "article": "",
+      "word": "schlimm",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "bad / serious",
+      "exampleDe": "Das Zimmer ist schlimm.",
+      "exampleEn": "The room is bad / serious.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "schlimm"
+    },
+    {
+      "id": "v-a2-c7-020",
+      "article": "",
+      "word": "schwierig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "difficult",
+      "exampleDe": "Es ist schwierig.",
+      "exampleEn": "It is difficult.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "schwierig"
+    },
+    {
+      "id": "v-a2-c7-021",
+      "article": "",
+      "word": "auf jeden Fall",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "in any case / definitely",
+      "exampleDe": "Wir kommen auf jeden Fall.",
+      "exampleEn": "We are definitely coming.",
+      "clozeDe": "Wir kommen ___ jeden Fall.",
+      "clozeAnswer": "auf"
+    },
+    {
+      "id": "v-a2-c7-022",
+      "article": "",
+      "word": "denken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to think",
+      "exampleDe": "Wir denken heute.",
+      "exampleEn": "We think today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "denken"
+    },
+    {
+      "id": "v-a2-c7-023",
+      "article": "die",
+      "word": "Ahnung",
+      "plural": "die Ahnungen",
+      "partOfSpeech": "Nomen",
+      "english": "idea / clue",
+      "exampleDe": "Paul findet die Ahnung gut.",
+      "exampleEn": "Paul thinks the idea / clue is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Ahnung"
+    },
+    {
+      "id": "v-a2-c7-024",
+      "article": "die",
+      "word": "Idee",
+      "plural": "die Ideen",
+      "partOfSpeech": "Nomen",
+      "english": "idea",
+      "exampleDe": "Ich habe eine Idee.",
+      "exampleEn": "I have idea.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Idee"
+    },
+    {
+      "id": "v-a2-c7-025",
+      "article": "die",
+      "word": "Meinung",
+      "plural": "die Meinungen",
+      "partOfSpeech": "Nomen",
+      "english": "opinion",
+      "exampleDe": "Die Meinung ist sehr wichtig.",
+      "exampleEn": "The opinion is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Meinung"
+    },
+    {
+      "id": "v-a2-c7-026",
+      "article": "der",
+      "word": "Vorschlag",
+      "plural": "die Vorschläge",
+      "partOfSpeech": "Nomen",
+      "english": "suggestion",
+      "exampleDe": "Wir sprechen über den Vorschlag.",
+      "exampleEn": "We are talking about the suggestion.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Vorschlag"
+    },
+    {
+      "id": "v-a2-c7-027",
+      "article": "die",
+      "word": "Situation",
+      "plural": "die Situationen",
+      "partOfSpeech": "Nomen",
+      "english": "situation",
+      "exampleDe": "Paul findet die Situation gut.",
+      "exampleEn": "Paul thinks the situation is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Situation"
+    },
+    {
+      "id": "v-a2-c7-028",
+      "article": "die",
+      "word": "Lüge",
+      "plural": "die Lügen",
+      "partOfSpeech": "Nomen",
+      "english": "lie",
+      "exampleDe": "Ich habe eine Lüge.",
+      "exampleEn": "I have lie.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Lüge"
+    },
+    {
+      "id": "v-a2-c7-029",
+      "article": "",
+      "word": "lügen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to lie (tell a lie)",
+      "exampleDe": "Paul und Anna lügen oft.",
+      "exampleEn": "Paul and Anna often lie (tell a lie).",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "lügen"
+    },
+    {
+      "id": "v-a2-c7-030",
+      "article": "",
+      "word": "prüfen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to check / test",
+      "exampleDe": "Ich prüfe gern.",
+      "exampleEn": "I like to check / test.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "prüfe"
+    },
+    {
+      "id": "v-a2-c7-031",
+      "article": "",
+      "word": "merken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to notice / remember",
+      "exampleDe": "Wir merken heute.",
+      "exampleEn": "We notice / remember today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "merken"
+    },
+    {
+      "id": "v-a2-c7-032",
+      "article": "",
+      "word": "verschieben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to postpone",
+      "exampleDe": "Paul und Anna verschieben oft.",
+      "exampleEn": "Paul and Anna often postpone.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "verschieben"
+    },
+    {
+      "id": "v-a2-c7-033",
+      "article": "",
+      "word": "vereinbaren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to arrange / agree on",
+      "exampleDe": "Ich vereinbare gern.",
+      "exampleEn": "I like to arrange / agree on.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "vereinbare"
+    },
+    {
+      "id": "v-a2-c7-034",
+      "article": "",
+      "word": "aufregend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "exciting",
+      "exampleDe": "Das Zimmer ist aufregend.",
+      "exampleEn": "The room is exciting.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "aufregend"
+    },
+    {
+      "id": "v-a2-c7-035",
+      "article": "",
+      "word": "romantisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "romantic",
+      "exampleDe": "Es ist romantisch.",
+      "exampleEn": "It is romantic.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "romantisch"
+    },
+    {
+      "id": "v-a2-c7-036",
+      "article": "",
+      "word": "schrecklich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "terrible / scary",
+      "exampleDe": "Das ist sehr schrecklich.",
+      "exampleEn": "That is very terrible / scary.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "schrecklich"
+    },
+    {
+      "id": "v-a2-c7-037",
+      "article": "",
+      "word": "malen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to paint",
+      "exampleDe": "Wir malen heute.",
+      "exampleEn": "We paint today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "malen"
+    },
+    {
+      "id": "v-a2-c7-038",
+      "article": "",
+      "word": "zeichnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to draw",
+      "exampleDe": "Paul und Anna zeichnen oft.",
+      "exampleEn": "Paul and Anna often draw.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "zeichnen"
+    },
+    {
+      "id": "v-a2-c7-039",
+      "article": "",
+      "word": "basteln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to do crafts",
+      "exampleDe": "Wir basteln gut.",
+      "exampleEn": "We do crafts well.",
+      "clozeDe": "Wir ___ gut.",
+      "clozeAnswer": "basteln"
+    },
+    {
+      "id": "v-a2-c7-040",
+      "article": "das",
+      "word": "Blatt",
+      "plural": "die Blätter",
+      "partOfSpeech": "Nomen",
+      "english": "leaf / sheet",
+      "exampleDe": "Ich habe ein Blatt.",
+      "exampleEn": "I have leaf / sheet.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Blatt"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-c7-t1",
+      "tier": "easy",
+      "english": "I think that I have no time.",
+      "acceptedAnswers": [
+        "Ich denke, dass ich keine Zeit habe."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-003",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t2",
+      "tier": "easy",
+      "english": "He believes that I have no time.",
+      "acceptedAnswers": [
+        "Er glaubt, dass ich keine Zeit habe."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c1-001",
+        "v-a1-c5-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t3",
+      "tier": "easy",
+      "english": "I stay here, because I have no time.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil ich keine Zeit habe."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c5-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t4",
+      "tier": "easy",
+      "english": "She is calling, because I have no time.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil ich keine Zeit habe."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t5",
+      "tier": "easy",
+      "english": "I am happy, when I have no time.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn ich keine Zeit habe."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c5-003",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t6",
+      "tier": "easy",
+      "english": "I think that he is sick.",
+      "acceptedAnswers": [
+        "Ich denke, dass er krank ist."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-08-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t7",
+      "tier": "easy",
+      "english": "He believes that he is sick.",
+      "acceptedAnswers": [
+        "Er glaubt, dass er krank ist."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-08-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t8",
+      "tier": "easy",
+      "english": "I stay here, because he is sick.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil er krank ist."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t9",
+      "tier": "easy",
+      "english": "She is calling, because he is sick.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil er krank ist."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t10",
+      "tier": "easy",
+      "english": "I am happy, when he is sick.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn er krank ist."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-002",
+        "v-a1-08-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t11",
+      "tier": "easy",
+      "english": "I think that she is working today.",
+      "acceptedAnswers": [
+        "Ich denke, dass sie heute arbeitet."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t12",
+      "tier": "easy",
+      "english": "He believes that she is working today.",
+      "acceptedAnswers": [
+        "Er glaubt, dass sie heute arbeitet."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t13",
+      "tier": "easy",
+      "english": "I stay here, because she is working today.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil sie heute arbeitet."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t14",
+      "tier": "easy",
+      "english": "She is calling, because she is working today.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil sie heute arbeitet."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c7-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t15",
+      "tier": "easy",
+      "english": "I am happy, when she is working today.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn sie heute arbeitet."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c7-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t16",
+      "tier": "easy",
+      "english": "I think that we live in Berlin.",
+      "acceptedAnswers": [
+        "Ich denke, dass wir in Berlin wohnen."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t17",
+      "tier": "easy",
+      "english": "He believes that we live in Berlin.",
+      "acceptedAnswers": [
+        "Er glaubt, dass wir in Berlin wohnen."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t18",
+      "tier": "easy",
+      "english": "I stay here, because we live in Berlin.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil wir in Berlin wohnen."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t19",
+      "tier": "easy",
+      "english": "She is calling, because we live in Berlin.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil wir in Berlin wohnen."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t20",
+      "tier": "easy",
+      "english": "I am happy, when we live in Berlin.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn wir in Berlin wohnen."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t21",
+      "tier": "easy",
+      "english": "I think that the bus is coming late.",
+      "acceptedAnswers": [
+        "Ich denke, dass der Bus spät kommt."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t22",
+      "tier": "easy",
+      "english": "He believes that the bus is coming late.",
+      "acceptedAnswers": [
+        "Er glaubt, dass der Bus spät kommt."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t23",
+      "tier": "easy",
+      "english": "I stay here, because the bus is coming late.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil der Bus spät kommt."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t24",
+      "tier": "easy",
+      "english": "She is calling, because the bus is coming late.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil der Bus spät kommt."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t25",
+      "tier": "easy",
+      "english": "I am happy, when the bus is coming late.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn der Bus spät kommt."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t26",
+      "tier": "easy",
+      "english": "I think that the exam is hard.",
+      "acceptedAnswers": [
+        "Ich denke, dass die Prüfung schwer ist."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-05-025"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t27",
+      "tier": "easy",
+      "english": "He believes that the exam is hard.",
+      "acceptedAnswers": [
+        "Er glaubt, dass die Prüfung schwer ist."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-05-025"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t28",
+      "tier": "easy",
+      "english": "I stay here, because the exam is hard.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil die Prüfung schwer ist."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t29",
+      "tier": "easy",
+      "english": "She is calling, because the exam is hard.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil die Prüfung schwer ist."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t30",
+      "tier": "easy",
+      "english": "I am happy, when the exam is hard.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn die Prüfung schwer ist."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-a1-05-025"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t31",
+      "tier": "easy",
+      "english": "I think that the food tastes good.",
+      "acceptedAnswers": [
+        "Ich denke, dass das Essen gut schmeckt."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t32",
+      "tier": "easy",
+      "english": "He believes that the food tastes good.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Essen gut schmeckt."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t33",
+      "tier": "easy",
+      "english": "I stay here, because the food tastes good.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil das Essen gut schmeckt."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t34",
+      "tier": "easy",
+      "english": "She is calling, because the food tastes good.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil das Essen gut schmeckt."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t35",
+      "tier": "easy",
+      "english": "I am happy, when the food tastes good.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn das Essen gut schmeckt."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t36",
+      "tier": "easy",
+      "english": "I think that he is learning German.",
+      "acceptedAnswers": [
+        "Ich denke, dass er Deutsch lernt."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-08-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t37",
+      "tier": "easy",
+      "english": "He believes that he is learning German.",
+      "acceptedAnswers": [
+        "Er glaubt, dass er Deutsch lernt."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-08-037",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t38",
+      "tier": "easy",
+      "english": "I stay here, because he is learning German.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil er Deutsch lernt."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t39",
+      "tier": "easy",
+      "english": "She is calling, because he is learning German.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil er Deutsch lernt."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t40",
+      "tier": "easy",
+      "english": "I am happy, when he is learning German.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn er Deutsch lernt."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-002",
+        "v-a1-08-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t41",
+      "tier": "easy",
+      "english": "I think that she stays at home.",
+      "acceptedAnswers": [
+        "Ich denke, dass sie zu Hause bleibt."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c4-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t42",
+      "tier": "easy",
+      "english": "He believes that she stays at home.",
+      "acceptedAnswers": [
+        "Er glaubt, dass sie zu Hause bleibt."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c4-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t43",
+      "tier": "easy",
+      "english": "I stay here, because she stays at home.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil sie zu Hause bleibt."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t44",
+      "tier": "easy",
+      "english": "She is calling, because she stays at home.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil sie zu Hause bleibt."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c4-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t45",
+      "tier": "easy",
+      "english": "I am happy, when she stays at home.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn sie zu Hause bleibt."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c4-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t46",
+      "tier": "easy",
+      "english": "I think that they arrive tomorrow.",
+      "acceptedAnswers": [
+        "Ich denke, dass sie morgen ankommen."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-018"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t47",
+      "tier": "easy",
+      "english": "He believes that they arrive tomorrow.",
+      "acceptedAnswers": [
+        "Er glaubt, dass sie morgen ankommen."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-018"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t48",
+      "tier": "easy",
+      "english": "I stay here, because they arrive tomorrow.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil sie morgen ankommen."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t49",
+      "tier": "easy",
+      "english": "She is calling, because they arrive tomorrow.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil sie morgen ankommen."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c7-018"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t50",
+      "tier": "easy",
+      "english": "I am happy, when they arrive tomorrow.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn sie morgen ankommen."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c7-018"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t51",
+      "tier": "easy",
+      "english": "I think that we have to wait.",
+      "acceptedAnswers": [
+        "Ich denke, dass wir warten müssen."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t52",
+      "tier": "easy",
+      "english": "He believes that we have to wait.",
+      "acceptedAnswers": [
+        "Er glaubt, dass wir warten müssen."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t53",
+      "tier": "easy",
+      "english": "I stay here, because we have to wait.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil wir warten müssen."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t54",
+      "tier": "easy",
+      "english": "She is calling, because we have to wait.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil wir warten müssen."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t55",
+      "tier": "easy",
+      "english": "I am happy, when we have to wait.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn wir warten müssen."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t56",
+      "tier": "easy",
+      "english": "I think that he wants to come along.",
+      "acceptedAnswers": [
+        "Ich denke, dass er mitkommen will."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-c4-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t57",
+      "tier": "easy",
+      "english": "He believes that he wants to come along.",
+      "acceptedAnswers": [
+        "Er glaubt, dass er mitkommen will."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c4-024",
+        "v-a1-c3-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t58",
+      "tier": "easy",
+      "english": "I stay here, because he wants to come along.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil er mitkommen will."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t59",
+      "tier": "easy",
+      "english": "She is calling, because he wants to come along.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil er mitkommen will."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t60",
+      "tier": "easy",
+      "english": "I am happy, when he wants to come along.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn er mitkommen will."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-002",
+        "v-a1-c4-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t61",
+      "tier": "easy",
+      "english": "I think that she can help us.",
+      "acceptedAnswers": [
+        "Ich denke, dass sie uns helfen kann."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t62",
+      "tier": "easy",
+      "english": "He believes that she can help us.",
+      "acceptedAnswers": [
+        "Er glaubt, dass sie uns helfen kann."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t63",
+      "tier": "easy",
+      "english": "I stay here, because she can help us.",
+      "acceptedAnswers": [
+        "Ich bleibe hier, weil sie uns helfen kann."
+      ],
+      "grammarHint": "'weil' (because) pushes the verb to the end.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-024",
+        "v-a1-c6-023",
+        "v-a2-c7-002",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t64",
+      "tier": "easy",
+      "english": "She is calling, because she can help us.",
+      "acceptedAnswers": [
+        "Sie ruft an, weil sie uns helfen kann."
+      ],
+      "grammarHint": "Notice separable/modal verbs go to the end after 'weil'.",
+      "keyGrammarPoint": "weil + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c4-004",
+        "v-a1-c1-044",
+        "v-a2-c7-002",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t65",
+      "tier": "easy",
+      "english": "I am happy, when she can help us.",
+      "acceptedAnswers": [
+        "Ich freue mich, wenn sie uns helfen kann."
+      ],
+      "grammarHint": "'wenn' triggers verb-final order.",
+      "keyGrammarPoint": "wenn + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-06-025",
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t66",
+      "tier": "easy",
+      "english": "I think that the hotel is closed.",
+      "acceptedAnswers": [
+        "Ich denke, dass das Hotel geschlossen ist."
+      ],
+      "grammarHint": "Subordinate 'dass' pushes the conjugated verb to the very end!",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t67",
+      "tier": "easy",
+      "english": "He believes that the hotel is closed.",
+      "acceptedAnswers": [
+        "Er glaubt, dass das Hotel geschlossen ist."
+      ],
+      "grammarHint": "'dass' clause: verb goes to the end.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c3-011",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t68",
+      "tier": "intermediate",
+      "english": "I do not know where Paul lives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo Paul wohnt."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t69",
+      "tier": "intermediate",
+      "english": "Can you tell me where Paul lives? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo Paul wohnt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t70",
+      "tier": "intermediate",
+      "english": "I do not know where Anna works.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo Anna arbeitet."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t71",
+      "tier": "intermediate",
+      "english": "Can you tell me where Anna works? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo Anna arbeitet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t72",
+      "tier": "intermediate",
+      "english": "I do not know where Lukas is waiting.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo Lukas wartet."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t73",
+      "tier": "intermediate",
+      "english": "Can you tell me where Lukas is waiting? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo Lukas wartet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t74",
+      "tier": "intermediate",
+      "english": "I do not know where the train arrives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo der Zug ankommt."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t75",
+      "tier": "intermediate",
+      "english": "Can you tell me where the train arrives? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo der Zug ankommt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t76",
+      "tier": "intermediate",
+      "english": "I do not know where the course begins.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo der Kurs beginnt."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t77",
+      "tier": "intermediate",
+      "english": "Can you tell me where the course begins? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo der Kurs beginnt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t78",
+      "tier": "intermediate",
+      "english": "I do not know where Lisa is flying.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo Lisa fliegt."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c4-007"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t79",
+      "tier": "intermediate",
+      "english": "Can you tell me where Lisa is flying? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo Lisa fliegt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t80",
+      "tier": "intermediate",
+      "english": "I do not know where we are meeting.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo wir uns treffen."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t81",
+      "tier": "intermediate",
+      "english": "Can you tell me where we are meeting? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo wir uns treffen?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t82",
+      "tier": "intermediate",
+      "english": "I do not know where the shop opens.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo das Geschäft aufmacht."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t83",
+      "tier": "intermediate",
+      "english": "Can you tell me where the shop opens? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo das Geschäft aufmacht?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t84",
+      "tier": "intermediate",
+      "english": "I do not know where Tom sleeps.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo Tom schläft."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t85",
+      "tier": "intermediate",
+      "english": "Can you tell me where Tom sleeps? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo Tom schläft?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t86",
+      "tier": "intermediate",
+      "english": "I do not know where they are studying.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wo sie lernen."
+      ],
+      "grammarHint": "Indirect question with 'wo' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wo",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-010",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t87",
+      "tier": "intermediate",
+      "english": "Can you tell me where they are studying? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wo sie lernen?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wo",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-010"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t88",
+      "tier": "intermediate",
+      "english": "I do not know when Paul lives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann Paul wohnt."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t89",
+      "tier": "intermediate",
+      "english": "Can you tell me when Paul lives? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann Paul wohnt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t90",
+      "tier": "intermediate",
+      "english": "I do not know when Anna works.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann Anna arbeitet."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t91",
+      "tier": "intermediate",
+      "english": "Can you tell me when Anna works? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann Anna arbeitet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t92",
+      "tier": "intermediate",
+      "english": "I do not know when Lukas is waiting.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann Lukas wartet."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t93",
+      "tier": "intermediate",
+      "english": "Can you tell me when Lukas is waiting? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann Lukas wartet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t94",
+      "tier": "intermediate",
+      "english": "I do not know when the train arrives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann der Zug ankommt."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t95",
+      "tier": "intermediate",
+      "english": "Can you tell me when the train arrives? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann der Zug ankommt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t96",
+      "tier": "intermediate",
+      "english": "I do not know when the course begins.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann der Kurs beginnt."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t97",
+      "tier": "intermediate",
+      "english": "Can you tell me when the course begins? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann der Kurs beginnt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t98",
+      "tier": "intermediate",
+      "english": "I do not know when Lisa is flying.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann Lisa fliegt."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c4-007"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t99",
+      "tier": "intermediate",
+      "english": "Can you tell me when Lisa is flying? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann Lisa fliegt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t100",
+      "tier": "intermediate",
+      "english": "I do not know when we are meeting.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann wir uns treffen."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t101",
+      "tier": "intermediate",
+      "english": "Can you tell me when we are meeting? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann wir uns treffen?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t102",
+      "tier": "intermediate",
+      "english": "I do not know when the shop opens.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann das Geschäft aufmacht."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t103",
+      "tier": "intermediate",
+      "english": "Can you tell me when the shop opens? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann das Geschäft aufmacht?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t104",
+      "tier": "intermediate",
+      "english": "I do not know when Tom sleeps.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann Tom schläft."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t105",
+      "tier": "intermediate",
+      "english": "Can you tell me when Tom sleeps? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann Tom schläft?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t106",
+      "tier": "intermediate",
+      "english": "I do not know when they are studying.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wann sie lernen."
+      ],
+      "grammarHint": "Indirect question with 'wann' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wann",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-013",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t107",
+      "tier": "intermediate",
+      "english": "Can you tell me when they are studying? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wann sie lernen?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wann",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-013"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t108",
+      "tier": "intermediate",
+      "english": "I do not know why Paul lives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum Paul wohnt."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t109",
+      "tier": "intermediate",
+      "english": "Can you tell me why Paul lives? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum Paul wohnt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t110",
+      "tier": "intermediate",
+      "english": "I do not know why Anna works.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum Anna arbeitet."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t111",
+      "tier": "intermediate",
+      "english": "Can you tell me why Anna works? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum Anna arbeitet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t112",
+      "tier": "intermediate",
+      "english": "I do not know why Lukas is waiting.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum Lukas wartet."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t113",
+      "tier": "intermediate",
+      "english": "Can you tell me why Lukas is waiting? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum Lukas wartet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t114",
+      "tier": "intermediate",
+      "english": "I do not know why the train arrives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum der Zug ankommt."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t115",
+      "tier": "intermediate",
+      "english": "Can you tell me why the train arrives? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum der Zug ankommt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t116",
+      "tier": "intermediate",
+      "english": "I do not know why the course begins.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum der Kurs beginnt."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t117",
+      "tier": "intermediate",
+      "english": "Can you tell me why the course begins? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum der Kurs beginnt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t118",
+      "tier": "intermediate",
+      "english": "I do not know why Lisa is flying.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum Lisa fliegt."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c4-007"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t119",
+      "tier": "intermediate",
+      "english": "Can you tell me why Lisa is flying? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum Lisa fliegt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t120",
+      "tier": "intermediate",
+      "english": "I do not know why we are meeting.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum wir uns treffen."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t121",
+      "tier": "intermediate",
+      "english": "Can you tell me why we are meeting? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum wir uns treffen?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t122",
+      "tier": "intermediate",
+      "english": "I do not know why the shop opens.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum das Geschäft aufmacht."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t123",
+      "tier": "intermediate",
+      "english": "Can you tell me why the shop opens? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum das Geschäft aufmacht?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t124",
+      "tier": "intermediate",
+      "english": "I do not know why Tom sleeps.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum Tom schläft."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t125",
+      "tier": "intermediate",
+      "english": "Can you tell me why Tom sleeps? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum Tom schläft?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t126",
+      "tier": "intermediate",
+      "english": "I do not know why they are studying.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, warum sie lernen."
+      ],
+      "grammarHint": "Indirect question with 'warum' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: warum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-014",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t127",
+      "tier": "intermediate",
+      "english": "Can you tell me why they are studying? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, warum sie lernen?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + warum",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t128",
+      "tier": "intermediate",
+      "english": "I do not know how Paul lives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wie Paul wohnt."
+      ],
+      "grammarHint": "Indirect question with 'wie' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wie",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-015",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t129",
+      "tier": "intermediate",
+      "english": "Can you tell me how Paul lives? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wie Paul wohnt?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t130",
+      "tier": "intermediate",
+      "english": "I do not know how Anna works.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wie Anna arbeitet."
+      ],
+      "grammarHint": "Indirect question with 'wie' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wie",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-015",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t131",
+      "tier": "intermediate",
+      "english": "Can you tell me how Anna works? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wie Anna arbeitet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t132",
+      "tier": "intermediate",
+      "english": "I do not know how Lukas is waiting.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wie Lukas wartet."
+      ],
+      "grammarHint": "Indirect question with 'wie' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wie",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-015",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t133",
+      "tier": "intermediate",
+      "english": "Can you tell me how Lukas is waiting? (formal)",
+      "acceptedAnswers": [
+        "Können Sie mir sagen, wie Lukas wartet?"
+      ],
+      "grammarHint": "Polite matrix + indirect W-question.",
+      "keyGrammarPoint": "Polite + wie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-003",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t134",
+      "tier": "intermediate",
+      "english": "I do not know how the train arrives.",
+      "acceptedAnswers": [
+        "Ich weiß nicht, wie der Zug ankommt."
+      ],
+      "grammarHint": "Indirect question with 'wie' sends the finite verb to the end.",
+      "keyGrammarPoint": "Indirect: wie",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-015",
+        "v-a1-c5-004",
+        "v-a1-c7-015",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t135",
+      "tier": "hard",
+      "english": "Because I have no time, I am staying at home today.",
+      "acceptedAnswers": [
+        "Weil ich keine Zeit habe, bleibe ich heute zu Hause."
+      ],
+      "grammarHint": "When the 'weil'-clause comes FIRST, the main clause starts IMMEDIATELY with its verb ('bleibe ich')!",
+      "keyGrammarPoint": "Subordinate first -> Verb-Verb rule",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-001",
+        "v-a1-c5-003",
+        "v-a1-c6-040",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t136",
+      "tier": "hard",
+      "english": "If it is cold tomorrow, we will go to the cinema.",
+      "acceptedAnswers": [
+        "Wenn es morgen kalt ist, gehen wir ins Kino."
+      ],
+      "grammarHint": "'wenn'-clause in position 1 -> main verb 'gehen' follows the comma!",
+      "keyGrammarPoint": "Wenn-clause first",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-004",
+        "v-a1-c7-018",
+        "v-a2-c3-036",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t137",
+      "tier": "hard",
+      "english": "That he really lied is terrible.",
+      "acceptedAnswers": [
+        "Dass er wirklich gelogen hat, ist schlimm."
+      ],
+      "grammarHint": "'dass'-clause as subject at the start.",
+      "keyGrammarPoint": "dass-clause first",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a2-c7-014",
+        "v-a2-c7-029",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t138",
+      "tier": "hard",
+      "english": "Whether—no, where she is staying is not certain.",
+      "acceptedAnswers": [
+        "Wo sie bleibt, ist nicht sicher."
+      ],
+      "grammarHint": "W-clause as subject at the start.",
+      "keyGrammarPoint": "W-clause first",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-003",
+        "v-a1-c2-024",
+        "v-a1-c1-037",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t139",
+      "tier": "hard",
+      "english": "I think the situation is difficult, so we must check everything.",
+      "acceptedAnswers": [
+        "Ich meine, die Situation ist schwierig, deshalb müssen wir alles prüfen."
+      ],
+      "grammarHint": "Main clause + 'deshalb' V2.",
+      "keyGrammarPoint": "Situation + prüfen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c5-007",
+        "v-a1-c5-001",
+        "v-a2-c7-027",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t140",
+      "tier": "hard",
+      "english": "It does not matter to me what he thinks, I have a better idea.",
+      "acceptedAnswers": [
+        "Es ist mir egal, was er denkt, ich habe eine bessere Idee."
+      ],
+      "grammarHint": "'egal' + indirect W-question.",
+      "keyGrammarPoint": "egal + was",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c1-001",
+        "v-a2-c7-009",
+        "v-a1-c7-008"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t141",
+      "tier": "hard",
+      "english": "We must definitely talk about it, otherwise there will be a problem.",
+      "acceptedAnswers": [
+        "Wir müssen unbedingt darüber reden, sonst gibt es ein Problem."
+      ],
+      "grammarHint": "'unbedingt' + 'sonst' V2.",
+      "keyGrammarPoint": "unbedingt + sonst",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a2-c7-012",
+        "v-a2-c2-027",
+        "v-a2-c1-028"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t142",
+      "tier": "hard",
+      "english": "Because I have no time, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil ich keine Zeit habe, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-001",
+        "v-a1-c5-003",
+        "v-a1-c6-040",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t143",
+      "tier": "hard",
+      "english": "If I have no time, we must wait.",
+      "acceptedAnswers": [
+        "Wenn ich keine Zeit habe, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-003",
+        "v-a1-c6-040",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t144",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that I have no time.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass ich keine Zeit habe."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t145",
+      "tier": "hard",
+      "english": "Paul thinks that I have no time, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass ich keine Zeit habe, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-001",
+        "v-a1-c5-003",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t146",
+      "tier": "hard",
+      "english": "That I have no time is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass ich keine Zeit habe, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-001",
+        "v-a1-c5-003",
+        "v-a1-c6-040",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t147",
+      "tier": "hard",
+      "english": "Because he is sick, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil er krank ist, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-002",
+        "v-a1-08-001",
+        "v-a1-c1-037",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t148",
+      "tier": "hard",
+      "english": "If he is sick, we must wait.",
+      "acceptedAnswers": [
+        "Wenn er krank ist, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-002",
+        "v-a1-08-001",
+        "v-a1-c1-037",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t149",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that he is sick.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass er krank ist."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t150",
+      "tier": "hard",
+      "english": "Paul thinks that he is sick, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass er krank ist, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-08-001",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t151",
+      "tier": "hard",
+      "english": "That he is sick is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass er krank ist, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-08-001",
+        "v-a1-c1-037",
+        "v-a2-c7-014"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t152",
+      "tier": "hard",
+      "english": "Because she is working today, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil sie heute arbeitet, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-003",
+        "v-a1-c7-017",
+        "v-a1-c2-019",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t153",
+      "tier": "hard",
+      "english": "If she is working today, we must wait.",
+      "acceptedAnswers": [
+        "Wenn sie heute arbeitet, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c7-017",
+        "v-a1-c2-019",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t154",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that she is working today.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass sie heute arbeitet."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t155",
+      "tier": "hard",
+      "english": "Paul thinks that she is working today, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass sie heute arbeitet, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-017",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t156",
+      "tier": "hard",
+      "english": "That she is working today is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass sie heute arbeitet, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-017",
+        "v-a1-c2-019",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t157",
+      "tier": "hard",
+      "english": "Because we live in Berlin, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil wir in Berlin wohnen, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t158",
+      "tier": "hard",
+      "english": "If we live in Berlin, we must wait.",
+      "acceptedAnswers": [
+        "Wenn wir in Berlin wohnen, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t159",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that we live in Berlin.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass wir in Berlin wohnen."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t160",
+      "tier": "hard",
+      "english": "Paul thinks that we live in Berlin, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass wir in Berlin wohnen, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t161",
+      "tier": "hard",
+      "english": "That we live in Berlin is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass wir in Berlin wohnen, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c2-017",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t162",
+      "tier": "hard",
+      "english": "Because the bus is coming late, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil der Bus spät kommt, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-07-032",
+        "v-a1-c6-043",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t163",
+      "tier": "hard",
+      "english": "If the bus is coming late, we must wait.",
+      "acceptedAnswers": [
+        "Wenn der Bus spät kommt, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-a1-07-032",
+        "v-a1-c6-043",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t164",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that the bus is coming late.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass der Bus spät kommt."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t165",
+      "tier": "hard",
+      "english": "Paul thinks that the bus is coming late, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass der Bus spät kommt, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-032",
+        "v-a1-c6-043"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t166",
+      "tier": "hard",
+      "english": "That the bus is coming late is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass der Bus spät kommt, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-07-032",
+        "v-a1-c6-043",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t167",
+      "tier": "hard",
+      "english": "Because the exam is hard, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil die Prüfung schwer ist, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c8-022",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t168",
+      "tier": "hard",
+      "english": "If the exam is hard, we must wait.",
+      "acceptedAnswers": [
+        "Wenn die Prüfung schwer ist, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c8-022",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t169",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that the exam is hard.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass die Prüfung schwer ist."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t170",
+      "tier": "hard",
+      "english": "Paul thinks that the exam is hard, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass die Prüfung schwer ist, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c8-022"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t171",
+      "tier": "hard",
+      "english": "That the exam is hard is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass die Prüfung schwer ist, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c8-022",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t172",
+      "tier": "hard",
+      "english": "Because the food tastes good, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil das Essen gut schmeckt, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-09-043"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t173",
+      "tier": "hard",
+      "english": "If the food tastes good, we must wait.",
+      "acceptedAnswers": [
+        "Wenn das Essen gut schmeckt, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-09-043"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t174",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that the food tastes good.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass das Essen gut schmeckt."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t175",
+      "tier": "hard",
+      "english": "Paul thinks that the food tastes good, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass das Essen gut schmeckt, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-c2-005",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t176",
+      "tier": "hard",
+      "english": "That the food tastes good is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass das Essen gut schmeckt, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c5-001",
+        "v-a1-c2-005",
+        "v-a1-c1-031",
+        "v-a1-09-043"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t177",
+      "tier": "hard",
+      "english": "Because he is learning German, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil er Deutsch lernt, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-002",
+        "v-a1-08-037",
+        "v-a1-c2-018",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t178",
+      "tier": "hard",
+      "english": "If he is learning German, we must wait.",
+      "acceptedAnswers": [
+        "Wenn er Deutsch lernt, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-002",
+        "v-a1-08-037",
+        "v-a1-c2-018",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t179",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that he is learning German.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass er Deutsch lernt."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t180",
+      "tier": "hard",
+      "english": "Paul thinks that he is learning German, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass er Deutsch lernt, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-08-037",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t181",
+      "tier": "hard",
+      "english": "That he is learning German is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass er Deutsch lernt, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-08-037",
+        "v-a1-c2-018",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t182",
+      "tier": "hard",
+      "english": "Because she stays at home, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil sie zu Hause bleibt, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-003",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t183",
+      "tier": "hard",
+      "english": "If she stays at home, we must wait.",
+      "acceptedAnswers": [
+        "Wenn sie zu Hause bleibt, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t184",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that she stays at home.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass sie zu Hause bleibt."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t185",
+      "tier": "hard",
+      "english": "Paul thinks that she stays at home, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass sie zu Hause bleibt, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c4-037",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t186",
+      "tier": "hard",
+      "english": "That she stays at home is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass sie zu Hause bleibt, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c4-037",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t187",
+      "tier": "hard",
+      "english": "Because they arrive tomorrow, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil sie morgen ankommen, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-003",
+        "v-a1-c7-018",
+        "v-a1-c4-005",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t188",
+      "tier": "hard",
+      "english": "If they arrive tomorrow, we must wait.",
+      "acceptedAnswers": [
+        "Wenn sie morgen ankommen, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c7-018",
+        "v-a1-c4-005",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t189",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that they arrive tomorrow.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass sie morgen ankommen."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t190",
+      "tier": "hard",
+      "english": "Paul thinks that they arrive tomorrow, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass sie morgen ankommen, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-018",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t191",
+      "tier": "hard",
+      "english": "That they arrive tomorrow is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass sie morgen ankommen, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-003",
+        "v-a1-c7-018",
+        "v-a1-c4-005",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t192",
+      "tier": "hard",
+      "english": "Because we have to wait, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil wir warten müssen, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-005",
+        "v-a1-c3-031",
+        "v-a1-c3-002",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t193",
+      "tier": "hard",
+      "english": "If we have to wait, we must wait.",
+      "acceptedAnswers": [
+        "Wenn wir warten müssen, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c3-031",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t194",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that we have to wait.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass wir warten müssen."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t195",
+      "tier": "hard",
+      "english": "Paul thinks that we have to wait, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass wir warten müssen, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c3-031",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t196",
+      "tier": "hard",
+      "english": "That we have to wait is really a problem, moreover we have little time.",
+      "acceptedAnswers": [
+        "Dass wir warten müssen, ist wirklich ein Problem, außerdem haben wir wenig Zeit."
+      ],
+      "grammarHint": "'dass'-clause as subject + 'außerdem' V2.",
+      "keyGrammarPoint": "dass-first + außerdem",
+      "requiredVocabIds": [
+        "v-a2-c7-001",
+        "v-a1-c1-005",
+        "v-a1-c3-031",
+        "v-a1-c3-002",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t197",
+      "tier": "hard",
+      "english": "Because he wants to come along, I am staying here today.",
+      "acceptedAnswers": [
+        "Weil er mitkommen will, bleibe ich heute hier."
+      ],
+      "grammarHint": "Subordinate clause occupies pos 1 -> main verb 'bleibe' comes right after the comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (weil)",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c1-002",
+        "v-a1-c4-024",
+        "v-a1-c3-003",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t198",
+      "tier": "hard",
+      "english": "If he wants to come along, we must wait.",
+      "acceptedAnswers": [
+        "Wenn er mitkommen will, müssen wir warten."
+      ],
+      "grammarHint": "Subordinate 'wenn'-clause first -> modal verb 'müssen' right after comma.",
+      "keyGrammarPoint": "Verb-comma-Verb (wenn)",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-002",
+        "v-a1-c4-024",
+        "v-a1-c3-003",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t199",
+      "tier": "hard",
+      "english": "Honestly, it is a pity that he wants to come along.",
+      "acceptedAnswers": [
+        "Es ist wirklich schade, dass er mitkommen will."
+      ],
+      "grammarHint": "Expressing opinion with 'wirklich schade, dass...'.",
+      "keyGrammarPoint": "dass + verb at end",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a2-c7-014",
+        "v-a2-c7-018",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-c7-t200",
+      "tier": "hard",
+      "english": "Paul thinks that he wants to come along, and Anna asks why it is true.",
+      "acceptedAnswers": [
+        "Paul denkt, dass er mitkommen will, und Anna fragt, warum es wahr ist."
+      ],
+      "grammarHint": "Combine 'dass' and indirect 'warum'.",
+      "keyGrammarPoint": "dass + warum",
+      "requiredVocabIds": [
+        "v-a2-c7-022",
+        "v-a2-c7-001",
+        "v-a1-c1-002",
+        "v-a1-c4-024",
+        "v-a1-c3-003"
+      ],
+      "requiredConcepts": [
+        "a1-c7",
+        "a2-c4",
+        "a2-c7"
+      ]
+    }
+  ]
+}

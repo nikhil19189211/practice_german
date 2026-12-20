@@ -1,0 +1,3576 @@
+{
+  "id": "b1-03",
+  "level": "B1",
+  "kind": "topic",
+  "order": 11,
+  "titleDe": "Medien, Digitalisierung & Technik",
+  "titleEn": "Media, Digital Life & Tech",
+  "description": "Social media habits, screen time, online privacy, and news literacy.",
+  "goetheFocus": "Infinitive clauses with 'zu' & opinion verbs ('meinen/bezweifeln')",
+  "vocab": [
+    {
+      "id": "v-b1-03-001",
+      "article": "die",
+      "word": "Medien",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "the media",
+      "exampleDe": "Die Medien berichten heute.",
+      "exampleEn": "The media are reporting today.",
+      "clozeDe": "Die ___ berichten heute.",
+      "clozeAnswer": "Medien"
+    },
+    {
+      "id": "v-b1-03-002",
+      "article": "die",
+      "word": "Presse",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "the press",
+      "exampleDe": "Wir sprechen über die Presse.",
+      "exampleEn": "We are talking about the the press.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Presse"
+    },
+    {
+      "id": "v-b1-03-003",
+      "article": "die",
+      "word": "Kommunikation",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "communication",
+      "exampleDe": "Paul findet die Kommunikation gut.",
+      "exampleEn": "Paul thinks the communication is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Kommunikation"
+    },
+    {
+      "id": "v-b1-03-004",
+      "article": "das",
+      "word": "Smartphone",
+      "plural": "die Smartphones",
+      "partOfSpeech": "Nomen",
+      "english": "smartphone",
+      "exampleDe": "Ich habe ein Smartphone.",
+      "exampleEn": "I have smartphone.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Smartphone"
+    },
+    {
+      "id": "v-b1-03-005",
+      "article": "der",
+      "word": "Bildschirm",
+      "plural": "die Bildschirme",
+      "partOfSpeech": "Nomen",
+      "english": "screen / monitor",
+      "exampleDe": "Der Bildschirm ist sehr wichtig.",
+      "exampleEn": "The screen / monitor is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Bildschirm"
+    },
+    {
+      "id": "v-b1-03-006",
+      "article": "der",
+      "word": "Monitor",
+      "plural": "die Monitore",
+      "partOfSpeech": "Nomen",
+      "english": "computer monitor",
+      "exampleDe": "Wir sprechen über den Monitor.",
+      "exampleEn": "We are talking about the computer monitor.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Monitor"
+    },
+    {
+      "id": "v-b1-03-007",
+      "article": "die",
+      "word": "Tastatur",
+      "plural": "die Tastaturen",
+      "partOfSpeech": "Nomen",
+      "english": "keyboard",
+      "exampleDe": "Paul findet die Tastatur gut.",
+      "exampleEn": "Paul thinks the keyboard is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Tastatur"
+    },
+    {
+      "id": "v-b1-03-008",
+      "article": "die",
+      "word": "Taste",
+      "plural": "die Tasten",
+      "partOfSpeech": "Nomen",
+      "english": "key / button",
+      "exampleDe": "Ich habe eine Taste.",
+      "exampleEn": "I have key / button.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Taste"
+    },
+    {
+      "id": "v-b1-03-009",
+      "article": "das",
+      "word": "Laufwerk",
+      "plural": "die Laufwerke",
+      "partOfSpeech": "Nomen",
+      "english": "disk drive",
+      "exampleDe": "Das Laufwerk ist sehr wichtig.",
+      "exampleEn": "The disk drive is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Laufwerk"
+    },
+    {
+      "id": "v-b1-03-010",
+      "article": "die",
+      "word": "Festplatte",
+      "plural": "die Festplatten",
+      "partOfSpeech": "Nomen",
+      "english": "hard drive",
+      "exampleDe": "Wir sprechen über die Festplatte.",
+      "exampleEn": "We are talking about the hard drive.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Festplatte"
+    },
+    {
+      "id": "v-b1-03-011",
+      "article": "der",
+      "word": "Chip",
+      "plural": "die Chips",
+      "partOfSpeech": "Nomen",
+      "english": "microchip / chip",
+      "exampleDe": "Paul findet den Chip gut.",
+      "exampleEn": "Paul thinks the microchip / chip is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Chip"
+    },
+    {
+      "id": "v-b1-03-012",
+      "article": "die",
+      "word": "Software",
+      "plural": "die Softwares",
+      "partOfSpeech": "Nomen",
+      "english": "software",
+      "exampleDe": "Ich habe eine Software.",
+      "exampleEn": "I have software.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Software"
+    },
+    {
+      "id": "v-b1-03-013",
+      "article": "die",
+      "word": "Plattform",
+      "plural": "die Plattformen",
+      "partOfSpeech": "Nomen",
+      "english": "platform",
+      "exampleDe": "Die Plattform ist sehr wichtig.",
+      "exampleEn": "The platform is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Plattform"
+    },
+    {
+      "id": "v-b1-03-014",
+      "article": "das",
+      "word": "Forum",
+      "plural": "die Foren",
+      "partOfSpeech": "Nomen",
+      "english": "forum",
+      "exampleDe": "Wir sprechen über das Forum.",
+      "exampleEn": "We are talking about the forum.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Forum"
+    },
+    {
+      "id": "v-b1-03-015",
+      "article": "der",
+      "word": "Chat",
+      "plural": "die Chats",
+      "partOfSpeech": "Nomen",
+      "english": "chat / chatroom",
+      "exampleDe": "Paul findet den Chat gut.",
+      "exampleEn": "Paul thinks the chat / chatroom is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Chat"
+    },
+    {
+      "id": "v-b1-03-016",
+      "article": "der",
+      "word": "User",
+      "plural": "die User",
+      "partOfSpeech": "Nomen",
+      "english": "user",
+      "exampleDe": "Ich habe einen User.",
+      "exampleEn": "I have user.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "User"
+    },
+    {
+      "id": "v-b1-03-017",
+      "article": "das",
+      "word": "Netz",
+      "plural": "die Netze",
+      "partOfSpeech": "Nomen",
+      "english": "net / web",
+      "exampleDe": "Das Netz ist sehr wichtig.",
+      "exampleEn": "The net / web is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Netz"
+    },
+    {
+      "id": "v-b1-03-018",
+      "article": "das",
+      "word": "Netzwerk",
+      "plural": "die Netzwerke",
+      "partOfSpeech": "Nomen",
+      "english": "network",
+      "exampleDe": "Wir sprechen über das Netzwerk.",
+      "exampleEn": "We are talking about the network.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Netzwerk"
+    },
+    {
+      "id": "v-b1-03-019",
+      "article": "der",
+      "word": "Rechner",
+      "plural": "die Rechner",
+      "partOfSpeech": "Nomen",
+      "english": "computer / calculator",
+      "exampleDe": "Paul findet den Rechner gut.",
+      "exampleEn": "Paul thinks the computer / calculator is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Rechner"
+    },
+    {
+      "id": "v-b1-03-020",
+      "article": "der",
+      "word": "Kopierer",
+      "plural": "die Kopierer",
+      "partOfSpeech": "Nomen",
+      "english": "photocopier",
+      "exampleDe": "Ich habe einen Kopierer.",
+      "exampleEn": "I have photocopier.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Kopierer"
+    },
+    {
+      "id": "v-b1-03-021",
+      "article": "",
+      "word": "kopieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to copy",
+      "exampleDe": "Ich kopiere gern.",
+      "exampleEn": "I like to copy.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "kopiere"
+    },
+    {
+      "id": "v-b1-03-022",
+      "article": "die",
+      "word": "Kopie",
+      "plural": "die Kopien",
+      "partOfSpeech": "Nomen",
+      "english": "copy",
+      "exampleDe": "Wir sprechen über die Kopie.",
+      "exampleEn": "We are talking about the copy.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Kopie"
+    },
+    {
+      "id": "v-b1-03-023",
+      "article": "die",
+      "word": "Daten",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "data",
+      "exampleDe": "Wir speichern alle Daten.",
+      "exampleEn": "We save all the data.",
+      "clozeDe": "Wir speichern alle ___.",
+      "clozeAnswer": "Daten"
+    },
+    {
+      "id": "v-b1-03-024",
+      "article": "der",
+      "word": "Virus",
+      "plural": "die Viren",
+      "partOfSpeech": "Nomen",
+      "english": "virus",
+      "exampleDe": "Ich habe einen Virus.",
+      "exampleEn": "I have virus.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Virus"
+    },
+    {
+      "id": "v-b1-03-025",
+      "article": "",
+      "word": "installieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to install",
+      "exampleDe": "Wir installieren heute.",
+      "exampleEn": "We install today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "installieren"
+    },
+    {
+      "id": "v-b1-03-026",
+      "article": "",
+      "word": "sichern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to back up / secure",
+      "exampleDe": "Paul und Anna sichern oft.",
+      "exampleEn": "Paul and Anna often back up / secure.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "sichern"
+    },
+    {
+      "id": "v-b1-03-027",
+      "article": "",
+      "word": "checken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to check",
+      "exampleDe": "Ich checke gern.",
+      "exampleEn": "I like to check.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "checke"
+    },
+    {
+      "id": "v-b1-03-028",
+      "article": "",
+      "word": "googeln",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to google",
+      "exampleDe": "Wir googeln heute.",
+      "exampleEn": "We google today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "googeln"
+    },
+    {
+      "id": "v-b1-03-029",
+      "article": "",
+      "word": "bloggen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to blog",
+      "exampleDe": "Paul und Anna bloggen oft.",
+      "exampleEn": "Paul and Anna often blog.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "bloggen"
+    },
+    {
+      "id": "v-b1-03-030",
+      "article": "",
+      "word": "twittern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to tweet",
+      "exampleDe": "Ich twittere gern.",
+      "exampleEn": "I like to tweet.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "twittere"
+    },
+    {
+      "id": "v-b1-03-031",
+      "article": "",
+      "word": "mailen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to email",
+      "exampleDe": "Wir mailen heute.",
+      "exampleEn": "We email today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "mailen"
+    },
+    {
+      "id": "v-b1-03-032",
+      "article": "",
+      "word": "faxen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fax",
+      "exampleDe": "Paul und Anna faxen oft.",
+      "exampleEn": "Paul and Anna often fax.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "faxen"
+    },
+    {
+      "id": "v-b1-03-033",
+      "article": "",
+      "word": "tippen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to type / tap",
+      "exampleDe": "Ich tippe gern.",
+      "exampleEn": "I like to type / tap.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "tippe"
+    },
+    {
+      "id": "v-b1-03-034",
+      "article": "der",
+      "word": "Klick",
+      "plural": "die Klicks",
+      "partOfSpeech": "Nomen",
+      "english": "click",
+      "exampleDe": "Wir sprechen über den Klick.",
+      "exampleEn": "We are talking about the click.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Klick"
+    },
+    {
+      "id": "v-b1-03-035",
+      "article": "",
+      "word": "klicken",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to click",
+      "exampleDe": "Paul und Anna klicken oft.",
+      "exampleEn": "Paul and Anna often click.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "klicken"
+    },
+    {
+      "id": "v-b1-03-036",
+      "article": "",
+      "word": "einfügen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to insert / paste",
+      "exampleDe": "Ich füge heute ein.",
+      "exampleEn": "I insert / paste today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "füge"
+    },
+    {
+      "id": "v-b1-03-037",
+      "article": "",
+      "word": "hochladen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to upload",
+      "exampleDe": "Wir hochladen heute.",
+      "exampleEn": "We upload today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "hochladen"
+    },
+    {
+      "id": "v-b1-03-038",
+      "article": "",
+      "word": "herunterfahren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to shut down",
+      "exampleDe": "Ich fahre heute herunter.",
+      "exampleEn": "I shut down today.",
+      "clozeDe": "Ich ___ heute herunter.",
+      "clozeAnswer": "fahre"
+    },
+    {
+      "id": "v-b1-03-039",
+      "article": "",
+      "word": "anschließen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to connect / plug in",
+      "exampleDe": "Ich schließe heute an.",
+      "exampleEn": "I connect / plug in today.",
+      "clozeDe": "Ich ___ heute an.",
+      "clozeAnswer": "schließe"
+    },
+    {
+      "id": "v-b1-03-040",
+      "article": "",
+      "word": "einschalten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to switch on",
+      "exampleDe": "Ich schalte heute ein.",
+      "exampleEn": "I switch on today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "schalte"
+    },
+    {
+      "id": "v-b1-03-041",
+      "article": "",
+      "word": "schalten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to switch / shift gears",
+      "exampleDe": "Paul und Anna schalten oft.",
+      "exampleEn": "Paul and Anna often switch / shift gears.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "schalten"
+    },
+    {
+      "id": "v-b1-03-042",
+      "article": "",
+      "word": "bedienen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to operate / serve",
+      "exampleDe": "Ich bediene gern.",
+      "exampleEn": "I like to operate / serve.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "bediene"
+    },
+    {
+      "id": "v-b1-03-043",
+      "article": "die",
+      "word": "Bedienungsanleitung",
+      "plural": "die Bedienungsanleitungen",
+      "partOfSpeech": "Nomen",
+      "english": "user manual",
+      "exampleDe": "Paul findet die Bedienungsanleitung gut.",
+      "exampleEn": "Paul thinks the user manual is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Bedienungsanleitung"
+    },
+    {
+      "id": "v-b1-03-044",
+      "article": "die",
+      "word": "Gebrauchsanweisung",
+      "plural": "die Gebrauchsanweisungen",
+      "partOfSpeech": "Nomen",
+      "english": "operating instructions",
+      "exampleDe": "Ich habe eine Gebrauchsanweisung.",
+      "exampleEn": "I have operating instructions.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Gebrauchsanweisung"
+    },
+    {
+      "id": "v-b1-03-045",
+      "article": "die",
+      "word": "Anleitung",
+      "plural": "die Anleitungen",
+      "partOfSpeech": "Nomen",
+      "english": "instructions / guide",
+      "exampleDe": "Die Anleitung ist sehr wichtig.",
+      "exampleEn": "The instructions / guide is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Anleitung"
+    },
+    {
+      "id": "v-b1-03-046",
+      "article": "die",
+      "word": "Abbildung",
+      "plural": "die Abbildungen",
+      "partOfSpeech": "Nomen",
+      "english": "illustration / figure",
+      "exampleDe": "Wir sprechen über die Abbildung.",
+      "exampleEn": "We are talking about the illustration / figure.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Abbildung"
+    },
+    {
+      "id": "v-b1-03-047",
+      "article": "das",
+      "word": "Kabel",
+      "plural": "die Kabel",
+      "partOfSpeech": "Nomen",
+      "english": "cable",
+      "exampleDe": "Paul findet das Kabel gut.",
+      "exampleEn": "Paul thinks the cable is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Kabel"
+    },
+    {
+      "id": "v-b1-03-048",
+      "article": "die",
+      "word": "Batterie",
+      "plural": "die Batterien",
+      "partOfSpeech": "Nomen",
+      "english": "battery",
+      "exampleDe": "Ich habe eine Batterie.",
+      "exampleEn": "I have battery.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Batterie"
+    },
+    {
+      "id": "v-b1-03-049",
+      "article": "der",
+      "word": "Akku",
+      "plural": "die Akkus",
+      "partOfSpeech": "Nomen",
+      "english": "rechargeable battery",
+      "exampleDe": "Der Akku ist sehr wichtig.",
+      "exampleEn": "The rechargeable battery is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Akku"
+    },
+    {
+      "id": "v-b1-03-050",
+      "article": "die",
+      "word": "Steckdose",
+      "plural": "die Steckdosen",
+      "partOfSpeech": "Nomen",
+      "english": "power outlet",
+      "exampleDe": "Wir sprechen über die Steckdose.",
+      "exampleEn": "We are talking about the power outlet.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Steckdose"
+    },
+    {
+      "id": "v-b1-03-051",
+      "article": "der",
+      "word": "Stecker",
+      "plural": "die Stecker",
+      "partOfSpeech": "Nomen",
+      "english": "plug",
+      "exampleDe": "Paul findet den Stecker gut.",
+      "exampleEn": "Paul thinks the plug is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Stecker"
+    },
+    {
+      "id": "v-b1-03-052",
+      "article": "",
+      "word": "aufladen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to charge",
+      "exampleDe": "Ich lade heute auf.",
+      "exampleEn": "I charge today.",
+      "clozeDe": "Ich ___ heute auf.",
+      "clozeAnswer": "lade"
+    },
+    {
+      "id": "v-b1-03-053",
+      "article": "",
+      "word": "funktionieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to work / function",
+      "exampleDe": "Paul und Anna funktionieren oft.",
+      "exampleEn": "Paul and Anna often work / function.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "funktionieren"
+    },
+    {
+      "id": "v-b1-03-054",
+      "article": "die",
+      "word": "Störung",
+      "plural": "die Störungen",
+      "partOfSpeech": "Nomen",
+      "english": "malfunction / disturbance",
+      "exampleDe": "Wir sprechen über die Störung.",
+      "exampleEn": "We are talking about the malfunction / disturbance.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Störung"
+    },
+    {
+      "id": "v-b1-03-055",
+      "article": "die",
+      "word": "Technik",
+      "plural": "die Techniken",
+      "partOfSpeech": "Nomen",
+      "english": "technology / technique",
+      "exampleDe": "Paul findet die Technik gut.",
+      "exampleEn": "Paul thinks the technology / technique is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Technik"
+    },
+    {
+      "id": "v-b1-03-056",
+      "article": "",
+      "word": "technisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "technical",
+      "exampleDe": "Das ist sehr technisch.",
+      "exampleEn": "That is very technical.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "technisch"
+    },
+    {
+      "id": "v-b1-03-057",
+      "article": "die",
+      "word": "Technologie",
+      "plural": "die Technologien",
+      "partOfSpeech": "Nomen",
+      "english": "technology",
+      "exampleDe": "Die Technologie ist sehr wichtig.",
+      "exampleEn": "The technology is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Technologie"
+    },
+    {
+      "id": "v-b1-03-058",
+      "article": "",
+      "word": "digital",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "digital",
+      "exampleDe": "Mein Freund ist digital.",
+      "exampleEn": "My friend is digital.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "digital"
+    },
+    {
+      "id": "v-b1-03-059",
+      "article": "",
+      "word": "elektrisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "electric",
+      "exampleDe": "Das Zimmer ist elektrisch.",
+      "exampleEn": "The room is electric.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "elektrisch"
+    },
+    {
+      "id": "v-b1-03-060",
+      "article": "",
+      "word": "elektronisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "electronic",
+      "exampleDe": "Es ist elektronisch.",
+      "exampleEn": "It is electronic.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "elektronisch"
+    },
+    {
+      "id": "v-b1-03-061",
+      "article": "",
+      "word": "virtuell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "virtual",
+      "exampleDe": "Das ist sehr virtuell.",
+      "exampleEn": "That is very virtual.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "virtuell"
+    },
+    {
+      "id": "v-b1-03-062",
+      "article": "das",
+      "word": "TV",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "TV / television",
+      "exampleDe": "Wir sprechen über das TV.",
+      "exampleEn": "We are talking about the TV / television.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "TV"
+    },
+    {
+      "id": "v-b1-03-063",
+      "article": "das",
+      "word": "Fernsehen",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "television (medium)",
+      "exampleDe": "Paul findet das Fernsehen gut.",
+      "exampleEn": "Paul thinks the television (medium) is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Fernsehen"
+    },
+    {
+      "id": "v-b1-03-064",
+      "article": "die",
+      "word": "Fernbedienung",
+      "plural": "die Fernbedienungen",
+      "partOfSpeech": "Nomen",
+      "english": "remote control",
+      "exampleDe": "Ich habe eine Fernbedienung.",
+      "exampleEn": "I have remote control.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Fernbedienung"
+    },
+    {
+      "id": "v-b1-03-065",
+      "article": "der",
+      "word": "Kanal",
+      "plural": "die Kanäle",
+      "partOfSpeech": "Nomen",
+      "english": "channel / canal",
+      "exampleDe": "Der Kanal ist sehr wichtig.",
+      "exampleEn": "The channel / canal is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Kanal"
+    },
+    {
+      "id": "v-b1-03-066",
+      "article": "der",
+      "word": "Sender",
+      "plural": "die Sender",
+      "partOfSpeech": "Nomen",
+      "english": "broadcaster / station",
+      "exampleDe": "Wir sprechen über den Sender.",
+      "exampleEn": "We are talking about the broadcaster / station.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Sender"
+    },
+    {
+      "id": "v-b1-03-067",
+      "article": "die",
+      "word": "Serie",
+      "plural": "die Serien",
+      "partOfSpeech": "Nomen",
+      "english": "TV series",
+      "exampleDe": "Paul findet die Serie gut.",
+      "exampleEn": "Paul thinks the TV series is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Serie"
+    },
+    {
+      "id": "v-b1-03-068",
+      "article": "die",
+      "word": "Castingshow",
+      "plural": "die Castingshows",
+      "partOfSpeech": "Nomen",
+      "english": "talent show",
+      "exampleDe": "Ich habe eine Castingshow.",
+      "exampleEn": "I have talent show.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Castingshow"
+    },
+    {
+      "id": "v-b1-03-069",
+      "article": "die",
+      "word": "Reportage",
+      "plural": "die Reportagen",
+      "partOfSpeech": "Nomen",
+      "english": "reportage / documentary",
+      "exampleDe": "Die Reportage ist sehr wichtig.",
+      "exampleEn": "The reportage / documentary is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Reportage"
+    },
+    {
+      "id": "v-b1-03-070",
+      "article": "der",
+      "word": "Bericht",
+      "plural": "die Berichte",
+      "partOfSpeech": "Nomen",
+      "english": "report",
+      "exampleDe": "Wir sprechen über den Bericht.",
+      "exampleEn": "We are talking about the report.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Bericht"
+    },
+    {
+      "id": "v-b1-03-071",
+      "article": "die",
+      "word": "Meldung",
+      "plural": "die Meldungen",
+      "partOfSpeech": "Nomen",
+      "english": "news bulletin / report",
+      "exampleDe": "Paul findet die Meldung gut.",
+      "exampleEn": "Paul thinks the news bulletin / report is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Meldung"
+    },
+    {
+      "id": "v-b1-03-072",
+      "article": "die",
+      "word": "Neuigkeit",
+      "plural": "die Neuigkeiten",
+      "partOfSpeech": "Nomen",
+      "english": "news / novelty",
+      "exampleDe": "Ich habe eine Neuigkeit.",
+      "exampleEn": "I have news / novelty.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Neuigkeit"
+    },
+    {
+      "id": "v-b1-03-073",
+      "article": "der",
+      "word": "Kommentar",
+      "plural": "die Kommentare",
+      "partOfSpeech": "Nomen",
+      "english": "comment",
+      "exampleDe": "Der Kommentar ist sehr wichtig.",
+      "exampleEn": "The comment is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Kommentar"
+    },
+    {
+      "id": "v-b1-03-074",
+      "article": "die",
+      "word": "Kritik",
+      "plural": "die Kritiken",
+      "partOfSpeech": "Nomen",
+      "english": "criticism / review",
+      "exampleDe": "Wir sprechen über die Kritik.",
+      "exampleEn": "We are talking about the criticism / review.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Kritik"
+    },
+    {
+      "id": "v-b1-03-075",
+      "article": "",
+      "word": "kritisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "critical",
+      "exampleDe": "Es ist kritisch.",
+      "exampleEn": "It is critical.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "kritisch"
+    },
+    {
+      "id": "v-b1-03-076",
+      "article": "die",
+      "word": "Recherche",
+      "plural": "die Recherchen",
+      "partOfSpeech": "Nomen",
+      "english": "research / investigation",
+      "exampleDe": "Ich habe eine Recherche.",
+      "exampleEn": "I have research / investigation.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Recherche"
+    },
+    {
+      "id": "v-b1-03-077",
+      "article": "das",
+      "word": "Studio",
+      "plural": "die Studios",
+      "partOfSpeech": "Nomen",
+      "english": "studio",
+      "exampleDe": "Das Studio ist sehr wichtig.",
+      "exampleEn": "The studio is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Studio"
+    },
+    {
+      "id": "v-b1-03-078",
+      "article": "die",
+      "word": "Aufnahme",
+      "plural": "die Aufnahmen",
+      "partOfSpeech": "Nomen",
+      "english": "recording / admission",
+      "exampleDe": "Wir sprechen über die Aufnahme.",
+      "exampleEn": "We are talking about the recording / admission.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Aufnahme"
+    },
+    {
+      "id": "v-b1-03-079",
+      "article": "",
+      "word": "aufnehmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to record / admit",
+      "exampleDe": "Ich nehme heute auf.",
+      "exampleEn": "I record / admit today.",
+      "clozeDe": "Ich ___ heute auf.",
+      "clozeAnswer": "nehme"
+    },
+    {
+      "id": "v-b1-03-080",
+      "article": "das",
+      "word": "Video",
+      "plural": "die Videos",
+      "partOfSpeech": "Nomen",
+      "english": "video",
+      "exampleDe": "Ich habe ein Video.",
+      "exampleEn": "I have video.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Video"
+    },
+    {
+      "id": "v-b1-03-081",
+      "article": "die",
+      "word": "DVD",
+      "plural": "die DVDs",
+      "partOfSpeech": "Nomen",
+      "english": "DVD",
+      "exampleDe": "Die DVD ist sehr wichtig.",
+      "exampleEn": "The DVD is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "DVD"
+    },
+    {
+      "id": "v-b1-03-082",
+      "article": "der",
+      "word": "CD-Player",
+      "plural": "die CD-Player",
+      "partOfSpeech": "Nomen",
+      "english": "CD player",
+      "exampleDe": "Wir sprechen über den CD-Player.",
+      "exampleEn": "We are talking about the CD player.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "CD-Player"
+    },
+    {
+      "id": "v-b1-03-083",
+      "article": "die",
+      "word": "Kassette",
+      "plural": "die Kassetten",
+      "partOfSpeech": "Nomen",
+      "english": "cassette",
+      "exampleDe": "Paul findet die Kassette gut.",
+      "exampleEn": "Paul thinks the cassette is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Kassette"
+    },
+    {
+      "id": "v-b1-03-084",
+      "article": "der",
+      "word": "Lautsprecher",
+      "plural": "die Lautsprecher",
+      "partOfSpeech": "Nomen",
+      "english": "loudspeaker",
+      "exampleDe": "Ich habe einen Lautsprecher.",
+      "exampleEn": "I have loudspeaker.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Lautsprecher"
+    },
+    {
+      "id": "v-b1-03-085",
+      "article": "die",
+      "word": "Mobilbox",
+      "plural": "die Mobilboxen",
+      "partOfSpeech": "Nomen",
+      "english": "voicemail (mobile)",
+      "exampleDe": "Die Mobilbox ist sehr wichtig.",
+      "exampleEn": "The voicemail (mobile) is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Mobilbox"
+    },
+    {
+      "id": "v-b1-03-086",
+      "article": "die",
+      "word": "Rufnummer",
+      "plural": "die Rufnummern",
+      "partOfSpeech": "Nomen",
+      "english": "phone number",
+      "exampleDe": "Wir sprechen über die Rufnummer.",
+      "exampleEn": "We are talking about the phone number.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Rufnummer"
+    },
+    {
+      "id": "v-b1-03-087",
+      "article": "das",
+      "word": "Magazin",
+      "plural": "die Magazine",
+      "partOfSpeech": "Nomen",
+      "english": "magazine (Magazin)",
+      "exampleDe": "Paul findet das Magazin gut.",
+      "exampleEn": "Paul thinks the magazine (Magazin) is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Magazin"
+    },
+    {
+      "id": "v-b1-03-088",
+      "article": "die",
+      "word": "Broschüre",
+      "plural": "die Broschüren",
+      "partOfSpeech": "Nomen",
+      "english": "brochure",
+      "exampleDe": "Ich habe eine Broschüre.",
+      "exampleEn": "I have brochure.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Broschüre"
+    },
+    {
+      "id": "v-b1-03-089",
+      "article": "das",
+      "word": "Inserat",
+      "plural": "die Inserate",
+      "partOfSpeech": "Nomen",
+      "english": "classified ad",
+      "exampleDe": "Das Inserat ist sehr wichtig.",
+      "exampleEn": "The classified ad is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Inserat"
+    },
+    {
+      "id": "v-b1-03-090",
+      "article": "die",
+      "word": "Annonce",
+      "plural": "die Annoncen",
+      "partOfSpeech": "Nomen",
+      "english": "newspaper ad",
+      "exampleDe": "Wir sprechen über die Annonce.",
+      "exampleEn": "We are talking about the newspaper ad.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Annonce"
+    },
+    {
+      "id": "v-b1-03-091",
+      "article": "die",
+      "word": "Werbung",
+      "plural": "die Werbungen",
+      "partOfSpeech": "Nomen",
+      "english": "advertising",
+      "exampleDe": "Paul findet die Werbung gut.",
+      "exampleEn": "Paul thinks the advertising is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Werbung"
+    },
+    {
+      "id": "v-b1-03-092",
+      "article": "die",
+      "word": "Reklame",
+      "plural": "die Reklamen",
+      "partOfSpeech": "Nomen",
+      "english": "advertising / junk mail",
+      "exampleDe": "Ich habe eine Reklame.",
+      "exampleEn": "I have advertising / junk mail.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Reklame"
+    },
+    {
+      "id": "v-b1-03-093",
+      "article": "der",
+      "word": "Spot",
+      "plural": "die Spots",
+      "partOfSpeech": "Nomen",
+      "english": "TV/radio commercial",
+      "exampleDe": "Der Spot ist sehr wichtig.",
+      "exampleEn": "The TV/radio commercial is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Spot"
+    },
+    {
+      "id": "v-b1-03-094",
+      "article": "der",
+      "word": "Moderator",
+      "plural": "die Moderatoren",
+      "partOfSpeech": "Nomen",
+      "english": "host / presenter",
+      "exampleDe": "Der Moderator wohnt in Berlin.",
+      "exampleEn": "The host / presenter lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Moderator"
+    },
+    {
+      "id": "v-b1-03-095",
+      "article": "der",
+      "word": "Reporter",
+      "plural": "die Reporter",
+      "partOfSpeech": "Nomen",
+      "english": "reporter",
+      "exampleDe": "Der Reporter hilft mir heute.",
+      "exampleEn": "The reporter is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Reporter"
+    },
+    {
+      "id": "v-b1-03-096",
+      "article": "der",
+      "word": "Leser",
+      "plural": "die Leser",
+      "partOfSpeech": "Nomen",
+      "english": "reader",
+      "exampleDe": "Wir besuchen den Leser.",
+      "exampleEn": "We are visiting the reader.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Leser"
+    },
+    {
+      "id": "v-b1-03-097",
+      "article": "der",
+      "word": "Hörer",
+      "plural": "die Hörer",
+      "partOfSpeech": "Nomen",
+      "english": "radio listener",
+      "exampleDe": "Der Hörer wohnt in Berlin.",
+      "exampleEn": "The radio listener lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Hörer"
+    },
+    {
+      "id": "v-b1-03-098",
+      "article": "der",
+      "word": "Zuhörer",
+      "plural": "die Zuhörer",
+      "partOfSpeech": "Nomen",
+      "english": "listener",
+      "exampleDe": "Der Zuhörer hilft mir heute.",
+      "exampleEn": "The listener is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Zuhörer"
+    },
+    {
+      "id": "v-b1-03-099",
+      "article": "der",
+      "word": "Zuschauer",
+      "plural": "die Zuschauer",
+      "partOfSpeech": "Nomen",
+      "english": "viewer / spectator",
+      "exampleDe": "Wir besuchen den Zuschauer.",
+      "exampleEn": "We are visiting the viewer / spectator.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Zuschauer"
+    },
+    {
+      "id": "v-b1-03-100",
+      "article": "das",
+      "word": "Symbol",
+      "plural": "die Symbole",
+      "partOfSpeech": "Nomen",
+      "english": "symbol / icon",
+      "exampleDe": "Ich habe ein Symbol.",
+      "exampleEn": "I have symbol / icon.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Symbol"
+    },
+    {
+      "id": "v-b1-03-101",
+      "article": "das",
+      "word": "System",
+      "plural": "die Systeme",
+      "partOfSpeech": "Nomen",
+      "english": "system",
+      "exampleDe": "Das System ist sehr wichtig.",
+      "exampleEn": "The system is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "System"
+    },
+    {
+      "id": "v-b1-03-102",
+      "article": "die",
+      "word": "Grafik",
+      "plural": "die Grafiken",
+      "partOfSpeech": "Nomen",
+      "english": "chart / graphic",
+      "exampleDe": "Wir sprechen über die Grafik.",
+      "exampleEn": "We are talking about the chart / graphic.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Grafik"
+    },
+    {
+      "id": "v-b1-03-103",
+      "article": "die",
+      "word": "Tabelle",
+      "plural": "die Tabellen",
+      "partOfSpeech": "Nomen",
+      "english": "table / chart",
+      "exampleDe": "Paul findet die Tabelle gut.",
+      "exampleEn": "Paul thinks the table / chart is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Tabelle"
+    },
+    {
+      "id": "v-b1-03-104",
+      "article": "die",
+      "word": "Statistik",
+      "plural": "die Statistiken",
+      "partOfSpeech": "Nomen",
+      "english": "statistics",
+      "exampleDe": "Ich habe eine Statistik.",
+      "exampleEn": "I have statistics.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Statistik"
+    },
+    {
+      "id": "v-b1-03-105",
+      "article": "",
+      "word": "statistisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "statistical",
+      "exampleDe": "Es ist statistisch.",
+      "exampleEn": "It is statistical.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "statistisch"
+    },
+    {
+      "id": "v-b1-03-106",
+      "article": "das",
+      "word": "Modell",
+      "plural": "die Modelle",
+      "partOfSpeech": "Nomen",
+      "english": "model",
+      "exampleDe": "Wir sprechen über das Modell.",
+      "exampleEn": "We are talking about the model.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Modell"
+    },
+    {
+      "id": "v-b1-03-107",
+      "article": "der",
+      "word": "Führerausweis",
+      "plural": "die Führerausweise",
+      "partOfSpeech": "Nomen",
+      "english": "driver's license (CH)",
+      "exampleDe": "Paul findet den Führerausweis gut.",
+      "exampleEn": "Paul thinks the driver's license (CH) is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Führerausweis"
+    },
+    {
+      "id": "v-b1-03-108",
+      "article": "die",
+      "word": "Personalien",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "personal details",
+      "exampleDe": "Bitte schreiben Sie Ihre Personalien auf.",
+      "exampleEn": "Please write down your personal details.",
+      "clozeDe": "Bitte schreiben Sie Ihre ___ auf.",
+      "clozeAnswer": "Personalien"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-03-t1",
+      "tier": "easy",
+      "english": "Please plug the charger into the power socket to charge the smartphone! (formal)",
+      "acceptedAnswers": [
+        "Stecken Sie bitte das Kabel in die Steckdose, um das Smartphone aufzuladen!"
+      ],
+      "grammarHint": "'Steckdose', 'aufladen', 'um ... zu'.",
+      "keyGrammarPoint": "Smartphone + Steckdose",
+      "requiredVocabIds": [
+        "v-b1-c2-074",
+        "v-a1-c1-003",
+        "v-a1-c1-018",
+        "v-a1-c5-001",
+        "v-b1-03-047"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t2",
+      "tier": "easy",
+      "english": "The keyboard and the monitor are not connected to the computer.",
+      "acceptedAnswers": [
+        "Die Tastatur und der Monitor sind nicht an den Rechner angeschlossen."
+      ],
+      "grammarHint": "'Tastatur', 'Monitor', 'anschließen'.",
+      "keyGrammarPoint": "Rechner + anschließen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-03-007",
+        "v-a1-c7-001",
+        "v-b1-03-006",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t3",
+      "tier": "easy",
+      "english": "Where is the remote control for the television?",
+      "acceptedAnswers": [
+        "Wo ist die Fernbedienung für das Fernsehen?"
+      ],
+      "grammarHint": "'Fernbedienung', 'Fernsehen'.",
+      "keyGrammarPoint": "TV + Fernbedienung",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-b1-03-064",
+        "v-a1-c6-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t4",
+      "tier": "easy",
+      "english": "You can turn on the speaker and choose another channel.",
+      "acceptedAnswers": [
+        "Du kannst den Lautsprecher einschalten und einen anderen Kanal wählen."
+      ],
+      "grammarHint": "'Lautsprecher', 'einschalten', 'Kanal'.",
+      "keyGrammarPoint": "Lautsprecher + Kanal",
+      "requiredVocabIds": [
+        "v-a1-c1-008",
+        "v-a1-c3-001",
+        "v-a1-c5-001",
+        "v-b1-03-084",
+        "v-b1-03-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t5",
+      "tier": "easy",
+      "english": "Do not forget to back up all your important data regularly! (formal)",
+      "acceptedAnswers": [
+        "Vergessen Sie nicht, alle Ihre wichtigen Daten oft zu sichern!"
+      ],
+      "grammarHint": "'Daten', 'sichern'.",
+      "keyGrammarPoint": "Daten + sichern",
+      "requiredVocabIds": [
+        "v-a2-c4-040",
+        "v-a1-c1-003",
+        "v-a1-c5-004",
+        "v-a1-c5-013",
+        "v-a1-c8-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t6",
+      "tier": "easy",
+      "english": "There is a short report and a critical comment in the magazine.",
+      "acceptedAnswers": [
+        "Im Magazin stehen ein kurzer Bericht und ein kritischer Kommentar."
+      ],
+      "grammarHint": "'Magazin', 'Bericht', 'Kommentar'.",
+      "keyGrammarPoint": "Magazin + Kommentar",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-b1-03-087",
+        "v-a1-c2-026",
+        "v-b1-03-040",
+        "v-a1-c8-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t7",
+      "tier": "intermediate",
+      "english": "Because the battery is weak, the device shuts down during the video.",
+      "acceptedAnswers": [
+        "Weil der Akku schwach ist, fährt das Gerät während des Videos herunter."
+      ],
+      "grammarHint": "'Akku', 'herunterfahren'.",
+      "keyGrammarPoint": "Akku + herunterfahren",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-b1-03-049",
+        "v-a2-c5-020",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t8",
+      "tier": "intermediate",
+      "english": "Before you install the new software, read the instruction manual carefully!",
+      "acceptedAnswers": [
+        "Bevor Sie die neue Software installieren, lesen Sie die Gebrauchsanweisung gründlich!"
+      ],
+      "grammarHint": "'Software', 'installieren', 'Gebrauchsanweisung'.",
+      "keyGrammarPoint": "Software + Anleitung",
+      "requiredVocabIds": [
+        "v-b1-c8-002",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c8-011",
+        "v-b1-03-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t9",
+      "tier": "intermediate",
+      "english": "I googled the phone number on the platform and sent the brochure by email.",
+      "acceptedAnswers": [
+        "Ich habe die Rufnummer auf der Plattform gegoogelt und die Broschüre gemailt."
+      ],
+      "grammarHint": "'Rufnummer', 'Plattform', 'googeln', 'mailen'.",
+      "keyGrammarPoint": "Plattform + mailen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-b1-03-086",
+        "v-b1-03-079"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t10",
+      "tier": "intermediate",
+      "english": "Can you upload the graphic and insert the table into the text?",
+      "acceptedAnswers": [
+        "Kannst du die Grafik hochladen und die Tabelle in den Text einfügen?"
+      ],
+      "grammarHint": "'hochladen', 'einfügen', 'Grafik', 'Tabelle'.",
+      "keyGrammarPoint": "Grafik + einfügen",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-b1-03-102",
+        "v-b1-03-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t11",
+      "tier": "intermediate",
+      "english": "The presenter and the reporter discussed the news with many listeners on the radio.",
+      "acceptedAnswers": [
+        "Der Moderator und der Reporter haben die Meldung mit vielen Hörern im Radio besprochen."
+      ],
+      "grammarHint": "'Moderator', 'Reporter', 'Meldung', 'Hörer'.",
+      "keyGrammarPoint": "Moderator + Meldung",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-03-094",
+        "v-a1-c7-001",
+        "v-b1-03-095",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t12",
+      "tier": "intermediate",
+      "english": "Because of a technical malfunction, the photocopier does not print any copy.",
+      "acceptedAnswers": [
+        "Wegen einer technischen Störung macht der Kopierer keine Kopie."
+      ],
+      "grammarHint": "'Störung', 'Kopierer', 'Kopie'.",
+      "keyGrammarPoint": "Störung + Kopierer",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-002",
+        "v-b1-03-056",
+        "v-b1-03-054",
+        "v-a1-c1-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t13",
+      "tier": "hard",
+      "english": "If the virus had not been deleted quickly, the entire hard drive would have been destroyed.",
+      "acceptedAnswers": [
+        "Wenn der Virus nicht schnell gelöscht worden wäre, wäre die ganze Festplatte zerstört worden."
+      ],
+      "grammarHint": "Passive Past Konjunktiv II.",
+      "keyGrammarPoint": "Virus + Festplatte",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-b1-03-024",
+        "v-a1-c5-004",
+        "v-a1-c8-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t14",
+      "tier": "hard",
+      "english": "Although advertising on TV often exaggerates, many viewers believe the commercials.",
+      "acceptedAnswers": [
+        "Obwohl die Werbung im TV oft übertreibt, glauben viele Zuschauer dem Spot."
+      ],
+      "grammarHint": "'Werbung', 'Zuschauer', 'Spot'.",
+      "keyGrammarPoint": "Werbung + Spot",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c5-001",
+        "v-b1-03-091",
+        "v-a1-c6-001",
+        "v-b1-03-062"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t15",
+      "tier": "hard",
+      "english": "Instead of checking every message in the chat immediately, turn off the mobile voicemail! (sg. inf.)",
+      "acceptedAnswers": [
+        "Statt jede Neuigkeit im Chat sofort zu checken, schalte die Mobilbox aus!"
+      ],
+      "grammarHint": "'statt ... zu', 'checken', 'Mobilbox'.",
+      "keyGrammarPoint": "statt ... zu + Chat",
+      "requiredVocabIds": [
+        "v-a2-c4-035",
+        "v-a1-c5-012",
+        "v-b1-03-072",
+        "v-a1-c6-001",
+        "v-b1-03-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t16",
+      "tier": "hard",
+      "english": "According to the current statistics, more and more readers are criticizing online ads.",
+      "acceptedAnswers": [
+        "Laut der aktuellen Statistik kritisieren immer mehr Leser die Anzeigen und Reklame im Netz."
+      ],
+      "grammarHint": "'Statistik', 'Leser', 'Reklame', 'Netz'.",
+      "keyGrammarPoint": "Statistik + Leser",
+      "requiredVocabIds": [
+        "v-a1-09-036",
+        "v-a1-c5-001",
+        "v-a2-c6-002",
+        "v-b1-03-104",
+        "v-b1-c7-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t17",
+      "tier": "hard",
+      "english": "You only need to press the key once and click on the symbol on the screen.",
+      "acceptedAnswers": [
+        "Sie müssen die Taste nur einmal drücken und auf das Symbol auf dem Bildschirm klicken."
+      ],
+      "grammarHint": "'Taste', 'Symbol', 'Bildschirm'.",
+      "keyGrammarPoint": "Taste + Bildschirm",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-002",
+        "v-a1-c5-001",
+        "v-b1-03-008",
+        "v-a1-c7-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-03-t18",
+      "tier": "hard",
+      "english": "Is it necessary to record the entire series on DVD, or can we watch it online?",
+      "acceptedAnswers": [
+        "Ist es nötig, die ganze Serie auf DVD aufzunehmen, oder können wir sie im Netz sehen?"
+      ],
+      "grammarHint": "'Serie', 'DVD', 'aufnehmen'.",
+      "keyGrammarPoint": "Serie + aufnehmen",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-004",
+        "v-b1-c4-033",
+        "v-a1-c5-001",
+        "v-a2-c5-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "b1-03-r-e1",
+        "tier": "easy",
+        "formatLabel": "Anleitung",
+        "title": "Neuer Rechner einrichten",
+        "passage": "Bitte lesen Sie zuerst diese kurze Anleitung: Stellen Sie den Monitor auf den Tisch und schließen Sie die Tastatur mit dem Kabel an! Dann drücken Sie auf den kleinen Schalter hinten, um das System zu beginnen. Danach können Sie die erste Software installieren und Ihre Daten auf der Festplatte sichern.",
+        "questions": [
+          {
+            "id": "b1-03-r-e1-q1",
+            "prompt": "Mit was schließt man die Tastatur an?",
+            "options": [
+              "Mit einer Batterie",
+              "Mit dem Kabel",
+              "Mit einer Taste",
+              "Mit der DVD"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mit dem Kabel an!",
+            "explanation": "With cable."
+          },
+          {
+            "id": "b1-03-r-e1-q2",
+            "prompt": "Wo soll man seine Daten sichern?",
+            "options": [
+              "Im Chat",
+              "Auf der Festplatte",
+              "Auf einer Kassette",
+              "Im Kopierer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "auf der Festplatte sichern.",
+            "explanation": "On the hard drive."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Smartphone aufladen",
+        "passage": "Hallo Tim! Dein Smartphone liegt in der Küche, aber der Akku ist leer! Ich habe den Stecker schon in die Steckdose gesteckt. Wenn du wieder da bist, prüfe bitte deine Mobilbox, weil ein Reporter von der Zeitung angerufen hat. Deine Rufnummer stand ja in dem neuen Inserat! Anna",
+        "questions": [
+          {
+            "id": "b1-03-r-e2-q1",
+            "prompt": "Warum hat Anna den Stecker in die Steckdose gesteckt?",
+            "options": [
+              "Für den Fernseher",
+              "Weil der Akku vom Smartphone leer ist",
+              "Für den Kopierer",
+              "Für die Lampe"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "der Akku ist leer!",
+            "explanation": "Battery empty."
+          },
+          {
+            "id": "b1-03-r-e2-q2",
+            "prompt": "Wer hat auf die Mobilbox gesprochen?",
+            "options": [
+              "Ein Moderator",
+              "Ein Leser",
+              "Ein Reporter von der Zeitung",
+              "Ein Zuschauer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Reporter von der Zeitung",
+            "explanation": "Reporter."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-r-e3",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Störung im Netz",
+        "passage": "Achtung, liebe User! Heute Nachmittag zwischen vierzehn und sechzehn Uhr gibt es im ganzen Haus eine technische Störung im Netzwerk. In dieser Zeit können Sie keine E-Mails mailen, nicht bloggen und keine Videos hochladen. Bitte speichern Sie alle Texte auf Ihrem Laufwerk!",
+        "questions": [
+          {
+            "id": "b1-03-r-e3-q1",
+            "prompt": "Wann gibt es die Störung im Netzwerk?",
+            "options": [
+              "Von zehn bis zwölf Uhr",
+              "Von vierzehn bis sechzehn Uhr",
+              "Abends",
+              "Den ganzen Tag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwischen vierzehn und sechzehn Uhr",
+            "explanation": "14:00 to 16:00."
+          },
+          {
+            "id": "b1-03-r-e3-q2",
+            "prompt": "Wo sollen die User ihre Texte speichern?",
+            "options": [
+              "Im Forum",
+              "Auf dem Monitor",
+              "Auf ihrem Laufwerk",
+              "Auf Papier"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf Ihrem Laufwerk!",
+            "explanation": "On their drive."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-03-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Wie viel Werbung sehen wir täglich?",
+        "passage": "Ob beim Fernsehen vor einer beliebten Serie, im Magazin oder auf einer Plattform im Netz: Überall begegnet uns heute Reklame und Werbung! Wissenschaftler haben in einer großen Statistik gezählt, dass ein Mensch jeden Tag viele kleine Spots und Anzeigen sieht. Viele Zuhörer und Zuschauer finden das ärgerlich und schalten mit der Fernbedienung sofort auf einen anderen Kanal!",
+        "questions": [
+          {
+            "id": "b1-03-r-m1-q1",
+            "prompt": "Was machen viele Zuschauer bei Werbung im Fernsehen?",
+            "options": [
+              "Sie kaufen das Produkt sofort",
+              "Sie schalten auf einen anderen Kanal",
+              "Sie machen ein Foto",
+              "Sie schreiben einen Kommentar"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "schalten mit der Fernbedienung sofort auf einen anderen Kanal!",
+            "explanation": "Switch channel."
+          },
+          {
+            "id": "b1-03-r-m1-q2",
+            "prompt": "Wo begegnet uns heute laut Text überall Reklame?",
+            "options": [
+              "Nur im Kino",
+              "Nur in Broschüren",
+              "Im Fernsehen, in Magazinen und auf Plattformen",
+              "Nur am Bahnhof"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "im Magazin oder auf einer Plattform",
+            "explanation": "TV, magazines, platforms."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Probleme mit einem Virus",
+        "passage": "Lieber Lukas! Ich brauche dringend deine Hilfe! Gestern habe ich leider auf einen komischen Link geklickt, und plötzlich war eine fremde Meldung auf meinem Bildschirm! Ich vermute, dass ein Virus auf meinem Rechner ist, weil jetzt auch die Tastatur nicht mehr reagiert! Könntest du heute Abend die Software überprüfen, damit meine Familie ihre Fotos und Tabellen nicht verliert? Dein Paul",
+        "questions": [
+          {
+            "id": "b1-03-r-m2-q1",
+            "prompt": "Was hat Paul gestern leider gemacht?",
+            "options": [
+              "Die Festplatte gelöscht",
+              "Auf einen komischen Link geklickt",
+              "Das Kabel gezogen",
+              "Ein Video hochgeladen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "auf einen komischen Link geklickt",
+            "explanation": "Clicked strange link."
+          },
+          {
+            "id": "b1-03-r-m2-q2",
+            "prompt": "Was möchte Paul am Abend von Lukas überprüft haben?",
+            "options": [
+              "Den Monitor",
+              "Die Software",
+              "Die Steckdose",
+              "Den Kopierer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die Software überprüfen",
+            "explanation": "Check software."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "title": "Kritik an Castingshows",
+        "passage": "Jeden Samstag sitzen Millionen Zuschauer vor dem TV, um eine bunte Castingshow zu ansehen. Ein bekannter Moderator stellt junge Sänger vor, und am Ende gibt es viele Kommentare im Chat und beim Twittern! Doch nicht alle Presse-Berichte sind begeistert: Kritische Leser fragen sich in Foren, ob solche Sendungen wirklich echtes Talent fördern oder nur für hohe Zahlen in der Statistik der Sender gemacht werden.",
+        "questions": [
+          {
+            "id": "b1-03-r-m3-q1",
+            "prompt": "Was machen Zuschauer während der Show im Netz?",
+            "options": [
+              "Sie googeln Rezepte",
+              "Sie schreiben Kommentare im Chat",
+              "Sie laden Anleitungen herunter",
+              "Sie kopieren Tabellen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "viele Kommentare im Chat",
+            "explanation": "Comments in chat."
+          },
+          {
+            "id": "b1-03-r-m3-q2",
+            "prompt": "Was fragen sich kritische Leser in Foren?",
+            "options": [
+              "Ob der Musik zu leise ist",
+              "Ob solche Sendungen echtes Talent fördern oder nur für hohe Zahlen gemacht werden",
+              "Wer gewinnt",
+              "Wo das Studio ist"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ob solche Sendungen wirklich echtes Talent fördern oder nur für hohe Zahlen",
+            "explanation": "Whether they promote talent or just ratings."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-03-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Presse und digitale Kommunikation",
+        "passage": "Durch die moderne Technologie hat sich die Kommunikation in der ganzen Welt stark verändert! Während Menschen früher oft viele Tage auf eine Meldung in der echten Presse warteten, erfahren User jede Neuigkeit heute in Sekunden auf ihrem Smartphone. Doch diese Eile bringt auch Nachteile: Manchmal veröffentlichen Webseiten falsche Berichte ohne gründliche Recherche, weil jeder Kanal der Erste sein will! Deshalb bleiben gute Zeitungen mit klaren Tatsachen und fairer Kritik extrem wichtig.",
+        "questions": [
+          {
+            "id": "b1-03-r-h1-q1",
+            "prompt": "Warum veröffentlichen manche Webseiten falsche Berichte?",
+            "options": [
+              "Sie haben keine Reporter",
+              "Weil jeder Kanal der Erste sein will",
+              "Sie haben zu wenig Werbung",
+              "Ihre Tastatur ist kaputt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil jeder Kanal der Erste sein will!",
+            "explanation": "Want to be first."
+          },
+          {
+            "id": "b1-03-r-h1-q2",
+            "prompt": "Was bleibt laut Text trotzdem extrem wichtig?",
+            "options": [
+              "Mehr Spots",
+              "Gute Zeitungen mit klaren Tatsachen und fairer Kritik",
+              "Schnellere Chips",
+              "Nur kurze Videos"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "gute Zeitungen mit klaren Tatsachen und fairer Kritik",
+            "explanation": "Quality journalism."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-r-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Bedienungsanleitung lesen statt raten!",
+        "passage": "Wenn man ein neues elektronisches Gerät kauft, werfen viele Leute die lange Bedienungsanleitung sofort in eine Kiste und probieren alles einfach selbst aus! Aber wenn das System kompliziert ist, drückt man schnell die falsche Taste oder schließt das falsche Kabel an. Ein Blick in die klare Abbildung auf Seite zwei spart oft viel Ärger! Außerdem stehen dort wichtige Hinweise, wie man den Akku richtig auflädt und das Modell sicher ausmacht.",
+        "questions": [
+          {
+            "id": "b1-03-r-h2-q1",
+            "prompt": "Was machen viele Leute nach dem Kauf eines elektronischen Geräts?",
+            "options": [
+              "Sie lesen alles zuerst",
+              "Sie werfen die Bedienungsanleitung in eine Kiste",
+              "Sie rufen den Techniker",
+              "Sie kopieren das Buch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "werfen viele Leute die lange Bedienungsanleitung sofort in eine Kiste",
+            "explanation": "Toss manual aside."
+          },
+          {
+            "id": "b1-03-r-h2-q2",
+            "prompt": "Was spart laut Text oft viel Ärger?",
+            "options": [
+              "Eine neue Batterie",
+              "Ein Blick in die Abbildung auf Seite zwei",
+              "Ein Anruf im Studio",
+              "Weniger Werbung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ein Blick in die klare Abbildung auf Seite zwei",
+            "explanation": "Looking at diagram on page 2."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-r-h3",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Digitale Daten und Sicherheit",
+        "passage": "Liebe Teilnehmer unseres Kurses! Bevor Sie heute Ihre Präsentation auf unserer Plattform hochladen, denken Sie bitte an den Schutz Ihrer Personalien! Verwenden Sie nie bekannte Zahlen für Ihre Rufnummer oder Ihren Führerausweis allgemein in einem offenen Forum! Falls Sie eine Grafik oder Statistik aus einer fremden Reportage einfügen, nennen Sie bitte immer den Autor und die Autor, damit keine ernsten Probleme entstehen. Bei Fragen können Sie mich jederzeit mailen oder faxen! Ihr Kursleiter",
+        "questions": [
+          {
+            "id": "b1-03-r-h3-q1",
+            "prompt": "Was soll man nie allgemein in einem offenen Forum zeigen?",
+            "options": [
+              "Grafiken",
+              "Seine Rufnummer oder den Führerausweis",
+              "Gute Kommentare",
+              "Symbole"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nie bekannte Zahlen für Ihre Rufnummer oder Ihren Führerausweis allgemein",
+            "explanation": "Phone number or ID."
+          },
+          {
+            "id": "b1-03-r-h3-q2",
+            "prompt": "Was soll man bei einer fremden Grafik oder Statistik nennen?",
+            "options": [
+              "Die Tastatur",
+              "Den Autor und die Autor",
+              "Die Steckdose",
+              "Den Sender"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "immer den Autor und die Autor",
+            "explanation": "Author and source."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "b1-03-l-e1",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Technik anschließen",
+        "contextEn": "Connecting a speaker and TV.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Laura, der neue Lautsprecher gibt keine Musik! Hast du das rote Kabel richtig angeschlossen?",
+            "lineEn": "Speaker has no sound, red cable plugged in?"
+          },
+          {
+            "speaker": "Laura",
+            "gender": "female",
+            "lineDe": "Ich habe vergessen, den Stecker in die Steckdose zu stecken! Jetzt schalte ich ihn ein.",
+            "lineEn": "Forgot to plug into socket, turning on now."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-e1-q1",
+            "prompt": "Warum gab der Lautsprecher keine Musik?",
+            "options": [
+              "Er war kaputt",
+              "Der Stecker war nicht in der Steckdose",
+              "Kein Akku",
+              "Falsches Kabel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Stecker in die Steckdose zu stecken!",
+            "explanation": "Not plugged in."
+          },
+          {
+            "id": "b1-03-l-e1-q2",
+            "prompt": "Welche Farbe hat das Kabel?",
+            "options": [
+              "Blau",
+              "Schwarz",
+              "Rot",
+              "Weiß"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "das rote Kabel",
+            "explanation": "Red."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-l-e2",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Fernsehen am Abend",
+        "contextEn": "Choosing between a series and a documentary.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Gibst du mir mal die Fernbedienung, Sara? Ich möchte auf Kanal drei wechseln.",
+            "lineEn": "Pass remote, switch to channel 3."
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Aber auf Kanal eins läuft gerade eine spannende Reportage über moderne Technik! Danach können wir deine Serie sehen.",
+            "lineEn": "Report on channel 1, series after."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-e2-q1",
+            "prompt": "Auf welchem Kanal läuft die Reportage?",
+            "options": [
+              "Kanal eins",
+              "Kanal zwei",
+              "Kanal drei",
+              "Kanal vier"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "auf Kanal eins",
+            "explanation": "Channel 1."
+          },
+          {
+            "id": "b1-03-l-e2-q2",
+            "prompt": "Was möchte Max eigentlich sehen?",
+            "options": [
+              "Ein Quiz",
+              "Eine Castingshow",
+              "Seine Serie auf Kanal drei",
+              "Werbung"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "deine Serie",
+            "explanation": "Series."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-l-e3",
+        "tier": "easy",
+        "formatLabel": "Im Kurs",
+        "title": "Kopieren und Faxen",
+        "contextEn": "Using office machines.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Entschuldigung, der Kopierer zeigt wieder eine Störung an! Wie mache ich jetzt eine Kopie?",
+            "lineEn": "Copier error, how to make a copy?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Nehmen Sie einfach die Datei auf dem Rechner und drücken Sie dort auf das kleine grüne Symbol neben der Taste!",
+            "lineEn": "Use computer file, press green symbol."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-e3-q1",
+            "prompt": "Welches Gerät hat eine Störung?",
+            "options": [
+              "Der Bildschirm",
+              "Der Kopierer",
+              "Das Telefon",
+              "Der Fernseher"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "der Kopierer zeigt wieder eine Störung an!",
+            "explanation": "Copier."
+          },
+          {
+            "id": "b1-03-l-e3-q2",
+            "prompt": "Auf welches Symbol soll die Frau drücken?",
+            "options": [
+              "Auf das rote Symbol",
+              "Auf das grüne Symbol",
+              "Auf das schwarze Symbol",
+              "Auf das weiße Symbol"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das kleine grüne Symbol",
+            "explanation": "Green symbol."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-03-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Daten auf der Festplatte sichern",
+        "contextEn": "Fixing a slow PC and backing up data.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Mein Rechner ist seit gestern so langsam, und beim Tippen auf der Tastatur passiert oft fünf Sekunden gar nichts!",
+            "lineEn": "PC slow, typing lags 5 seconds!"
+          },
+          {
+            "speaker": "Leon",
+            "gender": "male",
+            "lineDe": "Wahrscheinlich ist deine Festplatte fast voll oder ein alter Virus stört das System! Lass uns zuerst alle Daten auf einem anderen Laufwerk sichern und dann die neue Software installieren.",
+            "lineEn": "Back up data to another drive, install new software."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-m1-q1",
+            "prompt": "Was bemerkt Anna beim Tippen auf der Tastatur?",
+            "options": [
+              "Sie ist kaputt",
+              "Es passiert oft fünf Sekunden gar nichts",
+              "Ein Buchstabe fehlt",
+              "Sie ist laut"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "passiert oft fünf Sekunden gar nichts!",
+            "explanation": "5 second lag."
+          },
+          {
+            "id": "b1-03-l-m1-q2",
+            "prompt": "Was will Leon zuerst mit den Daten machen?",
+            "options": [
+              "Löschen",
+              "Auf einem anderen Laufwerk sichern",
+              "Mailen",
+              "Ausdrucken"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "auf einem anderen Laufwerk sichern",
+            "explanation": "Back up on another drive."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Alte Geräte wieder nutzen",
+        "contextEn": "Finding old cassettes and a CD player.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Schau mal, was ich im Keller gefunden habe: einen alten CD-Player und zwanzig Musik-Kassetten aus meiner Zeit!",
+            "lineEn": "Found old CD player and 20 cassettes!"
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Wie toll! Funktionieren die noch? Mein Bruder hat kürzlich eine Aufnahme von früher digital gespeichert, damit wir sie auch auf dem Smartphone hören können!",
+            "lineEn": "Cool! Brother saved old recording digitally."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-m2-q1",
+            "prompt": "Wie viele Kassetten hat Paul im Keller gefunden?",
+            "options": [
+              "Zehn",
+              "Zwanzig",
+              "Dreißig",
+              "Fünfzig"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwanzig",
+            "explanation": "20."
+          },
+          {
+            "id": "b1-03-l-m2-q2",
+            "prompt": "Wie hat von Nina Bruder eine alte Aufnahme gespeichert?",
+            "options": [
+              "Auf DVD",
+              "Digital für das Smartphone",
+              "Auf einer Kassette",
+              "Im Radio"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "digital gespeichert, damit wir sie auch auf dem Smartphone hören können!",
+            "explanation": "Digitally for smartphone."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Interview",
+        "title": "Bloggen und Recherche",
+        "contextEn": "Journalist talking about online media.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Moderator",
+            "gender": "male",
+            "lineDe": "Frau Claudia, Sie bloggen seit fünf Jahren über elektronische Medien. Wie finden Sie jeden Tag neue Themen?",
+            "lineEn": "How do you find new topics daily?"
+          },
+          {
+            "speaker": "Claudia",
+            "gender": "female",
+            "lineDe": "Ohne gründliche Recherche geht es nicht! Ich lese jeden Morgen verschiedene Magazine, checke die Meldungen der Presse und spreche dann mit unseren Zuhörern. Besonders ein fairer Kommentar und gute Grafiken machen einen Artikel interessant!",
+            "lineEn": "Thorough research, read magazines, check press, talk to listeners."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-m3-q1",
+            "prompt": "Wie lange bloggt Claudia schon?",
+            "options": [
+              "Seit zwei Jahren",
+              "Seit drei Jahren",
+              "Seit fünf Jahren",
+              "Seit zehn Jahren"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "seit fünf Jahren",
+            "explanation": "5 years."
+          },
+          {
+            "id": "b1-03-l-m3-q2",
+            "prompt": "Was macht einen Artikel laut Claudia besonders interessant?",
+            "options": [
+              "Viel Werbung",
+              "Ein fairer Kommentar und gute Grafiken",
+              "Kurze Videos",
+              "Hohe Preise"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein fairer Kommentar und gute Grafiken",
+            "explanation": "Fair comment & good graphics."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-03-l-h1",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Neue Medien und Kritik",
+        "contextEn": "Debating online platforms and privacy.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Hast du gesehen? Meine Schwester lädt jeden Tag zehn Videos auf dieser neuen Plattform hoch und hofft auf viele Klicks!",
+            "lineEn": "Sister uploads 10 videos a day hoping for clicks!"
+          },
+          {
+            "speaker": "Emma",
+            "gender": "female",
+            "lineDe": "Ich finde das etwas gefährlich! Wenn man so viele private Bilder ins Netz stellt, verliert man schnell die Kontrolle über seine Daten. Außerdem werden viele junge User durch kritische Kommentare im Chat oft sehr ängstlich und traurig.",
+            "lineEn": "Risky, lose data control, critical comments hurt."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-h1-q1",
+            "prompt": "Was macht Lukas' Schwester auf der neuen Plattform?",
+            "options": [
+              "Sie liest Broschüren",
+              "Sie lädt jeden Tag zehn Videos hoch",
+              "Sie googelt",
+              "Sie schreibt Tabellen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "lädt jeden Tag zehn Videos auf dieser neuen Plattform hoch",
+            "explanation": "Uploads 10 videos a day."
+          },
+          {
+            "id": "b1-03-l-h1-q2",
+            "prompt": "Vor was warnt Emma?",
+            "options": [
+              "Vor leeren Akkus",
+              "Vor Verlust der Kontrolle über Daten und kritischen Kommentaren",
+              "Vor Störungen im Kabel",
+              "Vor schlechter Werbung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Kontrolle über seine Daten. Außerdem werden viele junge User durch kritische Kommentare",
+            "explanation": "Data control & critical comments."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-l-h2",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Digital oder gedruckt?",
+        "contextEn": "Comparing printed brochures/magazines with digital apps.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Brauchen wir überhaupt noch echte Broschüren und Magazine, wenn fast jeder alles digital auf dem Bildschirm liest?",
+            "lineEn": "Still need print brochures when people read on screens?"
+          },
+          {
+            "speaker": "Eva",
+            "gender": "female",
+            "lineDe": "Ich meine schon! Für eine Ausstellung oder eine Stadt-Tour ist eine praktische Broschüre viel angenehmer, weil kein Akku leer werden kann! Allerdings haben digitale Tabellen und Grafiken den Vorteil, dass man aktuelle Zahlen jederzeit sofort einfügen kann.",
+            "lineEn": "Print has no battery limit; digital allows live chart updates."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-h2-q1",
+            "prompt": "Welchen Vorteil hat laut Eva eine echte Broschüre?",
+            "options": [
+              "Sie ist billiger",
+              "Kein Akku kann leer werden",
+              "Man kann darauf klicken",
+              "Sie hat Videos"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kein Akku leer werden kann!",
+            "explanation": "No dead battery."
+          },
+          {
+            "id": "b1-03-l-h2-q2",
+            "prompt": "Welchen Vorteil haben digitale Tabellen und Grafiken?",
+            "options": [
+              "Sie sind bunter",
+              "Man kann aktuelle Zahlen jederzeit sofort einfügen",
+              "Man braucht keinen Monitor",
+              "Sie sind größer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "aktuelle Zahlen jederzeit sofort einfügen kann.",
+            "explanation": "Instant updates."
+          }
+        ]
+      },
+      {
+        "id": "b1-03-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Werbung im Alltag",
+        "contextEn": "Talking about ads in mailbox and online.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "lineDe": "Schau mal, schon wieder zehn bunte Anzeigen und eine riesige Reklame-Broschüre in meinem Briefkasten!",
+            "lineEn": "Ads and brochure in mailbox again!"
+          },
+          {
+            "speaker": "Sabine",
+            "gender": "female",
+            "lineDe": "Genau wie beim Fernsehen, wo nach jeder halben Stunde ein langer Spot kommt! Aber am meisten stört mich Werbung auf dem Smartphone: Wenn man gerade eine Nachricht tippen will, muss man plötzlich ein Video schließen, weil ein falsches Bild sich öffnet!",
+            "lineEn": "TV spots and smartphone popup videos."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-03-l-h3-q1",
+            "prompt": "Was stört Sabine am meisten?",
+            "options": [
+              "Werbung im Radio",
+              "Reklame im Briefkasten",
+              "Werbung auf dem Smartphone beim Tippen",
+              "Anzeigen im Magazin"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "am meisten stört mich Werbung auf dem Smartphone",
+            "explanation": "Smartphone ads."
+          },
+          {
+            "id": "b1-03-l-h3-q2",
+            "prompt": "Wie oft kommt laut Sabine beim Fernsehen ein Spot?",
+            "options": [
+              "Alle zehn Minuten",
+              "Nach jeder halben Stunde",
+              "Einmal am Abend",
+              "Nie"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nach jeder halben Stunde",
+            "explanation": "Every half hour."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "b1-03-w-e1",
+        "tier": "easy",
+        "formatLabel": "Anleitung",
+        "scenarioEn": "Write simple instructions for a grandparent on how to charge and turn on a tablet/smartphone.",
+        "promptDe": "Schreiben Sie Ihrer Oma eine kurze Anleitung: Wie lädt man den Akku auf und schaltet das Smartphone ein?",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-e1-p1",
+            "labelEn": "Explain charging",
+            "keywordsDe": [
+              "akku",
+              "aufladen",
+              "kabel",
+              "stecker",
+              "steckdose"
+            ]
+          },
+          {
+            "id": "b1-03-w-e1-p2",
+            "labelEn": "Explain turning on & tapping",
+            "keywordsDe": [
+              "einschalten",
+              "taste",
+              "klicken",
+              "bildschirm",
+              "symbol"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "zuerst",
+          "dann",
+          "damit"
+        ],
+        "modelAnswerDe": "Liebe Oma! Hier ist eine einfache Anleitung für dein Smartphone: Zuerst steckst du das Kabel in die Steckdose, um den Akku aufzuladen. Danach drückst du lange auf die Taste rechts, um das Gerät einzuschalten! Auf dem Bildschirm musst du dann nur noch auf das grüne Symbol klicken!"
+      },
+      {
+        "id": "b1-03-w-e2",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask IT support for help because a printer/copier or computer has an error.",
+        "promptDe": "Im Betrieb oder Kurs gibt es eine technische Störung. Schreiben Sie eine kurze E-Mail an den Techniker.",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-e2-p1",
+            "labelEn": "State malfunction",
+            "keywordsDe": [
+              "störung",
+              "kopierer",
+              "rechner",
+              "bildschirm",
+              "tastatur",
+              "funktioniert"
+            ]
+          },
+          {
+            "id": "b1-03-w-e2-p2",
+            "labelEn": "Ask for check/help",
+            "keywordsDe": [
+              "prüfen",
+              "reparieren",
+              "daten",
+              "kabel",
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "weil",
+          "obwohl",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Hallo Herr Paul! Unser Kopierer zeigt heute leider eine technische Störung an, obwohl genug Papier dort liegt! Außerdem ist die Tastatur an meinem Rechner nicht richtig angeschlossen. Könnten Sie heute Nachmittag die Geräte überprüfen, damit ich meine Broschüre drucken kann? Danke, Max!"
+      },
+      {
+        "id": "b1-03-w-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Write briefly about your favorite TV show or radio program.",
+        "promptDe": "Welche Sendung, Serie oder Reportage sehen oder hören Sie gern? Schreiben Sie kurz an Tom.",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-e3-p1",
+            "labelEn": "Name show type",
+            "keywordsDe": [
+              "serie",
+              "reportage",
+              "tv",
+              "fernsehen",
+              "sender",
+              "kanal"
+            ]
+          },
+          {
+            "id": "b1-03-w-e3-p2",
+            "labelEn": "Explain why liked",
+            "keywordsDe": [
+              "moderator",
+              "spannend",
+              "spaß",
+              "weil",
+              "hören"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "besonders"
+        ],
+        "modelAnswerDe": "Hallo Tom! Jeden Sonntag sehe ich im TV gern eine spannende Reportage über Technik und Wissenschaft auf meinem liebsten Sender! Der Moderator erklärt alles sehr klar, und am Ende gibt es oft tolle Videos. Was siehst du abends am liebsten? Anna."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-03-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write a critical comment on fake news or comments in online forums.",
+        "promptDe": "Schreiben Sie einen kurzen Kommentar für ein Magazin: Warum muss man Meldungen im Netz kritisch prüfen?",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-m1-p1",
+            "labelEn": "Mention online news & forums",
+            "keywordsDe": [
+              "netz",
+              "meldung",
+              "presse",
+              "forum",
+              "kommentar",
+              "user"
+            ]
+          },
+          {
+            "id": "b1-03-w-m1-p2",
+            "labelEn": "Stress verification/research",
+            "keywordsDe": [
+              "kritisch",
+              "recherche",
+              "prüfen",
+              "statistik",
+              "wahrheit",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "obwohl",
+          "weil",
+          "deshalb",
+          "statt"
+        ],
+        "modelAnswerDe": "Obwohl man im Netz jede Neuigkeit sofort lesen kann, sind nicht alle Meldungen automatisch wahr! Viele User schreiben in einem Forum oder Chat nur ihre eigene Meinung, ohne gründliche Recherche zu machen. Deshalb sollten Leser jeden Bericht kritisch überprüfen und mit bekannten Zeitungen der Presse vergleichen, statt alles sofort zu glauben!"
+      },
+      {
+        "id": "b1-03-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Advise a friend after their computer crashed or got a virus.",
+        "promptDe": "Ihr Freund hat wichtige Dateien verloren, weil sein Rechner einen Virus hatte. Geben Sie ihm praktische Ratschläge.",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-m2-p1",
+            "labelEn": "Mention virus & data loss",
+            "keywordsDe": [
+              "virus",
+              "rechner",
+              "festplatte",
+              "daten",
+              "software"
+            ]
+          },
+          {
+            "id": "b1-03-w-m2-p2",
+            "labelEn": "Advise backup & caution",
+            "keywordsDe": [
+              "sichern",
+              "laufwerk",
+              "klicken",
+              "löschen",
+              "ratschlag"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "weil",
+          "damit",
+          "außerdem",
+          "wenn"
+        ],
+        "modelAnswerDe": "Lieber Lukas! Es tut mir sehr leid, dass ein Virus deine Festplatte beschädigt hat! Mein wichtigster Ratschlag für die Zukunft ist: Du solltest alle wichtigen Daten jede Woche auf dem Laufwerk sichern, damit nichts verloren geht! Außerdem darfst du bei fremden Meldungen nie auf fremde Links klicken!"
+      },
+      {
+        "id": "b1-03-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "scenarioEn": "Complain to a service provider about a broken internet connection or mobile mailbox.",
+        "promptDe": "Ihre Verbindung im Netz hat oft eine Störung. Schreiben Sie an den Betrieb: Was passiert? Was fordern Sie?",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-m3-p1",
+            "labelEn": "Describe connection problem",
+            "keywordsDe": [
+              "störung",
+              "netz",
+              "netzwerk",
+              "mobilbox",
+              "rufnummer",
+              "funktionieren"
+            ]
+          },
+          {
+            "id": "b1-03-w-m3-p2",
+            "labelEn": "Ask for solution",
+            "keywordsDe": [
+              "lösen",
+              "überprüfen",
+              "kosten",
+              "frist",
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "obwohl",
+          "deshalb",
+          "weil",
+          "falls"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Seit einer Woche funktioniert mein Netzwerk zu Hause leider nicht mehr richtig, obwohl alle Kabel und Stecker geprüft wurden! Jedes Mal, wenn ich ein Video hochladen will, fällt das Netz aus! Deshalb bitte ich Sie, die Störung bis Freitag zu klären, weil ich den Rechner dringend für meine Arbeit brauche!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-03-w-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Discuss whether children and teens should use smartphones at school.",
+        "promptDe": "Smartphones in der Schule — sinnvoll oder schlecht? Schreiben Sie eine kurze Gespräch mit klaren Gründen.",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-h1-p1",
+            "labelEn": "Present pros (research/apps)",
+            "keywordsDe": [
+              "smartphone",
+              "schule",
+              "googeln",
+              "recherche",
+              "digital",
+              "vorteil"
+            ]
+          },
+          {
+            "id": "b1-03-w-h1-p2",
+            "labelEn": "Present cons (distraction/chat)",
+            "keywordsDe": [
+              "chat",
+              "stören",
+              "konzentrieren",
+              "nachteil",
+              "einerseits",
+              "andererseits"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "obwohl",
+          "deshalb",
+          "wenn"
+        ],
+        "modelAnswerDe": "Die Frage, ob Smartphones in die Schule gehören, wird heute überall diskutiert. Einerseits bietet die moderne Technik tolle Möglichkeiten, um schnell Wörter nachzuschlagen oder für ein Referat zu googeln. Andererseits können ständige Nachrichten im Chat die Schüler leicht stören, sodass sie sich nicht mehr auf den Unterricht konzentrieren! Deshalb finde ich es vernünftig, die Geräte nur bei speziellen Übungen einzuschalten."
+      },
+      {
+        "id": "b1-03-w-h2",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write a product review comparing a digital e-reader/tablet vs. printed brochures/books, or TV vs. streaming.",
+        "promptDe": "Alte und neue Medien im Vergleich: Kassette/CD/TV oder Video/Netz? Schreiben Sie über Ihre Erfahrungen.",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-h2-p1",
+            "labelEn": "Compare old & new tech",
+            "keywordsDe": [
+              "tv",
+              "fernsehen",
+              "cd-player",
+              "kassette",
+              "dvd",
+              "video",
+              "netz"
+            ]
+          },
+          {
+            "id": "b1-03-w-h2-p2",
+            "labelEn": "Reflect on changes",
+            "keywordsDe": [
+              "vergangenheit",
+              "heute",
+              "qualität",
+              "vorteil",
+              "bequem",
+              "inzwischen"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "während",
+          "obwohl",
+          "deshalb",
+          "früher",
+          "inzwischen"
+        ],
+        "modelAnswerDe": "Früher war die Spaß im Leben viel langsamer: Man hörte abends Musik von einer Kassette im CD-Player oder wartete auf die feste Zeit einer Sendung im Fernsehen. Inzwischen wählen Zuschauer im Netz selbst, wann sie ein Video oder eine ganze Serie sehen wollen! Obwohl digitale Systeme extrem praktisch sind, vermisse ich manchmal die Ruhe, wenn man ohne Werbung und ohne ständige Meldungen einfach nur eine gute Reportage sieht."
+      },
+      {
+        "id": "b1-03-w-h3",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write a proposal to your company/school to upgrade equipment and train staff.",
+        "promptDe": "Die alten Rechner und Kopierer machen oft Probleme. Schreiben Sie an die Leitung: Warum braucht man neue Technik und eine Anleitung?",
+        "requiredPoints": [
+          {
+            "id": "b1-03-w-h3-p1",
+            "labelEn": "Detail current issues",
+            "keywordsDe": [
+              "rechner",
+              "kopierer",
+              "störung",
+              "festplatte",
+              "system",
+              "langsam"
+            ]
+          },
+          {
+            "id": "b1-03-w-h3-p2",
+            "labelEn": "Propose solution & training",
+            "keywordsDe": [
+              "software",
+              "installieren",
+              "anleitung",
+              "einführen",
+              "verbessern",
+              "damit"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "weil",
+          "damit",
+          "obwohl",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Sehr geehrter Herr Leiter! Wie Sie wissen, haben unsere alten Rechner und der Kopierer bisher ständig Störungen, weil das System und die Software zu alt sind. Obwohl unser Team sich sehr bemüht, verlieren wir durch das Warten jeden Tag wertvolle Zeit! Deshalb schlage ich vor, neue Bildschirme anzuschaffen und gleichzeitig eine kurze Anleitung für alle Mitarbeiter einzuführen, damit die tägliche Kommunikation viel schneller funktioniert!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "b1-03-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about how you use technology and the internet daily.",
+        "promptDe": "Sprechen Sie über Smartphones, Computer und das Netz.",
+        "cueCards": [
+          "Smartphone",
+          "Rechner",
+          "Netz",
+          "checken"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention devices/actions",
+            "patternsDe": [
+              "smartphone",
+              "rechner",
+              "netz",
+              "checken",
+              "googeln",
+              "mailen"
+            ]
+          },
+          {
+            "labelEn": "Explain usage",
+            "patternsDe": [
+              "täglich",
+              "nachrichten",
+              "arbeit",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Ich benutze mein Smartphone und meinen Rechner täglich, um morgens meine E-Mails zu checken und im Netz Nachrichten zu googeln!",
+        "partnerQuestionDe": "Wie viele Stunden schauen Sie jeden Tag auf einen Bildschirm?"
+      },
+      {
+        "id": "b1-03-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about TV shows, radio, and magazines.",
+        "promptDe": "Welche Medien mögen Sie am liebsten: Fernsehen, Radio oder Magazin?",
+        "cueCards": [
+          "Fernsehen",
+          "Reportage",
+          "Magazin",
+          "Moderator"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name media formats",
+            "patternsDe": [
+              "fernsehen",
+              "tv",
+              "reportage",
+              "serie",
+              "magazin"
+            ]
+          },
+          {
+            "labelEn": "Explain preference",
+            "patternsDe": [
+              "moderator",
+              "interessant",
+              "weil",
+              "lieber"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Ich sehe abends lieber eine spannende Reportage mit einem guten Moderator im Fernsehen, und im Zug lese ich oft ein Magazin!",
+        "partnerQuestionDe": "Welche Serie können Sie im Moment empfehlen?"
+      },
+      {
+        "id": "b1-03-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a friend to help fix a software or connection issue.",
+        "promptDe": "Ihr Gerät funktioniert nicht richtig. Bitten Sie Ihren Partner um technische Hilfe.",
+        "cueCards": [
+          "Störung",
+          "Software",
+          "Kabel",
+          "aufladen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Describe issue",
+            "patternsDe": [
+              "störung",
+              "software",
+              "akku",
+              "kabel",
+              "stecker"
+            ]
+          },
+          {
+            "labelEn": "Ask for help",
+            "patternsDe": [
+              "könntest",
+              "checken",
+              "helfen",
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Mein Rechner hat heute leider eine Störung! Könntest du bitte die Software und das Kabel hinten prüfen?",
+        "partnerQuestionDe": "Hast du deine Daten vorher gesichert?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-03-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare reading printed newspapers vs. reading online blogs.",
+        "promptDe": "Lesen Sie lieber eine echte Zeitung oder aktuelle Berichte und Blogs im Netz?",
+        "cueCards": [
+          "Presse",
+          "Leser",
+          "bloggen",
+          "Kommentar"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare print vs online",
+            "patternsDe": [
+              "presse",
+              "zeitung",
+              "leser",
+              "bloggen",
+              "netz"
+            ]
+          },
+          {
+            "labelEn": "Explain preference",
+            "patternsDe": [
+              "aktuell",
+              "recherche",
+              "kommentar",
+              "weil",
+              "obwohl"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Ich lese am Morgen gern Berichte im Netz, weil sie immer aktuell sind und man sofort einen Kommentar schreiben kann! Aber am Wochenende mag ich die ruhige Presse aus Papier lieber.",
+        "partnerQuestionDe": "Vertrauen Sie jeder Meldung im Internet?"
+      },
+      {
+        "id": "b1-03-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Explain to someone how to create and upload a presentation with charts.",
+        "promptDe": "Ihr Kollege hat noch nie eine Grafik hochgeladen. Erklären Sie ihm die Schritte: Grafik einfügen, Tabelle prüfen, hochladen.",
+        "cueCards": [
+          "Grafik",
+          "Tabelle",
+          "einfügen",
+          "hochladen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Guide step by step",
+            "patternsDe": [
+              "grafik",
+              "tabelle",
+              "einfügen",
+              "hochladen",
+              "klicken"
+            ]
+          },
+          {
+            "labelEn": "Structure instructions",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "symbol",
+              "sichern",
+              "damit"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Das ist ganz einfach! Zuerst klickst du auf das kleine Symbol oben, um deine Grafik und die Tabelle einzufügen. Danach musst du die Datei sichern, und außerdem kannst du sie dann sofort hochladen!",
+        "partnerQuestionDe": "Welches Passwort muss ich beim Hochladen benutzen?"
+      },
+      {
+        "id": "b1-03-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Discuss whether there is too much advertising on TV and online.",
+        "promptDe": "Gibt es heute im TV und im Netz zu viel Werbung und Reklame?",
+        "cueCards": [
+          "Werbung",
+          "Reklame",
+          "Spot",
+          "Zuschauer"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Give view on ads",
+            "patternsDe": [
+              "werbung",
+              "reklame",
+              "spot",
+              "zuschauer"
+            ]
+          },
+          {
+            "labelEn": "Explain reasoning",
+            "patternsDe": [
+              "stört",
+              "kostenlos",
+              "einerseits",
+              "andererseits",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Einerseits finde ich lange Spots im Fernsehen sehr ärgerlich, weil sie jeden Film unterbrechen! Andererseits gibt es durch Werbung viele kostenlose Videos im Netz für alle Zuschauer.",
+        "partnerQuestionDe": "Welche Reklame finden Sie manchmal sogar witzig?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-03-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a big technical failure you experienced (virus, dead battery, lost file).",
+        "promptDe": "Erzählen Sie: Wann ist bei Ihnen ein Gerät ausgefallen oder eine Störung passiert? Wie haben Sie das Problem gelöst?",
+        "cueCards": [
+          "Störung",
+          "Virus",
+          "Festplatte",
+          "sichern"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past narrative",
+            "patternsDe": [
+              "passiert",
+              "ausgefallen",
+              "gecheckt",
+              "gesichert",
+              "gelöst"
+            ]
+          },
+          {
+            "labelEn": "Explain details & lesson",
+            "patternsDe": [
+              "störung",
+              "virus",
+              "festplatte",
+              "akku",
+              "deshalb",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Letztes Jahr ist meine alte Festplatte plötzlich ausgefallen, und alle Texte für mein Studium waren fast weg! Zuerst war ich wirklich traurig, aber ein guter Spezialist konnte die Daten retten! Seitdem sichere ich jede wichtige Kopie sofort auf einem zweiten Laufwerk.",
+        "partnerQuestionDe": "Wie oft sichern Sie heute Ihre Fotos und Daten?"
+      },
+      {
+        "id": "b1-03-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan producing a short school video or radio podcast together.",
+        "promptDe": "Sie möchten eine kurze Video-Reportage oder Radio-Sendung für die Schule machen. Planen Sie Rolle, Technik und Aufnahme.",
+        "cueCards": [
+          "Reportage",
+          "Aufnahme",
+          "Moderator",
+          "Lautsprecher"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Assign roles & gear",
+            "patternsDe": [
+              "reportage",
+              "aufnahme",
+              "moderator",
+              "reporter",
+              "video"
+            ]
+          },
+          {
+            "labelEn": "Organize workflow",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "recherche",
+              "könnten",
+              "damit"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Für unsere kleine Reportage sollten wir zuerst eine gute Recherche machen und drei kurze Fragen vorbereiten! Du könntest den Moderator spielen, und außerdem kümmere ich mich um die Kamera und den Musik für eine saubere Aufnahme!",
+        "partnerQuestionDe": "Wann laden wir das fertige Video auf die Plattform der Schule hoch?"
+      },
+      {
+        "id": "b1-03-s-h3",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "scenarioEn": "Discuss digital privacy vs. sharing everything on social platforms.",
+        "promptDe": "Teilen viele User zu viele private Daten auf Plattformen? Was sind die Gefahren?",
+        "cueCards": [
+          "User",
+          "Plattform",
+          "Daten",
+          "Personalien"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Discuss privacy risks",
+            "patternsDe": [
+              "user",
+              "plattform",
+              "daten",
+              "personalien",
+              "schutz",
+              "sicherheit"
+            ]
+          },
+          {
+            "labelEn": "Use nuanced connectors",
+            "patternsDe": [
+              "obwohl",
+              "einerseits",
+              "andererseits",
+              "deshalb",
+              "meiner meinung"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Meiner Meinung nach geben viele User im Netz viel zu schnell ihre Personalien oder private Bilder weiter! Obwohl es schön ist, mit Freunden in Kontakt zu bleiben, weiß man nie, wer die Daten später verwendet. Deshalb sollte jeder vorher genau überlegen, was er hochlädt!",
+        "partnerQuestionDe": "Was würden Sie nie in einem allgemeinen Forum schreiben?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4851 @@
+{
+  "id": "a1-c8",
+  "level": "A1",
+  "kind": "concept",
+  "order": 8,
+  "titleDe": "Konzept 8: Vergangenheit (Perfekt Intro)",
+  "titleEn": "Intro Past Tense (Perfekt, war, hatte)",
+  "description": "Perfekt with haben/sein for everyday verbs, plus war and hatte (Präteritum).",
+  "goetheFocus": "haben/sein + Partizip II, war & hatte",
+  "vocab": [
+    {
+      "id": "v-a1-c8-001",
+      "article": "",
+      "word": "gestern",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "yesterday",
+      "exampleDe": "Wir arbeiten gestern in Berlin.",
+      "exampleEn": "We work (yesterday) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "gestern"
+    },
+    {
+      "id": "v-a1-c8-002",
+      "article": "",
+      "word": "früher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "earlier / in the past",
+      "exampleDe": "Wir arbeiten früher in Berlin.",
+      "exampleEn": "We work (earlier / in the past) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "früher"
+    },
+    {
+      "id": "v-a1-c8-003",
+      "article": "",
+      "word": "geboren",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "born",
+      "exampleDe": "Es ist geboren.",
+      "exampleEn": "It is born.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "geboren"
+    },
+    {
+      "id": "v-a1-c8-004",
+      "article": "",
+      "word": "gestorben",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "died / deceased",
+      "exampleDe": "Es ist gestorben.",
+      "exampleEn": "It is died / deceased.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "gestorben"
+    },
+    {
+      "id": "v-a1-c8-005",
+      "article": "",
+      "word": "tot",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "dead",
+      "exampleDe": "Es ist tot.",
+      "exampleEn": "It is dead.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "tot"
+    },
+    {
+      "id": "v-a1-c8-006",
+      "article": "",
+      "word": "fertig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "ready / finished",
+      "exampleDe": "Das ist sehr fertig.",
+      "exampleEn": "That is very ready / finished.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "fertig"
+    },
+    {
+      "id": "v-a1-c8-007",
+      "article": "",
+      "word": "kaputt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "broken",
+      "exampleDe": "Es ist kaputt.",
+      "exampleEn": "It is broken.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "kaputt"
+    },
+    {
+      "id": "v-a1-c8-008",
+      "article": "",
+      "word": "zufrieden",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "satisfied",
+      "exampleDe": "Es ist zufrieden.",
+      "exampleEn": "It is satisfied.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "zufrieden"
+    },
+    {
+      "id": "v-a1-c8-009",
+      "article": "",
+      "word": "glücklich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "happy / fortunate",
+      "exampleDe": "Es ist glücklich.",
+      "exampleEn": "It is happy / fortunate.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "glücklich"
+    },
+    {
+      "id": "v-a1-c8-010",
+      "article": "",
+      "word": "wichtig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "important",
+      "exampleDe": "Es ist wichtig.",
+      "exampleEn": "It is important.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "wichtig"
+    },
+    {
+      "id": "v-a1-c8-011",
+      "article": "",
+      "word": "neu",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "new",
+      "exampleDe": "Das ist sehr neu.",
+      "exampleEn": "That is very new.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "neu"
+    },
+    {
+      "id": "v-a1-c8-012",
+      "article": "",
+      "word": "alt",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "old",
+      "exampleDe": "Es ist alt.",
+      "exampleEn": "It is old.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "alt"
+    },
+    {
+      "id": "v-a1-c8-013",
+      "article": "",
+      "word": "jung",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "young",
+      "exampleDe": "Es ist jung.",
+      "exampleEn": "It is young.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "jung"
+    },
+    {
+      "id": "v-a1-c8-014",
+      "article": "",
+      "word": "groß",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "big / tall",
+      "exampleDe": "Es ist groß.",
+      "exampleEn": "It is big / tall.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "groß"
+    },
+    {
+      "id": "v-a1-c8-015",
+      "article": "",
+      "word": "klein",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "small / short",
+      "exampleDe": "Es ist klein.",
+      "exampleEn": "It is small / short.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "klein"
+    },
+    {
+      "id": "v-a1-c8-016",
+      "article": "",
+      "word": "lang",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "long",
+      "exampleDe": "Das ist sehr lang.",
+      "exampleEn": "That is very long.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "lang"
+    },
+    {
+      "id": "v-a1-c8-017",
+      "article": "",
+      "word": "lange",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "for a long time",
+      "exampleDe": "Wir arbeiten lange in Berlin.",
+      "exampleEn": "We work (for a long time) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "lange"
+    },
+    {
+      "id": "v-a1-c8-018",
+      "article": "",
+      "word": "kurz",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "short",
+      "exampleDe": "Es ist kurz.",
+      "exampleEn": "It is short.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "kurz"
+    },
+    {
+      "id": "v-a1-c8-019",
+      "article": "",
+      "word": "schnell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "fast",
+      "exampleDe": "Es ist schnell.",
+      "exampleEn": "It is fast.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "schnell"
+    },
+    {
+      "id": "v-a1-c8-020",
+      "article": "",
+      "word": "langsam",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "slow",
+      "exampleDe": "Es ist langsam.",
+      "exampleEn": "It is slow.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "langsam"
+    },
+    {
+      "id": "v-a1-c8-021",
+      "article": "",
+      "word": "leicht",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "light / easy",
+      "exampleDe": "Das ist sehr leicht.",
+      "exampleEn": "That is very light / easy.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "leicht"
+    },
+    {
+      "id": "v-a1-c8-022",
+      "article": "",
+      "word": "schwer",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "heavy / difficult",
+      "exampleDe": "Es ist schwer.",
+      "exampleEn": "It is heavy / difficult.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "schwer"
+    },
+    {
+      "id": "v-a1-c8-023",
+      "article": "",
+      "word": "einfach",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "simple / one-way",
+      "exampleDe": "Es ist einfach.",
+      "exampleEn": "It is simple / one-way.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "einfach"
+    },
+    {
+      "id": "v-a1-c8-024",
+      "article": "",
+      "word": "schön",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "beautiful / nice",
+      "exampleDe": "Es ist schön.",
+      "exampleEn": "It is beautiful / nice.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "schön"
+    },
+    {
+      "id": "v-a1-c8-025",
+      "article": "",
+      "word": "normal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "normal",
+      "exampleDe": "Es ist normal.",
+      "exampleEn": "It is normal.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "normal"
+    },
+    {
+      "id": "v-a1-c8-026",
+      "article": "",
+      "word": "letzte",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "last",
+      "exampleDe": "Das ist sehr letzte.",
+      "exampleEn": "That is very last.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "letzte"
+    },
+    {
+      "id": "v-a1-c8-027",
+      "article": "",
+      "word": "nächste",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "next",
+      "exampleDe": "Es ist nächste.",
+      "exampleEn": "It is next.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "nächste"
+    },
+    {
+      "id": "v-a1-c8-028",
+      "article": "",
+      "word": "viel",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "much / a lot",
+      "exampleDe": "Wir arbeiten viel in Berlin.",
+      "exampleEn": "We work (much / a lot) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "viel"
+    },
+    {
+      "id": "v-a1-c8-029",
+      "article": "",
+      "word": "mehr",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "more",
+      "exampleDe": "Wir arbeiten mehr in Berlin.",
+      "exampleEn": "We work (more) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "mehr"
+    },
+    {
+      "id": "v-a1-c8-030",
+      "article": "",
+      "word": "wenig",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "little / few",
+      "exampleDe": "Wir arbeiten wenig in Berlin.",
+      "exampleEn": "We work (little / few) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "wenig"
+    },
+    {
+      "id": "v-a1-c8-031",
+      "article": "",
+      "word": "meiste",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "most",
+      "exampleDe": "Das ist sehr meiste.",
+      "exampleEn": "That is very most.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "meiste"
+    },
+    {
+      "id": "v-a1-c8-032",
+      "article": "",
+      "word": "bisschen",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "a little bit",
+      "exampleDe": "Wir arbeiten bisschen in Berlin.",
+      "exampleEn": "We work (a little bit) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "bisschen"
+    },
+    {
+      "id": "v-a1-c8-033",
+      "article": "",
+      "word": "erzählen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to tell / narrate",
+      "exampleDe": "Ich erzähle gern.",
+      "exampleEn": "I like to tell / narrate.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "erzähle"
+    },
+    {
+      "id": "v-a1-c8-034",
+      "article": "",
+      "word": "treffen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to meet",
+      "exampleDe": "Wir treffen heute.",
+      "exampleEn": "We meet today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "treffen"
+    },
+    {
+      "id": "v-a1-c8-035",
+      "article": "",
+      "word": "besuchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to visit",
+      "exampleDe": "Paul und Anna besuchen oft.",
+      "exampleEn": "Paul and Anna often visit.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "besuchen"
+    },
+    {
+      "id": "v-a1-c8-036",
+      "article": "",
+      "word": "feiern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to celebrate",
+      "exampleDe": "Ich feiere gern.",
+      "exampleEn": "I like to celebrate.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "feiere"
+    },
+    {
+      "id": "v-a1-c8-037",
+      "article": "",
+      "word": "grillen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to barbecue / grill",
+      "exampleDe": "Wir grillen heute.",
+      "exampleEn": "We barbecue / grill today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "grillen"
+    },
+    {
+      "id": "v-a1-c8-038",
+      "article": "",
+      "word": "riechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to smell",
+      "exampleDe": "Paul und Anna riechen oft.",
+      "exampleEn": "Paul and Anna often smell.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "riechen"
+    },
+    {
+      "id": "v-a1-c8-039",
+      "article": "",
+      "word": "bitter",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "bitter",
+      "exampleDe": "Es ist bitter.",
+      "exampleEn": "It is bitter.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "bitter"
+    },
+    {
+      "id": "v-a1-c8-040",
+      "article": "",
+      "word": "wunderbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "wonderful",
+      "exampleDe": "Es ist wunderbar.",
+      "exampleEn": "It is wonderful.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "wunderbar"
+    },
+    {
+      "id": "v-a1-c8-041",
+      "article": "der",
+      "word": "Dienstag",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "Tuesday",
+      "exampleDe": "Der Dienstag ist sehr wichtig.",
+      "exampleEn": "The Tuesday is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Dienstag"
+    },
+    {
+      "id": "v-a1-c8-042",
+      "article": "der",
+      "word": "Mittwoch",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "Wednesday",
+      "exampleDe": "Wir sprechen über den Mittwoch.",
+      "exampleEn": "We are talking about the Wednesday.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Mittwoch"
+    },
+    {
+      "id": "v-a1-c8-043",
+      "article": "der",
+      "word": "Donnerstag",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "Thursday",
+      "exampleDe": "Paul findet den Donnerstag gut.",
+      "exampleEn": "Paul thinks the Thursday is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Donnerstag"
+    },
+    {
+      "id": "v-a1-c8-044",
+      "article": "der",
+      "word": "Freitag",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "Friday",
+      "exampleDe": "Der Freitag ist hier.",
+      "exampleEn": "The Friday is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Freitag"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-c8-t1",
+      "tier": "easy",
+      "english": "Yesterday I was in Berlin.",
+      "acceptedAnswers": [
+        "Gestern war ich in Berlin."
+      ],
+      "grammarHint": "Präteritum of 'sein': ich war.",
+      "keyGrammarPoint": "Präteritum: ich war",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-037",
+        "v-a1-c1-001",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t2",
+      "tier": "easy",
+      "english": "Were you in Munich? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warst du in München?"
+      ],
+      "grammarHint": "Präteritum 'du warst'.",
+      "keyGrammarPoint": "Präteritum: warst du",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-008",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t3",
+      "tier": "easy",
+      "english": "He was happy.",
+      "acceptedAnswers": [
+        "Er war glücklich."
+      ],
+      "grammarHint": "'er war' + adjective.",
+      "keyGrammarPoint": "Präteritum: er war",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-037",
+        "v-a1-c8-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t4",
+      "tier": "easy",
+      "english": "She was satisfied.",
+      "acceptedAnswers": [
+        "Sie war zufrieden."
+      ],
+      "grammarHint": "'sie war zufrieden'.",
+      "keyGrammarPoint": "Präteritum: sie war",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c8-008"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t5",
+      "tier": "easy",
+      "english": "We were on time.",
+      "acceptedAnswers": [
+        "Wir waren pünktlich."
+      ],
+      "grammarHint": "Präteritum 'wir waren'.",
+      "keyGrammarPoint": "Präteritum: wir waren",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-037",
+        "v-a1-c6-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t6",
+      "tier": "easy",
+      "english": "You all were great/wonderful.",
+      "acceptedAnswers": [
+        "Ihr wart wunderbar."
+      ],
+      "grammarHint": "Präteritum 'ihr wart'.",
+      "keyGrammarPoint": "Präteritum: wart",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c8-040"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t7",
+      "tier": "easy",
+      "english": "Were you in Vienna? (formal)",
+      "acceptedAnswers": [
+        "Waren Sie in Wien?"
+      ],
+      "grammarHint": "Formal 'Waren Sie'.",
+      "keyGrammarPoint": "Präteritum: waren Sie",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t8",
+      "tier": "easy",
+      "english": "Yesterday I had time.",
+      "acceptedAnswers": [
+        "Gestern hatte ich Zeit."
+      ],
+      "grammarHint": "Präteritum of 'haben': ich hatte.",
+      "keyGrammarPoint": "Präteritum: ich hatte",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t9",
+      "tier": "easy",
+      "english": "Did you have a book? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hattest du ein Buch?"
+      ],
+      "grammarHint": "Präteritum 'du hattest'.",
+      "keyGrammarPoint": "Präteritum: du hattest",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c4-019",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t10",
+      "tier": "easy",
+      "english": "He had no problem.",
+      "acceptedAnswers": [
+        "Er hatte kein Problem."
+      ],
+      "grammarHint": "'er hatte' + 'kein Problem'.",
+      "keyGrammarPoint": "Präteritum: er hatte",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c2-031"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t11",
+      "tier": "easy",
+      "english": "We had a plan.",
+      "acceptedAnswers": [
+        "Wir hatten einen Plan."
+      ],
+      "grammarHint": "Präteritum 'wir hatten'.",
+      "keyGrammarPoint": "Präteritum: wir hatten",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t12",
+      "tier": "easy",
+      "english": "You all had a question.",
+      "acceptedAnswers": [
+        "Ihr hattet eine Frage."
+      ],
+      "grammarHint": "Präteritum 'ihr hattet'.",
+      "keyGrammarPoint": "Präteritum: ihr hattet",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t13",
+      "tier": "easy",
+      "english": "Did you have time? (formal)",
+      "acceptedAnswers": [
+        "Hatten Sie Zeit?"
+      ],
+      "grammarHint": "Formal 'Hatten Sie'.",
+      "keyGrammarPoint": "Präteritum: hatten Sie",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t14",
+      "tier": "easy",
+      "english": "I was born in Berlin.",
+      "acceptedAnswers": [
+        "Ich bin in Berlin geboren."
+      ],
+      "grammarHint": "Use 'sein + geboren' for birthplace.",
+      "keyGrammarPoint": "geboren",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c8-003"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t15",
+      "tier": "easy",
+      "english": "It was broken.",
+      "acceptedAnswers": [
+        "Es war kaputt."
+      ],
+      "grammarHint": "'kaputt' = broken.",
+      "keyGrammarPoint": "war kaputt",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-007"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t16",
+      "tier": "easy",
+      "english": "We were finished.",
+      "acceptedAnswers": [
+        "Wir waren fertig."
+      ],
+      "grammarHint": "'fertig' = finished/ready.",
+      "keyGrammarPoint": "waren fertig",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-037",
+        "v-a1-c8-006"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t17",
+      "tier": "easy",
+      "english": "Previously I lived in Hamburg.",
+      "acceptedAnswers": [
+        "Früher habe ich in Hamburg gewohnt."
+      ],
+      "grammarHint": "Perfekt: haben + gewohnt.",
+      "keyGrammarPoint": "Perfekt: gewohnt",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t18",
+      "tier": "easy",
+      "english": "Yesterday I learned a lot.",
+      "acceptedAnswers": [
+        "Gestern habe ich viel gelernt."
+      ],
+      "grammarHint": "Perfekt: habe ... gelernt.",
+      "keyGrammarPoint": "Perfekt: gelernt",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t19",
+      "tier": "easy",
+      "english": "She worked yesterday.",
+      "acceptedAnswers": [
+        "Sie hat gestern gearbeitet."
+      ],
+      "grammarHint": "Stem -t adds '-et': gearbeitet.",
+      "keyGrammarPoint": "Perfekt: gearbeitet",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t20",
+      "tier": "easy",
+      "english": "He bought a book.",
+      "acceptedAnswers": [
+        "Er hat ein Buch gekauft."
+      ],
+      "grammarHint": "Regular Perfekt: hat ... gekauft.",
+      "keyGrammarPoint": "Perfekt: gekauft",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t21",
+      "tier": "easy",
+      "english": "We ate well.",
+      "acceptedAnswers": [
+        "Wir haben gut gegessen."
+      ],
+      "grammarHint": "Irregular Partizip II: gegessen.",
+      "keyGrammarPoint": "Perfekt: gegessen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c1-031",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t22",
+      "tier": "easy",
+      "english": "I drank nothing.",
+      "acceptedAnswers": [
+        "Ich habe nichts getrunken."
+      ],
+      "grammarHint": "Irregular Partizip II: getrunken.",
+      "keyGrammarPoint": "Perfekt: getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-005",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t23",
+      "tier": "easy",
+      "english": "He read the newspaper.",
+      "acceptedAnswers": [
+        "Er hat die Zeitung gelesen."
+      ],
+      "grammarHint": "Strong verb Partizip II ends in '-en': gelesen.",
+      "keyGrammarPoint": "Perfekt: gelesen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t24",
+      "tier": "easy",
+      "english": "She wrote a sentence.",
+      "acceptedAnswers": [
+        "Sie hat einen Satz geschrieben."
+      ],
+      "grammarHint": "Partizip II: geschrieben.",
+      "keyGrammarPoint": "Perfekt: geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-028",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t25",
+      "tier": "easy",
+      "english": "I came yesterday.",
+      "acceptedAnswers": [
+        "Ich bin gestern gekommen."
+      ],
+      "grammarHint": "Movement verb uses 'sein': ist gekommen.",
+      "keyGrammarPoint": "Perfekt mit sein: gekommen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c8-001",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t26",
+      "tier": "easy",
+      "english": "He drove to Cologne.",
+      "acceptedAnswers": [
+        "Er ist nach Köln gefahren."
+      ],
+      "grammarHint": "'fahren' uses auxiliary 'sein': ist gefahren.",
+      "keyGrammarPoint": "Perfekt mit sein: gefahren",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-037",
+        "v-a1-c6-007",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t27",
+      "tier": "easy",
+      "english": "We went into the city.",
+      "acceptedAnswers": [
+        "Wir sind in die Stadt gegangen."
+      ],
+      "grammarHint": "'gehen' uses 'sein': sind gegangen.",
+      "keyGrammarPoint": "Perfekt mit sein: gegangen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t28",
+      "tier": "easy",
+      "english": "Anna arrived on Tuesday.",
+      "acceptedAnswers": [
+        "Anna ist am Dienstag angekommen."
+      ],
+      "grammarHint": "Separable Partizip II inserts '-ge-': angekommen.",
+      "keyGrammarPoint": "Separable Perfekt: angekommen",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-041",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t29",
+      "tier": "easy",
+      "english": "Paul called yesterday.",
+      "acceptedAnswers": [
+        "Paul hat gestern angerufen."
+      ],
+      "grammarHint": "Separable Partizip II: angerufen.",
+      "keyGrammarPoint": "Separable Perfekt: angerufen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c4-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t30",
+      "tier": "easy",
+      "english": "I cooked/barbecued on Tuesday.",
+      "acceptedAnswers": [
+        "Ich habe am Dienstag gegrillt."
+      ],
+      "grammarHint": "Perfekt with 'haben': grillen.",
+      "keyGrammarPoint": "Perfekt: grillen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-041",
+        "v-a1-c8-037"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t31",
+      "tier": "easy",
+      "english": "He cooked/barbecued.",
+      "acceptedAnswers": [
+        "Er hat gegrillt."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... gegrillt.",
+      "keyGrammarPoint": "Perfekt: grillen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c8-037"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t32",
+      "tier": "easy",
+      "english": "We cooked/barbecued yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern gegrillt."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... gegrillt.",
+      "keyGrammarPoint": "Perfekt: grillen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-037"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t33",
+      "tier": "easy",
+      "english": "I celebrated on Wednesday.",
+      "acceptedAnswers": [
+        "Ich habe am Mittwoch gefeiert."
+      ],
+      "grammarHint": "Perfekt with 'haben': feiern.",
+      "keyGrammarPoint": "Perfekt: feiern",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-042",
+        "v-a1-c8-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t34",
+      "tier": "easy",
+      "english": "He celebrated.",
+      "acceptedAnswers": [
+        "Er hat gefeiert."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... gefeiert.",
+      "keyGrammarPoint": "Perfekt: feiern",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c8-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t35",
+      "tier": "easy",
+      "english": "We celebrated yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern gefeiert."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... gefeiert.",
+      "keyGrammarPoint": "Perfekt: feiern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t36",
+      "tier": "easy",
+      "english": "I visited Anna on Thursday.",
+      "acceptedAnswers": [
+        "Ich habe am Donnerstag Anna besucht."
+      ],
+      "grammarHint": "Perfekt with 'haben': besuchen (insep.).",
+      "keyGrammarPoint": "Perfekt: besuchen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t37",
+      "tier": "easy",
+      "english": "He visited Anna.",
+      "acceptedAnswers": [
+        "Er hat Anna besucht."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... besucht.",
+      "keyGrammarPoint": "Perfekt: besuchen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t38",
+      "tier": "easy",
+      "english": "We visited Anna yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern Anna besucht."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... besucht.",
+      "keyGrammarPoint": "Perfekt: besuchen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t39",
+      "tier": "easy",
+      "english": "I told an example on Friday.",
+      "acceptedAnswers": [
+        "Ich habe am Freitag ein Beispiel erzählt."
+      ],
+      "grammarHint": "Perfekt with 'haben': erzählen (insep.).",
+      "keyGrammarPoint": "Perfekt: erzählen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t40",
+      "tier": "easy",
+      "english": "He told an example.",
+      "acceptedAnswers": [
+        "Er hat ein Beispiel erzählt."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... erzählt.",
+      "keyGrammarPoint": "Perfekt: erzählen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-035",
+        "v-a1-c8-033"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t41",
+      "tier": "easy",
+      "english": "We told an example yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern ein Beispiel erzählt."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... erzählt.",
+      "keyGrammarPoint": "Perfekt: erzählen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c4-019",
+        "v-a1-c5-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t42",
+      "tier": "easy",
+      "english": "I met Paul on Saturday.",
+      "acceptedAnswers": [
+        "Ich habe am Samstag Paul getroffen."
+      ],
+      "grammarHint": "Perfekt with 'haben': treffen -> getroffen.",
+      "keyGrammarPoint": "Perfekt: treffen -> getroffen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c7-037",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t43",
+      "tier": "easy",
+      "english": "He met Paul.",
+      "acceptedAnswers": [
+        "Er hat Paul getroffen."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... getroffen.",
+      "keyGrammarPoint": "Perfekt: treffen -> getroffen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t44",
+      "tier": "easy",
+      "english": "We met Paul yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern Paul getroffen."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... getroffen.",
+      "keyGrammarPoint": "Perfekt: treffen -> getroffen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t45",
+      "tier": "easy",
+      "english": "I asked the man on Sunday.",
+      "acceptedAnswers": [
+        "Ich habe am Sonntag den Mann gefragt."
+      ],
+      "grammarHint": "Perfekt with 'haben': fragen -> gefragt.",
+      "keyGrammarPoint": "Perfekt: fragen -> gefragt",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c7-039",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t46",
+      "tier": "easy",
+      "english": "He asked the man.",
+      "acceptedAnswers": [
+        "Er hat den Mann gefragt."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... gefragt.",
+      "keyGrammarPoint": "Perfekt: fragen -> gefragt",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t47",
+      "tier": "easy",
+      "english": "We asked the man yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern den Mann gefragt."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... gefragt.",
+      "keyGrammarPoint": "Perfekt: fragen -> gefragt",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t48",
+      "tier": "easy",
+      "english": "I helped the woman on Tuesday.",
+      "acceptedAnswers": [
+        "Ich habe am Dienstag der Frau geholfen."
+      ],
+      "grammarHint": "Perfekt with 'haben': helfen -> geholfen.",
+      "keyGrammarPoint": "Perfekt: helfen -> geholfen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-041",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t49",
+      "tier": "easy",
+      "english": "He helped the woman.",
+      "acceptedAnswers": [
+        "Er hat der Frau geholfen."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... geholfen.",
+      "keyGrammarPoint": "Perfekt: helfen -> geholfen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t50",
+      "tier": "easy",
+      "english": "We helped the woman yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern der Frau geholfen."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... geholfen.",
+      "keyGrammarPoint": "Perfekt: helfen -> geholfen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t51",
+      "tier": "easy",
+      "english": "I found the book on Wednesday.",
+      "acceptedAnswers": [
+        "Ich habe am Mittwoch das Buch gefunden."
+      ],
+      "grammarHint": "Perfekt with 'haben': finden -> gefunden.",
+      "keyGrammarPoint": "Perfekt: finden -> gefunden",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-042",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t52",
+      "tier": "easy",
+      "english": "He found the book.",
+      "acceptedAnswers": [
+        "Er hat das Buch gefunden."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... gefunden.",
+      "keyGrammarPoint": "Perfekt: finden -> gefunden",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-014"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t53",
+      "tier": "easy",
+      "english": "We found the book yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern das Buch gefunden."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... gefunden.",
+      "keyGrammarPoint": "Perfekt: finden -> gefunden",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t54",
+      "tier": "easy",
+      "english": "I seen the city on Thursday.",
+      "acceptedAnswers": [
+        "Ich habe am Donnerstag die Stadt gesehen."
+      ],
+      "grammarHint": "Perfekt with 'haben': sehen -> gesehen.",
+      "keyGrammarPoint": "Perfekt: sehen -> gesehen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t55",
+      "tier": "easy",
+      "english": "He seen the city.",
+      "acceptedAnswers": [
+        "Er hat die Stadt gesehen."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... gesehen.",
+      "keyGrammarPoint": "Perfekt: sehen -> gesehen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c2-010"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t56",
+      "tier": "easy",
+      "english": "We seen the city yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern die Stadt gesehen."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... gesehen.",
+      "keyGrammarPoint": "Perfekt: sehen -> gesehen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t57",
+      "tier": "easy",
+      "english": "I spoken with Lukas on Friday.",
+      "acceptedAnswers": [
+        "Ich habe am Freitag mit Lukas gesprochen."
+      ],
+      "grammarHint": "Perfekt with 'haben': sprechen -> gesprochen.",
+      "keyGrammarPoint": "Perfekt: sprechen -> gesprochen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t58",
+      "tier": "easy",
+      "english": "He spoken with Lukas.",
+      "acceptedAnswers": [
+        "Er hat mit Lukas gesprochen."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... gesprochen.",
+      "keyGrammarPoint": "Perfekt: sprechen -> gesprochen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t59",
+      "tier": "easy",
+      "english": "We spoken with Lukas yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern mit Lukas gesprochen."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... gesprochen.",
+      "keyGrammarPoint": "Perfekt: sprechen -> gesprochen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t60",
+      "tier": "easy",
+      "english": "I slept long on Saturday.",
+      "acceptedAnswers": [
+        "Ich habe am Samstag lange geschlafen."
+      ],
+      "grammarHint": "Perfekt with 'haben': schlafen -> geschlafen.",
+      "keyGrammarPoint": "Perfekt: schlafen -> geschlafen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c7-037",
+        "v-a1-c8-017"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t61",
+      "tier": "easy",
+      "english": "He slept long.",
+      "acceptedAnswers": [
+        "Er hat lange geschlafen."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... geschlafen.",
+      "keyGrammarPoint": "Perfekt: schlafen -> geschlafen",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c8-017",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t62",
+      "tier": "easy",
+      "english": "We slept long yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern lange geschlafen."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... geschlafen.",
+      "keyGrammarPoint": "Perfekt: schlafen -> geschlafen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-017",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t63",
+      "tier": "easy",
+      "english": "I waited long on Sunday.",
+      "acceptedAnswers": [
+        "Ich habe am Sonntag lange gewartet."
+      ],
+      "grammarHint": "Perfekt with 'haben': warten -> gewartet.",
+      "keyGrammarPoint": "Perfekt: warten -> gewartet",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c7-039",
+        "v-a1-c8-017"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t64",
+      "tier": "easy",
+      "english": "He waited long.",
+      "acceptedAnswers": [
+        "Er hat lange gewartet."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... gewartet.",
+      "keyGrammarPoint": "Perfekt: warten -> gewartet",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c8-017",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t65",
+      "tier": "easy",
+      "english": "We waited long yesterday.",
+      "acceptedAnswers": [
+        "Wir haben gestern lange gewartet."
+      ],
+      "grammarHint": "1st plural Perfekt: haben ... gewartet.",
+      "keyGrammarPoint": "Perfekt: warten -> gewartet",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c8-017",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t66",
+      "tier": "easy",
+      "english": "I repaired the machine on Tuesday.",
+      "acceptedAnswers": [
+        "Ich habe am Dienstag den Automaten repariert."
+      ],
+      "grammarHint": "Perfekt with 'haben': -ieren has no ge-.",
+      "keyGrammarPoint": "Perfekt: -ieren has no ge-",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c6-002",
+        "v-a1-c8-041",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t67",
+      "tier": "easy",
+      "english": "He repaired the machine.",
+      "acceptedAnswers": [
+        "Er hat den Automaten repariert."
+      ],
+      "grammarHint": "3rd sg Perfekt: hat ... repariert.",
+      "keyGrammarPoint": "Perfekt: -ieren has no ge-",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c2-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t68",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you cooked/barbecued? / Did you barbecue?",
+      "acceptedAnswers": [
+        "Hast du gegrillt?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'gegrillt' at the end.",
+      "keyGrammarPoint": "Perfekt question: grillen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c8-037"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t69",
+      "tier": "intermediate",
+      "english": "Did she barbecue yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern gegrillt?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-037"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t70",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you celebrated? / Did you celebrate?",
+      "acceptedAnswers": [
+        "Hast du gefeiert?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'gefeiert' at the end.",
+      "keyGrammarPoint": "Perfekt question: feiern",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c8-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t71",
+      "tier": "intermediate",
+      "english": "Did she celebrate yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern gefeiert?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t72",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you visited Anna? / Did you visit Anna?",
+      "acceptedAnswers": [
+        "Hast du Anna besucht?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'besucht' at the end.",
+      "keyGrammarPoint": "Perfekt question: besuchen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t73",
+      "tier": "intermediate",
+      "english": "Did she visit Anna yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern Anna besucht?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t74",
+      "tier": "intermediate",
+      "english": "tell an example?",
+      "acceptedAnswers": [
+        "Hast du ein Beispiel erzählt?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'erzählt' at the end.",
+      "keyGrammarPoint": "Perfekt question: erzählen (insep.)",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c4-019",
+        "v-a1-c5-035",
+        "v-a1-c8-033"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t75",
+      "tier": "intermediate",
+      "english": "tell an example yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern ein Beispiel erzählt?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c4-019",
+        "v-a1-c5-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t76",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you met Paul? / Did you meet Paul?",
+      "acceptedAnswers": [
+        "Hast du Paul getroffen?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'getroffen' at the end.",
+      "keyGrammarPoint": "Perfekt question: treffen -> getroffen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t77",
+      "tier": "intermediate",
+      "english": "Did she meet Paul yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern Paul getroffen?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t78",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you asked the man? / Did you ask the man?",
+      "acceptedAnswers": [
+        "Hast du den Mann gefragt?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'gefragt' at the end.",
+      "keyGrammarPoint": "Perfekt question: fragen -> gefragt",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t79",
+      "tier": "intermediate",
+      "english": "Did she ask the man yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern den Mann gefragt?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t80",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you helped the woman? / Did you help the woman?",
+      "acceptedAnswers": [
+        "Hast du der Frau geholfen?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'geholfen' at the end.",
+      "keyGrammarPoint": "Perfekt question: helfen -> geholfen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t81",
+      "tier": "intermediate",
+      "english": "Did she help the woman yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern der Frau geholfen?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t82",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you found the book? / Did you find the book?",
+      "acceptedAnswers": [
+        "Hast du das Buch gefunden?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'gefunden' at the end.",
+      "keyGrammarPoint": "Perfekt question: finden -> gefunden",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c2-014"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t83",
+      "tier": "intermediate",
+      "english": "Did she find the book yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern das Buch gefunden?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t84",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you seen the city? / Did you see the city?",
+      "acceptedAnswers": [
+        "Hast du die Stadt gesehen?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'gesehen' at the end.",
+      "keyGrammarPoint": "Perfekt question: sehen -> gesehen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c2-010"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t85",
+      "tier": "intermediate",
+      "english": "Did she see the city yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern die Stadt gesehen?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t86",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you spoken with Lukas? / Did you speak with Lukas?",
+      "acceptedAnswers": [
+        "Hast du mit Lukas gesprochen?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'gesprochen' at the end.",
+      "keyGrammarPoint": "Perfekt question: sprechen -> gesprochen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t87",
+      "tier": "intermediate",
+      "english": "Did she speak with Lukas yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern mit Lukas gesprochen?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c4-023",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t88",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you slept long? / Did you sleep long?",
+      "acceptedAnswers": [
+        "Hast du lange geschlafen?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'geschlafen' at the end.",
+      "keyGrammarPoint": "Perfekt question: schlafen -> geschlafen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c8-017",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t89",
+      "tier": "intermediate",
+      "english": "Did she sleep long yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern lange geschlafen?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-017",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t90",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you waited long? / Did you wait long?",
+      "acceptedAnswers": [
+        "Hast du lange gewartet?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'gewartet' at the end.",
+      "keyGrammarPoint": "Perfekt question: warten -> gewartet",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c8-017",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t91",
+      "tier": "intermediate",
+      "english": "Did she wait long yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern lange gewartet?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-017",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t92",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you repaired the machine? / Did you repair the machine?",
+      "acceptedAnswers": [
+        "Hast du den Automaten repariert?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'repariert' at the end.",
+      "keyGrammarPoint": "Perfekt question: -ieren has no ge-",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c2-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t93",
+      "tier": "intermediate",
+      "english": "Did she repair the machine yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern den Automaten repariert?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c3-042"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t94",
+      "tier": "intermediate",
+      "english": "Did you (sg. inf.)—Have you explained the word? / Did you explain the word?",
+      "acceptedAnswers": [
+        "Hast du das Wort erklärt?"
+      ],
+      "grammarHint": "Question puts 'Hast' first and 'erklärt' at the end.",
+      "keyGrammarPoint": "Perfekt question: er- has no ge-",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c5-027",
+        "v-a1-c3-014"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t95",
+      "tier": "intermediate",
+      "english": "Did she explain the word yesterday?",
+      "acceptedAnswers": [
+        "Hat sie gestern das Wort erklärt?"
+      ],
+      "grammarHint": "3rd sg question: 'Hat sie ...?'",
+      "keyGrammarPoint": "Perfekt question",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c5-001",
+        "v-a1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t96",
+      "tier": "intermediate",
+      "english": "Did you grill on Friday? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie am Freitag gegrillt?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): grillen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c8-037"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t97",
+      "tier": "intermediate",
+      "english": "Did you visit Paul? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Paul besucht?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): besuchen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t98",
+      "tier": "intermediate",
+      "english": "Did you meet Anna? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Anna getroffen?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): treffen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t99",
+      "tier": "intermediate",
+      "english": "Did you read the newspaper? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie die Zeitung gelesen?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): lesen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t100",
+      "tier": "intermediate",
+      "english": "Did you write the word? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie das Wort geschrieben?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): schreiben",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-027",
+        "v-a1-c2-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t101",
+      "tier": "intermediate",
+      "english": "Did you eat well? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie gut gegessen?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): essen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c1-031",
+        "v-a1-c2-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t102",
+      "tier": "intermediate",
+      "english": "Did you drink nothing? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie nichts getrunken?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): trinken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-005",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t103",
+      "tier": "intermediate",
+      "english": "Did you sleep long? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie lange geschlafen?"
+      ],
+      "grammarHint": "Formal Perfekt question.",
+      "keyGrammarPoint": "Perfekt (Sie): schlafen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-017",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t104",
+      "tier": "intermediate",
+      "english": "Did you go into the city? (formal)",
+      "acceptedAnswers": [
+        "Sind Sie in die Stadt gegangen?"
+      ],
+      "grammarHint": "'gehen' uses 'sein': Sind Sie ... gegangen?",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t105",
+      "tier": "intermediate",
+      "english": "Did he arrive on time?",
+      "acceptedAnswers": [
+        "Ist er pünktlich angekommen?"
+      ],
+      "grammarHint": "'ankommen' uses 'sein' + angekommen.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-002",
+        "v-a1-c6-042",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t106",
+      "tier": "intermediate",
+      "english": "Did they fly to Vienna?",
+      "acceptedAnswers": [
+        "Sind sie nach Wien geflogen?"
+      ],
+      "grammarHint": "'fliegen' uses 'sein': sind ... geflogen.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-c6-007",
+        "v-a1-c4-007"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t107",
+      "tier": "intermediate",
+      "english": "Did you drive fast? (sg. inf.)",
+      "acceptedAnswers": [
+        "Bist du schnell gefahren?"
+      ],
+      "grammarHint": "'fahren' uses 'sein': Bist du ... gefahren?",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-008",
+        "v-a1-c8-019",
+        "v-a1-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t108",
+      "tier": "intermediate",
+      "english": "Did Anna stay in Berlin?",
+      "acceptedAnswers": [
+        "Ist Anna in Berlin geblieben?"
+      ],
+      "grammarHint": "Important! 'bleiben' takes 'sein': ist geblieben!",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t109",
+      "tier": "intermediate",
+      "english": "Did Lukas run fast?",
+      "acceptedAnswers": [
+        "Ist Lukas schnell gelaufen?"
+      ],
+      "grammarHint": "'laufen' uses 'sein': ist gelaufen.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-019",
+        "v-a1-c2-023"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t110",
+      "tier": "intermediate",
+      "english": "Did the children get up?",
+      "acceptedAnswers": [
+        "Sind die Kinder aufgestanden?"
+      ],
+      "grammarHint": "'aufstehen' uses 'sein': aufgestanden.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c4-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t111",
+      "tier": "intermediate",
+      "english": "Did you all move house on Friday?",
+      "acceptedAnswers": [
+        "Seid ihr am Freitag umgezogen?"
+      ],
+      "grammarHint": "'umziehen' uses 'sein': umgezogen.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c4-028"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t112",
+      "tier": "intermediate",
+      "english": "Did you get off here? (formal)",
+      "acceptedAnswers": [
+        "Sind Sie hier ausgestiegen?"
+      ],
+      "grammarHint": "Separable 'aussteigen' uses 'sein'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c4-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t113",
+      "tier": "intermediate",
+      "english": "When did you get on? (sg. inf.)",
+      "acceptedAnswers": [
+        "Wann bist du eingestiegen?"
+      ],
+      "grammarHint": "W-question + sein + eingestiegen.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-013",
+        "v-a1-c1-037",
+        "v-a1-c1-008",
+        "v-a1-c4-019"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t114",
+      "tier": "intermediate",
+      "english": "Where did you meet Paul? (formal)",
+      "acceptedAnswers": [
+        "Wo haben Sie Paul getroffen?"
+      ],
+      "grammarHint": "'treffen' -> 'getroffen' with 'haben'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t115",
+      "tier": "intermediate",
+      "english": "What did she tell yesterday?",
+      "acceptedAnswers": [
+        "Was hat sie gestern erzählt?"
+      ],
+      "grammarHint": "Inseparable 'erzählen' -> 'erzählt' (no ge-).",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-008",
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-033"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t116",
+      "tier": "intermediate",
+      "english": "Who visited you on Sunday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Wer hat dich am Sonntag besucht?"
+      ],
+      "grammarHint": "Inseparable 'besuchen' -> 'besucht' (no ge-).",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-007",
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c6-002",
+        "v-a1-c7-039"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t117",
+      "tier": "intermediate",
+      "english": "How did you find the book? (formal)",
+      "acceptedAnswers": [
+        "Wie haben Sie das Buch gefunden?"
+      ],
+      "grammarHint": "'finden' -> 'gefunden'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t118",
+      "tier": "intermediate",
+      "english": "Why did you wait so long? (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum hast du so lange gewartet?"
+      ],
+      "grammarHint": "W-word + haben + gewartet.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c7-032",
+        "v-a1-c8-017"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t119",
+      "tier": "intermediate",
+      "english": "Did you fill out the sheet? (formal)",
+      "acceptedAnswers": [
+        "Haben Sie den Bogen ausgefüllt?"
+      ],
+      "grammarHint": "Separable 'ausfüllen' -> 'ausgefüllt'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-c2-033",
+        "v-a1-c4-016"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t120",
+      "tier": "intermediate",
+      "english": "Did he pick up the child?",
+      "acceptedAnswers": [
+        "Hat er das Kind abgeholt?"
+      ],
+      "grammarHint": "Separable 'abholen' -> 'abgeholt'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-002",
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c4-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t121",
+      "tier": "intermediate",
+      "english": "Did you invite Anna? (sg. inf.)",
+      "acceptedAnswers": [
+        "Hast du Anna eingeladen?"
+      ],
+      "grammarHint": "Separable 'einladen' -> 'eingeladen'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c4-021"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t122",
+      "tier": "intermediate",
+      "english": "Who turned on the machine?",
+      "acceptedAnswers": [
+        "Wer hat den Automaten angemacht?"
+      ],
+      "grammarHint": "Separable 'anmachen' -> 'angemacht'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-007",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c4-011"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t123",
+      "tier": "intermediate",
+      "english": "Why did she turn it off?",
+      "acceptedAnswers": [
+        "Warum hat sie es ausgemacht?"
+      ],
+      "grammarHint": "Separable 'ausmachen' -> 'ausgemacht'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c1-004",
+        "v-a1-c4-012"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t124",
+      "tier": "intermediate",
+      "english": "We got to know Lisa in Berlin.",
+      "acceptedAnswers": [
+        "Wir haben Lisa in Berlin kennengelernt."
+      ],
+      "grammarHint": "'kennenlernen' -> 'kennengelernt'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-c4-029"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t125",
+      "tier": "intermediate",
+      "english": "They watched TV yesterday.",
+      "acceptedAnswers": [
+        "Sie haben gestern ferngesehen."
+      ],
+      "grammarHint": "'fernsehen' -> 'ferngesehen'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c4-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t126",
+      "tier": "intermediate",
+      "english": "I brought an example along.",
+      "acceptedAnswers": [
+        "Ich habe ein Beispiel mitgebracht."
+      ],
+      "grammarHint": "'mitbringen' -> 'mitgebracht'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-035",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t127",
+      "tier": "intermediate",
+      "english": "Was he in Hamburg?",
+      "acceptedAnswers": [
+        "War er in Hamburg?"
+      ],
+      "grammarHint": "Präteritum question with 'war'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-002",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t128",
+      "tier": "intermediate",
+      "english": "Was she happy yesterday?",
+      "acceptedAnswers": [
+        "War sie gestern glücklich?"
+      ],
+      "grammarHint": "Präteritum 'war' + 'glücklich'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-c8-001",
+        "v-a1-c8-009"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t129",
+      "tier": "intermediate",
+      "english": "Did he have a question?",
+      "acceptedAnswers": [
+        "Hatte er eine Frage?"
+      ],
+      "grammarHint": "Präteritum question with 'hatte'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-002",
+        "v-a1-c5-002",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t130",
+      "tier": "intermediate",
+      "english": "Did they have time on Friday?",
+      "acceptedAnswers": [
+        "Hatten sie am Freitag Zeit?"
+      ],
+      "grammarHint": "Plural 'hatten' in question.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t131",
+      "tier": "intermediate",
+      "english": "Where were you yesterday? (sg. inf.)",
+      "acceptedAnswers": [
+        "Wo warst du gestern?"
+      ],
+      "grammarHint": "W-question with 'warst'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c1-008",
+        "v-a1-c8-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t132",
+      "tier": "intermediate",
+      "english": "Where were you all on Tuesday?",
+      "acceptedAnswers": [
+        "Wo wart ihr am Dienstag?"
+      ],
+      "grammarHint": "2nd plural 'wart'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-010",
+        "v-a1-c1-037",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-041"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t133",
+      "tier": "intermediate",
+      "english": "Who was at the counter?",
+      "acceptedAnswers": [
+        "Wer war am Schalter?"
+      ],
+      "grammarHint": "W-question with 'war'.",
+      "keyGrammarPoint": "Perfekt / Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c7-007",
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c3-041"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t134",
+      "tier": "intermediate",
+      "english": "Previously I was often in Cologne.",
+      "acceptedAnswers": [
+        "Früher war ich oft in Köln."
+      ],
+      "grammarHint": "Präteritum 'war' with 'früher'.",
+      "keyGrammarPoint": "früher + war",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-037",
+        "v-a1-c1-001",
+        "v-a1-c7-025",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t135",
+      "tier": "hard",
+      "english": "Yesterday evening we celebrated and barbecued together.",
+      "acceptedAnswers": [
+        "Gestern Abend haben wir zusammen gefeiert und gegrillt."
+      ],
+      "grammarHint": "One auxiliary 'haben' covers two Partizip II verbs.",
+      "keyGrammarPoint": "Dual Partizip II",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c6-037",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-c6-036"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t136",
+      "tier": "hard",
+      "english": "Previously Anna lived in a village, then she moved to Vienna.",
+      "acceptedAnswers": [
+        "Früher hat Anna in einem Dorf gewohnt, dann ist sie nach Wien umgezogen."
+      ],
+      "grammarHint": "Contrast 'hat gewohnt' (haben) and 'ist umgezogen' (sein).",
+      "keyGrammarPoint": "haben vs sein in Perfekt",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c6-001",
+        "v-a1-c5-002",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t137",
+      "tier": "hard",
+      "english": "On Friday I visited Paul, and on Saturday he was with me.",
+      "acceptedAnswers": [
+        "Am Freitag habe ich Paul besucht, und am Samstag war er bei mir."
+      ],
+      "grammarHint": "Combine Perfekt ('habe besucht') and Präteritum ('war').",
+      "keyGrammarPoint": "Perfekt + Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t138",
+      "tier": "hard",
+      "english": "I had no time yesterday, because I worked very long.",
+      "acceptedAnswers": [
+        "Ich hatte gestern keine Zeit, denn ich habe sehr lange gearbeitet."
+      ],
+      "grammarHint": "'hatte' (Präteritum) + 'denn' + Perfekt.",
+      "keyGrammarPoint": "hatte + denn + Perfekt",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c8-001",
+        "v-a1-c5-003",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t139",
+      "tier": "hard",
+      "english": "The city was nice, we saw all the sights!",
+      "acceptedAnswers": [
+        "Die Stadt war schön, wir haben alle Sehenswürdigkeiten gesehen!"
+      ],
+      "grammarHint": "Predictate adj 'schön' + plural 'alle Sehenswürdigkeiten'.",
+      "keyGrammarPoint": "war + Perfekt",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c8-024",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t140",
+      "tier": "hard",
+      "english": "My child was born in Dresden, and now we live in Berlin.",
+      "acceptedAnswers": [
+        "Mein Kind ist in Dresden geboren, und jetzt wohnen wir in Berlin."
+      ],
+      "grammarHint": "'ist ... geboren' + present tense.",
+      "keyGrammarPoint": "geboren + present",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-019",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c8-003"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t141",
+      "tier": "hard",
+      "english": "Why did you call so late? Because I arrived late! (sg. inf.)",
+      "acceptedAnswers": [
+        "Warum hast du so spät angerufen? Denn ich bin spät angekommen!"
+      ],
+      "grammarHint": "'hat angerufen' vs 'bin angekommen'.",
+      "keyGrammarPoint": "haben vs sein",
+      "requiredVocabIds": [
+        "v-a1-c7-014",
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c7-032",
+        "v-a1-c6-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t142",
+      "tier": "hard",
+      "english": "Yesterday the machine was broken, so Paul repaired it immediately.",
+      "acceptedAnswers": [
+        "Gestern war der Automat kaputt, also hat Paul ihn sofort repariert."
+      ],
+      "grammarHint": "'also' triggers inversion: 'also hat Paul ... repariert'.",
+      "keyGrammarPoint": "war + also + repariert",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c3-042",
+        "v-a1-c8-007"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t143",
+      "tier": "hard",
+      "english": "Who came late on Wednesday? Lukas, because he slept long!",
+      "acceptedAnswers": [
+        "Wer ist am Mittwoch spät gekommen? Lukas, denn er hat lange geschlafen!"
+      ],
+      "grammarHint": "'ist gekommen' vs 'hat geschlafen'.",
+      "keyGrammarPoint": "gekommen vs geschlafen",
+      "requiredVocabIds": [
+        "v-a1-c7-007",
+        "v-a1-c1-037",
+        "v-a1-c6-002",
+        "v-a1-c8-042",
+        "v-a1-c6-043"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t144",
+      "tier": "hard",
+      "english": "How long did it take? Only a moment, it was very quick!",
+      "acceptedAnswers": [
+        "Wie lange hat es gedauert? Nur einen Moment, es war sehr schnell!"
+      ],
+      "grammarHint": "'dauern' -> 'hat gedauert' + 'einen Moment' (Akk).",
+      "keyGrammarPoint": "gedauert + Akk time",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c8-017",
+        "v-a1-c1-038",
+        "v-a1-c1-004",
+        "v-a1-c3-018"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t145",
+      "tier": "hard",
+      "english": "On tuesday Anna arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am dienstag ist Anna in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-041",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t146",
+      "tier": "hard",
+      "english": "Previously Anna had little time, but now Anna is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Anna wenig Zeit, aber jetzt ist Anna sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t147",
+      "tier": "hard",
+      "english": "It was important, so Anna wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Anna den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t148",
+      "tier": "hard",
+      "english": "Yesterday Anna bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Anna ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t149",
+      "tier": "hard",
+      "english": "Did you meet Anna on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Anna am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t150",
+      "tier": "hard",
+      "english": "On wednesday Paul arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am mittwoch ist Paul in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-042",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t151",
+      "tier": "hard",
+      "english": "Previously Paul had little time, but now Paul is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Paul wenig Zeit, aber jetzt ist Paul sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t152",
+      "tier": "hard",
+      "english": "It was important, so Paul wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Paul den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t153",
+      "tier": "hard",
+      "english": "Yesterday Paul bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Paul ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t154",
+      "tier": "hard",
+      "english": "Did you meet Paul on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Paul am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t155",
+      "tier": "hard",
+      "english": "On thursday Lisa arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am donnerstag ist Lisa in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t156",
+      "tier": "hard",
+      "english": "Previously Lisa had little time, but now Lisa is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Lisa wenig Zeit, aber jetzt ist Lisa sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t157",
+      "tier": "hard",
+      "english": "It was important, so Lisa wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Lisa den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t158",
+      "tier": "hard",
+      "english": "Yesterday Lisa bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Lisa ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t159",
+      "tier": "hard",
+      "english": "Did you meet Lisa on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Lisa am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t160",
+      "tier": "hard",
+      "english": "On friday Lukas arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am freitag ist Lukas in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t161",
+      "tier": "hard",
+      "english": "Previously Lukas had little time, but now Lukas is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Lukas wenig Zeit, aber jetzt ist Lukas sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t162",
+      "tier": "hard",
+      "english": "It was important, so Lukas wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Lukas den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t163",
+      "tier": "hard",
+      "english": "Yesterday Lukas bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Lukas ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t164",
+      "tier": "hard",
+      "english": "Did you meet Lukas on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Lukas am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t165",
+      "tier": "hard",
+      "english": "On saturday Sara arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am samstag ist Sara in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c7-037",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t166",
+      "tier": "hard",
+      "english": "Previously Sara had little time, but now Sara is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Sara wenig Zeit, aber jetzt ist Sara sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t167",
+      "tier": "hard",
+      "english": "It was important, so Sara wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Sara den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t168",
+      "tier": "hard",
+      "english": "Yesterday Sara bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Sara ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t169",
+      "tier": "hard",
+      "english": "Did you meet Sara on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Sara am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t170",
+      "tier": "hard",
+      "english": "On sunday Tom arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am sonntag ist Tom in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c7-039",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t171",
+      "tier": "hard",
+      "english": "Previously Tom had little time, but now Tom is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Tom wenig Zeit, aber jetzt ist Tom sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t172",
+      "tier": "hard",
+      "english": "It was important, so Tom wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Tom den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t173",
+      "tier": "hard",
+      "english": "Yesterday Tom bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Tom ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t174",
+      "tier": "hard",
+      "english": "Did you meet Tom on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Tom am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t175",
+      "tier": "hard",
+      "english": "On tuesday Eva arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am dienstag ist Eva in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-041",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t176",
+      "tier": "hard",
+      "english": "Previously Eva had little time, but now Eva is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Eva wenig Zeit, aber jetzt ist Eva sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t177",
+      "tier": "hard",
+      "english": "It was important, so Eva wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Eva den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t178",
+      "tier": "hard",
+      "english": "Yesterday Eva bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Eva ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t179",
+      "tier": "hard",
+      "english": "Did you meet Eva on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Eva am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t180",
+      "tier": "hard",
+      "english": "On wednesday Max arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am mittwoch ist Max in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-042",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t181",
+      "tier": "hard",
+      "english": "Previously Max had little time, but now Max is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Max wenig Zeit, aber jetzt ist Max sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t182",
+      "tier": "hard",
+      "english": "It was important, so Max wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Max den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t183",
+      "tier": "hard",
+      "english": "Yesterday Max bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Max ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t184",
+      "tier": "hard",
+      "english": "Did you meet Max on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Max am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t185",
+      "tier": "hard",
+      "english": "On thursday Nina arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am donnerstag ist Nina in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t186",
+      "tier": "hard",
+      "english": "Previously Nina had little time, but now Nina is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Nina wenig Zeit, aber jetzt ist Nina sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t187",
+      "tier": "hard",
+      "english": "It was important, so Nina wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Nina den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t188",
+      "tier": "hard",
+      "english": "Yesterday Nina bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Nina ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t189",
+      "tier": "hard",
+      "english": "Did you meet Nina on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Nina am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t190",
+      "tier": "hard",
+      "english": "On friday Jonas arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am freitag ist Jonas in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c8-044",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t191",
+      "tier": "hard",
+      "english": "Previously Jonas had little time, but now Jonas is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Jonas wenig Zeit, aber jetzt ist Jonas sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t192",
+      "tier": "hard",
+      "english": "It was important, so Jonas wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Jonas den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t193",
+      "tier": "hard",
+      "english": "Yesterday Jonas bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Jonas ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t194",
+      "tier": "hard",
+      "english": "Did you meet Jonas on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Jonas am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t195",
+      "tier": "hard",
+      "english": "On saturday Lena arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am samstag ist Lena in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c7-037",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t196",
+      "tier": "hard",
+      "english": "Previously Lena had little time, but now Lena is very happy.",
+      "acceptedAnswers": [
+        "Früher hatte Lena wenig Zeit, aber jetzt ist Lena sehr glücklich."
+      ],
+      "grammarHint": "'hatte wenig Zeit' + 'aber jetzt'.",
+      "keyGrammarPoint": "hatte + aber",
+      "requiredVocabIds": [
+        "v-a1-c8-002",
+        "v-a1-c1-038",
+        "v-a1-c8-030",
+        "v-a1-c6-040",
+        "v-a1-c7-002"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t197",
+      "tier": "hard",
+      "english": "It was important, so Lena wrote the sentence immediately.",
+      "acceptedAnswers": [
+        "Es war wichtig, also hat Lena den Satz sofort geschrieben."
+      ],
+      "grammarHint": "'war wichtig' + 'also' V2 + 'geschrieben'.",
+      "keyGrammarPoint": "war + also + geschrieben",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c1-037",
+        "v-a1-c8-010",
+        "v-a1-c7-005",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t198",
+      "tier": "hard",
+      "english": "Yesterday Lena bought a book and read a little.",
+      "acceptedAnswers": [
+        "Gestern hat Lena ein Buch gekauft und ein bisschen gelesen."
+      ],
+      "grammarHint": "Two past participles sharing 'hat'.",
+      "keyGrammarPoint": "gekauft und gelesen",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t199",
+      "tier": "hard",
+      "english": "Did you meet Lena on Thursday? Yes, we drank together! (formal)",
+      "acceptedAnswers": [
+        "Haben Sie Lena am Donnerstag getroffen? Ja, wir haben zusammen getrunken!"
+      ],
+      "grammarHint": "Strong Partizip II: getroffen / getrunken.",
+      "keyGrammarPoint": "getroffen / getrunken",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c6-002",
+        "v-a1-c8-043",
+        "v-a1-c8-034"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    },
+    {
+      "id": "a1-c8-t200",
+      "tier": "hard",
+      "english": "On sunday Peter arrived in Hamburg and visited Eva.",
+      "acceptedAnswers": [
+        "Am sonntag ist Peter in Hamburg angekommen und hat Eva besucht."
+      ],
+      "grammarHint": "Mixed auxiliaries ('ist angekommen' vs 'hat besucht').",
+      "keyGrammarPoint": "sein vs haben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-a1-c7-039",
+        "v-a1-c1-037",
+        "v-a1-c6-001",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a1-c2",
+        "a1-c5",
+        "a1-c8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2594 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "kind": "topic",
+  "order": 12,
+  "titleDe": "Ausbildung, Schule & Arbeit",
+  "titleEn": "Education, Training & Office Routine",
+  "description": "School memories, apprenticeships, teamwork, and work calls.",
+  "goetheFocus": "Präteritum of 'sein/haben' & modal verbs ('musste/wollte')",
+  "vocab": [
+    {
+      "id": "v-a2-05-001",
+      "article": "die",
+      "word": "Ausbildung",
+      "plural": "die Ausbildungen",
+      "partOfSpeech": "Nomen",
+      "english": "vocational training",
+      "exampleDe": "Die Ausbildung ist sehr wichtig.",
+      "exampleEn": "The vocational training is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Ausbildung"
+    },
+    {
+      "id": "v-a2-05-002",
+      "article": "die",
+      "word": "Universität",
+      "plural": "die Universitäten",
+      "partOfSpeech": "Nomen",
+      "english": "university",
+      "exampleDe": "Wir sprechen über die Universität.",
+      "exampleEn": "We are talking about the university.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Universität"
+    },
+    {
+      "id": "v-a2-05-003",
+      "article": "das",
+      "word": "Abitur",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "high school diploma (Abitur)",
+      "exampleDe": "Paul findet das Abitur gut.",
+      "exampleEn": "Paul thinks the high school diploma (Abitur) is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Abitur"
+    },
+    {
+      "id": "v-a2-05-004",
+      "article": "der",
+      "word": "Direktor",
+      "plural": "die Direktoren",
+      "partOfSpeech": "Nomen",
+      "english": "principal / director",
+      "exampleDe": "Ich habe einen Direktor.",
+      "exampleEn": "I have principal / director.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Direktor"
+    },
+    {
+      "id": "v-a2-05-005",
+      "article": "das",
+      "word": "Sekretariat",
+      "plural": "die Sekretariate",
+      "partOfSpeech": "Nomen",
+      "english": "school/main office",
+      "exampleDe": "Das Sekretariat ist sehr wichtig.",
+      "exampleEn": "The school/main office is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Sekretariat"
+    },
+    {
+      "id": "v-a2-05-006",
+      "article": "der",
+      "word": "Stundenplan",
+      "plural": "die Stundenpläne",
+      "partOfSpeech": "Nomen",
+      "english": "class schedule",
+      "exampleDe": "Wir sprechen über den Stundenplan.",
+      "exampleEn": "We are talking about the class schedule.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Stundenplan"
+    },
+    {
+      "id": "v-a2-05-007",
+      "article": "die",
+      "word": "Klassenfahrt",
+      "plural": "die Klassenfahrten",
+      "partOfSpeech": "Nomen",
+      "english": "school trip",
+      "exampleDe": "Paul findet die Klassenfahrt gut.",
+      "exampleEn": "Paul thinks the school trip is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Klassenfahrt"
+    },
+    {
+      "id": "v-a2-05-008",
+      "article": "das",
+      "word": "Fach",
+      "plural": "die Fächer",
+      "partOfSpeech": "Nomen",
+      "english": "school subject / compartment",
+      "exampleDe": "Ich habe ein Fach.",
+      "exampleEn": "I have school subject / compartment.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Fach"
+    },
+    {
+      "id": "v-a2-05-009",
+      "article": "die",
+      "word": "Biologie",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "biology",
+      "exampleDe": "Die Biologie ist sehr wichtig.",
+      "exampleEn": "The biology is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Biologie"
+    },
+    {
+      "id": "v-a2-05-010",
+      "article": "die",
+      "word": "Chemie",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "chemistry",
+      "exampleDe": "Wir sprechen über die Chemie.",
+      "exampleEn": "We are talking about the chemistry.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Chemie"
+    },
+    {
+      "id": "v-a2-05-011",
+      "article": "",
+      "word": "Englisch",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "English",
+      "exampleDe": "Ich spreche Deutsch und Englisch.",
+      "exampleEn": "I speak German and English.",
+      "clozeDe": "Ich spreche Deutsch und ___.",
+      "clozeAnswer": "Englisch"
+    },
+    {
+      "id": "v-a2-05-012",
+      "article": "",
+      "word": "Französisch",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "French",
+      "exampleDe": "Sie lernt Französisch.",
+      "exampleEn": "She is learning French.",
+      "clozeDe": "Sie lernt ___.",
+      "clozeAnswer": "Französisch"
+    },
+    {
+      "id": "v-a2-05-013",
+      "article": "die",
+      "word": "Geografie",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "geography",
+      "exampleDe": "Die Geografie ist sehr wichtig.",
+      "exampleEn": "The geography is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Geografie"
+    },
+    {
+      "id": "v-a2-05-014",
+      "article": "die",
+      "word": "Geschichte",
+      "plural": "die Geschichten",
+      "partOfSpeech": "Nomen",
+      "english": "history / story",
+      "exampleDe": "Wir sprechen über die Geschichte.",
+      "exampleEn": "We are talking about the history / story.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Geschichte"
+    },
+    {
+      "id": "v-a2-05-015",
+      "article": "die",
+      "word": "Kunst",
+      "plural": "die Künste",
+      "partOfSpeech": "Nomen",
+      "english": "art",
+      "exampleDe": "Paul findet die Kunst gut.",
+      "exampleEn": "Paul thinks the art is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Kunst"
+    },
+    {
+      "id": "v-a2-05-016",
+      "article": "",
+      "word": "Latein",
+      "plural": "",
+      "partOfSpeech": "Nomen",
+      "english": "Latin",
+      "exampleDe": "In der Schule hatte er Latein.",
+      "exampleEn": "At school he had Latin.",
+      "clozeDe": "In der Schule hatte er ___.",
+      "clozeAnswer": "Latein"
+    },
+    {
+      "id": "v-a2-05-017",
+      "article": "die",
+      "word": "Mathematik",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "mathematics",
+      "exampleDe": "Die Mathematik ist sehr wichtig.",
+      "exampleEn": "The mathematics is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Mathematik"
+    },
+    {
+      "id": "v-a2-05-018",
+      "article": "die",
+      "word": "Physik",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "physics",
+      "exampleDe": "Wir sprechen über die Physik.",
+      "exampleEn": "We are talking about the physics.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Physik"
+    },
+    {
+      "id": "v-a2-05-019",
+      "article": "die",
+      "word": "Religion",
+      "plural": "die Religionen",
+      "partOfSpeech": "Nomen",
+      "english": "religion",
+      "exampleDe": "Paul findet die Religion gut.",
+      "exampleEn": "Paul thinks the religion is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Religion"
+    },
+    {
+      "id": "v-a2-05-020",
+      "article": "die",
+      "word": "Sozialkunde",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "social studies",
+      "exampleDe": "Die Sozialkunde ist hier.",
+      "exampleEn": "The social studies is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Sozialkunde"
+    },
+    {
+      "id": "v-a2-05-021",
+      "article": "die",
+      "word": "Bibliothek",
+      "plural": "die Bibliotheken",
+      "partOfSpeech": "Nomen",
+      "english": "library",
+      "exampleDe": "Die Bibliothek ist sehr wichtig.",
+      "exampleEn": "The library is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Bibliothek"
+    },
+    {
+      "id": "v-a2-05-022",
+      "article": "das",
+      "word": "Wörterbuch",
+      "plural": "die Wörterbücher",
+      "partOfSpeech": "Nomen",
+      "english": "dictionary",
+      "exampleDe": "Wir sprechen über das Wörterbuch.",
+      "exampleEn": "We are talking about the dictionary.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Wörterbuch"
+    },
+    {
+      "id": "v-a2-05-023",
+      "article": "das",
+      "word": "Heft",
+      "plural": "die Hefte",
+      "partOfSpeech": "Nomen",
+      "english": "notebook",
+      "exampleDe": "Paul findet das Heft gut.",
+      "exampleEn": "Paul thinks the notebook is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Heft"
+    },
+    {
+      "id": "v-a2-05-024",
+      "article": "der",
+      "word": "Stift",
+      "plural": "die Stifte",
+      "partOfSpeech": "Nomen",
+      "english": "pen / pencil",
+      "exampleDe": "Ich habe einen Stift.",
+      "exampleEn": "I have pen / pencil.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Stift"
+    },
+    {
+      "id": "v-a2-05-025",
+      "article": "die",
+      "word": "Tafel",
+      "plural": "die Tafeln",
+      "partOfSpeech": "Nomen",
+      "english": "board / blackboard",
+      "exampleDe": "Die Tafel ist sehr wichtig.",
+      "exampleEn": "The board / blackboard is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Tafel"
+    },
+    {
+      "id": "v-a2-05-026",
+      "article": "die",
+      "word": "Note",
+      "plural": "die Noten",
+      "partOfSpeech": "Nomen",
+      "english": "grade / mark",
+      "exampleDe": "Wir sprechen über die Note.",
+      "exampleEn": "We are talking about the grade / mark.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Note"
+    },
+    {
+      "id": "v-a2-05-027",
+      "article": "das",
+      "word": "Zeugnis",
+      "plural": "die Zeugnisse",
+      "partOfSpeech": "Nomen",
+      "english": "report card / certificate",
+      "exampleDe": "Paul findet das Zeugnis gut.",
+      "exampleEn": "Paul thinks the report card / certificate is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Zeugnis"
+    },
+    {
+      "id": "v-a2-05-028",
+      "article": "das",
+      "word": "Stipendium",
+      "plural": "die Stipendien",
+      "partOfSpeech": "Nomen",
+      "english": "scholarship",
+      "exampleDe": "Ich habe ein Stipendium.",
+      "exampleEn": "I have scholarship.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Stipendium"
+    },
+    {
+      "id": "v-a2-05-029",
+      "article": "die",
+      "word": "Kenntnisse",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "knowledge / skills",
+      "exampleDe": "Ihre Kenntnisse sind sehr gut.",
+      "exampleEn": "Your skills/knowledge are very good.",
+      "clozeDe": "Ihre ___ sind sehr gut.",
+      "clozeAnswer": "Kenntnisse"
+    },
+    {
+      "id": "v-a2-05-030",
+      "article": "die",
+      "word": "Erfahrung",
+      "plural": "die Erfahrungen",
+      "partOfSpeech": "Nomen",
+      "english": "experience",
+      "exampleDe": "Wir sprechen über die Erfahrung.",
+      "exampleEn": "We are talking about the experience.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Erfahrung"
+    },
+    {
+      "id": "v-a2-05-031",
+      "article": "der",
+      "word": "Prüfer",
+      "plural": "die Prüfer",
+      "partOfSpeech": "Nomen",
+      "english": "examiner",
+      "exampleDe": "Der Prüfer wohnt in Berlin.",
+      "exampleEn": "The examiner lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Prüfer"
+    },
+    {
+      "id": "v-a2-05-032",
+      "article": "der",
+      "word": "Antwortbogen",
+      "plural": "die Antwortbogen",
+      "partOfSpeech": "Nomen",
+      "english": "answer sheet",
+      "exampleDe": "Ich habe einen Antwortbogen.",
+      "exampleEn": "I have answer sheet.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Antwortbogen"
+    },
+    {
+      "id": "v-a2-05-033",
+      "article": "",
+      "word": "markieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to mark / highlight",
+      "exampleDe": "Ich markiere gern.",
+      "exampleEn": "I like to mark / highlight.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "markiere"
+    },
+    {
+      "id": "v-a2-05-034",
+      "article": "der",
+      "word": "Punkt",
+      "plural": "die Punkte",
+      "partOfSpeech": "Nomen",
+      "english": "point / dot / period",
+      "exampleDe": "Wir sprechen über den Punkt.",
+      "exampleEn": "We are talking about the point / dot / period.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Punkt"
+    },
+    {
+      "id": "v-a2-05-035",
+      "article": "",
+      "word": "bestehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pass (an exam) / consist of",
+      "exampleDe": "Paul und Anna bestehen oft.",
+      "exampleEn": "Paul and Anna often pass (an exam) / consist of.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "bestehen"
+    },
+    {
+      "id": "v-a2-05-036",
+      "article": "",
+      "word": "üben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to practice",
+      "exampleDe": "Ich übe gern.",
+      "exampleEn": "I like to practice.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "übe"
+    },
+    {
+      "id": "v-a2-05-037",
+      "article": "",
+      "word": "schaffen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to manage / accomplish",
+      "exampleDe": "Wir schaffen heute.",
+      "exampleEn": "We manage / accomplish today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "schaffen"
+    },
+    {
+      "id": "v-a2-05-038",
+      "article": "",
+      "word": "beenden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to finish / end",
+      "exampleDe": "Paul und Anna beenden oft.",
+      "exampleEn": "Paul and Anna often finish / end.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "beenden"
+    },
+    {
+      "id": "v-a2-05-039",
+      "article": "",
+      "word": "abschließen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to complete / lock",
+      "exampleDe": "Ich schließe heute ab.",
+      "exampleEn": "I complete / lock today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "schließe"
+    },
+    {
+      "id": "v-a2-05-040",
+      "article": "",
+      "word": "klappen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to work out",
+      "exampleDe": "Wir klappen heute.",
+      "exampleEn": "We work out today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "klappen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-05-t1",
+      "tier": "easy",
+      "english": "Our timetable has mathematics and physics today.",
+      "acceptedAnswers": [
+        "Unser Stundenplan hat heute Mathematik und Physik."
+      ],
+      "grammarHint": "'der Stundenplan'.",
+      "keyGrammarPoint": "Stundenplan + Fächer",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a2-05-006",
+        "v-a1-c1-038",
+        "v-a1-c7-017",
+        "v-a2-05-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t2",
+      "tier": "easy",
+      "english": "In the library there are many dictionaries.",
+      "acceptedAnswers": [
+        "In der Bibliothek gibt es viele Wörterbücher."
+      ],
+      "grammarHint": "Plural 'Wörterbücher'.",
+      "keyGrammarPoint": "Bibliothek + Wörterbuch",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a2-05-021",
+        "v-a1-c2-012",
+        "v-a1-c1-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t3",
+      "tier": "easy",
+      "english": "My favorite subject is history, not chemistry.",
+      "acceptedAnswers": [
+        "Mein liebstes Fach ist Geschichte, nicht Chemie."
+      ],
+      "grammarHint": "'das Fach'.",
+      "keyGrammarPoint": "Fach + Geschichte",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-06-027",
+        "v-a2-05-008",
+        "v-a1-c1-037",
+        "v-a2-05-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t4",
+      "tier": "easy",
+      "english": "Please write the answer in your notebook! (sg. inf.)",
+      "acceptedAnswers": [
+        "Schreib die Antwort bitte in dein Heft!"
+      ],
+      "grammarHint": "'das Heft'.",
+      "keyGrammarPoint": "Heft",
+      "requiredVocabIds": [
+        "v-a1-c2-009",
+        "v-a1-c5-001",
+        "v-a1-c1-044",
+        "v-a1-c1-018",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t5",
+      "tier": "easy",
+      "english": "Who is sitting in front of the board?",
+      "acceptedAnswers": [
+        "Wer sitzt vor der Tafel?"
+      ],
+      "grammarHint": "'vor + Dative' location.",
+      "keyGrammarPoint": "Tafel + Dativ",
+      "requiredVocabIds": [
+        "v-a1-c7-007",
+        "v-a1-c2-027",
+        "v-a1-c4-027",
+        "v-a1-c5-001",
+        "v-a2-05-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t6",
+      "tier": "easy",
+      "english": "She passed the exam with a good grade.",
+      "acceptedAnswers": [
+        "Sie hat die Prüfung mit einer guten Note bestanden."
+      ],
+      "grammarHint": "'bestehen -> bestanden', 'die Note'.",
+      "keyGrammarPoint": "bestehen + Note",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-05-025",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t7",
+      "tier": "intermediate",
+      "english": "During his vocational training he gained a lot of practical experience.",
+      "acceptedAnswers": [
+        "In seiner Ausbildung hat er viel praktische Erfahrung bekommen."
+      ],
+      "grammarHint": "'Ausbildung', 'Erfahrung'.",
+      "keyGrammarPoint": "Ausbildung + Erfahrung",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-c1-037",
+        "v-a2-05-001",
+        "v-a1-c1-038",
+        "v-a1-c1-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t8",
+      "tier": "intermediate",
+      "english": "You must mark every point carefully on the answer sheet! (formal)",
+      "acceptedAnswers": [
+        "Sie müssen jeden Punkt auf dem Antwortbogen genau markieren!"
+      ],
+      "grammarHint": "'markieren', 'der Antwortbogen'.",
+      "keyGrammarPoint": "Antwortbogen + markieren",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-002",
+        "v-a1-c5-012",
+        "v-a2-05-034",
+        "v-a1-c4-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t9",
+      "tier": "intermediate",
+      "english": "If we practice every day, we will manage the Abitur easily.",
+      "acceptedAnswers": [
+        "Wenn wir jeden Tag üben, schaffen wir das Abitur leicht."
+      ],
+      "grammarHint": "'üben', 'schaffen', 'Abitur'.",
+      "keyGrammarPoint": "üben + schaffen",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-005",
+        "v-a1-c5-012",
+        "v-a1-05-040",
+        "v-a2-05-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t10",
+      "tier": "intermediate",
+      "english": "After the university she got a scholarship for biology and art.",
+      "acceptedAnswers": [
+        "An der Universität hat sie ein Stipendium für Biologie und Kunst bekommen."
+      ],
+      "grammarHint": "'Universität', 'Stipendium'.",
+      "keyGrammarPoint": "Stipendium",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c5-001",
+        "v-a2-05-002",
+        "v-a1-c1-038",
+        "v-a1-c1-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t11",
+      "tier": "intermediate",
+      "english": "The school secretary's office gave us the date for the class trip.",
+      "acceptedAnswers": [
+        "Das Sekretariat hat uns das Datum für die Klassenfahrt gegeben."
+      ],
+      "grammarHint": "'Sekretariat', 'Klassenfahrt'.",
+      "keyGrammarPoint": "Sekretariat + Klassenfahrt",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-05-005",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-10-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t12",
+      "tier": "intermediate",
+      "english": "I have good knowledge of English and French, but I do not speak Latin.",
+      "acceptedAnswers": [
+        "Ich habe gute Kenntnisse in Englisch und Französisch, aber ich spreche kein Latein."
+      ],
+      "grammarHint": "Plural 'Kenntnisse'.",
+      "keyGrammarPoint": "Kenntnisse + Sprachen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c1-031",
+        "v-a2-05-029",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t13",
+      "tier": "hard",
+      "english": "The principal announced that the school report will be ready next Friday.",
+      "acceptedAnswers": [
+        "Der Direktor hat gesagt, dass das Zeugnis am nächsten Freitag fertig ist."
+      ],
+      "grammarHint": "'Direktor', 'Zeugnis', 'dass'.",
+      "keyGrammarPoint": "Direktor + Zeugnis",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-05-004",
+        "v-a1-c1-038",
+        "v-a1-c2-003",
+        "v-a2-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t14",
+      "tier": "hard",
+      "english": "When you finish university, you must pass one more test in geography.",
+      "acceptedAnswers": [
+        "Wenn man die Universität abschließt, muss man noch einen Test in Geografie bestehen."
+      ],
+      "grammarHint": "Inseparable/separable 'abschließen' stays together at end of 'wenn'-clause.",
+      "keyGrammarPoint": "abschließen + Geografie",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-013",
+        "v-a1-c5-001",
+        "v-a2-05-002",
+        "v-a2-05-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t15",
+      "tier": "hard",
+      "english": "Did the examiner tell you whether everything worked out with your registration?",
+      "acceptedAnswers": [
+        "Hat dir der Prüfer gesagt, wie mit deiner Anmeldung alles geklappt hat?"
+      ],
+      "grammarHint": "'Prüfer', 'klappen', indirect 'ob'.",
+      "keyGrammarPoint": "Prüfer + klappen",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a2-05-031",
+        "v-a1-c2-003"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t16",
+      "tier": "hard",
+      "english": "In social studies and religion we often discussed how people live together in Europe.",
+      "acceptedAnswers": [
+        "In Sozialkunde und Religion haben wir oft darüber diskutiert, wie Leute in Europa zusammen leben."
+      ],
+      "grammarHint": "'Sozialkunde', 'Religion', 'darüber'.",
+      "keyGrammarPoint": "Sozialkunde + Religion",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a2-05-020",
+        "v-a1-c7-001",
+        "v-a2-05-019",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t17",
+      "tier": "hard",
+      "english": "Could you lend me a pen so I can finish writing the text for class?",
+      "acceptedAnswers": [
+        "Könntest du mir einen Stift leihen, weil ich den Text für die Klasse beenden möchte?"
+      ],
+      "grammarHint": "'Stift', 'leihen', 'beenden'.",
+      "keyGrammarPoint": "Stift + beenden",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c1-001",
+        "v-a1-c5-002",
+        "v-a2-05-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-05-t18",
+      "tier": "hard",
+      "english": "She was happy because she finally finished her vocational training with top grades.",
+      "acceptedAnswers": [
+        "Sie war froh, weil sie ihre Ausbildung endlich mit sehr guten Noten abgeschlossen hat."
+      ],
+      "grammarHint": "'abschließen -> abgeschlossen'.",
+      "keyGrammarPoint": "abschließen + Perfekt",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a2-c3-025",
+        "v-a2-c7-002",
+        "v-a2-05-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-05-r-e1",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Information vom Sekretariat",
+        "passage": "Liebe Schüler! Unser Sekretariat ist heute von acht Uhr bis vierzehn Uhr geöffnet. Bitte holen Sie dort Ihren neuen Stundenplan für das nächste Jahr ab. Am Freitag um zehn Uhr gibt es für alle Klassen ein Gespräch mit dem Direktor in der großen Halle.",
+        "questions": [
+          {
+            "id": "a2-05-r-e1-q1",
+            "prompt": "Bis wann ist das Sekretariat geöffnet?",
+            "options": [
+              "Bis zwölf Uhr",
+              "Bis dreizehn Uhr",
+              "Bis vierzehn Uhr",
+              "Bis sechzehn Uhr"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bis vierzehn Uhr geöffnet.",
+            "explanation": "Until 14:00."
+          },
+          {
+            "id": "a2-05-r-e1-q2",
+            "prompt": "Was sollen die Schüler abholen?",
+            "options": [
+              "Ein Wörterbuch",
+              "Ihr Zeugnis",
+              "Ihren neuen Stundenplan",
+              "Einen Stift"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Ihren neuen Stundenplan",
+            "explanation": "New timetable."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "In der Bibliothek",
+        "passage": "Hallo Max! Ich sitze noch zwei Stunden in der Bibliothek, weil ich für Mathematik und Physik üben muss. Auf meinem Tisch liegen mein Heft, zwei Wörterbücher für Englisch und mein grüner Stift. Kommst du um sechzehn Uhr auch noch her? Viele Grüße, Lena",
+        "questions": [
+          {
+            "id": "a2-05-r-e2-q1",
+            "prompt": "Für welche Fächer muss Lena üben?",
+            "options": [
+              "Biologie und Chemie",
+              "Mathematik und Physik",
+              "Geschichte und Kunst",
+              "Latein und Religion"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für Mathematik und Physik üben",
+            "explanation": "Math and physics."
+          },
+          {
+            "id": "a2-05-r-e2-q2",
+            "prompt": "Was liegt auf von Lena Tisch?",
+            "options": [
+              "Ihr Handy",
+              "Ihr Heft, Wörterbücher und ein Stift",
+              "Ihre Tasche",
+              "Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mein Heft, zwei Wörterbücher für Englisch und mein grüner Stift.",
+            "explanation": "Notebook, dictionaries, pen."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Klassenfahrt nach München",
+        "passage": "Nächste Woche fährt unsere Klasse für vier Tage nach München! Unser Lehrer in Geschichte und Geografie hat die ganze Reise vorbereitet. Wir besuchen zwei Museen und am Abend gehen wir zusammen ins Theater. Alle freuen sich sehr auf diese Klassenfahrt!",
+        "questions": [
+          {
+            "id": "a2-05-r-e3-q1",
+            "prompt": "Wie lange dauert die Klassenfahrt?",
+            "options": [
+              "Zwei Tage",
+              "Drei Tage",
+              "Vier Tage",
+              "Eine Woche"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für vier Tage",
+            "explanation": "Four days."
+          },
+          {
+            "id": "a2-05-r-e3-q2",
+            "prompt": "Was machen sie am Abend?",
+            "options": [
+              "Sie lernen Latein",
+              "Sie gehen zusammen ins Theater",
+              "Sie schreiben Tests",
+              "Sie bleiben im Bett"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "gehen wir zusammen ins Theater.",
+            "explanation": "Go to theater."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-05-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "title": "Nach dem Abitur",
+        "passage": "Liebe Tante Anna! Ich bin so froh, dass ich letzte Woche mein Abitur bestanden habe! Meine Noten in Chemie und Biologie waren wirklich gut. Jetzt möchte ich an der Universität in Heidelberg studieren, aber vorher habe ich noch drei Wochen frei! Ich habe mich auch schon für ein Stipendium beworben, weil das Studium in einer anderen Stadt teuer ist. Dein Lukas",
+        "questions": [
+          {
+            "id": "a2-05-r-m1-q1",
+            "prompt": "Welche Prüfung hat Lukas bestanden?",
+            "options": [
+              "Den Abitur",
+              "Das Abitur",
+              "Die Ausbildung",
+              "Einen Test"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mein Abitur bestanden habe!",
+            "explanation": "Abitur."
+          },
+          {
+            "id": "a2-05-r-m1-q2",
+            "prompt": "Für was hat sich Lukas beworben?",
+            "options": [
+              "Für einen Job",
+              "Für eine Wohnung",
+              "Für ein Stipendium",
+              "Für ein Praktikum"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für ein Stipendium beworben",
+            "explanation": "Scholarship."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Schild",
+        "title": "Punkte für die Prüfung",
+        "passage": "Liebe Studenten! Lesen Sie bitte diese Sätze vor dem Test: Schreiben Sie Ihre Antworten mit einem dunklen Stift auf den Antwortbogen und markieren Sie jeden Punkt ganz deutlich! Sie dürfen bei dieser Aufgabe kein Wörterbuch benutzen. Wenn Sie fertig sind, geben Sie das Heft direkt beim Prüfer ab!",
+        "questions": [
+          {
+            "id": "a2-05-r-m2-q1",
+            "prompt": "Was darf man bei der Aufgabe nicht benutzen?",
+            "options": [
+              "Einen Stift",
+              "Das Heft",
+              "Ein Wörterbuch",
+              "Den Antwortbogen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "kein Wörterbuch benutzen.",
+            "explanation": "Dictionary."
+          },
+          {
+            "id": "a2-05-r-m2-q2",
+            "prompt": "Wem gibt man am Ende das Heft?",
+            "options": [
+              "Dem Direktor",
+              "Dem Prüfer",
+              "Dem Sekretariat",
+              "Dem Nachbarn"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "beim Prüfer ab!",
+            "explanation": "Examiner."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Anzeige",
+        "title": "Ausbildung in unserer Firma",
+        "passage": "Du hast die Schule bald abgeschlossen und suchst eine interessante Ausbildung? Unsere Firma sucht junge Leute für das Haus und die Geräte! Wir bieten eine freundliche Gruppe, praktische Erfahrung und gute Hilfe bei allen Fragen. Gute Kenntnisse in Mathematik und Englisch sind für uns sehr wichtig. Schicken Sie Ihr letztes Zeugnis an uns!",
+        "questions": [
+          {
+            "id": "a2-05-r-m3-q1",
+            "prompt": "Welche Kenntnisse sind für die Firma wichtig?",
+            "options": [
+              "Kunst und Chemie",
+              "Religion und Latein",
+              "Mathematik und Englisch",
+              "Sport und Geschichte"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Mathematik und Englisch",
+            "explanation": "Math and English."
+          },
+          {
+            "id": "a2-05-r-m3-q2",
+            "prompt": "Was soll man an die Firma schicken?",
+            "options": [
+              "Einen Stundenplan",
+              "Sein letztes Zeugnis",
+              "Ein Buch",
+              "Geld"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Ihr letztes Zeugnis",
+            "explanation": "Latest school report."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-05-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Wie das Lernen am besten klappt",
+        "passage": "Viele Schüler fragen sich vor einer großen Prüfung, wie sie alle Fächer schaffen können. Wenn man erst am letzten Abend vor dem Test anfängt, wird man nur nervös! Besser ist es, jeden Tag dreißig Minuten zu üben. Im Unterricht sollte man genau aufpassen, wenn der Lehrer etwas an die Tafel schreibt, und später in der Bibliothek ruhig alle Punkte im Heft noch einmal lesen. Dann klappt das Bestehen sicher!",
+        "questions": [
+          {
+            "id": "a2-05-r-h1-q1",
+            "prompt": "Was passiert, wenn man erst am letzten Abend lernt?",
+            "options": [
+              "Man schläft gut",
+              "Man wird nur nervös",
+              "Man bekommt ein Stipendium",
+              "Man hat viel Zeit"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wird man nur nervös!",
+            "explanation": "Gets nervous."
+          },
+          {
+            "id": "a2-05-r-h1-q2",
+            "prompt": "Wie lange sollte man jeden Tag üben?",
+            "options": [
+              "Zehn Minuten",
+              "Zwanzig Minuten",
+              "Dreißig Minuten",
+              "Zwei Stunden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "jeden Tag dreißig Minuten zu üben.",
+            "explanation": "30 minutes."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Mein Studium in Sozialkunde und Geschichte",
+        "passage": "Liebe Nina! Du hast gefragt, wie mein erstes Jahr an der Universität war. Es war viel Arbeit, aber Sozialkunde, Geschichte und Französisch machen mir großen Spaß! Letzten Jahr musste ich eine lange Arbeit beenden und vor zehn Studenten darüber sprechen. Am Anfang hatte ich Angst, aber am Ende hat alles super geklappt, und ich habe meine erste gute Note bekommen!",
+        "questions": [
+          {
+            "id": "a2-05-r-h2-q1",
+            "prompt": "Welche Fächer machen der Student Spaß?",
+            "options": [
+              "Chemie und Physik",
+              "Sozialkunde, Geschichte und Französisch",
+              "Biologie und Kunst",
+              "Latein"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Sozialkunde, Geschichte und Französisch machen mir großen Spaß!",
+            "explanation": "Social studies, history, French."
+          },
+          {
+            "id": "a2-05-r-h2-q2",
+            "prompt": "Vor was hatte sie am Anfang Angst?",
+            "options": [
+              "Vor der Bibliothek",
+              "Vor dem Reden über ihre Arbeit",
+              "Vor dem Sekretariat",
+              "Vor dem Bus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "darüber sprechen. Am Anfang hatte ich Angst",
+            "explanation": "Presenting her paper."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-r-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Kunst und Chemie zusammen",
+        "passage": "In unserer Schule gab es letzte Woche eine besondere Aufgabe: Die Klasse zehn hat im Fach Kunst alte Farben selbst hergestellt und dabei viel über Chemie gelernt! Der Lehrer hat erklärt, aus welchen Pflanzen man vor tausend Jahren bunte Farben gemacht hat. Sogar der Direktor war sehr froh und hat gesagt, dass so ein Unterricht alle Fächer spannend zusammen bringt!",
+        "questions": [
+          {
+            "id": "a2-05-r-h3-q1",
+            "prompt": "Was hat die Klasse zehn selbst hergestellt?",
+            "options": [
+              "Stühle",
+              "Alte bunte Farben",
+              "Wörterbücher",
+              "Brot"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "alte Farben selbst hergestellt",
+            "explanation": "Made old colors."
+          },
+          {
+            "id": "a2-05-r-h3-q2",
+            "prompt": "Welche zwei Fächer hat die Aufgabe zusammen gebracht?",
+            "options": [
+              "Sport und Kunst",
+              "Mathematik und Latein",
+              "Kunst und Chemie",
+              "Physik und Religion"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "viel über Chemie gelernt!",
+            "explanation": "Art and chemistry."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-05-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Unterricht",
+        "title": "Nach dem Test",
+        "contextEn": "Student asking teacher about grade.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Schüler",
+            "gender": "male",
+            "lineDe": "Entschuldigung, Herr Lehrer! Wann bekommen wir die Noten für den Test in Biologie?",
+            "lineEn": "When do we get Biology grades?"
+          },
+          {
+            "speaker": "Lehrer",
+            "gender": "male",
+            "lineDe": "Am Mittwoch habe ich alle Hefte geprüft. Wenn ihr weiter so fleißig übt, klappt es beim nächsten Mal noch besser!",
+            "lineEn": "Wednesday; keep practicing."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-e1-q1",
+            "prompt": "In welchem Fach haben sie einen Test geschrieben?",
+            "options": [
+              "Physik",
+              "Chemie",
+              "Biologie",
+              "Kunst"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Test in Biologie?",
+            "explanation": "Biology."
+          },
+          {
+            "id": "a2-05-l-e1-q2",
+            "prompt": "Wann bekommen sie die Noten?",
+            "options": [
+              "Am Dienstag",
+              "Am Mittwoch",
+              "Am Donnerstag",
+              "Am Freitag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Am Mittwoch",
+            "explanation": "Wednesday."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "In der Bibliothek",
+        "contextEn": "Borrowing a dictionary.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Entschuldigung, haben Sie ein gutes Wörterbuch für Französisch und Englisch?",
+            "lineEn": "Dictionary for French & English?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Ja, dort hinten links stehen alle Bücher für Sprachen. Aber du darfst das Wörterbuch nur hier lesen, nicht mit nach Hause nehmen!",
+            "lineEn": "Over there left, read here only."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-e2-q1",
+            "prompt": "Für welche Sprachen sucht Anna ein Wörterbuch?",
+            "options": [
+              "Latein",
+              "Französisch und Englisch",
+              "Deutsch und Deutsch",
+              "Geschichte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für Französisch und Englisch?",
+            "explanation": "French & English."
+          },
+          {
+            "id": "a2-05-l-e2-q2",
+            "prompt": "Darf Anna das Wörterbuch mit nach Hause nehmen?",
+            "options": [
+              "Ja, für eine Woche",
+              "Ja, für einen Tag",
+              "Nein, nur hier lesen",
+              "Nur am Sonntag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nur hier lesen, nicht mit nach Hause nehmen!",
+            "explanation": "Read here only."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-l-e3",
+        "tier": "easy",
+        "formatLabel": "Im Sekretariat",
+        "title": "Stundenplan ändern",
+        "contextEn": "Checking schedule at office.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Guten Tag! In meinem Stundenplan fehlt das Fach Geografie am Dienstag.",
+            "lineEn": "Geography missing on Tuesday."
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Moment, ich sehe nach! Geografie findet jetzt am Donnerstag um elf Uhr in Raum fünf statt.",
+            "lineEn": "Geography moved to Thu 11:00 room 5."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-e3-q1",
+            "prompt": "Welches Fach fehlt in von Paul Stundenplan?",
+            "options": [
+              "Geschichte",
+              "Geografie",
+              "Religion",
+              "Mathematik"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das Fach Geografie",
+            "explanation": "Geography."
+          },
+          {
+            "id": "a2-05-l-e3-q2",
+            "prompt": "Wann findet das Fach jetzt statt?",
+            "options": [
+              "Am Montag",
+              "Am Dienstag",
+              "Am Mittwoch",
+              "Am Donnerstag um elf Uhr"
+            ],
+            "correctIndex": 3,
+            "evidenceQuote": "am Donnerstag um elf Uhr",
+            "explanation": "Thu 11:00."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-05-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Ausbildung oder Universität?",
+        "contextEn": "Friends discuss career paths.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Was möchtest du nach dem Abitur machen, Sara? Gehst du an die Universität?",
+            "lineEn": "University after Abitur?"
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Ich bin noch nicht sicher. An der Universität lernt man viel aus Büchern, aber in einer Ausbildung bekommt man sofort praktische Erfahrung und verdient schon etwas Geld!",
+            "lineEn": "Unsure; training gives practical experience and money."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-m1-q1",
+            "prompt": "Was gefällt Sara an einer Ausbildung?",
+            "options": [
+              "Weniger Stunden",
+              "Praktische Erfahrung und Geld",
+              "Keine Prüfungen",
+              "Lange Tage"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sofort praktische Erfahrung und verdient schon etwas Geld!",
+            "explanation": "Practical experience and pay."
+          },
+          {
+            "id": "a2-05-l-m1-q2",
+            "prompt": "Was denkt Sara gerade?",
+            "options": [
+              "Studium oder Arbeit",
+              "Universität oder Ausbildung",
+              "Klassenfahrt oder Urlaub",
+              "Kunst oder Physik"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "An der Universität lernt man",
+            "explanation": "Uni or vocational training."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Ansage",
+        "title": "Vor der Prüfung",
+        "contextEn": "Examiner instructions.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Prüfer",
+            "gender": "male",
+            "lineDe": "Liebe Studenten, die Prüfung beginnt gleich! Bitte legen Sie alle Handys und Wörterbücher in Ihre Taschen.",
+            "lineEn": "Phones away, only ID, answer sheet, pen on desk."
+          },
+          {
+            "speaker": "Prüfer",
+            "gender": "male",
+            "lineDe": "Auf dem Tisch bleiben nur Ihr Ausweis, Ihr Antwortbogen und ein Stift. Wenn Sie einen Punkt ändern wollen, markieren Sie ihn deutlich!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-m2-q1",
+            "prompt": "Was muss in der Tasche bleiben?",
+            "options": [
+              "Der Ausweis",
+              "Der Stift",
+              "Handys und Wörterbücher",
+              "Der Antwortbogen"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Handys und Wörterbücher in Ihre Taschen.",
+            "explanation": "Phones & dictionaries."
+          },
+          {
+            "id": "a2-05-l-m2-q2",
+            "prompt": "Mit was soll man die Punkte markieren?",
+            "options": [
+              "Mit einem Stift",
+              "Mit der Hand",
+              "Mit einem Buch",
+              "Nie"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "und ein Stift.",
+            "explanation": "With a pen."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Eine lange Klassenfahrt",
+        "contextEn": "Teacher and student plan trip.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Herr Direktor, dürfen wir bei der Klassenfahrt auch einen Tag ans Meer fahren?",
+            "lineEn": "May we go to sea for a day?"
+          },
+          {
+            "speaker": "Direktor",
+            "gender": "male",
+            "lineDe": "Wenn das Wetter gut ist, machen wir das gern! Aber zuerst besuchen wir das berühmte Museum für Geschichte, weil wir das Thema gerade im Unterricht hatten.",
+            "lineEn": "If weather's good; history museum first."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-m3-q1",
+            "prompt": "Wohin möchten die Schüler einen Tag fahren?",
+            "options": [
+              "Nach Berlin",
+              "Ans Meer",
+              "In den Zoo",
+              "Ins Kaufhaus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einen Tag ans Meer fahren?",
+            "explanation": "To the sea."
+          },
+          {
+            "id": "a2-05-l-m3-q2",
+            "prompt": "Was besuchen sie zuerst?",
+            "options": [
+              "Ein Konzert",
+              "Das Museum für Geschichte",
+              "Eine Firma",
+              "Eine Universität"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das berühmte Museum für Geschichte",
+            "explanation": "History museum."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-05-l-h1",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Ein Stipendium bekommen",
+        "contextEn": "Celebrating a scholarship.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Herzlichen Glückwunsch, Nina! Ich habe gehört, dass du ein Stipendium für dein Studium bekommen hast!",
+            "lineEn": "Congrats on scholarship!"
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Danke, Tim! Ich bin so froh! Weil meine Kenntnisse in Englisch und Latein gut waren und ich viel in der Bibliothek geübt habe, hat mir die Universität geholfen. Jetzt kann ich mein zweites Jahr ruhig abschließen!",
+            "lineEn": "Good English/Latin, practiced in library."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-h1-q1",
+            "prompt": "Für was hat Nina das Stipendium bekommen?",
+            "options": [
+              "Für eine Ausbildung",
+              "Für ihr Studium",
+              "Für einen Kurs",
+              "Für eine Reise"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für dein Studium",
+            "explanation": "For her studies."
+          },
+          {
+            "id": "a2-05-l-h1-q2",
+            "prompt": "In welchen Fächern hatte sie gute Kenntnisse?",
+            "options": [
+              "Chemie und Physik",
+              "Englisch und Latein",
+              "Biologie und Kunst",
+              "Geografie"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Kenntnisse in Englisch und Latein",
+            "explanation": "English and Latin."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Mathematik ist schwierig!",
+        "contextEn": "Helping a friend with math.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Anna, ich habe heute schon drei Stunden an dieser Aufgabe in Mathematik gesessen, aber ich schaffe es einfach nicht!",
+            "lineEn": "Worked 3 hours on math, can't manage!"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Mach doch erst eine kurze Pause, Lukas! Dann setzen wir uns an die Tafel im Raum, und ich zeige dir jeden einzelnen Punkt ganz langsam. Du wirst sehen, zusammen klappt es!",
+            "lineEn": "Take a break, go to the board together."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-h2-q1",
+            "prompt": "Wie lange hat Lukas an der Aufgabe gesessen?",
+            "options": [
+              "Eine Stunde",
+              "Zwei Stunden",
+              "Drei Stunden",
+              "Vier Stunden"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "schon drei Stunden",
+            "explanation": "3 hours."
+          },
+          {
+            "id": "a2-05-l-h2-q2",
+            "prompt": "Was macht Anna zuerst vor?",
+            "options": [
+              "Weiter üben",
+              "Eine kurze Pause machen",
+              "Nach Hause gehen",
+              "Den Lehrer fragen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "erst eine kurze Pause",
+            "explanation": "Take a short break."
+          }
+        ]
+      },
+      {
+        "id": "a2-05-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Haus und Sekretariat",
+        "contextEn": "Morning routine at school office.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Morgen, Herr Paul! Haben Sie die neuen Zeugnisse für die Klasse zehn schon unterschrieben?",
+            "lineEn": "Signed reports for class 10?"
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Noch nicht alle, aber ich möchte sie heute bis zwölf Uhr beenden. Sagen Sie bitte dem Sekretariat Bescheid, dass die Schüler sie morgen früh abholen können!",
+            "lineEn": "Finish by 12:00, tell office kids pick up tomorrow morning."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-05-l-h3-q1",
+            "prompt": "Bis wann möchte Herr Paul die Zeugnisse beenden?",
+            "options": [
+              "Bis zehn Uhr",
+              "Bis zwölf Uhr",
+              "Bis vierzehn Uhr",
+              "Bis morgen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bis zwölf Uhr beenden.",
+            "explanation": "By 12:00."
+          },
+          {
+            "id": "a2-05-l-h3-q2",
+            "prompt": "Wann können die Schüler die Zeugnisse abholen?",
+            "options": [
+              "Heute Nachmittag",
+              "Heute Abend",
+              "Morgen früh",
+              "Am Freitag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "morgen früh abholen",
+            "explanation": "Tomorrow morning."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-05-w-e1",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend about your favorite and hardest school subjects.",
+        "promptDe": "Schreiben Sie an Max: Welche Fächer haben Sie gern (wie Geschichte, Kunst, Biologie)? Was ist schwierig?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-e1-p1",
+            "labelEn": "Name favorite subject",
+            "keywordsDe": [
+              "fach",
+              "fächer",
+              "geschichte",
+              "kunst",
+              "biologie",
+              "englisch",
+              "mathematik"
+            ]
+          },
+          {
+            "id": "a2-05-w-e1-p2",
+            "labelEn": "Explain what is easy/hard",
+            "keywordsDe": [
+              "interessant",
+              "schwierig",
+              "leicht",
+              "üben",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "aber",
+          "und"
+        ],
+        "modelAnswerDe": "Hallo Max! Mein liebstes Fach in der Schule ist Geschichte, weil ich alte Städte sehr interessant finde. Physik und Chemie sind für mich leider schwierig, aber wenn ich genug übe, klappt es doch! Welche Fächer magst du gern? Tim."
+      },
+      {
+        "id": "a2-05-w-e2",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write to the school office asking for your timetable or report.",
+        "promptDe": "Sie brauchen Ihren Stundenplan oder Ihr Zeugnis. Schreiben Sie an das Sekretariat: Was brauchen Sie? Wann holen Sie es ab?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-e2-p1",
+            "labelEn": "Address office & document",
+            "keywordsDe": [
+              "sekretariat",
+              "stundenplan",
+              "zeugnis"
+            ]
+          },
+          {
+            "id": "a2-05-w-e2-p2",
+            "labelEn": "Ask when to pick up",
+            "keywordsDe": [
+              "abholen",
+              "uhr",
+              "morgen",
+              "freitag"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "wann"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren im Sekretariat! Leider habe ich meinen neuen Stundenplan noch nicht bekommen, weil ich gestern krank war. Wann darf ich ihn morgen abholen? Ich habe ab neun Uhr Zeit! Vielen Dank, Lena."
+      },
+      {
+        "id": "a2-05-w-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Ask a classmate to lend you a dictionary or notebook.",
+        "promptDe": "Sie haben Ihr Heft oder Wörterbuch vergessen. Schreiben Sie an Anna: Was brauchen Sie? Wann geben Sie es zurück?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-e3-p1",
+            "labelEn": "Ask for item",
+            "keywordsDe": [
+              "heft",
+              "wörterbuch",
+              "stift",
+              "leihen"
+            ]
+          },
+          {
+            "id": "a2-05-w-e3-p2",
+            "labelEn": "Mention class/return",
+            "keywordsDe": [
+              "unterricht",
+              "morgen",
+              "zurück",
+              "danke"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "aber"
+        ],
+        "modelAnswerDe": "Liebe Anna! Ich habe heute leider mein Wörterbuch für Englisch zu Hause vergessen! Könntest du mir deins für den Unterricht leihen? Morgen früh bringe ich es dir natürlich sofort zurück. Vielen Dank! Dein Paul."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-05-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask about a vocational training place or scholarship.",
+        "promptDe": "Sie interessieren sich für eine Ausbildung. Schreiben Sie an die Firma: Welche Kenntnisse haben Sie? Wann schließen Sie die Schule ab?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-m1-p1",
+            "labelEn": "State training & finishing school",
+            "keywordsDe": [
+              "ausbildung",
+              "abschließen",
+              "schule",
+              "abitur",
+              "zeugnis"
+            ]
+          },
+          {
+            "id": "a2-05-w-m1-p2",
+            "labelEn": "List skills/subjects",
+            "keywordsDe": [
+              "kenntnisse",
+              "mathematik",
+              "englisch",
+              "französisch",
+              "erfahrung"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "außerdem",
+          "deshalb",
+          "und"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Im Juni werde ich das Abitur abschließen, und ich interessiere mich sehr für eine Ausbildung in Ihrer Firma. Meine Noten in Mathematik und Englisch sind gut, und außerdem habe ich schon etwas Erfahrung aus einem Praktikum. Deshalb schicke ich Ihnen gern mein letztes Zeugnis!"
+      },
+      {
+        "id": "a2-05-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about preparing for an important exam.",
+        "promptDe": "Wie bereiten Sie sich auf eine Prüfung vor? Schreiben Sie: Wo lernen Sie? Was hilft Ihnen besonders?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-m2-p1",
+            "labelEn": "Mention place & tools",
+            "keywordsDe": [
+              "bibliothek",
+              "heft",
+              "wörterbuch",
+              "üben",
+              "tafel"
+            ]
+          },
+          {
+            "id": "a2-05-w-m2-p2",
+            "labelEn": "Describe method & exam",
+            "keywordsDe": [
+              "prüfung",
+              "bestehen",
+              "punkt",
+              "antwortbogen",
+              "schaffen"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "zuerst",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Wenn ich bald eine große Prüfung habe, gehe ich jeden Nachmittag in die ruhige Bibliothek. Zuerst lese ich alle Sätze in meinem Heft noch einmal genau durch, und dann übe ich die Aufgaben mit meinem Wörterbuch. Weil ich so täglich lerne, habe ich fast alle Tests gut bestanden!"
+      },
+      {
+        "id": "a2-05-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend about a class trip.",
+        "promptDe": "Ihre Klasse hat eine Klassenfahrt gemacht. Schreiben Sie an Ihren Cousin: Wohin ging es? Was hat besonders gefallen?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-m3-p1",
+            "labelEn": "Mention class trip & place",
+            "keywordsDe": [
+              "klassenfahrt",
+              "klasse",
+              "lehrer",
+              "direktor"
+            ]
+          },
+          {
+            "id": "a2-05-w-m3-p2",
+            "labelEn": "Describe highlights",
+            "keywordsDe": [
+              "museum",
+              "theater",
+              "gefallen",
+              "spaß",
+              "freunde"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "als",
+          "weil",
+          "außerdem",
+          "aber"
+        ],
+        "modelAnswerDe": "Lieber Tom! Letzte Woche hatten wir unsere große Klassenfahrt nach Wien! Als wir angekommen sind, haben wir zuerst ein tolles Museum für Kunst besucht. Außerdem haben wir am Abend alle zusammen viel gelacht und uns gut unterhalten. Nur der Weg zum Hotel war etwas weit, aber die Fahrt hat uns sehr gefallen!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-05-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Give advice to a younger student who is nervous before an exam.",
+        "promptDe": "Ihr Bruder ist nervös vor seiner Abitur-Prüfung. Schreiben Sie ihm: Warum soll er ruhig bleiben? Wie schafft er den Test?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-h1-p1",
+            "labelEn": "Reassure & mention exam",
+            "keywordsDe": [
+              "nervös",
+              "prüfung",
+              "abitur",
+              "prüfer",
+              "schaffen",
+              "bestehen"
+            ]
+          },
+          {
+            "id": "a2-05-w-h1-p2",
+            "labelEn": "Give practical advice",
+            "keywordsDe": [
+              "üben",
+              "antwortbogen",
+              "markieren",
+              "ausruhen",
+              "schlafen"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "wenn",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Lieber Max! Ich weiß, dass du vor deinem Abitur sehr nervös bist, aber du hast in den letzten Wochen so fleißig geübt! Wenn du morgen im Raum sitzt, lies bitte zuerst jede Aufgabe ruhig und markiere dann die Antworten sauber auf dem Antwortbogen. Außerdem ist es wichtig, dass du heute früh schlafen gehst, weil du morgen wach sein musst. Du wirst das sicher schaffen!"
+      },
+      {
+        "id": "a2-05-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Compare university studies with vocational training.",
+        "promptDe": "Universität oder Ausbildung? Schreiben Sie Ihre Meinung: Was sind die Punkte von beiden Wegen?",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-h2-p1",
+            "labelEn": "Compare university & training",
+            "keywordsDe": [
+              "universität",
+              "studium",
+              "ausbildung",
+              "stipendium",
+              "erfahrung"
+            ]
+          },
+          {
+            "id": "a2-05-w-h2-p2",
+            "labelEn": "Give balanced argument",
+            "keywordsDe": [
+              "weil",
+              "dass",
+              "aber",
+              "deshalb",
+              "verdienen"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "aber",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Viele Jugendliche fragen sich nach der Schule, wie sie an die Universität gehen oder eine Ausbildung machen sollen. An der Universität lernt man sehr viel in Fächern wie Chemie, Biologie oder Geschichte, und mit guten Noten kann man ein Stipendium bekommen. Bei einer Ausbildung sammelt man aber sofort praktische Erfahrung und verdient eigenes Geld! Deshalb sind beide Wege gut, wenn man das richtige Fach nimmt!"
+      },
+      {
+        "id": "a2-05-w-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "scenarioEn": "Write to a school principal proposing a new language or culture club.",
+        "promptDe": "Sie möchten eine neue Gruppe (wie für Englisch, Kunst oder Französisch) an der Schule beginnen. Schreiben Sie an den Direktor.",
+        "requiredPoints": [
+          {
+            "id": "a2-05-w-h3-p1",
+            "labelEn": "Address principal & propose topic",
+            "keywordsDe": [
+              "direktor",
+              "schule",
+              "fach",
+              "kunst",
+              "französisch",
+              "englisch"
+            ]
+          },
+          {
+            "id": "a2-05-w-h3-p2",
+            "labelEn": "Explain benefits for students",
+            "keywordsDe": [
+              "kenntnisse",
+              "üben",
+              "spaß",
+              "klasse",
+              "bibliothek"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "dass",
+          "weil",
+          "deshalb",
+          "außerdem",
+          "wenn"
+        ],
+        "modelAnswerDe": "Sehr geehrter Herr Direktor! Viele Schüler in meiner Klasse haben großes Interesse an Kunst und Sprachen, deshalb möchten wir am Donnerstag nach dem Unterricht eine kleine Gruppe in der Bibliothek machen. Ich bin sicher, dass die Schüler dabei nicht nur ihre Kenntnisse in Französisch und Englisch üben, aber auch viel Spaß haben! Außerdem könnten wir eine Ausstellung für das nächste Fest vorbereiten."
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-05-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about your favorite school subject.",
+        "promptDe": "Sprechen Sie über Fächer und Unterricht.",
+        "cueCards": [
+          "Fach",
+          "Geschichte",
+          "Mathematik",
+          "üben"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name subject",
+            "patternsDe": [
+              "fach",
+              "geschichte",
+              "mathematik",
+              "biologie",
+              "chemie",
+              "kunst"
+            ]
+          },
+          {
+            "labelEn": "Give opinion",
+            "patternsDe": [
+              "interessant",
+              "leicht",
+              "schwierig",
+              "weil",
+              "mag"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Mein liebstes Fach war immer Geschichte, weil es sehr interessant ist! Mathematik finde ich schwer, aber ich übe viel.",
+        "partnerQuestionDe": "Welches Fach mögen Sie nicht so gern?"
+      },
+      {
+        "id": "a2-05-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about studying in a library.",
+        "promptDe": "Sprechen Sie über das Lernen in der Bibliothek.",
+        "cueCards": [
+          "Bibliothek",
+          "Wörterbuch",
+          "Heft",
+          "ruhig"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention library/tools",
+            "patternsDe": [
+              "bibliothek",
+              "wörterbuch",
+              "heft",
+              "stift"
+            ]
+          },
+          {
+            "labelEn": "Say why you go",
+            "patternsDe": [
+              "ruhig",
+              "üben",
+              "lernen",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich lerne sehr gern in der Bibliothek, weil es dort ganz ruhig ist und viele Wörterbücher stehen.",
+        "partnerQuestionDe": "Wie oft gehen Sie in die Bibliothek?"
+      },
+      {
+        "id": "a2-05-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a classmate to help prepare for a test.",
+        "promptDe": "Sie haben bald einen Test. Bitten Sie Ihren Partner um Hilfe beim Üben.",
+        "cueCards": [
+          "Test",
+          "üben",
+          "Heft",
+          "Samstag"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Suggest studying together",
+            "patternsDe": [
+              "üben",
+              "zusammen",
+              "heft",
+              "wörterbuch"
+            ]
+          },
+          {
+            "labelEn": "Ask availability",
+            "patternsDe": [
+              "samstag",
+              "zeit",
+              "könnten",
+              "helfen"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Wir schreiben bald den Test in Physik! Könnten wir am Samstag zusammen in meinem Heft üben?",
+        "partnerQuestionDe": "Wann hast du am Samstag Zeit?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-05-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Talk about grades and exams at school.",
+        "promptDe": "Sind Noten in der Schule wichtig? Was denken Sie?",
+        "cueCards": [
+          "Note",
+          "Zeugnis",
+          "bestehen",
+          "Prüfung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Discuss grades/exams",
+            "patternsDe": [
+              "note",
+              "noten",
+              "zeugnis",
+              "prüfung",
+              "bestehen"
+            ]
+          },
+          {
+            "labelEn": "Give view",
+            "patternsDe": [
+              "wichtig",
+              "nervös",
+              "aber",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Ich meine, dass Noten für ein gutes Zeugnis wichtig sind, besonders wenn man später studieren möchte. Aber leider werden viele Schüler vor jeder Prüfung sehr nervös!",
+        "partnerQuestionDe": "Welches war Ihre beste Note in der Schule?"
+      },
+      {
+        "id": "a2-05-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Ask the school office about a class trip or scholarship.",
+        "promptDe": "Sie sind im Sekretariat. Fragen Sie nach der Klassenfahrt oder einem Stipendium.",
+        "cueCards": [
+          "Sekretariat",
+          "Klassenfahrt",
+          "Stipendium",
+          "Direktor"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Greet & ask question",
+            "patternsDe": [
+              "sekretariat",
+              "klassenfahrt",
+              "stipendium",
+              "direktor"
+            ]
+          },
+          {
+            "labelEn": "Give details",
+            "patternsDe": [
+              "formular",
+              "zeugnis",
+              "wann",
+              "preis"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Guten Tag! Ich möchte fragen, wie wir schon alle Informationen über die Klassenfahrt haben? Außerdem brauche ich für mein Stipendium ein neues Zeugnis — wann kann ich das bekommen?",
+        "partnerQuestionDe": "Muss ich dafür zuerst mit dem Direktor sprechen?"
+      },
+      {
+        "id": "a2-05-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Compare learning foreign languages like English, French, or Latin.",
+        "promptDe": "Welche Sprachen sind heute am wichtigsten zu lernen?",
+        "cueCards": [
+          "Englisch",
+          "Französisch",
+          "Latein",
+          "Kenntnisse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare languages",
+            "patternsDe": [
+              "englisch",
+              "französisch",
+              "latein",
+              "deutsch"
+            ]
+          },
+          {
+            "labelEn": "Explain reason",
+            "patternsDe": [
+              "kenntnisse",
+              "arbeit",
+              "reisen",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Gute Kenntnisse in Englisch sind heute überall notwendig, weil man weil in jedem Land sprechen kann! Aber Französisch gefällt mir auch sehr gut, und Latein hilft beim Verstehen vieler Wörter.",
+        "partnerQuestionDe": "Welche Sprachen möchten Sie noch lernen?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-05-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about passing an important exam.",
+        "promptDe": "Erzählen Sie: Welche Prüfung haben Sie gemacht? Wie haben Sie geübt? Wie haben Sie sich nach dem Ergebnis gefühlt?",
+        "cueCards": [
+          "Prüfung",
+          "bestehen",
+          "üben",
+          "froh"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past exam in Perfekt",
+            "patternsDe": [
+              "geübt",
+              "geschafft",
+              "bestanden",
+              "geklappt"
+            ]
+          },
+          {
+            "labelEn": "Describe preparation & joy",
+            "patternsDe": [
+              "bibliothek",
+              "antwortbogen",
+              "froh",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Letztes Jahr habe ich mein Abitur gemacht! Ich habe viele Wochen mit meinem Wörterbuch und den Heften in der Bibliothek geübt, und deshalb hat bei dem Test alles super geklappt! Als der Prüfer gesagt hat, dass ich bestanden habe, war ich natürlich total froh!",
+        "partnerQuestionDe": "Wie haben Sie dann mit Ihrer Familie gefeiert?"
+      },
+      {
+        "id": "a2-05-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Organize a study group with classmates before finals.",
+        "promptDe": "Planen Sie mit Ihrem Partner das Lernen für Mathematik, Chemie und Geschichte.",
+        "cueCards": [
+          "Stundenplan",
+          "Mathematik",
+          "Bibliothek",
+          "schaffen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Plan subjects & schedule",
+            "patternsDe": [
+              "stundenplan",
+              "mathematik",
+              "chemie",
+              "geschichte",
+              "bibliothek"
+            ]
+          },
+          {
+            "labelEn": "Coordinate plan",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "weil",
+              "könnten",
+              "schaffen"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Wir müssen unsere Zeit vor der Prüfung gut planen! Zuerst treffen wir uns am Montag in der Bibliothek und üben zwei Stunden Mathematik, weil das Fach so schwierig ist. Außerdem könnten wir am Mittwoch zusammen Geschichte wiederholen, dann schaffen wir alles!",
+        "partnerQuestionDe": "Wer bringt die Hefte und die Stifte mit?"
+      },
+      {
+        "id": "a2-05-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss practical experience vs. academic knowledge.",
+        "promptDe": "Was ist für den Beruf wichtiger: Universität oder praktische Ausbildung?",
+        "cueCards": [
+          "Ausbildung",
+          "Universität",
+          "Erfahrung",
+          "Beruf"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare both",
+            "patternsDe": [
+              "ausbildung",
+              "universität",
+              "erfahrung",
+              "kenntnisse",
+              "beruf"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "dass",
+              "aber",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich denke, dass beide Wege sehr gut sind! Für Berufe wie Arzt oder Lehrer braucht man natürlich das Studium an der Universität. Aber in vielen anderen Berufen ist praktische Erfahrung aus einer Ausbildung oft noch nützlicher, weil man sofort lernt, wie die Arbeit geht!",
+        "partnerQuestionDe": "Haben Sie schon einmal ein Praktikum in einer Firma gemacht?"
+      }
+    ]
+  }
+}

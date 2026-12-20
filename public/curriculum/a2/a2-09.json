@@ -1,0 +1,2598 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "kind": "topic",
+  "order": 16,
+  "titleDe": "Kleidung, Aussehen & Charakter",
+  "titleEn": "Clothing, Appearance & Character",
+  "description": "Describing outfits, personality traits, and lost property.",
+  "goetheFocus": "Adjective declension with definite articles (der neue Mantel)",
+  "vocab": [
+    {
+      "id": "v-a2-09-001",
+      "article": "das",
+      "word": "Kleid",
+      "plural": "die Kleider",
+      "partOfSpeech": "Nomen",
+      "english": "dress",
+      "exampleDe": "Das Kleid ist sehr wichtig.",
+      "exampleEn": "The dress is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Kleid"
+    },
+    {
+      "id": "v-a2-09-002",
+      "article": "der",
+      "word": "Rock",
+      "plural": "die Röcke",
+      "partOfSpeech": "Nomen",
+      "english": "skirt",
+      "exampleDe": "Wir sprechen über den Rock.",
+      "exampleEn": "We are talking about the skirt.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Rock"
+    },
+    {
+      "id": "v-a2-09-003",
+      "article": "die",
+      "word": "Hose",
+      "plural": "die Hosen",
+      "partOfSpeech": "Nomen",
+      "english": "trousers / pants",
+      "exampleDe": "Paul findet die Hose gut.",
+      "exampleEn": "Paul thinks the trousers / pants is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Hose"
+    },
+    {
+      "id": "v-a2-09-004",
+      "article": "die",
+      "word": "Jeans",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "jeans",
+      "exampleDe": "Meine Jeans sind blau.",
+      "exampleEn": "My jeans are blue.",
+      "clozeDe": "Meine ___ sind blau.",
+      "clozeAnswer": "Jeans"
+    },
+    {
+      "id": "v-a2-09-005",
+      "article": "das",
+      "word": "Hemd",
+      "plural": "die Hemden",
+      "partOfSpeech": "Nomen",
+      "english": "button-up shirt",
+      "exampleDe": "Das Hemd ist sehr wichtig.",
+      "exampleEn": "The button-up shirt is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Hemd"
+    },
+    {
+      "id": "v-a2-09-006",
+      "article": "die",
+      "word": "Bluse",
+      "plural": "die Blusen",
+      "partOfSpeech": "Nomen",
+      "english": "blouse",
+      "exampleDe": "Wir sprechen über die Bluse.",
+      "exampleEn": "We are talking about the blouse.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Bluse"
+    },
+    {
+      "id": "v-a2-09-007",
+      "article": "das",
+      "word": "T-Shirt",
+      "plural": "die T-Shirts",
+      "partOfSpeech": "Nomen",
+      "english": "T-shirt",
+      "exampleDe": "Paul findet das T-Shirt gut.",
+      "exampleEn": "Paul thinks the T-shirt is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "T-Shirt"
+    },
+    {
+      "id": "v-a2-09-008",
+      "article": "der",
+      "word": "Pullover",
+      "plural": "die Pullover",
+      "partOfSpeech": "Nomen",
+      "english": "sweater / pullover",
+      "exampleDe": "Ich habe einen Pullover.",
+      "exampleEn": "I have sweater / pullover.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Pullover"
+    },
+    {
+      "id": "v-a2-09-009",
+      "article": "der",
+      "word": "Mantel",
+      "plural": "die Mäntel",
+      "partOfSpeech": "Nomen",
+      "english": "coat",
+      "exampleDe": "Der Mantel ist sehr wichtig.",
+      "exampleEn": "The coat is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Mantel"
+    },
+    {
+      "id": "v-a2-09-010",
+      "article": "der",
+      "word": "Anzug",
+      "plural": "die Anzüge",
+      "partOfSpeech": "Nomen",
+      "english": "suit",
+      "exampleDe": "Wir sprechen über den Anzug.",
+      "exampleEn": "We are talking about the suit.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Anzug"
+    },
+    {
+      "id": "v-a2-09-011",
+      "article": "der",
+      "word": "Stiefel",
+      "plural": "die Stiefel",
+      "partOfSpeech": "Nomen",
+      "english": "boot",
+      "exampleDe": "Paul findet den Stiefel gut.",
+      "exampleEn": "Paul thinks the boot is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Stiefel"
+    },
+    {
+      "id": "v-a2-09-012",
+      "article": "die",
+      "word": "Mütze",
+      "plural": "die Mützen",
+      "partOfSpeech": "Nomen",
+      "english": "knit cap / beanie",
+      "exampleDe": "Ich habe eine Mütze.",
+      "exampleEn": "I have knit cap / beanie.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Mütze"
+    },
+    {
+      "id": "v-a2-09-013",
+      "article": "die",
+      "word": "Brille",
+      "plural": "die Brillen",
+      "partOfSpeech": "Nomen",
+      "english": "glasses",
+      "exampleDe": "Die Brille ist sehr wichtig.",
+      "exampleEn": "The glasses is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Brille"
+    },
+    {
+      "id": "v-a2-09-014",
+      "article": "die",
+      "word": "Kette",
+      "plural": "die Ketten",
+      "partOfSpeech": "Nomen",
+      "english": "necklace / chain",
+      "exampleDe": "Wir sprechen über die Kette.",
+      "exampleEn": "We are talking about the necklace / chain.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Kette"
+    },
+    {
+      "id": "v-a2-09-015",
+      "article": "der",
+      "word": "Ring",
+      "plural": "die Ringe",
+      "partOfSpeech": "Nomen",
+      "english": "ring",
+      "exampleDe": "Paul findet den Ring gut.",
+      "exampleEn": "Paul thinks the ring is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Ring"
+    },
+    {
+      "id": "v-a2-09-016",
+      "article": "die",
+      "word": "Mode",
+      "plural": "die Moden",
+      "partOfSpeech": "Nomen",
+      "english": "fashion",
+      "exampleDe": "Ich habe eine Mode.",
+      "exampleEn": "I have fashion.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Mode"
+    },
+    {
+      "id": "v-a2-09-017",
+      "article": "die",
+      "word": "Wäsche",
+      "plural": "die Wäschen",
+      "partOfSpeech": "Nomen",
+      "english": "laundry",
+      "exampleDe": "Die Wäsche ist sehr wichtig.",
+      "exampleEn": "The laundry is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Wäsche"
+    },
+    {
+      "id": "v-a2-09-018",
+      "article": "",
+      "word": "tragen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to wear / carry",
+      "exampleDe": "Ich trage gern.",
+      "exampleEn": "I like to wear / carry.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "trage"
+    },
+    {
+      "id": "v-a2-09-019",
+      "article": "",
+      "word": "blond",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "blond",
+      "exampleDe": "Das Zimmer ist blond.",
+      "exampleEn": "The room is blond.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "blond"
+    },
+    {
+      "id": "v-a2-09-020",
+      "article": "",
+      "word": "lila",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "purple",
+      "exampleDe": "Es ist lila.",
+      "exampleEn": "It is purple.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "lila"
+    },
+    {
+      "id": "v-a2-09-021",
+      "article": "",
+      "word": "orange",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "orange (color)",
+      "exampleDe": "Das ist sehr orange.",
+      "exampleEn": "That is very orange (color).",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "orange"
+    },
+    {
+      "id": "v-a2-09-022",
+      "article": "",
+      "word": "rosa",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "pink",
+      "exampleDe": "Diese Idee ist rosa.",
+      "exampleEn": "This idea is pink.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "rosa"
+    },
+    {
+      "id": "v-a2-09-023",
+      "article": "",
+      "word": "sympathisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "likeable / pleasant",
+      "exampleDe": "Mein Freund ist sympathisch.",
+      "exampleEn": "My friend is likeable / pleasant.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "sympathisch"
+    },
+    {
+      "id": "v-a2-09-024",
+      "article": "das",
+      "word": "Model",
+      "plural": "die Models",
+      "partOfSpeech": "Nomen",
+      "english": "fashion model",
+      "exampleDe": "Ich habe ein Model.",
+      "exampleEn": "I have fashion model.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Model"
+    },
+    {
+      "id": "v-a2-09-025",
+      "article": "",
+      "word": "streng",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "strict",
+      "exampleDe": "Es ist streng.",
+      "exampleEn": "It is strict.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "streng"
+    },
+    {
+      "id": "v-a2-09-026",
+      "article": "",
+      "word": "schriftlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "in writing / written",
+      "exampleDe": "Das ist sehr schriftlich.",
+      "exampleEn": "That is very in writing / written.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "schriftlich"
+    },
+    {
+      "id": "v-a2-09-027",
+      "article": "der",
+      "word": "Mitarbeiter",
+      "plural": "die Mitarbeiter",
+      "partOfSpeech": "Nomen",
+      "english": "employee / coworker",
+      "exampleDe": "Wir besuchen den Mitarbeiter.",
+      "exampleEn": "We are visiting the employee / coworker.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Mitarbeiter"
+    },
+    {
+      "id": "v-a2-09-028",
+      "article": "das",
+      "word": "Gehalt",
+      "plural": "die Gehälter",
+      "partOfSpeech": "Nomen",
+      "english": "salary",
+      "exampleDe": "Ich habe ein Gehalt.",
+      "exampleEn": "I have salary.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Gehalt"
+    },
+    {
+      "id": "v-a2-09-029",
+      "article": "das",
+      "word": "Taschengeld",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "pocket money / allowance",
+      "exampleDe": "Das Taschengeld ist sehr wichtig.",
+      "exampleEn": "The pocket money / allowance is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Taschengeld"
+    },
+    {
+      "id": "v-a2-09-030",
+      "article": "",
+      "word": "kündigen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to quit / cancel",
+      "exampleDe": "Ich kündige gern.",
+      "exampleEn": "I like to quit / cancel.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "kündige"
+    },
+    {
+      "id": "v-a2-09-031",
+      "article": "die",
+      "word": "Bewerbung",
+      "plural": "die Bewerbungen",
+      "partOfSpeech": "Nomen",
+      "english": "job application",
+      "exampleDe": "Paul findet die Bewerbung gut.",
+      "exampleEn": "Paul thinks the job application is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Bewerbung"
+    },
+    {
+      "id": "v-a2-09-032",
+      "article": "der",
+      "word": "Stress",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "stress",
+      "exampleDe": "Der Stress ist hier.",
+      "exampleEn": "The stress is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Stress"
+    },
+    {
+      "id": "v-a2-09-033",
+      "article": "",
+      "word": "stressig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "stressful",
+      "exampleDe": "Mein Freund ist stressig.",
+      "exampleEn": "My friend is stressful.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "stressig"
+    },
+    {
+      "id": "v-a2-09-034",
+      "article": "der",
+      "word": "Workshop",
+      "plural": "die Workshops",
+      "partOfSpeech": "Nomen",
+      "english": "workshop",
+      "exampleDe": "Wir sprechen über den Workshop.",
+      "exampleEn": "We are talking about the workshop.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Workshop"
+    },
+    {
+      "id": "v-a2-09-035",
+      "article": "das",
+      "word": "Projekt",
+      "plural": "die Projekte",
+      "partOfSpeech": "Nomen",
+      "english": "project",
+      "exampleDe": "Paul findet das Projekt gut.",
+      "exampleEn": "Paul thinks the project is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Projekt"
+    },
+    {
+      "id": "v-a2-09-036",
+      "article": "der",
+      "word": "Arbeitstag",
+      "plural": "die Arbeitstage",
+      "partOfSpeech": "Nomen",
+      "english": "workday",
+      "exampleDe": "Ich habe einen Arbeitstag.",
+      "exampleEn": "I have workday.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Arbeitstag"
+    },
+    {
+      "id": "v-a2-09-037",
+      "article": "der",
+      "word": "Werktag",
+      "plural": "die Werktage",
+      "partOfSpeech": "Nomen",
+      "english": "working day (Mon-Sat)",
+      "exampleDe": "Der Werktag ist sehr wichtig.",
+      "exampleEn": "The working day (Mon-Sat) is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Werktag"
+    },
+    {
+      "id": "v-a2-09-038",
+      "article": "der",
+      "word": "Angestellte",
+      "plural": "die Angestellten",
+      "partOfSpeech": "Nomen",
+      "english": "salaried employee",
+      "exampleDe": "Der Angestellte hilft mir heute.",
+      "exampleEn": "The salaried employee is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Angestellte"
+    },
+    {
+      "id": "v-a2-09-039",
+      "article": "der",
+      "word": "Auszubildende",
+      "plural": "die Auszubildenden",
+      "partOfSpeech": "Nomen",
+      "english": "apprentice / trainee",
+      "exampleDe": "Wir besuchen den Auszubildende.",
+      "exampleEn": "We are visiting the apprentice / trainee.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Auszubildende"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-09-t1",
+      "tier": "easy",
+      "english": "She is wearing a pink dress and brown boots.",
+      "acceptedAnswers": [
+        "Sie trägt ein rosa Kleid und braune Stiefel."
+      ],
+      "grammarHint": "'tragen -> trägt' (a -> ä); 'rosa' uninflected.",
+      "keyGrammarPoint": "Kleid + Stiefel",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a2-09-018",
+        "v-a1-c4-019",
+        "v-a2-09-022",
+        "v-a2-09-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t2",
+      "tier": "easy",
+      "english": "The blue jeans and the white blouse look modern.",
+      "acceptedAnswers": [
+        "Die blaue Jeans und die weiße Bluse sehen modern aus."
+      ],
+      "grammarHint": "'aussehen' splits.",
+      "keyGrammarPoint": "Jeans + Bluse",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-03-026",
+        "v-a2-09-004",
+        "v-a1-c7-001",
+        "v-a1-03-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t3",
+      "tier": "easy",
+      "english": "In winter you need a warm coat and a cap.",
+      "acceptedAnswers": [
+        "Im Winter braucht man einen warmen Mantel und eine Mütze."
+      ],
+      "grammarHint": "'Mantel', 'Mütze'.",
+      "keyGrammarPoint": "Mantel + Mütze",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a1-09-012",
+        "v-a1-c2-021",
+        "v-a1-c1-013",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t4",
+      "tier": "easy",
+      "english": "He wears glasses and has blond hair.",
+      "acceptedAnswers": [
+        "Er trägt eine Brille und hat blonde Haare."
+      ],
+      "grammarHint": "'Brille tragen', 'blond'.",
+      "keyGrammarPoint": "Brille + blond",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a2-09-018",
+        "v-a1-c5-002",
+        "v-a2-09-013",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t5",
+      "tier": "easy",
+      "english": "This employee is always friendly and likable.",
+      "acceptedAnswers": [
+        "Dieser Mitarbeiter ist immer freundlich und sympathisch."
+      ],
+      "grammarHint": "'Mitarbeiter', 'sympathisch'.",
+      "keyGrammarPoint": "Mitarbeiter + sympathisch",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a2-09-027",
+        "v-a1-c1-037",
+        "v-a1-c7-024",
+        "v-a2-c6-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t6",
+      "tier": "easy",
+      "english": "The boss is sometimes strict, because the project is stressful.",
+      "acceptedAnswers": [
+        "Der Chef ist manchmal streng, weil das Projekt stressig ist."
+      ],
+      "grammarHint": "'streng', 'Projekt', 'stressig'.",
+      "keyGrammarPoint": "streng + Projekt",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-05-007",
+        "v-a1-c1-037",
+        "v-a2-c4-010",
+        "v-a2-09-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t7",
+      "tier": "intermediate",
+      "english": "Do I need a formal suit for the job application, or are a shirt and skirt okay?",
+      "acceptedAnswers": [
+        "Brauche ich für die Bewerbung einen Anzug, oder sind ein Hemd und ein Rock gut?"
+      ],
+      "grammarHint": "'Bewerbung', 'Anzug', 'Hemd', 'Rock'.",
+      "keyGrammarPoint": "Bewerbung + Anzug",
+      "requiredVocabIds": [
+        "v-a1-c2-021",
+        "v-a1-c1-001",
+        "v-a1-c6-010",
+        "v-a1-c5-001",
+        "v-a2-09-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t8",
+      "tier": "intermediate",
+      "english": "With her purple sweater she wears a nice necklace and a ring.",
+      "acceptedAnswers": [
+        "Zu ihrem lila Pullover trägt sie eine schöne Kette und einen Ring."
+      ],
+      "grammarHint": "'lila' is uninflected; 'Kette', 'Ring'.",
+      "keyGrammarPoint": "Pullover + Kette",
+      "requiredVocabIds": [
+        "v-a1-c4-037",
+        "v-a1-c1-003",
+        "v-a2-09-020",
+        "v-a2-09-008",
+        "v-a2-09-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t9",
+      "tier": "intermediate",
+      "english": "We must quit in writing before the end of the week.",
+      "acceptedAnswers": [
+        "Wir müssen vor dem Ende der Woche schriftlich kündigen."
+      ],
+      "grammarHint": "'schriftlich kündigen'.",
+      "keyGrammarPoint": "schriftlich + kündigen",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c3-002",
+        "v-a1-c4-027",
+        "v-a1-c5-001",
+        "v-a1-c2-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t10",
+      "tier": "intermediate",
+      "english": "The apprentice receives only little pocket money, but soon earns a higher salary.",
+      "acceptedAnswers": [
+        "Der Auszubildende bekommt wenig Taschengeld, aber bald verdient er ein besseres Gehalt."
+      ],
+      "grammarHint": "'Auszubildende', 'Taschengeld', 'Gehalt'.",
+      "keyGrammarPoint": "Auszubildende + Gehalt",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-09-039",
+        "v-a1-c3-026",
+        "v-a1-c8-030",
+        "v-a2-09-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t11",
+      "tier": "intermediate",
+      "english": "On a workday I wear a clean T-shirt under my jacket and wash the laundry on Sunday.",
+      "acceptedAnswers": [
+        "An einem Werktag trage ich ein sauberes T-Shirt unter der Jacke und wasche am Sonntag die Wäsche."
+      ],
+      "grammarHint": "'Werktag', 'T-Shirt', 'Wäsche'.",
+      "keyGrammarPoint": "Werktag + Wäsche",
+      "requiredVocabIds": [
+        "v-a1-c1-044",
+        "v-a1-c5-002",
+        "v-a2-09-037",
+        "v-a2-09-018",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t12",
+      "tier": "intermediate",
+      "english": "Do you want to participate in the workshop about fashion next Tuesday?",
+      "acceptedAnswers": [
+        "Willst du am nächsten Dienstag beim Workshop über Mode mitmachen?"
+      ],
+      "grammarHint": "'Workshop', 'Mode'.",
+      "keyGrammarPoint": "Workshop + Mode",
+      "requiredVocabIds": [
+        "v-a1-c3-003",
+        "v-a1-c1-008",
+        "v-a1-c6-002",
+        "v-a1-c8-027",
+        "v-a1-c8-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t13",
+      "tier": "hard",
+      "english": "Our new employee told me that her previous workday was far too stressful.",
+      "acceptedAnswers": [
+        "Unsere neue Angestellte hat mir erzählt, dass ihr alter Arbeitstag viel zu stressig war."
+      ],
+      "grammarHint": "'Angestellte', 'Arbeitstag', 'stressig'.",
+      "keyGrammarPoint": "Angestellte + Arbeitstag",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c8-011",
+        "v-a2-09-038",
+        "v-a1-c1-038",
+        "v-a1-c1-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t14",
+      "tier": "hard",
+      "english": "She likes orange clothes and works as a photo model for modern fashion.",
+      "acceptedAnswers": [
+        "Sie mag orange Kleidung und arbeitet als Model für moderne Mode."
+      ],
+      "grammarHint": "'orange' + 'Model'.",
+      "keyGrammarPoint": "orange + Model",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-005",
+        "v-a2-09-021",
+        "v-a1-03-017",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t15",
+      "tier": "hard",
+      "english": "Because the salary was too small, the employee quit.",
+      "acceptedAnswers": [
+        "Weil das Gehalt zu klein war, hat der Mitarbeiter gekündigt."
+      ],
+      "grammarHint": "'Gehalt', 'kündigen -> gekündigt'.",
+      "keyGrammarPoint": "Gehalt + kündigen",
+      "requiredVocabIds": [
+        "v-a2-c7-002",
+        "v-a1-c5-001",
+        "v-a2-09-028",
+        "v-a1-c4-037",
+        "v-a1-c8-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t16",
+      "tier": "hard",
+      "english": "During the workshop the strict teacher explained why written applications must have zero mistakes.",
+      "acceptedAnswers": [
+        "Im Workshop hat der strenge Lehrer erklärt, warum eine schriftliche Bewerbung keine Fehler haben darf."
+      ],
+      "grammarHint": "Indirect W-clause 'warum ... darf'.",
+      "keyGrammarPoint": "schriftlich + Bewerbung",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-a2-09-034",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a2-09-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t17",
+      "tier": "hard",
+      "english": "Do you have to wear a tie and suit on every workday at your company?",
+      "acceptedAnswers": [
+        "Musst du an jedem Werktag einen Anzug mit weißem Hemd in deiner Firma tragen?"
+      ],
+      "grammarHint": "'Werktag', 'Anzug', 'Hemd'.",
+      "keyGrammarPoint": "Werktag + tragen",
+      "requiredVocabIds": [
+        "v-a1-c3-002",
+        "v-a1-c1-008",
+        "v-a1-c1-044",
+        "v-a1-c5-012",
+        "v-a2-09-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-09-t18",
+      "tier": "hard",
+      "english": "Yesterday I bought a warm sweater and washed all the dirty laundry before dark.",
+      "acceptedAnswers": [
+        "Gestern habe ich einen warmen Pullover gekauft und die ganze schmutzige Wäsche vor dem Abend gewaschen."
+      ],
+      "grammarHint": "Accusative endings + Mitfekt.",
+      "keyGrammarPoint": "Pullover + Wäsche",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c5-002",
+        "v-a2-c3-034"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-09-r-e1",
+        "tier": "easy",
+        "formatLabel": "Anzeige",
+        "title": "Große Mode im Kaufhaus",
+        "passage": "Neue Kleidung für den Herbst! Bei uns finden Sie warme Mäntel in Lila und Braun, moderne Stiefel für Damen und sportliche Jeans mit Pullover für Herren. Alle T-Shirts kosten heute nur zehn Euro!",
+        "questions": [
+          {
+            "id": "a2-09-r-e1-q1",
+            "prompt": "Welche Farben haben die warmen Mäntel?",
+            "options": [
+              "Rot und Blau",
+              "Lila und Braun",
+              "Rosa und Gelb",
+              "Schwarz und Grau"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in Lila und Braun",
+            "explanation": "Purple and brown."
+          },
+          {
+            "id": "a2-09-r-e1-q2",
+            "prompt": "Was kostet heute zehn Euro?",
+            "options": [
+              "Die Stiefel",
+              "Die Jeans",
+              "Alle T-Shirts",
+              "Die Mäntel"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Alle T-Shirts kosten heute nur zehn Euro!",
+            "explanation": "T-shirts."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Kleidung für das Gespräch",
+        "passage": "Hallo Max! Vergiss nicht, dass heute um zehn Uhr das Gespräch für deine Bewerbung stattfindet! Zieh bitte deinen dunklen Anzug, dein weißes Hemd und saubere Schuhe an. Deine Brille liegt noch auf dem Schrank! Viel Glück, Anna",
+        "questions": [
+          {
+            "id": "a2-09-r-e2-q1",
+            "prompt": "Für was zieht Max den Anzug an?",
+            "options": [
+              "Für eine Hochzeit",
+              "Für das Gespräch zu seiner Bewerbung",
+              "Für einen Workshop",
+              "Für den Sport"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "das Gespräch für deine Bewerbung",
+            "explanation": "Job application interview."
+          },
+          {
+            "id": "a2-09-r-e2-q2",
+            "prompt": "Wo liegt die Brille von Max?",
+            "options": [
+              "Auf dem Tisch",
+              "In der Tasche",
+              "Auf dem Schrank",
+              "Im Wohnzimmer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf dem Schrank!",
+            "explanation": "On the cupboard."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Unser neues Projekt",
+        "passage": "Seit Montag haben wir in der Firma ein neues Projekt über Mode. Unsere junge Angestellte Julia hat blonde Haare, trägt immer eine bunte Bluse und ist sehr sympathisch! Auch der Chef hilft uns viel, aber manchmal ist er ein bisschen streng.",
+        "questions": [
+          {
+            "id": "a2-09-r-e3-q1",
+            "prompt": "Wie ist das Projekt in der Firma?",
+            "options": [
+              "Über Autos",
+              "Über Mode",
+              "Über Sport",
+              "Über Essen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein neues Projekt über Mode.",
+            "explanation": "Fashion."
+          },
+          {
+            "id": "a2-09-r-e3-q2",
+            "prompt": "Wie ist der Chef manchmal?",
+            "options": [
+              "Faul",
+              "Langweilig",
+              "Ein bisschen streng",
+              "Traurig"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "manchmal ist er ein bisschen streng.",
+            "explanation": "A bit strict."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-09-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Bewerbung als Auszubildende",
+        "passage": "Sehr geehrter Herr Paul! Ich habe Ihre Anzeige gelesen und schicke Ihnen heute meine schriftliche Bewerbung als Auszubildende in Ihrem Reisebüro. Ich habe meine Schule mit guten Noten abgeschlossen und lerne schnell. Über eine Einladung zu einem Workshop oder Gespräch freue ich mich sehr! Viele Grüße, Nina Karl",
+        "questions": [
+          {
+            "id": "a2-09-r-m1-q1",
+            "prompt": "Für was schickt Nina die schriftliche Bewerbung?",
+            "options": [
+              "Als Model",
+              "Als Auszubildende in einem Reisebüro",
+              "Als Lehrer",
+              "Als Koch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "als Auszubildende in Ihrem Reisebüro.",
+            "explanation": "Apprentice in travel agency."
+          },
+          {
+            "id": "a2-09-r-m1-q2",
+            "prompt": "Über was freut sich Nina?",
+            "options": [
+              "Über Taschengeld",
+              "Über eine Einladung zu einem Workshop oder Gespräch",
+              "Über einen Urlaub",
+              "Über einen Ring"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Einladung zu einem Workshop oder Gespräch",
+            "explanation": "Invitation to workshop or interview."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Mein Arbeitstag ohne Stress",
+        "passage": "Früher war mein Arbeitstag in der großen Firma oft total stressig! Alle Mitarbeiter mussten am Werktag zehn Stunden arbeiten, und mein Gehalt war leider klein. Deshalb habe ich letztes Jahr schriftlich gekündigt! Jetzt arbeite ich als Angestellte in einem kleinen Laden für Mode. Ich trage gern bequeme Kleider oder einen Rock, und alle Kunden sind sehr nett!",
+        "questions": [
+          {
+            "id": "a2-09-r-m2-q1",
+            "prompt": "Warum hat die Frau letztes Jahr gekündigt?",
+            "options": [
+              "Sie ist umgezogen",
+              "Die Arbeit war stressig und das Gehalt klein",
+              "Sie hatte keinen Anzug",
+              "Der Laden war geschlossen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mein Gehalt war leider klein. Deshalb habe ich letztes Jahr schriftlich gekündigt!",
+            "explanation": "Stressful work & small salary."
+          },
+          {
+            "id": "a2-09-r-m2-q2",
+            "prompt": "Was trägt sie jetzt gern bei der Arbeit?",
+            "options": [
+              "Einen Anzug",
+              "Bequeme Kleider oder einen Rock",
+              "Eine Mütze",
+              "Stiefel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bequeme Kleider oder einen Rock",
+            "explanation": "Dresses or a skirt."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog-Text",
+        "title": "Taschengeld und Wünsche",
+        "passage": "Der kleine Tim bekommt jede Woche fünf Euro Taschengeld von Mama und Papa. Jetzt spart er schon viele Wochen, weil er für seine Schwester eine schöne Kette oder einen kleinen Ring zum Geburtstag kaufen möchte. Außerdem wünscht er sich selbst eine orange Mütze für den Winter. Seine Mutter findet das total sympathisch!",
+        "questions": [
+          {
+            "id": "a2-09-r-m3-q1",
+            "prompt": "Wie viel Taschengeld bekommt Tim jede Woche?",
+            "options": [
+              "Zwei Euro",
+              "Fünf Euro",
+              "Zehn Euro",
+              "Fünfzehn Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "jede Woche fünf Euro Taschengeld",
+            "explanation": "5 euros."
+          },
+          {
+            "id": "a2-09-r-m3-q2",
+            "prompt": "Was wünscht sich Tim für den Winter selbst?",
+            "options": [
+              "Einen Mantel",
+              "Stiefel",
+              "Eine orange Mütze",
+              "Einen Pullover"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "eine orange Mütze für den Winter.",
+            "explanation": "Orange cap."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-09-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Das Leben als Model",
+        "passage": "Viele Jugendliche träumen von dem Beruf Model, weil sie denken, dass man nur schöne Kleider, teure Ketten und bunte Ringe trägt. Aber in einem Interview hat eine junge Frau aus Köln erzählt, dass dieser Beruf oft viel Stress macht! Schon um sechs Uhr früh muss man am Werktag da sein, immer verschiedene Blusen, Mäntel oder Jeans probieren und viele Stunden ruhig stehen. Ohne viel Ruhe schafft man das nicht!",
+        "questions": [
+          {
+            "id": "a2-09-r-h1-q1",
+            "prompt": "Was denken viele Jugendliche über den Beruf Model?",
+            "options": [
+              "Man lernt viel",
+              "Man trägt nur schöne Kleider, Ketten und Ringe",
+              "Man arbeitet wenig",
+              "Man bekommt keine Mütze"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nur schöne Kleider, teure Ketten und bunte Ringe trägt.",
+            "explanation": "Just wearing pretty clothes/jewelry."
+          },
+          {
+            "id": "a2-09-r-h1-q2",
+            "prompt": "Wann muss man als Model oft schon bereit sein?",
+            "options": [
+              "Um sechs Uhr früh",
+              "Um acht Uhr",
+              "Um zehn Uhr",
+              "Am Abend"
+            ],
+            "correctIndex": 0,
+            "evidenceQuote": "um sechs Uhr früh",
+            "explanation": "6:00 AM."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-r-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Wäsche waschen am Wochenende",
+        "passage": "Wenn man am Werktag viel arbeitet, bleibt am Samstag oft die ganze Wäsche liegen! Besonders im Winter braucht man schwere Pullover, Mützen und große Mäntel, die viel Platz in der Maschine brauchen. Mein Vorschlag: Waschen Sie zuerst die weiße Bluse und die hellen Hemden ohne die dunklen Jeans und den rosa T-Shirts! Dann bleiben alle Farben lange frisch und schön.",
+        "questions": [
+          {
+            "id": "a2-09-r-h2-q1",
+            "prompt": "Was braucht man besonders im Winter?",
+            "options": [
+              "Kurze Röcke",
+              "Schwere Pullover, Mützen und Mäntel",
+              "Nur T-Shirts",
+              "Keine Stiefel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "schwere Pullover, Mützen und große Mäntel",
+            "explanation": "Heavy sweaters, caps, coats."
+          },
+          {
+            "id": "a2-09-r-h2-q2",
+            "prompt": "Was soll man beim Waschen zuerst machen?",
+            "options": [
+              "Die Stiefel von den Schuhen",
+              "Die weiße Bluse und helle Hemden ohne dunkle Jeans",
+              "Die Ringe von der Kette",
+              "Die Mäntel"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "die weiße Bluse und die hellen Hemden ohne die dunklen Jeans",
+            "explanation": "Light vs dark clothes."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-r-h3",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "title": "Einladung zum Workshop in der Firma",
+        "passage": "Liebe Mitarbeiter und Auszubildende! Am nächsten Donnerstag findet von vierzehn bis siebzehn Uhr ein neuer Workshop zu unserem Thema 'Bewerbung und schriftliche Arbeit' statt. Sie können dort lernen, wie man im Gespräch mit Kunden sympathisch ist und wie man ohne Stress arbeitet! Wer mitmachen möchte, schreibt bitte bis Dienstag eine kurze E-Mail an unsere neue Angestellte Frau Anna. Danke!",
+        "questions": [
+          {
+            "id": "a2-09-r-h3-q1",
+            "prompt": "Wann findet der Workshop statt?",
+            "options": [
+              "Am Dienstag",
+              "Am Mittwoch",
+              "Am nächsten Donnerstag",
+              "Am Freitag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Am nächsten Donnerstag",
+            "explanation": "Next Thursday."
+          },
+          {
+            "id": "a2-09-r-h3-q2",
+            "prompt": "Bis wann soll man eine kurze E-Mail schreiben?",
+            "options": [
+              "Bis Montag",
+              "Bis Dienstag",
+              "Bis Mittwoch",
+              "Bis Donnerstag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bis Dienstag",
+            "explanation": "Until Tuesday."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-09-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Laden",
+        "title": "warme Kleidung kaufen",
+        "contextEn": "Shopping for winter clothes.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag! Ich suche einen warmen Mantel und braune Stiefel für den Winter.",
+            "lineEn": "Looking for warm coat and brown boots."
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Hier vorn hängen tolle Mäntel in Lila und Schwarz. Und die Stiefel stehen links neben den Jeans!",
+            "lineEn": "Coats in purple and black, boots next to jeans."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-e1-q1",
+            "prompt": "Welche Farbe haben die Mäntel hier vorn?",
+            "options": [
+              "Rosa und Weiß",
+              "Lila und Schwarz",
+              "Orange und Grün",
+              "Gelb und Grau"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in Lila und Schwarz.",
+            "explanation": "Purple and black."
+          },
+          {
+            "id": "a2-09-l-e1-q2",
+            "prompt": "Wo stehen die Stiefel?",
+            "options": [
+              "Rechts neben den Kleidern",
+              "Links neben den Jeans",
+              "Im zweiten Stock",
+              "Hinter dem Tisch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "links neben den Jeans!",
+            "explanation": "Left next to jeans."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-l-e2",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Was ziehst du zur Feier an?",
+        "contextEn": "Choosing party outfit.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Trägst du heute Abend dein neues rosa Kleid, Lena?",
+            "lineEn": "Wearing pink dress tonight?"
+          },
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Nein, ich nehme lieber meinen schwarzen Rock und eine weiße Bluse! Dann trage ich meine schöne Kette.",
+            "lineEn": "No, black skirt, white blouse, nice necklace."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-e2-q1",
+            "prompt": "Was trägt Lena heute Abend?",
+            "options": [
+              "Ein rosa Kleid",
+              "Einen schwarzen Rock und eine weiße Bluse",
+              "Jeans und T-Shirt",
+              "Einen Anzug"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "meinen schwarzen Rock und eine weiße Bluse!",
+            "explanation": "Black skirt and white blouse."
+          },
+          {
+            "id": "a2-09-l-e2-q2",
+            "prompt": "Was trägt sie dann?",
+            "options": [
+              "Einen Ring",
+              "Eine Mütze",
+              "Eine schöne Kette",
+              "Eine Brille"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "meine schöne Kette.",
+            "explanation": "Nice necklace."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-l-e3",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "In der Firma",
+        "contextEn": "Talking about a new coworker.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Wie findest du unseren neuen Mitarbeiter Paul?",
+            "lineEn": "How do you like new employee Paul?"
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Er ist sehr sympathisch und fleißig! Auch wenn unser Projekt viel Stress macht, bleibt er immer ruhig.",
+            "lineEn": "Likable and hardworking."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-e3-q1",
+            "prompt": "Wie findet Lisa den neuen Mitarbeiter Paul?",
+            "options": [
+              "Streng und laut",
+              "Sympathisch und fleißig",
+              "Nervös",
+              "Langweilig"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sehr sympathisch und fleißig!",
+            "explanation": "Likable and hardworking."
+          },
+          {
+            "id": "a2-09-l-e3-q2",
+            "prompt": "Wie bleibt Paul bei viel Stress?",
+            "options": [
+              "Traurig",
+              "Immer ruhig",
+              "Böse",
+              "Müde"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "bleibt er immer ruhig.",
+            "explanation": "Always calm."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-09-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Bewerbung und Gehalt",
+        "contextEn": "Discussing job application.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Du hast gestern deine schriftliche Bewerbung geschickt, Anna! Wie war das Gehalt in der Anzeige?",
+            "lineEn": "How was the salary in the ad?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Das Gehalt ist für den Anfang wirklich gut, und der Arbeitstag dauert nur sieben Stunden! Ich hoffe, dass ich nächste Woche zu einem Gespräch eingeladen werde.",
+            "lineEn": "Good salary, 7-hour workday."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-m1-q1",
+            "prompt": "Wie lange dauert dort der Arbeitstag?",
+            "options": [
+              "Sechs Stunden",
+              "Sieben Stunden",
+              "Acht Stunden",
+              "Neun Stunden"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nur sieben Stunden!",
+            "explanation": "7 hours."
+          },
+          {
+            "id": "a2-09-l-m1-q2",
+            "prompt": "Was hofft Anna für nächste Woche?",
+            "options": [
+              "Urlaub machen",
+              "Zu einem Gespräch eingeladen werden",
+              "Einen Anzug kaufen",
+              "Geld sparen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zu einem Gespräch eingeladen werde.",
+            "explanation": "Invited to interview."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Wäsche und Taschengeld",
+        "contextEn": "Teen asking for pocket money after doing chores.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Papa, ich habe heute alle deine Hemden und T-Shirts gewaschen und die ganze Wäsche aufgeräumt!",
+            "lineEn": "Washed shirts and put laundry away!"
+          },
+          {
+            "speaker": "Papa",
+            "gender": "male",
+            "lineDe": "Super, Lukas! Weil du am Werktag so fleißig im Haushalt hilfst, bekommst du am Samstag fünf Euro Taschengeld!",
+            "lineEn": "5 euros pocket money Saturday."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-m2-q1",
+            "prompt": "Was hat Lukas heute gemacht?",
+            "options": [
+              "Hausaufgaben",
+              "Hemden und T-Shirts gewaschen",
+              "Gekocht",
+              "Gejoggt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "alle deine Hemden und T-Shirts gewaschen",
+            "explanation": "Washed shirts & T-shirts."
+          },
+          {
+            "id": "a2-09-l-m2-q2",
+            "prompt": "Was bekommt Lukas am Samstag dafür?",
+            "options": [
+              "Einen Pullover",
+              "Fünf Euro Taschengeld",
+              "Eine Mütze",
+              "Eine Brille"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "fünf Euro Taschengeld!",
+            "explanation": "5 euros pocket money."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Brille vergessen!",
+        "contextEn": "Looking for lost glasses.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "ich kann den kleinen Text nicht lesen! Wo habe ich denn meine Brille gelassen?",
+            "lineEn": "Where did I leave my glasses?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Du trägst sie auf dem Kopf, direkt unter deiner Mütze! Sieh im Bad, dort siehst du es sofort!",
+            "lineEn": "On your head under your cap!"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-m3-q1",
+            "prompt": "Was sucht die Frau?",
+            "options": [
+              "Ihren Ring",
+              "Ihre Kette",
+              "Ihre Brille",
+              "Ihre Bluse"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "meine Brille gelassen?",
+            "explanation": "Her glasses."
+          },
+          {
+            "id": "a2-09-l-m3-q2",
+            "prompt": "Wo ist die Brille?",
+            "options": [
+              "Auf dem Tisch",
+              "In der Tasche",
+              "Auf dem Kopf unter der Mütze",
+              "Im Wohnzimmer"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "auf dem Kopf, direkt unter deiner Mütze!",
+            "explanation": "On her head under cap."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-09-l-h1",
+        "tier": "hard",
+        "formatLabel": "Gespräch",
+        "title": "Warum hast du gekündigt?",
+        "contextEn": "Discussing leaving a stressful job.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Ist es wahr, dass du nach fünf Jahren in deiner Firma gekündigt hast, Julia?",
+            "lineEn": "True you quit after 5 years?"
+          },
+          {
+            "speaker": "Julia",
+            "gender": "female",
+            "lineDe": "Ja, ich habe letzte Woche schriftlich gekündigt! Der neue Chef war mir zu streng, und durch drei Projekte zusammen wurde mein Arbeitstag viel zu stressig. Jetzt möchte ich erst einen Workshop über moderne Mode besuchen und mir etwas Neues suchen.",
+            "lineEn": "Quit in writing: boss too strict, 3 projects too stressful."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-h1-q1",
+            "prompt": "Warum war von Julia Arbeitstag zu stressig?",
+            "options": [
+              "Wegen langer Fahrt",
+              "Wegen drei Projekten zusammen und einem strengen Chef",
+              "Weil das Raum dunkel war",
+              "Weil die Kunden laut waren"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Der neue Chef war mir zu streng, und durch drei Projekte zusammen wurde mein Arbeitstag viel zu stressig.",
+            "explanation": "Strict boss & 3 projects."
+          },
+          {
+            "id": "a2-09-l-h1-q2",
+            "prompt": "Was möchte Julia jetzt zuerst besuchen?",
+            "options": [
+              "Eine Universität",
+              "Einen Workshop über moderne Mode",
+              "Ein Kaufhaus",
+              "Eine Werkstatt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "einen Workshop über moderne Mode besuchen",
+            "explanation": "Fashion workshop."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-l-h2",
+        "tier": "hard",
+        "formatLabel": "Interview",
+        "title": "Ein Model über Kleidung",
+        "contextEn": "Short chat with a fashion model.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Sie tragen heute eine orange Jacke über einem weißen Hemd. Welche Mode mögen Sie privat am liebsten?",
+            "lineEn": "What fashion do you like privately?"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Privat liebe ich es ganz bequem! Am liebsten ziehe ich einfache blaue Jeans, ein weiches T-Shirt und im Herbst einen großen Pullover an. Teure Anzüge oder hohe Stiefel trage ich nur bei meiner Arbeit als Model.",
+            "lineEn": "Privately comfy jeans, T-shirt, sweater."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-h2-q1",
+            "prompt": "Was trägt die Frau privat am liebsten?",
+            "options": [
+              "Teure Anzüge",
+              "Hohe Stiefel",
+              "Einfache blaue Jeans, T-Shirt und Pullover",
+              "Orange Jacken"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "einfache blaue Jeans, ein weiches T-Shirt und im Herbst einen großen Pullover",
+            "explanation": "Jeans, T-shirt, sweater."
+          },
+          {
+            "id": "a2-09-l-h2-q2",
+            "prompt": "Wann trägt sie teure Anzüge?",
+            "options": [
+              "Im Urlaub",
+              "Nur bei ihrer Arbeit als Model",
+              "Am Sonntag",
+              "Zu Hause"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nur bei meiner Arbeit als Model.",
+            "explanation": "Only at work."
+          }
+        ]
+      },
+      {
+        "id": "a2-09-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Auszubildende in der Firma",
+        "contextEn": "Training a new apprentice.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Wie geht es unseren zwei neuen Auszubildenden in der Firma, Herr Tim?",
+            "lineEn": "How are our two new apprentices?"
+          },
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Beide sind jung und super freundlich! Am ersten Werktag waren sie etwas nervös, aber jetzt kennen sie alle Aufgaben. Und weil alle anderen Mitarbeiter ihnen so gut helfen, fühlen sich alle froh im Team!",
+            "lineEn": "Friendly; nervous day 1, now know tasks."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-09-l-h3-q1",
+            "prompt": "Wie waren die Auszubildenden am ersten Werktag?",
+            "options": [
+              "Böse",
+              "Faul",
+              "Etwas nervös",
+              "Müde"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "waren sie etwas nervös",
+            "explanation": "A bit nervous."
+          },
+          {
+            "id": "a2-09-l-h3-q2",
+            "prompt": "Wie helfen die anderen Mitarbeiter?",
+            "options": [
+              "Nie",
+              "Sie helfen ihnen sehr gut",
+              "Sie schicken sie weg",
+              "Sie kündigen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Mitarbeiter ihnen so gut helfen",
+            "explanation": "Help them well."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-09-w-e1",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask a friend what clothes to wear for a party or interview.",
+        "promptDe": "Sie gehen zu einer Feier oder einem Gespräch. Schreiben Sie an Lena: Was ziehen Sie an (Kleid, Anzug, Hemd, Rock)?",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-e1-p1",
+            "labelEn": "Name clothes/colors",
+            "keywordsDe": [
+              "kleid",
+              "anzug",
+              "hemd",
+              "rock",
+              "bluse",
+              "jeans",
+              "rosa",
+              "lila",
+              "blau"
+            ]
+          },
+          {
+            "id": "a2-09-w-e1-p2",
+            "labelEn": "Ask friend's opinion",
+            "keywordsDe": [
+              "meinst",
+              "gefällt",
+              "tragen",
+              "anziehen"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "oder"
+        ],
+        "modelAnswerDe": "Liebe Lena! Am Samstag gehe ich zu der Feier von meinem Bruder, aber ich weiß nicht, was ich anziehen soll! Soll ich das rosa Kleid tragen oder lieber meine blaue Jeans mit der weißen Bluse? Weil es kühl ist, nehme ich auch einen Pullover mit! Anna."
+      },
+      {
+        "id": "a2-09-w-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Describe a friendly colleague or boss at work.",
+        "promptDe": "Schreiben Sie über einen Kollegen oder Mitarbeiter: Wie sieht er aus? Wie ist er (sympathisch, streng)?",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-e2-p1",
+            "labelEn": "Describe appearance",
+            "keywordsDe": [
+              "blond",
+              "brille",
+              "anzug",
+              "mantel",
+              "hemd",
+              "trägt"
+            ]
+          },
+          {
+            "id": "a2-09-w-e2-p2",
+            "labelEn": "Describe character",
+            "keywordsDe": [
+              "sympathisch",
+              "freundlich",
+              "streng",
+              "mitarbeiter",
+              "angestellte"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "aber"
+        ],
+        "modelAnswerDe": "Mein neuer Kollege Lukas ist sehr sympathisch und hilft allen Mitarbeitern! Er hat blonde Haare, trägt eine runde Brille und am Werktag immer ein schönes Hemd. Unser Chef ist manchmal ein bisschen streng, aber Lukas bleibt immer ruhig!"
+      },
+      {
+        "id": "a2-09-w-e3",
+        "tier": "easy",
+        "formatLabel": "Brief",
+        "scenarioEn": "Write a short cover note for an application.",
+        "promptDe": "Sie bewerben sich für eine Stelle oder Ausbildung. Schreiben Sie kurz: Was schicken Sie? Warum möchten Sie die Stelle?",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-e3-p1",
+            "labelEn": "Mention written application",
+            "keywordsDe": [
+              "bewerbung",
+              "schriftlich",
+              "auszubildende",
+              "mitarbeiter"
+            ]
+          },
+          {
+            "id": "a2-09-w-e3-p2",
+            "labelEn": "Mention interest/skills",
+            "keywordsDe": [
+              "erfahrung",
+              "projekt",
+              "freuen",
+              "gespräch"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Ich schicke Ihnen heute meine schriftliche Bewerbung für die Stelle als Mitarbeiter, weil ich große Spaß an Mode habe! Ich habe schon bei einem Projekt mitgemacht und freue mich auf ein Gespräch! Max Karl."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-09-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write about a stressful workday and ask for a relaxing weekend.",
+        "promptDe": "Ihr Arbeitstag war heute sehr stressig. Schreiben Sie an Tom: Warum hatten Sie Stress? Was wollen Sie am Wochenende machen?",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-m1-p1",
+            "labelEn": "Explain work stress",
+            "keywordsDe": [
+              "arbeitstag",
+              "stress",
+              "stressig",
+              "projekt",
+              "chef",
+              "streng"
+            ]
+          },
+          {
+            "id": "a2-09-w-m1-p2",
+            "labelEn": "Propose relaxing weekend",
+            "keywordsDe": [
+              "wochenende",
+              "ausruhen",
+              "park",
+              "jeans",
+              "pullover"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Lieber Tom! Heute war mein Arbeitstag einfach viel zu stressig, weil wir ein großes neues Projekt fertig machen mussten! Außerdem war unser Chef sehr streng und alle Angestellten waren müde. Deshalb möchte ich am Samstag nur bequeme Jeans und einen weichen Pullover tragen und mich im Wald ausruhen! Kommst du mit?"
+      },
+      {
+        "id": "a2-09-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about pocket money and buying your own clothes.",
+        "promptDe": "Taschengeld und Mode: Was kaufen Jugendliche gern? Schreiben Sie Ihre Meinung.",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-m2-p1",
+            "labelEn": "Mention pocket money & clothes",
+            "keywordsDe": [
+              "taschengeld",
+              "mode",
+              "jeans",
+              "t-shirt",
+              "stiefel",
+              "mütze"
+            ]
+          },
+          {
+            "id": "a2-09-w-m2-p2",
+            "labelEn": "Explain spending choices",
+            "keywordsDe": [
+              "sparen",
+              "preiswert",
+              "teuer",
+              "weil",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "aber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Viele Jugendliche bekommen jede Woche etwas Taschengeld und kaufen sich darüber moderne Mode wie bunte T-Shirts, eine orange Mütze oder neue Stiefel. Wenn man aber einen teuren Mantel möchte, muss man zuerst viele Wochen sparen! Ich finde, dass man nicht immer das teuerste Kleid tragen muss, weil man auch preiswerte Sachen schön tragen kann."
+      },
+      {
+        "id": "a2-09-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "scenarioEn": "Write a polite resignation letter to your employer.",
+        "promptDe": "Sie möchten in Ihrer Firma kündigen. Schreiben Sie einen kurzen, freundlichen Brief: Wann hören Sie auf? Warum (wie neues Studium oder Gehalt)?",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-m3-p1",
+            "labelEn": "State written resignation",
+            "keywordsDe": [
+              "kündigen",
+              "schriftlich",
+              "mitarbeiter",
+              "angestellte",
+              "firma"
+            ]
+          },
+          {
+            "id": "a2-09-w-m3-p2",
+            "labelEn": "Give polite reason & thanks",
+            "keywordsDe": [
+              "gehalt",
+              "studium",
+              "workshop",
+              "danke",
+              "erfahrung"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "deshalb",
+          "aber"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Heute muss ich Ihnen leider schreiben, dass ich meine Stelle als Angestellte am Ende dieses Jahres schriftlich kündigen möchte. Die Arbeit im Team hat mir gut gefallen, aber ich habe jetzt ein Studium an der Universität bekommen. Ich danke Ihnen für die tolle Erfahrung und wünsche allen Mitarbeitern alles Gute!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-09-w-h1",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Advise a friend who wants to become an apprentice or apply for a job.",
+        "promptDe": "Ihr Freund schreibt seine erste Bewerbung. Geben Sie ihm Ideen zu Kleidung, Gespräch und Workshop.",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-h1-p1",
+            "labelEn": "Give application/interview advice",
+            "keywordsDe": [
+              "bewerbung",
+              "schriftlich",
+              "auszubildende",
+              "gespräch",
+              "anzug",
+              "bluse",
+              "hemd"
+            ]
+          },
+          {
+            "id": "a2-09-w-h1-p2",
+            "labelEn": "Give encouragement",
+            "keywordsDe": [
+              "sympathisch",
+              "freundlich",
+              "ruhig",
+              "weil",
+              "dass"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "dass",
+          "deshalb",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Liebe Sara! Ich finde es toll, dass du dich als Auszubildende bewirbst! Wenn du zum Gespräch gehst, solltest du unbedingt saubere Kleidung tragen — wie eine helle Bluse oder einen guten Rock. Pass darauf auf, dass deine schriftliche Bewerbung keine Fehler hat! Außerdem ist es wichtig, dass du im Gespräch freundlich und sympathisch bist, weil der Chef dann sieht, dass du gut ins Team passt!"
+      },
+      {
+        "id": "a2-09-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Discuss whether dress codes (suit/blouse vs. jeans/T-shirt) at work are ruhig necessary.",
+        "promptDe": "Anzug oder Jeans bei der Arbeit? Schreiben Sie Ihre Meinung: Wann ist gute Kleidung wichtig?",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-h2-p1",
+            "labelEn": "Compare formal vs casual clothes",
+            "keywordsDe": [
+              "anzug",
+              "hemd",
+              "bluse",
+              "jeans",
+              "t-shirt",
+              "werktag",
+              "arbeitstag"
+            ]
+          },
+          {
+            "id": "a2-09-w-h2-p2",
+            "labelEn": "Give balanced argument",
+            "keywordsDe": [
+              "weil",
+              "dass",
+              "bequem",
+              "kunden",
+              "aber",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "aber",
+          "deshalb",
+          "wenn"
+        ],
+        "modelAnswerDe": "An jedem Werktag stellt sich die Frage, was man in der Firma anziehen soll. Wenn man viele Treffen mit wichtigen Kunden hat, ist ein sauberer Anzug mit weißem Hemd oder einer Bluse oft besser! Aber in vielen modernen Berufen, wie bei einem Workshop oder am Computer, arbeiten Mitarbeiter in bequemen Jeans und T-Shirt viel besser, weil sie weniger Stress fühlen!"
+      },
+      {
+        "id": "a2-09-w-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about a workshop on work-life balance and reducing stress.",
+        "promptDe": "Sie haben einen Workshop besucht: Um was ging es (Stress, Arbeitstag, Ruhe, Kleidung/Wäsche)? Wie hat er Ihnen gefallen?",
+        "requiredPoints": [
+          {
+            "id": "a2-09-w-h3-p1",
+            "labelEn": "Describe workshop topic",
+            "keywordsDe": [
+              "workshop",
+              "stress",
+              "stressig",
+              "arbeitstag",
+              "mitarbeiter",
+              "gehalt"
+            ]
+          },
+          {
+            "id": "a2-09-w-h3-p2",
+            "labelEn": "State takeaway",
+            "keywordsDe": [
+              "gelernt",
+              "ruhe",
+              "spazieren",
+              "ausruhen",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "als",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Letzten Freitag habe ich bei einem interessanten Workshop für junge Angestellte mitgemacht! Der Lehrer war nicht streng, aber total sympathisch und witzig! Wir haben gelernt, dass ein guter Arbeitstag nach acht Stunden wirklich enden muss, weil zu viel Stress krank macht. Außerdem habe ich verstanden, dass man auch beim Gehalt ruhig fragen darf, wenn man gute Arbeit macht!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-09-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Describe what clothes you like wearing.",
+        "promptDe": "Sprechen Sie über das Thema 'Kleidung und Mode'.",
+        "cueCards": [
+          "Jeans",
+          "Pullover",
+          "Stiefel",
+          "bequem"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name clothes",
+            "patternsDe": [
+              "jeans",
+              "pullover",
+              "stiefel",
+              "kleid",
+              "rock",
+              "t-shirt",
+              "bluse"
+            ]
+          },
+          {
+            "labelEn": "Describe style/color",
+            "patternsDe": [
+              "lila",
+              "rosa",
+              "orange",
+              "bequem",
+              "modern"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich trage am liebsten bequeme blaue Jeans mit einem T-Shirt, und im Winter ziehe ich gern einen warmen Pullover und Stiefel an.",
+        "partnerQuestionDe": "Welche Farben mögen Sie bei Ihrer Kleidung?"
+      },
+      {
+        "id": "a2-09-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Describe a friendly mitson you know.",
+        "promptDe": "Sprechen Sie über 'Aussehen und Person'.",
+        "cueCards": [
+          "blond",
+          "Brille",
+          "sympathisch",
+          "streng"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Describe looks",
+            "patternsDe": [
+              "blond",
+              "brille",
+              "kleid",
+              "anzug",
+              "haare"
+            ]
+          },
+          {
+            "labelEn": "Describe character",
+            "patternsDe": [
+              "sympathisch",
+              "freundlich",
+              "streng",
+              "nett"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Meine Freund Nina hat blonde Haare und trägt eine Brille. Sie ist total sympathisch und immer sehr freundlich!",
+        "partnerQuestionDe": "Wie sieht Ihr bester Freund aus?"
+      },
+      {
+        "id": "a2-09-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a coworker for advice before an interview.",
+        "promptDe": "Sie haben ein Gespräch für eine Bewerbung. Fragen Sie Ihren Kollegen wegen Kleidung.",
+        "cueCards": [
+          "Bewerbung",
+          "Anzug",
+          "Hemd",
+          "Kette"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention application",
+            "patternsDe": [
+              "bewerbung",
+              "gespräch"
+            ]
+          },
+          {
+            "labelEn": "Ask about clothes",
+            "patternsDe": [
+              "anzug",
+              "hemd",
+              "bluse",
+              "rock",
+              "tragen"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Ich habe morgen mein Gespräch für die Bewerbung! Soll ich einen Anzug und ein weißes Hemd tragen?",
+        "partnerQuestionDe": "Finden Sie eine Kette oder einen Ring zu viel?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-09-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare summer vs. winter clothing.",
+        "promptDe": "Was tragen Sie im Sommer, und was brauchen Sie im Winter?",
+        "cueCards": [
+          "T-Shirt",
+          "Mantel",
+          "Mütze",
+          "Stiefel"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name summer wear",
+            "patternsDe": [
+              "t-shirt",
+              "rock",
+              "kleid",
+              "sommer"
+            ]
+          },
+          {
+            "labelEn": "Name winter wear",
+            "patternsDe": [
+              "mantel",
+              "mütze",
+              "stiefel",
+              "pullover",
+              "winter"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Im Sommer brauche ich nur ein leichtes T-Shirt oder ein buntes Kleid, weil die Sonne warm scheint. Aber im Winter muss ich immer einen dicken Mantel, eine Mütze und feste Stiefel tragen!",
+        "partnerQuestionDe": "Kaufen Sie Ihre warme Kleidung lieber im Herbst?"
+      },
+      {
+        "id": "a2-09-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Ask your boss about salary and workshop training.",
+        "promptDe": "Sie arbeiten in einer Firma. Sprechen Sie mit dem Chef über ein Projekt, einen Workshop und Ihr Gehalt.",
+        "cueCards": [
+          "Chef",
+          "Projekt",
+          "Workshop",
+          "Gehalt"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention work/workshop",
+            "patternsDe": [
+              "projekt",
+              "workshop",
+              "arbeitstag",
+              "stressig"
+            ]
+          },
+          {
+            "labelEn": "Mention salary politely",
+            "patternsDe": [
+              "gehalt",
+              "chef",
+              "erfahrung",
+              "lernen"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Guten Tag! Unser großes Projekt hat viel Arbeit gemacht, deshalb möchte ich fragen, wann ich in der nächsten Woche an einem Workshop mitmachen darf? Außerdem wollte ich noch freundlich über mein Gehalt sprechen!",
+        "partnerQuestionDe": "Wie war Ihr Arbeitstag diese Woche?"
+      },
+      {
+        "id": "a2-09-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "How can workers avoid stress on a workday?",
+        "promptDe": "Viele Arbeitstage sind sehr stressig. Was hilft dagegen?",
+        "cueCards": [
+          "stressig",
+          "Stress",
+          "Arbeitstag",
+          "Pause"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Explain problem",
+            "patternsDe": [
+              "stress",
+              "stressig",
+              "arbeitstag",
+              "streng"
+            ]
+          },
+          {
+            "labelEn": "Give solution",
+            "patternsDe": [
+              "pause",
+              "sport",
+              "ausruhen",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Meiner Meinung nach kommt viel Stress, wenn der Chef zu streng ist oder man keine Pausen macht! Deshalb sollte jeder nach dem Werktag das Telefon ausmachen und sich gut ausruhen.",
+        "partnerQuestionDe": "Was machen Sie nach einem stressigen Werktag?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-09-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about applying for a job or training program.",
+        "promptDe": "Erzählen Sie: Wann haben Sie eine schriftliche Bewerbung geschickt? Was mussten Sie vorbereiten, und wie lief das Gespräch?",
+        "cueCards": [
+          "Bewerbung",
+          "schriftlich",
+          "Auszubildende",
+          "sympathisch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past process in Mitfekt",
+            "patternsDe": [
+              "geschrieben",
+              "geschickt",
+              "getragen",
+              "geklappt"
+            ]
+          },
+          {
+            "labelEn": "Details & feelings",
+            "patternsDe": [
+              "bewerbung",
+              "schriftlich",
+              "anzug",
+              "sympathisch",
+              "weil",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Vor zwei Jahren habe ich meine erste schriftliche Bewerbung als Auszubildende an eine große Firma geschickt! Ich habe alle meine Zeugnisse vorbereitet und für das Gespräch einen schönen Rock und eine weiße Bluse gekauft. Zuerst war ich nervös, aber der Mitarbeiter war so sympathisch, dass alles super geklappt hat!",
+        "partnerQuestionDe": "Welche Kleidung hatten Sie bei dem Gespräch an?"
+      },
+      {
+        "id": "a2-09-s-h2",
+        "tier": "hard",
+        "formatLabel": "Plan",
+        "scenarioEn": "Organize laundry and packing for a 1-week business trip or workshop.",
+        "promptDe": "Sie fahren fünf Werktage zu einem Workshop. Planen Sie mit Ihrem Partner Kleidung, Koffer und Wäsche.",
+        "cueCards": [
+          "Workshop",
+          "Werktag",
+          "Wäsche",
+          "Anzug"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Pack work clothes",
+            "patternsDe": [
+              "workshop",
+              "werktag",
+              "anzug",
+              "hemd",
+              "bluse",
+              "schuhe"
+            ]
+          },
+          {
+            "labelEn": "Include laundry/structure",
+            "patternsDe": [
+              "wäsche",
+              "waschen",
+              "zuerst",
+              "außerdem",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich fahre am Montag zu einem großen Workshop, und zuerst müssen wir die ganze Wäsche heute noch waschen! Ich brauche fünf saubere Hemden für jeden Werktag und meinen blauen Anzug. Außerdem packe ich noch eine warme Jacke ein, wenn es abends kühl wird!",
+        "partnerQuestionDe": "Nehmen wir auch bequeme Jeans für den Abend mit?"
+      },
+      {
+        "id": "a2-09-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss fashion trends, models, and pocket money for youth.",
+        "promptDe": "Geben junge Leute zu viel Taschengeld für Mode aus, um wie ein Model auszusehen?",
+        "cueCards": [
+          "Mode",
+          "Model",
+          "Taschengeld",
+          "teuer"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Discuss youth & fashion",
+            "patternsDe": [
+              "mode",
+              "model",
+              "taschengeld",
+              "teuer",
+              "kleidung"
+            ]
+          },
+          {
+            "labelEn": "Use connectors",
+            "patternsDe": [
+              "weil",
+              "dass",
+              "aber",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich glaube, dass viele Jugendliche ihr ganzes Taschengeld für teure Kleidung ausgeben, weil sie im Fernseher immer moderne Models sehen! Aber Mode ändert sich so schnell, und man sieht auch in einer preiswerten Jeans und einem einfachen Pullover sehr gut aus!",
+        "partnerQuestionDe": "Wie wichtig ist Mode für Sie selbst?"
+      }
+    ]
+  }
+}

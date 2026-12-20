@@ -1,0 +1,5443 @@
+{
+  "id": "b1-c6",
+  "level": "B1",
+  "kind": "concept",
+  "order": 6,
+  "titleDe": "Konzept 6: Konjunktiv II",
+  "titleEn": "Subjunctive II (Konjunktiv II)",
+  "description": "Polite requests, wishes, and unreal conditions (würde, hätte, wäre, könnte, sollte).",
+  "goetheFocus": "würde + Infinitiv, hätte, wäre, könnte, sollte",
+  "vocab": [
+    {
+      "id": "v-b1-c6-001",
+      "article": "",
+      "word": "bloß",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "only / if only",
+      "exampleDe": "Wir arbeiten bloß in Berlin.",
+      "exampleEn": "We work (only / if only) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "bloß"
+    },
+    {
+      "id": "v-b1-c6-002",
+      "article": "",
+      "word": "als ob",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "as if",
+      "exampleDe": "Wir arbeiten als ob in Berlin.",
+      "exampleEn": "We work (as if) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "als ob"
+    },
+    {
+      "id": "v-b1-c6-003",
+      "article": "",
+      "word": "überhaupt",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at all / even",
+      "exampleDe": "Wir arbeiten überhaupt in Berlin.",
+      "exampleEn": "We work (at all / even) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "überhaupt"
+    },
+    {
+      "id": "v-b1-c6-004",
+      "article": "",
+      "word": "eventuell",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "possibly / perhaps",
+      "exampleDe": "Das Zimmer ist eventuell.",
+      "exampleEn": "The room is possibly / perhaps.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "eventuell"
+    },
+    {
+      "id": "v-b1-c6-005",
+      "article": "",
+      "word": "vermutlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "presumably",
+      "exampleDe": "Wir arbeiten vermutlich in Berlin.",
+      "exampleEn": "We work (presumably) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "vermutlich"
+    },
+    {
+      "id": "v-b1-c6-006",
+      "article": "",
+      "word": "offenbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "apparently / obviously",
+      "exampleDe": "Das ist sehr offenbar.",
+      "exampleEn": "That is very apparently / obviously.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "offenbar"
+    },
+    {
+      "id": "v-b1-c6-007",
+      "article": "",
+      "word": "wohl",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "probably / well",
+      "exampleDe": "Wir arbeiten wohl in Berlin.",
+      "exampleEn": "We work (probably / well) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "wohl"
+    },
+    {
+      "id": "v-b1-c6-008",
+      "article": "",
+      "word": "kaum",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "hardly / barely",
+      "exampleDe": "Wir arbeiten kaum in Berlin.",
+      "exampleEn": "We work (hardly / barely) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "kaum"
+    },
+    {
+      "id": "v-b1-c6-009",
+      "article": "",
+      "word": "beinahe",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "almost / nearly",
+      "exampleDe": "Wir arbeiten beinahe in Berlin.",
+      "exampleEn": "We work (almost / nearly) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "beinahe"
+    },
+    {
+      "id": "v-b1-c6-010",
+      "article": "",
+      "word": "etwa",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "approximately / perhaps",
+      "exampleDe": "Wir arbeiten etwa in Berlin.",
+      "exampleEn": "We work (approximately / perhaps) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "etwa"
+    },
+    {
+      "id": "v-b1-c6-011",
+      "article": "",
+      "word": "ungefähr",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "approximately",
+      "exampleDe": "Wir arbeiten ungefähr in Berlin.",
+      "exampleEn": "We work (approximately) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "ungefähr"
+    },
+    {
+      "id": "v-b1-c6-012",
+      "article": "",
+      "word": "höchstens",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at most",
+      "exampleDe": "Wir arbeiten höchstens in Berlin.",
+      "exampleEn": "We work (at most) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "höchstens"
+    },
+    {
+      "id": "v-b1-c6-013",
+      "article": "",
+      "word": "zumindest",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at least",
+      "exampleDe": "Wir arbeiten zumindest in Berlin.",
+      "exampleEn": "We work (at least) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "zumindest"
+    },
+    {
+      "id": "v-b1-c6-014",
+      "article": "",
+      "word": "eher",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "rather / sooner",
+      "exampleDe": "Wir arbeiten eher in Berlin.",
+      "exampleEn": "We work (rather / sooner) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "eher"
+    },
+    {
+      "id": "v-b1-c6-015",
+      "article": "",
+      "word": "völlig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "completely",
+      "exampleDe": "Es ist völlig.",
+      "exampleEn": "It is completely.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "völlig"
+    },
+    {
+      "id": "v-b1-c6-016",
+      "article": "",
+      "word": "absolut",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "absolute / absolutely",
+      "exampleDe": "Das ist sehr absolut.",
+      "exampleEn": "That is very absolute / absolutely.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "absolut"
+    },
+    {
+      "id": "v-b1-c6-017",
+      "article": "",
+      "word": "relativ",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "relatively",
+      "exampleDe": "Diese Idee ist relativ.",
+      "exampleEn": "This idea is relatively.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "relativ"
+    },
+    {
+      "id": "v-b1-c6-018",
+      "article": "",
+      "word": "ziemlich",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "fairly / pretty",
+      "exampleDe": "Wir arbeiten ziemlich in Berlin.",
+      "exampleEn": "We work (fairly / pretty) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "ziemlich"
+    },
+    {
+      "id": "v-b1-c6-019",
+      "article": "",
+      "word": "recht",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "quite / right",
+      "exampleDe": "Das Zimmer ist recht.",
+      "exampleEn": "The room is quite / right.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "recht"
+    },
+    {
+      "id": "v-b1-c6-020",
+      "article": "",
+      "word": "gar",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "at all / cooked",
+      "exampleDe": "Wir arbeiten gar in Berlin.",
+      "exampleEn": "We work (at all / cooked) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "gar"
+    },
+    {
+      "id": "v-b1-c6-021",
+      "article": "",
+      "word": "verzeihen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to forgive",
+      "exampleDe": "Ich verzeihe gern.",
+      "exampleEn": "I like to forgive.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "verzeihe"
+    },
+    {
+      "id": "v-b1-c6-022",
+      "article": "die",
+      "word": "Verzeihung",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "pardon / excuse me",
+      "exampleDe": "Wir sprechen über die Verzeihung.",
+      "exampleEn": "We are talking about the pardon / excuse me.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Verzeihung"
+    },
+    {
+      "id": "v-b1-c6-023",
+      "article": "der",
+      "word": "Rat",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "advice",
+      "exampleDe": "Paul findet den Rat gut.",
+      "exampleEn": "Paul thinks the advice is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Rat"
+    },
+    {
+      "id": "v-b1-c6-024",
+      "article": "der",
+      "word": "Ratschlag",
+      "plural": "die Ratschläge",
+      "partOfSpeech": "Nomen",
+      "english": "piece of advice",
+      "exampleDe": "Ich habe einen Ratschlag.",
+      "exampleEn": "I have piece of advice.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Ratschlag"
+    },
+    {
+      "id": "v-b1-c6-025",
+      "article": "",
+      "word": "vorschlagen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to suggest",
+      "exampleDe": "Ich schlage heute vor.",
+      "exampleEn": "I suggest today.",
+      "clozeDe": "Ich ___ heute vor.",
+      "clozeAnswer": "schlage"
+    },
+    {
+      "id": "v-b1-c6-026",
+      "article": "",
+      "word": "überreden",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to persuade",
+      "exampleDe": "Paul und Anna überreden oft.",
+      "exampleEn": "Paul and Anna often persuade.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "überreden"
+    },
+    {
+      "id": "v-b1-c6-027",
+      "article": "",
+      "word": "überzeugen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to convince",
+      "exampleDe": "Ich überzeuge gern.",
+      "exampleEn": "I like to convince.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "überzeuge"
+    },
+    {
+      "id": "v-b1-c6-028",
+      "article": "die",
+      "word": "Überzeugung",
+      "plural": "die Überzeugungen",
+      "partOfSpeech": "Nomen",
+      "english": "conviction / belief",
+      "exampleDe": "Ich habe eine Überzeugung.",
+      "exampleEn": "I have conviction / belief.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Überzeugung"
+    },
+    {
+      "id": "v-b1-c6-029",
+      "article": "",
+      "word": "widersprechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to contradict",
+      "exampleDe": "Paul und Anna widersprechen oft.",
+      "exampleEn": "Paul and Anna often contradict.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "widersprechen"
+    },
+    {
+      "id": "v-b1-c6-030",
+      "article": "",
+      "word": "zustimmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to agree / consent",
+      "exampleDe": "Ich stimme heute zu.",
+      "exampleEn": "I agree / consent today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "stimme"
+    },
+    {
+      "id": "v-b1-c6-031",
+      "article": "die",
+      "word": "Zustimmung",
+      "plural": "die Zustimmungen",
+      "partOfSpeech": "Nomen",
+      "english": "approval / consent",
+      "exampleDe": "Paul findet die Zustimmung gut.",
+      "exampleEn": "Paul thinks the approval / consent is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Zustimmung"
+    },
+    {
+      "id": "v-b1-c6-032",
+      "article": "",
+      "word": "ablehnen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to reject / decline",
+      "exampleDe": "Ich lehne heute ab.",
+      "exampleEn": "I reject / decline today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "lehne"
+    },
+    {
+      "id": "v-b1-c6-033",
+      "article": "",
+      "word": "zusagen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to accept / confirm",
+      "exampleDe": "Ich sage heute zu.",
+      "exampleEn": "I accept / confirm today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "sage"
+    },
+    {
+      "id": "v-b1-c6-034",
+      "article": "",
+      "word": "absagen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to cancel / decline",
+      "exampleDe": "Ich sage heute ab.",
+      "exampleEn": "I cancel / decline today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "sage"
+    },
+    {
+      "id": "v-b1-c6-035",
+      "article": "",
+      "word": "versäumen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to miss (a deadline)",
+      "exampleDe": "Paul und Anna versäumen oft.",
+      "exampleEn": "Paul and Anna often miss (a deadline).",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "versäumen"
+    },
+    {
+      "id": "v-b1-c6-036",
+      "article": "",
+      "word": "vergeblich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "in vain",
+      "exampleDe": "Das ist sehr vergeblich.",
+      "exampleEn": "That is very in vain.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "vergeblich"
+    },
+    {
+      "id": "v-b1-c6-037",
+      "article": "",
+      "word": "umsonst",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "for free / in vain",
+      "exampleDe": "Wir arbeiten umsonst in Berlin.",
+      "exampleEn": "We work (for free / in vain) in Berlin.",
+      "clozeDe": "Wir arbeiten ___ in Berlin.",
+      "clozeAnswer": "umsonst"
+    },
+    {
+      "id": "v-b1-c6-038",
+      "article": "das",
+      "word": "Pech",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "bad luck",
+      "exampleDe": "Wir sprechen über das Pech.",
+      "exampleEn": "We are talking about the bad luck.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Pech"
+    },
+    {
+      "id": "v-b1-c6-039",
+      "article": "das",
+      "word": "Wunder",
+      "plural": "die Wunder",
+      "partOfSpeech": "Nomen",
+      "english": "miracle / wonder",
+      "exampleDe": "Paul findet das Wunder gut.",
+      "exampleEn": "Paul thinks the miracle / wonder is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Wunder"
+    },
+    {
+      "id": "v-b1-c6-040",
+      "article": "der",
+      "word": "Zufall",
+      "plural": "die Zufälle",
+      "partOfSpeech": "Nomen",
+      "english": "coincidence",
+      "exampleDe": "Ich habe einen Zufall.",
+      "exampleEn": "I have coincidence.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Zufall"
+    },
+    {
+      "id": "v-b1-c6-041",
+      "article": "",
+      "word": "zufällig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "accidental / by chance",
+      "exampleDe": "Das ist sehr zufällig.",
+      "exampleEn": "That is very accidental / by chance.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "zufällig"
+    },
+    {
+      "id": "v-b1-c6-042",
+      "article": "die",
+      "word": "Hoffnung",
+      "plural": "die Hoffnungen",
+      "partOfSpeech": "Nomen",
+      "english": "hope",
+      "exampleDe": "Wir sprechen über die Hoffnung.",
+      "exampleEn": "We are talking about the hope.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Hoffnung"
+    },
+    {
+      "id": "v-b1-c6-043",
+      "article": "das",
+      "word": "Verständnis",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "understanding / sympathy",
+      "exampleDe": "Paul findet das Verständnis gut.",
+      "exampleEn": "Paul thinks the understanding / sympathy is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Verständnis"
+    },
+    {
+      "id": "v-b1-c6-044",
+      "article": "",
+      "word": "verständlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "understandable",
+      "exampleDe": "Das Zimmer ist verständlich.",
+      "exampleEn": "The room is understandable.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "verständlich"
+    },
+    {
+      "id": "v-b1-c6-045",
+      "article": "die",
+      "word": "Sorge",
+      "plural": "die Sorgen",
+      "partOfSpeech": "Nomen",
+      "english": "worry / concern",
+      "exampleDe": "Die Sorge ist sehr wichtig.",
+      "exampleEn": "The worry / concern is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Sorge"
+    },
+    {
+      "id": "v-b1-c6-046",
+      "article": "das",
+      "word": "Vertrauen",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "trust",
+      "exampleDe": "Wir sprechen über das Vertrauen.",
+      "exampleEn": "We are talking about the trust.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Vertrauen"
+    },
+    {
+      "id": "v-b1-c6-047",
+      "article": "",
+      "word": "vertrauen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to trust",
+      "exampleDe": "Paul und Anna vertrauen oft.",
+      "exampleEn": "Paul and Anna often trust.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "vertrauen"
+    },
+    {
+      "id": "v-b1-c6-048",
+      "article": "das",
+      "word": "Tor",
+      "plural": "die Tore",
+      "partOfSpeech": "Nomen",
+      "english": "goal / gate",
+      "exampleDe": "Ich habe ein Tor.",
+      "exampleEn": "I have goal / gate.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Tor"
+    },
+    {
+      "id": "v-b1-c6-049",
+      "article": "der",
+      "word": "Sieg",
+      "plural": "die Siege",
+      "partOfSpeech": "Nomen",
+      "english": "victory",
+      "exampleDe": "Der Sieg ist sehr wichtig.",
+      "exampleEn": "The victory is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Sieg"
+    },
+    {
+      "id": "v-b1-c6-050",
+      "article": "",
+      "word": "siegen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to win / triumph",
+      "exampleDe": "Paul und Anna siegen oft.",
+      "exampleEn": "Paul and Anna often win / triumph.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "siegen"
+    },
+    {
+      "id": "v-b1-c6-051",
+      "article": "der",
+      "word": "Sieger",
+      "plural": "die Sieger",
+      "partOfSpeech": "Nomen",
+      "english": "winner",
+      "exampleDe": "Wir besuchen den Sieger.",
+      "exampleEn": "We are visiting the winner.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Sieger"
+    },
+    {
+      "id": "v-b1-c6-052",
+      "article": "der",
+      "word": "Verlierer",
+      "plural": "die Verlierer",
+      "partOfSpeech": "Nomen",
+      "english": "loser",
+      "exampleDe": "Der Verlierer wohnt in Berlin.",
+      "exampleEn": "The loser lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Verlierer"
+    },
+    {
+      "id": "v-b1-c6-053",
+      "article": "der",
+      "word": "Rekord",
+      "plural": "die Rekorde",
+      "partOfSpeech": "Nomen",
+      "english": "record",
+      "exampleDe": "Der Rekord ist sehr wichtig.",
+      "exampleEn": "The record is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Rekord"
+    },
+    {
+      "id": "v-b1-c6-054",
+      "article": "",
+      "word": "tauchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to dive",
+      "exampleDe": "Ich tauche gern.",
+      "exampleEn": "I like to dive.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "tauche"
+    },
+    {
+      "id": "v-b1-c6-055",
+      "article": "",
+      "word": "springen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to jump",
+      "exampleDe": "Wir springen heute.",
+      "exampleEn": "We jump today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "springen"
+    },
+    {
+      "id": "v-b1-c6-056",
+      "article": "",
+      "word": "klettern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to climb",
+      "exampleDe": "Paul und Anna klettern oft.",
+      "exampleEn": "Paul and Anna often climb.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "klettern"
+    },
+    {
+      "id": "v-b1-c6-057",
+      "article": "",
+      "word": "treiben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to do (sport) / drive",
+      "exampleDe": "Ich treibe gern.",
+      "exampleEn": "I like to do (sport) / drive.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "treibe"
+    },
+    {
+      "id": "v-b1-c6-058",
+      "article": "",
+      "word": "zuschauen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to watch / spectate",
+      "exampleDe": "Ich schaue heute zu.",
+      "exampleEn": "I watch / spectate today.",
+      "clozeDe": "Ich ___ heute zu.",
+      "clozeAnswer": "schaue"
+    },
+    {
+      "id": "v-b1-c6-059",
+      "article": "",
+      "word": "faulenzen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to laze around",
+      "exampleDe": "Paul und Anna faulenzen oft.",
+      "exampleEn": "Paul and Anna often laze around.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "faulenzen"
+    },
+    {
+      "id": "v-b1-c6-060",
+      "article": "",
+      "word": "entspannend",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "relaxing",
+      "exampleDe": "Es ist entspannend.",
+      "exampleEn": "It is relaxing.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "entspannend"
+    },
+    {
+      "id": "v-b1-c6-061",
+      "article": "die",
+      "word": "Langeweile",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "boredom",
+      "exampleDe": "Die Langeweile ist sehr wichtig.",
+      "exampleEn": "The boredom is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Langeweile"
+    },
+    {
+      "id": "v-b1-c6-062",
+      "article": "",
+      "word": "sich langweilen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to be bored",
+      "exampleDe": "Ich langweile mich oft.",
+      "exampleEn": "I often be bored.",
+      "clozeDe": "Ich ___ mich oft.",
+      "clozeAnswer": "langweile"
+    },
+    {
+      "id": "v-b1-c6-063",
+      "article": "die",
+      "word": "Laune",
+      "plural": "die Launen",
+      "partOfSpeech": "Nomen",
+      "english": "mood",
+      "exampleDe": "Paul findet die Laune gut.",
+      "exampleEn": "Paul thinks the mood is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Laune"
+    },
+    {
+      "id": "v-b1-c6-064",
+      "article": "das",
+      "word": "Schreiben",
+      "plural": "die Schreiben",
+      "partOfSpeech": "Nomen",
+      "english": "official letter",
+      "exampleDe": "Ich habe ein Schreiben.",
+      "exampleEn": "I have official letter.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Schreiben"
+    },
+    {
+      "id": "v-b1-c6-065",
+      "article": "die",
+      "word": "Bestätigung",
+      "plural": "die Bestätigungen",
+      "partOfSpeech": "Nomen",
+      "english": "confirmation",
+      "exampleDe": "Die Bestätigung ist sehr wichtig.",
+      "exampleEn": "The confirmation is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Bestätigung"
+    },
+    {
+      "id": "v-b1-c6-066",
+      "article": "das",
+      "word": "Einschreiben",
+      "plural": "die Einschreiben",
+      "partOfSpeech": "Nomen",
+      "english": "registered mail",
+      "exampleDe": "Wir sprechen über das Einschreiben.",
+      "exampleEn": "We are talking about the registered mail.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Einschreiben"
+    },
+    {
+      "id": "v-b1-c6-067",
+      "article": "der",
+      "word": "Briefkasten",
+      "plural": "die Briefkästen",
+      "partOfSpeech": "Nomen",
+      "english": "mailbox",
+      "exampleDe": "Paul findet den Briefkasten gut.",
+      "exampleEn": "Paul thinks the mailbox is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Briefkasten"
+    },
+    {
+      "id": "v-b1-c6-068",
+      "article": "der",
+      "word": "Briefumschlag",
+      "plural": "die Briefumschläge",
+      "partOfSpeech": "Nomen",
+      "english": "envelope (DE)",
+      "exampleDe": "Ich habe einen Briefumschlag.",
+      "exampleEn": "I have envelope (DE).",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Briefumschlag"
+    },
+    {
+      "id": "v-b1-c6-069",
+      "article": "das",
+      "word": "Kuvert",
+      "plural": "die Kuverts",
+      "partOfSpeech": "Nomen",
+      "english": "envelope (AT)",
+      "exampleDe": "Das Kuvert ist sehr wichtig.",
+      "exampleEn": "The envelope (AT) is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Kuvert"
+    },
+    {
+      "id": "v-b1-c6-070",
+      "article": "das",
+      "word": "Couvert",
+      "plural": "die Couverts",
+      "partOfSpeech": "Nomen",
+      "english": "envelope (CH)",
+      "exampleDe": "Wir sprechen über das Couvert.",
+      "exampleEn": "We are talking about the envelope (CH).",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Couvert"
+    },
+    {
+      "id": "v-b1-c6-071",
+      "article": "der",
+      "word": "Stempel",
+      "plural": "die Stempel",
+      "partOfSpeech": "Nomen",
+      "english": "postmark / stamp",
+      "exampleDe": "Paul findet den Stempel gut.",
+      "exampleEn": "Paul thinks the postmark / stamp is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Stempel"
+    },
+    {
+      "id": "v-b1-c6-072",
+      "article": "die",
+      "word": "Kriminalpolizei",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "criminal police",
+      "exampleDe": "Die Kriminalpolizei ist hier.",
+      "exampleEn": "The criminal police is here.",
+      "clozeDe": "Die ___ ist hier.",
+      "clozeAnswer": "Kriminalpolizei"
+    },
+    {
+      "id": "v-b1-c6-073",
+      "article": "die",
+      "word": "Feuerwehr",
+      "plural": "die Feuerwehren",
+      "partOfSpeech": "Nomen",
+      "english": "fire department",
+      "exampleDe": "Die Feuerwehr ist sehr wichtig.",
+      "exampleEn": "The fire department is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Feuerwehr"
+    },
+    {
+      "id": "v-b1-c6-074",
+      "article": "der",
+      "word": "Alarm",
+      "plural": "die Alarme",
+      "partOfSpeech": "Nomen",
+      "english": "alarm",
+      "exampleDe": "Wir sprechen über den Alarm.",
+      "exampleEn": "We are talking about the alarm.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Alarm"
+    },
+    {
+      "id": "v-b1-c6-075",
+      "article": "die",
+      "word": "Gefahr",
+      "plural": "die Gefahren",
+      "partOfSpeech": "Nomen",
+      "english": "danger",
+      "exampleDe": "Paul findet die Gefahr gut.",
+      "exampleEn": "Paul thinks the danger is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Gefahr"
+    },
+    {
+      "id": "v-b1-c6-076",
+      "article": "das",
+      "word": "Unglück",
+      "plural": "die Unglücke",
+      "partOfSpeech": "Nomen",
+      "english": "misfortune / disaster",
+      "exampleDe": "Ich habe ein Unglück.",
+      "exampleEn": "I have misfortune / disaster.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Unglück"
+    },
+    {
+      "id": "v-b1-c6-077",
+      "article": "die",
+      "word": "Katastrophe",
+      "plural": "die Katastrophen",
+      "partOfSpeech": "Nomen",
+      "english": "catastrophe",
+      "exampleDe": "Die Katastrophe ist sehr wichtig.",
+      "exampleEn": "The catastrophe is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Katastrophe"
+    },
+    {
+      "id": "v-b1-c6-078",
+      "article": "der",
+      "word": "Notausgang",
+      "plural": "die Notausgänge",
+      "partOfSpeech": "Nomen",
+      "english": "emergency exit",
+      "exampleDe": "Wir sprechen über den Notausgang.",
+      "exampleEn": "We are talking about the emergency exit.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Notausgang"
+    },
+    {
+      "id": "v-b1-c6-079",
+      "article": "die",
+      "word": "Sicherheit",
+      "plural": "die Sicherheiten",
+      "partOfSpeech": "Nomen",
+      "english": "safety / security",
+      "exampleDe": "Paul findet die Sicherheit gut.",
+      "exampleEn": "Paul thinks the safety / security is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Sicherheit"
+    },
+    {
+      "id": "v-b1-c6-080",
+      "article": "der",
+      "word": "Schutz",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "protection",
+      "exampleDe": "Der Schutz ist hier.",
+      "exampleEn": "The protection is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Schutz"
+    },
+    {
+      "id": "v-b1-c6-081",
+      "article": "das",
+      "word": "Verbot",
+      "plural": "die Verbote",
+      "partOfSpeech": "Nomen",
+      "english": "prohibition / ban",
+      "exampleDe": "Das Verbot ist sehr wichtig.",
+      "exampleEn": "The prohibition / ban is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Verbot"
+    },
+    {
+      "id": "v-b1-c6-082",
+      "article": "die",
+      "word": "Kabine",
+      "plural": "die Kabinen",
+      "partOfSpeech": "Nomen",
+      "english": "cabin / voting booth",
+      "exampleDe": "Wir sprechen über die Kabine.",
+      "exampleEn": "We are talking about the cabin / voting booth.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Kabine"
+    },
+    {
+      "id": "v-b1-c6-083",
+      "article": "der",
+      "word": "Sitz",
+      "plural": "die Sitze",
+      "partOfSpeech": "Nomen",
+      "english": "seat",
+      "exampleDe": "Paul findet den Sitz gut.",
+      "exampleEn": "Paul thinks the seat is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Sitz"
+    },
+    {
+      "id": "v-b1-c6-084",
+      "article": "das",
+      "word": "Zeichen",
+      "plural": "die Zeichen",
+      "partOfSpeech": "Nomen",
+      "english": "sign / signal",
+      "exampleDe": "Ich habe ein Zeichen.",
+      "exampleEn": "I have sign / signal.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Zeichen"
+    },
+    {
+      "id": "v-b1-c6-085",
+      "article": "das",
+      "word": "Zeug",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "stuff",
+      "exampleDe": "Das Zeug ist sehr wichtig.",
+      "exampleEn": "The stuff is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Zeug"
+    },
+    {
+      "id": "v-b1-c6-086",
+      "article": "der",
+      "word": "Zugang",
+      "plural": "die Zugänge",
+      "partOfSpeech": "Nomen",
+      "english": "access",
+      "exampleDe": "Wir sprechen über den Zugang.",
+      "exampleEn": "We are talking about the access.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Zugang"
+    },
+    {
+      "id": "v-b1-c6-087",
+      "article": "der",
+      "word": "Zustand",
+      "plural": "die Zustände",
+      "partOfSpeech": "Nomen",
+      "english": "condition / state",
+      "exampleDe": "Paul findet den Zustand gut.",
+      "exampleEn": "Paul thinks the condition / state is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Zustand"
+    },
+    {
+      "id": "v-b1-c6-088",
+      "article": "der",
+      "word": "Personenstand",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "marital status (official DE)",
+      "exampleDe": "Der Personenstand ist hier.",
+      "exampleEn": "The marital status (official DE) is here.",
+      "clozeDe": "Der ___ ist hier.",
+      "clozeAnswer": "Personenstand"
+    },
+    {
+      "id": "v-b1-c6-089",
+      "article": "der",
+      "word": "Zivilstand",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "marital status (CH)",
+      "exampleDe": "Der Zivilstand ist sehr wichtig.",
+      "exampleEn": "The marital status (CH) is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Zivilstand"
+    },
+    {
+      "id": "v-b1-c6-090",
+      "article": "die",
+      "word": "e-card",
+      "plural": "die e-cards",
+      "partOfSpeech": "Nomen",
+      "english": "health insurance e-card (AT)",
+      "exampleDe": "Wir sprechen über die e-card.",
+      "exampleEn": "We are talking about the health insurance e-card (AT).",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "e-card"
+    },
+    {
+      "id": "v-b1-c6-091",
+      "article": "",
+      "word": "stimmen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to be true / vote / tune",
+      "exampleDe": "Wir stimmen heute.",
+      "exampleEn": "We be true / vote / tune today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "stimmen"
+    },
+    {
+      "id": "v-b1-c6-092",
+      "article": "",
+      "word": "kaputtgehen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to break down",
+      "exampleDe": "Paul und Anna kaputtgehen oft.",
+      "exampleEn": "Paul and Anna often break down.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "kaputtgehen"
+    },
+    {
+      "id": "v-b1-c6-093",
+      "article": "",
+      "word": "kaputtmachen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to break (something)",
+      "exampleDe": "Ich kaputtmache gern.",
+      "exampleEn": "I like to break (something).",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "kaputtmache"
+    },
+    {
+      "id": "v-b1-c6-094",
+      "article": "die",
+      "word": "Badewanne",
+      "plural": "die Badewannen",
+      "partOfSpeech": "Nomen",
+      "english": "bathtub",
+      "exampleDe": "Wir sprechen über die Badewanne.",
+      "exampleEn": "We are talking about the bathtub.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Badewanne"
+    },
+    {
+      "id": "v-b1-c6-095",
+      "article": "das",
+      "word": "Eck",
+      "plural": "die Ecken",
+      "partOfSpeech": "Nomen",
+      "english": "corner (AT)",
+      "exampleDe": "Paul findet das Eck gut.",
+      "exampleEn": "Paul thinks the corner (AT) is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Eck"
+    },
+    {
+      "id": "v-b1-c6-096",
+      "article": "der",
+      "word": "Gang",
+      "plural": "die Gänge",
+      "partOfSpeech": "Nomen",
+      "english": "corridor / gear / course",
+      "exampleDe": "Ich habe einen Gang.",
+      "exampleEn": "I have corridor / gear / course.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Gang"
+    },
+    {
+      "id": "v-b1-c6-097",
+      "article": "das",
+      "word": "Lager",
+      "plural": "die Lager",
+      "partOfSpeech": "Nomen",
+      "english": "warehouse / camp",
+      "exampleDe": "Das Lager ist sehr wichtig.",
+      "exampleEn": "The warehouse / camp is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Lager"
+    },
+    {
+      "id": "v-b1-c6-098",
+      "article": "der",
+      "word": "Lärm",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "noise",
+      "exampleDe": "Wir sprechen über den Lärm.",
+      "exampleEn": "We are talking about the noise.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Lärm"
+    },
+    {
+      "id": "v-b1-c6-099",
+      "article": "die",
+      "word": "Garderobe",
+      "plural": "die Garderoben",
+      "partOfSpeech": "Nomen",
+      "english": "coat check / wardrobe",
+      "exampleDe": "Paul findet die Garderobe gut.",
+      "exampleEn": "Paul thinks the coat check / wardrobe is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Garderobe"
+    },
+    {
+      "id": "v-b1-c6-100",
+      "article": "die",
+      "word": "Scheibe",
+      "plural": "die Scheiben",
+      "partOfSpeech": "Nomen",
+      "english": "slice / windowpane",
+      "exampleDe": "Ich habe eine Scheibe.",
+      "exampleEn": "I have slice / windowpane.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Scheibe"
+    },
+    {
+      "id": "v-b1-c6-101",
+      "article": "das",
+      "word": "Waschmittel",
+      "plural": "die Waschmittel",
+      "partOfSpeech": "Nomen",
+      "english": "laundry detergent",
+      "exampleDe": "Das Waschmittel ist sehr wichtig.",
+      "exampleEn": "The laundry detergent is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Waschmittel"
+    },
+    {
+      "id": "v-b1-c6-102",
+      "article": "",
+      "word": "heizen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to heat",
+      "exampleDe": "Ich heize gern.",
+      "exampleEn": "I like to heat.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "heize"
+    },
+    {
+      "id": "v-b1-c6-103",
+      "article": "",
+      "word": "kleben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to stick / glue",
+      "exampleDe": "Wir kleben heute.",
+      "exampleEn": "We stick / glue today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "kleben"
+    },
+    {
+      "id": "v-b1-c6-104",
+      "article": "der",
+      "word": "Zünder",
+      "plural": "die Zünder",
+      "partOfSpeech": "Nomen",
+      "english": "match (AT plural)",
+      "exampleDe": "Ich habe einen Zünder.",
+      "exampleEn": "I have match (AT plural).",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Zünder"
+    },
+    {
+      "id": "v-b1-c6-105",
+      "article": "die",
+      "word": "Zone",
+      "plural": "die Zonen",
+      "partOfSpeech": "Nomen",
+      "english": "zone",
+      "exampleDe": "Die Zone ist sehr wichtig.",
+      "exampleEn": "The zone is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Zone"
+    },
+    {
+      "id": "v-b1-c6-106",
+      "article": "die",
+      "word": "Wolle",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "wool",
+      "exampleDe": "Wir sprechen über die Wolle.",
+      "exampleEn": "We are talking about the wool.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Wolle"
+    },
+    {
+      "id": "v-b1-c6-107",
+      "article": "das",
+      "word": "Leder",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "leather",
+      "exampleDe": "Paul findet das Leder gut.",
+      "exampleEn": "Paul thinks the leather is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Leder"
+    },
+    {
+      "id": "v-b1-c6-108",
+      "article": "das",
+      "word": "Geschlecht",
+      "plural": "die Geschlechter",
+      "partOfSpeech": "Nomen",
+      "english": "gender",
+      "exampleDe": "Ich habe ein Geschlecht.",
+      "exampleEn": "I have gender.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Geschlecht"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-c6-t1",
+      "tier": "easy",
+      "english": "I would like to have more time.",
+      "acceptedAnswers": [
+        "Ich hätte gern mehr Zeit."
+      ],
+      "grammarHint": "Konjunktiv II of 'haben': ich hätte.",
+      "keyGrammarPoint": "Konjunktiv II: hätte",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c1-033",
+        "v-a1-c8-028",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t2",
+      "tier": "easy",
+      "english": "I would be happy.",
+      "acceptedAnswers": [
+        "Ich wäre froh."
+      ],
+      "grammarHint": "Konjunktiv II of 'sein': ich wäre.",
+      "keyGrammarPoint": "Konjunktiv II: wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a2-c3-025"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t3",
+      "tier": "easy",
+      "english": "Could you help me? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie mir helfen?"
+      ],
+      "grammarHint": "Polite request with 'könnten'.",
+      "keyGrammarPoint": "Polite Konjunktiv II: könnten",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c1-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t4",
+      "tier": "easy",
+      "english": "Could you repeat that? (sg. inf.)",
+      "acceptedAnswers": [
+        "Könntest du das wiederholen?"
+      ],
+      "grammarHint": "'du könntest' for polite requests.",
+      "keyGrammarPoint": "Konjunktiv II: könntest",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c5-001",
+        "v-a1-c3-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t5",
+      "tier": "easy",
+      "english": "You should sleep more. (sg. inf.)",
+      "acceptedAnswers": [
+        "Du solltest mehr schlafen."
+      ],
+      "grammarHint": "'sollten' gives friendly advice.",
+      "keyGrammarPoint": "Advice: solltest",
+      "requiredVocabIds": [
+        "v-a1-c1-008",
+        "v-a1-c3-007",
+        "v-a1-c8-028",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t6",
+      "tier": "easy",
+      "english": "You all should wait here.",
+      "acceptedAnswers": [
+        "Ihr solltet hier warten."
+      ],
+      "grammarHint": "2nd plural 'ihr solltet'.",
+      "keyGrammarPoint": "Konjunktiv II: solltet",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c6-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t7",
+      "tier": "easy",
+      "english": "Would you have a moment? (formal)",
+      "acceptedAnswers": [
+        "Hätten Sie einen Moment Zeit?"
+      ],
+      "grammarHint": "Polite question with 'Hätten Sie'.",
+      "keyGrammarPoint": "Polite: Hätten Sie",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-002",
+        "v-a1-c6-041",
+        "v-a1-c6-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t8",
+      "tier": "easy",
+      "english": "We would be ready.",
+      "acceptedAnswers": [
+        "Wir wären bereit."
+      ],
+      "grammarHint": "1st plural 'wir wären'.",
+      "keyGrammarPoint": "Konjunktiv II: wären",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-037",
+        "v-a2-c3-017"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t9",
+      "tier": "easy",
+      "english": "He would have an idea.",
+      "acceptedAnswers": [
+        "Er hätte eine Idee."
+      ],
+      "grammarHint": "3rd sg 'er hätte'.",
+      "keyGrammarPoint": "Konjunktiv II: hätte",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a2-c7-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t10",
+      "tier": "easy",
+      "english": "She would be very satisfied.",
+      "acceptedAnswers": [
+        "Sie wäre sehr zufrieden."
+      ],
+      "grammarHint": "3rd sg 'sie wäre'.",
+      "keyGrammarPoint": "Konjunktiv II: wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c1-037",
+        "v-a1-c1-030",
+        "v-a1-c8-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t11",
+      "tier": "easy",
+      "english": "I would live in Vienna.",
+      "acceptedAnswers": [
+        "Ich würde in Wien wohnen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t12",
+      "tier": "easy",
+      "english": "He would live in Vienna.",
+      "acceptedAnswers": [
+        "Er würde in Wien wohnen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t13",
+      "tier": "easy",
+      "english": "We would gladly live in Vienna.",
+      "acceptedAnswers": [
+        "Wir würden gern in Wien wohnen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t14",
+      "tier": "easy",
+      "english": "I would learn German.",
+      "acceptedAnswers": [
+        "Ich würde Deutsch lernen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-08-037",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t15",
+      "tier": "easy",
+      "english": "He would learn German.",
+      "acceptedAnswers": [
+        "Er würde Deutsch lernen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-08-037",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t16",
+      "tier": "easy",
+      "english": "We would gladly learn German.",
+      "acceptedAnswers": [
+        "Wir würden gern Deutsch lernen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-08-037",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t17",
+      "tier": "easy",
+      "english": "I would travel to Munich.",
+      "acceptedAnswers": [
+        "Ich würde nach München reisen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c6-007",
+        "v-a1-04-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t18",
+      "tier": "easy",
+      "english": "He would travel to Munich.",
+      "acceptedAnswers": [
+        "Er würde nach München reisen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c6-007",
+        "v-a1-04-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t19",
+      "tier": "easy",
+      "english": "We would gladly travel to Munich.",
+      "acceptedAnswers": [
+        "Wir würden gern nach München reisen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c6-007",
+        "v-a1-04-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t20",
+      "tier": "easy",
+      "english": "I would read a book.",
+      "acceptedAnswers": [
+        "Ich würde ein Buch lesen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t21",
+      "tier": "easy",
+      "english": "He would read a book.",
+      "acceptedAnswers": [
+        "Er würde ein Buch lesen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t22",
+      "tier": "easy",
+      "english": "We would gladly read a book.",
+      "acceptedAnswers": [
+        "Wir würden gern ein Buch lesen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c4-019",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t23",
+      "tier": "easy",
+      "english": "I would drink coffee.",
+      "acceptedAnswers": [
+        "Ich würde Kaffee trinken."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-04-029",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t24",
+      "tier": "easy",
+      "english": "He would drink coffee.",
+      "acceptedAnswers": [
+        "Er würde Kaffee trinken."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-04-029",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t25",
+      "tier": "easy",
+      "english": "We would gladly drink coffee.",
+      "acceptedAnswers": [
+        "Wir würden gern Kaffee trinken."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-04-029",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t26",
+      "tier": "easy",
+      "english": "I would buy a house.",
+      "acceptedAnswers": [
+        "Ich würde ein Haus kaufen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c4-019",
+        "v-a1-02-001",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t27",
+      "tier": "easy",
+      "english": "He would buy a house.",
+      "acceptedAnswers": [
+        "Er würde ein Haus kaufen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c4-019",
+        "v-a1-02-001",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t28",
+      "tier": "easy",
+      "english": "We would gladly buy a house.",
+      "acceptedAnswers": [
+        "Wir würden gern ein Haus kaufen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c4-019",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t29",
+      "tier": "easy",
+      "english": "I would stay at home.",
+      "acceptedAnswers": [
+        "Ich würde zu Hause bleiben."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-b1-c6-058",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t30",
+      "tier": "easy",
+      "english": "He would stay at home.",
+      "acceptedAnswers": [
+        "Er würde zu Hause bleiben."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-b1-c6-058",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t31",
+      "tier": "easy",
+      "english": "We would gladly stay at home.",
+      "acceptedAnswers": [
+        "Wir würden gern zu Hause bleiben."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-b1-c6-058",
+        "v-a1-02-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t32",
+      "tier": "easy",
+      "english": "I would sleep long.",
+      "acceptedAnswers": [
+        "Ich würde lange schlafen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t33",
+      "tier": "easy",
+      "english": "He would sleep long.",
+      "acceptedAnswers": [
+        "Er würde lange schlafen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t34",
+      "tier": "easy",
+      "english": "We would gladly sleep long.",
+      "acceptedAnswers": [
+        "Wir würden gern lange schlafen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t35",
+      "tier": "easy",
+      "english": "I would go into the city.",
+      "acceptedAnswers": [
+        "Ich würde in die Stadt gehen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t36",
+      "tier": "easy",
+      "english": "He would go into the city.",
+      "acceptedAnswers": [
+        "Er würde in die Stadt gehen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t37",
+      "tier": "easy",
+      "english": "We would gladly go into the city.",
+      "acceptedAnswers": [
+        "Wir würden gern in die Stadt gehen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c6-001",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t38",
+      "tier": "easy",
+      "english": "I would visit Anna.",
+      "acceptedAnswers": [
+        "Ich würde Anna besuchen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t39",
+      "tier": "easy",
+      "english": "He would visit Anna.",
+      "acceptedAnswers": [
+        "Er würde Anna besuchen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t40",
+      "tier": "easy",
+      "english": "We would gladly visit Anna.",
+      "acceptedAnswers": [
+        "Wir würden gern Anna besuchen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t41",
+      "tier": "easy",
+      "english": "I would help Paul.",
+      "acceptedAnswers": [
+        "Ich würde Paul helfen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t42",
+      "tier": "easy",
+      "english": "He would help Paul.",
+      "acceptedAnswers": [
+        "Er würde Paul helfen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t43",
+      "tier": "easy",
+      "english": "We would gladly help Paul.",
+      "acceptedAnswers": [
+        "Wir würden gern Paul helfen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t44",
+      "tier": "easy",
+      "english": "I would work less.",
+      "acceptedAnswers": [
+        "Ich würde weniger arbeiten."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c8-030",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t45",
+      "tier": "easy",
+      "english": "He would work less.",
+      "acceptedAnswers": [
+        "Er würde weniger arbeiten."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c8-030",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t46",
+      "tier": "easy",
+      "english": "We would gladly work less.",
+      "acceptedAnswers": [
+        "Wir würden gern weniger arbeiten."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c8-030",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t47",
+      "tier": "easy",
+      "english": "I would speak slowly.",
+      "acceptedAnswers": [
+        "Ich würde langsam sprechen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c8-020",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t48",
+      "tier": "easy",
+      "english": "He would speak slowly.",
+      "acceptedAnswers": [
+        "Er würde langsam sprechen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c8-020",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t49",
+      "tier": "easy",
+      "english": "We would gladly speak slowly.",
+      "acceptedAnswers": [
+        "Wir würden gern langsam sprechen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c8-020",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t50",
+      "tier": "easy",
+      "english": "I would write an email.",
+      "acceptedAnswers": [
+        "Ich würde eine E-Mail schreiben."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c5-002",
+        "v-a1-10-034",
+        "v-b1-c6-064"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t51",
+      "tier": "easy",
+      "english": "He would write an email.",
+      "acceptedAnswers": [
+        "Er würde eine E-Mail schreiben."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c5-002",
+        "v-a1-10-034",
+        "v-b1-c6-064"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t52",
+      "tier": "easy",
+      "english": "We would gladly write an email.",
+      "acceptedAnswers": [
+        "Wir würden gern eine E-Mail schreiben."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c5-002",
+        "v-a1-10-034"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t53",
+      "tier": "easy",
+      "english": "I would wait here.",
+      "acceptedAnswers": [
+        "Ich würde hier warten."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c6-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t54",
+      "tier": "easy",
+      "english": "He would wait here.",
+      "acceptedAnswers": [
+        "Er würde hier warten."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c6-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t55",
+      "tier": "easy",
+      "english": "We would gladly wait here.",
+      "acceptedAnswers": [
+        "Wir würden gern hier warten."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c6-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t56",
+      "tier": "easy",
+      "english": "I would take the train.",
+      "acceptedAnswers": [
+        "Ich würde den Zug nehmen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t57",
+      "tier": "easy",
+      "english": "He would take the train.",
+      "acceptedAnswers": [
+        "Er würde den Zug nehmen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t58",
+      "tier": "easy",
+      "english": "We would gladly take the train.",
+      "acceptedAnswers": [
+        "Wir würden gern den Zug nehmen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c5-001",
+        "v-a1-07-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t59",
+      "tier": "easy",
+      "english": "I would cook soup.",
+      "acceptedAnswers": [
+        "Ich würde Suppe kochen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a2-04-015",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t60",
+      "tier": "easy",
+      "english": "He would cook soup.",
+      "acceptedAnswers": [
+        "Er würde Suppe kochen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a2-04-015",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t61",
+      "tier": "easy",
+      "english": "We would gladly cook soup.",
+      "acceptedAnswers": [
+        "Wir würden gern Suppe kochen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a2-04-015",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t62",
+      "tier": "easy",
+      "english": "I would invite friends.",
+      "acceptedAnswers": [
+        "Ich würde Freunde einladen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-06-013",
+        "v-a1-c4-021"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t63",
+      "tier": "easy",
+      "english": "He would invite friends.",
+      "acceptedAnswers": [
+        "Er würde Freunde einladen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-06-013",
+        "v-a1-c4-021"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t64",
+      "tier": "easy",
+      "english": "We would gladly invite friends.",
+      "acceptedAnswers": [
+        "Wir würden gern Freunde einladen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-06-013",
+        "v-a1-c4-021"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t65",
+      "tier": "easy",
+      "english": "I would ask the teacher.",
+      "acceptedAnswers": [
+        "Ich würde den Lehrer fragen."
+      ],
+      "grammarHint": "'würde + infinitive' forms Konjunktiv II for most verbs.",
+      "keyGrammarPoint": "würde + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-05-013",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t66",
+      "tier": "easy",
+      "english": "He would ask the teacher.",
+      "acceptedAnswers": [
+        "Er würde den Lehrer fragen."
+      ],
+      "grammarHint": "3rd sg uses 'würde' + infinitive at the end.",
+      "keyGrammarPoint": "er würde + Inf",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-001",
+        "v-a1-c5-001",
+        "v-a1-05-013",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t67",
+      "tier": "easy",
+      "english": "We would gladly ask the teacher.",
+      "acceptedAnswers": [
+        "Wir würden gern den Lehrer fragen."
+      ],
+      "grammarHint": "'würden gern' expresses polite wishes.",
+      "keyGrammarPoint": "wir würden gern",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-001",
+        "v-a1-c1-033",
+        "v-a1-c5-001",
+        "v-a1-05-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t68",
+      "tier": "intermediate",
+      "english": "Could you live in Vienna? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie in Wien wohnen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t69",
+      "tier": "intermediate",
+      "english": "You should live in Vienna! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten in Wien wohnen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c6-001",
+        "v-a1-c2-017"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t70",
+      "tier": "intermediate",
+      "english": "If I had more money, I would live in Vienna.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich in Wien wohnen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t71",
+      "tier": "intermediate",
+      "english": "If she were here, she would live in Vienna.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie in Wien wohnen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t72",
+      "tier": "intermediate",
+      "english": "Could you learn German? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie Deutsch lernen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-08-037",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t73",
+      "tier": "intermediate",
+      "english": "You should learn German! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten Deutsch lernen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-08-037",
+        "v-a1-c2-018"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t74",
+      "tier": "intermediate",
+      "english": "If I had more money, I would learn German.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich Deutsch lernen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t75",
+      "tier": "intermediate",
+      "english": "If she were here, she would learn German.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie Deutsch lernen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t76",
+      "tier": "intermediate",
+      "english": "Could you travel to Munich? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie nach München reisen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c6-007",
+        "v-a1-04-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t77",
+      "tier": "intermediate",
+      "english": "You should travel to Munich! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten nach München reisen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c6-007",
+        "v-a1-04-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t78",
+      "tier": "intermediate",
+      "english": "If I had more money, I would travel to Munich.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich nach München reisen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t79",
+      "tier": "intermediate",
+      "english": "If she were here, she would travel to Munich.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie nach München reisen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t80",
+      "tier": "intermediate",
+      "english": "Could you read a book? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie ein Buch lesen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t81",
+      "tier": "intermediate",
+      "english": "You should read a book! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten ein Buch lesen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c4-019",
+        "v-a1-c5-029",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t82",
+      "tier": "intermediate",
+      "english": "If I had more money, I would read a book.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich ein Buch lesen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t83",
+      "tier": "intermediate",
+      "english": "If she were here, she would read a book.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie ein Buch lesen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t84",
+      "tier": "intermediate",
+      "english": "Could you drink coffee? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie Kaffee trinken?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-04-029",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t85",
+      "tier": "intermediate",
+      "english": "You should drink coffee! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten Kaffee trinken!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-04-029",
+        "v-a1-c2-006"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t86",
+      "tier": "intermediate",
+      "english": "If I had more money, I would drink coffee.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich Kaffee trinken."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t87",
+      "tier": "intermediate",
+      "english": "If she were here, she would drink coffee.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie Kaffee trinken."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t88",
+      "tier": "intermediate",
+      "english": "Could you buy a house? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie ein Haus kaufen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c4-019",
+        "v-a1-02-001",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t89",
+      "tier": "intermediate",
+      "english": "You should buy a house! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten ein Haus kaufen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c4-019",
+        "v-a1-02-001",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t90",
+      "tier": "intermediate",
+      "english": "If I had more money, I would buy a house.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich ein Haus kaufen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t91",
+      "tier": "intermediate",
+      "english": "If she were here, she would buy a house.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie ein Haus kaufen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t92",
+      "tier": "intermediate",
+      "english": "Could you stay at home? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie zu Hause bleiben?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-b1-c6-058",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t93",
+      "tier": "intermediate",
+      "english": "You should stay at home! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten zu Hause bleiben!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-b1-c6-058",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t94",
+      "tier": "intermediate",
+      "english": "If I had more money, I would stay at home.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich zu Hause bleiben."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t95",
+      "tier": "intermediate",
+      "english": "If she were here, she would stay at home.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie zu Hause bleiben."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t96",
+      "tier": "intermediate",
+      "english": "Could you sleep long? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie lange schlafen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t97",
+      "tier": "intermediate",
+      "english": "You should sleep long! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten lange schlafen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c8-016",
+        "v-a1-c2-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t98",
+      "tier": "intermediate",
+      "english": "If I had more money, I would sleep long.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich lange schlafen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t99",
+      "tier": "intermediate",
+      "english": "If she were here, she would sleep long.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie lange schlafen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t100",
+      "tier": "intermediate",
+      "english": "Could you go into the city? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie in die Stadt gehen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t101",
+      "tier": "intermediate",
+      "english": "You should go into the city! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten in die Stadt gehen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c6-001",
+        "v-a1-c5-001",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t102",
+      "tier": "intermediate",
+      "english": "If I had more money, I would go into the city.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich in die Stadt gehen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t103",
+      "tier": "intermediate",
+      "english": "If she were here, she would go into the city.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie in die Stadt gehen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t104",
+      "tier": "intermediate",
+      "english": "Could you visit Anna? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie Anna besuchen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t105",
+      "tier": "intermediate",
+      "english": "You should visit Anna! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten Anna besuchen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t106",
+      "tier": "intermediate",
+      "english": "If I had more money, I would visit Anna.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich Anna besuchen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t107",
+      "tier": "intermediate",
+      "english": "If she were here, she would visit Anna.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie Anna besuchen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t108",
+      "tier": "intermediate",
+      "english": "Could you help Paul? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie Paul helfen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t109",
+      "tier": "intermediate",
+      "english": "You should help Paul! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten Paul helfen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t110",
+      "tier": "intermediate",
+      "english": "If I had more money, I would help Paul.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich Paul helfen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t111",
+      "tier": "intermediate",
+      "english": "If she were here, she would help Paul.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie Paul helfen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t112",
+      "tier": "intermediate",
+      "english": "Could you work less? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie weniger arbeiten?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c8-030",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t113",
+      "tier": "intermediate",
+      "english": "You should work less! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten weniger arbeiten!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c8-030",
+        "v-a1-c2-019"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t114",
+      "tier": "intermediate",
+      "english": "If I had more money, I would work less.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich weniger arbeiten."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t115",
+      "tier": "intermediate",
+      "english": "If she were here, she would work less.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie weniger arbeiten."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t116",
+      "tier": "intermediate",
+      "english": "Could you speak slowly? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie langsam sprechen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c8-020",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t117",
+      "tier": "intermediate",
+      "english": "You should speak slowly! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten langsam sprechen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c8-020",
+        "v-a1-c2-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t118",
+      "tier": "intermediate",
+      "english": "If I had more money, I would speak slowly.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich langsam sprechen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t119",
+      "tier": "intermediate",
+      "english": "If she were here, she would speak slowly.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie langsam sprechen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t120",
+      "tier": "intermediate",
+      "english": "Could you write an email? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie eine E-Mail schreiben?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c5-002",
+        "v-a1-10-034",
+        "v-b1-c6-064"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t121",
+      "tier": "intermediate",
+      "english": "You should write an email! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten eine E-Mail schreiben!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c5-002",
+        "v-a1-10-034",
+        "v-b1-c6-064"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t122",
+      "tier": "intermediate",
+      "english": "If I had more money, I would write an email.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich eine E-Mail schreiben."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t123",
+      "tier": "intermediate",
+      "english": "If she were here, she would write an email.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie eine E-Mail schreiben."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t124",
+      "tier": "intermediate",
+      "english": "Could you wait here? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie hier warten?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t125",
+      "tier": "intermediate",
+      "english": "You should wait here! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten hier warten!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c6-023",
+        "v-a1-c3-031"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t126",
+      "tier": "intermediate",
+      "english": "If I had more money, I would wait here.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich hier warten."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t127",
+      "tier": "intermediate",
+      "english": "If she were here, she would wait here.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie hier warten."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t128",
+      "tier": "intermediate",
+      "english": "Could you take the train? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie den Zug nehmen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t129",
+      "tier": "intermediate",
+      "english": "You should take the train! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten den Zug nehmen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a1-c5-001",
+        "v-a1-07-020",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t130",
+      "tier": "intermediate",
+      "english": "If I had more money, I would take the train.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich den Zug nehmen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t131",
+      "tier": "intermediate",
+      "english": "If she were here, she would take the train.",
+      "acceptedAnswers": [
+        "Wenn sie hier wäre, würde sie den Zug nehmen."
+      ],
+      "grammarHint": "Hypothetical 'wenn ... wäre' + 'würde sie'.",
+      "keyGrammarPoint": "Unreal condition: wäre/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-003",
+        "v-a1-c6-023",
+        "v-a1-c1-037",
+        "v-a1-c2-001"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t132",
+      "tier": "intermediate",
+      "english": "Could you cook soup? (formal)",
+      "acceptedAnswers": [
+        "Könnten Sie Suppe kochen?"
+      ],
+      "grammarHint": "Formal request using 'Könnten Sie ... + Inf?'",
+      "keyGrammarPoint": "Polite: Könnten Sie",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-003",
+        "v-a2-04-015",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t133",
+      "tier": "intermediate",
+      "english": "You should cook soup! (formal)",
+      "acceptedAnswers": [
+        "Sie sollten Suppe kochen!"
+      ],
+      "grammarHint": "'Sie sollten' = polite recommendation.",
+      "keyGrammarPoint": "Advice: Sie sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-007",
+        "v-a2-04-015",
+        "v-a1-09-044"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t134",
+      "tier": "intermediate",
+      "english": "If I had more money, I would cook soup.",
+      "acceptedAnswers": [
+        "Wenn ich mehr Geld hätte, würde ich Suppe kochen."
+      ],
+      "grammarHint": "'Wenn ... hätte' (verb at end) + 'würde ich' (verb right after comma!).",
+      "keyGrammarPoint": "Unreal condition: hätte/würde",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c8-028",
+        "v-a1-10-009",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t135",
+      "tier": "hard",
+      "english": "If only I had not forgotten my key! (had only = bloß)",
+      "acceptedAnswers": [
+        "Hätte ich bloß meinen Schlüssel nicht vergessen!"
+      ],
+      "grammarHint": "Wish without 'wenn' puts 'Hätte' first + 'bloß' + Partizip II!",
+      "keyGrammarPoint": "Irrealer Wunsch + bloß",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-b1-c6-001",
+        "v-a1-c5-007",
+        "v-a1-02-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t136",
+      "tier": "hard",
+      "english": "If only we had arrived earlier!",
+      "acceptedAnswers": [
+        "Wären wir bloß früher angekommen!"
+      ],
+      "grammarHint": "Past Konjunktiv II with 'wären' + 'bloß'.",
+      "keyGrammarPoint": "Past Konjunktiv II (wären)",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c1-005",
+        "v-b1-c6-001",
+        "v-a1-c8-002",
+        "v-a1-c4-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t137",
+      "tier": "hard",
+      "english": "He speaks as if he knew everything.",
+      "acceptedAnswers": [
+        "Er spricht, als ob er alles wüsste."
+      ],
+      "grammarHint": "'als ob' pushes Konjunktiv II ('wüsste') to the end.",
+      "keyGrammarPoint": "als ob + Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-004",
+        "v-b1-c6-002",
+        "v-a1-c5-013",
+        "v-a1-c2-015"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t138",
+      "tier": "hard",
+      "english": "She looks as if she had not slept at all.",
+      "acceptedAnswers": [
+        "Sie sieht aus, als ob sie gar nicht geschlafen hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II ('geschlafen hätte').",
+      "keyGrammarPoint": "als ob + hätte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-010",
+        "v-a1-c4-012",
+        "v-b1-c6-002",
+        "v-b1-c6-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t139",
+      "tier": "hard",
+      "english": "You should have asked me earlier! (sg. inf.)",
+      "acceptedAnswers": [
+        "Du hättest mich früher fragen sollen!"
+      ],
+      "grammarHint": "Past modal Konjunktiv II double infinitive: 'hättest ... fragen sollen'.",
+      "keyGrammarPoint": "hätte + Inf + Modal",
+      "requiredVocabIds": [
+        "v-a1-c1-008",
+        "v-a1-c1-038",
+        "v-a1-c1-001",
+        "v-a1-c8-002",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t140",
+      "tier": "hard",
+      "english": "We could have stayed at home.",
+      "acceptedAnswers": [
+        "Wir hätten zu Hause bleiben können."
+      ],
+      "grammarHint": "'hätten ... bleiben können' expresses missed past possibility.",
+      "keyGrammarPoint": "hätte + bleiben können",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c1-038",
+        "v-b1-c6-058",
+        "v-a1-02-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t141",
+      "tier": "hard",
+      "english": "I would agree with his suggestion, if it were cheaper.",
+      "acceptedAnswers": [
+        "Ich würde seinem Vorschlag zustimmen, wenn er billiger wäre."
+      ],
+      "grammarHint": "'zustimmen' takes dative ('seinem Vorschlag').",
+      "keyGrammarPoint": "zustimmen + wenn ... wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c1-037",
+        "v-b1-c6-025",
+        "v-b1-c6-030"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t142",
+      "tier": "hard",
+      "english": "Honestly, I would contradict him, because his conviction is completely wrong.",
+      "acceptedAnswers": [
+        "Ich würde ihm widersprechen, denn seine Überzeugung ist völlig falsch."
+      ],
+      "grammarHint": "'widersprechen' takes dative ('ihm') + 'völlig'.",
+      "keyGrammarPoint": "widersprechen + Dat",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-001",
+        "v-a1-c1-002",
+        "v-b1-c6-029",
+        "v-a1-c7-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t143",
+      "tier": "hard",
+      "english": "May I give you a piece of advice? You could wait at least a day. (formal)",
+      "acceptedAnswers": [
+        "Darf ich Ihnen einen Rat geben? Sie könnten zumindest einen Tag warten."
+      ],
+      "grammarHint": "'einen Rat geben' + 'könnten' + 'zumindest'.",
+      "keyGrammarPoint": "Rat + könnten",
+      "requiredVocabIds": [
+        "v-a1-c3-006",
+        "v-a1-c1-001",
+        "v-a1-c1-003",
+        "v-a1-c5-002",
+        "v-b1-c6-023"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t144",
+      "tier": "hard",
+      "english": "Excuse me, I almost forgot the appointment!",
+      "acceptedAnswers": [
+        "Verzeihung, ich hätte den Termin beinahe vergessen!"
+      ],
+      "grammarHint": "'beinahe' + past Konjunktiv II ('hätte vergessen').",
+      "keyGrammarPoint": "beinahe + hätte vergessen",
+      "requiredVocabIds": [
+        "v-b1-c6-022",
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-a1-10-014"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t145",
+      "tier": "hard",
+      "english": "He suggested that we should wait approximately two hours.",
+      "acceptedAnswers": [
+        "Er hat vorgeschlagen, dass wir ungefähr zwei Stunden warten sollten."
+      ],
+      "grammarHint": "'vorschlagen' + 'dass' + 'sollten'.",
+      "keyGrammarPoint": "vorschlagen + sollten",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c1-038",
+        "v-b1-c6-025",
+        "v-a2-c7-001",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t146",
+      "tier": "hard",
+      "english": "She probably would not believe it anyway.",
+      "acceptedAnswers": [
+        "Sie würde es vermutlich gar nicht glauben."
+      ],
+      "grammarHint": "'vermutlich' + 'gar nicht' + 'würde'.",
+      "keyGrammarPoint": "vermutlich + würde",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c2-001",
+        "v-a1-c1-004",
+        "v-b1-c6-005",
+        "v-b1-c6-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t147",
+      "tier": "hard",
+      "english": "If I had called Paul, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich Paul angerufen hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c4-004",
+        "v-a1-c1-038",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t148",
+      "tier": "hard",
+      "english": "Without your help, we would not have called Paul.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht Paul angerufen."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t149",
+      "tier": "hard",
+      "english": "I would almost have called Paul.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe Paul angerufen!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c4-004"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t150",
+      "tier": "hard",
+      "english": "He acts as if he had already called Paul.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon Paul angerufen hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t151",
+      "tier": "hard",
+      "english": "If I had bought the ticket, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich die Fahrkarte gekauft hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-07-018",
+        "v-a1-c3-022"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t152",
+      "tier": "hard",
+      "english": "Without your help, we would not have bought the ticket.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht die Fahrkarte gekauft."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t153",
+      "tier": "hard",
+      "english": "I would almost have bought the ticket.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe die Fahrkarte gekauft!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-07-018"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t154",
+      "tier": "hard",
+      "english": "He acts as if he had already bought the ticket.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon die Fahrkarte gekauft hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t155",
+      "tier": "hard",
+      "english": "If I had read the email, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich die E-Mail gelesen hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-10-034",
+        "v-a1-c2-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t156",
+      "tier": "hard",
+      "english": "Without your help, we would not have read the email.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht die E-Mail gelesen."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t157",
+      "tier": "hard",
+      "english": "I would almost have read the email.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe die E-Mail gelesen!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-10-034"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t158",
+      "tier": "hard",
+      "english": "He acts as if he had already read the email.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon die E-Mail gelesen hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t159",
+      "tier": "hard",
+      "english": "If I had written the letter, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich den Brief geschrieben hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-10-003",
+        "v-b1-c6-064"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t160",
+      "tier": "hard",
+      "english": "Without your help, we would not have written the letter.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht den Brief geschrieben."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t161",
+      "tier": "hard",
+      "english": "I would almost have written the letter.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe den Brief geschrieben!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-10-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t162",
+      "tier": "hard",
+      "english": "He acts as if he had already written the letter.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon den Brief geschrieben hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t163",
+      "tier": "hard",
+      "english": "If I had booked the hotel, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich das Hotel gebucht hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-07-007",
+        "v-a2-07-003"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t164",
+      "tier": "hard",
+      "english": "Without your help, we would not have booked the hotel.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht das Hotel gebucht."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t165",
+      "tier": "hard",
+      "english": "I would almost have booked the hotel.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe das Hotel gebucht!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-07-007"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t166",
+      "tier": "hard",
+      "english": "He acts as if he had already booked the hotel.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon das Hotel gebucht hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t167",
+      "tier": "hard",
+      "english": "If I had helped the colleague, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich dem Kollegen geholfen hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-05-008",
+        "v-a1-c2-020"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t168",
+      "tier": "hard",
+      "english": "Without your help, we would not have helped the colleague.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht dem Kollegen geholfen."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t169",
+      "tier": "hard",
+      "english": "I would almost have helped the colleague.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe dem Kollegen geholfen!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-05-008"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t170",
+      "tier": "hard",
+      "english": "He acts as if he had already helped the colleague.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon dem Kollegen geholfen hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t171",
+      "tier": "hard",
+      "english": "If I had asked the woman, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich die Frau gefragt hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-043"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t172",
+      "tier": "hard",
+      "english": "Without your help, we would not have asked the woman.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht die Frau gefragt."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t173",
+      "tier": "hard",
+      "english": "I would almost have asked the woman.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe die Frau gefragt!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t174",
+      "tier": "hard",
+      "english": "He acts as if he had already asked the woman.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon die Frau gefragt hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t175",
+      "tier": "hard",
+      "english": "If I had taken the bus, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich den Bus genommen hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-07-032",
+        "v-a1-c2-013"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t176",
+      "tier": "hard",
+      "english": "Without your help, we would not have taken the bus.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht den Bus genommen."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t177",
+      "tier": "hard",
+      "english": "I would almost have taken the bus.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe den Bus genommen!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-07-032"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t178",
+      "tier": "hard",
+      "english": "He acts as if he had already taken the bus.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon den Bus genommen hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t179",
+      "tier": "hard",
+      "english": "If I had visited the parents, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich die Eltern besucht hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a1-03-037",
+        "v-a1-c8-035"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t180",
+      "tier": "hard",
+      "english": "Without your help, we would not have visited the parents.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht die Eltern besucht."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t181",
+      "tier": "hard",
+      "english": "I would almost have visited the parents.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe die Eltern besucht!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-001",
+        "v-a1-03-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t182",
+      "tier": "hard",
+      "english": "He acts as if he had already visited the parents.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon die Eltern besucht hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t183",
+      "tier": "hard",
+      "english": "If I had prepared everything, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich alles vorbereitet hätte, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c5-013",
+        "v-a2-c3-017",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t184",
+      "tier": "hard",
+      "english": "Without your help, we would not have prepared everything.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe hätten wir nicht alles vorbereitet."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-038",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t185",
+      "tier": "hard",
+      "english": "I would almost have prepared everything.",
+      "acceptedAnswers": [
+        "Ich hätte beinahe alles vorbereitet!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-b1-c6-009",
+        "v-a1-c5-013",
+        "v-a2-c3-017"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t186",
+      "tier": "hard",
+      "english": "He acts as if he had already prepared everything.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon alles vorbereitet hätte."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t187",
+      "tier": "hard",
+      "english": "If I had driven to Cologne, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich nach Köln gefahren wäre, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c6-007",
+        "v-b1-c6-075",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t188",
+      "tier": "hard",
+      "english": "Without your help, we would not have driven to Cologne.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe wären wir nicht nach Köln gefahren."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-037",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t189",
+      "tier": "hard",
+      "english": "I would almost have driven to Cologne.",
+      "acceptedAnswers": [
+        "Ich wäre beinahe nach Köln gefahren!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-b1-c6-009",
+        "v-a1-c6-007",
+        "v-b1-c6-075"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t190",
+      "tier": "hard",
+      "english": "He acts as if he had already driven to Cologne.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon nach Köln gefahren wäre."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t191",
+      "tier": "hard",
+      "english": "If I had stayed in Munich, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich in München geblieben wäre, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c6-001",
+        "v-a1-c2-024",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t192",
+      "tier": "hard",
+      "english": "Without your help, we would not have stayed in Munich.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe wären wir nicht in München geblieben."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-037",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t193",
+      "tier": "hard",
+      "english": "I would almost have stayed in Munich.",
+      "acceptedAnswers": [
+        "Ich wäre beinahe in München geblieben!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-b1-c6-009",
+        "v-a1-c6-001",
+        "v-a1-c2-024"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t194",
+      "tier": "hard",
+      "english": "He acts as if he had already stayed in Munich.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon in München geblieben wäre."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t195",
+      "tier": "hard",
+      "english": "If I had come on time, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich pünktlich gekommen wäre, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c6-042",
+        "v-a1-c1-040",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t196",
+      "tier": "hard",
+      "english": "Without your help, we would not have come on time.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe wären wir nicht pünktlich gekommen."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-037",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t197",
+      "tier": "hard",
+      "english": "I would almost have come on time.",
+      "acceptedAnswers": [
+        "Ich wäre beinahe pünktlich gekommen!"
+      ],
+      "grammarHint": "'beinahe + hätte/wäre + Partizip II' = almost happened.",
+      "keyGrammarPoint": "beinahe + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-b1-c6-009",
+        "v-a1-c6-042",
+        "v-a1-c1-040"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t198",
+      "tier": "hard",
+      "english": "He acts as if he had already come on time.",
+      "acceptedAnswers": [
+        "Er tut so, als ob er schon pünktlich gekommen wäre."
+      ],
+      "grammarHint": "'als ob' + past Konjunktiv II puts auxiliary last.",
+      "keyGrammarPoint": "als ob + hätte/wäre",
+      "requiredVocabIds": [
+        "v-a1-c1-002",
+        "v-a1-c2-002",
+        "v-a1-c7-032",
+        "v-b1-c6-002",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t199",
+      "tier": "hard",
+      "english": "If I had gone home, I would be happier now.",
+      "acceptedAnswers": [
+        "Wenn ich nach Hause gegangen wäre, wäre ich jetzt glücklicher."
+      ],
+      "grammarHint": "Past Konjunktiv II ('hätte/wäre + Partizip II') + present result ('wäre').",
+      "keyGrammarPoint": "Mixed time Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-001",
+        "v-a1-c6-007",
+        "v-a1-02-001",
+        "v-a1-c1-041"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    },
+    {
+      "id": "b1-c6-t200",
+      "tier": "hard",
+      "english": "Without your help, we would not have gone home.",
+      "acceptedAnswers": [
+        "Ohne deine Hilfe wären wir nicht nach Hause gegangen."
+      ],
+      "grammarHint": "Preposition 'ohne' replaces an unreal 'wenn'-clause.",
+      "keyGrammarPoint": "ohne + Past Konjunktiv II",
+      "requiredVocabIds": [
+        "v-a1-c6-011",
+        "v-a1-c5-008",
+        "v-a1-08-020",
+        "v-a1-c1-037",
+        "v-a1-c1-005"
+      ],
+      "requiredConcepts": [
+        "a2-c4",
+        "b1-c6"
+      ]
+    }
+  ]
+}

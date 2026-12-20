@@ -1,0 +1,3582 @@
+{
+  "id": "b1-08",
+  "level": "B1",
+  "kind": "topic",
+  "order": 16,
+  "titleDe": "Konsum, Finanzen & Verbraucherrechte",
+  "titleEn": "Consumerism, Finance & Rights",
+  "description": "Online contracts, warranty claims, minimalism, and budgeting.",
+  "goetheFocus": "Two-part connectors ('sowohl ... als auch', 'weder ... noch')",
+  "vocab": [
+    {
+      "id": "v-b1-08-001",
+      "article": "das",
+      "word": "Bargeld",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "cash (notes and coins)",
+      "exampleDe": "Das Bargeld ist sehr wichtig.",
+      "exampleEn": "The cash (notes and coins) is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Bargeld"
+    },
+    {
+      "id": "v-b1-08-002",
+      "article": "die",
+      "word": "Münze",
+      "plural": "die Münzen",
+      "partOfSpeech": "Nomen",
+      "english": "coin",
+      "exampleDe": "Wir sprechen über die Münze.",
+      "exampleEn": "We are talking about the coin.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Münze"
+    },
+    {
+      "id": "v-b1-08-003",
+      "article": "der",
+      "word": "Schein",
+      "plural": "die Scheine",
+      "partOfSpeech": "Nomen",
+      "english": "banknote / certificate",
+      "exampleDe": "Paul findet den Schein gut.",
+      "exampleEn": "Paul thinks the banknote / certificate is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Schein"
+    },
+    {
+      "id": "v-b1-08-004",
+      "article": "der",
+      "word": "Geldautomat",
+      "plural": "die Geldautomaten",
+      "partOfSpeech": "Nomen",
+      "english": "ATM (DE)",
+      "exampleDe": "Ich habe einen Geldautomat.",
+      "exampleEn": "I have ATM (DE).",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Geldautomat"
+    },
+    {
+      "id": "v-b1-08-005",
+      "article": "der",
+      "word": "Bankomat",
+      "plural": "die Bankomaten",
+      "partOfSpeech": "Nomen",
+      "english": "ATM (AT/CH)",
+      "exampleDe": "Der Bankomat ist sehr wichtig.",
+      "exampleEn": "The ATM (AT/CH) is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Bankomat"
+    },
+    {
+      "id": "v-b1-08-006",
+      "article": "das",
+      "word": "Girokonto",
+      "plural": "die Girokonten",
+      "partOfSpeech": "Nomen",
+      "english": "checking account",
+      "exampleDe": "Wir sprechen über das Girokonto.",
+      "exampleEn": "We are talking about the checking account.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Girokonto"
+    },
+    {
+      "id": "v-b1-08-007",
+      "article": "die",
+      "word": "Bankleitzahl",
+      "plural": "die Bankleitzahlen",
+      "partOfSpeech": "Nomen",
+      "english": "bank sort code",
+      "exampleDe": "Paul findet die Bankleitzahl gut.",
+      "exampleEn": "Paul thinks the bank sort code is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Bankleitzahl"
+    },
+    {
+      "id": "v-b1-08-008",
+      "article": "die",
+      "word": "ec-Karte",
+      "plural": "die ec-Karten",
+      "partOfSpeech": "Nomen",
+      "english": "debit card (DE/CH)",
+      "exampleDe": "Ich habe eine ec-Karte.",
+      "exampleEn": "I have debit card (DE/CH).",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "ec-Karte"
+    },
+    {
+      "id": "v-b1-08-009",
+      "article": "die",
+      "word": "Bankomat-Karte",
+      "plural": "die Bankomat-Karten",
+      "partOfSpeech": "Nomen",
+      "english": "debit card (AT)",
+      "exampleDe": "Die Bankomat-Karte ist sehr wichtig.",
+      "exampleEn": "The debit card (AT) is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Bankomat-Karte"
+    },
+    {
+      "id": "v-b1-08-010",
+      "article": "die",
+      "word": "Chipkarte",
+      "plural": "die Chipkarten",
+      "partOfSpeech": "Nomen",
+      "english": "chip card",
+      "exampleDe": "Wir sprechen über die Chipkarte.",
+      "exampleEn": "We are talking about the chip card.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Chipkarte"
+    },
+    {
+      "id": "v-b1-08-011",
+      "article": "die",
+      "word": "Brieftasche",
+      "plural": "die Brieftaschen",
+      "partOfSpeech": "Nomen",
+      "english": "wallet (DE/AT)",
+      "exampleDe": "Paul findet die Brieftasche gut.",
+      "exampleEn": "Paul thinks the wallet (DE/AT) is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Brieftasche"
+    },
+    {
+      "id": "v-b1-08-012",
+      "article": "das",
+      "word": "Portemonnaie",
+      "plural": "die Portemonnaies",
+      "partOfSpeech": "Nomen",
+      "english": "wallet (DE/CH)",
+      "exampleDe": "Ich habe ein Portemonnaie.",
+      "exampleEn": "I have wallet (DE/CH).",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Portemonnaie"
+    },
+    {
+      "id": "v-b1-08-013",
+      "article": "der",
+      "word": "Betrag",
+      "plural": "die Beträge",
+      "partOfSpeech": "Nomen",
+      "english": "amount / sum",
+      "exampleDe": "Der Betrag ist sehr wichtig.",
+      "exampleEn": "The amount / sum is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Betrag"
+    },
+    {
+      "id": "v-b1-08-014",
+      "article": "die",
+      "word": "Summe",
+      "plural": "die Summen",
+      "partOfSpeech": "Nomen",
+      "english": "sum / total",
+      "exampleDe": "Wir sprechen über die Summe.",
+      "exampleEn": "We are talking about the sum / total.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Summe"
+    },
+    {
+      "id": "v-b1-08-015",
+      "article": "die",
+      "word": "Zinsen",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "interest (financial)",
+      "exampleDe": "Für das Konto gibt es Zinsen.",
+      "exampleEn": "There is interest for the account.",
+      "clozeDe": "Für das Konto gibt es ___.",
+      "clozeAnswer": "Zinsen"
+    },
+    {
+      "id": "v-b1-08-016",
+      "article": "die",
+      "word": "Steuer",
+      "plural": "die Steuern",
+      "partOfSpeech": "Nomen",
+      "english": "tax",
+      "exampleDe": "Ich habe eine Steuer.",
+      "exampleEn": "I have tax.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Steuer"
+    },
+    {
+      "id": "v-b1-08-017",
+      "article": "die",
+      "word": "Mehrwertsteuer",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "value-added tax (VAT)",
+      "exampleDe": "Die Mehrwertsteuer ist sehr wichtig.",
+      "exampleEn": "The value-added tax (VAT) is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Mehrwertsteuer"
+    },
+    {
+      "id": "v-b1-08-018",
+      "article": "die",
+      "word": "Gebühr",
+      "plural": "die Gebühren",
+      "partOfSpeech": "Nomen",
+      "english": "fee",
+      "exampleDe": "Wir sprechen über die Gebühr.",
+      "exampleEn": "We are talking about the fee.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Gebühr"
+    },
+    {
+      "id": "v-b1-08-019",
+      "article": "die",
+      "word": "Kosten",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "costs / expenses",
+      "exampleDe": "Die Kosten sind nicht hoch.",
+      "exampleEn": "The costs are not high.",
+      "clozeDe": "Die ___ sind nicht hoch.",
+      "clozeAnswer": "Kosten"
+    },
+    {
+      "id": "v-b1-08-020",
+      "article": "das",
+      "word": "Einkommen",
+      "plural": "die Einkommen",
+      "partOfSpeech": "Nomen",
+      "english": "income",
+      "exampleDe": "Ich habe ein Einkommen.",
+      "exampleEn": "I have income.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Einkommen"
+    },
+    {
+      "id": "v-b1-08-021",
+      "article": "die",
+      "word": "Einnahme",
+      "plural": "die Einnahmen",
+      "partOfSpeech": "Nomen",
+      "english": "revenue / intake",
+      "exampleDe": "Die Einnahme ist sehr wichtig.",
+      "exampleEn": "The revenue / intake is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Einnahme"
+    },
+    {
+      "id": "v-b1-08-022",
+      "article": "die",
+      "word": "Ausgabe",
+      "plural": "die Ausgaben",
+      "partOfSpeech": "Nomen",
+      "english": "expense / edition",
+      "exampleDe": "Wir sprechen über die Ausgabe.",
+      "exampleEn": "We are talking about the expense / edition.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Ausgabe"
+    },
+    {
+      "id": "v-b1-08-023",
+      "article": "der",
+      "word": "Rabatt",
+      "plural": "die Rabatte",
+      "partOfSpeech": "Nomen",
+      "english": "discount (Rabatt)",
+      "exampleDe": "Paul findet den Rabatt gut.",
+      "exampleEn": "Paul thinks the discount (Rabatt) is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Rabatt"
+    },
+    {
+      "id": "v-b1-08-024",
+      "article": "das",
+      "word": "Sonderangebot",
+      "plural": "die Sonderangebote",
+      "partOfSpeech": "Nomen",
+      "english": "special offer",
+      "exampleDe": "Ich habe ein Sonderangebot.",
+      "exampleEn": "I have special offer.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Sonderangebot"
+    },
+    {
+      "id": "v-b1-08-025",
+      "article": "die",
+      "word": "Quittung",
+      "plural": "die Quittungen",
+      "partOfSpeech": "Nomen",
+      "english": "receipt",
+      "exampleDe": "Die Quittung ist sehr wichtig.",
+      "exampleEn": "The receipt is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Quittung"
+    },
+    {
+      "id": "v-b1-08-026",
+      "article": "der",
+      "word": "Beleg",
+      "plural": "die Belege",
+      "partOfSpeech": "Nomen",
+      "english": "receipt / voucher",
+      "exampleDe": "Wir sprechen über den Beleg.",
+      "exampleEn": "We are talking about the receipt / voucher.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Beleg"
+    },
+    {
+      "id": "v-b1-08-027",
+      "article": "die",
+      "word": "Garantie",
+      "plural": "die Garantien",
+      "partOfSpeech": "Nomen",
+      "english": "warranty / guarantee",
+      "exampleDe": "Paul findet die Garantie gut.",
+      "exampleEn": "Paul thinks the warranty / guarantee is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Garantie"
+    },
+    {
+      "id": "v-b1-08-028",
+      "article": "",
+      "word": "garantieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to guarantee",
+      "exampleDe": "Wir garantieren heute.",
+      "exampleEn": "We guarantee today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "garantieren"
+    },
+    {
+      "id": "v-b1-08-029",
+      "article": "der",
+      "word": "Ersatz",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "replacement",
+      "exampleDe": "Der Ersatz ist sehr wichtig.",
+      "exampleEn": "The replacement is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Ersatz"
+    },
+    {
+      "id": "v-b1-08-030",
+      "article": "der",
+      "word": "Umtausch",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "exchange (goods)",
+      "exampleDe": "Wir sprechen über den Umtausch.",
+      "exampleEn": "We are talking about the exchange (goods).",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Umtausch"
+    },
+    {
+      "id": "v-b1-08-031",
+      "article": "",
+      "word": "umtauschen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to exchange / return",
+      "exampleDe": "Ich tausche heute um.",
+      "exampleEn": "I exchange / return today.",
+      "clozeDe": "Ich ___ heute um.",
+      "clozeAnswer": "tausche"
+    },
+    {
+      "id": "v-b1-08-032",
+      "article": "die",
+      "word": "Mahnung",
+      "plural": "die Mahnungen",
+      "partOfSpeech": "Nomen",
+      "english": "payment reminder",
+      "exampleDe": "Ich habe eine Mahnung.",
+      "exampleEn": "I have payment reminder.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Mahnung"
+    },
+    {
+      "id": "v-b1-08-033",
+      "article": "die",
+      "word": "Schulden",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "debts",
+      "exampleDe": "Er hat keine Schulden.",
+      "exampleEn": "He has no debts.",
+      "clozeDe": "Er hat keine ___.",
+      "clozeAnswer": "Schulden"
+    },
+    {
+      "id": "v-b1-08-034",
+      "article": "",
+      "word": "schuldig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "guilty / owing",
+      "exampleDe": "Das Zimmer ist schuldig.",
+      "exampleEn": "The room is guilty / owing.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "schuldig"
+    },
+    {
+      "id": "v-b1-08-035",
+      "article": "die",
+      "word": "Zahlung",
+      "plural": "die Zahlungen",
+      "partOfSpeech": "Nomen",
+      "english": "payment",
+      "exampleDe": "Paul findet die Zahlung gut.",
+      "exampleEn": "Paul thinks the payment is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Zahlung"
+    },
+    {
+      "id": "v-b1-08-036",
+      "article": "die",
+      "word": "Einzahlung",
+      "plural": "die Einzahlungen",
+      "partOfSpeech": "Nomen",
+      "english": "deposit",
+      "exampleDe": "Ich habe eine Einzahlung.",
+      "exampleEn": "I have deposit.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Einzahlung"
+    },
+    {
+      "id": "v-b1-08-037",
+      "article": "",
+      "word": "einzahlen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to deposit (money)",
+      "exampleDe": "Ich zahle heute ein.",
+      "exampleEn": "I deposit (money) today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "zahle"
+    },
+    {
+      "id": "v-b1-08-038",
+      "article": "",
+      "word": "abheben",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to withdraw (money)",
+      "exampleDe": "Ich hebe heute ab.",
+      "exampleEn": "I withdraw (money) today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "hebe"
+    },
+    {
+      "id": "v-b1-08-039",
+      "article": "",
+      "word": "fällig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "due (payment)",
+      "exampleDe": "Das Zimmer ist fällig.",
+      "exampleEn": "The room is due (payment).",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "fällig"
+    },
+    {
+      "id": "v-b1-08-040",
+      "article": "",
+      "word": "gratis",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "free of charge (gratis)",
+      "exampleDe": "Es ist gratis.",
+      "exampleEn": "It is free of charge (gratis).",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "gratis"
+    },
+    {
+      "id": "v-b1-08-041",
+      "article": "",
+      "word": "pauschal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "flat-rate / all-inclusive",
+      "exampleDe": "Das ist sehr pauschal.",
+      "exampleEn": "That is very flat-rate / all-inclusive.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "pauschal"
+    },
+    {
+      "id": "v-b1-08-042",
+      "article": "die",
+      "word": "Ware",
+      "plural": "die Waren",
+      "partOfSpeech": "Nomen",
+      "english": "goods / merchandise",
+      "exampleDe": "Wir sprechen über die Ware.",
+      "exampleEn": "We are talking about the goods / merchandise.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Ware"
+    },
+    {
+      "id": "v-b1-08-043",
+      "article": "das",
+      "word": "Abo",
+      "plural": "die Abos",
+      "partOfSpeech": "Nomen",
+      "english": "subscription (short)",
+      "exampleDe": "Paul findet das Abo gut.",
+      "exampleEn": "Paul thinks the subscription (short) is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Abo"
+    },
+    {
+      "id": "v-b1-08-044",
+      "article": "das",
+      "word": "Abonnement",
+      "plural": "die Abonnements",
+      "partOfSpeech": "Nomen",
+      "english": "subscription",
+      "exampleDe": "Ich habe ein Abonnement.",
+      "exampleEn": "I have subscription.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Abonnement"
+    },
+    {
+      "id": "v-b1-08-045",
+      "article": "",
+      "word": "abonnieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to subscribe",
+      "exampleDe": "Ich onniere heute ab.",
+      "exampleEn": "I subscribe today.",
+      "clozeDe": "Ich ___ heute ab.",
+      "clozeAnswer": "onniere"
+    },
+    {
+      "id": "v-b1-08-046",
+      "article": "die",
+      "word": "Marke",
+      "plural": "die Marken",
+      "partOfSpeech": "Nomen",
+      "english": "brand / stamp",
+      "exampleDe": "Wir sprechen über die Marke.",
+      "exampleEn": "We are talking about the brand / stamp.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Marke"
+    },
+    {
+      "id": "v-b1-08-047",
+      "article": "der",
+      "word": "Kauf",
+      "plural": "die Käufe",
+      "partOfSpeech": "Nomen",
+      "english": "purchase",
+      "exampleDe": "Paul findet den Kauf gut.",
+      "exampleEn": "Paul thinks the purchase is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Kauf"
+    },
+    {
+      "id": "v-b1-08-048",
+      "article": "der",
+      "word": "Käufer",
+      "plural": "die Käufer",
+      "partOfSpeech": "Nomen",
+      "english": "buyer",
+      "exampleDe": "Wir besuchen den Käufer.",
+      "exampleEn": "We are visiting the buyer.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Käufer"
+    },
+    {
+      "id": "v-b1-08-049",
+      "article": "der",
+      "word": "Einkauf",
+      "plural": "die Einkäufe",
+      "partOfSpeech": "Nomen",
+      "english": "shopping / purchase",
+      "exampleDe": "Der Einkauf ist sehr wichtig.",
+      "exampleEn": "The shopping / purchase is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Einkauf"
+    },
+    {
+      "id": "v-b1-08-050",
+      "article": "die",
+      "word": "Auswahl",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "selection / choice",
+      "exampleDe": "Wir sprechen über die Auswahl.",
+      "exampleEn": "We are talking about the selection / choice.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Auswahl"
+    },
+    {
+      "id": "v-b1-08-051",
+      "article": "",
+      "word": "auswählen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to select / choose",
+      "exampleDe": "Ich wähle heute aus.",
+      "exampleEn": "I select / choose today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "wähle"
+    },
+    {
+      "id": "v-b1-08-052",
+      "article": "",
+      "word": "aussuchen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to pick out",
+      "exampleDe": "Ich suche heute aus.",
+      "exampleEn": "I pick out today.",
+      "clozeDe": "Ich ___ heute aus.",
+      "clozeAnswer": "suche"
+    },
+    {
+      "id": "v-b1-08-053",
+      "article": "der",
+      "word": "Konsum",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "consumption",
+      "exampleDe": "Der Konsum ist sehr wichtig.",
+      "exampleEn": "The consumption is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Konsum"
+    },
+    {
+      "id": "v-b1-08-054",
+      "article": "",
+      "word": "konsumieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to consume",
+      "exampleDe": "Ich konsumiere gern.",
+      "exampleEn": "I like to consume.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "konsumiere"
+    },
+    {
+      "id": "v-b1-08-055",
+      "article": "der",
+      "word": "Bedarf",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "demand / need",
+      "exampleDe": "Paul findet den Bedarf gut.",
+      "exampleEn": "Paul thinks the demand / need is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Bedarf"
+    },
+    {
+      "id": "v-b1-08-056",
+      "article": "die",
+      "word": "Nachfrage",
+      "plural": "die Nachfragen",
+      "partOfSpeech": "Nomen",
+      "english": "demand / inquiry",
+      "exampleDe": "Ich habe eine Nachfrage.",
+      "exampleEn": "I have demand / inquiry.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Nachfrage"
+    },
+    {
+      "id": "v-b1-08-057",
+      "article": "der",
+      "word": "Anbieter",
+      "plural": "die Anbieter",
+      "partOfSpeech": "Nomen",
+      "english": "provider / vendor",
+      "exampleDe": "Wir besuchen den Anbieter.",
+      "exampleEn": "We are visiting the provider / vendor.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Anbieter"
+    },
+    {
+      "id": "v-b1-08-058",
+      "article": "die",
+      "word": "Lieferung",
+      "plural": "die Lieferungen",
+      "partOfSpeech": "Nomen",
+      "english": "delivery",
+      "exampleDe": "Wir sprechen über die Lieferung.",
+      "exampleEn": "We are talking about the delivery.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Lieferung"
+    },
+    {
+      "id": "v-b1-08-059",
+      "article": "der",
+      "word": "Handel",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "trade / commerce",
+      "exampleDe": "Paul findet den Handel gut.",
+      "exampleEn": "Paul thinks the trade / commerce is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Handel"
+    },
+    {
+      "id": "v-b1-08-060",
+      "article": "der",
+      "word": "Händler",
+      "plural": "die Händler",
+      "partOfSpeech": "Nomen",
+      "english": "merchant / dealer",
+      "exampleDe": "Wir besuchen den Händler.",
+      "exampleEn": "We are visiting the merchant / dealer.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Händler"
+    },
+    {
+      "id": "v-b1-08-061",
+      "article": "die",
+      "word": "Buchhandlung",
+      "plural": "die Buchhandlungen",
+      "partOfSpeech": "Nomen",
+      "english": "bookstore",
+      "exampleDe": "Die Buchhandlung ist sehr wichtig.",
+      "exampleEn": "The bookstore is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Buchhandlung"
+    },
+    {
+      "id": "v-b1-08-062",
+      "article": "die",
+      "word": "Drogerie",
+      "plural": "die Drogerien",
+      "partOfSpeech": "Nomen",
+      "english": "drugstore",
+      "exampleDe": "Wir sprechen über die Drogerie.",
+      "exampleEn": "We are talking about the drugstore.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Drogerie"
+    },
+    {
+      "id": "v-b1-08-063",
+      "article": "das",
+      "word": "Schaufenster",
+      "plural": "die Schaufenster",
+      "partOfSpeech": "Nomen",
+      "english": "shop window",
+      "exampleDe": "Paul findet das Schaufenster gut.",
+      "exampleEn": "Paul thinks the shop window is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Schaufenster"
+    },
+    {
+      "id": "v-b1-08-064",
+      "article": "die",
+      "word": "Tüte",
+      "plural": "die Tüten",
+      "partOfSpeech": "Nomen",
+      "english": "shopping bag (paper/plastic)",
+      "exampleDe": "Ich habe eine Tüte.",
+      "exampleEn": "I have shopping bag (paper/plastic).",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Tüte"
+    },
+    {
+      "id": "v-b1-08-065",
+      "article": "die",
+      "word": "Packung",
+      "plural": "die Packungen",
+      "partOfSpeech": "Nomen",
+      "english": "package / pack",
+      "exampleDe": "Die Packung ist sehr wichtig.",
+      "exampleEn": "The package / pack is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Packung"
+    },
+    {
+      "id": "v-b1-08-066",
+      "article": "die",
+      "word": "Dose",
+      "plural": "die Dosen",
+      "partOfSpeech": "Nomen",
+      "english": "can / tin",
+      "exampleDe": "Wir sprechen über die Dose.",
+      "exampleEn": "We are talking about the can / tin.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Dose"
+    },
+    {
+      "id": "v-b1-08-067",
+      "article": "die",
+      "word": "Büchse",
+      "plural": "die Büchsen",
+      "partOfSpeech": "Nomen",
+      "english": "tin can (DE/CH)",
+      "exampleDe": "Paul findet die Büchse gut.",
+      "exampleEn": "Paul thinks the tin can (DE/CH) is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Büchse"
+    },
+    {
+      "id": "v-b1-08-068",
+      "article": "die",
+      "word": "Schachtel",
+      "plural": "die Schachteln",
+      "partOfSpeech": "Nomen",
+      "english": "box / carton",
+      "exampleDe": "Ich habe eine Schachtel.",
+      "exampleEn": "I have box / carton.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Schachtel"
+    },
+    {
+      "id": "v-b1-08-069",
+      "article": "der",
+      "word": "Sack",
+      "plural": "die Säcke",
+      "partOfSpeech": "Nomen",
+      "english": "sack / bag",
+      "exampleDe": "Der Sack ist sehr wichtig.",
+      "exampleEn": "The sack / bag is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Sack"
+    },
+    {
+      "id": "v-b1-08-070",
+      "article": "das",
+      "word": "Recht",
+      "plural": "die Rechte",
+      "partOfSpeech": "Nomen",
+      "english": "law / right",
+      "exampleDe": "Wir sprechen über das Recht.",
+      "exampleEn": "We are talking about the law / right.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Recht"
+    },
+    {
+      "id": "v-b1-08-071",
+      "article": "",
+      "word": "rechtlich",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "legal",
+      "exampleDe": "Das ist sehr rechtlich.",
+      "exampleEn": "That is very legal.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "rechtlich"
+    },
+    {
+      "id": "v-b1-08-072",
+      "article": "das",
+      "word": "Gesetz",
+      "plural": "die Gesetze",
+      "partOfSpeech": "Nomen",
+      "english": "law / statute",
+      "exampleDe": "Ich habe ein Gesetz.",
+      "exampleEn": "I have law / statute.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Gesetz"
+    },
+    {
+      "id": "v-b1-08-073",
+      "article": "die",
+      "word": "Vorschrift",
+      "plural": "die Vorschriften",
+      "partOfSpeech": "Nomen",
+      "english": "regulation / rule",
+      "exampleDe": "Die Vorschrift ist sehr wichtig.",
+      "exampleEn": "The regulation / rule is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Vorschrift"
+    },
+    {
+      "id": "v-b1-08-074",
+      "article": "die",
+      "word": "Regel",
+      "plural": "die Regeln",
+      "partOfSpeech": "Nomen",
+      "english": "rule",
+      "exampleDe": "Wir sprechen über die Regel.",
+      "exampleEn": "We are talking about the rule.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Regel"
+    },
+    {
+      "id": "v-b1-08-075",
+      "article": "",
+      "word": "regelmäßig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "regular",
+      "exampleDe": "Es ist regelmäßig.",
+      "exampleEn": "It is regular.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "regelmäßig"
+    },
+    {
+      "id": "v-b1-08-076",
+      "article": "die",
+      "word": "Pflicht",
+      "plural": "die Pflichten",
+      "partOfSpeech": "Nomen",
+      "english": "duty / obligation",
+      "exampleDe": "Ich habe eine Pflicht.",
+      "exampleEn": "I have duty / obligation.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Pflicht"
+    },
+    {
+      "id": "v-b1-08-077",
+      "article": "der",
+      "word": "Anspruch",
+      "plural": "die Ansprüche",
+      "partOfSpeech": "Nomen",
+      "english": "claim / entitlement",
+      "exampleDe": "Der Anspruch ist sehr wichtig.",
+      "exampleEn": "The claim / entitlement is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Anspruch"
+    },
+    {
+      "id": "v-b1-08-078",
+      "article": "der",
+      "word": "Antrag",
+      "plural": "die Anträge",
+      "partOfSpeech": "Nomen",
+      "english": "application / request",
+      "exampleDe": "Wir sprechen über den Antrag.",
+      "exampleEn": "We are talking about the application / request.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Antrag"
+    },
+    {
+      "id": "v-b1-08-079",
+      "article": "",
+      "word": "beantragen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to apply for (formally)",
+      "exampleDe": "Wir beantragen heute.",
+      "exampleEn": "We apply for (formally) today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "beantragen"
+    },
+    {
+      "id": "v-b1-08-080",
+      "article": "die",
+      "word": "Behörde",
+      "plural": "die Behörden",
+      "partOfSpeech": "Nomen",
+      "english": "government authority",
+      "exampleDe": "Ich habe eine Behörde.",
+      "exampleEn": "I have government authority.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Behörde"
+    },
+    {
+      "id": "v-b1-08-081",
+      "article": "das",
+      "word": "Amt",
+      "plural": "die Ämter",
+      "partOfSpeech": "Nomen",
+      "english": "public office / agency",
+      "exampleDe": "Das Amt ist sehr wichtig.",
+      "exampleEn": "The public office / agency is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Amt"
+    },
+    {
+      "id": "v-b1-08-082",
+      "article": "die",
+      "word": "Verwaltung",
+      "plural": "die Verwaltungen",
+      "partOfSpeech": "Nomen",
+      "english": "administration",
+      "exampleDe": "Wir sprechen über die Verwaltung.",
+      "exampleEn": "We are talking about the administration.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Verwaltung"
+    },
+    {
+      "id": "v-b1-08-083",
+      "article": "der",
+      "word": "Richter",
+      "plural": "die Richter",
+      "partOfSpeech": "Nomen",
+      "english": "judge",
+      "exampleDe": "Der Richter hilft mir heute.",
+      "exampleEn": "The judge is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Richter"
+    },
+    {
+      "id": "v-b1-08-084",
+      "article": "der",
+      "word": "Anwalt",
+      "plural": "die Anwälte",
+      "partOfSpeech": "Nomen",
+      "english": "lawyer",
+      "exampleDe": "Wir besuchen den Anwalt.",
+      "exampleEn": "We are visiting the lawyer.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Anwalt"
+    },
+    {
+      "id": "v-b1-08-085",
+      "article": "das",
+      "word": "Urteil",
+      "plural": "die Urteile",
+      "partOfSpeech": "Nomen",
+      "english": "verdict / judgment",
+      "exampleDe": "Das Urteil ist sehr wichtig.",
+      "exampleEn": "The verdict / judgment is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Urteil"
+    },
+    {
+      "id": "v-b1-08-086",
+      "article": "der",
+      "word": "Prozess",
+      "plural": "die Prozesse",
+      "partOfSpeech": "Nomen",
+      "english": "trial / process",
+      "exampleDe": "Wir sprechen über den Prozess.",
+      "exampleEn": "We are talking about the trial / process.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Prozess"
+    },
+    {
+      "id": "v-b1-08-087",
+      "article": "der",
+      "word": "Zeuge",
+      "plural": "die Zeugen",
+      "partOfSpeech": "Nomen",
+      "english": "witness",
+      "exampleDe": "Wir besuchen den Zeuge.",
+      "exampleEn": "We are visiting the witness.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Zeuge"
+    },
+    {
+      "id": "v-b1-08-088",
+      "article": "die",
+      "word": "Strafe",
+      "plural": "die Strafen",
+      "partOfSpeech": "Nomen",
+      "english": "punishment / fine",
+      "exampleDe": "Ich habe eine Strafe.",
+      "exampleEn": "I have punishment / fine.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Strafe"
+    },
+    {
+      "id": "v-b1-08-089",
+      "article": "",
+      "word": "strafbar",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "punishable",
+      "exampleDe": "Das Zimmer ist strafbar.",
+      "exampleEn": "The room is punishable.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "strafbar"
+    },
+    {
+      "id": "v-b1-08-090",
+      "article": "der",
+      "word": "Strafzettel",
+      "plural": "die Strafzettel",
+      "partOfSpeech": "Nomen",
+      "english": "parking/traffic ticket",
+      "exampleDe": "Wir sprechen über den Strafzettel.",
+      "exampleEn": "We are talking about the parking/traffic ticket.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Strafzettel"
+    },
+    {
+      "id": "v-b1-08-091",
+      "article": "",
+      "word": "illegal",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "illegal",
+      "exampleDe": "Das ist sehr illegal.",
+      "exampleEn": "That is very illegal.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "illegal"
+    },
+    {
+      "id": "v-b1-08-092",
+      "article": "der",
+      "word": "Dieb",
+      "plural": "die Diebe",
+      "partOfSpeech": "Nomen",
+      "english": "thief",
+      "exampleDe": "Der Dieb hilft mir heute.",
+      "exampleEn": "The thief is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Dieb"
+    },
+    {
+      "id": "v-b1-08-093",
+      "article": "",
+      "word": "stehlen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to steal",
+      "exampleDe": "Ich stehle gern.",
+      "exampleEn": "I like to steal.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "stehle"
+    },
+    {
+      "id": "v-b1-08-094",
+      "article": "der",
+      "word": "Einbrecher",
+      "plural": "die Einbrecher",
+      "partOfSpeech": "Nomen",
+      "english": "burglar",
+      "exampleDe": "Der Einbrecher wohnt in Berlin.",
+      "exampleEn": "The burglar lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Einbrecher"
+    },
+    {
+      "id": "v-b1-08-095",
+      "article": "der",
+      "word": "Einbruch",
+      "plural": "die Einbrüche",
+      "partOfSpeech": "Nomen",
+      "english": "burglary",
+      "exampleDe": "Paul findet den Einbruch gut.",
+      "exampleEn": "Paul thinks the burglary is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Einbruch"
+    },
+    {
+      "id": "v-b1-08-096",
+      "article": "",
+      "word": "einbrechen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to break in",
+      "exampleDe": "Ich breche heute ein.",
+      "exampleEn": "I break in today.",
+      "clozeDe": "Ich ___ heute ein.",
+      "clozeAnswer": "breche"
+    },
+    {
+      "id": "v-b1-08-097",
+      "article": "der",
+      "word": "Verbrecher",
+      "plural": "die Verbrecher",
+      "partOfSpeech": "Nomen",
+      "english": "criminal",
+      "exampleDe": "Der Verbrecher wohnt in Berlin.",
+      "exampleEn": "The criminal lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Verbrecher"
+    },
+    {
+      "id": "v-b1-08-098",
+      "article": "das",
+      "word": "Gefängnis",
+      "plural": "die Gefängnisse",
+      "partOfSpeech": "Nomen",
+      "english": "prison",
+      "exampleDe": "Wir sprechen über das Gefängnis.",
+      "exampleEn": "We are talking about the prison.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Gefängnis"
+    },
+    {
+      "id": "v-b1-08-099",
+      "article": "der",
+      "word": "Verdacht",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "suspicion",
+      "exampleDe": "Paul findet den Verdacht gut.",
+      "exampleEn": "Paul thinks the suspicion is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Verdacht"
+    },
+    {
+      "id": "v-b1-08-100",
+      "article": "",
+      "word": "verdächtig",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "suspicious",
+      "exampleDe": "Es ist verdächtig.",
+      "exampleEn": "It is suspicious.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "verdächtig"
+    },
+    {
+      "id": "v-b1-08-101",
+      "article": "der",
+      "word": "Täter",
+      "plural": "die Täter",
+      "partOfSpeech": "Nomen",
+      "english": "perpetrator",
+      "exampleDe": "Der Täter hilft mir heute.",
+      "exampleEn": "The perpetrator is helping me today.",
+      "clozeDe": "Der ___ hilft mir heute.",
+      "clozeAnswer": "Täter"
+    },
+    {
+      "id": "v-b1-08-102",
+      "article": "das",
+      "word": "Opfer",
+      "plural": "die Opfer",
+      "partOfSpeech": "Nomen",
+      "english": "victim",
+      "exampleDe": "Wir sprechen über das Opfer.",
+      "exampleEn": "We are talking about the victim.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Opfer"
+    },
+    {
+      "id": "v-b1-08-103",
+      "article": "die",
+      "word": "Versicherung",
+      "plural": "die Versicherungen",
+      "partOfSpeech": "Nomen",
+      "english": "insurance",
+      "exampleDe": "Paul findet die Versicherung gut.",
+      "exampleEn": "Paul thinks the insurance is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Versicherung"
+    },
+    {
+      "id": "v-b1-08-104",
+      "article": "",
+      "word": "versichern",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to insure / assure",
+      "exampleDe": "Paul und Anna versichern oft.",
+      "exampleEn": "Paul and Anna often insure / assure.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "versichern"
+    },
+    {
+      "id": "v-b1-08-105",
+      "article": "der",
+      "word": "Schaden",
+      "plural": "die Schäden",
+      "partOfSpeech": "Nomen",
+      "english": "damage",
+      "exampleDe": "Der Schaden ist sehr wichtig.",
+      "exampleEn": "The damage is very important.",
+      "clozeDe": "Der ___ ist sehr wichtig.",
+      "clozeAnswer": "Schaden"
+    },
+    {
+      "id": "v-b1-08-106",
+      "article": "das",
+      "word": "Risiko",
+      "plural": "die Risiken",
+      "partOfSpeech": "Nomen",
+      "english": "risk",
+      "exampleDe": "Wir sprechen über das Risiko.",
+      "exampleEn": "We are talking about the risk.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Risiko"
+    },
+    {
+      "id": "v-b1-08-107",
+      "article": "das",
+      "word": "Dokument",
+      "plural": "die Dokumente",
+      "partOfSpeech": "Nomen",
+      "english": "document",
+      "exampleDe": "Paul findet das Dokument gut.",
+      "exampleEn": "Paul thinks the document is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Dokument"
+    },
+    {
+      "id": "v-b1-08-108",
+      "article": "die",
+      "word": "Unterlagen",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "documents / records",
+      "exampleDe": "Ich bringe alle Unterlagen mit.",
+      "exampleEn": "I am bringing all documents along.",
+      "clozeDe": "Ich bringe alle ___ mit.",
+      "clozeAnswer": "Unterlagen"
+    }
+  ],
+  "translations": [
+    {
+      "id": "b1-08-t1",
+      "tier": "easy",
+      "english": "At the ATM I can withdraw cash with my bank card.",
+      "acceptedAnswers": [
+        "Am Geldautomat kann ich mit meiner ec-Karte Bargeld abheben."
+      ],
+      "grammarHint": "'Geldautomat', 'ec-Karte', 'Bargeld', 'abheben'.",
+      "keyGrammarPoint": "Geldautomat + abheben",
+      "requiredVocabIds": [
+        "v-a1-c6-002",
+        "v-b1-08-004",
+        "v-a1-c3-001",
+        "v-a1-c1-001",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t2",
+      "tier": "easy",
+      "english": "Always keep the receipt and check the total amount! (formal)",
+      "acceptedAnswers": [
+        "Behalten Sie immer die Quittung und prüfen Sie den ganzen Betrag!"
+      ],
+      "grammarHint": "'Quittung', 'Betrag'.",
+      "keyGrammarPoint": "Quittung + Betrag",
+      "requiredVocabIds": [
+        "v-b1-c1-077",
+        "v-a1-c1-003",
+        "v-a1-c7-024",
+        "v-a1-c5-001",
+        "v-b1-08-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t3",
+      "tier": "easy",
+      "english": "In the shop window there is a great special offer with twenty percent discount.",
+      "acceptedAnswers": [
+        "Im Schaufenster hängt ein tolles Sonderangebot mit zwanzig Prozent Rabatt."
+      ],
+      "grammarHint": "'Schaufenster', 'Sonderangebot', 'Rabatt'.",
+      "keyGrammarPoint": "Sonderangebot + Rabatt",
+      "requiredVocabIds": [
+        "v-a1-c6-001",
+        "v-b1-08-063",
+        "v-a2-c2-009",
+        "v-b1-08-096",
+        "v-a2-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t4",
+      "tier": "easy",
+      "english": "You can also put coins and banknotes into the wallet.",
+      "acceptedAnswers": [
+        "Sie können auch Münzen und Scheine in die Brieftasche stecken."
+      ],
+      "grammarHint": "'Münze', 'Schein', 'Brieftasche'.",
+      "keyGrammarPoint": "Münze + Schein",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a1-c3-001",
+        "v-a1-c7-029",
+        "v-b1-08-002",
+        "v-a1-c7-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t5",
+      "tier": "easy",
+      "english": "Do you have a receipt? Then the exchange of the goods is free!",
+      "acceptedAnswers": [
+        "Haben Sie einen Beleg? Dann ist der Umtausch der Ware gratis!"
+      ],
+      "grammarHint": "'Beleg', 'Umtausch', 'Ware', 'gratis'.",
+      "keyGrammarPoint": "Umtausch + Beleg",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-003",
+        "v-a1-c5-002",
+        "v-b1-08-026",
+        "v-a1-c7-006"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t6",
+      "tier": "easy",
+      "english": "The lawyer gave good advice to the witness before the trial.",
+      "acceptedAnswers": [
+        "Der Anwalt hat dem Zeugen vor dem Prozess einen guten Rat gegeben."
+      ],
+      "grammarHint": "'Anwalt', 'Zeuge', 'Prozess'.",
+      "keyGrammarPoint": "Anwalt + Prozess",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-08-084",
+        "v-a1-c1-038",
+        "v-b1-08-087",
+        "v-a1-c4-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t7",
+      "tier": "intermediate",
+      "english": "Because of a parking ticket, the driver had to pay a fine to the municipal authority.",
+      "acceptedAnswers": [
+        "Wegen eines Strafzettels musste der Fahrer eine Strafe an das Amt bezahlen."
+      ],
+      "grammarHint": "'Strafzettel', 'Strafe', 'Amt'.",
+      "keyGrammarPoint": "Strafzettel + Amt",
+      "requiredVocabIds": [
+        "v-a2-c2-007",
+        "v-a1-c5-002",
+        "v-b1-08-090",
+        "v-a1-c3-002",
+        "v-a1-c5-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t8",
+      "tier": "intermediate",
+      "english": "If your income drops, you should reduce expenses and avoid debts!",
+      "acceptedAnswers": [
+        "Wenn das Einkommen sinkt, sollte man seine Ausgaben reduzieren und Schulden vermeiden!"
+      ],
+      "grammarHint": "'Einkommen', 'Ausgabe', 'Schulden'.",
+      "keyGrammarPoint": "Einkommen + Schulden",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c5-001",
+        "v-b1-08-020",
+        "v-b1-c1-052",
+        "v-a1-c3-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t9",
+      "tier": "intermediate",
+      "english": "How long is the guarantee for this brand, and is there a quick replacement?",
+      "acceptedAnswers": [
+        "Wie lange gilt die Garantie für diese Marke, und gibt es einen schnellen Ersatz?"
+      ],
+      "grammarHint": "'Garantie', 'Marke', 'Ersatz'.",
+      "keyGrammarPoint": "Garantie + Ersatz",
+      "requiredVocabIds": [
+        "v-a1-c7-015",
+        "v-a1-c8-016",
+        "v-b1-c1-098",
+        "v-a1-c5-001",
+        "v-b1-08-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t10",
+      "tier": "intermediate",
+      "english": "The burglar broke into the jewelry shop at night, but the police caught the offender!",
+      "acceptedAnswers": [
+        "Der Einbrecher ist nachts in das Geschäft eingebrochen, aber die Polizei hat den Täter verhaftet!"
+      ],
+      "grammarHint": "'Einbrecher', 'einbrechen', 'Täter'.",
+      "keyGrammarPoint": "Einbruch + verhaften",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-08-094",
+        "v-a1-c1-037",
+        "v-a1-c6-038",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t11",
+      "tier": "intermediate",
+      "english": "Before you sign a magazine subscription, check whether the monthly fee is fixed!",
+      "acceptedAnswers": [
+        "Bevor Sie ein Abonnement bestellen, prüfen Sie, ob die monatliche Gebühr pauschal bleibt!"
+      ],
+      "grammarHint": "'Abonnement', 'Gebühr', 'pauschal'.",
+      "keyGrammarPoint": "Abonnement + pauschal",
+      "requiredVocabIds": [
+        "v-b1-c8-002",
+        "v-a1-c1-003",
+        "v-b1-08-096",
+        "v-b1-08-044",
+        "v-a1-c3-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t12",
+      "tier": "intermediate",
+      "english": "All documents and supporting papers must be submitted to the public office by Friday.",
+      "acceptedAnswers": [
+        "Alle Dokumente und Unterlagen müssen bis Freitag bei der Behörde abgegeben werden."
+      ],
+      "grammarHint": "Passive 'abgegeben werden'; 'Dokument', 'Unterlagen', 'Behörde'.",
+      "keyGrammarPoint": "Passiv + Behörde",
+      "requiredVocabIds": [
+        "v-a1-c5-013",
+        "v-b1-08-107",
+        "v-a1-c7-001",
+        "v-b1-08-108",
+        "v-a1-c3-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t13",
+      "tier": "hard",
+      "english": "Although value-added tax and high bank interest increased the total sum, demand stayed high.",
+      "acceptedAnswers": [
+        "Obwohl die Mehrwertsteuer und hohe Zinsen die Summe erhöhten, blieb die Nachfrage groß."
+      ],
+      "grammarHint": "'Mehrwertsteuer', 'Zinsen', 'Summe', 'Nachfrage'.",
+      "keyGrammarPoint": "Steuer + Nachfrage",
+      "requiredVocabIds": [
+        "v-b1-c8-007",
+        "v-a1-c5-001",
+        "v-b1-08-017",
+        "v-a1-c7-001",
+        "v-a1-c3-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t14",
+      "tier": "hard",
+      "english": "In order to receive compensation for the damage after the accident, I informed my insurance immediately.",
+      "acceptedAnswers": [
+        "Um nach dem Schaden einen Ersatz zu erhalten, habe ich sofort meine Versicherung informiert."
+      ],
+      "grammarHint": "'um ... zu', 'Schaden', 'Versicherung'.",
+      "keyGrammarPoint": "um ... zu + Versicherung",
+      "requiredVocabIds": [
+        "v-b1-08-031",
+        "v-a1-c6-007",
+        "v-a1-c5-001",
+        "v-b1-08-105",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t15",
+      "tier": "hard",
+      "english": "The thief who stole the purse at the market was sentenced to six months in prison by the judge.",
+      "acceptedAnswers": [
+        "Der Dieb, der auf dem Markt das Portemonnaie gestohlen hat, wurde vom Richter zu Gefängnis verurteilt."
+      ],
+      "grammarHint": "Relative clause + passive 'wurde verurteilt'.",
+      "keyGrammarPoint": "Relativsatz + Richter",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-08-092",
+        "v-a1-c4-001",
+        "v-a2-03-004",
+        "v-b1-08-012"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t16",
+      "tier": "hard",
+      "english": "According to the new regulation, every citizen is entitled to inspect their documents in the administration.",
+      "acceptedAnswers": [
+        "Laut der neuen Vorschrift hat jeder Bürger Anspruch auf eine Prüfung seiner Unterlagen in der Verwaltung."
+      ],
+      "grammarHint": "'Vorschrift', 'Anspruch', 'Verwaltung'.",
+      "keyGrammarPoint": "Vorschrift + Anspruch",
+      "requiredVocabIds": [
+        "v-a1-09-036",
+        "v-a1-c5-001",
+        "v-a1-c8-011",
+        "v-b1-08-073",
+        "v-a1-c1-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t17",
+      "tier": "hard",
+      "english": "Instead of paying a reminder fee later, transfer the due amount on time from your checking account!",
+      "acceptedAnswers": [
+        "Statt später eine Gebühr wegen einer Mahnung zu zahlen, überweisen Sie den fälligen Betrag vom Girokonto!"
+      ],
+      "grammarHint": "'statt ... zu', 'Mahnung', 'fällig', 'Girokonto'.",
+      "keyGrammarPoint": "statt ... zu + Mahnung",
+      "requiredVocabIds": [
+        "v-a2-c4-035",
+        "v-a1-c6-043",
+        "v-a1-c5-002",
+        "v-b1-08-018",
+        "v-a2-c2-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    },
+    {
+      "id": "b1-08-t18",
+      "tier": "hard",
+      "english": "If the dealer had checked the delivery carefully, the suspicious package would have been noticed.",
+      "acceptedAnswers": [
+        "Hätte der Händler die Lieferung gründlich geprüft, wäre das verdächtige Paket bemerkt worden."
+      ],
+      "grammarHint": "Past Konjunktiv II passive.",
+      "keyGrammarPoint": "Konjunktiv II + Händler",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c5-001",
+        "v-b1-08-060",
+        "v-b1-08-058",
+        "v-b1-c3-078"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "b1-08-r-e1",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Aktion in der Drogerie",
+        "passage": "Großes Sonderangebot in unserer Drogerie! Diese Woche bekommen Sie auf alle Marken zwanzig Prozent Rabatt! Außerdem erhalten Kunden ab einem Einkauf von dreißig Euro eine große Packung Seife gratis in ihre Tüte. Bei Umtausch bringen Sie bitte immer die Quittung mit!",
+        "questions": [
+          {
+            "id": "b1-08-r-e1-q1",
+            "prompt": "Wie viel Rabatt gibt es diese Woche auf alle Marken?",
+            "options": [
+              "Zehn Prozent",
+              "Fünfzehn Prozent",
+              "Zwanzig Prozent",
+              "Dreißig Prozent"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "zwanzig Prozent Rabatt!",
+            "explanation": "20% discount."
+          },
+          {
+            "id": "b1-08-r-e1-q2",
+            "prompt": "Was muss man bei einem Umtausch mitbringen?",
+            "options": [
+              "Seinen Ausweis",
+              "Eine Schachtel",
+              "Die Quittung",
+              "Ein Dokument"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "immer die Quittung mit!",
+            "explanation": "Receipt."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Geld abheben beim Bankomat",
+        "passage": "Hallo Max! Ich bin gerade noch in der Buchhandlung neben dem Amt. Könntest du bitte vorher mit deiner Bankomat-Karte hundert Euro am Bankomat abheben? Wenn es geht, wähle bitte kleine Scheine und nicht nur einen Hundert-Euro-Schein! Meine Brieftasche liegt noch zu Hause auf dem Tisch. Danke, Anna",
+        "questions": [
+          {
+            "id": "b1-08-r-e2-q1",
+            "prompt": "Wo ist Anna gerade?",
+            "options": [
+              "Bei der Bank",
+              "In der Buchhandlung neben dem Amt",
+              "In der Drogerie",
+              "Am Geldautomat"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in der Buchhandlung neben dem Amt.",
+            "explanation": "Bookshop next to office."
+          },
+          {
+            "id": "b1-08-r-e2-q2",
+            "prompt": "Was für Scheine soll Max bitte wählen?",
+            "options": [
+              "Einen großen Schein",
+              "Nur Münzen",
+              "Kleine Scheine",
+              "Keine Scheine"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "bitte kleine Scheine",
+            "explanation": "Small bills."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-r-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "title": "Rechte der Käufer",
+        "passage": "Wenn Sie ein elektrisches Gerät bei einem Händler kaufen, haben Sie nach dem Gesetz eine klare Garantie von zwei Jahren! Falls eine Ware kaputtgeht, muss der Anbieter kostenlosen Ersatz liefern oder sie reparieren. Behalten Sie deshalb jeden Beleg gut in einer Mappe auf!",
+        "questions": [
+          {
+            "id": "b1-08-r-e3-q1",
+            "prompt": "Wie lange gilt laut Text die Garantie?",
+            "options": [
+              "Ein Jahr",
+              "Zwei Jahre",
+              "Drei Jahre",
+              "Sechs Monate"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine klare Garantie von zwei Jahren!",
+            "explanation": "2 years."
+          },
+          {
+            "id": "b1-08-r-e3-q2",
+            "prompt": "Was muss der Anbieter tun, wenn die Ware kaputtgeht?",
+            "options": [
+              "Eine Mahnung schicken",
+              "Kostenlosen Ersatz liefern oder sie reparieren",
+              "Die Steuer erhöhen",
+              "Nichts"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "kostenlosen Ersatz liefern oder sie reparieren.",
+            "explanation": "Free replacement or repair."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-08-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "title": "Mahnung wegen einem offenen Betrag",
+        "passage": "Lieber Tom! Als ich gestern unseren Briefkasten öffnete, fand ich eine Mahnung von unserer Versicherung! Leider wurde der fällige Betrag für das ganze Jahr noch nicht von unserem Girokonto überwiesen. Bitte schau doch heute im Netz nach der Bankleitzahl und erledige die Zahlung sofort, damit keine weiteren Gebühren und Zinsen entstehen! Deine Sara",
+        "questions": [
+          {
+            "id": "b1-08-r-m1-q1",
+            "prompt": "Von wem kam die Mahnung im Briefkasten?",
+            "options": [
+              "Von einer Buchhandlung",
+              "Von der Versicherung",
+              "Von einem Anwalt",
+              "Vom Amt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine Mahnung von unserer Versicherung!",
+            "explanation": "Insurance company."
+          },
+          {
+            "id": "b1-08-r-m1-q2",
+            "prompt": "Warum soll Tom die Zahlung sofort erledigen?",
+            "options": [
+              "Um Rabatt zu bekommen",
+              "Damit keine weiteren Gebühren und Zinsen entstehen",
+              "Für ein neues Abo",
+              "Wegen der Mehrwertsteuer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "damit keine weiteren Gebühren und Zinsen entstehen!",
+            "explanation": "Avoid extra fees & interest."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "title": "Einbruch im Schaufenster",
+        "passage": "In der letzten Nacht gab es in unserer Stadt leider einen frechen Einbruch! Ein fremder Täter hat die Scheibe vom Schaufenster eines Ladens für Schmuck kaputt gemacht und mehrere teure Uhren gestohlen. Zum Glück bemerkte ein aufmerksamer Nachbar als Zeuge den Verdacht und rief sofort die Polizei. Inzwischen sucht die Kriminalpolizei nach dem Dieb, der sicher bald vor dem Richter stehen wird.",
+        "questions": [
+          {
+            "id": "b1-08-r-m2-q1",
+            "prompt": "Was hat der Täter in dem Laden gestohlen?",
+            "options": [
+              "Geld",
+              "Mehrere teure Uhren",
+              "Bücher",
+              "Kameras"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mehrere teure Uhren gestohlen.",
+            "explanation": "Expensive watches."
+          },
+          {
+            "id": "b1-08-r-m2-q2",
+            "prompt": "Wer bemerkte den Verdacht und rief die Polizei?",
+            "options": [
+              "Ein Händler",
+              "Ein aufmerksamer Nachbar als Zeuge",
+              "Der Anwalt",
+              "Das Opfer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein aufmerksamer Nachbar als Zeuge",
+            "explanation": "Attentive neighbor witness."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "title": "Antrag bei der Behörde stellen",
+        "passage": "Wer in Deutschland oder Österreich ein neues Dokument oder finanzielle Unterstützung beantragen möchte, muss oft einen schriftlichen Antrag bei einer Behörde abgeben. Beachten Sie dabei unbedingt jede offizielle Vorschrift und legen Sie sämtliche nötigen Unterlagen komplett bei! Wenn die Verwaltung alle Angaben geprüft hat, bekommen Sie per Post eine schriftliche Bestätigung über Ihren Anspruch.",
+        "questions": [
+          {
+            "id": "b1-08-r-m3-q1",
+            "prompt": "Was muss man bei einem schriftlichen Antrag beachten?",
+            "options": [
+              "Man zahlt immer bar",
+              "Jede offizielle Vorschrift und sämtliche Unterlagen",
+              "Man braucht einen Zeugen",
+              "Alles muss am Telefon sein"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "jede offizielle Vorschrift und legen Sie sämtliche nötigen Unterlagen komplett bei!",
+            "explanation": "Rules & all supporting papers."
+          },
+          {
+            "id": "b1-08-r-m3-q2",
+            "prompt": "Wie bekommt man die Bestätigung von der Verwaltung?",
+            "options": [
+              "Im Chat",
+              "Per Post",
+              "Am Geldautomat",
+              "Durch einen Prozess"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "per Post eine schriftliche Bestätigung",
+            "explanation": "By mail."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-08-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Konsum und Werbung im Handel",
+        "passage": "Unsere moderne Welt ist stark vom Konsum bestimmt: Überall warten bunte Schaufenster, große Sonderangebote und pauschal günstige Angebote auf neue Käufer. Zwar hat der freie Handel für Kunden den großen Vorteil einer riesigen Auswahl, doch wer ständig über seinen Bedarf konsumiert, macht leicht gefährliche Schulden! Deshalb raten Experten allen, vor jedem großen Kauf genau zu überlegen, ob das Risiko wirklich zum eigenen Einkommen passt.",
+        "questions": [
+          {
+            "id": "b1-08-r-h1-q1",
+            "prompt": "Welche Gefahr entsteht, wenn man ständig über seinen Bedarf konsumiert?",
+            "options": [
+              "Man verliert den Beleg",
+              "Man macht leicht gefährliche Schulden",
+              "Die Mehrwertsteuer sinkt",
+              "Die Nachfrage fällt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "macht leicht gefährliche Schulden!",
+            "explanation": "Dangerous debts."
+          },
+          {
+            "id": "b1-08-r-h1-q2",
+            "prompt": "An was sollte man laut Experten vor einem großen Kauf denken?",
+            "options": [
+              "An die Zinsen",
+              "Ob das Risiko wirklich zum eigenen Einkommen passt",
+              "An ein Abonnement",
+              "An die Verwaltung"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ob das Risiko wirklich zum eigenen Einkommen passt.",
+            "explanation": "Fits one's income."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-r-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Urteil nach illegalem Handel",
+        "passage": "Vor dem Richter endete gestern ein langer Prozess gegen zwei junge Verbrecher, die über Monate illegal falsche Marken-Uhren und teure Parfüms über das Internet verkauft hatten! Die Polizei fand in ihrem Keller viele Dosen, Schachteln und Säcke voller falscher Ware. Weil mehrere Zeugen die Täter eindeutig erkannten, entschied das Urteil auf zwei Jahre Gefängnis und eine hohe Strafe für den entstandenen Schaden der Opfer.",
+        "questions": [
+          {
+            "id": "b1-08-r-h2-q1",
+            "prompt": "Was haben die beiden Verbrecher illegal verkauft?",
+            "options": [
+              "Alte Autos",
+              "Falsche Marken-Uhren und teure Parfüms",
+              "Dokumente",
+              "Bücher"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "falsche Marken-Uhren und teure Parfüms",
+            "explanation": "Fake branded goods."
+          },
+          {
+            "id": "b1-08-r-h2-q2",
+            "prompt": "Wie war das Urteil für die Täter?",
+            "options": [
+              "Nur eine Mahnung",
+              "Zwei Jahre Gefängnis und eine hohe Strafe",
+              "Freiheit ohne Strafe",
+              "Umtausch der Ware"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zwei Jahre Gefängnis und eine hohe Strafe",
+            "explanation": "2 yrs prison + fine."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-r-h3",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Abonnement rechtzeitig kündigen",
+        "passage": "Lieber Leon! Ich schreibe dir schnell, weil ich weiß, dass du vor einem Jahr ein Zeitschriften-Abonnement abgeschlossen hast! Letzte Woche habe ich selbst gemerkt, wie schnell man eine Frist verpasst, wenn das Abo sich automatisch verlängert! Schau sofort in deine Unterlagen, welches Datum als Pflicht für die Kündigung gilt, damit dir keine hohen Ausgaben für ein weiteres Jahr entstehen! Deine Laura",
+        "questions": [
+          {
+            "id": "b1-08-r-h3-q1",
+            "prompt": "Was hat Leon vor einem Jahr abgeschlossen?",
+            "options": [
+              "Eine Versicherung",
+              "Ein Zeitschriften-Abonnement",
+              "Einen Kredit",
+              "Ein Girokonto"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein Zeitschriften-Abonnement abgeschlossen",
+            "explanation": "Magazine subscription."
+          },
+          {
+            "id": "b1-08-r-h3-q2",
+            "prompt": "Warum soll Leon in seine Unterlagen schauen?",
+            "options": [
+              "Für eine Einzahlung",
+              "Wegen der Frist für die Kündigung",
+              "Für einen Beleg",
+              "Für einen Antrag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "welches Datum als Pflicht für die Kündigung gilt",
+            "explanation": "Cancellation deadline."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "b1-08-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Laden",
+        "title": "Ware umtauschen",
+        "contextEn": "Returning an item at a shop.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Guten Tag! Ich möchte diese Packung Papier gern umtauschen, weil sie zu groß für meinen Apparat ist.",
+            "lineEn": "Exchange pack of paper, too big."
+          },
+          {
+            "speaker": "Händler",
+            "gender": "male",
+            "lineDe": "Gern! Wenn Sie die Quittung noch haben, können Sie direkt eine andere Auswahl im Regal aussuchen.",
+            "lineEn": "With receipt, pick another from shelf."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-e1-q1",
+            "prompt": "Warum möchte der Kunde das Papier umtauschen?",
+            "options": [
+              "Es ist schmutzig",
+              "Es ist zu groß für seinen Apparat",
+              "Es ist zu teuer",
+              "Die Dose ist leer"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil sie zu groß für meinen Apparat ist.",
+            "explanation": "Too big."
+          },
+          {
+            "id": "b1-08-l-e1-q2",
+            "prompt": "Was braucht er für den Umtausch?",
+            "options": [
+              "Geld",
+              "Eine ec-Karte",
+              "Die Quittung",
+              "Einen Antrag"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "die Quittung noch haben",
+            "explanation": "Receipt."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Bei der Bank einzahlen",
+        "contextEn": "Depositing money at the bank.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag! Ich möchte zweihundert Euro auf mein Girokonto einzahlen. Geht das am Schalter oder am Geldautomat?",
+            "lineEn": "Deposit 200 EUR at counter or ATM?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Beides ist möglich! Wenn Sie die Bankomat-Karte in die Maschine stecken, sparen Sie Zeit und erhalten sofort einen neuen Beleg.",
+            "lineEn": "Both possible; ATM prints receipt fast."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-e2-q1",
+            "prompt": "Wie viel Geld möchte die Frau einzahlen?",
+            "options": [
+              "Hundert Euro",
+              "Zweihundert Euro",
+              "Drei hundert Euro",
+              "Fünfzig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "zweihundert Euro",
+            "explanation": "200 euros."
+          },
+          {
+            "id": "b1-08-l-e2-q2",
+            "prompt": "Was erhält sie am Geldautomat sofort?",
+            "options": [
+              "Eine Chipkarte",
+              "Münzen",
+              "Einen neuen Beleg",
+              "Rabatt"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "einen neuen Beleg.",
+            "explanation": "Printed receipt."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-l-e3",
+        "tier": "easy",
+        "formatLabel": "Gespräch",
+        "title": "Strafzettel bekommen!",
+        "contextEn": "Talking about getting a parking fine.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Nein, schau mal auf meinem Auto — ein Strafzettel über dreißig Euro!",
+            "lineEn": "Parking ticket for 30 euros!"
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Kein Wunder! Du hast ja auf dem Gehsteig ohne Ticket geparkt! Zahl die Strafe lieber pünktlich, sonst kommt bald eine teure Mahnung vom Amt.",
+            "lineEn": "Parked on sidewalk; pay on time to avoid reminder fee."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-e3-q1",
+            "prompt": "Wie hoch ist die Strafe auf dem Strafzettel?",
+            "options": [
+              "Zwanzig Euro",
+              "Dreißig Euro",
+              "Vierzig Euro",
+              "Fünfzig Euro"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "über dreißig Euro!",
+            "explanation": "30 euros."
+          },
+          {
+            "id": "b1-08-l-e3-q2",
+            "prompt": "Warum soll Paul pünktlich zahlen?",
+            "options": [
+              "Für eine Garantie",
+              "Sonst kommt bald eine teure Mahnung vom Amt",
+              "Wegen der Steuer",
+              "Für Zinsen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sonst kommt bald eine teure Mahnung vom Amt.",
+            "explanation": "Reminder fee."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-08-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Versicherung nach einem Schaden",
+        "contextEn": "Reporting damage to insurance.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Hallo! Gestern ist mir ein teurer Schaden passiert: Beim Umzug ist mein großer Spiegel kaputt gegangen!",
+            "lineEn": "Expensive damage during move: mirror broke!"
+          },
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Gut, dass Sie uns rechtzeitig anrufen! Bitte schicken Sie uns ein Foto vom Schaden und den alten Beleg als Dokument, dann prüfen wir sofort Ihren Anspruch auf Ersatz.",
+            "lineEn": "Send photo and purchase receipt to check replacement claim."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-m1-q1",
+            "prompt": "Was ist bei dem Umzug kaputt gegangen?",
+            "options": [
+              "Ein Schrank",
+              "Ein großer Spiegel",
+              "Eine Lampe",
+              "Ein Tisch"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mein großer Spiegel kaputt gegangen!",
+            "explanation": "Large mirror."
+          },
+          {
+            "id": "b1-08-l-m1-q2",
+            "prompt": "Was soll Tim der Versicherung schicken?",
+            "options": [
+              "Nur Bargeld",
+              "Ein Foto und den alten Beleg als Dokument",
+              "Einen Anwalt",
+              "Seine Chipkarte"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein Foto vom Schaden und den alten Beleg als Dokument",
+            "explanation": "Photo and receipt as document."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "Einkauf im Sonderangebot",
+        "contextEn": "Checking supermarket deals and bags.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Hast du die große Auswahl in dem neuen Laden gesehen? Alle Büchsen und Dosen kosten zwanzig Prozent weniger!",
+            "lineEn": "20% off all tins and cans!"
+          },
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Toll, aber nimm nicht zu viel mit! Wir haben nur eine Tüte aus Papier dabei, und wenn der Sack zu schwer wird, geht er auf dem Weg kaputt!",
+            "lineEn": "Only one paper bag, don't overload."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-m2-q1",
+            "prompt": "Wie viel Prozent billiger sind Büchsen und Dosen?",
+            "options": [
+              "Zehn Prozent",
+              "Fünfzehn Prozent",
+              "Zwanzig Prozent",
+              "Dreißig Prozent"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "zwanzig Prozent weniger!",
+            "explanation": "20%."
+          },
+          {
+            "id": "b1-08-l-m2-q2",
+            "prompt": "Auf was sollen sie beim Tragen achten?",
+            "options": [
+              "Auf den Beleg",
+              "Die Tüte darf nicht zu schwer werden",
+              "Auf den Händler",
+              "Auf das Schaufenster"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "wenn der Sack zu schwer wird",
+            "explanation": "Bag not too heavy."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Telefon",
+        "title": "Probleme mit einer Lieferung",
+        "contextEn": "Calling about a delayed online order.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Kunde",
+            "gender": "male",
+            "lineDe": "Guten Tag! Ich habe vor zwei Wochen eine Ware bei Ihnen bestellt und schon die volle Summe gezahlt, aber die Lieferung kam immer noch nicht an!",
+            "lineEn": "Paid full sum 2 weeks ago, delivery hasn't arrived!"
+          },
+          {
+            "speaker": "Händler",
+            "gender": "female",
+            "lineDe": "Entschuldigen Sie bitte sehr! Ich sehe sofort im System nach — falls das Paket verloren ging, schicken wir morgen völlig gratis neuen Ersatz!",
+            "lineEn": "Checking system; if lost, send free replacement tomorrow."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-m3-q1",
+            "prompt": "Wann hat der Kunde die Ware bestellt?",
+            "options": [
+              "Vor einer Woche",
+              "Vor zwei Wochen",
+              "Vor drei Wochen",
+              "Gestern"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "vor zwei Wochen",
+            "explanation": "Two weeks ago."
+          },
+          {
+            "id": "b1-08-l-m3-q2",
+            "prompt": "Was macht der Händler, falls das Paket verloren ging?",
+            "options": [
+              "Geld behalten",
+              "Morgen gratis Ersatz schicken",
+              "Einen Prozess starten",
+              "Nichts"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "morgen völlig gratis",
+            "explanation": "Free replacement."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-08-l-h1",
+        "tier": "hard",
+        "formatLabel": "Interview",
+        "title": "Schulden bei jungen Leuten",
+        "contextEn": "Financial counselor warning about debt.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Reporter",
+            "gender": "male",
+            "lineDe": "Herr Peter, immer mehr junge Menschen haben heute Schulden. Was sind die häufigsten Gründe?",
+            "lineEn": "Why do young people have debts?"
+          },
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Oft passiert das, wenn man mit der ec-Karte oder über ein teures Abo leicht Geld ausgibt, ohne die einzelnen Ausgaben zu rechnen! Wenn die monatliche Einnahme klein ist und hohe Zinsen kommen, verliert man schnell den Plan. Deshalb sollte man feste Regeln für seinen eigenen Bedarf machen und regelmäßig etwas Bargeld sparen.",
+            "lineEn": "Card/sub spending without tracking, small income + interest."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-h1-q1",
+            "prompt": "Was machen viele junge Leute laut Peter bei Ausgaben mit der ec-Karte oft nicht?",
+            "options": [
+              "Sie vergessen das Passwort",
+              "Sie rechnen die einzelnen Ausgaben nicht",
+              "Sie heben Bargeld ab",
+              "Sie zahlen Steuern"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ohne die einzelnen Ausgaben zu rechnen!",
+            "explanation": "Don't add up expenses."
+          },
+          {
+            "id": "b1-08-l-h1-q2",
+            "prompt": "Was sollte man laut Peter regelmäßig tun?",
+            "options": [
+              "Ein Abo kaufen",
+              "Etwas Bargeld sparen",
+              "Zinsen zahlen",
+              "Einen Kredit nehmen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "regelmäßig etwas Bargeld sparen.",
+            "explanation": "Save cash."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Verwaltung und Dokumente",
+        "contextEn": "Helping a friend prepare an application for an authority.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Laura",
+            "gender": "female",
+            "lineDe": "Ich muss morgen zum Amt, um einen Antrag auf eine neue Arbeitserlaubnis abzugeben, und bin total nervös!",
+            "lineEn": "Nervous about submitting application at office tomorrow!"
+          },
+          {
+            "speaker": "Martin",
+            "gender": "male",
+            "lineDe": "Keine Sorge, Laura! Hast du alle nötigen Unterlagen und dein Dokument komplett in einer Mappe geordnet? Solange jede Angabe korrekt ist und du alle Vorschriften beachtest, läuft in der Verwaltung alles ganz ruhig ab!",
+            "lineEn": "With ordered documents & following rules, administration runs smoothly."
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-h2-q1",
+            "prompt": "Für was möchte Laura morgen einen Antrag abgeben?",
+            "options": [
+              "Für ein Girokonto",
+              "Für eine neue Arbeitserlaubnis",
+              "Für einen Kredit",
+              "Für ein Abo"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Antrag auf eine neue Arbeitserlaubnis",
+            "explanation": "Work permit."
+          },
+          {
+            "id": "b1-08-l-h2-q2",
+            "prompt": "Wie soll sie ihre Unterlagen mitnehmen?",
+            "options": [
+              "In einer Tüte",
+              "Komplett in einer Mappe geordnet",
+              "Ohne Ausweis",
+              "Per Fax"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "komplett in einer Mappe geordnet?",
+            "explanation": "Ordered in folder."
+          }
+        ]
+      },
+      {
+        "id": "b1-08-l-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Vor Gericht als Zeuge",
+        "contextEn": "Short radio piece on witness duties.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Sprecher",
+            "gender": "female",
+            "lineDe": "Wenn man zufällig einen Einbruch oder einen schweren Unfall bemerkt, kann man später vor dem Richter als Zeuge eingeladen werden.",
+            "lineEn": "Witnesses help judge reach fair verdict so criminals face punishment."
+          },
+          {
+            "speaker": "Sprecher",
+            "gender": "female",
+            "lineDe": "Viele Menschen sind vor einem solchen Prozess zwar ängstlich, doch diese Pflicht hilft dem Richter sehr, ein gerechtes Urteil zu finden, sodass echte Verbrecher nicht ohne Strafe bleiben und Opfer ihre Rechte bekommen!",
+            "lineEn": "(continued)"
+          }
+        ],
+        "questions": [
+          {
+            "id": "b1-08-l-h3-q1",
+            "prompt": "Wie hilft die Pflicht als Zeuge dem Richter?",
+            "options": [
+              "Steuern sparen",
+              "Ein gerechtes Urteil zu finden",
+              "Verträge zu schreiben",
+              "Bargeld zu prüfen"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein gerechtes Urteil zu finden",
+            "explanation": "Fair verdict."
+          },
+          {
+            "id": "b1-08-l-h3-q2",
+            "prompt": "Wie fühlen sich viele Menschen vor einem Prozess oft?",
+            "options": [
+              "Begeistert",
+              "Lustig",
+              "Ängstlich",
+              "Stolz"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "zwar ängstlich",
+            "explanation": "Anxious."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "b1-08-w-e1",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Ask a store about exchanging a damaged product using your guarantee.",
+        "promptDe": "Ihre neue Ware ist kaputt. Schreiben Sie an den Händler: Was haben Sie gekauft? Was möchten Sie (Umtausch, Ersatz)?",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-e1-p1",
+            "labelEn": "Mention product & receipt",
+            "keywordsDe": [
+              "ware",
+              "quittung",
+              "beleg",
+              "garantie"
+            ]
+          },
+          {
+            "id": "b1-08-w-e1-p2",
+            "labelEn": "Ask for exchange/replacement",
+            "keywordsDe": [
+              "umtausch",
+              "umtauschen",
+              "ersatz",
+              "schaden",
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "weil",
+          "obwohl",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Am Montag habe ich in Ihrem Geschäft eine neue Lampe gekauft, aber zu Hause habe ich sofort einen Schaden bemerkt! Obwohl ich sie noch nicht benutzt habe, geht sie nicht an. Deshalb schicke ich Ihnen meinen Beleg und bitte im Rahmen der Garantie um einen schnellen Umtausch oder Ersatz! Tom Karl."
+      },
+      {
+        "id": "b1-08-w-e2",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell a friend how you manage your monthly income, cash, and bank card.",
+        "promptDe": "Wie gehen Sie mit Geld um? Schreiben Sie an Max über Bargeld, ec-Karte, Sparen und Ausgaben.",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-e2-p1",
+            "labelEn": "Mention payment methods",
+            "keywordsDe": [
+              "bargeld",
+              "ec-karte",
+              "bankomat",
+              "geldautomat",
+              "brieftasche"
+            ]
+          },
+          {
+            "id": "b1-08-w-e2-p2",
+            "labelEn": "Mention income & expenses",
+            "keywordsDe": [
+              "einkommen",
+              "ausgaben",
+              "sparen",
+              "betrag",
+              "rabatt"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "weil",
+          "damit",
+          "aber"
+        ],
+        "modelAnswerDe": "Hallo Max! Wenn mein Einkommen auf dem Girokonto ist, hebe ich meistens nur einen kleinen Betrag Bargeld am Geldautomat ab! Im Supermarkt zahle ich oft mit meiner ec-Karte, aber ich achte genau auf meine Ausgaben und suche gern nach einem guten Rabatt, damit am Ende etwas Geld bleibt!"
+      },
+      {
+        "id": "b1-08-w-e3",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Write a quick reminder to pay a bill or renew a document before a deadline.",
+        "promptDe": "Erinnern Sie Ihren Partner an eine Zahlung oder einen Antrag beim Amt.",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-e3-p1",
+            "labelEn": "Mention payment/office task",
+            "keywordsDe": [
+              "zahlung",
+              "fällig",
+              "mahnung",
+              "antrag",
+              "amt",
+              "behörde"
+            ]
+          },
+          {
+            "id": "b1-08-w-e3-p2",
+            "labelEn": "State documents needed",
+            "keywordsDe": [
+              "unterlagen",
+              "dokument",
+              "frist",
+              "girokonto",
+              "bitte"
+            ]
+          }
+        ],
+        "minWords": 25,
+        "maxWords": 45,
+        "targetConnectors": [
+          "damit",
+          "bevor",
+          "und"
+        ],
+        "modelAnswerDe": "Hallo Nina! Vergiss bitte nicht, den fälligen Betrag für unsere Versicherung vom Girokonto zu überweisen, damit wir keine Mahnung erhalten! Außerdem müssen wir alle Unterlagen für den Antrag am Freitag rechtzeitig bei der Behörde abgeben! Paul."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-08-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "Reklamation",
+        "scenarioEn": "Complain to an online shop about a missing delivery or broken goods and demand compensation.",
+        "promptDe": "Eine Lieferung ist zu spät oder kaputt angekommen. Schreiben Sie an den Anbieter: Was stimmt nicht? Welche Rechte haben Sie?",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-m1-p1",
+            "labelEn": "Explain delivery problem",
+            "keywordsDe": [
+              "lieferung",
+              "paket",
+              "anbieter",
+              "ware",
+              "schaden",
+              "betrag"
+            ]
+          },
+          {
+            "id": "b1-08-w-m1-p2",
+            "labelEn": "Assert rights clearly",
+            "keywordsDe": [
+              "garantie",
+              "ersatz",
+              "umtausch",
+              "recht",
+              "anspruch",
+              "beleg"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "obwohl",
+          "weil",
+          "deshalb",
+          "damit"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Vor drei Wochen habe ich bei Ihnen online neue Bücher bestellt und den Betrag inklusive Mehrwertsteuer bereits bezahlt. Obwohl die Lieferung schon letzte Woche fällig war, ist bis heute kein Paket angekommen! Als Käufer habe ich laut Gesetz das Recht auf eine schnelle Lösung! Deshalb fordere ich Sie auf, mir bis Freitag sofort Ersatz zu liefern oder mein Geld zurück zu geben!"
+      },
+      {
+        "id": "b1-08-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about how consumers can shop smartly and avoid unnecessary consumption and debt.",
+        "promptDe": "Konsum und Schulden: Wie kauft man vernünftig ein und schützt sein Geld?",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-m2-p1",
+            "labelEn": "Discuss shopping habits",
+            "keywordsDe": [
+              "konsum",
+              "konsumieren",
+              "bedarf",
+              "sonderangebot",
+              "rabatt",
+              "marke"
+            ]
+          },
+          {
+            "id": "b1-08-w-m2-p2",
+            "labelEn": "Warn against debt & give tips",
+            "keywordsDe": [
+              "schulden",
+              "ausgabe",
+              "einkommen",
+              "quittung",
+              "vergleich",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "obwohl",
+          "weil",
+          "statt",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Obwohl überall bunte Sonderangebote und bekannte Marken in jedem Schaufenster warten, sollte man nicht alles sofort kaufen! Viele Leute konsumieren weit über ihren echten Bedarf, sodass sie bald Schulden haben und hohe Zinsen zahlen müssen. Statt ohne Plan einzukaufen, prüfe ich vor jeder Ausgabe genau mein Einkommen und behalte jede Quittung!"
+      },
+      {
+        "id": "b1-08-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write a witness report or inquiry to an insurance company/lawyer after a theft.",
+        "promptDe": "Ihnen wurde etwas gestohlen (Portemonnaie, Fahrrad) oder es gab einen Einbruch. Schreiben Sie an Ihre Versicherung.",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-m3-p1",
+            "labelEn": "Report theft/break-in",
+            "keywordsDe": [
+              "dieb",
+              "stehlen",
+              "gestohlen",
+              "portemonnaie",
+              "einbruch",
+              "schaden"
+            ]
+          },
+          {
+            "id": "b1-08-w-m3-p2",
+            "labelEn": "Explain evidence & claim",
+            "keywordsDe": [
+              "versicherung",
+              "versichern",
+              "zeuge",
+              "dokument",
+              "beleg",
+              "anspruch"
+            ]
+          }
+        ],
+        "minWords": 35,
+        "maxWords": 60,
+        "targetConnectors": [
+          "nachdem",
+          "weil",
+          "obwohl",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren! Leider muss ich Ihnen heute einen Schaden melden: Nachdem ich mein Fahrrad gestern Abend vor der Buchhandlung abgeschlossen hatte, hat es ein Dieb gestohlen! Zum Glück gab es einen freundlichen Zeugen, der mir bei der Polizei geholfen hat. Da ich mein Rad bei Ihnen versichert habe, schicke ich Ihnen das offizielle Dokument und den alten Beleg als Beweis!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-08-w-h1",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Discuss whether society consumes too much and how packaging (boxes, bags, cans) affects the budget and environment.",
+        "promptDe": "Zu viel Konsum und viele Tüten, Packungen, Dosen: Was muss sich im Handel ändern?",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-h1-p1",
+            "labelEn": "Analyze consumption & packaging",
+            "keywordsDe": [
+              "konsum",
+              "handel",
+              "tüte",
+              "packung",
+              "dose",
+              "schachtel",
+              "bedarf"
+            ]
+          },
+          {
+            "id": "b1-08-w-h1-p2",
+            "labelEn": "Give balanced economic/green view",
+            "keywordsDe": [
+              "einerseits",
+              "andererseits",
+              "gebühr",
+              "umwelt",
+              "deshalb",
+              "damit"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "einerseits",
+          "andererseits",
+          "obwohl",
+          "damit",
+          "deshalb"
+        ],
+        "modelAnswerDe": "In jedem Supermarkt und jeder Drogerie sieht man täglich viele Dosen, Schachteln und bunte Tüten aus Plastik! Einerseits erwarten Käufer im Handel eine riesige Auswahl und bequeme Packungen, obwohl man das für unseren echten Bedarf oft nicht braucht. Andererseits steigen so die Kosten für Müll und schaden dem Klima! Deshalb finde ich eine kleine Gebühr auf jede Tüte sehr sinnvoll, damit Anbieter und Kunden vernünftiger einkaufen."
+      },
+      {
+        "id": "b1-08-w-h2",
+        "tier": "hard",
+        "formatLabel": "Brief",
+        "scenarioEn": "Write a formal appeal against an unfair parking ticket or administrative fine, including evidence.",
+        "promptDe": "Sie haben einen Strafzettel oder eine Mahnung falsch bekommen. Schreiben Sie höflich an das Amt / die Verwaltung.",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-h2-p1",
+            "labelEn": "State objection politely",
+            "keywordsDe": [
+              "strafzettel",
+              "strafe",
+              "mahnung",
+              "amt",
+              "verwaltung",
+              "vorschrift",
+              "beleg"
+            ]
+          },
+          {
+            "id": "b1-08-w-h2-p2",
+            "labelEn": "Provide logical defense",
+            "keywordsDe": [
+              "zeuge",
+              "dokument",
+              "rechtlich",
+              "anspruch",
+              "prüfen",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "obwohl",
+          "weil",
+          "deshalb",
+          "falls",
+          "außerdem"
+        ],
+        "modelAnswerDe": "Sehr geehrte Damen und Herren in der Verwaltung! Vor drei Tagen erhielt ich von Ihrem Amt einen Strafzettel über vierzig Euro weil ich im Zentrum falsch geparkt habe. Obwohl ich alle Vorschriften genau beachtet und ein Ticket bezahlt hatte, wurde mein Beleg leider nicht gesehen! Mit diesem Brief schicke ich Ihnen eine Kopie von meinem Dokument als Beweis und bitte Sie höflich, diesen Anspruch nochmals zu prüfen!"
+      },
+      {
+        "id": "b1-08-w-h3",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Discuss why clear laws, fair trials, and crime prevention matter for citizen trust.",
+        "promptDe": "Gesetz, Recht und Sicherheit: Warum ist Vertrauen in Gerichte, Anwälte und Polizei für jeden Bürger wichtig?",
+        "requiredPoints": [
+          {
+            "id": "b1-08-w-h3-p1",
+            "labelEn": "Discuss rule of law & justice",
+            "keywordsDe": [
+              "gesetz",
+              "recht",
+              "rechtlich",
+              "richter",
+              "anwalt",
+              "urteil",
+              "prozess"
+            ]
+          },
+          {
+            "id": "b1-08-w-h3-p2",
+            "labelEn": "Address prevention & victims",
+            "keywordsDe": [
+              "opfer",
+              "täter",
+              "verbrecher",
+              "gefängnis",
+              "schützen",
+              "demokratie"
+            ]
+          }
+        ],
+        "minWords": 45,
+        "maxWords": 75,
+        "targetConnectors": [
+          "weil",
+          "damit",
+          "obwohl",
+          "deshalb",
+          "einerseits",
+          "andererseits"
+        ],
+        "modelAnswerDe": "In einem modernen Staat geben klare Gesetze und Regeln allen Bürgern echte Sicherheit! Wenn jemand durch einen Einbruch zum Opfer wird, braucht er einen erfahrenen Anwalt und einen fairen Prozess vor einem gerechten Richter. Einerseits muss ein schuldiger Verbrecher eine faire Strafe im Gefängnis erhalten, damit die Bürger das Recht achten. Andererseits hilft gute Erziehung dabei, dass junge Menschen nicht strafbar handeln!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "b1-08-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about how you pay in shops and manage cash.",
+        "promptDe": "Zahlen Sie lieber mit Bargeld oder mit der ec-Karte?",
+        "cueCards": [
+          "Geld",
+          "ec-Karte",
+          "Geldautomat",
+          "Quittung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention payment types",
+            "patternsDe": [
+              "bargeld",
+              "ec-karte",
+              "münze",
+              "münzen",
+              "schein",
+              "geldautomat"
+            ]
+          },
+          {
+            "labelEn": "Explain preference",
+            "patternsDe": [
+              "abheben",
+              "quittung",
+              "bequem",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Meistens bezahle ich größere Beträge mit meiner ec-Karte, weil ich dann nicht so oft zum Geldautomat laufen muss! Aber für den Bäcker habe ich immer etwas Bargeld dabei.",
+        "partnerQuestionDe": "Prüfen Sie nach dem Einkauf immer die Quittung?"
+      },
+      {
+        "id": "b1-08-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about finding discounts and good deals.",
+        "promptDe": "Achten Sie beim Einkaufen auf Rabatt und Sonderangebote?",
+        "cueCards": [
+          "Rabatt",
+          "Sonderangebot",
+          "Auswahl",
+          "Einkauf"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention deals & choices",
+            "patternsDe": [
+              "rabatt",
+              "sonderangebot",
+              "auswahl",
+              "einkauf",
+              "marke"
+            ]
+          },
+          {
+            "labelEn": "Explain habit",
+            "patternsDe": [
+              "sparen",
+              "preiswert",
+              "gratis",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Ja, ich schaue beim Einkauf immer nach einem guten Sonderangebot mit Rabatt, weil man bei teuren Marken viel Geld sparen kann!",
+        "partnerQuestionDe": "In welchem Geschäft kaufen Sie besonders gern ein?"
+      },
+      {
+        "id": "b1-08-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a clerk or seller to exchange a product or print a receipt.",
+        "promptDe": "Sie möchten eine Ware umtauschen oder brauchen einen Beleg. Bitten Sie den Verkäufer.",
+        "cueCards": [
+          "Umtausch",
+          "Beleg",
+          "Ware",
+          "Garantie"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask for exchange/receipt",
+            "patternsDe": [
+              "umtausch",
+              "umtauschen",
+              "beleg",
+              "quittung",
+              "ware"
+            ]
+          },
+          {
+            "labelEn": "Mention guarantee/politeness",
+            "patternsDe": [
+              "garantie",
+              "ersatz",
+              "bitte",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 20,
+        "modelTranscriptDe": "Entschuldigung! Könnten Sie mir diese Ware bitte umtauschen? Hier ist der Beleg, und ich hoffe, dass die Garantie noch gilt!",
+        "partnerQuestionDe": "Darf ich mir ein anderes Stück in dem Regal aussuchen?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "b1-08-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Discuss whether you prefer shopping in local bookstores/shops or online.",
+        "promptDe": "Kaufen Sie lieber in einer Buchhandlung oder Drogerie in der Stadt oder bestellen Sie online?",
+        "cueCards": [
+          "Buchhandlung",
+          "Drogerie",
+          "Händler",
+          "Lieferung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare local vs online",
+            "patternsDe": [
+              "buchhandlung",
+              "drogerie",
+              "händler",
+              "lieferung",
+              "schaufenster"
+            ]
+          },
+          {
+            "labelEn": "Explain reasoning",
+            "patternsDe": [
+              "auswahl",
+              "hilfe",
+              "tüte",
+              "weil",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Bücher kaufe ich viel lieber in unserer kleinen Buchhandlung, weil man dort tolle Schaufenster sieht und mit dem Händler über Romane sprechen kann! Aber wenn eine Lieferung schneller sein muss, bestelle ich auch online.",
+        "partnerQuestionDe": "Wie viele Pakete bestellen Sie ungefähr im Monat?"
+      },
+      {
+        "id": "b1-08-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Ask an office worker or bank clerk about documents needed for an application or account.",
+        "promptDe": "Sie möchten beim Amt einen Antrag stellen oder ein Girokonto aufmachen. Fragen Sie nach Unterlagen und Gebühren.",
+        "cueCards": [
+          "Behörde",
+          "Antrag",
+          "Unterlagen",
+          "Gebühr"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask about requirements",
+            "patternsDe": [
+              "behörde",
+              "amt",
+              "antrag",
+              "unterlagen",
+              "dokument"
+            ]
+          },
+          {
+            "labelEn": "Ask about fees/timing",
+            "patternsDe": [
+              "gebühr",
+              "girokonto",
+              "zinsen",
+              "frist",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Guten Tag! Ich möchte gern diesen Antrag abgeben und fragen, ob alle meine Unterlagen und Dokumente komplett sind? Außerdem wollte ich wissen, welche Gebühr fällig ist!",
+        "partnerQuestionDe": "Wann kann ich die schriftliche Bestätigung von der Verwaltung erwarten?"
+      },
+      {
+        "id": "b1-08-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Are subscriptions (streaming, magazines, gym) useful or money traps?",
+        "promptDe": "Abonnements (Abo) im Alltag: Praktisch oder zu teuer?",
+        "cueCards": [
+          "Abo",
+          "Abonnement",
+          "pauschal",
+          "Ausgabe"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Evaluate subscriptions",
+            "patternsDe": [
+              "abo",
+              "abonnement",
+              "pauschal",
+              "ausgabe",
+              "gebühr"
+            ]
+          },
+          {
+            "labelEn": "Weigh sides",
+            "patternsDe": [
+              "einerseits",
+              "andererseits",
+              "weil",
+              "mahnung",
+              "kündigen"
+            ]
+          }
+        ],
+        "minWords": 26,
+        "modelTranscriptDe": "Einerseits ist ein pauschales Abo praktisch, weil man jeden Monat feste Kosten kennt! Andererseits vergessen viele Leute zu kündigen, sodass zu hohe Ausgaben entstehen.",
+        "partnerQuestionDe": "Welche Abos haben Sie selbst abgeschlossen?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "b1-08-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Tell about a mistake with a contract, reminder, or returning faulty goods.",
+        "promptDe": "Erzählen Sie: Wann hatten Sie ein Problem mit einem Kauf, einer Garantie oder einer Mahnung? Wie ging es aus?",
+        "cueCards": [
+          "Garantie",
+          "Ersatz",
+          "Mahnung",
+          "Quittung"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past narrative",
+            "patternsDe": [
+              "gekauft",
+              "bemerkt",
+              "geschickt",
+              "geklappt",
+              "erhalten"
+            ]
+          },
+          {
+            "labelEn": "Explain problem & fix",
+            "patternsDe": [
+              "garantie",
+              "ersatz",
+              "quittung",
+              "betrag",
+              "obwohl",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Vor einem Jahr habe ich ein teures Radio gekauft, das schon nach zwei Wochen eine Störung hatte! Obwohl ich meine Quittung fast verloren hatte, fand ich sie zum Glück in meiner alten Brieftasche wieder! Deshalb konnte ich meine Garantie nutzen, und der Händler gab mir sofort kostenlosen Ersatz!",
+        "partnerQuestionDe": "Behalten Sie heute alle Belege ordentlich in einem Ordner?"
+      },
+      {
+        "id": "b1-08-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan protecting your neighborhood/flat against burglary before a long holiday.",
+        "promptDe": "Sie fahren drei Wochen weg und wollen sich vor Einbruch und Schaden schützen. Planen Sie Schutz und Versicherung.",
+        "cueCards": [
+          "Einbruch",
+          "Geld für den Bus",
+          "Schaden",
+          "Risiko"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Discuss safety steps",
+            "patternsDe": [
+              "einbruch",
+              "einbrecher",
+              "dieb",
+              "risiko",
+              "versicherung",
+              "schaden"
+            ]
+          },
+          {
+            "labelEn": "Coordinate with partner",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "nachbar",
+              "schloss",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Damit während unseres Urlaubs kein Risiko für einen Einbruch entsteht, sollten wir zuerst unsere Nachbarn bitten, jeden Tag unseren Briefkasten zu leeren! Außerdem prüfen wir noch rechtzeitig unsere Versicherung gegen Schaden, und wir lassen auf keinen Fall teures Bargeld oder Schmuck offen liegen!",
+        "partnerQuestionDe": "Sollten wir dem Hausmeister auch eine Nummer für Notfälle geben?"
+      },
+      {
+        "id": "b1-08-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss consumerism: Do people buy too many things they don't actually need?",
+        "promptDe": "Konsum und Bedarf: Kaufen wir heute zu viele Dinge, die wir nicht brauchen?",
+        "cueCards": [
+          "Konsum",
+          "Bedarf",
+          "Schulden",
+          "Ausgabe"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Critique overconsumption",
+            "patternsDe": [
+              "konsum",
+              "konsumieren",
+              "bedarf",
+              "schulden",
+              "ausgabe",
+              "einkommen"
+            ]
+          },
+          {
+            "labelEn": "Use nuanced B1 markers",
+            "patternsDe": [
+              "einerseits",
+              "andererseits",
+              "obwohl",
+              "meiner meinung",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 32,
+        "modelTranscriptDe": "Meiner Meinung nach konsumieren heute viele Menschen viel mehr als ihren echten Bedarf! Einerseits macht ein schöner Einkauf mit Freunden natürlich Spaß, obwohl man oft nur wegen bunter Werbung kauft. Andererseits steigen so die Ausgaben und manche kommen sogar in Schulden! Deshalb sollte man vor jedem Kauf kurz nachdenken.",
+        "partnerQuestionDe": "Auf was könnten Sie beim Einkaufen am besten verzichten?"
+      }
+    ]
+  }
+}

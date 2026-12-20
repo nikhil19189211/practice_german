@@ -1,0 +1,2610 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "kind": "topic",
+  "order": 11,
+  "titleDe": "Ernährung, Kochen & Ausgehen",
+  "titleEn": "Nutrition, Cooking & Dining Out",
+  "description": "Reserving tables, dietary preferences, recipes, and tipping.",
+  "goetheFocus": "Adjective endings after indefinite articles & 'dass' clauses",
+  "vocab": [
+    {
+      "id": "v-a2-04-001",
+      "article": "das",
+      "word": "Mittagessen",
+      "plural": "die Mittagessen",
+      "partOfSpeech": "Nomen",
+      "english": "lunch",
+      "exampleDe": "Das Mittagessen schmeckt sehr gut.",
+      "exampleEn": "The lunch tastes very good.",
+      "clozeDe": "Das ___ schmeckt sehr gut.",
+      "clozeAnswer": "Mittagessen"
+    },
+    {
+      "id": "v-a2-04-002",
+      "article": "die",
+      "word": "Cafeteria",
+      "plural": "die Cafeterias",
+      "partOfSpeech": "Nomen",
+      "english": "cafeteria",
+      "exampleDe": "Wir sprechen über die Cafeteria.",
+      "exampleEn": "We are talking about the cafeteria.",
+      "clozeDe": "Wir sprechen über die ___.",
+      "clozeAnswer": "Cafeteria"
+    },
+    {
+      "id": "v-a2-04-003",
+      "article": "das",
+      "word": "Gericht",
+      "plural": "die Gerichte",
+      "partOfSpeech": "Nomen",
+      "english": "dish / meal",
+      "exampleDe": "Das Gericht schmeckt sehr gut.",
+      "exampleEn": "The dish / meal tastes very good.",
+      "clozeDe": "Das ___ schmeckt sehr gut.",
+      "clozeAnswer": "Gericht"
+    },
+    {
+      "id": "v-a2-04-004",
+      "article": "die",
+      "word": "Portion",
+      "plural": "die Portionen",
+      "partOfSpeech": "Nomen",
+      "english": "portion / serving",
+      "exampleDe": "Ich habe eine Portion.",
+      "exampleEn": "I have portion / serving.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Portion"
+    },
+    {
+      "id": "v-a2-04-005",
+      "article": "das",
+      "word": "Geschirr",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "dishes / tableware",
+      "exampleDe": "Das Geschirr ist sehr wichtig.",
+      "exampleEn": "The dishes / tableware is very important.",
+      "clozeDe": "Das ___ ist sehr wichtig.",
+      "clozeAnswer": "Geschirr"
+    },
+    {
+      "id": "v-a2-04-006",
+      "article": "der",
+      "word": "Teller",
+      "plural": "die Teller",
+      "partOfSpeech": "Nomen",
+      "english": "plate",
+      "exampleDe": "Wir sprechen über den Teller.",
+      "exampleEn": "We are talking about the plate.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Teller"
+    },
+    {
+      "id": "v-a2-04-007",
+      "article": "die",
+      "word": "Tasse",
+      "plural": "die Tassen",
+      "partOfSpeech": "Nomen",
+      "english": "cup",
+      "exampleDe": "Paul findet die Tasse gut.",
+      "exampleEn": "Paul thinks the cup is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Tasse"
+    },
+    {
+      "id": "v-a2-04-008",
+      "article": "das",
+      "word": "Messer",
+      "plural": "die Messer",
+      "partOfSpeech": "Nomen",
+      "english": "knife",
+      "exampleDe": "Ich habe ein Messer.",
+      "exampleEn": "I have knife.",
+      "clozeDe": "Ich habe ein ___.",
+      "clozeAnswer": "Messer"
+    },
+    {
+      "id": "v-a2-04-009",
+      "article": "die",
+      "word": "Gabel",
+      "plural": "die Gabeln",
+      "partOfSpeech": "Nomen",
+      "english": "fork",
+      "exampleDe": "Die Gabel ist sehr wichtig.",
+      "exampleEn": "The fork is very important.",
+      "clozeDe": "Die ___ ist sehr wichtig.",
+      "clozeAnswer": "Gabel"
+    },
+    {
+      "id": "v-a2-04-010",
+      "article": "der",
+      "word": "Löffel",
+      "plural": "die Löffel",
+      "partOfSpeech": "Nomen",
+      "english": "spoon",
+      "exampleDe": "Wir sprechen über den Löffel.",
+      "exampleEn": "We are talking about the spoon.",
+      "clozeDe": "Wir sprechen über den ___.",
+      "clozeAnswer": "Löffel"
+    },
+    {
+      "id": "v-a2-04-011",
+      "article": "der",
+      "word": "Topf",
+      "plural": "die Töpfe",
+      "partOfSpeech": "Nomen",
+      "english": "pot",
+      "exampleDe": "Paul findet den Topf gut.",
+      "exampleEn": "Paul thinks the pot is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Topf"
+    },
+    {
+      "id": "v-a2-04-012",
+      "article": "",
+      "word": "backen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to bake",
+      "exampleDe": "Ich backe gern.",
+      "exampleEn": "I like to bake.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "backe"
+    },
+    {
+      "id": "v-a2-04-013",
+      "article": "",
+      "word": "braten",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to fry / roast",
+      "exampleDe": "Wir braten heute.",
+      "exampleEn": "We fry / roast today.",
+      "clozeDe": "Wir ___ heute.",
+      "clozeAnswer": "braten"
+    },
+    {
+      "id": "v-a2-04-014",
+      "article": "das",
+      "word": "Rezept",
+      "plural": "die Rezepte",
+      "partOfSpeech": "Nomen",
+      "english": "recipe / prescription",
+      "exampleDe": "Wir sprechen über das Rezept.",
+      "exampleEn": "We are talking about the recipe / prescription.",
+      "clozeDe": "Wir sprechen über das ___.",
+      "clozeAnswer": "Rezept"
+    },
+    {
+      "id": "v-a2-04-015",
+      "article": "die",
+      "word": "Suppe",
+      "plural": "die Suppen",
+      "partOfSpeech": "Nomen",
+      "english": "soup",
+      "exampleDe": "Die Suppe schmeckt sehr gut.",
+      "exampleEn": "The soup tastes very good.",
+      "clozeDe": "Die ___ schmeckt sehr gut.",
+      "clozeAnswer": "Suppe"
+    },
+    {
+      "id": "v-a2-04-016",
+      "article": "die",
+      "word": "Pizza",
+      "plural": "die Pizzen",
+      "partOfSpeech": "Nomen",
+      "english": "pizza",
+      "exampleDe": "Ich kaufe eine Pizza.",
+      "exampleEn": "I buy pizza.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Pizza"
+    },
+    {
+      "id": "v-a2-04-017",
+      "article": "der",
+      "word": "Hamburger",
+      "plural": "die Hamburger",
+      "partOfSpeech": "Nomen",
+      "english": "hamburger",
+      "exampleDe": "Der Hamburger schmeckt sehr gut.",
+      "exampleEn": "The hamburger tastes very good.",
+      "clozeDe": "Der ___ schmeckt sehr gut.",
+      "clozeAnswer": "Hamburger"
+    },
+    {
+      "id": "v-a2-04-018",
+      "article": "die",
+      "word": "Nudel",
+      "plural": "die Nudeln",
+      "partOfSpeech": "Nomen",
+      "english": "noodle / pasta",
+      "exampleDe": "Ich kaufe eine Nudel.",
+      "exampleEn": "I buy noodle / pasta.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Nudel"
+    },
+    {
+      "id": "v-a2-04-019",
+      "article": "die",
+      "word": "Wurst",
+      "plural": "die Würste",
+      "partOfSpeech": "Nomen",
+      "english": "sausage",
+      "exampleDe": "Die Wurst schmeckt sehr gut.",
+      "exampleEn": "The sausage tastes very good.",
+      "clozeDe": "Die ___ schmeckt sehr gut.",
+      "clozeAnswer": "Wurst"
+    },
+    {
+      "id": "v-a2-04-020",
+      "article": "das",
+      "word": "Rind",
+      "plural": "die Rinder",
+      "partOfSpeech": "Nomen",
+      "english": "beef / cattle",
+      "exampleDe": "Ich kaufe ein Rind.",
+      "exampleEn": "I buy beef / cattle.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Rind"
+    },
+    {
+      "id": "v-a2-04-021",
+      "article": "das",
+      "word": "Schwein",
+      "plural": "die Schweine",
+      "partOfSpeech": "Nomen",
+      "english": "pig / pork",
+      "exampleDe": "Das Schwein schmeckt sehr gut.",
+      "exampleEn": "The pig / pork tastes very good.",
+      "clozeDe": "Das ___ schmeckt sehr gut.",
+      "clozeAnswer": "Schwein"
+    },
+    {
+      "id": "v-a2-04-022",
+      "article": "der",
+      "word": "Käse",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "cheese",
+      "exampleDe": "Ich kaufe einen Käse.",
+      "exampleEn": "I buy cheese.",
+      "clozeDe": "Ich kaufe einen ___.",
+      "clozeAnswer": "Käse"
+    },
+    {
+      "id": "v-a2-04-023",
+      "article": "die",
+      "word": "Bohne",
+      "plural": "die Bohnen",
+      "partOfSpeech": "Nomen",
+      "english": "bean",
+      "exampleDe": "Die Bohne schmeckt sehr gut.",
+      "exampleEn": "The bean tastes very good.",
+      "clozeDe": "Die ___ schmeckt sehr gut.",
+      "clozeAnswer": "Bohne"
+    },
+    {
+      "id": "v-a2-04-024",
+      "article": "die",
+      "word": "Orange",
+      "plural": "die Orangen",
+      "partOfSpeech": "Nomen",
+      "english": "orange (fruit)",
+      "exampleDe": "Ich kaufe eine Orange.",
+      "exampleEn": "I buy orange (fruit).",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Orange"
+    },
+    {
+      "id": "v-a2-04-025",
+      "article": "die",
+      "word": "Zitrone",
+      "plural": "die Zitronen",
+      "partOfSpeech": "Nomen",
+      "english": "lemon",
+      "exampleDe": "Die Zitrone schmeckt sehr gut.",
+      "exampleEn": "The lemon tastes very good.",
+      "clozeDe": "Die ___ schmeckt sehr gut.",
+      "clozeAnswer": "Zitrone"
+    },
+    {
+      "id": "v-a2-04-026",
+      "article": "das",
+      "word": "Eis",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "ice cream / ice",
+      "exampleDe": "Ich kaufe ein Eis.",
+      "exampleEn": "I buy ice cream / ice.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Eis"
+    },
+    {
+      "id": "v-a2-04-027",
+      "article": "die",
+      "word": "Torte",
+      "plural": "die Torten",
+      "partOfSpeech": "Nomen",
+      "english": "gateau / layered cake",
+      "exampleDe": "Die Torte schmeckt sehr gut.",
+      "exampleEn": "The gateau / layered cake tastes very good.",
+      "clozeDe": "Die ___ schmeckt sehr gut.",
+      "clozeAnswer": "Torte"
+    },
+    {
+      "id": "v-a2-04-028",
+      "article": "die",
+      "word": "Schokolade",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "chocolate",
+      "exampleDe": "Ich kaufe eine Schokolade.",
+      "exampleEn": "I buy chocolate.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Schokolade"
+    },
+    {
+      "id": "v-a2-04-029",
+      "article": "die",
+      "word": "Süßigkeiten",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "sweets / candy",
+      "exampleDe": "Kinder mögen Süßigkeiten sehr.",
+      "exampleEn": "Children like sweets very much.",
+      "clozeDe": "Kinder mögen ___ sehr.",
+      "clozeAnswer": "Süßigkeiten"
+    },
+    {
+      "id": "v-a2-04-030",
+      "article": "die",
+      "word": "Creme",
+      "plural": "die Cremes",
+      "partOfSpeech": "Nomen",
+      "english": "cream",
+      "exampleDe": "Ich kaufe eine Creme.",
+      "exampleEn": "I buy cream.",
+      "clozeDe": "Ich kaufe eine ___.",
+      "clozeAnswer": "Creme"
+    },
+    {
+      "id": "v-a2-04-031",
+      "article": "der",
+      "word": "Zucker",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "sugar",
+      "exampleDe": "Der Zucker schmeckt sehr gut.",
+      "exampleEn": "The sugar tastes very good.",
+      "clozeDe": "Der ___ schmeckt sehr gut.",
+      "clozeAnswer": "Zucker"
+    },
+    {
+      "id": "v-a2-04-032",
+      "article": "das",
+      "word": "Mineralwasser",
+      "plural": "(Sg.)",
+      "partOfSpeech": "Nomen",
+      "english": "mineral water",
+      "exampleDe": "Ich kaufe ein Mineralwasser.",
+      "exampleEn": "I buy mineral water.",
+      "clozeDe": "Ich kaufe ein ___.",
+      "clozeAnswer": "Mineralwasser"
+    },
+    {
+      "id": "v-a2-04-033",
+      "article": "",
+      "word": "frisch",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "fresh",
+      "exampleDe": "Mein Freund ist frisch.",
+      "exampleEn": "My friend is fresh.",
+      "clozeDe": "Mein Freund ist ___.",
+      "clozeAnswer": "frisch"
+    },
+    {
+      "id": "v-a2-04-034",
+      "article": "",
+      "word": "süß",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "sweet",
+      "exampleDe": "Das Zimmer ist süß.",
+      "exampleEn": "The room is sweet.",
+      "clozeDe": "Das Zimmer ist ___.",
+      "clozeAnswer": "süß"
+    },
+    {
+      "id": "v-a2-04-035",
+      "article": "",
+      "word": "scharf",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "spicy / sharp",
+      "exampleDe": "Es ist scharf.",
+      "exampleEn": "It is spicy / sharp.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "scharf"
+    },
+    {
+      "id": "v-a2-04-036",
+      "article": "",
+      "word": "fett",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "fatty / rich",
+      "exampleDe": "Das ist sehr fett.",
+      "exampleEn": "That is very fatty / rich.",
+      "clozeDe": "Das ist sehr ___.",
+      "clozeAnswer": "fett"
+    },
+    {
+      "id": "v-a2-04-037",
+      "article": "",
+      "word": "heiß",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "hot",
+      "exampleDe": "Diese Idee ist heiß.",
+      "exampleEn": "This idea is hot.",
+      "clozeDe": "Diese Idee ist ___.",
+      "clozeAnswer": "heiß"
+    },
+    {
+      "id": "v-a2-04-038",
+      "article": "",
+      "word": "teilen",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to share / divide",
+      "exampleDe": "Paul und Anna teilen oft.",
+      "exampleEn": "Paul and Anna often share / divide.",
+      "clozeDe": "Paul und Anna ___ oft.",
+      "clozeAnswer": "teilen"
+    },
+    {
+      "id": "v-a2-04-039",
+      "article": "der",
+      "word": "Koch",
+      "plural": "die Köche",
+      "partOfSpeech": "Nomen",
+      "english": "cook / chef",
+      "exampleDe": "Wir besuchen den Koch.",
+      "exampleEn": "We are visiting the cook / chef.",
+      "clozeDe": "Wir besuchen den ___.",
+      "clozeAnswer": "Koch"
+    },
+    {
+      "id": "v-a2-04-040",
+      "article": "der",
+      "word": "Krankenpfleger",
+      "plural": "die Krankenpfleger",
+      "partOfSpeech": "Nomen",
+      "english": "male nurse",
+      "exampleDe": "Der Krankenpfleger wohnt in Berlin.",
+      "exampleEn": "The male nurse lives in Berlin.",
+      "clozeDe": "Der ___ wohnt in Berlin.",
+      "clozeAnswer": "Krankenpfleger"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a2-04-t1",
+      "tier": "easy",
+      "english": "Lunch in the cafeteria is very fresh.",
+      "acceptedAnswers": [
+        "Das Mittagessen in der Cafeteria ist sehr frisch."
+      ],
+      "grammarHint": "'frisch' = fresh.",
+      "keyGrammarPoint": "Mittagessen + Cafeteria",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-04-001",
+        "v-a1-c6-001",
+        "v-a2-04-002",
+        "v-a1-c1-037"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t2",
+      "tier": "easy",
+      "english": "We eat soup with a spoon.",
+      "acceptedAnswers": [
+        "Wir essen die Suppe mit einem Löffel."
+      ],
+      "grammarHint": "'mit einem Löffel' (dative).",
+      "keyGrammarPoint": "Suppe + Löffel",
+      "requiredVocabIds": [
+        "v-a1-c1-005",
+        "v-a1-c2-005",
+        "v-a1-c5-001",
+        "v-a2-04-015",
+        "v-a1-c4-023"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t3",
+      "tier": "easy",
+      "english": "The knife and the fork are beside the plate.",
+      "acceptedAnswers": [
+        "Das Messer und die Gabel liegen neben dem Teller."
+      ],
+      "grammarHint": "'neben + Dative' for location.",
+      "keyGrammarPoint": "Messer + Gabel + Teller",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-04-008",
+        "v-a1-c7-001",
+        "v-a2-04-009",
+        "v-a1-c2-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t4",
+      "tier": "easy",
+      "english": "I prefer a cup of hot tea without sugar.",
+      "acceptedAnswers": [
+        "Ich trinke lieber eine Tasse heißen Tee ohne Zucker."
+      ],
+      "grammarHint": "'eine Tasse Tee'.",
+      "keyGrammarPoint": "Tasse + Zucker",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c2-006",
+        "v-a1-c1-033",
+        "v-a1-c5-002",
+        "v-a2-04-007"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t5",
+      "tier": "easy",
+      "english": "The sausage and the cheese taste delicious.",
+      "acceptedAnswers": [
+        "Die Wurst und der Käse schmecken gut."
+      ],
+      "grammarHint": "'die Wurst', 'der Käse'.",
+      "keyGrammarPoint": "Wurst + Käse",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-04-019",
+        "v-a1-c7-001",
+        "v-a2-04-022",
+        "v-a1-09-043"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t6",
+      "tier": "easy",
+      "english": "She is baking a sweet cake for the birthday.",
+      "acceptedAnswers": [
+        "Sie backt eine süße Torte zum Geburtstag."
+      ],
+      "grammarHint": "Stem change/form 'backt' + 'süße Torte'.",
+      "keyGrammarPoint": "backen + Torte",
+      "requiredVocabIds": [
+        "v-a1-c1-003",
+        "v-a2-04-012",
+        "v-a1-c5-002",
+        "v-a2-04-034",
+        "v-a2-04-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t7",
+      "tier": "intermediate",
+      "english": "Do you have a good recipe for spicy beans with pork or beef?",
+      "acceptedAnswers": [
+        "Hast du ein gutes Rezept für scharfe Bohnen mit Schwein oder Rind?"
+      ],
+      "grammarHint": "'Rezept für', 'scharf'.",
+      "keyGrammarPoint": "Rezept + scharf",
+      "requiredVocabIds": [
+        "v-a1-c1-038",
+        "v-a1-c1-008",
+        "v-a1-c4-019",
+        "v-a1-c1-031",
+        "v-a2-04-014"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t8",
+      "tier": "intermediate",
+      "english": "Yesterday we fried fish in a big pot and drank mineral water.",
+      "acceptedAnswers": [
+        "Gestern haben wir Fisch in einem großen Topf gebraten und Mineralwasser getrunken."
+      ],
+      "grammarHint": "'braten -> gebraten'.",
+      "keyGrammarPoint": "Topf + braten",
+      "requiredVocabIds": [
+        "v-a1-c8-001",
+        "v-a1-c1-038",
+        "v-a1-c1-005",
+        "v-a1-04-011",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t9",
+      "tier": "intermediate",
+      "english": "For dessert the children want ice cream and a piece of chocolate.",
+      "acceptedAnswers": [
+        "Nach dem Essen wollen die Kinder Eis und ein Stück Schokolade."
+      ],
+      "grammarHint": "'Eis', 'Schokolade'.",
+      "keyGrammarPoint": "Eis + Schokolade",
+      "requiredVocabIds": [
+        "v-a1-c6-007",
+        "v-a1-c5-001",
+        "v-a1-c2-005",
+        "v-a1-c3-003",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t10",
+      "tier": "intermediate",
+      "english": "Would you like to share this large portion of pasta with me?",
+      "acceptedAnswers": [
+        "Möchtest du diese große Portion Nudeln mit mir teilen?"
+      ],
+      "grammarHint": "'teilen' = to share.",
+      "keyGrammarPoint": "Portion + Nudeln",
+      "requiredVocabIds": [
+        "v-a1-c3-004",
+        "v-a1-c1-008",
+        "v-a1-c5-011",
+        "v-a1-c8-014",
+        "v-a2-04-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t11",
+      "tier": "intermediate",
+      "english": "Please put a slice of lemon in the hot tea, because I have a cold!",
+      "acceptedAnswers": [
+        "Bitte tu eine Zitrone in den heißen Tee, weil ich erkältet bin!"
+      ],
+      "grammarHint": "'heiß', 'Zitrone', 'erkältet'.",
+      "keyGrammarPoint": "Zitrone + erkältet",
+      "requiredVocabIds": [
+        "v-a1-c1-018",
+        "v-a1-c2-002",
+        "v-a1-c5-002",
+        "v-a2-04-025",
+        "v-a1-c6-001"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t12",
+      "tier": "intermediate",
+      "english": "Too many sweets are fatty and not good for you, said the chef.",
+      "acceptedAnswers": [
+        "Zu viele Süßigkeiten sind fett und nicht gut, hat der Koch gesagt."
+      ],
+      "grammarHint": "'Süßigkeiten', 'fett', 'Koch'.",
+      "keyGrammarPoint": "Süßigkeiten + Koch",
+      "requiredVocabIds": [
+        "v-a1-c4-037",
+        "v-a1-c8-028",
+        "v-a2-04-029",
+        "v-a1-c1-037",
+        "v-a2-04-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t13",
+      "tier": "hard",
+      "english": "The cook brought clean dishes, and we ordered a delicious dish.",
+      "acceptedAnswers": [
+        "Der Koch brachte sauberes Geschirr, und wir haben ein gutes Gericht bestellt."
+      ],
+      "grammarHint": "'das Geschirr' (plural-meaning collective), 'das Gericht'.",
+      "keyGrammarPoint": "Geschirr + Gericht",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-04-039",
+        "v-a1-c3-020",
+        "v-a2-02-020",
+        "v-a2-04-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t14",
+      "tier": "hard",
+      "english": "When you take fresh oranges for breakfast, the juice is sweeter than in the bottle.",
+      "acceptedAnswers": [
+        "Wenn man frische Orangen zum Frühstück nimmt, ist der Saft süßer als in der Flasche."
+      ],
+      "grammarHint": "'wenn' + comparative 'süßer als'.",
+      "keyGrammarPoint": "Orange + süßer",
+      "requiredVocabIds": [
+        "v-a2-c7-003",
+        "v-a1-c1-013",
+        "v-a2-04-033",
+        "v-a2-04-024",
+        "v-a1-c5-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t15",
+      "tier": "hard",
+      "english": "The nurse asked the caregiver how the guest prefers pizza or a hamburger.",
+      "acceptedAnswers": [
+        "Die Krankenschwester fragte den Krankenpfleger, wie der Gast lieber Pizza oder einen Hamburger isst."
+      ],
+      "grammarHint": "'Krankenpfleger' + indirect question 'ob'.",
+      "keyGrammarPoint": "Krankenpfleger + ob",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-03-031",
+        "v-a1-c1-043",
+        "v-a2-04-040",
+        "v-a1-c7-015"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t16",
+      "tier": "hard",
+      "english": "Could you give me the cream for the cake, because I want to finish the recipe quickly?",
+      "acceptedAnswers": [
+        "Könntest du mir die Creme für die Torte geben, weil ich das Rezept schnell fertig machen möchte?"
+      ],
+      "grammarHint": "'die Creme', 'weil' verb-final.",
+      "keyGrammarPoint": "Creme + weil",
+      "requiredVocabIds": [
+        "v-a1-c3-001",
+        "v-a1-c1-008",
+        "v-a1-c1-001",
+        "v-a1-c5-001",
+        "v-a2-04-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t17",
+      "tier": "hard",
+      "english": "There are far too many dishes on the table, so please help me clean up!",
+      "acceptedAnswers": [
+        "Es steht viel zu viel Geschirr auf dem Tisch, deshalb hilf mir bitte beim Aufräumen!"
+      ],
+      "grammarHint": "'Geschirr' + 'deshalb' + imperative.",
+      "keyGrammarPoint": "Geschirr + deshalb",
+      "requiredVocabIds": [
+        "v-a1-c1-004",
+        "v-a1-c2-026",
+        "v-a1-c7-016",
+        "v-a1-c4-037",
+        "v-a2-04-005"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    },
+    {
+      "id": "a2-04-t18",
+      "tier": "hard",
+      "english": "My cousin says that hot soup helps best when you are tired and cold outside.",
+      "acceptedAnswers": [
+        "Meine Cousine sagt, dass eine warme Suppe am besten hilft, wenn es draußen kalt ist."
+      ],
+      "grammarHint": "'dass' + 'wenn' clauses.",
+      "keyGrammarPoint": "dass + Suppe",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a2-01-002",
+        "v-a1-c2-003",
+        "v-a2-c7-001",
+        "v-a1-c5-002"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7"
+      ]
+    }
+  ],
+  "reading": {
+    "easy": [
+      {
+        "id": "a2-04-r-e1",
+        "tier": "easy",
+        "formatLabel": "Speisekarte",
+        "title": "Mittagessen in der Cafeteria",
+        "passage": "Unsere Speisekarte für heute: Von elf Uhr dreißig bis vierzehn Uhr gibt es frische Suppe mit Brot für drei Euro. Als Gericht empfehlen wir Nudeln mit Käse oder Wurst mit Kartoffeln für sechs Euro. Dann geben wir ein Glas Mineralwasser kostenlos!",
+        "questions": [
+          {
+            "id": "a2-04-r-e1-q1",
+            "prompt": "Wann gibt es das Mittagessen?",
+            "options": [
+              "Von zehn bis zwölf",
+              "Von elf Uhr dreißig bis vierzehn Uhr",
+              "Ab achtzehn Uhr",
+              "Den ganzen Tag"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Von elf Uhr dreißig bis vierzehn Uhr",
+            "explanation": "11:30 to 14:00."
+          },
+          {
+            "id": "a2-04-r-e1-q2",
+            "prompt": "Was kostet das Gericht mit Nudeln und Käse?",
+            "options": [
+              "Drei Euro",
+              "Fünf Euro",
+              "Sechs Euro",
+              "Acht Euro"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für sechs Euro.",
+            "explanation": "6 euros."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-r-e2",
+        "tier": "easy",
+        "formatLabel": "Notiz",
+        "title": "Rezept für eine Torte",
+        "passage": "Liebe Mama! Morgen ist Papas Geburtstag, und ich möchte eine Torte mit Orangen und Schokolade backen! In deinem Rezept steht: Wir brauchen sechs Eier, Zucker, Butter und süße Creme. Hast du noch genug Zitronen zu Hause? Deine Anna",
+        "questions": [
+          {
+            "id": "a2-04-r-e2-q1",
+            "prompt": "Für wen möchte Anna eine Torte backen?",
+            "options": [
+              "Für ihre Oma",
+              "Für ihre Mama",
+              "Für ihren Papa",
+              "Für ihren Bruder"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Papas Geburtstag",
+            "explanation": "For Dad."
+          },
+          {
+            "id": "a2-04-r-e2-q2",
+            "prompt": "Was steht im Rezept?",
+            "options": [
+              "Wurst und Käse",
+              "Eier, Zucker, Butter und Creme",
+              "Fisch und Reis",
+              "Bohnen und Salat"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "sechs Eier, Zucker, Butter und süße Creme.",
+            "explanation": "Ingredients."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-r-e3",
+        "tier": "easy",
+        "formatLabel": "Schild",
+        "title": "Café Platz",
+        "passage": "Herzlich willkommen im Café Platz! Heute haben wir frisches Eis mit Schokolade, Orangen und Zitronen! Eine große Portion mit drei Teilen kostet vier Euro, dann eine Tasse heißen Kaffee für drei Euro. Süßigkeiten für Kinder gibt es kostenlos!",
+        "questions": [
+          {
+            "id": "a2-04-r-e3-q1",
+            "prompt": "Was gibt es heute im Café Platz?",
+            "options": [
+              "Suppe und Wurst",
+              "Pizza",
+              "Frisches Eis mit Schokolade, Orangen und Zitronen",
+              "Nur Tee"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "frisches Eis mit Schokolade, Orangen und Zitronen!",
+            "explanation": "Fresh ice cream."
+          },
+          {
+            "id": "a2-04-r-e3-q2",
+            "prompt": "Was bekommen Kinder kostenlos?",
+            "options": [
+              "Eine Tasse Tee",
+              "Kuchen",
+              "Süßigkeiten",
+              "Ein Gericht"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Süßigkeiten für Kinder gibt es kostenlos!",
+            "explanation": "Sweets."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-04-r-m1",
+        "tier": "intermediate",
+        "formatLabel": "Text",
+        "title": "Kochen für viele Freunde",
+        "passage": "Am Samstag war mein Cousin Paul mit vier Freunden bei mir zu Besuch. Weil alle viel Hunger hatten, habe ich einen großen Topf Nudeln gekocht und scharfe Bohnen mit Rind gebraten! Zuerst habe ich alles Geschirr auf den Tisch gestellt: Teller, Messer, Gabeln und Löffel. Alle haben gesagt, dass die Portion groß war, aber wir haben am Ende alles geteilt!",
+        "questions": [
+          {
+            "id": "a2-04-r-m1-q1",
+            "prompt": "Was hat der Autor gebraten?",
+            "options": [
+              "Fisch",
+              "Hähnchen",
+              "Bohnen mit Rind",
+              "Wurst"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Bohnen mit Rind gebraten!",
+            "explanation": "Beans with beef."
+          },
+          {
+            "id": "a2-04-r-m1-q2",
+            "prompt": "Was hat er auf den Tisch gestellt?",
+            "options": [
+              "Nur Gläser",
+              "Teller, Messer, Gabeln und Löffel",
+              "Nur Tassen",
+              "Nur Topf und Topf"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Teller, Messer, Gabeln und Löffel.",
+            "explanation": "Dishes and cutlery."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-r-m2",
+        "tier": "intermediate",
+        "formatLabel": "Brief",
+        "title": "Essen im Haus",
+        "passage": "Liebe Nina! Ich arbeite jetzt schon ein Jahr als Krankenpfleger, und meine Kollegen sind super. Mittags essen wir oft zusammen in der Cafeteria. Unser Koch macht jeden Tag frisches Obst, guten Salat und heiße Suppe. Wenn jemand wenig Zeit hat, kann er auch schnell einen Hamburger oder ein Stück Pizza nehmen, aber mir schmeckt das warme Gemüse besser!",
+        "questions": [
+          {
+            "id": "a2-04-r-m2-q1",
+            "prompt": "Als was arbeitet der Mann?",
+            "options": [
+              "Als Koch",
+              "Als Arzt",
+              "Als Krankenpfleger",
+              "Als Mechaniker"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "als Krankenpfleger",
+            "explanation": "Nurse/caregiver."
+          },
+          {
+            "id": "a2-04-r-m2-q2",
+            "prompt": "Was isst er mittags am liebsten?",
+            "options": [
+              "Hamburger",
+              "Pizza",
+              "Warmes Gemüse",
+              "Süßigkeiten"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "schmeckt das warme Gemüse besser!",
+            "explanation": "Warm vegetables."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-r-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog-Text",
+        "title": "Süß oder scharf?",
+        "passage": "In unserer Wohnung kochen Tom und Lisa oft zusammen, aber sie haben ganz verschiedene Wünsche! Tom liebt scharfe Gerichte mit Schwein und vielen Bohnen. Lisa dagegen mag keine scharfen Sachen, aber isst lieber süße Torten, Schokolade und leichten Käse. Deshalb kochen sie meistens zwei verschiedene Töpfe und teilen nur den frischen Salat!",
+        "questions": [
+          {
+            "id": "a2-04-r-m3-q1",
+            "prompt": "Was isst Tom besonders gern?",
+            "options": [
+              "Süßigkeiten",
+              "Scharfe Gerichte mit Schwein und Bohnen",
+              "Torte",
+              "Eis"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "scharfe Gerichte mit Schwein und vielen Bohnen.",
+            "explanation": "Spicy food."
+          },
+          {
+            "id": "a2-04-r-m3-q2",
+            "prompt": "Was teilen Tom und Lisa meistens?",
+            "options": [
+              "Die Torte",
+              "Die Nudeln",
+              "Den frischen Salat",
+              "Das Schwein"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "teilen nur den frischen Salat!",
+            "explanation": "Fresh salad."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-04-r-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "title": "Kochen lernen vom Großvater",
+        "passage": "Mein Großvater war viele Jahre ein berühmter Koch in einem großen Restaurant in Wien. Als ich noch ein Kind war, durfte ich oft neben ihm in der Küche stehen und helfen. Er hat mir gezeigt, wie man Fleisch richtig brät, wie man frisches Gemüse mit einem scharfen Messer schneidet und warum man nicht zu viel Zucker oder Fett benutzen soll. Heute koche ich jeden Abend selbst für meine Familie!",
+        "questions": [
+          {
+            "id": "a2-04-r-h1-q1",
+            "prompt": "Wo hat der Großvater früher gearbeitet?",
+            "options": [
+              "In einer Cafeteria",
+              "In einem großen Restaurant in Wien",
+              "In einer Bäckerei",
+              "In einem Kaufhaus"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "in einem großen Restaurant in Wien.",
+            "explanation": "Restaurant in Vienna."
+          },
+          {
+            "id": "a2-04-r-h1-q2",
+            "prompt": "Was soll man nach dem Großvater nicht zu viel benutzen?",
+            "options": [
+              "Salz und Öl",
+              "Zucker oder Fett",
+              "Wasser",
+              "Käse"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "nicht zu viel Zucker oder Fett benutzen soll.",
+            "explanation": "Sugar or fat."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-r-h2",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "title": "Gut essen im Leben",
+        "passage": "Lieber Max! Du hast geschrieben, dass du nach der Arbeit oft einen Hamburger oder eine Pizza bestellst, weil du zu müde zum Kochen bist. Aber zu viel fettes Essen und viele Süßigkeiten sind oft nicht gut für dich! Hier ist mein Vorschlag: Kauf am Wochenende frisches Gemüse, Käse und Reis. Dann kannst du abends in zwanzig Minuten in einem Topf ein leichtes Gericht kochen und eine Flasche Mineralwasser dann trinken! Deine Sara",
+        "questions": [
+          {
+            "id": "a2-04-r-h2-q1",
+            "prompt": "Warum bestellt Max oft Pizza oder Hamburger?",
+            "options": [
+              "Er mag kein Gemüse",
+              "Er ist nach der Arbeit zu müde zum Kochen",
+              "Er hat keine Küche",
+              "Sein Herd ist kaputt"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "weil du zu müde zum Kochen bist.",
+            "explanation": "Too tired to cook."
+          },
+          {
+            "id": "a2-04-r-h2-q2",
+            "prompt": "Wie lange braucht man nach Sara für ein leichtes Gericht?",
+            "options": [
+              "Zehn Minuten",
+              "Fünfzehn Minuten",
+              "Zwanzig Minuten",
+              "Dreißig Minuten"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "in zwanzig Minuten",
+            "explanation": "20 minutes."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-r-h3",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "title": "Frühstück in verschiedenen Ländern",
+        "passage": "Was essen die Leute in Europa am Morgen? In Deutschland und Österreich mögen viele ein Brötchen mit Butter, Wurst oder frischem Käse und dann eine Tasse Kaffee. Im Süden dagegen trinken die Leute oft nur einen starken Kaffee und essen ein kleines süßes Stück Torte oder Obst wie Orangen.",
+        "questions": [
+          {
+            "id": "a2-04-r-h3-q1",
+            "prompt": "Was essen viele Leute in Deutschland am Morgen?",
+            "options": [
+              "Reis mit Fisch",
+              "Ein Brötchen mit Butter, Wurst oder Käse",
+              "Scharfe Bohnen",
+              "Eis"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "ein Brötchen mit Butter, Wurst oder frischem Käse",
+            "explanation": "Bread roll with butter, sausage, cheese."
+          },
+          {
+            "id": "a2-04-r-h3-q2",
+            "prompt": "Was trinken und essen viele Leute im Süden?",
+            "options": [
+              "Suppe",
+              "Mineralwasser",
+              "Starken Kaffee mit einem Stück Torte oder Obst",
+              "Bier"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "einen starken Kaffee und essen ein kleines süßes Stück Torte oder Obst",
+            "explanation": "Strong coffee and cake/fruit."
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "easy": [
+      {
+        "id": "a2-04-l-e1",
+        "tier": "easy",
+        "formatLabel": "Im Lokal",
+        "title": "Bestellen",
+        "contextEn": "Ordering food at a diner.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Guten Tag! Was möchten Sie heute essen?",
+            "lineEn": "What would you like?"
+          },
+          {
+            "speaker": "Mann",
+            "gender": "male",
+            "lineDe": "Ich nehme eine warme Suppe mit Brot und eine große Portion Nudeln mit Käse, bitte!",
+            "lineEn": "Hot soup with bread and large pasta with cheese."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-e1-q1",
+            "prompt": "Was möchte der Mann zuerst?",
+            "options": [
+              "Pizza",
+              "Einen Hamburger",
+              "Eine heiße Suppe mit Brot",
+              "Salat"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "eine warme Suppe mit Brot",
+            "explanation": "Hot soup with bread."
+          },
+          {
+            "id": "a2-04-l-e1-q2",
+            "prompt": "Was nimmt er zu den Nudeln?",
+            "options": [
+              "Wurst",
+              "Fleisch",
+              "Käse",
+              "Fisch"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Nudeln mit Käse",
+            "explanation": "Cheese."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-l-e2",
+        "tier": "easy",
+        "formatLabel": "Dialog",
+        "title": "Kuchen backen",
+        "contextEn": "Baking cake together.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Papa, hast du das Messer gesehen? Ich möchte die Orangen für unsere Torte schneiden.",
+            "lineEn": "Have you seen the knife?"
+          },
+          {
+            "speaker": "Papa",
+            "gender": "male",
+            "lineDe": "Es liegt neben dem Geschirr auf dem Tisch. Hast du auch schon genug Zucker geholt?",
+            "lineEn": "Next to dishes on table; got enough sugar?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-e2-q1",
+            "prompt": "Was sucht Anna?",
+            "options": [
+              "Eine Gabel",
+              "Einen Löffel",
+              "Das Messer",
+              "Einen Topf"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "das Messer gesehen?",
+            "explanation": "The knife."
+          },
+          {
+            "id": "a2-04-l-e2-q2",
+            "prompt": "Für was schneidet Anna die Orangen?",
+            "options": [
+              "Für Salat",
+              "Für eine Torte",
+              "Für Suppe",
+              "Für Eis"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "für unsere Torte",
+            "explanation": "For a cake."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-l-e3",
+        "tier": "easy",
+        "formatLabel": "Im Café",
+        "title": "Eis und Getränke",
+        "contextEn": "Ordering dessert and drinks.",
+        "maxReplays": 3,
+        "dialogue": [
+          {
+            "speaker": "Tim",
+            "gender": "male",
+            "lineDe": "Möchtest du eine Torte mit Schokolade?",
+            "lineEn": "Cake with chocolate?"
+          },
+          {
+            "speaker": "Lisa",
+            "gender": "female",
+            "lineDe": "Nein, heute ist es so warm — ich esse lieber ein kaltes Eis mit Zitrone und trinke ein Glas Mineralwasser!",
+            "lineEn": "Cold lemon ice cream and mineral water."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-e3-q1",
+            "prompt": "Was isst Lisa heute lieber?",
+            "options": [
+              "Torte",
+              "Wurst",
+              "Kaltes Eis mit Zitrone",
+              "Nudeln"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein kaltes Eis mit Zitrone",
+            "explanation": "Lemon ice cream."
+          },
+          {
+            "id": "a2-04-l-e3-q2",
+            "prompt": "Was möchte Lisa trinken?",
+            "options": [
+              "Kaffee",
+              "Tee",
+              "Mineralwasser",
+              "Bier"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "ein Glas Mineralwasser!",
+            "explanation": "Mineral water."
+          }
+        ]
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-04-l-m1",
+        "tier": "intermediate",
+        "formatLabel": "Gespräch",
+        "title": "In der Cafeteria",
+        "contextEn": "Lunch break chat.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Lukas",
+            "gender": "male",
+            "lineDe": "Wie schmeckt dir das Gericht heute in der Cafeteria, Nina?",
+            "lineEn": "How is the dish today?"
+          },
+          {
+            "speaker": "Nina",
+            "gender": "female",
+            "lineDe": "Die Bohnen sind mir etwas zu scharf, aber die Kartoffeln und das Schwein sind wirklich frisch! Wollen wir uns dann eine Portion Eis teilen?",
+            "lineEn": "Beans spicy, potatoes/pork fresh; share ice cream?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-m1-q1",
+            "prompt": "Was findet Nina etwas zu scharf?",
+            "options": [
+              "Die Kartoffeln",
+              "Das Schwein",
+              "Die Bohnen",
+              "Die Suppe"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Die Bohnen sind mir etwas zu scharf",
+            "explanation": "The beans."
+          },
+          {
+            "id": "a2-04-l-m1-q2",
+            "prompt": "Was möchte Nina dann teilen?",
+            "options": [
+              "Kuchen",
+              "Eine Portion Eis",
+              "Nudeln",
+              "Schokolade"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "eine Portion Eis teilen?",
+            "explanation": "Ice cream."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-l-m2",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Den Tisch fertig machen",
+        "contextEn": "Setting the table.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Mutter",
+            "gender": "female",
+            "lineDe": "Paul, die Gäste kommen gleich! Hast du schon Teller, Messer, Gabeln und Löffel auf den Tisch gelegt?",
+            "lineEn": "Put out plates, knives, forks, spoons?"
+          },
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Alles steht schon da, Mama! Aber wir haben leider keine frischen Tassen für den Kaffee mehr — soll ich sie schnell sauber putzen?",
+            "lineEn": "Need to clean cups."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-m2-q1",
+            "prompt": "Was steht schon auf dem Tisch?",
+            "options": [
+              "Nur Gläser",
+              "Teller, Messer, Gabeln und Löffel",
+              "Nur Töpfe",
+              "Nur Brot"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Teller, Messer, Gabeln und Löffel",
+            "explanation": "Plates and cutlery."
+          },
+          {
+            "id": "a2-04-l-m2-q2",
+            "prompt": "Was muss Paul noch sauber putzen?",
+            "options": [
+              "Die Töpfe",
+              "Die Tassen für den Kaffee",
+              "Die Messer",
+              "Die Gläser"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Tassen für den Kaffee",
+            "explanation": "Coffee cups."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-l-m3",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "title": "Kein Zucker im Tee",
+        "contextEn": "Making tea for a sick friend.",
+        "maxReplays": 2,
+        "dialogue": [
+          {
+            "speaker": "Tom",
+            "gender": "male",
+            "lineDe": "Hier ist eine Tasse heißer Tee mit Zitrone für dich, Sara. Du bist ja stark erkältet!",
+            "lineEn": "Hot tea with lemon for your cold."
+          },
+          {
+            "speaker": "Sara",
+            "gender": "female",
+            "lineDe": "Danke, Tom! Hast du bitte noch etwas Zucker? Sonst schmeckt die Zitrone nicht süß!",
+            "lineEn": "Got some sugar?"
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-m3-q1",
+            "prompt": "Was ist im heißen Tee für Sara?",
+            "options": [
+              "Milch",
+              "Creme",
+              "Zitrone",
+              "Eis"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Tee mit Zitrone",
+            "explanation": "Lemon."
+          },
+          {
+            "id": "a2-04-l-m3-q2",
+            "prompt": "Was möchte Sara noch für ihren Tee?",
+            "options": [
+              "Salz",
+              "Zucker",
+              "Butter",
+              "Saft"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "noch etwas Zucker?",
+            "explanation": "Sugar."
+          }
+        ]
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-04-l-h1",
+        "tier": "hard",
+        "formatLabel": "Interview",
+        "title": "Ein Koch über seine Arbeit",
+        "contextEn": "Talking to a chef.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Frau",
+            "gender": "female",
+            "lineDe": "Herr Max, Sie kochen jeden Tag für zweihundert Gäste. Was ist Ihr bestes Rezept?",
+            "lineEn": "What's your best recipe?"
+          },
+          {
+            "speaker": "Max",
+            "gender": "male",
+            "lineDe": "Am liebsten mache ich einfache Gerichte mit frischem Gemüse und gutem Öl. Viele Leute bestellen oft Hamburger oder Pizza, aber wenn eine Suppe richtig heiß und frisch ist, schmeckt sie allen am besten!",
+            "lineEn": "Simple dishes with fresh veg; hot soup is best."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-h1-q1",
+            "prompt": "Für wie viele Gäste kocht Max jeden Tag?",
+            "options": [
+              "Für fünfzig",
+              "Für hundert",
+              "Für zweihundert",
+              "Für dreißig"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "für zweihundert Gäste.",
+            "explanation": "200 guests."
+          },
+          {
+            "id": "a2-04-l-h1-q2",
+            "prompt": "Mit was kocht Max am liebsten?",
+            "options": [
+              "Mit viel Zucker",
+              "Mit frischem Gemüse und gutem Öl",
+              "Nur mit Wurst",
+              "Mit Eis"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "mit frischem Gemüse und gutem Öl.",
+            "explanation": "Fresh veggies & oil."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-l-h2",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Süßigkeiten für die Feier",
+        "contextEn": "Planning snacks for a party.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Lena",
+            "gender": "female",
+            "lineDe": "Was kaufen wir für die Feier am Samstag? Vielleicht zehn Stücke Schokolade und viel Kuchen?",
+            "lineEn": "10 pieces of chocolate and cake?"
+          },
+          {
+            "speaker": "Peter",
+            "gender": "male",
+            "lineDe": "Nicht so viele Süßigkeiten, Lena! Letztes Mal haben fast alle Gäste lieber Obst wie Orangen oder etwas Käse mit Brot gegessen. Ein kleines Stück Torte mit Creme nach dem Essen ist natürlich genau richtig!",
+            "lineEn": "Fewer sweets, more fruit and cheese; a small piece of cake after dinner."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-h2-q1",
+            "prompt": "Was haben die Gäste letztes Mal lieber gegessen?",
+            "options": [
+              "Nur Torte",
+              "Obst und Käse mit Brot",
+              "Hamburger",
+              "Eis"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "lieber Obst wie Orangen oder etwas Käse mit Brot",
+            "explanation": "Fruit and cheese."
+          },
+          {
+            "id": "a2-04-l-h2-q2",
+            "prompt": "Wann findet Peter ein Stück Torte richtig?",
+            "options": [
+              "Vor dem Essen",
+              "Am Morgen",
+              "Nach dem Essen",
+              "Nie"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "nach dem Essen",
+            "explanation": "After the meal."
+          }
+        ]
+      },
+      {
+        "id": "a2-04-l-h3",
+        "tier": "hard",
+        "formatLabel": "Dialog",
+        "title": "Rind oder Schwein?",
+        "contextEn": "Cooking dinner for guests.",
+        "maxReplays": 1,
+        "dialogue": [
+          {
+            "speaker": "Paul",
+            "gender": "male",
+            "lineDe": "Wollen wir heute Abend Rind oder Schwein mit Kartoffeln braten?",
+            "lineEn": "Beef or pork tonight?"
+          },
+          {
+            "speaker": "Anna",
+            "gender": "female",
+            "lineDe": "Mein Kollege Lukas isst kein Fleisch, deshalb dürfen wir nicht nur Fleisch machen! Ich koche einen großen Topf Bohnen mit Tomaten, und du kannst noch eine kleine Wurst für uns braten.",
+            "lineEn": "Lukas eats no meat, so cook beans with tomatoes too."
+          }
+        ],
+        "questions": [
+          {
+            "id": "a2-04-l-h3-q1",
+            "prompt": "Warum kocht Anna ein Gericht ohne Fleisch?",
+            "options": [
+              "Sie hat kein Geld",
+              "Lukas isst kein Fleisch",
+              "Fleisch ist aus",
+              "Sie mag keine Kartoffeln"
+            ],
+            "correctIndex": 1,
+            "evidenceQuote": "Lukas isst kein Fleisch",
+            "explanation": "Lukas eats no meat."
+          },
+          {
+            "id": "a2-04-l-h3-q2",
+            "prompt": "Was brät Anna für Lukas?",
+            "options": [
+              "Fisch",
+              "Nudeln",
+              "Bohnen mit Tomaten",
+              "Käse"
+            ],
+            "correctIndex": 2,
+            "evidenceQuote": "Bohnen mit Tomaten",
+            "explanation": "Beans with tomatoes."
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "easy": [
+      {
+        "id": "a2-04-w-e1",
+        "tier": "easy",
+        "formatLabel": "Rezept",
+        "scenarioEn": "Write a simple dish recipe for a friend.",
+        "promptDe": "Schreiben Sie ein kleines Rezept für Ihren Freund: Was braucht man? Wie kocht oder brät man es?",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-e1-p1",
+            "labelEn": "Name ingredients",
+            "keywordsDe": [
+              "nudeln",
+              "tomaten",
+              "käse",
+              "bohnen",
+              "fleisch",
+              "salz",
+              "öl"
+            ]
+          },
+          {
+            "id": "a2-04-w-e1-p2",
+            "labelEn": "Describe preparation",
+            "keywordsDe": [
+              "kochen",
+              "braten",
+              "schneiden",
+              "topf",
+              "messer"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "zuerst",
+          "und",
+          "dann"
+        ],
+        "modelAnswerDe": "Hallo Max! Hier ist mein einfaches Rezept: Zuerst schneidest du Tomaten und Käse mit einem Messer. Dann kochst du die Nudeln in einem Topf mit etwas Salz. Dann schmeckt die Portion mit frischem Öl wunderbar! Guten Appetit!"
+      },
+      {
+        "id": "a2-04-w-e2",
+        "tier": "easy",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Invite a colleague to lunch in the cafeteria.",
+        "promptDe": "Laden Sie Ihre Kollege Lisa zum Mittagessen ein: Wann gehen Sie? Was gibt es heute?",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-e2-p1",
+            "labelEn": "Invite to cafeteria",
+            "keywordsDe": [
+              "cafeteria",
+              "mittagessen",
+              "uhr",
+              "treffen"
+            ]
+          },
+          {
+            "id": "a2-04-w-e2-p2",
+            "labelEn": "Mention menu items",
+            "keywordsDe": [
+              "suppe",
+              "nudeln",
+              "wurst",
+              "salat",
+              "frisch"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "um"
+        ],
+        "modelAnswerDe": "Liebe Lisa! Wollen wir um zwölf Uhr dreißig zusammen in der Cafeteria essen? Heute gibt es eine warme Suppe und frische Nudeln mit Käse, weil der neue Koch heute arbeitet! Bis gleich! Tom."
+      },
+      {
+        "id": "a2-04-w-e3",
+        "tier": "easy",
+        "formatLabel": "Text",
+        "scenarioEn": "Tell your mother what cake and drinks you want for your birthday.",
+        "promptDe": "Sie möchten zu Hause feiern. Schreiben Sie an Ihre Mama: Welche Torte mögen Sie? Was sollen die Gäste trinken?",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-e3-p1",
+            "labelEn": "Mention cake & sweets",
+            "keywordsDe": [
+              "torte",
+              "schokolade",
+              "creme",
+              "zitrone",
+              "eis",
+              "süß"
+            ]
+          },
+          {
+            "id": "a2-04-w-e3-p2",
+            "labelEn": "Mention drinks",
+            "keywordsDe": [
+              "mineralwasser",
+              "kaffee",
+              "tee",
+              "saft"
+            ]
+          }
+        ],
+        "minWords": 22,
+        "maxWords": 40,
+        "targetConnectors": [
+          "weil",
+          "und",
+          "für"
+        ],
+        "modelAnswerDe": "Liebe Mama! Zu meinem Geburtstag wünsche ich mir eine süße Torte mit Schokolade und Creme, weil alle Freunde sie lieben! Für die Kinder kaufen wir noch ein bisschen Eis und kaltes Mineralwasser. Danke für deine Hilfe! Deine Nina."
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-04-w-m1",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Describe a meal at a restaurant and review it for a friend.",
+        "promptDe": "Sie waren in einem neuen Restaurant. Schreiben Sie an Paul: Was haben Sie gegessen? Wie war die Portion und der Preis?",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-m1-p1",
+            "labelEn": "Mention dishes",
+            "keywordsDe": [
+              "suppe",
+              "gericht",
+              "fleisch",
+              "fisch",
+              "nudeln",
+              "eis"
+            ]
+          },
+          {
+            "id": "a2-04-w-m1-p2",
+            "labelEn": "Evaluate portion/freshness",
+            "keywordsDe": [
+              "portion",
+              "frisch",
+              "scharf",
+              "preiswert",
+              "schmeckt"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "aber",
+          "außerdem",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Lieber Paul! Gestern war ich mit meiner Schwester in dem neuen Restaurant am Bahnhof. Zuerst habe ich eine warme Suppe bestellt, und dann hatte ich frisches Rind mit Bohnen. Die Portion war sehr groß, aber nicht teuer! Außerdem war der Koch total freundlich, deshalb gehen wir nächste Woche sicher noch einmal hin!"
+      },
+      {
+        "id": "a2-04-w-m2",
+        "tier": "intermediate",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Give tips on eating well to a friend who eats too many sweets.",
+        "promptDe": "Ihr Freund isst jeden Tag viele Süßigkeiten, Pizza und Hamburger. Geben Sie ihm nette Ideen für besseres Essen.",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-m2-p1",
+            "labelEn": "Mention unhealthy food",
+            "keywordsDe": [
+              "süßigkeiten",
+              "pizza",
+              "hamburger",
+              "fett",
+              "zucker"
+            ]
+          },
+          {
+            "id": "a2-04-w-m2-p2",
+            "labelEn": "Suggest healthier alternatives",
+            "keywordsDe": [
+              "frisch",
+              "obst",
+              "orange",
+              "gemüse",
+              "mineralwasser",
+              "kochen"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "weil",
+          "wenn",
+          "deshalb",
+          "aber"
+        ],
+        "modelAnswerDe": "Hallo Lukas! Ich habe gemerkt, dass du jetzt sehr oft Hamburger, Pizza und Süßigkeiten isst. Zu viel Zucker und Fett sind leider nicht gut für dich! Deshalb mein Vorschlag: Kauf doch frische Orangen oder mach abends schnell eine Suppe! Wenn du weniger fettes Essen nimmst, fühlst du dich bald viel fitter!"
+      },
+      {
+        "id": "a2-04-w-m3",
+        "tier": "intermediate",
+        "formatLabel": "Notiz",
+        "scenarioEn": "Leave instructions for setting the dinner table.",
+        "promptDe": "Gäste kommen zum Essen. Schreiben Sie an Ihren Bruder: Welches Geschirr soll auf den Tisch? Was ist schon im Topf?",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-m3-p1",
+            "labelEn": "List tableware",
+            "keywordsDe": [
+              "geschirr",
+              "teller",
+              "messer",
+              "gabel",
+              "löffel",
+              "tasse"
+            ]
+          },
+          {
+            "id": "a2-04-w-m3-p2",
+            "labelEn": "Mention cooked food",
+            "keywordsDe": [
+              "topf",
+              "suppe",
+              "wurst",
+              "käse",
+              "heiß"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "maxWords": 50,
+        "targetConnectors": [
+          "und",
+          "weil",
+          "außerdem",
+          "bitte"
+        ],
+        "modelAnswerDe": "Lieber Tim! Ich muss noch schnell Orangen kaufen. Bitte stell schon das saubere Geschirr auf den Tisch: sechs große Teller, Messer, Gabeln und auch Löffel für die heiße Suppe! Außerdem stehen im Kühlschrank noch frischer Käse und Wurst. Der große Topf auf dem Herd bleibt noch geschlossen, bis alle Gäste da sind!"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-04-w-h1",
+        "tier": "hard",
+        "formatLabel": "Bericht",
+        "scenarioEn": "Write about eating habits in your family.",
+        "promptDe": "Wie isst Ihre Familie im Leben? Schreiben Sie: Wer kocht? Was wird gern gegessen (Fleisch, Käse, Gemüse, Süßigkeiten)?",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-h1-p1",
+            "labelEn": "Describe family meals",
+            "keywordsDe": [
+              "familie",
+              "mittagessen",
+              "kochen",
+              "frisch",
+              "gemüse",
+              "fleisch",
+              "käse"
+            ]
+          },
+          {
+            "id": "a2-04-w-h1-p2",
+            "labelEn": "Explain preferences & reasons",
+            "keywordsDe": [
+              "weil",
+              "dass",
+              "manchmal",
+              "teilen",
+              "süß"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "weil",
+          "dass",
+          "außerdem",
+          "aber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Bei uns zu Hause kocht meistens mein Papa das Essen am Abend, weil er sehr früh von der Arbeit kommt. Wir essen gern warme Gerichte wie Nudeln mit Tomaten oder Rind mit Kartoffeln, und außerdem steht immer ein frischer Salat auf dem Tisch. Am Sonntag backen wir manchmal eine Torte mit Orangen, aber wir teilen jedes Stück, weil niemand zu viel Zucker essen soll!"
+      },
+      {
+        "id": "a2-04-w-h2",
+        "tier": "hard",
+        "formatLabel": "Text",
+        "scenarioEn": "Compare eating in a cafeteria/restaurant with cooking at home.",
+        "promptDe": "In der Cafeteria essen oder selbst kochen? Schreiben Sie, was gut und was schlecht ist.",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-h2-p1",
+            "labelEn": "Contrast eating out vs home",
+            "keywordsDe": [
+              "cafeteria",
+              "restaurant",
+              "kochen",
+              "frisch",
+              "preiswert",
+              "geschirr"
+            ]
+          },
+          {
+            "id": "a2-04-w-h2-p2",
+            "labelEn": "Give opinion",
+            "keywordsDe": [
+              "weil",
+              "dass",
+              "deshalb",
+              "wenn",
+              "aber"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "wenn",
+          "weil",
+          "dass",
+          "aber",
+          "deshalb"
+        ],
+        "modelAnswerDe": "Wenn man nach der Arbeit müde ist, ist es praktisch, in der Cafeteria oder im Restaurant zu essen, weil man das Geschirr nicht sauber machen muss! Aber im Leben finde ich selbst kochen besser, weil man genau weiß, was im Topf ist und alles frisch schmeckt. Außerdem spart man viel Geld, deshalb koche ich abends fast immer selbst!"
+      },
+      {
+        "id": "a2-04-w-h3",
+        "tier": "hard",
+        "formatLabel": "E-Mail",
+        "scenarioEn": "Write about a cooking disaster that turned out funny.",
+        "promptDe": "Beim Kochen ist etwas passiert! Schreiben Sie an Sara: Was wollten Sie kochen? Was ging falsch? Wie hat es am Ende geschmeckt?",
+        "requiredPoints": [
+          {
+            "id": "a2-04-w-h3-p1",
+            "labelEn": "Describe dish & mistake",
+            "keywordsDe": [
+              "rezept",
+              "topf",
+              "braten",
+              "zucker",
+              "salz",
+              "scharf",
+              "heiß"
+            ]
+          },
+          {
+            "id": "a2-04-w-h3-p2",
+            "labelEn": "Describe outcome in Perfekt",
+            "keywordsDe": [
+              "passiert",
+              "gelacht",
+              "geteilt",
+              "geschmeckt",
+              "pizza"
+            ]
+          }
+        ],
+        "minWords": 40,
+        "maxWords": 65,
+        "targetConnectors": [
+          "als",
+          "weil",
+          "plötzlich",
+          "deshalb",
+          "aber"
+        ],
+        "modelAnswerDe": "Liebe Sara! Gestern wollte ich für meine Eltern eine scharfe Suppe nach einem neuen Rezept kochen. Als ich sie probiert habe, habe ich gemerkt, dass ich viel zu viel Salz benutzt habe! Plötzlich schmeckte alles total schlecht, und wir mussten viel lachen. Deshalb haben wir am Ende einfach eine große Pizza geteilt und dann frisches Eis gegessen!"
+      }
+    ]
+  },
+  "speaking": {
+    "easy": [
+      {
+        "id": "a2-04-s-e1",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about your favorite meal.",
+        "promptDe": "Sprechen Sie über Ihr liebstes Gericht.",
+        "cueCards": [
+          "Gericht",
+          "frisch",
+          "Nudeln",
+          "Käse"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Name favorite dish",
+            "patternsDe": [
+              "gericht",
+              "nudeln",
+              "pizza",
+              "suppe",
+              "käse",
+              "wurst"
+            ]
+          },
+          {
+            "labelEn": "Explain why",
+            "patternsDe": [
+              "frisch",
+              "schmeckt",
+              "weil",
+              "süß",
+              "scharf"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Mein liebstes Gericht sind frische Nudeln mit Tomaten und Käse, weil das schnell geht und sehr gut schmeckt!",
+        "partnerQuestionDe": "Kochen Sie dieses Gericht oft selbst?"
+      },
+      {
+        "id": "a2-04-s-e2",
+        "tier": "easy",
+        "formatLabel": "Wortkarte",
+        "scenarioEn": "Talk about coffee, tea, and sweets.",
+        "promptDe": "Sprechen Sie über 'Tasse, Zucker und Schokolade'.",
+        "cueCards": [
+          "Tasse",
+          "Zucker",
+          "Schokolade",
+          "Torte"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Mention drink & cup",
+            "patternsDe": [
+              "tasse",
+              "kaffee",
+              "tee",
+              "zucker"
+            ]
+          },
+          {
+            "labelEn": "Mention sweet",
+            "patternsDe": [
+              "schokolade",
+              "torte",
+              "eis",
+              "süßigkeiten"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Am Nachmittag trinke ich gern eine Tasse Kaffee ohne Zucker, und dann esse ich ein Stück Torte oder Schokolade.",
+        "partnerQuestionDe": "Trinken Sie Ihren Tee mit Zitrone?"
+      },
+      {
+        "id": "a2-04-s-e3",
+        "tier": "easy",
+        "formatLabel": "Bitte",
+        "scenarioEn": "Ask a friend to pass tableware or ingredients at the table.",
+        "promptDe": "Sie sitzen beim Essen. Bitten Sie Ihren Partner um Löffel, Messer oder Zucker.",
+        "cueCards": [
+          "Messer",
+          "Gabel",
+          "Löffel",
+          "Teller"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Ask politely",
+            "patternsDe": [
+              "kannst du",
+              "könntest du",
+              "bitte",
+              "geben"
+            ]
+          },
+          {
+            "labelEn": "Name item",
+            "patternsDe": [
+              "messer",
+              "gabel",
+              "löffel",
+              "teller",
+              "zucker"
+            ]
+          }
+        ],
+        "minWords": 18,
+        "modelTranscriptDe": "Entschuldigung, ich habe keinen Löffel für meine Suppe! Kannst du mir bitte einen Löffel und auch das Messer geben?",
+        "partnerQuestionDe": "Möchten Sie noch etwas Mineralwasser?"
+      }
+    ],
+    "intermediate": [
+      {
+        "id": "a2-04-s-m1",
+        "tier": "intermediate",
+        "formatLabel": "Dialog",
+        "scenarioEn": "Compare eating in a cafeteria vs. cooking at home.",
+        "promptDe": "Wo essen Sie mittags lieber: in der Cafeteria oder zu Hause?",
+        "cueCards": [
+          "Cafeteria",
+          "Mittagessen",
+          "frisch",
+          "kochen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Compare places",
+            "patternsDe": [
+              "cafeteria",
+              "zu hause",
+              "mittagessen"
+            ]
+          },
+          {
+            "labelEn": "Give reasons",
+            "patternsDe": [
+              "frisch",
+              "preiswert",
+              "weil",
+              "aber",
+              "kochen"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Unter der Woche esse ich oft in der Cafeteria, weil das Mittagessen dort preiswert ist! Aber am Wochenende koche ich lieber zu Hause, denn mein eigenes Rezept schmeckt noch frischer.",
+        "partnerQuestionDe": "Was gibt es in Ihrer Cafeteria am liebsten?"
+      },
+      {
+        "id": "a2-04-s-m2",
+        "tier": "intermediate",
+        "formatLabel": "Rolle",
+        "scenarioEn": "Order a meal and share a dessert with a friend.",
+        "promptDe": "Sie sind mit Ihrem Freund im Restaurant. Nehmen Sie zusammen Suppe, Gericht und Torte oder Eis.",
+        "cueCards": [
+          "Portion",
+          "Suppe",
+          "teilen",
+          "Eis"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Discuss order",
+            "patternsDe": [
+              "suppe",
+              "portion",
+              "pizza",
+              "nudeln",
+              "mineralwasser"
+            ]
+          },
+          {
+            "labelEn": "Suggest sharing",
+            "patternsDe": [
+              "teilen",
+              "eis",
+              "torte",
+              "zusammen",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Ich nehme zuerst eine kleine Suppe und eine Flasche Mineralwasser. Die große Portion Nudeln mit Käse ist vielleicht zu viel für mich — wollen wir sie teilen und dann ein Eis essen?",
+        "partnerQuestionDe": "Möchten Sie dann noch eine Tasse Kaffee trinken?"
+      },
+      {
+        "id": "a2-04-s-m3",
+        "tier": "intermediate",
+        "formatLabel": "Meinung",
+        "scenarioEn": "Are fast food and sweets bad if eaten every day?",
+        "promptDe": "Hamburger, Pizza und Süßigkeiten: Was meinen Sie dann?",
+        "cueCards": [
+          "Hamburger",
+          "Süßigkeiten",
+          "fett",
+          "frisch"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Evaluate fast food/sweets",
+            "patternsDe": [
+              "hamburger",
+              "pizza",
+              "süßigkeiten",
+              "fett",
+              "zucker"
+            ]
+          },
+          {
+            "labelEn": "Suggest balance",
+            "patternsDe": [
+              "frisch",
+              "obst",
+              "manchmal",
+              "aber",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 24,
+        "modelTranscriptDe": "Ich meine, dass ein Hamburger oder etwas Schokolade manchmal sehr gut ist! Aber jeden Tag zu viel fettes Essen und Zucker zu nehmen ist schlecht, deshalb brauchen wir auch frisches Obst.",
+        "partnerQuestionDe": "Welche Süßigkeiten essen Sie am liebsten?"
+      }
+    ],
+    "hard": [
+      {
+        "id": "a2-04-s-h1",
+        "tier": "hard",
+        "formatLabel": "Erzählung",
+        "scenarioEn": "Describe baking a cake or cooking a big meal for a birthday.",
+        "promptDe": "Erzählen Sie: Wann haben Sie für jemand gebacken oder gekocht? Welches Rezept hatten Sie? Wie war das Ergebnis?",
+        "cueCards": [
+          "backen",
+          "Rezept",
+          "Torte",
+          "Teller"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Past cooking in Perfekt",
+            "patternsDe": [
+              "gebacken",
+              "gekocht",
+              "gebraten",
+              "geschnitten"
+            ]
+          },
+          {
+            "labelEn": "Details & evaluation",
+            "patternsDe": [
+              "rezept",
+              "torte",
+              "creme",
+              "schokolade",
+              "geschmeckt",
+              "weil"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Letzten Jahr habe ich für meine Mutter eine große Torte mit Orangen und Schokolade gebacken! Zuerst hatte ich etwas Angst, weil das Rezept neu war, aber die süße Creme ist super geworden! Alle Teller waren am Ende leer, und sie hat allen gut geschmeckt.",
+        "partnerQuestionDe": "Backen Sie lieber süße Sachen oder kochen Sie lieber scharf?"
+      },
+      {
+        "id": "a2-04-s-h2",
+        "tier": "hard",
+        "formatLabel": "Planung",
+        "scenarioEn": "Plan a dinner for six friends with diverse tastes.",
+        "promptDe": "Am Samstag kommen sechs Freunde zum Essen. Manche essen kein Fleisch, andere lieben es scharf. Planen Sie das Essen.",
+        "cueCards": [
+          "Gericht",
+          "Schwein",
+          "Bohnen",
+          "Obst"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "Accommodate tastes",
+            "patternsDe": [
+              "schwein",
+              "rind",
+              "wurst",
+              "bohnen",
+              "käse",
+              "salat"
+            ]
+          },
+          {
+            "labelEn": "Structure menu",
+            "patternsDe": [
+              "zuerst",
+              "außerdem",
+              "weil",
+              "deshalb",
+              "könnten"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich möchte zuerst für alle eine Suppe mit Brot machen, weil alle das essen können! Außerdem braten wir Rind für die Gäste mit Hunger auf Fleisch, und für die anderen machen wir Nudeln mit Käse und scharfe Bohnen.",
+        "partnerQuestionDe": "Welches Eis oder Obst kaufen wir für dann?"
+      },
+      {
+        "id": "a2-04-s-h3",
+        "tier": "hard",
+        "formatLabel": "Diskussion",
+        "scenarioEn": "Discuss learning to cook at a young age.",
+        "promptDe": "Sollten junge Leute schon früh lernen, selbst zu kochen?",
+        "cueCards": [
+          "Koch",
+          "Rezept",
+          "frisch",
+          "sparen"
+        ],
+        "targetPhrases": [
+          {
+            "labelEn": "State opinion",
+            "patternsDe": [
+              "ich glaube",
+              "meiner meinung",
+              "lernen",
+              "kochen"
+            ]
+          },
+          {
+            "labelEn": "Give reasons",
+            "patternsDe": [
+              "frisch",
+              "sparen",
+              "weil",
+              "dass",
+              "deshalb"
+            ]
+          }
+        ],
+        "minWords": 30,
+        "modelTranscriptDe": "Ich glaube, dass junge Leute schon früh kochen lernen sollten, weil man dann nicht jeden Tag teures Essen bestellen muss! Außerdem macht Kochen nach einem neuen Rezept Spaß, und man lebt viel besser mit frischen Lebensmitteln.",
+        "partnerQuestionDe": "Wer hat Ihnen das Kochen gezeigt?"
+      }
+    ]
+  }
+}

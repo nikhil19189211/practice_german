@@ -1,0 +1,4791 @@
+{
+  "id": "a1-c5",
+  "level": "A1",
+  "kind": "concept",
+  "order": 5,
+  "titleDe": "Konzept 5: Nomen, Artikel & Verneinung",
+  "titleEn": "Nouns, Articles & Negation",
+  "description": "Gender (der, die, das), singular/plural patterns, definite/indefinite articles, possessive articles (mein, dein...), and nicht vs. kein.",
+  "goetheFocus": "der/die/das, ein/eine, mein/dein, nicht vs. kein",
+  "vocab": [
+    {
+      "id": "v-a1-c5-001",
+      "article": "",
+      "word": "der",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "the (definite article)",
+      "exampleDe": "Der Mann liest das Buch.",
+      "exampleEn": "The man reads the book.",
+      "clozeDe": "___ Mann liest das Buch.",
+      "clozeAnswer": "Der"
+    },
+    {
+      "id": "v-a1-c5-002",
+      "article": "",
+      "word": "ein",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "a / an (indefinite article)",
+      "exampleDe": "Ich habe ein Buch.",
+      "exampleEn": "I have a book.",
+      "clozeDe": "Ich habe ___ Buch.",
+      "clozeAnswer": "ein"
+    },
+    {
+      "id": "v-a1-c5-003",
+      "article": "",
+      "word": "kein",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "no / not any",
+      "exampleDe": "Ich habe kein Problem.",
+      "exampleEn": "I have no problem.",
+      "clozeDe": "Ich habe ___ Problem.",
+      "clozeAnswer": "kein"
+    },
+    {
+      "id": "v-a1-c5-004",
+      "article": "",
+      "word": "nicht",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "not",
+      "exampleDe": "Ich komme nicht.",
+      "exampleEn": "I am not coming.",
+      "clozeDe": "Ich komme ___.",
+      "clozeAnswer": "nicht"
+    },
+    {
+      "id": "v-a1-c5-005",
+      "article": "",
+      "word": "nichts",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "nothing",
+      "exampleDe": "Das macht nichts.",
+      "exampleEn": "That does not matter.",
+      "clozeDe": "Das macht ___.",
+      "clozeAnswer": "nichts"
+    },
+    {
+      "id": "v-a1-c5-006",
+      "article": "",
+      "word": "nie",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "never",
+      "exampleDe": "Paul kommt nie.",
+      "exampleEn": "Paul comes (never).",
+      "clozeDe": "Paul kommt ___.",
+      "clozeAnswer": "nie"
+    },
+    {
+      "id": "v-a1-c5-007",
+      "article": "",
+      "word": "mein",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "my",
+      "exampleDe": "Mein Name ist Paul.",
+      "exampleEn": "My name is Paul.",
+      "clozeDe": "___ Name ist Paul.",
+      "clozeAnswer": "Mein"
+    },
+    {
+      "id": "v-a1-c5-008",
+      "article": "",
+      "word": "dein",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "your (singular informal)",
+      "exampleDe": "Ist das dein Buch?",
+      "exampleEn": "Is that your book?",
+      "clozeDe": "Ist das ___ Buch?",
+      "clozeAnswer": "dein"
+    },
+    {
+      "id": "v-a1-c5-009",
+      "article": "",
+      "word": "unser",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "our",
+      "exampleDe": "Unser Name ist bekannt.",
+      "exampleEn": "Our name is well-known.",
+      "clozeDe": "___ Name ist bekannt.",
+      "clozeAnswer": "Unser"
+    },
+    {
+      "id": "v-a1-c5-010",
+      "article": "",
+      "word": "euer",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "your (plural informal)",
+      "exampleDe": "Paul kommt euer.",
+      "exampleEn": "Paul comes (your (plural informal)).",
+      "clozeDe": "Paul kommt ___.",
+      "clozeAnswer": "euer"
+    },
+    {
+      "id": "v-a1-c5-011",
+      "article": "",
+      "word": "dieser",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "this",
+      "exampleDe": "Paul kommt dieser.",
+      "exampleEn": "Paul comes (this).",
+      "clozeDe": "Paul kommt ___.",
+      "clozeAnswer": "dieser"
+    },
+    {
+      "id": "v-a1-c5-012",
+      "article": "",
+      "word": "jeder",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "every / each",
+      "exampleDe": "Paul kommt jeder.",
+      "exampleEn": "Paul comes (every / each).",
+      "clozeDe": "Paul kommt ___.",
+      "clozeAnswer": "jeder"
+    },
+    {
+      "id": "v-a1-c5-013",
+      "article": "",
+      "word": "alle",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "all / everyone",
+      "exampleDe": "Alle Leute kommen.",
+      "exampleEn": "All people are coming.",
+      "clozeDe": "___ Leute kommen.",
+      "clozeAnswer": "Alle"
+    },
+    {
+      "id": "v-a1-c5-014",
+      "article": "",
+      "word": "andere",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "other / another",
+      "exampleDe": "Der andere Mann heißt Paul.",
+      "exampleEn": "The other man is named Paul.",
+      "clozeDe": "Der ___ Mann heißt Paul.",
+      "clozeAnswer": "andere"
+    },
+    {
+      "id": "v-a1-c5-015",
+      "article": "",
+      "word": "beide",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "both",
+      "exampleDe": "Paul kommt beide.",
+      "exampleEn": "Paul comes (both).",
+      "clozeDe": "Paul kommt ___.",
+      "clozeAnswer": "beide"
+    },
+    {
+      "id": "v-a1-c5-016",
+      "article": "",
+      "word": "welcher",
+      "plural": "",
+      "partOfSpeech": "Pronomen",
+      "english": "which",
+      "exampleDe": "Welches Buch liest du?",
+      "exampleEn": "Which book are you reading?",
+      "clozeDe": "___ Buch liest du?",
+      "clozeAnswer": "Welches"
+    },
+    {
+      "id": "v-a1-c5-017",
+      "article": "der",
+      "word": "Mann",
+      "plural": "die Männer",
+      "partOfSpeech": "Nomen",
+      "english": "man / husband",
+      "exampleDe": "Ich kenne den Mann.",
+      "exampleEn": "I know the man / husband.",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Mann"
+    },
+    {
+      "id": "v-a1-c5-018",
+      "article": "die",
+      "word": "Frau",
+      "plural": "die Frauen",
+      "partOfSpeech": "Nomen",
+      "english": "woman / wife / Mrs.",
+      "exampleDe": "Ich kenne die Frau.",
+      "exampleEn": "I know the woman / wife / Mrs..",
+      "clozeDe": "Ich kenne die ___.",
+      "clozeAnswer": "Frau"
+    },
+    {
+      "id": "v-a1-c5-019",
+      "article": "das",
+      "word": "Kind",
+      "plural": "die Kinder",
+      "partOfSpeech": "Nomen",
+      "english": "child",
+      "exampleDe": "Ich kenne das Kind.",
+      "exampleEn": "I know the child.",
+      "clozeDe": "Ich kenne das ___.",
+      "clozeAnswer": "Kind"
+    },
+    {
+      "id": "v-a1-c5-020",
+      "article": "der",
+      "word": "Junge",
+      "plural": "die Jungen",
+      "partOfSpeech": "Nomen",
+      "english": "boy",
+      "exampleDe": "Ich kenne den Junge.",
+      "exampleEn": "I know the boy.",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Junge"
+    },
+    {
+      "id": "v-a1-c5-021",
+      "article": "das",
+      "word": "Mädchen",
+      "plural": "die Mädchen",
+      "partOfSpeech": "Nomen",
+      "english": "girl",
+      "exampleDe": "Ich kenne das Mädchen.",
+      "exampleEn": "I know the girl.",
+      "clozeDe": "Ich kenne das ___.",
+      "clozeAnswer": "Mädchen"
+    },
+    {
+      "id": "v-a1-c5-022",
+      "article": "der",
+      "word": "Mensch",
+      "plural": "die Menschen",
+      "partOfSpeech": "Nomen",
+      "english": "person / human being",
+      "exampleDe": "Ich kenne den Mensch.",
+      "exampleEn": "I know the person / human being.",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Mensch"
+    },
+    {
+      "id": "v-a1-c5-023",
+      "article": "die",
+      "word": "Leute",
+      "plural": "(Pl.)",
+      "partOfSpeech": "Nomen",
+      "english": "people",
+      "exampleDe": "Die Leute sind gut.",
+      "exampleEn": "The people are gut.",
+      "clozeDe": "Die ___ sind gut.",
+      "clozeAnswer": "Leute"
+    },
+    {
+      "id": "v-a1-c5-024",
+      "article": "der",
+      "word": "Herr",
+      "plural": "die Herren",
+      "partOfSpeech": "Nomen",
+      "english": "gentleman / Mr.",
+      "exampleDe": "Ich kenne den Herr.",
+      "exampleEn": "I know the gentleman / Mr..",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Herr"
+    },
+    {
+      "id": "v-a1-c5-025",
+      "article": "die",
+      "word": "Dame",
+      "plural": "die Damen",
+      "partOfSpeech": "Nomen",
+      "english": "lady",
+      "exampleDe": "Ich kenne die Dame.",
+      "exampleEn": "I know the lady.",
+      "clozeDe": "Ich kenne die ___.",
+      "clozeAnswer": "Dame"
+    },
+    {
+      "id": "v-a1-c5-026",
+      "article": "der",
+      "word": "Name",
+      "plural": "die Namen",
+      "partOfSpeech": "Nomen",
+      "english": "name",
+      "exampleDe": "Ich kenne den Name.",
+      "exampleEn": "I know the name.",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Name"
+    },
+    {
+      "id": "v-a1-c5-027",
+      "article": "das",
+      "word": "Wort",
+      "plural": "die Wörter",
+      "partOfSpeech": "Nomen",
+      "english": "word",
+      "exampleDe": "Paul findet das Wort gut.",
+      "exampleEn": "Paul thinks the word is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Wort"
+    },
+    {
+      "id": "v-a1-c5-028",
+      "article": "der",
+      "word": "Satz",
+      "plural": "die Sätze",
+      "partOfSpeech": "Nomen",
+      "english": "sentence",
+      "exampleDe": "Ich habe einen Satz.",
+      "exampleEn": "I have sentence.",
+      "clozeDe": "Ich habe einen ___.",
+      "clozeAnswer": "Satz"
+    },
+    {
+      "id": "v-a1-c5-029",
+      "article": "das",
+      "word": "Buch",
+      "plural": "die Bücher",
+      "partOfSpeech": "Nomen",
+      "english": "book",
+      "exampleDe": "Ich kenne das Buch.",
+      "exampleEn": "I know the book.",
+      "clozeDe": "Ich kenne das ___.",
+      "clozeAnswer": "Buch"
+    },
+    {
+      "id": "v-a1-c5-030",
+      "article": "die",
+      "word": "Zeitung",
+      "plural": "die Zeitungen",
+      "partOfSpeech": "Nomen",
+      "english": "newspaper",
+      "exampleDe": "Ich kenne die Zeitung.",
+      "exampleEn": "I know the newspaper.",
+      "clozeDe": "Ich kenne die ___.",
+      "clozeAnswer": "Zeitung"
+    },
+    {
+      "id": "v-a1-c5-031",
+      "article": "die",
+      "word": "Frage",
+      "plural": "die Fragen",
+      "partOfSpeech": "Nomen",
+      "english": "question",
+      "exampleDe": "Paul findet die Frage gut.",
+      "exampleEn": "Paul thinks the question is good.",
+      "clozeDe": "Paul findet die ___ gut.",
+      "clozeAnswer": "Frage"
+    },
+    {
+      "id": "v-a1-c5-032",
+      "article": "die",
+      "word": "Antwort",
+      "plural": "die Antworten",
+      "partOfSpeech": "Nomen",
+      "english": "answer",
+      "exampleDe": "Ich habe eine Antwort.",
+      "exampleEn": "I have answer.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Antwort"
+    },
+    {
+      "id": "v-a1-c5-033",
+      "article": "der",
+      "word": "Buchstabe",
+      "plural": "die Buchstaben",
+      "partOfSpeech": "Nomen",
+      "english": "letter (alphabet)",
+      "exampleDe": "Ich kenne den Buchstabe.",
+      "exampleEn": "I know the letter (alphabet).",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Buchstabe"
+    },
+    {
+      "id": "v-a1-c5-034",
+      "article": "",
+      "word": "buchstabieren",
+      "plural": "",
+      "partOfSpeech": "Verb",
+      "english": "to spell",
+      "exampleDe": "Ich buchstabiere gern.",
+      "exampleEn": "I like to spell.",
+      "clozeDe": "Ich ___ gern.",
+      "clozeAnswer": "buchstabiere"
+    },
+    {
+      "id": "v-a1-c5-035",
+      "article": "das",
+      "word": "Beispiel",
+      "plural": "die Beispiele",
+      "partOfSpeech": "Nomen",
+      "english": "example",
+      "exampleDe": "Paul findet das Beispiel gut.",
+      "exampleEn": "Paul thinks the example is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Beispiel"
+    },
+    {
+      "id": "v-a1-c5-036",
+      "article": "",
+      "word": "zum Beispiel",
+      "plural": "",
+      "partOfSpeech": "Ausdruck",
+      "english": "for example",
+      "exampleDe": "Paul kommt zum Beispiel.",
+      "exampleEn": "Paul comes (for example).",
+      "clozeDe": "Paul kommt ___.",
+      "clozeAnswer": "zum Beispiel"
+    },
+    {
+      "id": "v-a1-c5-037",
+      "article": "",
+      "word": "international",
+      "plural": "",
+      "partOfSpeech": "Adjektiv",
+      "english": "international",
+      "exampleDe": "Es ist international.",
+      "exampleEn": "It is international.",
+      "clozeDe": "Es ist ___.",
+      "clozeAnswer": "international"
+    },
+    {
+      "id": "v-a1-c5-038",
+      "article": "die",
+      "word": "Stadt",
+      "plural": "die Städte",
+      "partOfSpeech": "Nomen",
+      "english": "city / town",
+      "exampleDe": "Ich kenne die Stadt.",
+      "exampleEn": "I know the city / town.",
+      "clozeDe": "Ich kenne die ___.",
+      "clozeAnswer": "Stadt"
+    },
+    {
+      "id": "v-a1-c5-039",
+      "article": "das",
+      "word": "Dorf",
+      "plural": "die Dörfer",
+      "partOfSpeech": "Nomen",
+      "english": "village",
+      "exampleDe": "Paul findet das Dorf gut.",
+      "exampleEn": "Paul thinks the village is good.",
+      "clozeDe": "Paul findet das ___ gut.",
+      "clozeAnswer": "Dorf"
+    },
+    {
+      "id": "v-a1-c5-040",
+      "article": "die",
+      "word": "Straße",
+      "plural": "die Straßen",
+      "partOfSpeech": "Nomen",
+      "english": "street",
+      "exampleDe": "Ich habe eine Straße.",
+      "exampleEn": "I have street.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Straße"
+    },
+    {
+      "id": "v-a1-c5-041",
+      "article": "der",
+      "word": "Platz",
+      "plural": "die Plätze",
+      "partOfSpeech": "Nomen",
+      "english": "square / seat / space",
+      "exampleDe": "Ich kenne den Platz.",
+      "exampleEn": "I know the square / seat / space.",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Platz"
+    },
+    {
+      "id": "v-a1-c5-042",
+      "article": "der",
+      "word": "Ort",
+      "plural": "die Orte",
+      "partOfSpeech": "Nomen",
+      "english": "town / place",
+      "exampleDe": "Ich kenne den Ort.",
+      "exampleEn": "I know the town / place.",
+      "clozeDe": "Ich kenne den ___.",
+      "clozeAnswer": "Ort"
+    },
+    {
+      "id": "v-a1-c5-043",
+      "article": "der",
+      "word": "Plan",
+      "plural": "die Pläne",
+      "partOfSpeech": "Nomen",
+      "english": "map / plan",
+      "exampleDe": "Paul findet den Plan gut.",
+      "exampleEn": "Paul thinks the map / plan is good.",
+      "clozeDe": "Paul findet den ___ gut.",
+      "clozeAnswer": "Plan"
+    },
+    {
+      "id": "v-a1-c5-044",
+      "article": "die",
+      "word": "Sehenswürdigkeit",
+      "plural": "die Sehenswürdigkeiten",
+      "partOfSpeech": "Nomen",
+      "english": "sight / attraction",
+      "exampleDe": "Ich habe eine Sehenswürdigkeit.",
+      "exampleEn": "I have sight / attraction.",
+      "clozeDe": "Ich habe eine ___.",
+      "clozeAnswer": "Sehenswürdigkeit"
+    }
+  ],
+  "translations": [
+    {
+      "id": "a1-c5-t1",
+      "tier": "easy",
+      "english": "The man is good.",
+      "acceptedAnswers": [
+        "Der Mann ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Mann' is 'der'.",
+      "keyGrammarPoint": "Article: der Mann",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t2",
+      "tier": "easy",
+      "english": "I have a man.",
+      "acceptedAnswers": [
+        "Ich habe einen Mann."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t3",
+      "tier": "easy",
+      "english": "Is that a man?",
+      "acceptedAnswers": [
+        "Ist das ein Mann?"
+      ],
+      "grammarHint": "Use 'das ist ein Mann' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t4",
+      "tier": "easy",
+      "english": "The woman is good.",
+      "acceptedAnswers": [
+        "Die Frau ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Frau' is 'die'.",
+      "keyGrammarPoint": "Article: die Frau",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-018",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t5",
+      "tier": "easy",
+      "english": "I have a woman.",
+      "acceptedAnswers": [
+        "Ich habe eine Frau."
+      ],
+      "grammarHint": "Accusative indefinite article: 'eine'.",
+      "keyGrammarPoint": "Accusative: eine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t6",
+      "tier": "easy",
+      "english": "Is that a woman?",
+      "acceptedAnswers": [
+        "Ist das eine Frau?"
+      ],
+      "grammarHint": "Use 'das ist eine Frau' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t7",
+      "tier": "easy",
+      "english": "The child is good.",
+      "acceptedAnswers": [
+        "Das Kind ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Kind' is 'das'.",
+      "keyGrammarPoint": "Article: das Kind",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-019",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t8",
+      "tier": "easy",
+      "english": "I have a child.",
+      "acceptedAnswers": [
+        "Ich habe ein Kind."
+      ],
+      "grammarHint": "Accusative indefinite article: 'ein'.",
+      "keyGrammarPoint": "Accusative: ein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t9",
+      "tier": "easy",
+      "english": "Is that a child?",
+      "acceptedAnswers": [
+        "Ist das ein Kind?"
+      ],
+      "grammarHint": "Use 'das ist ein Kind' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t10",
+      "tier": "easy",
+      "english": "The boy is good.",
+      "acceptedAnswers": [
+        "Der Junge ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Junge' is 'der'.",
+      "keyGrammarPoint": "Article: der Junge",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-020",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t11",
+      "tier": "easy",
+      "english": "I have a boy.",
+      "acceptedAnswers": [
+        "Ich habe einen Junge."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t12",
+      "tier": "easy",
+      "english": "Is that a boy?",
+      "acceptedAnswers": [
+        "Ist das ein Junge?"
+      ],
+      "grammarHint": "Use 'das ist ein Junge' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t13",
+      "tier": "easy",
+      "english": "The girl is good.",
+      "acceptedAnswers": [
+        "Das Mädchen ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Mädchen' is 'das'.",
+      "keyGrammarPoint": "Article: das Mädchen",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-021",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t14",
+      "tier": "easy",
+      "english": "I have a girl.",
+      "acceptedAnswers": [
+        "Ich habe ein Mädchen."
+      ],
+      "grammarHint": "Accusative indefinite article: 'ein'.",
+      "keyGrammarPoint": "Accusative: ein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t15",
+      "tier": "easy",
+      "english": "Is that a girl?",
+      "acceptedAnswers": [
+        "Ist das ein Mädchen?"
+      ],
+      "grammarHint": "Use 'das ist ein Mädchen' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t16",
+      "tier": "easy",
+      "english": "The person is good.",
+      "acceptedAnswers": [
+        "Der Mensch ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Mensch' is 'der'.",
+      "keyGrammarPoint": "Article: der Mensch",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-022",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t17",
+      "tier": "easy",
+      "english": "I have a person.",
+      "acceptedAnswers": [
+        "Ich habe einen Mensch."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t18",
+      "tier": "easy",
+      "english": "Is that a person?",
+      "acceptedAnswers": [
+        "Ist das ein Mensch?"
+      ],
+      "grammarHint": "Use 'das ist ein Mensch' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t19",
+      "tier": "easy",
+      "english": "The gentleman is good.",
+      "acceptedAnswers": [
+        "Der Herr ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Herr' is 'der'.",
+      "keyGrammarPoint": "Article: der Herr",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-024",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t20",
+      "tier": "easy",
+      "english": "I have a gentleman.",
+      "acceptedAnswers": [
+        "Ich habe einen Herr."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t21",
+      "tier": "easy",
+      "english": "Is that a gentleman?",
+      "acceptedAnswers": [
+        "Ist das ein Herr?"
+      ],
+      "grammarHint": "Use 'das ist ein Herr' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t22",
+      "tier": "easy",
+      "english": "The lady is good.",
+      "acceptedAnswers": [
+        "Die Dame ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Dame' is 'die'.",
+      "keyGrammarPoint": "Article: die Dame",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-025",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t23",
+      "tier": "easy",
+      "english": "I have a lady.",
+      "acceptedAnswers": [
+        "Ich habe eine Dame."
+      ],
+      "grammarHint": "Accusative indefinite article: 'eine'.",
+      "keyGrammarPoint": "Accusative: eine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t24",
+      "tier": "easy",
+      "english": "Is that a lady?",
+      "acceptedAnswers": [
+        "Ist das eine Dame?"
+      ],
+      "grammarHint": "Use 'das ist eine Dame' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t25",
+      "tier": "easy",
+      "english": "The name is good.",
+      "acceptedAnswers": [
+        "Der Name ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Name' is 'der'.",
+      "keyGrammarPoint": "Article: der Name",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-026",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t26",
+      "tier": "easy",
+      "english": "I have a name.",
+      "acceptedAnswers": [
+        "Ich habe einen Name."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t27",
+      "tier": "easy",
+      "english": "Is that a name?",
+      "acceptedAnswers": [
+        "Ist das ein Name?"
+      ],
+      "grammarHint": "Use 'das ist ein Name' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t28",
+      "tier": "easy",
+      "english": "The word is good.",
+      "acceptedAnswers": [
+        "Das Wort ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Wort' is 'das'.",
+      "keyGrammarPoint": "Article: das Wort",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-027",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t29",
+      "tier": "easy",
+      "english": "I have a word.",
+      "acceptedAnswers": [
+        "Ich habe ein Wort."
+      ],
+      "grammarHint": "Accusative indefinite article: 'ein'.",
+      "keyGrammarPoint": "Accusative: ein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t30",
+      "tier": "easy",
+      "english": "Is that a word?",
+      "acceptedAnswers": [
+        "Ist das ein Wort?"
+      ],
+      "grammarHint": "Use 'das ist ein Wort' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t31",
+      "tier": "easy",
+      "english": "The sentence is good.",
+      "acceptedAnswers": [
+        "Der Satz ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Satz' is 'der'.",
+      "keyGrammarPoint": "Article: der Satz",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-028",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t32",
+      "tier": "easy",
+      "english": "I have a sentence.",
+      "acceptedAnswers": [
+        "Ich habe einen Satz."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t33",
+      "tier": "easy",
+      "english": "Is that a sentence?",
+      "acceptedAnswers": [
+        "Ist das ein Satz?"
+      ],
+      "grammarHint": "Use 'das ist ein Satz' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t34",
+      "tier": "easy",
+      "english": "The book is good.",
+      "acceptedAnswers": [
+        "Das Buch ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Buch' is 'das'.",
+      "keyGrammarPoint": "Article: das Buch",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t35",
+      "tier": "easy",
+      "english": "I have a book.",
+      "acceptedAnswers": [
+        "Ich habe ein Buch."
+      ],
+      "grammarHint": "Accusative indefinite article: 'ein'.",
+      "keyGrammarPoint": "Accusative: ein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t36",
+      "tier": "easy",
+      "english": "Is that a book?",
+      "acceptedAnswers": [
+        "Ist das ein Buch?"
+      ],
+      "grammarHint": "Use 'das ist ein Buch' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t37",
+      "tier": "easy",
+      "english": "The newspaper is good.",
+      "acceptedAnswers": [
+        "Die Zeitung ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Zeitung' is 'die'.",
+      "keyGrammarPoint": "Article: die Zeitung",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t38",
+      "tier": "easy",
+      "english": "I have a newspaper.",
+      "acceptedAnswers": [
+        "Ich habe eine Zeitung."
+      ],
+      "grammarHint": "Accusative indefinite article: 'eine'.",
+      "keyGrammarPoint": "Accusative: eine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t39",
+      "tier": "easy",
+      "english": "Is that a newspaper?",
+      "acceptedAnswers": [
+        "Ist das eine Zeitung?"
+      ],
+      "grammarHint": "Use 'das ist eine Zeitung' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t40",
+      "tier": "easy",
+      "english": "The question is good.",
+      "acceptedAnswers": [
+        "Die Frage ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Frage' is 'die'.",
+      "keyGrammarPoint": "Article: die Frage",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-031",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t41",
+      "tier": "easy",
+      "english": "I have a question.",
+      "acceptedAnswers": [
+        "Ich habe eine Frage."
+      ],
+      "grammarHint": "Accusative indefinite article: 'eine'.",
+      "keyGrammarPoint": "Accusative: eine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t42",
+      "tier": "easy",
+      "english": "Is that a question?",
+      "acceptedAnswers": [
+        "Ist das eine Frage?"
+      ],
+      "grammarHint": "Use 'das ist eine Frage' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t43",
+      "tier": "easy",
+      "english": "The answer is good.",
+      "acceptedAnswers": [
+        "Die Antwort ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Antwort' is 'die'.",
+      "keyGrammarPoint": "Article: die Antwort",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-032",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t44",
+      "tier": "easy",
+      "english": "I have a answer.",
+      "acceptedAnswers": [
+        "Ich habe eine Antwort."
+      ],
+      "grammarHint": "Accusative indefinite article: 'eine'.",
+      "keyGrammarPoint": "Accusative: eine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t45",
+      "tier": "easy",
+      "english": "Is that a answer?",
+      "acceptedAnswers": [
+        "Ist das eine Antwort?"
+      ],
+      "grammarHint": "Use 'das ist eine Antwort' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t46",
+      "tier": "easy",
+      "english": "The letter is good.",
+      "acceptedAnswers": [
+        "Der Buchstabe ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Buchstabe' is 'der'.",
+      "keyGrammarPoint": "Article: der Buchstabe",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-033",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t47",
+      "tier": "easy",
+      "english": "I have a letter.",
+      "acceptedAnswers": [
+        "Ich habe einen Buchstabe."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t48",
+      "tier": "easy",
+      "english": "Is that a letter?",
+      "acceptedAnswers": [
+        "Ist das ein Buchstabe?"
+      ],
+      "grammarHint": "Use 'das ist ein Buchstabe' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t49",
+      "tier": "easy",
+      "english": "The example is good.",
+      "acceptedAnswers": [
+        "Das Beispiel ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Beispiel' is 'das'.",
+      "keyGrammarPoint": "Article: das Beispiel",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-036",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t50",
+      "tier": "easy",
+      "english": "I have a example.",
+      "acceptedAnswers": [
+        "Ich habe ein Beispiel."
+      ],
+      "grammarHint": "Accusative indefinite article: 'ein'.",
+      "keyGrammarPoint": "Accusative: ein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t51",
+      "tier": "easy",
+      "english": "Is that a example?",
+      "acceptedAnswers": [
+        "Ist das ein Beispiel?"
+      ],
+      "grammarHint": "Use 'das ist ein Beispiel' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t52",
+      "tier": "easy",
+      "english": "The city is good.",
+      "acceptedAnswers": [
+        "Die Stadt ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Stadt' is 'die'.",
+      "keyGrammarPoint": "Article: die Stadt",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t53",
+      "tier": "easy",
+      "english": "I have a city.",
+      "acceptedAnswers": [
+        "Ich habe eine Stadt."
+      ],
+      "grammarHint": "Accusative indefinite article: 'eine'.",
+      "keyGrammarPoint": "Accusative: eine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t54",
+      "tier": "easy",
+      "english": "Is that a city?",
+      "acceptedAnswers": [
+        "Ist das eine Stadt?"
+      ],
+      "grammarHint": "Use 'das ist eine Stadt' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t55",
+      "tier": "easy",
+      "english": "The village is good.",
+      "acceptedAnswers": [
+        "Das Dorf ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Dorf' is 'das'.",
+      "keyGrammarPoint": "Article: das Dorf",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-039",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t56",
+      "tier": "easy",
+      "english": "I have a village.",
+      "acceptedAnswers": [
+        "Ich habe ein Dorf."
+      ],
+      "grammarHint": "Accusative indefinite article: 'ein'.",
+      "keyGrammarPoint": "Accusative: ein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t57",
+      "tier": "easy",
+      "english": "Is that a village?",
+      "acceptedAnswers": [
+        "Ist das ein Dorf?"
+      ],
+      "grammarHint": "Use 'das ist ein Dorf' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t58",
+      "tier": "easy",
+      "english": "The street is good.",
+      "acceptedAnswers": [
+        "Die Straße ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Straße' is 'die'.",
+      "keyGrammarPoint": "Article: die Straße",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-040",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t59",
+      "tier": "easy",
+      "english": "I have a street.",
+      "acceptedAnswers": [
+        "Ich habe eine Straße."
+      ],
+      "grammarHint": "Accusative indefinite article: 'eine'.",
+      "keyGrammarPoint": "Accusative: eine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t60",
+      "tier": "easy",
+      "english": "Is that a street?",
+      "acceptedAnswers": [
+        "Ist das eine Straße?"
+      ],
+      "grammarHint": "Use 'das ist eine Straße' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t61",
+      "tier": "easy",
+      "english": "The square is good.",
+      "acceptedAnswers": [
+        "Der Platz ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Platz' is 'der'.",
+      "keyGrammarPoint": "Article: der Platz",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-041",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t62",
+      "tier": "easy",
+      "english": "I have a square.",
+      "acceptedAnswers": [
+        "Ich habe einen Platz."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t63",
+      "tier": "easy",
+      "english": "Is that a square?",
+      "acceptedAnswers": [
+        "Ist das ein Platz?"
+      ],
+      "grammarHint": "Use 'das ist ein Platz' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t64",
+      "tier": "easy",
+      "english": "The place is good.",
+      "acceptedAnswers": [
+        "Der Ort ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Ort' is 'der'.",
+      "keyGrammarPoint": "Article: der Ort",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-042",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t65",
+      "tier": "easy",
+      "english": "I have a place.",
+      "acceptedAnswers": [
+        "Ich habe einen Ort."
+      ],
+      "grammarHint": "Accusative indefinite article: 'einen'.",
+      "keyGrammarPoint": "Accusative: einen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-002",
+        "v-a1-c5-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t66",
+      "tier": "easy",
+      "english": "Is that a place?",
+      "acceptedAnswers": [
+        "Ist das ein Ort?"
+      ],
+      "grammarHint": "Use 'das ist ein Ort' (nominative after sein).",
+      "keyGrammarPoint": "Nominative after sein",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c5-001",
+        "v-a1-c5-002",
+        "v-a1-c5-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t67",
+      "tier": "easy",
+      "english": "The plan is good.",
+      "acceptedAnswers": [
+        "Der Plan ist gut."
+      ],
+      "grammarHint": "Nominative article for 'Plan' is 'der'.",
+      "keyGrammarPoint": "Article: der Plan",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a1-c5-043",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t68",
+      "tier": "intermediate",
+      "english": "I have no man.",
+      "acceptedAnswers": [
+        "Ich habe keinen Mann."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-017"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t69",
+      "tier": "intermediate",
+      "english": "My man is known.",
+      "acceptedAnswers": [
+        "Mein Mann ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-017",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t70",
+      "tier": "intermediate",
+      "english": "Your man is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Mann ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-017",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t71",
+      "tier": "intermediate",
+      "english": "I have no woman.",
+      "acceptedAnswers": [
+        "Ich habe keine Frau."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keine in accusative).",
+      "keyGrammarPoint": "Negation: keine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-018"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t72",
+      "tier": "intermediate",
+      "english": "My woman is known.",
+      "acceptedAnswers": [
+        "Meine Frau ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-018",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t73",
+      "tier": "intermediate",
+      "english": "Your woman is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Deine Frau ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-018",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t74",
+      "tier": "intermediate",
+      "english": "I have no child.",
+      "acceptedAnswers": [
+        "Ich habe kein Kind."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (kein in accusative).",
+      "keyGrammarPoint": "Negation: kein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-019"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t75",
+      "tier": "intermediate",
+      "english": "My child is known.",
+      "acceptedAnswers": [
+        "Mein Kind ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-019",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t76",
+      "tier": "intermediate",
+      "english": "Your child is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Kind ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-019",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t77",
+      "tier": "intermediate",
+      "english": "I have no boy.",
+      "acceptedAnswers": [
+        "Ich habe keinen Junge."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-020"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t78",
+      "tier": "intermediate",
+      "english": "My boy is known.",
+      "acceptedAnswers": [
+        "Mein Junge ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-020",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t79",
+      "tier": "intermediate",
+      "english": "Your boy is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Junge ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-020",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t80",
+      "tier": "intermediate",
+      "english": "I have no girl.",
+      "acceptedAnswers": [
+        "Ich habe kein Mädchen."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (kein in accusative).",
+      "keyGrammarPoint": "Negation: kein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-021"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t81",
+      "tier": "intermediate",
+      "english": "My girl is known.",
+      "acceptedAnswers": [
+        "Mein Mädchen ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-021",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t82",
+      "tier": "intermediate",
+      "english": "Your girl is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Mädchen ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-021",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t83",
+      "tier": "intermediate",
+      "english": "I have no person.",
+      "acceptedAnswers": [
+        "Ich habe keinen Mensch."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-022"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t84",
+      "tier": "intermediate",
+      "english": "My person is known.",
+      "acceptedAnswers": [
+        "Mein Mensch ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-022",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t85",
+      "tier": "intermediate",
+      "english": "Your person is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Mensch ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-022",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t86",
+      "tier": "intermediate",
+      "english": "I have no gentleman.",
+      "acceptedAnswers": [
+        "Ich habe keinen Herr."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-024"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t87",
+      "tier": "intermediate",
+      "english": "My gentleman is known.",
+      "acceptedAnswers": [
+        "Mein Herr ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-024",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t88",
+      "tier": "intermediate",
+      "english": "Your gentleman is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Herr ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-024",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t89",
+      "tier": "intermediate",
+      "english": "I have no lady.",
+      "acceptedAnswers": [
+        "Ich habe keine Dame."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keine in accusative).",
+      "keyGrammarPoint": "Negation: keine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-025"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t90",
+      "tier": "intermediate",
+      "english": "My lady is known.",
+      "acceptedAnswers": [
+        "Meine Dame ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-025",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t91",
+      "tier": "intermediate",
+      "english": "Your lady is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Deine Dame ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-025",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t92",
+      "tier": "intermediate",
+      "english": "I have no name.",
+      "acceptedAnswers": [
+        "Ich habe keinen Name."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t93",
+      "tier": "intermediate",
+      "english": "My name is known.",
+      "acceptedAnswers": [
+        "Mein Name ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-026",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t94",
+      "tier": "intermediate",
+      "english": "Your name is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Name ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-026",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t95",
+      "tier": "intermediate",
+      "english": "I have no word.",
+      "acceptedAnswers": [
+        "Ich habe kein Wort."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (kein in accusative).",
+      "keyGrammarPoint": "Negation: kein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-027"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t96",
+      "tier": "intermediate",
+      "english": "My word is known.",
+      "acceptedAnswers": [
+        "Mein Wort ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-027",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t97",
+      "tier": "intermediate",
+      "english": "Your word is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Wort ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-027",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t98",
+      "tier": "intermediate",
+      "english": "I have no sentence.",
+      "acceptedAnswers": [
+        "Ich habe keinen Satz."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-028"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t99",
+      "tier": "intermediate",
+      "english": "My sentence is known.",
+      "acceptedAnswers": [
+        "Mein Satz ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-028",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t100",
+      "tier": "intermediate",
+      "english": "Your sentence is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Satz ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-028",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t101",
+      "tier": "intermediate",
+      "english": "I have no book.",
+      "acceptedAnswers": [
+        "Ich habe kein Buch."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (kein in accusative).",
+      "keyGrammarPoint": "Negation: kein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t102",
+      "tier": "intermediate",
+      "english": "My book is known.",
+      "acceptedAnswers": [
+        "Mein Buch ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t103",
+      "tier": "intermediate",
+      "english": "Your book is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Buch ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t104",
+      "tier": "intermediate",
+      "english": "I have no newspaper.",
+      "acceptedAnswers": [
+        "Ich habe keine Zeitung."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keine in accusative).",
+      "keyGrammarPoint": "Negation: keine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-030"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t105",
+      "tier": "intermediate",
+      "english": "My newspaper is known.",
+      "acceptedAnswers": [
+        "Meine Zeitung ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t106",
+      "tier": "intermediate",
+      "english": "Your newspaper is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Deine Zeitung ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t107",
+      "tier": "intermediate",
+      "english": "I have no question.",
+      "acceptedAnswers": [
+        "Ich habe keine Frage."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keine in accusative).",
+      "keyGrammarPoint": "Negation: keine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t108",
+      "tier": "intermediate",
+      "english": "My question is known.",
+      "acceptedAnswers": [
+        "Meine Frage ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-031",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t109",
+      "tier": "intermediate",
+      "english": "Your question is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Deine Frage ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-031",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t110",
+      "tier": "intermediate",
+      "english": "I have no answer.",
+      "acceptedAnswers": [
+        "Ich habe keine Antwort."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keine in accusative).",
+      "keyGrammarPoint": "Negation: keine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t111",
+      "tier": "intermediate",
+      "english": "My answer is known.",
+      "acceptedAnswers": [
+        "Meine Antwort ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-032",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t112",
+      "tier": "intermediate",
+      "english": "Your answer is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Deine Antwort ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-032",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t113",
+      "tier": "intermediate",
+      "english": "I have no letter.",
+      "acceptedAnswers": [
+        "Ich habe keinen Buchstabe."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-033"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t114",
+      "tier": "intermediate",
+      "english": "My letter is known.",
+      "acceptedAnswers": [
+        "Mein Buchstabe ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-033",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t115",
+      "tier": "intermediate",
+      "english": "Your letter is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Buchstabe ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-033",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t116",
+      "tier": "intermediate",
+      "english": "I have no example.",
+      "acceptedAnswers": [
+        "Ich habe kein Beispiel."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (kein in accusative).",
+      "keyGrammarPoint": "Negation: kein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t117",
+      "tier": "intermediate",
+      "english": "My example is known.",
+      "acceptedAnswers": [
+        "Mein Beispiel ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-036",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t118",
+      "tier": "intermediate",
+      "english": "Your example is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Beispiel ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-036",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t119",
+      "tier": "intermediate",
+      "english": "I have no city.",
+      "acceptedAnswers": [
+        "Ich habe keine Stadt."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keine in accusative).",
+      "keyGrammarPoint": "Negation: keine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-038"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t120",
+      "tier": "intermediate",
+      "english": "My city is known.",
+      "acceptedAnswers": [
+        "Meine Stadt ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t121",
+      "tier": "intermediate",
+      "english": "Your city is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Deine Stadt ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t122",
+      "tier": "intermediate",
+      "english": "I have no village.",
+      "acceptedAnswers": [
+        "Ich habe kein Dorf."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (kein in accusative).",
+      "keyGrammarPoint": "Negation: kein",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-039"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t123",
+      "tier": "intermediate",
+      "english": "My village is known.",
+      "acceptedAnswers": [
+        "Mein Dorf ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-039",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t124",
+      "tier": "intermediate",
+      "english": "Your village is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Dorf ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-039",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t125",
+      "tier": "intermediate",
+      "english": "I have no street.",
+      "acceptedAnswers": [
+        "Ich habe keine Straße."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keine in accusative).",
+      "keyGrammarPoint": "Negation: keine",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-040"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t126",
+      "tier": "intermediate",
+      "english": "My street is known.",
+      "acceptedAnswers": [
+        "Meine Straße ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-040",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t127",
+      "tier": "intermediate",
+      "english": "Your street is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Deine Straße ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-040",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t128",
+      "tier": "intermediate",
+      "english": "I have no square.",
+      "acceptedAnswers": [
+        "Ich habe keinen Platz."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-041"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t129",
+      "tier": "intermediate",
+      "english": "My square is known.",
+      "acceptedAnswers": [
+        "Mein Platz ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-041",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t130",
+      "tier": "intermediate",
+      "english": "Your square is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Platz ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-041",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t131",
+      "tier": "intermediate",
+      "english": "I have no place.",
+      "acceptedAnswers": [
+        "Ich habe keinen Ort."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-042"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t132",
+      "tier": "intermediate",
+      "english": "My place is known.",
+      "acceptedAnswers": [
+        "Mein Ort ist bekannt."
+      ],
+      "grammarHint": "Possessive 'mein' adds '-e' for feminine nouns.",
+      "keyGrammarPoint": "Possessive: mein/meine",
+      "requiredVocabIds": [
+        "v-a1-c5-007",
+        "v-a1-c5-042",
+        "v-a1-c1-037",
+        "v-a1-c2-045"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t133",
+      "tier": "intermediate",
+      "english": "Your place is good. (sg. inf.)",
+      "acceptedAnswers": [
+        "Dein Ort ist gut."
+      ],
+      "grammarHint": "Possessive 'dein/deine'.",
+      "keyGrammarPoint": "Possessive: dein/deine",
+      "requiredVocabIds": [
+        "v-a1-c5-008",
+        "v-a1-c5-042",
+        "v-a1-c1-037",
+        "v-a1-c1-031"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t134",
+      "tier": "intermediate",
+      "english": "I have no plan.",
+      "acceptedAnswers": [
+        "Ich habe keinen Plan."
+      ],
+      "grammarHint": "Negate nouns with 'kein' (keinen in accusative).",
+      "keyGrammarPoint": "Negation: keinen",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-038",
+        "v-a1-c5-003",
+        "v-a1-c5-043"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t135",
+      "tier": "hard",
+      "english": "Which name is right?",
+      "acceptedAnswers": [
+        "Welcher Name ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
+      "keyGrammarPoint": "Question: Welcher",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-026",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t136",
+      "tier": "hard",
+      "english": "Our name is valid, your name is not.",
+      "acceptedAnswers": [
+        "Unser Name ist gültig, euer Name nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-026",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t137",
+      "tier": "hard",
+      "english": "I do not know this name.",
+      "acceptedAnswers": [
+        "Ich kenne diesen Name nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-026",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t138",
+      "tier": "hard",
+      "english": "Both names are not open.",
+      "acceptedAnswers": [
+        "Beide Namen sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-026",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t139",
+      "tier": "hard",
+      "english": "Which word is right?",
+      "acceptedAnswers": [
+        "Welches Wort ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welches' matches gender 'das'.",
+      "keyGrammarPoint": "Question: Welches",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-027",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t140",
+      "tier": "hard",
+      "english": "Our word is valid, your word is not.",
+      "acceptedAnswers": [
+        "Unser Wort ist gültig, euer Wort nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-027",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t141",
+      "tier": "hard",
+      "english": "I do not know this word.",
+      "acceptedAnswers": [
+        "Ich kenne dieses Wort nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-027",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t142",
+      "tier": "hard",
+      "english": "Both words are not open.",
+      "acceptedAnswers": [
+        "Beide Wörter sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-027",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t143",
+      "tier": "hard",
+      "english": "Which sentence is right?",
+      "acceptedAnswers": [
+        "Welcher Satz ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
+      "keyGrammarPoint": "Question: Welcher",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-028",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t144",
+      "tier": "hard",
+      "english": "Our sentence is valid, your sentence is not.",
+      "acceptedAnswers": [
+        "Unser Satz ist gültig, euer Satz nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-028",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t145",
+      "tier": "hard",
+      "english": "I do not know this sentence.",
+      "acceptedAnswers": [
+        "Ich kenne diesen Satz nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-028",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t146",
+      "tier": "hard",
+      "english": "Both sentences are not open.",
+      "acceptedAnswers": [
+        "Beide Sätze sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-028",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t147",
+      "tier": "hard",
+      "english": "Which book is right?",
+      "acceptedAnswers": [
+        "Welches Buch ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welches' matches gender 'das'.",
+      "keyGrammarPoint": "Question: Welches",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t148",
+      "tier": "hard",
+      "english": "Our book is valid, your book is not.",
+      "acceptedAnswers": [
+        "Unser Buch ist gültig, euer Buch nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t149",
+      "tier": "hard",
+      "english": "I do not know this book.",
+      "acceptedAnswers": [
+        "Ich kenne dieses Buch nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-029",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t150",
+      "tier": "hard",
+      "english": "Both books are not open.",
+      "acceptedAnswers": [
+        "Beide Bücher sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-029",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t151",
+      "tier": "hard",
+      "english": "Which newspaper is right?",
+      "acceptedAnswers": [
+        "Welche Zeitung ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welche' matches gender 'die'.",
+      "keyGrammarPoint": "Question: Welche",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t152",
+      "tier": "hard",
+      "english": "Our newspaper is valid, your newspaper is not.",
+      "acceptedAnswers": [
+        "Unsere Zeitung ist gültig, eure Zeitung nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t153",
+      "tier": "hard",
+      "english": "I do not know this newspaper.",
+      "acceptedAnswers": [
+        "Ich kenne diese Zeitung nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-030",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t154",
+      "tier": "hard",
+      "english": "Both newspapers are not open.",
+      "acceptedAnswers": [
+        "Beide Zeitungen sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-030",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t155",
+      "tier": "hard",
+      "english": "Which question is right?",
+      "acceptedAnswers": [
+        "Welche Frage ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welche' matches gender 'die'.",
+      "keyGrammarPoint": "Question: Welche",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-031",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t156",
+      "tier": "hard",
+      "english": "Our question is valid, your question is not.",
+      "acceptedAnswers": [
+        "Unsere Frage ist gültig, eure Frage nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-031",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t157",
+      "tier": "hard",
+      "english": "I do not know this question.",
+      "acceptedAnswers": [
+        "Ich kenne diese Frage nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-031",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t158",
+      "tier": "hard",
+      "english": "Both questions are not open.",
+      "acceptedAnswers": [
+        "Beide Fragen sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-031",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t159",
+      "tier": "hard",
+      "english": "Which answer is right?",
+      "acceptedAnswers": [
+        "Welche Antwort ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welche' matches gender 'die'.",
+      "keyGrammarPoint": "Question: Welche",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-032",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t160",
+      "tier": "hard",
+      "english": "Our answer is valid, your answer is not.",
+      "acceptedAnswers": [
+        "Unsere Antwort ist gültig, eure Antwort nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-032",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t161",
+      "tier": "hard",
+      "english": "I do not know this answer.",
+      "acceptedAnswers": [
+        "Ich kenne diese Antwort nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-032",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t162",
+      "tier": "hard",
+      "english": "Both answers are not open.",
+      "acceptedAnswers": [
+        "Beide Antworten sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-032",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t163",
+      "tier": "hard",
+      "english": "Which letter is right?",
+      "acceptedAnswers": [
+        "Welcher Buchstabe ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
+      "keyGrammarPoint": "Question: Welcher",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-033",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t164",
+      "tier": "hard",
+      "english": "Our letter is valid, your letter is not.",
+      "acceptedAnswers": [
+        "Unser Buchstabe ist gültig, euer Buchstabe nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-033",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t165",
+      "tier": "hard",
+      "english": "I do not know this letter.",
+      "acceptedAnswers": [
+        "Ich kenne diesen Buchstabe nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-033",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t166",
+      "tier": "hard",
+      "english": "Both letters are not open.",
+      "acceptedAnswers": [
+        "Beide Buchstaben sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-033",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t167",
+      "tier": "hard",
+      "english": "Which example is right?",
+      "acceptedAnswers": [
+        "Welches Beispiel ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welches' matches gender 'das'.",
+      "keyGrammarPoint": "Question: Welches",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-036",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t168",
+      "tier": "hard",
+      "english": "Our example is valid, your example is not.",
+      "acceptedAnswers": [
+        "Unser Beispiel ist gültig, euer Beispiel nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-036",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t169",
+      "tier": "hard",
+      "english": "I do not know this example.",
+      "acceptedAnswers": [
+        "Ich kenne dieses Beispiel nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-036",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t170",
+      "tier": "hard",
+      "english": "Both examples are not open.",
+      "acceptedAnswers": [
+        "Beide Beispiele sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-035",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t171",
+      "tier": "hard",
+      "english": "Which city is right?",
+      "acceptedAnswers": [
+        "Welche Stadt ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welche' matches gender 'die'.",
+      "keyGrammarPoint": "Question: Welche",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t172",
+      "tier": "hard",
+      "english": "Our city is valid, your city is not.",
+      "acceptedAnswers": [
+        "Unsere Stadt ist gültig, eure Stadt nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t173",
+      "tier": "hard",
+      "english": "I do not know this city.",
+      "acceptedAnswers": [
+        "Ich kenne diese Stadt nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-038",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t174",
+      "tier": "hard",
+      "english": "Both cities are not open.",
+      "acceptedAnswers": [
+        "Beide Städte sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-038",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t175",
+      "tier": "hard",
+      "english": "Which village is right?",
+      "acceptedAnswers": [
+        "Welches Dorf ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welches' matches gender 'das'.",
+      "keyGrammarPoint": "Question: Welches",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-039",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t176",
+      "tier": "hard",
+      "english": "Our village is valid, your village is not.",
+      "acceptedAnswers": [
+        "Unser Dorf ist gültig, euer Dorf nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-039",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t177",
+      "tier": "hard",
+      "english": "I do not know this village.",
+      "acceptedAnswers": [
+        "Ich kenne dieses Dorf nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-039",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t178",
+      "tier": "hard",
+      "english": "Both villages are not open.",
+      "acceptedAnswers": [
+        "Beide Dörfer sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-039",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t179",
+      "tier": "hard",
+      "english": "Which street is right?",
+      "acceptedAnswers": [
+        "Welche Straße ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welche' matches gender 'die'.",
+      "keyGrammarPoint": "Question: Welche",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-040",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t180",
+      "tier": "hard",
+      "english": "Our street is valid, your street is not.",
+      "acceptedAnswers": [
+        "Unsere Straße ist gültig, eure Straße nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-040",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t181",
+      "tier": "hard",
+      "english": "I do not know this street.",
+      "acceptedAnswers": [
+        "Ich kenne diese Straße nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-040",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t182",
+      "tier": "hard",
+      "english": "Both streets are not open.",
+      "acceptedAnswers": [
+        "Beide Straßen sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-040",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t183",
+      "tier": "hard",
+      "english": "Which square is right?",
+      "acceptedAnswers": [
+        "Welcher Platz ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
+      "keyGrammarPoint": "Question: Welcher",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-041",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t184",
+      "tier": "hard",
+      "english": "Our square is valid, your square is not.",
+      "acceptedAnswers": [
+        "Unser Platz ist gültig, euer Platz nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-041",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t185",
+      "tier": "hard",
+      "english": "I do not know this square.",
+      "acceptedAnswers": [
+        "Ich kenne diesen Platz nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-041",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t186",
+      "tier": "hard",
+      "english": "Both squares are not open.",
+      "acceptedAnswers": [
+        "Beide Plätze sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-041",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t187",
+      "tier": "hard",
+      "english": "Which place is right?",
+      "acceptedAnswers": [
+        "Welcher Ort ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
+      "keyGrammarPoint": "Question: Welcher",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-042",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t188",
+      "tier": "hard",
+      "english": "Our place is valid, your place is not.",
+      "acceptedAnswers": [
+        "Unser Ort ist gültig, euer Ort nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-042",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t189",
+      "tier": "hard",
+      "english": "I do not know this place.",
+      "acceptedAnswers": [
+        "Ich kenne diesen Ort nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-042",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t190",
+      "tier": "hard",
+      "english": "Both places are not open.",
+      "acceptedAnswers": [
+        "Beide Orte sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-042",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t191",
+      "tier": "hard",
+      "english": "Which plan is right?",
+      "acceptedAnswers": [
+        "Welcher Plan ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
+      "keyGrammarPoint": "Question: Welcher",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-043",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t192",
+      "tier": "hard",
+      "english": "Our plan is valid, your plan is not.",
+      "acceptedAnswers": [
+        "Unser Plan ist gültig, euer Plan nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-043",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t193",
+      "tier": "hard",
+      "english": "I do not know this plan.",
+      "acceptedAnswers": [
+        "Ich kenne diesen Plan nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-043",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t194",
+      "tier": "hard",
+      "english": "Both plans are not open.",
+      "acceptedAnswers": [
+        "Beide Pläne sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-043",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t195",
+      "tier": "hard",
+      "english": "Which sight is right?",
+      "acceptedAnswers": [
+        "Welche Sehenswürdigkeit ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welche' matches gender 'die'.",
+      "keyGrammarPoint": "Question: Welche",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c5-044",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t196",
+      "tier": "hard",
+      "english": "Our sight is valid, your sight is not.",
+      "acceptedAnswers": [
+        "Unsere Sehenswürdigkeit ist gültig, eure Sehenswürdigkeit nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c5-044",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t197",
+      "tier": "hard",
+      "english": "I do not know this sight.",
+      "acceptedAnswers": [
+        "Ich kenne diese Sehenswürdigkeit nicht."
+      ],
+      "grammarHint": "Negate a definite noun phrase with 'nicht' after the object.",
+      "keyGrammarPoint": "nicht with definite noun",
+      "requiredVocabIds": [
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c5-011",
+        "v-a1-c5-044",
+        "v-a1-c5-004"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t198",
+      "tier": "hard",
+      "english": "Both sights are not open.",
+      "acceptedAnswers": [
+        "Beide Sehenswürdigkeiten sind nicht geöffnet."
+      ],
+      "grammarHint": "'beide' + plural noun + 'sind nicht geöffnet'.",
+      "keyGrammarPoint": "beide + plural + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-015",
+        "v-a1-c5-044",
+        "v-a1-c1-037",
+        "v-a1-c5-004",
+        "v-a1-c3-032"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t199",
+      "tier": "hard",
+      "english": "Which problem is right?",
+      "acceptedAnswers": [
+        "Welches Problem ist richtig?"
+      ],
+      "grammarHint": "Question article 'Welches' matches gender 'das'.",
+      "keyGrammarPoint": "Question: Welches",
+      "requiredVocabIds": [
+        "v-a1-c5-016",
+        "v-a1-c2-031",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    },
+    {
+      "id": "a1-c5-t200",
+      "tier": "hard",
+      "english": "Our problem is valid, your problem is not.",
+      "acceptedAnswers": [
+        "Unser Problem ist gültig, euer Problem nicht."
+      ],
+      "grammarHint": "Possessive 'unser/euer' + ellipsis negation 'nicht'.",
+      "keyGrammarPoint": "unser vs euer + nicht",
+      "requiredVocabIds": [
+        "v-a1-c5-009",
+        "v-a1-c2-031",
+        "v-a1-c1-037",
+        "v-a1-c2-040",
+        "v-a1-c5-010"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c5"
+      ]
+    }
+  ]
+}

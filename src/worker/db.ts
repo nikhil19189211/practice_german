@@ -3,18 +3,23 @@ import {
   buildProgressMap,
   computeUnlockedBadgeIds,
   getUnlockBlockerMessage,
+  isFirstConceptOfAnyLevel,
+  isMasteryQueueModule,
 } from "../shared/progression.ts";
 import {
   PASS_THRESHOLD,
   type AchievementBadge,
   type CefrLevel,
-  type DifficultyTier,
+  type LearnedVocabRecord,
   type MissedItemInput,
+  type ModuleStage,
   type ModuleType,
   type ProgressRecord,
   type SubmitOutcome,
+  type UnitQueueState,
   type UserProfile,
   type UserProgressSnapshot,
+  type VocabMode,
   type WeakItemRecord,
 } from "../shared/types.ts";
 
@@ -36,7 +41,7 @@ interface ProgressRow {
   level: CefrLevel;
   topic_id: string;
   module_type: ModuleType;
-  tier: DifficultyTier;
+  tier: ModuleStage;
   best_score: number;
   passed: number;
   attempts: number;
@@ -58,6 +63,26 @@ interface WeakItemRow {
 interface AchievementRow {
   badge_id: string;
   unlocked_at: string;
+}
+
+interface LearnedVocabRow {
+  vocab_id: string;
+  unit_id: string;
+  level: CefrLevel;
+  passive_learned: number;
+  active_learned: number;
+  updated_at: string;
+}
+
+interface QueueStateRow {
+  unit_id: string;
+  module_type: ModuleType;
+  stage: ModuleStage;
+  mastered_ids_json: string;
+  total_count: number;
+  first_try_correct_count: number;
+  attempts_count: number;
+  updated_at: string;
 }
 
 function getUtcDateString(date = new Date()): string {
@@ -131,7 +156,7 @@ export async function getUserSnapshot(
 
   if (!userRow) return null;
 
-  const [progressRes, weakRes, badgeRes] = await Promise.all([
+  const [progressRes, weakRes, badgeRes, learnedRes, queueRes] = await Promise.all([
     db
       .prepare(
         `SELECT level, topic_id, module_type, tier, best_score, passed, attempts, updated_at
@@ -151,6 +176,20 @@ export async function getUserSnapshot(
       .prepare(`SELECT badge_id, unlocked_at FROM achievements WHERE user_id = ?`)
       .bind(userId)
       .all<AchievementRow>(),
+    db
+      .prepare(
+        `SELECT vocab_id, unit_id, level, passive_learned, active_learned, updated_at
+         FROM learned_vocab WHERE user_id = ?`
+      )
+      .bind(userId)
+      .all<LearnedVocabRow>(),
+    db
+      .prepare(
+        `SELECT unit_id, module_type, stage, mastered_ids_json, total_count, first_try_correct_count, attempts_count, updated_at
+         FROM unit_queue_state WHERE user_id = ?`
+      )
+      .bind(userId)
+      .all<QueueStateRow>(),
   ]);
 
   const progress: ProgressRecord[] = progressRes.results.map((r) => ({
@@ -176,6 +215,35 @@ export async function getUserSnapshot(
     lastMissedAt: r.last_missed_at,
   }));
 
+  const learnedVocab: LearnedVocabRecord[] = learnedRes.results.map((r) => ({
+    vocabId: r.vocab_id,
+    unitId: r.unit_id,
+    level: r.level,
+    passiveLearned: r.passive_learned === 1,
+    activeLearned: r.active_learned === 1,
+    updatedAt: r.updated_at,
+  }));
+
+  const queueStates: UnitQueueState[] = queueRes.results.map((r) => {
+    let masteredIds: string[] = [];
+    try {
+      const parsed = JSON.parse(r.mastered_ids_json);
+      if (Array.isArray(parsed)) masteredIds = parsed.filter((x) => typeof x === "string");
+    } catch {
+      masteredIds = [];
+    }
+    return {
+      unitId: r.unit_id,
+      moduleType: r.module_type,
+      stage: r.stage,
+      masteredIds,
+      totalCount: r.total_count,
+      firstTryCorrectCount: r.first_try_correct_count,
+      attemptsCount: r.attempts_count,
+      updatedAt: r.updated_at,
+    };
+  });
+
   const earnedMap = new Map(badgeRes.results.map((b) => [b.badge_id, b.unlocked_at]));
   const achievements: AchievementBadge[] = ACHIEVEMENT_CATALOG.map((badge) => ({
     ...badge,
@@ -187,7 +255,76 @@ export async function getUserSnapshot(
     progress,
     weakItems,
     achievements,
+    learnedVocab,
+    queueStates,
   };
+}
+
+export async function recordVocabWordMastery(
+  db: D1Database,
+  params: {
+    userId: string;
+    vocabIds: string[];
+    unitId: string;
+    level: CefrLevel;
+    mode: VocabMode;
+  }
+): Promise<void> {
+  if (params.vocabIds.length === 0) return;
+  const isPassive = params.mode === "passive" ? 1 : 0;
+  const isActive = params.mode === "active" ? 1 : 0;
+
+  const stmts = params.vocabIds.slice(0, 200).map((vocabId) =>
+    db
+      .prepare(
+        `INSERT INTO learned_vocab (user_id, vocab_id, unit_id, level, passive_learned, active_learned, updated_at)
+         VALUES (?, ?, ?, ?, ?, ?, strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+         ON CONFLICT (user_id, vocab_id) DO UPDATE SET
+           passive_learned = MAX(learned_vocab.passive_learned, excluded.passive_learned),
+           active_learned = MAX(learned_vocab.active_learned, excluded.active_learned),
+           updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now')`
+      )
+      .bind(params.userId, vocabId, params.unitId, params.level, isPassive, isActive)
+  );
+
+  await db.batch(stmts);
+}
+
+export async function saveUnitQueueState(
+  db: D1Database,
+  params: {
+    userId: string;
+    unitId: string;
+    moduleType: ModuleType;
+    stage: ModuleStage;
+    masteredIds: string[];
+    totalCount: number;
+    firstTryCorrectCount: number;
+    attemptsCount: number;
+  }
+): Promise<void> {
+  await db
+    .prepare(
+      `INSERT INTO unit_queue_state (user_id, unit_id, module_type, stage, mastered_ids_json, total_count, first_try_correct_count, attempts_count, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+       ON CONFLICT (user_id, unit_id, module_type, stage) DO UPDATE SET
+         mastered_ids_json = excluded.mastered_ids_json,
+         total_count = excluded.total_count,
+         first_try_correct_count = excluded.first_try_correct_count,
+         attempts_count = excluded.attempts_count,
+         updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now')`
+    )
+    .bind(
+      params.userId,
+      params.unitId,
+      params.moduleType,
+      params.stage,
+      JSON.stringify(params.masteredIds),
+      params.totalCount,
+      params.firstTryCorrectCount,
+      params.attemptsCount
+    )
+    .run();
 }
 
 export async function recordModuleSubmission(
@@ -197,9 +334,10 @@ export async function recordModuleSubmission(
     level: CefrLevel;
     topicId: string;
     moduleType: ModuleType;
-    tier: DifficultyTier;
+    tier: ModuleStage;
     score: number;
     missedItems: MissedItemInput[];
+    masteredVocabIds?: string[];
   }
 ): Promise<{ ok: true; data: SubmitOutcome } | { ok: false; status: number; error: string }> {
   const existing = await getUserSnapshot(db, params.userId);
@@ -210,7 +348,6 @@ export async function recordModuleSubmission(
   const clampedScore = Math.max(0, Math.min(100, Math.round(params.score)));
   const progressMap = buildProgressMap(existing.progress);
 
-  // Enforce strict step-by-step progression server-side
   const blocker = getUnlockBlockerMessage(
     progressMap,
     params.level,
@@ -222,19 +359,20 @@ export async function recordModuleSubmission(
     return { ok: false, status: 403, error: blocker };
   }
 
-  const passed = clampedScore >= PASS_THRESHOLD;
+  // Mastery queues (vocab & sentence translation) pass when the entire queue is completed
+  const passed = isMasteryQueueModule(params.moduleType)
+    ? true
+    : clampedScore >= PASS_THRESHOLD;
   const existingRec = progressMap.get(
     `${params.level}:${params.topicId}:${params.moduleType}:${params.tier}`
   );
   const wasAlreadyPassed = Boolean(existingRec?.passed);
 
-  // Compute XP reward
   let xpEarned = passed ? (wasAlreadyPassed ? 15 : 50) : 10;
   if (passed && clampedScore === 100 && !wasAlreadyPassed) {
     xpEarned += 20;
   }
 
-  // Compute streak & daily XP
   const today = getUtcDateString();
   const yesterday = getPreviousUtcDateString();
   const prevDate = existing.user.lastActiveDate;
@@ -283,7 +421,7 @@ export async function recordModuleSubmission(
       .bind(xpEarned, nextStreak, nextLongest, nextDailyXp, today, params.userId),
   ];
 
-  for (const item of params.missedItems.slice(0, 20)) {
+  for (const item of params.missedItems.slice(0, 40)) {
     statements.push(
       db
         .prepare(
@@ -310,7 +448,21 @@ export async function recordModuleSubmission(
 
   await db.batch(statements);
 
-  // Re-fetch and compute newly earned badges
+  if (
+    params.moduleType === "vocab" &&
+    (params.tier === "passive" || params.tier === "active") &&
+    Array.isArray(params.masteredVocabIds) &&
+    params.masteredVocabIds.length > 0
+  ) {
+    await recordVocabWordMastery(db, {
+      userId: params.userId,
+      vocabIds: params.masteredVocabIds,
+      unitId: params.topicId,
+      level: params.level,
+      mode: params.tier,
+    });
+  }
+
   const updated = await getUserSnapshot(db, params.userId);
   if (!updated) {
     return { ok: false, status: 500, error: "Failed to load updated progress." };
@@ -373,9 +525,8 @@ export async function importGuestTopicOneProgress(
   userId: string,
   guestRecords: ProgressRecord[]
 ): Promise<void> {
-  // Only import valid A1 Topic 1 records in strict sequential order to keep server integrity
   const validGuest = guestRecords.filter(
-    (r) => r.level === "A1" && r.topicId === "a1-01" && r.bestScore >= 0 && r.bestScore <= 100
+    (r) => isFirstConceptOfAnyLevel(r.topicId) && r.bestScore >= 0 && r.bestScore <= 100
   );
   if (validGuest.length === 0) return;
 

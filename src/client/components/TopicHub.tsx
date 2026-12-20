@@ -12,21 +12,23 @@ import {
   ShieldAlert,
   Volume2,
 } from "lucide-react";
+import { getTopicById } from "../../shared/curriculumManifest.ts";
 import {
   buildProgressMap,
+  getStagesForModule,
   getUnlockBlockerMessage,
   isModuleCompleted,
   isModuleUnlocked,
   isTierPassed,
   isTierUnlocked,
   MODULE_LABELS,
-  TIER_LABELS,
+  STAGE_LABELS,
 } from "../../shared/progression.ts";
 import {
   MODULE_ORDER,
   PASS_THRESHOLD,
-  TIER_ORDER,
-  type DifficultyTier,
+  type LearnedVocabRecord,
+  type ModuleStage,
   type ModuleType,
   type ProgressRecord,
   type TopicContent,
@@ -36,8 +38,9 @@ import { speakGermanText } from "../utils/speech.ts";
 interface TopicHubProps {
   topic: TopicContent;
   progress: ProgressRecord[];
+  learnedVocab: LearnedVocabRecord[];
   onBack: () => void;
-  onStartModule: (moduleType: ModuleType, tier: DifficultyTier) => void;
+  onStartModule: (moduleType: ModuleType, stage: ModuleStage) => void;
 }
 
 const MODULE_ICONS: Record<ModuleType, typeof BookOpen> = {
@@ -62,19 +65,34 @@ function getArticleBadgeClass(article: string): string {
   }
 }
 
-export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubProps) {
+export function TopicHub({
+  topic,
+  progress,
+  learnedVocab,
+  onBack,
+  onStartModule,
+}: TopicHubProps) {
   const [tab, setTab] = useState<"pipeline" | "deck">("pipeline");
   const [blockerAlert, setBlockerAlert] = useState<string | null>(null);
   const progressMap = buildProgressMap(progress);
+  const manifestUnit = getTopicById(topic.id);
+  const unitModules: readonly ModuleType[] = manifestUnit?.modules ?? MODULE_ORDER;
+  const learnedMap = new Map(learnedVocab.map((v) => [v.vocabId, v]));
 
-  const handleTierClick = (mod: ModuleType, tier: DifficultyTier) => {
-    const blocker = getUnlockBlockerMessage(progressMap, topic.level, topic.id, mod, tier);
+  const handleStageClick = (mod: ModuleType, stage: ModuleStage) => {
+    const blocker = getUnlockBlockerMessage(
+      progressMap,
+      topic.level,
+      topic.id,
+      mod,
+      stage
+    );
     if (blocker) {
       setBlockerAlert(blocker);
       return;
     }
     setBlockerAlert(null);
-    onStartModule(mod, tier);
+    onStartModule(mod, stage);
   };
 
   return (
@@ -99,29 +117,33 @@ export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubPro
                 : "text-slate-600 dark:text-slate-400"
             }`}
           >
-            6-Step Practice Pipeline
+            {unitModules.length}-Step Practice Pipeline
           </button>
-          <button
-            type="button"
-            onClick={() => setTab("deck")}
-            className={`rounded-lg px-4 py-1.5 text-xs font-semibold transition ${
-              tab === "deck"
-                ? "bg-white text-slate-900 shadow-xs dark:bg-slate-900 dark:text-white"
-                : "text-slate-600 dark:text-slate-400"
-            }`}
-          >
-            Wortschatz Reference ({topic.vocab.length} Words)
-          </button>
+          {topic.vocab.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setTab("deck")}
+              className={`rounded-lg px-4 py-1.5 text-xs font-semibold transition ${
+                tab === "deck"
+                  ? "bg-white text-slate-900 shadow-xs dark:bg-slate-900 dark:text-white"
+                  : "text-slate-600 dark:text-slate-400"
+              }`}
+            >
+              Wortschatz Reference ({topic.vocab.length} Words)
+            </button>
+          )}
         </div>
       </div>
 
       <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center gap-2">
           <span className="rounded-lg bg-indigo-600 px-2.5 py-0.5 font-mono text-xs font-bold text-white">
-            {topic.level} • Topic {topic.order}
+            {topic.level} • {topic.kind === "concept" ? "CONCEPT" : topic.kind === "capstone" ? "CAPSTONE" : "TOPIC"} {topic.order}
           </span>
           <span className="rounded-lg bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
-            Pass Threshold: ≥ {PASS_THRESHOLD}% per tier
+            {topic.kind === "concept"
+              ? "2 Core Modules: Vocab (Passive/Active) + 200 Translations"
+              : `Pass Threshold: ≥ ${PASS_THRESHOLD}% on Reading/Listening/Writing/Speaking`}
           </span>
         </div>
         <h1 className="mt-2 text-2xl font-bold text-slate-900 dark:text-white">
@@ -154,10 +176,11 @@ export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubPro
 
       {tab === "pipeline" ? (
         <div className="space-y-4">
-          {MODULE_ORDER.map((mod, idx) => {
+          {unitModules.map((mod, idx) => {
             const Icon = MODULE_ICONS[mod];
             const modUnlocked = isModuleUnlocked(progressMap, topic.level, topic.id, mod);
             const modDone = isModuleCompleted(progressMap, topic.level, topic.id, mod);
+            const stages = getStagesForModule(mod);
 
             return (
               <div
@@ -190,8 +213,18 @@ export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubPro
                       )}
                     </div>
                     <div>
-                      <div className="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                        Step {idx + 1} of 6
+                      <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                        <span>Step {idx + 1} of {unitModules.length}</span>
+                        {(mod === "vocab" || mod === "translation") && modUnlocked && !modDone && (
+                          <span className="rounded bg-emerald-100 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">
+                            OPEN BY DEFAULT
+                          </span>
+                        )}
+                        {mod !== "vocab" && mod !== "translation" && !modUnlocked && (
+                          <span className="rounded bg-slate-200 px-1.5 py-0.5 text-[10px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-400">
+                            Unlocks after Vocab + Translation
+                          </span>
+                        )}
                       </div>
                       <h2 className="text-lg font-bold text-slate-900 dark:text-white">
                         {MODULE_LABELS[mod].de}{" "}
@@ -202,20 +235,38 @@ export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubPro
                     </div>
                   </div>
 
-                  <div className="grid grid-cols-3 gap-2 sm:w-auto">
-                    {TIER_ORDER.map((tier) => {
-                      const unlocked = isTierUnlocked(progressMap, topic.level, topic.id, mod, tier);
-                      const passed = isTierPassed(progressMap, topic.level, topic.id, mod, tier);
+                  <div
+                    className={`grid gap-2 sm:w-auto ${
+                      stages.length === 2 ? "grid-cols-2" : "grid-cols-3"
+                    }`}
+                  >
+                    {stages.map((stage) => {
+                      const unlocked = isTierUnlocked(
+                        progressMap,
+                        topic.level,
+                        topic.id,
+                        mod,
+                        stage
+                      );
+                      const passed = isTierPassed(
+                        progressMap,
+                        topic.level,
+                        topic.id,
+                        mod,
+                        stage
+                      );
                       const rec = progress.find(
                         (p) =>
-                          p.topicId === topic.id && p.moduleType === mod && p.tier === tier
+                          p.topicId === topic.id &&
+                          p.moduleType === mod &&
+                          p.tier === stage
                       );
 
                       return (
                         <button
-                          key={tier}
+                          key={stage}
                           type="button"
-                          onClick={() => handleTierClick(mod, tier)}
+                          onClick={() => handleStageClick(mod, stage)}
                           className={`flex flex-col items-center justify-center rounded-xl border px-3 py-2 text-center transition ${
                             passed
                               ? "border-emerald-300 bg-emerald-50 text-emerald-900 hover:bg-emerald-100 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200"
@@ -232,10 +283,10 @@ export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubPro
                             ) : (
                               <Lock className="h-3 w-3" />
                             )}
-                            <span>{TIER_LABELS[tier].en}</span>
+                            <span>{STAGE_LABELS[stage].en}</span>
                           </div>
                           <span className="mt-0.5 font-mono text-[10px]">
-                            {rec ? `Best ${rec.bestScore}%` : TIER_LABELS[tier].de}
+                            {rec ? `Best ${rec.bestScore}%` : STAGE_LABELS[stage].de}
                           </span>
                         </button>
                       );
@@ -247,7 +298,6 @@ export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubPro
           })}
         </div>
       ) : (
-        /* german.net-inspired Study Reference Deck */
         <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs dark:border-slate-800 dark:bg-slate-900">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-4 dark:border-slate-800">
             <div>
@@ -257,64 +307,79 @@ export function TopicHub({ topic, progress, onBack, onStartModule }: TopicHubPro
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 Color-coded genders (<span className="font-semibold text-sky-600">der</span>,{" "}
                 <span className="font-semibold text-rose-600">die</span>,{" "}
-                <span className="font-semibold text-emerald-600">das</span>), plural forms, and spoken German pronunciation.
+                <span className="font-semibold text-emerald-600">das</span>), plural forms, and learned status.
               </p>
             </div>
           </div>
           <div className="divide-y divide-slate-100 dark:divide-slate-800">
-            {topic.vocab.map((entry) => (
-              <div
-                key={entry.id}
-                className="flex flex-col justify-between gap-3 px-5 py-4 sm:flex-row sm:items-center"
-              >
-                <div className="space-y-1">
-                  <div className="flex flex-wrap items-center gap-2">
-                    {entry.article && (
-                      <span
-                        className={`rounded-md border px-2 py-0.5 font-mono text-xs font-bold ${getArticleBadgeClass(
-                          entry.article
-                        )}`}
-                      >
-                        {entry.article}
-                      </span>
-                    )}
-                    <span className="text-base font-bold text-slate-900 dark:text-white">
-                      {entry.word}
-                    </span>
-                    {entry.plural && (
-                      <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
-                        (Pl: {entry.plural})
-                      </span>
-                    )}
-                    <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-                      {entry.partOfSpeech}
-                    </span>
-                  </div>
-                  <div className="text-sm font-medium text-indigo-700 dark:text-indigo-400">
-                    {entry.english}
-                  </div>
-                  <div className="text-xs text-slate-600 dark:text-slate-400">
-                    <span className="font-semibold text-slate-800 dark:text-slate-200">
-                      {entry.exampleDe}
-                    </span>{" "}
-                    — {entry.exampleEn}
-                  </div>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() =>
-                    void speakGermanText(
-                      entry.article ? `${entry.article} ${entry.word}. ${entry.exampleDe}` : `${entry.word}. ${entry.exampleDe}`
-                    )
-                  }
-                  className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-700 sm:self-center dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+            {topic.vocab.map((entry) => {
+              const status = learnedMap.get(entry.id);
+              const isLearned = Boolean(status?.passiveLearned || status?.activeLearned);
+              return (
+                <div
+                  key={entry.id}
+                  className="flex flex-col justify-between gap-3 px-5 py-4 sm:flex-row sm:items-center"
                 >
-                  <Volume2 className="h-4 w-4" />
-                  <span>Listen</span>
-                </button>
-              </div>
-            ))}
+                  <div className="space-y-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      {entry.article && (
+                        <span
+                          className={`rounded-md border px-2 py-0.5 font-mono text-xs font-bold ${getArticleBadgeClass(
+                            entry.article
+                          )}`}
+                        >
+                          {entry.article}
+                        </span>
+                      )}
+                      <span className="text-base font-bold text-slate-900 dark:text-white">
+                        {entry.word}
+                      </span>
+                      {entry.plural && (
+                        <span className="font-mono text-xs text-slate-500 dark:text-slate-400">
+                          (Pl: {entry.plural})
+                        </span>
+                      )}
+                      <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
+                        {entry.partOfSpeech}
+                      </span>
+                      <span
+                        className={`rounded-md px-2 py-0.5 text-[10px] font-bold ${
+                          isLearned
+                            ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300"
+                            : "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300"
+                        }`}
+                      >
+                        {isLearned ? "LEARNED" : "NOT LEARNED"}
+                      </span>
+                    </div>
+                    <div className="text-sm font-medium text-indigo-700 dark:text-indigo-400">
+                      {entry.english}
+                    </div>
+                    <div className="text-xs text-slate-600 dark:text-slate-400">
+                      <span className="font-semibold text-slate-800 dark:text-slate-200">
+                        {entry.exampleDe}
+                      </span>{" "}
+                      — {entry.exampleEn}
+                    </div>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() =>
+                      void speakGermanText(
+                        entry.article
+                          ? `${entry.article} ${entry.word}. ${entry.exampleDe}`
+                          : `${entry.word}. ${entry.exampleDe}`
+                      )
+                    }
+                    className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-semibold text-slate-700 transition hover:bg-indigo-50 hover:text-indigo-700 sm:self-center dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                  >
+                    <Volume2 className="h-4 w-4" />
+                    <span>Listen</span>
+                  </button>
+                </div>
+              );
+            })}
           </div>
         </div>
       )}
