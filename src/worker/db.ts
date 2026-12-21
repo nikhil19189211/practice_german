@@ -1,8 +1,9 @@
-import { ACHIEVEMENT_CATALOG } from "../shared/curriculumManifest.ts";
+import { ACHIEVEMENT_CATALOG, getTopicById } from "../shared/curriculumManifest.ts";
 import {
   buildProgressMap,
   computeStageCompletionXp,
   computeUnlockedBadgeIds,
+  getStagesForModule,
   getUnlockBlockerMessage,
   isFirstConceptOfAnyLevel,
   isMasteryQueueModule,
@@ -41,6 +42,7 @@ interface UserRow {
   username: string | null;
   password_hash: string;
   salt: string;
+  token_version: number;
   xp: number;
   streak_count: number;
   longest_streak: number;
@@ -174,11 +176,60 @@ export async function findUserByEmail(
 ): Promise<UserRow | null> {
   return db
     .prepare(
-      `SELECT id, email, display_name, username, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
+      `SELECT id, email, display_name, username, password_hash, salt, token_version, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
        FROM users WHERE email = ?`
     )
     .bind(email.toLowerCase().trim())
     .first<UserRow>();
+}
+
+export async function getUserTokenVersion(
+  db: D1Database,
+  userId: string
+): Promise<number | null> {
+  const row = await db
+    .prepare(`SELECT token_version FROM users WHERE id = ?`)
+    .bind(userId)
+    .first<{ token_version: number }>();
+  return row ? row.token_version : null;
+}
+
+export async function incrementUserTokenVersion(
+  db: D1Database,
+  userId: string
+): Promise<void> {
+  await db
+    .prepare(`UPDATE users SET token_version = token_version + 1 WHERE id = ?`)
+    .bind(userId)
+    .run();
+}
+
+export async function checkRateLimit(
+  db: D1Database,
+  bucketKey: string,
+  maxRequests: number,
+  windowSeconds: number
+): Promise<{ allowed: boolean; retryAfterSeconds: number }> {
+  const nowSec = Math.floor(Date.now() / 1000);
+  const nextReset = nowSec + windowSeconds;
+  const row = await db
+    .prepare(
+      `INSERT INTO rate_limits (bucket_key, count, reset_at)
+       VALUES (?, 1, ?)
+       ON CONFLICT (bucket_key) DO UPDATE SET
+         count = CASE WHEN rate_limits.reset_at <= ? THEN 1 ELSE rate_limits.count + 1 END,
+         reset_at = CASE WHEN rate_limits.reset_at <= ? THEN ? ELSE rate_limits.reset_at END
+       RETURNING count, reset_at`
+    )
+    .bind(bucketKey, nextReset, nowSec, nowSec, nextReset)
+    .first<{ count: number; reset_at: number }>();
+
+  const count = row?.count ?? 1;
+  const resetAt = row?.reset_at ?? nextReset;
+  if (count > maxRequests) {
+    return { allowed: false, retryAfterSeconds: Math.max(1, resetAt - nowSec) };
+  }
+  return { allowed: true, retryAfterSeconds: 0 };
 }
 
 export async function createUser(
@@ -221,7 +272,7 @@ export async function getUserSnapshot(
 ): Promise<UserProgressSnapshot | null> {
   const userRow = await db
     .prepare(
-      `SELECT id, email, display_name, username, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
+      `SELECT id, email, display_name, username, password_hash, salt, token_version, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
        FROM users WHERE id = ?`
     )
     .bind(userId)
@@ -429,7 +480,15 @@ export async function recordVocabWordMastery(
     mode: VocabMode;
   }
 ): Promise<number> {
-  const uniqueIds = Array.from(new Set(params.vocabIds)).slice(0, 200);
+  const unit = getTopicById(params.unitId);
+  if (!unit || unit.level !== params.level || !unit.modules.includes("vocab") || unit.vocabCount <= 0) {
+    return 0;
+  }
+  const uniqueIds = Array.from(
+    new Set(
+      params.vocabIds.filter((id) => typeof id === "string" && id.trim().length > 0 && id.length <= 80)
+    )
+  ).slice(0, unit.vocabCount);
   if (uniqueIds.length === 0) return 0;
 
   const existingSet = await getExistingIdSet(
@@ -474,7 +533,11 @@ export async function recordTranslationMastery(
     tier: ModuleStage;
   }
 ): Promise<number> {
-  const uniqueIds = Array.from(new Set(params.sentenceIds)).slice(0, 250);
+  const uniqueIds = Array.from(
+    new Set(
+      params.sentenceIds.filter((id) => typeof id === "string" && id.trim().length > 0 && id.length <= 80)
+    )
+  ).slice(0, 250);
   if (uniqueIds.length === 0) return 0;
 
   const existingSet = await getExistingIdSet(
@@ -515,6 +578,15 @@ export async function saveUnitQueueState(
     attemptsCount: number;
   }
 ): Promise<void> {
+  const safeMasteredIds = Array.from(
+    new Set(
+      params.masteredIds.filter((id) => typeof id === "string" && id.trim().length > 0 && id.length <= 80)
+    )
+  ).slice(0, 300);
+  const safeTotal = Math.max(0, Math.min(500, Math.round(Number.isFinite(params.totalCount) ? params.totalCount : safeMasteredIds.length)));
+  const safeFirstTry = Math.max(0, Math.min(safeTotal, Math.round(Number.isFinite(params.firstTryCorrectCount) ? params.firstTryCorrectCount : 0)));
+  const safeAttempts = Math.max(0, Math.min(10000, Math.round(Number.isFinite(params.attemptsCount) ? params.attemptsCount : 0)));
+
   await db
     .prepare(
       `INSERT INTO unit_queue_state (user_id, unit_id, module_type, stage, mastered_ids_json, total_count, first_try_correct_count, attempts_count, updated_at)
@@ -531,17 +603,17 @@ export async function saveUnitQueueState(
       params.unitId,
       params.moduleType,
       params.stage,
-      JSON.stringify(params.masteredIds),
-      params.totalCount,
-      params.firstTryCorrectCount,
-      params.attemptsCount
+      JSON.stringify(safeMasteredIds),
+      safeTotal,
+      safeFirstTry,
+      safeAttempts
     )
     .run();
 
-  if (params.moduleType === "translation" && params.masteredIds.length > 0) {
+  if (params.moduleType === "translation" && safeMasteredIds.length > 0) {
     await recordTranslationMastery(db, {
       userId: params.userId,
-      sentenceIds: params.masteredIds,
+      sentenceIds: safeMasteredIds,
       unitId: params.unitId,
       tier: params.stage,
     });
@@ -561,6 +633,14 @@ export async function recordModuleSubmission(
     masteredVocabIds?: string[];
   }
 ): Promise<{ ok: true; data: SubmitOutcome } | { ok: false; status: number; error: string }> {
+  const topic = getTopicById(params.topicId);
+  if (!topic || topic.level !== params.level || !topic.modules.includes(params.moduleType)) {
+    return { ok: false, status: 400, error: "Invalid curriculum module or unit." };
+  }
+  if (!Number.isFinite(params.score)) {
+    return { ok: false, status: 400, error: "Invalid score." };
+  }
+
   const existing = await getUserSnapshot(db, params.userId);
   if (!existing) {
     return { ok: false, status: 404, error: "User account not found." };
@@ -728,9 +808,33 @@ export async function importGuestTopicOneProgress(
   userId: string,
   guestRecords: ProgressRecord[]
 ): Promise<void> {
-  const validGuest = guestRecords.filter(
-    (r) => isFirstConceptOfAnyLevel(r.topicId) && r.bestScore >= 0 && r.bestScore <= 100
-  );
+  const seen = new Set<string>();
+  const validGuest: ProgressRecord[] = [];
+  for (const r of guestRecords.slice(0, 20)) {
+    if (
+      !r ||
+      !isFirstConceptOfAnyLevel(r.topicId) ||
+      typeof r.bestScore !== "number" ||
+      !Number.isFinite(r.bestScore) ||
+      r.bestScore < 0 ||
+      r.bestScore > 100
+    ) {
+      continue;
+    }
+    const unit = getTopicById(r.topicId);
+    if (
+      !unit ||
+      unit.level !== r.level ||
+      !unit.modules.includes(r.moduleType) ||
+      !getStagesForModule(r.moduleType).includes(r.tier)
+    ) {
+      continue;
+    }
+    const key = `${r.level}:${r.topicId}:${r.moduleType}:${r.tier}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    validGuest.push(r);
+  }
   if (validGuest.length === 0) return;
 
   for (const rec of validGuest) {
@@ -774,15 +878,16 @@ interface LeaderboardSqlRow {
 }
 
 function mapLeaderboardRow(row: LeaderboardSqlRow, viewerUserId: string | null): LeaderboardEntry {
+  const isCurrentUser = viewerUserId !== null && row.user_id === viewerUserId;
   return {
     rank: row.rank,
-    userId: row.user_id,
+    userId: viewerUserId ? row.user_id : `anon-${row.rank}`,
     displayName: row.display_name,
     username: row.username,
     periodXp: row.period_xp,
     totalXp: row.total_xp,
     streakCount: row.streak_count,
-    isCurrentUser: viewerUserId !== null && row.user_id === viewerUserId,
+    isCurrentUser,
     isFriend: row.is_friend === 1,
   };
 }
@@ -807,17 +912,6 @@ export async function getLeaderboard(
       entries: [],
       myEntry: null,
     };
-  }
-
-  // Ensure any legacy users who signed up before username migration have usernames assigned
-  const missingUsernames = await db
-    .prepare(
-      `SELECT id, email, display_name, username, password_hash, salt, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
-       FROM users WHERE username IS NULL LIMIT 25`
-    )
-    .all<UserRow>();
-  for (const row of missingUsernames.results) {
-    await ensureUserHasUsername(db, row);
   }
 
   const viewerId = params.viewerUserId ?? "";

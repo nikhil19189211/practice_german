@@ -1,6 +1,7 @@
 import { Hono } from "hono";
 import {
   buildSessionCookieHeader,
+  burnDummyPasswordVerify,
   hashPassword,
   parseCookieValue,
   SESSION_COOKIE_NAME,
@@ -10,12 +11,15 @@ import {
 } from "./auth.ts";
 import {
   cancelFriendRequest,
+  checkRateLimit,
   createUser,
   findUserByEmail,
   getFriendRequests,
   getLeaderboard,
   getUserSnapshot,
+  getUserTokenVersion,
   importGuestTopicOneProgress,
+  incrementUserTokenVersion,
   recordModuleSubmission,
   recordVocabWordMastery,
   removeFriend,
@@ -26,6 +30,7 @@ import {
   sendFriendRequestByUsername,
   updateDailyGoal,
 } from "./db.ts";
+import { getTopicById } from "../shared/curriculumManifest.ts";
 import { getStagesForModule } from "../shared/progression.ts";
 import {
   CEFR_LEVELS,
@@ -37,10 +42,67 @@ import {
   type ModuleStage,
   type ModuleType,
   type ProgressRecord,
+  type TopicContent,
   type VocabMode,
 } from "../shared/types.ts";
 
 const app = new Hono<{ Bindings: Env }>();
+
+interface UnitIdSets {
+  vocabIds: Set<string>;
+  translationIdsByTier: Map<ModuleStage, Set<string>>;
+}
+
+const unitIdCache = new Map<string, UnitIdSets>();
+
+async function getUnitIdSets(
+  env: Env,
+  requestUrl: string,
+  level: CefrLevel,
+  unitId: string
+): Promise<UnitIdSets | null> {
+  const cached = unitIdCache.get(unitId);
+  if (cached) return cached;
+  if (!env.ASSETS) return null;
+
+  try {
+    const assetUrl = new URL(`/curriculum/${level.toLowerCase()}/${unitId}.json`, requestUrl);
+    const res = await env.ASSETS.fetch(new Request(assetUrl.toString()));
+    if (!res.ok) return null;
+    const data = (await res.json()) as TopicContent;
+    const vocabIds = new Set((data.vocab ?? []).map((v) => v.id));
+    const translationIdsByTier = new Map<ModuleStage, Set<string>>();
+    for (const tr of data.translations ?? []) {
+      let set = translationIdsByTier.get(tr.tier);
+      if (!set) {
+        set = new Set<string>();
+        translationIdsByTier.set(tr.tier, set);
+      }
+      set.add(tr.id);
+    }
+    const sets: UnitIdSets = { vocabIds, translationIdsByTier };
+    unitIdCache.set(unitId, sets);
+    return sets;
+  } catch {
+    return null;
+  }
+}
+
+function getClientIp(request: Request): string {
+  return request.headers.get("CF-Connecting-IP")?.trim() || "unknown";
+}
+
+async function parseJsonBody<T>(request: Request): Promise<{ ok: true; data: T } | { ok: false }> {
+  try {
+    const data = (await request.json()) as T;
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
+      return { ok: false };
+    }
+    return { ok: true, data };
+  } catch {
+    return { ok: false };
+  }
+}
 
 function getJwtSecret(env: Env): string | null {
   return env.JWT_SECRET && env.JWT_SECRET.trim().length > 0 ? env.JWT_SECRET : null;
@@ -52,10 +114,54 @@ async function getAuthenticatedUserId(request: Request, env: Env): Promise<strin
   const token = parseCookieValue(request.headers.get("Cookie") ?? undefined, SESSION_COOKIE_NAME);
   if (!token) return null;
   const claims = await verifySessionJwt(token, secret);
-  return claims?.sub ?? null;
+  if (!claims) return null;
+  const dbTv = await getUserTokenVersion(env.DB, claims.sub);
+  if (dbTv === null || (claims.tv ?? 0) !== dbTv) {
+    return null;
+  }
+  return claims.sub;
 }
 
+app.use("*", async (c, next) => {
+  await next();
+  const headers = new Headers(c.res.headers);
+  headers.set("X-Content-Type-Options", "nosniff");
+  headers.set("X-Frame-Options", "DENY");
+  headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  headers.set("Permissions-Policy", "camera=(), geolocation=(), microphone=(self)");
+  headers.set(
+    "Content-Security-Policy",
+    "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; media-src 'self' blob:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+  );
+  if (new URL(c.req.url).protocol === "https:") {
+    headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  }
+  c.res = new Response(c.res.body, {
+    status: c.res.status,
+    statusText: c.res.statusText,
+    headers,
+  });
+});
+
 app.use("/api/*", async (c, next) => {
+  const method = c.req.method.toUpperCase();
+  if (method !== "GET" && method !== "HEAD" && method !== "OPTIONS") {
+    const origin = c.req.header("Origin");
+    if (origin) {
+      try {
+        if (new URL(origin).origin !== new URL(c.req.url).origin) {
+          return c.json({ error: "Cross-origin request rejected." }, 403);
+        }
+      } catch {
+        return c.json({ error: "Invalid Origin header." }, 403);
+      }
+    }
+    const contentType = (c.req.header("Content-Type") ?? "").toLowerCase();
+    if (!contentType.includes("application/json")) {
+      return c.json({ error: "Content-Type must be application/json." }, 415);
+    }
+  }
+
   const start = Date.now();
   await next();
   console.log(
@@ -81,16 +187,12 @@ app.onError((err, c) => {
 });
 
 app.get("/api/health", async (c) => {
-  await c.env.DB.prepare("SELECT 1 AS ok").first();
-  const usersRow = await c.env.DB.prepare(
-    "SELECT name FROM sqlite_master WHERE type='table' AND name='users'"
-  ).first<{ name: string }>();
-  return c.json({
-    status: "ok",
-    d1: "connected",
-    usersTable: Boolean(usersRow),
-    jwtConfigured: Boolean(getJwtSecret(c.env)),
-  });
+  try {
+    await c.env.DB.prepare("SELECT 1 AS ok").first();
+    return c.json({ status: "ok" });
+  } catch {
+    return c.json({ status: "error" }, 503);
+  }
 });
 
 app.get("/api/me", async (c) => {
@@ -111,22 +213,32 @@ app.post("/api/auth/register", async (c) => {
     return c.json({ error: "Server configuration missing JWT_SECRET." }, 500);
   }
 
-  const body = await c.req.json<{
+  const rl = await checkRateLimit(c.env.DB, `register:ip:${getClientIp(c.req.raw)}`, 6, 3600);
+  if (!rl.allowed) {
+    c.header("Retry-After", String(rl.retryAfterSeconds));
+    return c.json({ error: "Too many registration attempts. Please try again later." }, 429);
+  }
+
+  const parsed = await parseJsonBody<{
     email?: string;
     password?: string;
     displayName?: string;
     guestProgress?: ProgressRecord[];
-  }>();
+  }>(c.req.raw);
+  if (!parsed.ok) {
+    return c.json({ error: "Invalid JSON payload." }, 400);
+  }
+  const body = parsed.data;
 
-  const email = (body.email ?? "").trim().toLowerCase();
-  const password = body.password ?? "";
-  const displayName = (body.displayName ?? "").trim();
+  const email = (typeof body.email === "string" ? body.email : "").trim().toLowerCase();
+  const password = typeof body.password === "string" ? body.password : "";
+  const displayName = (typeof body.displayName === "string" ? body.displayName : "").trim();
 
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return c.json({ error: "Please enter a valid email address." }, 400);
   }
-  if (password.length < 8) {
-    return c.json({ error: "Password must be at least 8 characters." }, 400);
+  if (password.length < 8 || password.length > 128) {
+    return c.json({ error: "Password must be between 8 and 128 characters." }, 400);
   }
   if (displayName.length < 2 || displayName.length > 40) {
     return c.json({ error: "Display name must be between 2 and 40 characters." }, 400);
@@ -152,7 +264,7 @@ app.post("/api/auth/register", async (c) => {
   }
 
   const snapshot = await getUserSnapshot(c.env.DB, userId);
-  const jwt = await signSessionJwt({ sub: userId, email }, secret);
+  const jwt = await signSessionJwt({ sub: userId, email, tv: 0 }, secret);
   c.header("Set-Cookie", buildSessionCookieHeader(jwt, c.req.url));
   return c.json({ authenticated: true, snapshot }, 201);
 });
@@ -163,12 +275,34 @@ app.post("/api/auth/login", async (c) => {
     return c.json({ error: "Server configuration missing JWT_SECRET." }, 500);
   }
 
-  const body = await c.req.json<{ email?: string; password?: string }>();
-  const email = (body.email ?? "").trim().toLowerCase();
-  const password = body.password ?? "";
+  const ip = getClientIp(c.req.raw);
+  const ipRl = await checkRateLimit(c.env.DB, `login:ip:${ip}`, 12, 900);
+  if (!ipRl.allowed) {
+    c.header("Retry-After", String(ipRl.retryAfterSeconds));
+    return c.json({ error: "Too many login attempts. Please try again later." }, 429);
+  }
+
+  const parsed = await parseJsonBody<{ email?: string; password?: string }>(c.req.raw);
+  if (!parsed.ok) {
+    return c.json({ error: "Invalid JSON payload." }, 400);
+  }
+  const body = parsed.data;
+  const email = (typeof body.email === "string" ? body.email : "").trim().toLowerCase();
+  const password = typeof body.password === "string" ? body.password : "";
+
+  if (!email || email.length > 254 || password.length === 0 || password.length > 128) {
+    return c.json({ error: "Invalid email or password." }, 401);
+  }
+
+  const emailRl = await checkRateLimit(c.env.DB, `login:email:${email}`, 10, 900);
+  if (!emailRl.allowed) {
+    c.header("Retry-After", String(emailRl.retryAfterSeconds));
+    return c.json({ error: "Too many login attempts for this account. Try again later." }, 429);
+  }
 
   const user = await findUserByEmail(c.env.DB, email);
   if (!user) {
+    await burnDummyPasswordVerify(password);
     return c.json({ error: "Invalid email or password." }, 401);
   }
 
@@ -178,12 +312,16 @@ app.post("/api/auth/login", async (c) => {
   }
 
   const snapshot = await getUserSnapshot(c.env.DB, user.id);
-  const jwt = await signSessionJwt({ sub: user.id, email: user.email }, secret);
+  const jwt = await signSessionJwt({ sub: user.id, email: user.email, tv: user.token_version ?? 0 }, secret);
   c.header("Set-Cookie", buildSessionCookieHeader(jwt, c.req.url));
   return c.json({ authenticated: true, snapshot });
 });
 
-app.post("/api/auth/logout", (c) => {
+app.post("/api/auth/logout", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (userId) {
+    await incrementUserTokenVersion(c.env.DB, userId);
+  }
   c.header("Set-Cookie", buildSessionCookieHeader("", c.req.url, 0));
   return c.json({ ok: true });
 });
@@ -194,7 +332,7 @@ app.post("/api/progress/submit", async (c) => {
     return c.json({ error: "Sign in to save progress beyond A1 Concept 1." }, 401);
   }
 
-  const body = await c.req.json<{
+  const parsed = await parseJsonBody<{
     level?: string;
     topicId?: string;
     moduleType?: string;
@@ -202,30 +340,66 @@ app.post("/api/progress/submit", async (c) => {
     score?: number;
     missedItems?: MissedItemInput[];
     masteredVocabIds?: string[];
-  }>();
+  }>(c.req.raw);
+  if (!parsed.ok) {
+    return c.json({ error: "Invalid JSON payload." }, 400);
+  }
+  const body = parsed.data;
 
+  const topic = typeof body.topicId === "string" ? getTopicById(body.topicId) : undefined;
   if (
     !body.level ||
     !CEFR_LEVELS.includes(body.level as CefrLevel) ||
-    !body.topicId ||
+    !topic ||
+    topic.level !== body.level ||
     !body.moduleType ||
     !MODULE_ORDER.includes(body.moduleType as ModuleType) ||
+    !topic.modules.includes(body.moduleType as ModuleType) ||
     !body.tier ||
     !getStagesForModule(body.moduleType as ModuleType).includes(body.tier as ModuleStage) ||
-    typeof body.score !== "number"
+    typeof body.score !== "number" ||
+    !Number.isFinite(body.score) ||
+    body.score < 0 ||
+    body.score > 100
   ) {
     return c.json({ error: "Invalid submission payload." }, 400);
   }
 
+  let validatedVocabIds: string[] | undefined;
+  if (Array.isArray(body.masteredVocabIds)) {
+    const cleanIds = body.masteredVocabIds.filter(
+      (id): id is string => typeof id === "string" && id.trim().length > 0 && id.length <= 80
+    );
+    const idSets = await getUnitIdSets(c.env, c.req.url, body.level as CefrLevel, topic.id);
+    if (idSets && cleanIds.some((id) => !idSets.vocabIds.has(id))) {
+      return c.json({ error: "Invalid vocabulary ID for this unit." }, 400);
+    }
+    validatedVocabIds = cleanIds.slice(0, topic.vocabCount);
+  }
+
+  const safeMissedItems: MissedItemInput[] = Array.isArray(body.missedItems)
+    ? body.missedItems
+        .filter(
+          (m): m is MissedItemInput =>
+            Boolean(m) &&
+            typeof m.itemKey === "string" &&
+            m.itemKey.length > 0 &&
+            m.itemKey.length <= 120 &&
+            typeof m.promptText === "string" &&
+            typeof m.expectedAnswer === "string"
+        )
+        .slice(0, 40)
+    : [];
+
   const outcome = await recordModuleSubmission(c.env.DB, {
     userId,
     level: body.level as CefrLevel,
-    topicId: body.topicId,
+    topicId: topic.id,
     moduleType: body.moduleType as ModuleType,
     tier: body.tier as ModuleStage,
     score: body.score,
-    missedItems: Array.isArray(body.missedItems) ? body.missedItems : [],
-    masteredVocabIds: Array.isArray(body.masteredVocabIds) ? body.masteredVocabIds : undefined,
+    missedItems: safeMissedItems,
+    masteredVocabIds: validatedVocabIds,
   });
 
   if (!outcome.ok) {
@@ -239,27 +413,44 @@ app.post("/api/vocab/master", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Authentication required." }, 401);
 
-  const body = await c.req.json<{
+  const parsed = await parseJsonBody<{
     vocabIds?: string[];
     unitId?: string;
     level?: string;
     mode?: string;
-  }>();
+  }>(c.req.raw);
+  if (!parsed.ok) return c.json({ error: "Invalid JSON payload." }, 400);
+  const body = parsed.data;
 
+  const topic = typeof body.unitId === "string" ? getTopicById(body.unitId) : undefined;
   if (
     !Array.isArray(body.vocabIds) ||
-    !body.unitId ||
+    !topic ||
     !body.level ||
     !CEFR_LEVELS.includes(body.level as CefrLevel) ||
+    topic.level !== body.level ||
+    !topic.modules.includes("vocab") ||
     (body.mode !== "passive" && body.mode !== "active")
   ) {
     return c.json({ error: "Invalid vocab mastery payload." }, 400);
   }
 
+  const cleanVocabIds = body.vocabIds.filter(
+    (id): id is string => typeof id === "string" && id.trim().length > 0 && id.length <= 80
+  );
+  if (cleanVocabIds.length !== body.vocabIds.length || cleanVocabIds.length > topic.vocabCount) {
+    return c.json({ error: "Invalid vocabIds list." }, 400);
+  }
+
+  const idSets = await getUnitIdSets(c.env, c.req.url, body.level as CefrLevel, topic.id);
+  if (idSets && cleanVocabIds.some((id) => !idSets.vocabIds.has(id))) {
+    return c.json({ error: "Vocab ID does not belong to this unit." }, 400);
+  }
+
   await recordVocabWordMastery(c.env.DB, {
     userId,
-    vocabIds: body.vocabIds,
-    unitId: body.unitId,
+    vocabIds: cleanVocabIds,
+    unitId: topic.id,
     level: body.level as CefrLevel,
     mode: body.mode as VocabMode,
   });
@@ -272,7 +463,7 @@ app.post("/api/queue/save", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Authentication required." }, 401);
 
-  const body = await c.req.json<{
+  const parsed = await parseJsonBody<{
     unitId?: string;
     moduleType?: string;
     stage?: string;
@@ -280,12 +471,16 @@ app.post("/api/queue/save", async (c) => {
     totalCount?: number;
     firstTryCorrectCount?: number;
     attemptsCount?: number;
-  }>();
+  }>(c.req.raw);
+  if (!parsed.ok) return c.json({ error: "Invalid JSON payload." }, 400);
+  const body = parsed.data;
 
+  const topic = typeof body.unitId === "string" ? getTopicById(body.unitId) : undefined;
   if (
-    !body.unitId ||
+    !topic ||
     !body.moduleType ||
     !MODULE_ORDER.includes(body.moduleType as ModuleType) ||
+    !topic.modules.includes(body.moduleType as ModuleType) ||
     !body.stage ||
     !getStagesForModule(body.moduleType as ModuleType).includes(body.stage as ModuleStage) ||
     !Array.isArray(body.masteredIds)
@@ -293,15 +488,35 @@ app.post("/api/queue/save", async (c) => {
     return c.json({ error: "Invalid queue state payload." }, 400);
   }
 
+  const cleanMasteredIds = body.masteredIds.filter(
+    (id): id is string => typeof id === "string" && id.trim().length > 0 && id.length <= 80
+  );
+  if (cleanMasteredIds.length !== body.masteredIds.length || cleanMasteredIds.length > 300) {
+    return c.json({ error: "Invalid masteredIds list." }, 400);
+  }
+
+  const idSets = await getUnitIdSets(c.env, c.req.url, topic.level, topic.id);
+  if (idSets) {
+    if (body.moduleType === "vocab" && cleanMasteredIds.some((id) => !idSets.vocabIds.has(id))) {
+      return c.json({ error: "Invalid vocab ID in queue state." }, 400);
+    }
+    if (body.moduleType === "translation") {
+      const validTr = idSets.translationIdsByTier.get(body.stage as ModuleStage);
+      if (!validTr || cleanMasteredIds.some((id) => !validTr.has(id))) {
+        return c.json({ error: "Invalid translation ID in queue state." }, 400);
+      }
+    }
+  }
+
   await saveUnitQueueState(c.env.DB, {
     userId,
-    unitId: body.unitId,
+    unitId: topic.id,
     moduleType: body.moduleType as ModuleType,
     stage: body.stage as ModuleStage,
-    masteredIds: body.masteredIds,
-    totalCount: body.totalCount ?? body.masteredIds.length,
-    firstTryCorrectCount: body.firstTryCorrectCount ?? 0,
-    attemptsCount: body.attemptsCount ?? 0,
+    masteredIds: cleanMasteredIds,
+    totalCount: typeof body.totalCount === "number" ? body.totalCount : cleanMasteredIds.length,
+    firstTryCorrectCount: typeof body.firstTryCorrectCount === "number" ? body.firstTryCorrectCount : 0,
+    attemptsCount: typeof body.attemptsCount === "number" ? body.attemptsCount : 0,
   });
 
   const snapshot = await getUserSnapshot(c.env.DB, userId);
@@ -312,10 +527,12 @@ app.post("/api/weak-items/resolve", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Authentication required." }, 401);
 
-  const body = await c.req.json<{ itemKey?: string }>();
-  if (!body.itemKey) return c.json({ error: "Missing itemKey." }, 400);
+  const parsed = await parseJsonBody<{ itemKey?: string }>(c.req.raw);
+  if (!parsed.ok || typeof parsed.data.itemKey !== "string" || !parsed.data.itemKey.trim() || parsed.data.itemKey.length > 160) {
+    return c.json({ error: "Invalid itemKey." }, 400);
+  }
 
-  await resolveWeakItem(c.env.DB, userId, body.itemKey);
+  await resolveWeakItem(c.env.DB, userId, parsed.data.itemKey);
   const snapshot = await getUserSnapshot(c.env.DB, userId);
   return c.json({ snapshot });
 });
@@ -324,12 +541,16 @@ app.post("/api/profile/goal", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Authentication required." }, 401);
 
-  const body = await c.req.json<{ dailyGoalXp?: number }>();
-  if (typeof body.dailyGoalXp !== "number") {
+  const parsed = await parseJsonBody<{ dailyGoalXp?: number }>(c.req.raw);
+  if (
+    !parsed.ok ||
+    typeof parsed.data.dailyGoalXp !== "number" ||
+    !Number.isFinite(parsed.data.dailyGoalXp)
+  ) {
     return c.json({ error: "Invalid dailyGoalXp." }, 400);
   }
 
-  await updateDailyGoal(c.env.DB, userId, body.dailyGoalXp);
+  await updateDailyGoal(c.env.DB, userId, parsed.data.dailyGoalXp);
   const snapshot = await getUserSnapshot(c.env.DB, userId);
   return c.json({ snapshot });
 });
@@ -369,7 +590,13 @@ app.get("/api/friends/search", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Sign in to search users." }, 401);
 
-  const q = c.req.query("q") ?? "";
+  const rl = await checkRateLimit(c.env.DB, `friendsearch:user:${userId}`, 30, 60);
+  if (!rl.allowed) {
+    c.header("Retry-After", String(rl.retryAfterSeconds));
+    return c.json({ error: "Too many searches. Please slow down." }, 429);
+  }
+
+  const q = (c.req.query("q") ?? "").slice(0, 40);
   const results = await searchUsersByUsername(c.env.DB, userId, q);
   return c.json({ results });
 });
@@ -383,15 +610,25 @@ app.get("/api/friends/requests", async (c) => {
 });
 
 const handleFriendRequest = async (c: {
-  req: { raw: Request; json: <T>() => Promise<T> };
+  req: { raw: Request };
   env: Env;
-  json: (data: unknown, status?: 200 | 400 | 401 | 404 | 409) => Response;
+  header: (name: string, value: string) => void;
+  json: (data: unknown, status?: 200 | 400 | 401 | 404 | 409 | 429) => Response;
 }) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Sign in to send friend requests." }, 401);
 
-  const body = await c.req.json<{ username?: string }>();
-  const res = await sendFriendRequestByUsername(c.env.DB, userId, body.username ?? "");
+  const rl = await checkRateLimit(c.env.DB, `friendreq:user:${userId}`, 25, 900);
+  if (!rl.allowed) {
+    c.header("Retry-After", String(rl.retryAfterSeconds));
+    return c.json({ error: "Too many friend requests. Please try again later." }, 429);
+  }
+
+  const parsed = await parseJsonBody<{ username?: string }>(c.req.raw);
+  if (!parsed.ok || typeof parsed.data.username !== "string") {
+    return c.json({ error: "Invalid friend request payload." }, 400);
+  }
+  const res = await sendFriendRequestByUsername(c.env.DB, userId, parsed.data.username.slice(0, 48));
   if (!res.ok) {
     return c.json({ error: res.error }, res.status as 400 | 404 | 409);
   }
@@ -405,10 +642,13 @@ app.post("/api/friends/respond", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Sign in to respond to friend requests." }, 401);
 
-  const body = await c.req.json<{ requesterUserId?: string; action?: string }>();
+  const parsed = await parseJsonBody<{ requesterUserId?: string; action?: string }>(c.req.raw);
   if (
-    !body.requesterUserId ||
-    (body.action !== "accept" && body.action !== "decline")
+    !parsed.ok ||
+    typeof parsed.data.requesterUserId !== "string" ||
+    !parsed.data.requesterUserId.trim() ||
+    parsed.data.requesterUserId.length > 80 ||
+    (parsed.data.action !== "accept" && parsed.data.action !== "decline")
   ) {
     return c.json({ error: "Invalid friend request response payload." }, 400);
   }
@@ -416,8 +656,8 @@ app.post("/api/friends/respond", async (c) => {
   const res = await respondToFriendRequest(
     c.env.DB,
     userId,
-    body.requesterUserId,
-    body.action
+    parsed.data.requesterUserId,
+    parsed.data.action
   );
   if (!res.ok) {
     return c.json({ error: res.error ?? "Request not found." }, 404);
@@ -429,12 +669,12 @@ app.post("/api/friends/cancel", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Sign in to cancel friend requests." }, 401);
 
-  const body = await c.req.json<{ targetUserId?: string }>();
-  if (!body.targetUserId) {
-    return c.json({ error: "Missing targetUserId." }, 400);
+  const parsed = await parseJsonBody<{ targetUserId?: string }>(c.req.raw);
+  if (!parsed.ok || typeof parsed.data.targetUserId !== "string" || !parsed.data.targetUserId.trim() || parsed.data.targetUserId.length > 80) {
+    return c.json({ error: "Invalid targetUserId." }, 400);
   }
 
-  await cancelFriendRequest(c.env.DB, userId, body.targetUserId);
+  await cancelFriendRequest(c.env.DB, userId, parsed.data.targetUserId);
   return c.json({ ok: true });
 });
 
@@ -442,12 +682,12 @@ app.post("/api/friends/remove", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) return c.json({ error: "Sign in to manage friends." }, 401);
 
-  const body = await c.req.json<{ friendUserId?: string }>();
-  if (!body.friendUserId) {
-    return c.json({ error: "Missing friendUserId." }, 400);
+  const parsed = await parseJsonBody<{ friendUserId?: string }>(c.req.raw);
+  if (!parsed.ok || typeof parsed.data.friendUserId !== "string" || !parsed.data.friendUserId.trim() || parsed.data.friendUserId.length > 80) {
+    return c.json({ error: "Invalid friendUserId." }, 400);
   }
 
-  await removeFriend(c.env.DB, userId, body.friendUserId);
+  await removeFriend(c.env.DB, userId, parsed.data.friendUserId);
   return c.json({ ok: true });
 });
 

@@ -96,6 +96,13 @@ export async function verifyPassword(
   return diff === 0;
 }
 
+const DUMMY_SALT_HEX = "0123456789abcdef0123456789abcdef";
+const DUMMY_HASH_HEX = "0000000000000000000000000000000000000000000000000000000000000000";
+
+export async function burnDummyPasswordVerify(password: string): Promise<void> {
+  await verifyPassword(password, DUMMY_HASH_HEX, DUMMY_SALT_HEX);
+}
+
 async function importHmacKey(secret: string): Promise<CryptoKey> {
   return crypto.subtle.importKey(
     "raw",
@@ -110,6 +117,7 @@ export interface SessionClaims {
   sub: string;
   email: string;
   exp: number;
+  tv?: number;
 }
 
 export async function signSessionJwt(
@@ -147,8 +155,23 @@ export async function verifySessionJwt(
     );
     if (!valid) return null;
 
+    const headerObj = JSON.parse(new TextDecoder().decode(fromBase64Url(header))) as {
+      alg?: string;
+      typ?: string;
+    };
+    if (headerObj.alg !== "HS256" || headerObj.typ !== "JWT") {
+      return null;
+    }
+
     const claims = JSON.parse(new TextDecoder().decode(fromBase64Url(payload))) as SessionClaims;
-    if (!claims.sub || !claims.exp || claims.exp < Math.floor(Date.now() / 1000)) {
+    if (
+      typeof claims.sub !== "string" ||
+      claims.sub.length === 0 ||
+      typeof claims.exp !== "number" ||
+      !Number.isFinite(claims.exp) ||
+      claims.exp < Math.floor(Date.now() / 1000) ||
+      (claims.tv !== undefined && (typeof claims.tv !== "number" || !Number.isInteger(claims.tv) || claims.tv < 0))
+    ) {
       return null;
     }
     return claims;
