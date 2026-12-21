@@ -2121,16 +2121,15 @@
     {
       "id": "a2-c2-t75",
       "tier": "intermediate",
-      "english": "The child sits down between the parents.",
+      "english": "The child walks between the parents.",
       "acceptedAnswers": [
-        "Das Kind setzt sich zwischen die Eltern."
+        "Das Kind geht zwischen die Eltern."
       ],
-      "grammarHint": "Reflexive 'sich setzen' shows movement -> accusative 'zwischen die Eltern'!",
-      "keyGrammarPoint": "Two-way prepositions",
+      "grammarHint": "Wohin? Movement takes accusative: 'zwischen die Eltern'.",
+      "keyGrammarPoint": "Two-way preposition: zwischen + Akkusativ",
       "requiredVocabIds": [
-        "v-a1-c5-001",
         "v-a1-c5-019",
-        "v-a2-c2-010",
+        "v-a1-c1-041",
         "v-a1-c6-016",
         "v-a1-03-037"
       ],
@@ -3434,18 +3433,23 @@
     {
       "id": "a2-c2-t135",
       "tier": "hard",
-      "english": "We are talking about the apartment; I am for it, he is against it.",
+      "english": "We talk about the apartment and put the table into the corner.",
       "acceptedAnswers": [
-        "Wir reden über die Wohnung; ich bin dafür, er ist dagegen."
+        "Wir reden über die Wohnung und stellen den Tisch in die Ecke."
       ],
-      "grammarHint": "'dafür' = for it, 'dagegen' = against it.",
-      "keyGrammarPoint": "da-compounds",
+      "grammarHint": "'stellen' (movement) + 'in' takes accusative ('in die Ecke').",
+      "keyGrammarPoint": "in + Akkusativ (Wohin)",
       "requiredVocabIds": [
         "v-a1-c1-005",
         "v-a2-c1-028",
         "v-a1-c6-013",
+        "v-a1-02-002",
+        "v-a1-c7-001",
+        "v-a1-c2-029",
         "v-a1-c5-001",
-        "v-a1-02-002"
+        "v-a1-02-018",
+        "v-a1-c6-001",
+        "v-a1-02-036"
       ],
       "requiredConcepts": [
         "a1-c6",
@@ -3456,18 +3460,20 @@
     {
       "id": "a2-c2-t136",
       "tier": "hard",
-      "english": "He lays the book on the table and puts the key on it.",
+      "english": "He lays the book on the table and puts the key onto the book.",
       "acceptedAnswers": [
-        "Er legt das Buch auf den Tisch und legt den Schlüssel darauf."
+        "Er legt das Buch auf den Tisch und legt den Schlüssel auf das Buch."
       ],
-      "grammarHint": "'darauf' replaces 'auf es/ihn'.",
-      "keyGrammarPoint": "darauf",
+      "grammarHint": "'legen' + 'auf' takes accusative ('auf den Tisch', 'auf das Buch').",
+      "keyGrammarPoint": "auf + Akkusativ (Wohin)",
       "requiredVocabIds": [
         "v-a1-c1-002",
-        "v-a1-c2-028",
-        "v-a1-c5-001",
         "v-a1-c5-029",
-        "v-a2-c2-012"
+        "v-a1-c6-003",
+        "v-a1-c5-001",
+        "v-a1-02-018",
+        "v-a1-c7-001",
+        "v-a1-02-026"
       ],
       "requiredConcepts": [
         "a1-c6",
@@ -3478,18 +3484,21 @@
     {
       "id": "a2-c2-t137",
       "tier": "hard",
-      "english": "She writes about the city and talks about it.",
+      "english": "She writes about the city and puts the photo into the book.",
       "acceptedAnswers": [
-        "Sie schreibt über die Stadt und redet darüber."
+        "Sie schreibt über die Stadt und legt das Foto in das Buch."
       ],
-      "grammarHint": "'darüber' = about it.",
-      "keyGrammarPoint": "darüber",
+      "grammarHint": "Wohin? 'legen' + 'in' takes accusative ('in das Buch').",
+      "keyGrammarPoint": "in + Akkusativ (Wohin)",
       "requiredVocabIds": [
         "v-a1-c1-003",
         "v-a1-c2-009",
         "v-a1-c6-013",
-        "v-a1-c5-001",
-        "v-a1-c5-038"
+        "v-a1-c5-038",
+        "v-a1-c7-001",
+        "v-a1-06-035",
+        "v-a1-c6-001",
+        "v-a1-c5-029"
       ],
       "requiredConcepts": [
         "a1-c6",
@@ -3522,19 +3531,21 @@
     {
       "id": "a2-c2-t139",
       "tier": "hard",
-      "english": "Because of the rain we stay indoors today.",
+      "english": "Today we stay in the house and tidy up the kitchen.",
       "acceptedAnswers": [
-        "Wegen des Regens bleiben wir heute drinnen.",
-        "Wegen dem Regen bleiben wir heute drinnen."
+        "Heute bleiben wir im Haus und räumen die Küche auf."
       ],
-      "grammarHint": "'wegen' governs genitive (or dative in everyday speech).",
-      "keyGrammarPoint": "Preposition: wegen",
+      "grammarHint": "Wo? 'bleiben' + 'in' takes dative ('im Haus').",
+      "keyGrammarPoint": "in + Dativ (Wo)",
       "requiredVocabIds": [
-        "v-a2-c2-034",
-        "v-a1-c5-001",
-        "v-a1-09-004",
+        "v-a1-c7-017",
         "v-a1-c2-024",
-        "v-a1-c1-005"
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-02-001",
+        "v-a1-c7-001",
+        "v-a1-02-006",
+        "v-a1-c6-003"
       ],
       "requiredConcepts": [
         "a1-c6",

@@ -583,21 +583,22 @@
     {
       "id": "a1-c5-t3",
       "tier": "easy",
-      "english": "Is that a man?",
+      "english": "That is a man.",
       "acceptedAnswers": [
-        "Ist das ein Mann?"
+        "Das ist ein Mann."
       ],
-      "grammarHint": "Use 'das ist ein Mann' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"ein Mann\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
         "v-a1-c5-017"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -646,21 +647,22 @@
     {
       "id": "a1-c5-t6",
       "tier": "easy",
-      "english": "Is that a woman?",
+      "english": "That is not a man.",
       "acceptedAnswers": [
-        "Ist das eine Frau?"
+        "Das ist kein Mann."
       ],
-      "grammarHint": "Use 'das ist eine Frau' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"kein Mann\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-018"
+        "v-a1-c5-003",
+        "v-a1-c5-017"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -709,21 +711,22 @@
     {
       "id": "a1-c5-t9",
       "tier": "easy",
-      "english": "Is that a child?",
+      "english": "That is a woman.",
       "acceptedAnswers": [
-        "Ist das ein Kind?"
+        "Das ist eine Frau."
       ],
-      "grammarHint": "Use 'das ist ein Kind' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"eine Frau\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-019"
+        "v-a1-c5-018"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -772,21 +775,22 @@
     {
       "id": "a1-c5-t12",
       "tier": "easy",
-      "english": "Is that a boy?",
+      "english": "That is not a woman.",
       "acceptedAnswers": [
-        "Ist das ein Junge?"
+        "Das ist keine Frau."
       ],
-      "grammarHint": "Use 'das ist ein Junge' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"keine Frau\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-020"
+        "v-a1-c5-003",
+        "v-a1-c5-018"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -835,21 +839,22 @@
     {
       "id": "a1-c5-t15",
       "tier": "easy",
-      "english": "Is that a girl?",
+      "english": "That is a child.",
       "acceptedAnswers": [
-        "Ist das ein Mädchen?"
+        "Das ist ein Kind."
       ],
-      "grammarHint": "Use 'das ist ein Mädchen' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"ein Kind\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-021"
+        "v-a1-c5-019"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -898,21 +903,22 @@
     {
       "id": "a1-c5-t18",
       "tier": "easy",
-      "english": "Is that a person?",
+      "english": "That is not a child.",
       "acceptedAnswers": [
-        "Ist das ein Mensch?"
+        "Das ist kein Kind."
       ],
-      "grammarHint": "Use 'das ist ein Mensch' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"kein Kind\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-022"
+        "v-a1-c5-003",
+        "v-a1-c5-019"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -961,21 +967,22 @@
     {
       "id": "a1-c5-t21",
       "tier": "easy",
-      "english": "Is that a gentleman?",
+      "english": "That is a book.",
       "acceptedAnswers": [
-        "Ist das ein Herr?"
+        "Das ist ein Buch."
       ],
-      "grammarHint": "Use 'das ist ein Herr' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"ein Buch\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-024"
+        "v-a1-c5-029"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1024,21 +1031,22 @@
     {
       "id": "a1-c5-t24",
       "tier": "easy",
-      "english": "Is that a lady?",
+      "english": "That is not a book.",
       "acceptedAnswers": [
-        "Ist das eine Dame?"
+        "Das ist kein Buch."
       ],
-      "grammarHint": "Use 'das ist eine Dame' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"kein Buch\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-025"
+        "v-a1-c5-003",
+        "v-a1-c5-029"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1087,21 +1095,22 @@
     {
       "id": "a1-c5-t27",
       "tier": "easy",
-      "english": "Is that a name?",
+      "english": "That is a newspaper.",
       "acceptedAnswers": [
-        "Ist das ein Name?"
+        "Das ist eine Zeitung."
       ],
-      "grammarHint": "Use 'das ist ein Name' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"eine Zeitung\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-026"
+        "v-a1-c5-030"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1150,21 +1159,22 @@
     {
       "id": "a1-c5-t30",
       "tier": "easy",
-      "english": "Is that a word?",
+      "english": "That is not a newspaper.",
       "acceptedAnswers": [
-        "Ist das ein Wort?"
+        "Das ist keine Zeitung."
       ],
-      "grammarHint": "Use 'das ist ein Wort' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"keine Zeitung\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-027"
+        "v-a1-c5-003",
+        "v-a1-c5-030"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1213,21 +1223,22 @@
     {
       "id": "a1-c5-t33",
       "tier": "easy",
-      "english": "Is that a sentence?",
+      "english": "That is a question.",
       "acceptedAnswers": [
-        "Ist das ein Satz?"
+        "Das ist eine Frage."
       ],
-      "grammarHint": "Use 'das ist ein Satz' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"eine Frage\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-028"
+        "v-a1-c5-031"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1276,21 +1287,22 @@
     {
       "id": "a1-c5-t36",
       "tier": "easy",
-      "english": "Is that a book?",
+      "english": "That is not a question.",
       "acceptedAnswers": [
-        "Ist das ein Buch?"
+        "Das ist keine Frage."
       ],
-      "grammarHint": "Use 'das ist ein Buch' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"keine Frage\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-029"
+        "v-a1-c5-003",
+        "v-a1-c5-031"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1339,21 +1351,22 @@
     {
       "id": "a1-c5-t39",
       "tier": "easy",
-      "english": "Is that a newspaper?",
+      "english": "That is a answer.",
       "acceptedAnswers": [
-        "Ist das eine Zeitung?"
+        "Das ist eine Antwort."
       ],
-      "grammarHint": "Use 'das ist eine Zeitung' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"eine Antwort\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-030"
+        "v-a1-c5-032"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1402,21 +1415,22 @@
     {
       "id": "a1-c5-t42",
       "tier": "easy",
-      "english": "Is that a question?",
+      "english": "That is not a answer.",
       "acceptedAnswers": [
-        "Ist das eine Frage?"
+        "Das ist keine Antwort."
       ],
-      "grammarHint": "Use 'das ist eine Frage' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"keine Antwort\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-031"
+        "v-a1-c5-003",
+        "v-a1-c5-032"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1465,21 +1479,22 @@
     {
       "id": "a1-c5-t45",
       "tier": "easy",
-      "english": "Is that a answer?",
+      "english": "That is a word.",
       "acceptedAnswers": [
-        "Ist das eine Antwort?"
+        "Das ist ein Wort."
       ],
-      "grammarHint": "Use 'das ist eine Antwort' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"ein Wort\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-032"
+        "v-a1-c5-027"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1528,21 +1543,22 @@
     {
       "id": "a1-c5-t48",
       "tier": "easy",
-      "english": "Is that a letter?",
+      "english": "That is not a word.",
       "acceptedAnswers": [
-        "Ist das ein Buchstabe?"
+        "Das ist kein Wort."
       ],
-      "grammarHint": "Use 'das ist ein Buchstabe' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"kein Wort\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-033"
+        "v-a1-c5-003",
+        "v-a1-c5-027"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1591,21 +1607,22 @@
     {
       "id": "a1-c5-t51",
       "tier": "easy",
-      "english": "Is that a example?",
+      "english": "That is a sentence.",
       "acceptedAnswers": [
-        "Ist das ein Beispiel?"
+        "Das ist ein Satz."
       ],
-      "grammarHint": "Use 'das ist ein Beispiel' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"ein Satz\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-036"
+        "v-a1-c5-028"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1654,21 +1671,22 @@
     {
       "id": "a1-c5-t54",
       "tier": "easy",
-      "english": "Is that a city?",
+      "english": "That is not a sentence.",
       "acceptedAnswers": [
-        "Ist das eine Stadt?"
+        "Das ist kein Satz."
       ],
-      "grammarHint": "Use 'das ist eine Stadt' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"kein Satz\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-038"
+        "v-a1-c5-003",
+        "v-a1-c5-028"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1717,21 +1735,22 @@
     {
       "id": "a1-c5-t57",
       "tier": "easy",
-      "english": "Is that a village?",
+      "english": "That is a city.",
       "acceptedAnswers": [
-        "Ist das ein Dorf?"
+        "Das ist eine Stadt."
       ],
-      "grammarHint": "Use 'das ist ein Dorf' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"eine Stadt\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-039"
+        "v-a1-c5-038"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1780,21 +1799,22 @@
     {
       "id": "a1-c5-t60",
       "tier": "easy",
-      "english": "Is that a street?",
+      "english": "That is not a city.",
       "acceptedAnswers": [
-        "Ist das eine Straße?"
+        "Das ist keine Stadt."
       ],
-      "grammarHint": "Use 'das ist eine Straße' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"keine Stadt\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-040"
+        "v-a1-c5-003",
+        "v-a1-c5-038"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1843,21 +1863,22 @@
     {
       "id": "a1-c5-t63",
       "tier": "easy",
-      "english": "Is that a square?",
+      "english": "That is a village.",
       "acceptedAnswers": [
-        "Ist das ein Platz?"
+        "Das ist ein Dorf."
       ],
-      "grammarHint": "Use 'das ist ein Platz' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Nominative indefinite article \"ein Dorf\".",
+      "keyGrammarPoint": "Indefinite Article (Nominative)",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
         "v-a1-c5-002",
-        "v-a1-c5-041"
+        "v-a1-c5-039"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -1906,21 +1927,22 @@
     {
       "id": "a1-c5-t66",
       "tier": "easy",
-      "english": "Is that a place?",
+      "english": "That is not a village.",
       "acceptedAnswers": [
-        "Ist das ein Ort?"
+        "Das ist kein Dorf."
       ],
-      "grammarHint": "Use 'das ist ein Ort' (nominative after sein).",
-      "keyGrammarPoint": "Nominative after sein",
+      "grammarHint": "Negate nouns with \"kein Dorf\".",
+      "keyGrammarPoint": "Negation with kein",
       "requiredVocabIds": [
         "v-a1-c1-037",
-        "v-a1-c5-001",
-        "v-a1-c5-002",
-        "v-a1-c5-042"
+        "v-a1-c5-003",
+        "v-a1-c5-039"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3355,21 +3377,25 @@
     {
       "id": "a1-c5-t135",
       "tier": "hard",
-      "english": "Which name is right?",
+      "english": "Anna reads the man, I do not need a man.",
       "acceptedAnswers": [
-        "Welcher Name ist richtig?"
+        "Anna liest den Mann, ich brauche keinen Mann."
       ],
-      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
-      "keyGrammarPoint": "Question: Welcher",
+      "grammarHint": "Definite article vs. accusative \"keinen\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-026",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-017",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3442,21 +3468,26 @@
     {
       "id": "a1-c5-t139",
       "tier": "hard",
-      "english": "Which word is right?",
+      "english": "Paul sees a man, but it is not my man.",
       "acceptedAnswers": [
-        "Welches Wort ist richtig?"
+        "Paul sieht einen Mann, es ist nicht mein Mann."
       ],
-      "grammarHint": "Question article 'Welches' matches gender 'das'.",
-      "keyGrammarPoint": "Question: Welches",
+      "grammarHint": "Use \"einen\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-027",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-017",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3529,21 +3560,24 @@
     {
       "id": "a1-c5-t143",
       "tier": "hard",
-      "english": "Which sentence is right?",
+      "english": "Anna reads the woman, I do not need a woman.",
       "acceptedAnswers": [
-        "Welcher Satz ist richtig?"
+        "Anna liest die Frau, ich brauche keine Frau."
       ],
-      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
-      "keyGrammarPoint": "Question: Welcher",
+      "grammarHint": "Definite article vs. accusative \"keine\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-028",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-018",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3616,21 +3650,26 @@
     {
       "id": "a1-c5-t147",
       "tier": "hard",
-      "english": "Which book is right?",
+      "english": "Paul sees a woman, but it is not my woman.",
       "acceptedAnswers": [
-        "Welches Buch ist richtig?"
+        "Paul sieht eine Frau, es ist nicht meine Frau."
       ],
-      "grammarHint": "Question article 'Welches' matches gender 'das'.",
-      "keyGrammarPoint": "Question: Welches",
+      "grammarHint": "Use \"eine\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-029",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-018",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3703,21 +3742,24 @@
     {
       "id": "a1-c5-t151",
       "tier": "hard",
-      "english": "Which newspaper is right?",
+      "english": "Anna reads the child, I do not need a child.",
       "acceptedAnswers": [
-        "Welche Zeitung ist richtig?"
+        "Anna liest das Kind, ich brauche kein Kind."
       ],
-      "grammarHint": "Question article 'Welche' matches gender 'die'.",
-      "keyGrammarPoint": "Question: Welche",
+      "grammarHint": "Definite article vs. accusative \"kein\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-030",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-019",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3790,21 +3832,26 @@
     {
       "id": "a1-c5-t155",
       "tier": "hard",
-      "english": "Which question is right?",
+      "english": "Paul sees a child, but it is not my child.",
       "acceptedAnswers": [
-        "Welche Frage ist richtig?"
+        "Paul sieht ein Kind, es ist nicht mein Kind."
       ],
-      "grammarHint": "Question article 'Welche' matches gender 'die'.",
-      "keyGrammarPoint": "Question: Welche",
+      "grammarHint": "Use \"ein\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-031",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-019",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3877,21 +3924,24 @@
     {
       "id": "a1-c5-t159",
       "tier": "hard",
-      "english": "Which answer is right?",
+      "english": "Anna reads the book, I do not need a book.",
       "acceptedAnswers": [
-        "Welche Antwort ist richtig?"
+        "Anna liest das Buch, ich brauche kein Buch."
       ],
-      "grammarHint": "Question article 'Welche' matches gender 'die'.",
-      "keyGrammarPoint": "Question: Welche",
+      "grammarHint": "Definite article vs. accusative \"kein\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-032",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-029",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -3964,21 +4014,26 @@
     {
       "id": "a1-c5-t163",
       "tier": "hard",
-      "english": "Which letter is right?",
+      "english": "Paul sees a book, but it is not my book.",
       "acceptedAnswers": [
-        "Welcher Buchstabe ist richtig?"
+        "Paul sieht ein Buch, es ist nicht mein Buch."
       ],
-      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
-      "keyGrammarPoint": "Question: Welcher",
+      "grammarHint": "Use \"ein\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-033",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-029",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4051,21 +4106,24 @@
     {
       "id": "a1-c5-t167",
       "tier": "hard",
-      "english": "Which example is right?",
+      "english": "Anna reads the newspaper, I do not need a newspaper.",
       "acceptedAnswers": [
-        "Welches Beispiel ist richtig?"
+        "Anna liest die Zeitung, ich brauche keine Zeitung."
       ],
-      "grammarHint": "Question article 'Welches' matches gender 'das'.",
-      "keyGrammarPoint": "Question: Welches",
+      "grammarHint": "Definite article vs. accusative \"keine\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-036",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-030",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4138,21 +4196,26 @@
     {
       "id": "a1-c5-t171",
       "tier": "hard",
-      "english": "Which city is right?",
+      "english": "Paul sees a newspaper, but it is not my newspaper.",
       "acceptedAnswers": [
-        "Welche Stadt ist richtig?"
+        "Paul sieht eine Zeitung, es ist nicht meine Zeitung."
       ],
-      "grammarHint": "Question article 'Welche' matches gender 'die'.",
-      "keyGrammarPoint": "Question: Welche",
+      "grammarHint": "Use \"eine\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-038",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-030",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4225,21 +4288,24 @@
     {
       "id": "a1-c5-t175",
       "tier": "hard",
-      "english": "Which village is right?",
+      "english": "Anna reads the question, I do not need a question.",
       "acceptedAnswers": [
-        "Welches Dorf ist richtig?"
+        "Anna liest die Frage, ich brauche keine Frage."
       ],
-      "grammarHint": "Question article 'Welches' matches gender 'das'.",
-      "keyGrammarPoint": "Question: Welches",
+      "grammarHint": "Definite article vs. accusative \"keine\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-039",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-031",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4312,21 +4378,26 @@
     {
       "id": "a1-c5-t179",
       "tier": "hard",
-      "english": "Which street is right?",
+      "english": "Paul sees a question, but it is not my question.",
       "acceptedAnswers": [
-        "Welche Straße ist richtig?"
+        "Paul sieht eine Frage, es ist nicht meine Frage."
       ],
-      "grammarHint": "Question article 'Welche' matches gender 'die'.",
-      "keyGrammarPoint": "Question: Welche",
+      "grammarHint": "Use \"eine\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-040",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-031",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4399,21 +4470,24 @@
     {
       "id": "a1-c5-t183",
       "tier": "hard",
-      "english": "Which square is right?",
+      "english": "Anna reads the answer, I do not need a answer.",
       "acceptedAnswers": [
-        "Welcher Platz ist richtig?"
+        "Anna liest die Antwort, ich brauche keine Antwort."
       ],
-      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
-      "keyGrammarPoint": "Question: Welcher",
+      "grammarHint": "Definite article vs. accusative \"keine\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-041",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-032",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4486,21 +4560,26 @@
     {
       "id": "a1-c5-t187",
       "tier": "hard",
-      "english": "Which place is right?",
+      "english": "Paul sees a answer, but it is not my answer.",
       "acceptedAnswers": [
-        "Welcher Ort ist richtig?"
+        "Paul sieht eine Antwort, es ist nicht meine Antwort."
       ],
-      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
-      "keyGrammarPoint": "Question: Welcher",
+      "grammarHint": "Use \"eine\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-042",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-032",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4573,21 +4652,24 @@
     {
       "id": "a1-c5-t191",
       "tier": "hard",
-      "english": "Which plan is right?",
+      "english": "Anna reads the word, I do not need a word.",
       "acceptedAnswers": [
-        "Welcher Plan ist richtig?"
+        "Anna liest das Wort, ich brauche kein Wort."
       ],
-      "grammarHint": "Question article 'Welcher' matches gender 'der'.",
-      "keyGrammarPoint": "Question: Welcher",
+      "grammarHint": "Definite article vs. accusative \"kein\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-043",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-027",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4660,21 +4742,26 @@
     {
       "id": "a1-c5-t195",
       "tier": "hard",
-      "english": "Which sight is right?",
+      "english": "Paul sees a word, but it is not my word.",
       "acceptedAnswers": [
-        "Welche Sehenswürdigkeit ist richtig?"
+        "Paul sieht ein Wort, es ist nicht mein Wort."
       ],
-      "grammarHint": "Question article 'Welche' matches gender 'die'.",
-      "keyGrammarPoint": "Question: Welche",
+      "grammarHint": "Use \"ein\" (accusative) and \"nicht\" + possessive.",
+      "keyGrammarPoint": "Possessive & nicht Negation",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c5-044",
+        "v-a1-c2-010",
+        "v-a1-c5-002",
+        "v-a1-c5-027",
+        "v-a1-c1-004",
         "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c5-004",
+        "v-a1-c5-007"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },
@@ -4747,21 +4834,25 @@
     {
       "id": "a1-c5-t199",
       "tier": "hard",
-      "english": "Which problem is right?",
+      "english": "Anna reads the sentence, I do not need a sentence.",
       "acceptedAnswers": [
-        "Welches Problem ist richtig?"
+        "Anna liest den Satz, ich brauche keinen Satz."
       ],
-      "grammarHint": "Question article 'Welches' matches gender 'das'.",
-      "keyGrammarPoint": "Question: Welches",
+      "grammarHint": "Definite article vs. accusative \"keinen\".",
+      "keyGrammarPoint": "Definite Article vs. kein",
       "requiredVocabIds": [
-        "v-a1-c5-016",
-        "v-a1-c2-031",
-        "v-a1-c1-037",
-        "v-a1-c1-035"
+        "v-a1-c2-008",
+        "v-a1-c5-001",
+        "v-a1-c5-028",
+        "v-a1-c1-001",
+        "v-a1-c2-021",
+        "v-a1-c5-003"
       ],
       "requiredConcepts": [
         "a1-c1",
         "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5"
       ]
     },

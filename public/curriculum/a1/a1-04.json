@@ -700,18 +700,19 @@
     {
       "id": "a1-04-t7",
       "tier": "easy",
-      "english": "I prefer chicken with rice.",
+      "english": "I like eating chicken with rice.",
       "acceptedAnswers": [
-        "Ich esse lieber Hähnchen mit Reis."
+        "Ich esse gern Hähnchen mit Reis."
       ],
-      "grammarHint": "'lieber' expresses preference.",
-      "keyGrammarPoint": "lieber + Hähnchen",
+      "grammarHint": "'gern' expresses enjoyment / preference.",
+      "keyGrammarPoint": "gern + Hähnchen",
       "requiredVocabIds": [
         "v-a1-c1-001",
-        "v-a1-04-001",
+        "v-a1-c2-005",
         "v-a1-c1-033",
         "v-a1-04-012",
-        "v-a1-c4-023"
+        "v-a1-c6-006",
+        "v-a1-04-013"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -968,18 +969,22 @@
     {
       "id": "a1-04-t17",
       "tier": "intermediate",
-      "english": "He prefers tea, but she prefers coffee with milk.",
+      "english": "He likes drinking tea, but she likes drinking coffee with milk.",
       "acceptedAnswers": [
-        "Er trinkt lieber Tee, aber sie trinkt lieber Kaffee mit Milch."
+        "Er trinkt gern Tee, aber sie trinkt gern Kaffee mit Milch."
       ],
-      "grammarHint": "'lieber trinken' for drink preference.",
-      "keyGrammarPoint": "lieber",
+      "grammarHint": "'gern trinken' expresses drink preference.",
+      "keyGrammarPoint": "gern",
       "requiredVocabIds": [
         "v-a1-c1-002",
         "v-a1-c2-006",
         "v-a1-c1-033",
         "v-a1-04-030",
-        "v-a1-c7-002"
+        "v-a1-c7-002",
+        "v-a1-c1-003",
+        "v-a1-04-029",
+        "v-a1-c6-006",
+        "v-a1-04-028"
       ],
       "requiredConcepts": [
         "a1-c1",

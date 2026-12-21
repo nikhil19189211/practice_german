@@ -53,32 +53,388 @@
     {
       "id": "b2-c1-t1",
       "tier": "easy",
-      "english": "This rule is very important.",
+      "english": "The door is already closed.",
       "acceptedAnswers": [
-        "Diese Regel ist sehr wichtig."
+        "Die Tür ist schon geschlossen."
       ],
-      "grammarHint": "sein + Partizip II, sich lassen + Inf., -bar/-lich adjectives",
-      "keyGrammarPoint": "Extended Passive Forms"
+      "grammarHint": "Zustandspassiv uses 'sein' + Partizip II to describe a state.",
+      "keyGrammarPoint": "Zustandspassiv (Präsens)",
+      "requiredVocabIds": [
+        "v-a2-02-010",
+        "v-a1-c1-037",
+        "v-a1-c7-026",
+        "v-a1-c3-035"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
     },
     {
       "id": "b2-c1-t2",
-      "tier": "intermediate",
-      "english": "We are practicing new sentences today.",
+      "tier": "easy",
+      "english": "This rule is easily understandable.",
       "acceptedAnswers": [
-        "Wir üben heute neue Sätze."
+        "Diese Regel ist leicht verständlich."
       ],
-      "grammarHint": "sein + Partizip II, sich lassen + Inf., -bar/-lich adjectives",
-      "keyGrammarPoint": "Extended Passive Forms"
+      "grammarHint": "Adjectives ending in '-lich' express passive possibility.",
+      "keyGrammarPoint": "Passiversatz: -lich",
+      "requiredVocabIds": [
+        "v-b1-08-074",
+        "v-a1-c1-037",
+        "v-a1-c8-021",
+        "v-b1-c6-044"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
     },
     {
       "id": "b2-c1-t3",
-      "tier": "hard",
-      "english": "Please translate this sentence.",
+      "tier": "easy",
+      "english": "The problem can be solved quickly.",
       "acceptedAnswers": [
-        "Bitte übersetzen Sie diesen Satz."
+        "Das Problem lässt sich schnell lösen."
       ],
-      "grammarHint": "sein + Partizip II, sich lassen + Inf., -bar/-lich adjectives",
-      "keyGrammarPoint": "Extended Passive Forms"
+      "grammarHint": "Use 'sich lassen + Infinitiv' as a passive alternative.",
+      "keyGrammarPoint": "Passiversatz: sich lassen",
+      "requiredVocabIds": [
+        "v-a1-c2-031",
+        "v-a1-c1-012",
+        "v-a1-c8-019",
+        "v-b1-01-077"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
+    },
+    {
+      "id": "b2-c1-t4",
+      "tier": "intermediate",
+      "english": "The report was already written yesterday.",
+      "acceptedAnswers": [
+        "Der Bericht war gestern schon geschrieben."
+      ],
+      "grammarHint": "Past state passive uses 'war' + Partizip II.",
+      "keyGrammarPoint": "Zustandspassiv (Präteritum)",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-b1-03-070",
+        "v-a1-c1-037",
+        "v-a1-c8-001",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
+    },
+    {
+      "id": "b2-c1-t5",
+      "tier": "intermediate",
+      "english": "Many tasks are easy to practice.",
+      "acceptedAnswers": [
+        "Viele Aufgaben sind leicht zu üben."
+      ],
+      "grammarHint": "Use 'sein + zu + Infinitiv' for modal passive meaning.",
+      "keyGrammarPoint": "Passiversatz: sein + zu + Infinitiv",
+      "requiredVocabIds": [
+        "v-a1-c1-037",
+        "v-a1-c8-021",
+        "v-a1-c6-009",
+        "v-a2-05-036"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
+    },
+    {
+      "id": "b2-c1-t6",
+      "tier": "intermediate",
+      "english": "Such mistakes are hardly avoidable.",
+      "acceptedAnswers": [
+        "Solche Fehler sind kaum vermeidbar."
+      ],
+      "grammarHint": "Adjectives ending in '-bar' replace 'können + Passiv'.",
+      "keyGrammarPoint": "Passiversatz: Adjektive auf -bar",
+      "requiredVocabIds": [
+        "v-b1-c3-002",
+        "v-a1-05-027",
+        "v-a1-c1-037",
+        "v-b1-c6-008"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
+    },
+    {
+      "id": "b2-c1-t7",
+      "tier": "hard",
+      "english": "The contract is signed; therefore work can begin now.",
+      "acceptedAnswers": [
+        "Der Vertrag ist unterschrieben, deshalb kann die Arbeit jetzt beginnen."
+      ],
+      "grammarHint": "Contrast resulting state ('ist unterschrieben') with 'deshalb' + action.",
+      "keyGrammarPoint": "Zustandspassiv + deshalb",
+      "requiredVocabIds": [
+        "v-a1-c5-001",
+        "v-a2-10-001",
+        "v-a2-c7-004",
+        "v-a1-05-001",
+        "v-a1-c7-019",
+        "v-a1-c3-016"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
+    },
+    {
+      "id": "b2-c1-t8",
+      "tier": "hard",
+      "english": "This difficult sentence cannot be translated word for word.",
+      "acceptedAnswers": [
+        "Dieser schwierige Satz lässt sich nicht Wort für Wort übersetzen."
+      ],
+      "grammarHint": "Combine 'nicht' with 'sich lassen + Infinitiv'.",
+      "keyGrammarPoint": "Negiertes Passiversatz mit sich lassen",
+      "requiredVocabIds": [
+        "v-a1-c5-011",
+        "v-a1-c5-028",
+        "v-a1-c1-012",
+        "v-a1-c5-004",
+        "v-a1-c5-027",
+        "v-a1-c6-010",
+        "v-a2-10-029"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
+    },
+    {
+      "id": "b2-c1-t9",
+      "tier": "hard",
+      "english": "All examples had already been checked before the meeting.",
+      "acceptedAnswers": [
+        "Alle Beispiele waren vor dem Treffen schon geprüft."
+      ],
+      "grammarHint": "Use past state passive ('waren ... geprüft') to show completion.",
+      "keyGrammarPoint": "Zustandspassiv im Präteritum",
+      "requiredVocabIds": [
+        "v-a1-c5-013",
+        "v-a1-c1-037",
+        "v-a1-c6-015",
+        "v-a1-c5-001",
+        "v-a1-c8-034",
+        "v-a1-c7-026"
+      ],
+      "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
+        "a1-c5",
+        "a1-c6",
+        "a1-c7",
+        "a1-c8",
+        "a2-c1",
+        "a2-c2",
+        "a2-c3",
+        "a2-c4",
+        "a2-c5",
+        "a2-c6",
+        "a2-c7",
+        "b1-c1",
+        "b1-c2",
+        "b1-c3",
+        "b1-c4",
+        "b1-c5",
+        "b1-c6",
+        "b1-c7",
+        "b1-c8",
+        "b2-c1"
+      ]
     }
   ]
 }

@@ -1535,18 +1535,21 @@
     {
       "id": "a1-c6-t53",
       "tier": "easy",
-      "english": "Are you coming with Anna?",
+      "english": "You (sg. inf.) come with Anna.",
       "acceptedAnswers": [
-        "Kommst du mit Anna?"
+        "Du kommst mit Anna."
       ],
-      "grammarHint": "'mit' + name.",
-      "keyGrammarPoint": "mit",
+      "grammarHint": "\"mit\" always takes dative.",
+      "keyGrammarPoint": "Preposition: mit + Dative",
       "requiredVocabIds": [
         "v-a1-c1-040",
-        "v-a1-c1-008",
         "v-a1-c6-006"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -1631,18 +1634,21 @@
     {
       "id": "a1-c6-t58",
       "tier": "easy",
-      "english": "Are you coming with Paul?",
+      "english": "You (sg. inf.) go with Paul.",
       "acceptedAnswers": [
-        "Kommst du mit Paul?"
+        "Du gehst mit Paul."
       ],
-      "grammarHint": "'mit' + name.",
-      "keyGrammarPoint": "mit",
+      "grammarHint": "\"mit\" takes dative.",
+      "keyGrammarPoint": "Preposition: mit + Dative",
       "requiredVocabIds": [
-        "v-a1-c1-040",
-        "v-a1-c1-008",
+        "v-a1-c1-041",
         "v-a1-c6-006"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -1727,18 +1733,20 @@
     {
       "id": "a1-c6-t63",
       "tier": "easy",
-      "english": "Are you coming with Lisa?",
+      "english": "You (sg. inf.) stay with Lisa.",
       "acceptedAnswers": [
-        "Kommst du mit Lisa?"
+        "Du bleibst bei Lisa."
       ],
-      "grammarHint": "'mit' + name.",
-      "keyGrammarPoint": "mit",
+      "grammarHint": "\"bei\" takes dative.",
+      "keyGrammarPoint": "Preposition: bei + Dative",
       "requiredVocabIds": [
-        "v-a1-c1-040",
-        "v-a1-c1-008",
-        "v-a1-c6-006"
+        "v-a1-c6-005"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -3195,20 +3203,24 @@
     {
       "id": "a1-c6-t134",
       "tier": "intermediate",
-      "english": "Are you driving through the village? (formal)",
+      "english": "In the evening we arrive in Berlin.",
       "acceptedAnswers": [
-        "Fahren Sie durch das Dorf?"
+        "Am Abend kommen wir in Berlin an."
       ],
-      "grammarHint": "'durch' always takes accusative.",
-      "keyGrammarPoint": "durch + Akkusativ",
+      "grammarHint": "\"am Abend\" for evening, \"in Berlin\" for city.",
+      "keyGrammarPoint": "am Abend + in + ankommen",
       "requiredVocabIds": [
-        "v-a1-c2-007",
-        "v-a1-c1-003",
-        "v-a1-c6-020",
-        "v-a1-c5-001",
-        "v-a1-c5-039"
+        "v-a1-c6-037",
+        "v-a1-c1-040",
+        "v-a1-c1-005",
+        "v-a1-c6-001",
+        "v-a1-c6-002"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -3384,20 +3396,27 @@
     {
       "id": "a1-c6-t143",
       "tier": "hard",
-      "english": "Excuse me, are you waiting outside in front of the hall? (formal)",
+      "english": "Against my plan, he drives to Vienna in the evening.",
       "acceptedAnswers": [
-        "Entschuldigung, warten Sie draußen vor der Halle?"
+        "Gegen meinen Plan fährt er am Abend nach Wien."
       ],
-      "grammarHint": "Dative 'vor der Halle' for waiting position.",
-      "keyGrammarPoint": "draußen vor der",
+      "grammarHint": "\"gegen\" takes accusative (\"meinen Plan\"), \"nach\" for cities.",
+      "keyGrammarPoint": "gegen (Akk.) + am + nach",
       "requiredVocabIds": [
-        "v-a1-c1-023",
-        "v-a1-c3-031",
-        "v-a1-c1-003",
-        "v-a1-c6-034",
-        "v-a1-c6-015"
+        "v-a1-c6-017",
+        "v-a1-c5-007",
+        "v-a1-c5-043",
+        "v-a1-c2-007",
+        "v-a1-c1-002",
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c6-007"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -3405,20 +3424,25 @@
     {
       "id": "a1-c6-t144",
       "tier": "hard",
-      "english": "Against my plan, he is flying to Vienna in the evening.",
+      "english": "He drives from Berlin to Hamburg in the evening.",
       "acceptedAnswers": [
-        "Gegen meinen Plan fliegt er am Abend nach Wien."
+        "Er fährt am Abend von Berlin nach Hamburg."
       ],
-      "grammarHint": "'gegen meinen Plan' (Akk) in pos 1.",
-      "keyGrammarPoint": "gegen + Akk + V2",
+      "grammarHint": "\"von ... nach\" expresses origin to city destination.",
+      "keyGrammarPoint": "am Abend + von ... nach",
       "requiredVocabIds": [
-        "v-a1-c6-017",
-        "v-a1-c5-007",
-        "v-a1-c5-043",
-        "v-a1-c4-007",
-        "v-a1-c1-002"
+        "v-a1-c1-002",
+        "v-a1-c2-007",
+        "v-a1-c6-002",
+        "v-a1-c6-037",
+        "v-a1-c6-008",
+        "v-a1-c6-007"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -3509,20 +3533,25 @@
     {
       "id": "a1-c6-t149",
       "tier": "hard",
-      "english": "He is flying from Berlin to Hamburg in the evening.",
+      "english": "He drives from Munich to Vienna in the evening.",
       "acceptedAnswers": [
-        "Er fliegt am Abend von Berlin nach Hamburg."
+        "Er fährt am Abend von München nach Wien."
       ],
-      "grammarHint": "Time ('am Abend') before place.",
-      "keyGrammarPoint": "Time before Place",
+      "grammarHint": "Use \"fahren\" (fährt) + \"am Abend\" + \"von ... nach\".",
+      "keyGrammarPoint": "am Abend + von ... nach",
       "requiredVocabIds": [
         "v-a1-c1-002",
-        "v-a1-c4-007",
+        "v-a1-c2-007",
         "v-a1-c6-002",
         "v-a1-c6-037",
-        "v-a1-c6-008"
+        "v-a1-c6-008",
+        "v-a1-c6-007"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -3802,20 +3831,25 @@
     {
       "id": "a1-c6-t163",
       "tier": "hard",
-      "english": "He is flying from München to Wien in the evening.",
+      "english": "He drives from Cologne to Frankfurt in the evening.",
       "acceptedAnswers": [
-        "Er fliegt am Abend von München nach Wien."
+        "Er fährt am Abend von Köln nach Frankfurt."
       ],
-      "grammarHint": "Time ('am Abend') before place.",
-      "keyGrammarPoint": "Time before Place",
+      "grammarHint": "Use \"am Abend\" + \"von ... nach\".",
+      "keyGrammarPoint": "am Abend + von ... nach",
       "requiredVocabIds": [
         "v-a1-c1-002",
-        "v-a1-c4-007",
+        "v-a1-c2-007",
         "v-a1-c6-002",
         "v-a1-c6-037",
-        "v-a1-c6-008"
+        "v-a1-c6-008",
+        "v-a1-c6-007"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -4032,20 +4066,25 @@
     {
       "id": "a1-c6-t174",
       "tier": "hard",
-      "english": "He is flying from Köln to Frankfurt in the evening.",
+      "english": "He drives from Dresden to Stuttgart in the evening.",
       "acceptedAnswers": [
-        "Er fliegt am Abend von Köln nach Frankfurt."
+        "Er fährt am Abend von Dresden nach Stuttgart."
       ],
-      "grammarHint": "Time ('am Abend') before place.",
-      "keyGrammarPoint": "Time before Place",
+      "grammarHint": "Use \"am Abend\" + \"von ... nach\".",
+      "keyGrammarPoint": "am Abend + von ... nach",
       "requiredVocabIds": [
         "v-a1-c1-002",
-        "v-a1-c4-007",
+        "v-a1-c2-007",
         "v-a1-c6-002",
         "v-a1-c6-037",
-        "v-a1-c6-008"
+        "v-a1-c6-008",
+        "v-a1-c6-007"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -4262,20 +4301,25 @@
     {
       "id": "a1-c6-t185",
       "tier": "hard",
-      "english": "He is flying from Dresden to Stuttgart in the evening.",
+      "english": "He drives from Mainz to Basel in the evening.",
       "acceptedAnswers": [
-        "Er fliegt am Abend von Dresden nach Stuttgart."
+        "Er fährt am Abend von Mainz nach Basel."
       ],
-      "grammarHint": "Time ('am Abend') before place.",
-      "keyGrammarPoint": "Time before Place",
+      "grammarHint": "Use \"am Abend\" + \"von ... nach\".",
+      "keyGrammarPoint": "am Abend + von ... nach",
       "requiredVocabIds": [
         "v-a1-c1-002",
-        "v-a1-c4-007",
+        "v-a1-c2-007",
         "v-a1-c6-002",
         "v-a1-c6-037",
-        "v-a1-c6-008"
+        "v-a1-c6-008",
+        "v-a1-c6-007"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]
@@ -4492,20 +4536,23 @@
     {
       "id": "a1-c6-t196",
       "tier": "hard",
-      "english": "He is flying from Mainz to Basel in the evening.",
+      "english": "She arrives in the evening, she walks straight ahead.",
       "acceptedAnswers": [
-        "Er fliegt am Abend von Mainz nach Basel."
+        "Sie kommt am Abend an, sie geht geradeaus."
       ],
-      "grammarHint": "Time ('am Abend') before place.",
-      "keyGrammarPoint": "Time before Place",
+      "grammarHint": "\"am Abend\" + separable \"ankommen\" + \"geradeaus\".",
+      "keyGrammarPoint": "Time Preposition am + geradeaus",
       "requiredVocabIds": [
-        "v-a1-c1-002",
-        "v-a1-c4-007",
-        "v-a1-c6-002",
+        "v-a1-c1-003",
         "v-a1-c6-037",
-        "v-a1-c6-008"
+        "v-a1-c6-002",
+        "v-a1-c6-033"
       ],
       "requiredConcepts": [
+        "a1-c1",
+        "a1-c2",
+        "a1-c3",
+        "a1-c4",
         "a1-c5",
         "a1-c6"
       ]

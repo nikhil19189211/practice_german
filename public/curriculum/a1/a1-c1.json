@@ -645,16 +645,15 @@
     {
       "id": "a1-c1-t6",
       "tier": "easy",
-      "english": "Are you doing well? (informal)",
+      "english": "I am good.",
       "acceptedAnswers": [
-        "Geht es dir gut?"
+        "Ich bin gut."
       ],
-      "grammarHint": "Informal dative pronoun 'dir' in 'Geht es dir gut?'",
-      "keyGrammarPoint": "Dative pronoun dir",
+      "grammarHint": "Nominative \"Ich\" pairs with \"bin\".",
+      "keyGrammarPoint": "Pronoun + sein",
       "requiredVocabIds": [
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009",
+        "v-a1-c1-001",
+        "v-a1-c1-037",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -724,17 +723,16 @@
     {
       "id": "a1-c1-t10",
       "tier": "easy",
-      "english": "Are you doing well? (formal)",
+      "english": "I am clear.",
       "acceptedAnswers": [
-        "Geht es Ihnen gut?"
+        "Ich bin klar."
       ],
-      "grammarHint": "Formal dative pronoun is 'Ihnen' (capitalized).",
-      "keyGrammarPoint": "Formal dative Ihnen",
+      "grammarHint": "Nominative \"Ich\" pairs with \"bin\".",
+      "keyGrammarPoint": "Pronoun + sein",
       "requiredVocabIds": [
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-007",
-        "v-a1-c1-031"
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c1-034"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -743,17 +741,16 @@
     {
       "id": "a1-c1-t11",
       "tier": "easy",
-      "english": "Are you all doing well?",
+      "english": "I am right.",
       "acceptedAnswers": [
-        "Geht es euch gut?"
+        "Ich bin richtig."
       ],
-      "grammarHint": "Plural informal dative is 'euch'.",
-      "keyGrammarPoint": "Dative pronoun euch",
+      "grammarHint": "Nominative \"Ich\" pairs with \"bin\".",
+      "keyGrammarPoint": "Pronoun + sein",
       "requiredVocabIds": [
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-006",
-        "v-a1-c1-031"
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c1-035"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -814,16 +811,16 @@
     {
       "id": "a1-c1-t15",
       "tier": "easy",
-      "english": "No, thank you.",
+      "english": "I am wrong.",
       "acceptedAnswers": [
-        "Nein, danke.",
-        "Nein, danke!"
+        "Ich bin falsch."
       ],
-      "grammarHint": "'nein' = no, 'danke' = thank you.",
-      "keyGrammarPoint": "nein / danke",
+      "grammarHint": "Nominative \"Ich\" pairs with \"bin\".",
+      "keyGrammarPoint": "Pronoun + sein",
       "requiredVocabIds": [
-        "v-a1-c1-016",
-        "v-a1-c1-025"
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c1-036"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -850,16 +847,17 @@
     {
       "id": "a1-c1-t17",
       "tier": "easy",
-      "english": "You are welcome. / Please.",
+      "english": "I am very good.",
       "acceptedAnswers": [
-        "Bitte sehr.",
-        "Bitte!"
+        "Ich bin sehr gut."
       ],
-      "grammarHint": "Polite response 'Bitte sehr'.",
-      "keyGrammarPoint": "bitte / sehr",
+      "grammarHint": "Nominative \"Ich\" pairs with \"bin\".",
+      "keyGrammarPoint": "Pronoun + sein",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-030"
+        "v-a1-c1-001",
+        "v-a1-c1-037",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -992,18 +990,15 @@
     {
       "id": "a1-c1-t25",
       "tier": "easy",
-      "english": "Yes, it is clear.",
+      "english": "I go gladly.",
       "acceptedAnswers": [
-        "Ja, es ist klar.",
-        "Klar!"
+        "Ich gehe gern."
       ],
-      "grammarHint": "'klar' means clear.",
-      "keyGrammarPoint": "es ist klar",
+      "grammarHint": "Present tense \"Ich gehe\".",
+      "keyGrammarPoint": "Pronoun + gehen",
       "requiredVocabIds": [
-        "v-a1-c1-015",
-        "v-a1-c1-004",
-        "v-a1-c1-037",
-        "v-a1-c1-034"
+        "v-a1-c1-001",
+        "v-a1-c1-033"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -1736,14 +1731,15 @@
     {
       "id": "a1-c1-t68",
       "tier": "intermediate",
-      "english": "Are you coming? (sg. inf.)",
+      "english": "I answer you (sg. inf.).",
       "acceptedAnswers": [
-        "Kommst du?"
+        "Ich antworte dir."
       ],
-      "grammarHint": "Yes/no questions put the verb first.",
-      "keyGrammarPoint": "Verb-first yes/no question",
+      "grammarHint": "\"antworten\" takes dative \"dir\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-040",
+        "v-a1-c1-001",
+        "v-a1-c1-044",
         "v-a1-c1-009"
       ],
       "requiredConcepts": [
@@ -1753,16 +1749,16 @@
     {
       "id": "a1-c1-t69",
       "tier": "intermediate",
-      "english": "Do you know him? (sg. inf.)",
+      "english": "I thank you (sg. inf.).",
       "acceptedAnswers": [
-        "Kennst du ihn?"
+        "Ich danke dir."
       ],
-      "grammarHint": "Verb first, then subject 'du', then accusative 'ihn'.",
-      "keyGrammarPoint": "Question + Accusative",
+      "grammarHint": "\"danken\" takes dative \"dir\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-009",
-        "v-a1-c1-010"
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c1-009"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -1771,16 +1767,16 @@
     {
       "id": "a1-c1-t70",
       "tier": "intermediate",
-      "english": "Do you know me? (formal)",
+      "english": "I answer him.",
       "acceptedAnswers": [
-        "Kennen Sie mich?"
+        "Ich antworte ihm."
       ],
-      "grammarHint": "Put 'Kennen' first before formal 'Sie'.",
-      "keyGrammarPoint": "Formal question + mich",
+      "grammarHint": "\"antworten\" takes dative \"ihm\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-007",
-        "v-a1-c1-001"
+        "v-a1-c1-001",
+        "v-a1-c1-044",
+        "v-a1-c1-011"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -1789,15 +1785,15 @@
     {
       "id": "a1-c1-t71",
       "tier": "intermediate",
-      "english": "Do you thank him? (sg. inf.)",
+      "english": "I thank him.",
       "acceptedAnswers": [
-        "Dankst du ihm?"
+        "Ich danke ihm."
       ],
-      "grammarHint": "'danken' takes a dative object ('ihm').",
-      "keyGrammarPoint": "danken + Dativ",
+      "grammarHint": "\"danken\" takes dative \"ihm\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-025",
-        "v-a1-c1-009",
+        "v-a1-c1-001",
+        "v-a1-c1-017",
         "v-a1-c1-011"
       ],
       "requiredConcepts": [
@@ -2101,16 +2097,16 @@
     {
       "id": "a1-c1-t88",
       "tier": "intermediate",
-      "english": "Are you answering me? (sg. inf.)",
+      "english": "I answer her.",
       "acceptedAnswers": [
-        "Antwortest du mir?"
+        "Ich antworte ihr."
       ],
-      "grammarHint": "'antworten' takes dative ('mir').",
-      "keyGrammarPoint": "antworten + Dativ",
+      "grammarHint": "\"antworten\" takes dative \"ihr\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
+        "v-a1-c1-001",
         "v-a1-c1-044",
-        "v-a1-c1-009",
-        "v-a1-c1-001"
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2119,17 +2115,16 @@
     {
       "id": "a1-c1-t89",
       "tier": "intermediate",
-      "english": "Please answer me! (formal)",
+      "english": "I thank her.",
       "acceptedAnswers": [
-        "Bitte antworten Sie mir!"
+        "Ich danke ihr."
       ],
-      "grammarHint": "Formal imperative uses 'Verb + Sie'.",
-      "keyGrammarPoint": "Formal imperative + mir",
+      "grammarHint": "\"danken\" takes dative \"ihr\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-044",
-        "v-a1-c1-007",
-        "v-a1-c1-001"
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2138,16 +2133,16 @@
     {
       "id": "a1-c1-t90",
       "tier": "intermediate",
-      "english": "Please ask Paul! (formal)",
+      "english": "I answer us.",
       "acceptedAnswers": [
-        "Bitte fragen Sie Paul!"
+        "Ich antworte uns."
       ],
-      "grammarHint": "Formal imperative + accusative name.",
-      "keyGrammarPoint": "Formal imperative",
+      "grammarHint": "\"antworten\" takes dative \"uns\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-043",
-        "v-a1-c1-007"
+        "v-a1-c1-001",
+        "v-a1-c1-044",
+        "v-a1-c1-005"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2156,16 +2151,16 @@
     {
       "id": "a1-c1-t91",
       "tier": "intermediate",
-      "english": "Please come! (formal)",
+      "english": "I thank us.",
       "acceptedAnswers": [
-        "Bitte kommen Sie!"
+        "Ich danke uns."
       ],
-      "grammarHint": "Polite request with 'Sie'.",
-      "keyGrammarPoint": "Formal imperative",
+      "grammarHint": "\"danken\" takes dative \"uns\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-040",
-        "v-a1-c1-007"
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c1-005"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2174,15 +2169,16 @@
     {
       "id": "a1-c1-t92",
       "tier": "intermediate",
-      "english": "Come! (sg. inf.)",
+      "english": "I answer you all.",
       "acceptedAnswers": [
-        "Komm!",
-        "Komm bitte!"
+        "Ich antworte euch."
       ],
-      "grammarHint": "Informal singular imperative drops '-st' / '-en'.",
-      "keyGrammarPoint": "du-Imperative",
+      "grammarHint": "\"antworten\" takes dative \"euch\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-040"
+        "v-a1-c1-001",
+        "v-a1-c1-044",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2191,15 +2187,16 @@
     {
       "id": "a1-c1-t93",
       "tier": "intermediate",
-      "english": "Ask Lukas! (sg. inf.)",
+      "english": "I thank you all.",
       "acceptedAnswers": [
-        "Frag Lukas!",
-        "Frage Lukas!"
+        "Ich danke euch."
       ],
-      "grammarHint": "Informal imperative of 'fragen'.",
-      "keyGrammarPoint": "du-Imperative",
+      "grammarHint": "\"danken\" takes dative \"euch\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-043"
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2208,15 +2205,16 @@
     {
       "id": "a1-c1-t94",
       "tier": "intermediate",
-      "english": "Answer him! (pl. inf.)",
+      "english": "I answer them.",
       "acceptedAnswers": [
-        "Antwortet ihm!"
+        "Ich antworte ihnen."
       ],
-      "grammarHint": "Plural informal imperative matches 'ihr' form.",
-      "keyGrammarPoint": "ihr-Imperative",
+      "grammarHint": "\"antworten\" takes dative \"ihnen\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
+        "v-a1-c1-001",
         "v-a1-c1-044",
-        "v-a1-c1-011"
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2242,15 +2240,16 @@
     {
       "id": "a1-c1-t96",
       "tier": "intermediate",
-      "english": "Thank her! (pl. inf.)",
+      "english": "I thank them.",
       "acceptedAnswers": [
-        "Dankt ihr!"
+        "Ich danke ihnen."
       ],
-      "grammarHint": "'ihr'-imperative + feminine dative 'ihr'.",
-      "keyGrammarPoint": "ihr-Imperative + Dativ",
+      "grammarHint": "\"danken\" takes dative \"ihnen\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-025",
-        "v-a1-c1-007"
+        "v-a1-c1-001",
+        "v-a1-c1-017",
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2277,16 +2276,15 @@
     {
       "id": "a1-c1-t98",
       "tier": "intermediate",
-      "english": "He asks himself.",
+      "english": "You (sg. inf.) know me.",
       "acceptedAnswers": [
-        "Er fragt sich."
+        "Du kennst mich."
       ],
-      "grammarHint": "3rd singular reflexive is 'sich'.",
-      "keyGrammarPoint": "Reflexive pronoun sich",
+      "grammarHint": "\"kennen\" takes accusative \"mich\".",
+      "keyGrammarPoint": "Accusative Pronoun (kennen)",
       "requiredVocabIds": [
-        "v-a1-c1-002",
-        "v-a1-c1-043",
-        "v-a1-c1-012"
+        "v-a1-c1-045",
+        "v-a1-c1-001"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2350,15 +2348,15 @@
     {
       "id": "a1-c1-t102",
       "tier": "intermediate",
-      "english": "Are you Tom? (sg. inf.)",
+      "english": "You (sg. inf.) ask me.",
       "acceptedAnswers": [
-        "Bist du Tom?"
+        "Du fragst mich."
       ],
-      "grammarHint": "Verb first in yes/no questions.",
-      "keyGrammarPoint": "sein question",
+      "grammarHint": "\"fragen\" takes accusative \"mich\".",
+      "keyGrammarPoint": "Accusative Pronoun (fragen)",
       "requiredVocabIds": [
-        "v-a1-c1-037",
-        "v-a1-c1-009"
+        "v-a1-c1-043",
+        "v-a1-c1-001"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2367,15 +2365,15 @@
     {
       "id": "a1-c1-t103",
       "tier": "intermediate",
-      "english": "Is he Paul?",
+      "english": "You (sg. inf.) ask him.",
       "acceptedAnswers": [
-        "Ist er Paul?"
+        "Du fragst ihn."
       ],
-      "grammarHint": "3rd sg of 'sein' is 'ist'.",
-      "keyGrammarPoint": "ist er ...?",
+      "grammarHint": "\"fragen\" takes accusative \"ihn\".",
+      "keyGrammarPoint": "Accusative Pronoun (fragen)",
       "requiredVocabIds": [
-        "v-a1-c1-037",
-        "v-a1-c1-002"
+        "v-a1-c1-043",
+        "v-a1-c1-010"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2384,15 +2382,15 @@
     {
       "id": "a1-c1-t104",
       "tier": "intermediate",
-      "english": "Is she Anna?",
+      "english": "You (sg. inf.) know her.",
       "acceptedAnswers": [
-        "Ist sie Anna?"
+        "Du kennst sie."
       ],
-      "grammarHint": "3rd sg of 'sein' is 'ist'.",
-      "keyGrammarPoint": "ist sie ...?",
+      "grammarHint": "\"kennen\" takes accusative \"sie\".",
+      "keyGrammarPoint": "Accusative Pronoun (kennen)",
       "requiredVocabIds": [
-        "v-a1-c1-037",
-        "v-a1-c1-007"
+        "v-a1-c1-045",
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2401,15 +2399,15 @@
     {
       "id": "a1-c1-t105",
       "tier": "intermediate",
-      "english": "Are you Lisa? (formal)",
+      "english": "You (sg. inf.) ask her.",
       "acceptedAnswers": [
-        "Sind Sie Lisa?"
+        "Du fragst sie."
       ],
-      "grammarHint": "Formal 'Sie' uses 'sind'.",
-      "keyGrammarPoint": "Sind Sie ...?",
+      "grammarHint": "\"fragen\" takes accusative \"sie\".",
+      "keyGrammarPoint": "Accusative Pronoun (fragen)",
       "requiredVocabIds": [
-        "v-a1-c1-037",
-        "v-a1-c1-007"
+        "v-a1-c1-043",
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2418,16 +2416,15 @@
     {
       "id": "a1-c1-t106",
       "tier": "intermediate",
-      "english": "Are we right?",
+      "english": "You (sg. inf.) answer me.",
       "acceptedAnswers": [
-        "Sind wir richtig?"
+        "Du antwortest mir."
       ],
-      "grammarHint": "1st plural 'sind wir'.",
-      "keyGrammarPoint": "sind wir ...?",
+      "grammarHint": "\"antworten\" takes dative \"mir\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-037",
-        "v-a1-c1-005",
-        "v-a1-c1-035"
+        "v-a1-c1-044",
+        "v-a1-c1-001"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2436,16 +2433,15 @@
     {
       "id": "a1-c1-t107",
       "tier": "intermediate",
-      "english": "Do you have it? (sg. inf.)",
+      "english": "You (sg. inf.) thank me.",
       "acceptedAnswers": [
-        "Hast du es?"
+        "Du dankst mir."
       ],
-      "grammarHint": "Yes/no question with 'haben'.",
-      "keyGrammarPoint": "haben question",
+      "grammarHint": "\"danken\" takes dative \"mir\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-038",
-        "v-a1-c1-009",
-        "v-a1-c1-004"
+        "v-a1-c1-025",
+        "v-a1-c1-001"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2454,16 +2450,15 @@
     {
       "id": "a1-c1-t108",
       "tier": "intermediate",
-      "english": "Does he have it?",
+      "english": "You (sg. inf.) answer him.",
       "acceptedAnswers": [
-        "Hat er es?"
+        "Du antwortest ihm."
       ],
-      "grammarHint": "3rd sg 'hat er es?'.",
-      "keyGrammarPoint": "hat er es?",
+      "grammarHint": "\"antworten\" takes dative \"ihm\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-038",
-        "v-a1-c1-002",
-        "v-a1-c1-004"
+        "v-a1-c1-044",
+        "v-a1-c1-011"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2472,16 +2467,15 @@
     {
       "id": "a1-c1-t109",
       "tier": "intermediate",
-      "english": "Does she have it?",
+      "english": "You (sg. inf.) thank him.",
       "acceptedAnswers": [
-        "Hat sie es?"
+        "Du dankst ihm."
       ],
-      "grammarHint": "3rd sg 'hat sie es?'.",
-      "keyGrammarPoint": "hat sie es?",
+      "grammarHint": "\"danken\" takes dative \"ihm\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-038",
-        "v-a1-c1-007",
-        "v-a1-c1-004"
+        "v-a1-c1-025",
+        "v-a1-c1-011"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2490,16 +2484,15 @@
     {
       "id": "a1-c1-t110",
       "tier": "intermediate",
-      "english": "Do you all have it?",
+      "english": "You (sg. inf.) answer her.",
       "acceptedAnswers": [
-        "Habt ihr es?"
+        "Du antwortest ihr."
       ],
-      "grammarHint": "2nd plural 'habt ihr es?'.",
-      "keyGrammarPoint": "habt ihr es?",
+      "grammarHint": "\"antworten\" takes dative \"ihr\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-038",
-        "v-a1-c1-007",
-        "v-a1-c1-004"
+        "v-a1-c1-044",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2508,16 +2501,15 @@
     {
       "id": "a1-c1-t111",
       "tier": "intermediate",
-      "english": "Do you have it? (formal)",
+      "english": "You (sg. inf.) thank her.",
       "acceptedAnswers": [
-        "Haben Sie es?"
+        "Du dankst ihr."
       ],
-      "grammarHint": "Formal 'Haben Sie es?'.",
-      "keyGrammarPoint": "Haben Sie es?",
+      "grammarHint": "\"danken\" takes dative \"ihr\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-038",
-        "v-a1-c1-007",
-        "v-a1-c1-004"
+        "v-a1-c1-025",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2584,15 +2576,15 @@
     {
       "id": "a1-c1-t115",
       "tier": "intermediate",
-      "english": "Do you know Paul? (sg. inf.)",
+      "english": "You (sg. inf.) answer us.",
       "acceptedAnswers": [
-        "Kennst du Paul?"
+        "Du antwortest uns."
       ],
-      "grammarHint": "Verb first in yes/no questions.",
-      "keyGrammarPoint": "Question + Akkusativ",
+      "grammarHint": "\"antworten\" takes dative \"uns\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-044",
+        "v-a1-c1-005"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2601,15 +2593,15 @@
     {
       "id": "a1-c1-t116",
       "tier": "intermediate",
-      "english": "Do you know Paul? (formal)",
+      "english": "You (sg. inf.) thank us.",
       "acceptedAnswers": [
-        "Kennen Sie Paul?"
+        "Du dankst uns."
       ],
-      "grammarHint": "Formal 'Sie' comes after verb.",
-      "keyGrammarPoint": "Formal question",
+      "grammarHint": "\"danken\" takes dative \"uns\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-025",
+        "v-a1-c1-005"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2637,15 +2629,15 @@
     {
       "id": "a1-c1-t118",
       "tier": "intermediate",
-      "english": "Do you know Lukas? (sg. inf.)",
+      "english": "You (sg. inf.) answer you all.",
       "acceptedAnswers": [
-        "Kennst du Lukas?"
+        "Du antwortest euch."
       ],
-      "grammarHint": "Verb first in yes/no questions.",
-      "keyGrammarPoint": "Question + Akkusativ",
+      "grammarHint": "\"antworten\" takes dative \"euch\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-044",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2654,15 +2646,15 @@
     {
       "id": "a1-c1-t119",
       "tier": "intermediate",
-      "english": "Do you know Lukas? (formal)",
+      "english": "You (sg. inf.) thank you all.",
       "acceptedAnswers": [
-        "Kennen Sie Lukas?"
+        "Du dankst euch."
       ],
-      "grammarHint": "Formal 'Sie' comes after verb.",
-      "keyGrammarPoint": "Formal question",
+      "grammarHint": "\"danken\" takes dative \"euch\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-025",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2690,16 +2682,15 @@
     {
       "id": "a1-c1-t121",
       "tier": "intermediate",
-      "english": "Please ask Lukas! (formal)",
+      "english": "You (sg. inf.) answer them.",
       "acceptedAnswers": [
-        "Bitte fragen Sie Lukas!"
+        "Du antwortest ihnen."
       ],
-      "grammarHint": "Polite imperative with 'Sie'.",
-      "keyGrammarPoint": "Imperative",
+      "grammarHint": "\"antworten\" takes dative \"ihnen\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-043",
-        "v-a1-c1-007"
+        "v-a1-c1-044",
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2708,15 +2699,15 @@
     {
       "id": "a1-c1-t122",
       "tier": "intermediate",
-      "english": "Do you know Peter? (sg. inf.)",
+      "english": "You (sg. inf.) thank them.",
       "acceptedAnswers": [
-        "Kennst du Peter?"
+        "Du dankst ihnen."
       ],
-      "grammarHint": "Verb first in yes/no questions.",
-      "keyGrammarPoint": "Question + Akkusativ",
+      "grammarHint": "\"danken\" takes dative \"ihnen\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-025",
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2725,15 +2716,16 @@
     {
       "id": "a1-c1-t123",
       "tier": "intermediate",
-      "english": "Do you know Peter? (formal)",
+      "english": "He know you (sg. inf.).",
       "acceptedAnswers": [
-        "Kennen Sie Peter?"
+        "Er kennt dich."
       ],
-      "grammarHint": "Formal 'Sie' comes after verb.",
-      "keyGrammarPoint": "Formal question",
+      "grammarHint": "\"kennen\" takes accusative \"dich\".",
+      "keyGrammarPoint": "Accusative Pronoun (kennen)",
       "requiredVocabIds": [
+        "v-a1-c1-002",
         "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-008"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2761,16 +2753,16 @@
     {
       "id": "a1-c1-t125",
       "tier": "intermediate",
-      "english": "Please ask Peter! (formal)",
+      "english": "He ask you (sg. inf.).",
       "acceptedAnswers": [
-        "Bitte fragen Sie Peter!"
+        "Er fragt dich."
       ],
-      "grammarHint": "Polite imperative with 'Sie'.",
-      "keyGrammarPoint": "Imperative",
+      "grammarHint": "\"fragen\" takes accusative \"dich\".",
+      "keyGrammarPoint": "Accusative Pronoun (fragen)",
       "requiredVocabIds": [
-        "v-a1-c1-027",
+        "v-a1-c1-002",
         "v-a1-c1-043",
-        "v-a1-c1-007"
+        "v-a1-c1-008"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2779,15 +2771,16 @@
     {
       "id": "a1-c1-t126",
       "tier": "intermediate",
-      "english": "Do you know Tom? (sg. inf.)",
+      "english": "He know her.",
       "acceptedAnswers": [
-        "Kennst du Tom?"
+        "Er kennt sie."
       ],
-      "grammarHint": "Verb first in yes/no questions.",
-      "keyGrammarPoint": "Question + Akkusativ",
+      "grammarHint": "\"kennen\" takes accusative \"sie\".",
+      "keyGrammarPoint": "Accusative Pronoun (kennen)",
       "requiredVocabIds": [
+        "v-a1-c1-002",
         "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2796,15 +2789,16 @@
     {
       "id": "a1-c1-t127",
       "tier": "intermediate",
-      "english": "Do you know Tom? (formal)",
+      "english": "He ask her.",
       "acceptedAnswers": [
-        "Kennen Sie Tom?"
+        "Er fragt sie."
       ],
-      "grammarHint": "Formal 'Sie' comes after verb.",
-      "keyGrammarPoint": "Formal question",
+      "grammarHint": "\"fragen\" takes accusative \"sie\".",
+      "keyGrammarPoint": "Accusative Pronoun (fragen)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-002",
+        "v-a1-c1-043",
+        "v-a1-c1-003"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2832,16 +2826,16 @@
     {
       "id": "a1-c1-t129",
       "tier": "intermediate",
-      "english": "Please ask Tom! (formal)",
+      "english": "He answer me.",
       "acceptedAnswers": [
-        "Bitte fragen Sie Tom!"
+        "Er antwortet mir."
       ],
-      "grammarHint": "Polite imperative with 'Sie'.",
-      "keyGrammarPoint": "Imperative",
+      "grammarHint": "\"antworten\" takes dative \"mir\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-043",
-        "v-a1-c1-007"
+        "v-a1-c1-002",
+        "v-a1-c1-044",
+        "v-a1-c1-001"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2850,15 +2844,16 @@
     {
       "id": "a1-c1-t130",
       "tier": "intermediate",
-      "english": "Do you know Max? (sg. inf.)",
+      "english": "He thank me.",
       "acceptedAnswers": [
-        "Kennst du Max?"
+        "Er dankt mir."
       ],
-      "grammarHint": "Verb first in yes/no questions.",
-      "keyGrammarPoint": "Question + Akkusativ",
+      "grammarHint": "\"danken\" takes dative \"mir\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-002",
+        "v-a1-c1-025",
+        "v-a1-c1-001"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2867,15 +2862,16 @@
     {
       "id": "a1-c1-t131",
       "tier": "intermediate",
-      "english": "Do you know Max? (formal)",
+      "english": "He answer you (sg. inf.).",
       "acceptedAnswers": [
-        "Kennen Sie Max?"
+        "Er antwortet dir."
       ],
-      "grammarHint": "Formal 'Sie' comes after verb.",
-      "keyGrammarPoint": "Formal question",
+      "grammarHint": "\"antworten\" takes dative \"dir\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-002",
+        "v-a1-c1-044",
+        "v-a1-c1-009"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2903,16 +2899,16 @@
     {
       "id": "a1-c1-t133",
       "tier": "intermediate",
-      "english": "Please ask Max! (formal)",
+      "english": "He thank you (sg. inf.).",
       "acceptedAnswers": [
-        "Bitte fragen Sie Max!"
+        "Er dankt dir."
       ],
-      "grammarHint": "Polite imperative with 'Sie'.",
-      "keyGrammarPoint": "Imperative",
+      "grammarHint": "\"danken\" takes dative \"dir\".",
+      "keyGrammarPoint": "Dative Pronoun (danken)",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-043",
-        "v-a1-c1-007"
+        "v-a1-c1-002",
+        "v-a1-c1-025",
+        "v-a1-c1-009"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2921,15 +2917,16 @@
     {
       "id": "a1-c1-t134",
       "tier": "intermediate",
-      "english": "Do you know Jonas? (sg. inf.)",
+      "english": "He answer her.",
       "acceptedAnswers": [
-        "Kennst du Jonas?"
+        "Er antwortet ihr."
       ],
-      "grammarHint": "Verb first in yes/no questions.",
-      "keyGrammarPoint": "Question + Akkusativ",
+      "grammarHint": "\"antworten\" takes dative \"ihr\".",
+      "keyGrammarPoint": "Dative Pronoun (antworten)",
       "requiredVocabIds": [
-        "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-002",
+        "v-a1-c1-044",
+        "v-a1-c1-006"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2938,18 +2935,17 @@
     {
       "id": "a1-c1-t135",
       "tier": "hard",
-      "english": "Hello Anna, are you doing well?",
+      "english": "Hello Anna, I know Paul very well.",
       "acceptedAnswers": [
-        "Hallo Anna, geht es dir gut?",
-        "Hallo, Anna, geht es dir gut?"
+        "Hallo Anna, ich kenne Paul sehr gut."
       ],
-      "grammarHint": "Combine greeting + dative question.",
-      "keyGrammarPoint": "Greeting + Es geht dir gut",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
         "v-a1-c1-014",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -2959,19 +2955,18 @@
     {
       "id": "a1-c1-t136",
       "tier": "hard",
-      "english": "Yes, thank you, I am doing very well!",
+      "english": "Anna asks me, I answer him gladly.",
       "acceptedAnswers": [
-        "Ja, danke, mir geht es sehr gut!",
-        "Ja, danke, es geht mir sehr gut!"
+        "Anna fragt mich, ich antworte ihm gern."
       ],
-      "grammarHint": "Answer with 'Ja, danke' + 'mir geht es sehr gut'.",
-      "keyGrammarPoint": "Dative response",
+      "grammarHint": "\"fragen\" + accusative \"mich\", \"antworten\" + dative \"ihm\".",
+      "keyGrammarPoint": "Accusative vs. Dative Pronouns",
       "requiredVocabIds": [
-        "v-a1-c1-015",
-        "v-a1-c1-025",
+        "v-a1-c1-043",
         "v-a1-c1-001",
-        "v-a1-c1-041",
-        "v-a1-c1-004"
+        "v-a1-c1-044",
+        "v-a1-c1-011",
+        "v-a1-c1-033"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2980,16 +2975,18 @@
     {
       "id": "a1-c1-t137",
       "tier": "hard",
-      "english": "Excuse me, do you know Peter? (formal)",
+      "english": "Excuse me Anna, we thank you (sg. inf.) very much.",
       "acceptedAnswers": [
-        "Entschuldigung, kennen Sie Peter?"
+        "Entschuldigung Anna, wir danken dir sehr."
       ],
-      "grammarHint": "'Entschuldigung' + formal question.",
-      "keyGrammarPoint": "Polite inquiry",
+      "grammarHint": "\"danken\" takes dative \"dir\".",
+      "keyGrammarPoint": "Polite Dative Statement",
       "requiredVocabIds": [
         "v-a1-c1-023",
-        "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-005",
+        "v-a1-c1-025",
+        "v-a1-c1-009",
+        "v-a1-c1-030"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2998,16 +2995,17 @@
     {
       "id": "a1-c1-t138",
       "tier": "hard",
-      "english": "Hello Anna, do you know Paul?",
+      "english": "Thanks Anna, you know us well, everything is right.",
       "acceptedAnswers": [
-        "Hallo Anna, kennst du Paul?"
+        "Danke Anna, du kennst uns gut."
       ],
-      "grammarHint": "Informal question after greeting.",
-      "keyGrammarPoint": "Greeting + Kennst du ...?",
+      "grammarHint": "\"kennen\" takes accusative \"uns\".",
+      "keyGrammarPoint": "Pronoun Statement",
       "requiredVocabIds": [
-        "v-a1-c1-014",
+        "v-a1-c1-017",
         "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-005",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3016,16 +3014,18 @@
     {
       "id": "a1-c1-t139",
       "tier": "hard",
-      "english": "Excuse me, Anna, do you know Paul? (formal)",
+      "english": "Hello Anna, I know Lisa very well.",
       "acceptedAnswers": [
-        "Entschuldigung, Anna, kennen Sie Paul?"
+        "Hallo Anna, ich kenne Lisa sehr gut."
       ],
-      "grammarHint": "Formal question with polite 'Entschuldigung'.",
-      "keyGrammarPoint": "Polite formal question",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-023",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3094,18 +3094,18 @@
     {
       "id": "a1-c1-t143",
       "tier": "hard",
-      "english": "Please answer him warmly, Anna! (formal)",
+      "english": "Hello Anna, I know Lukas very well.",
       "acceptedAnswers": [
-        "Bitte antworten Sie ihm herzlich, Anna!"
+        "Hallo Anna, ich kenne Lukas sehr gut."
       ],
-      "grammarHint": "Formal imperative + dative 'ihm'.",
-      "keyGrammarPoint": "Formal imperative + ihm",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-044",
-        "v-a1-c1-007",
-        "v-a1-c1-011",
-        "v-a1-c1-029"
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3114,18 +3114,18 @@
     {
       "id": "a1-c1-t144",
       "tier": "hard",
-      "english": "Warm welcome, Anna, are you doing well?",
+      "english": "Hello Anna, I know Sara very well.",
       "acceptedAnswers": [
-        "Herzlich willkommen, Anna, geht es dir gut?"
+        "Hallo Anna, ich kenne Sara sehr gut."
       ],
-      "grammarHint": "Welcome + informal dative check-in.",
-      "keyGrammarPoint": "Willkommen + Geht es dir gut?",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-029",
-        "v-a1-c1-020",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009"
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3190,16 +3190,18 @@
     {
       "id": "a1-c1-t148",
       "tier": "hard",
-      "english": "Excuse me, are you Anna? (formal)",
+      "english": "Hello Anna, I know Tom very well.",
       "acceptedAnswers": [
-        "Entschuldigung, sind Sie Anna?"
+        "Hallo Anna, ich kenne Tom sehr gut."
       ],
-      "grammarHint": "Polite identity question.",
-      "keyGrammarPoint": "Entschuldigung + Sind Sie...?",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-023",
-        "v-a1-c1-037",
-        "v-a1-c1-007"
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3208,17 +3210,18 @@
     {
       "id": "a1-c1-t149",
       "tier": "hard",
-      "english": "Yes, I am Anna, nice—no: Yes, I am Anna, welcome!",
+      "english": "Hello Anna, I know Eva very well.",
       "acceptedAnswers": [
-        "Ja, ich bin Anna, willkommen!"
+        "Hallo Anna, ich kenne Eva sehr gut."
       ],
-      "grammarHint": "Confirm identity and welcome.",
-      "keyGrammarPoint": "ich bin + willkommen",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-015",
+        "v-a1-c1-014",
         "v-a1-c1-001",
-        "v-a1-c1-037",
-        "v-a1-c1-020"
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3227,18 +3230,18 @@
     {
       "id": "a1-c1-t150",
       "tier": "hard",
-      "english": "Goodbye, Paul, I thank you warmly! (formal)",
+      "english": "Hello Anna, I know Max very well.",
       "acceptedAnswers": [
-        "Wiedersehen, Paul, ich danke Ihnen herzlich!"
+        "Hallo Anna, ich kenne Max sehr gut."
       ],
-      "grammarHint": "Farewell + formal dative 'Ihnen'.",
-      "keyGrammarPoint": "Wiedersehen + Ihnen",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-021",
+        "v-a1-c1-014",
         "v-a1-c1-001",
-        "v-a1-c1-025",
-        "v-a1-c1-007",
-        "v-a1-c1-029"
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3247,17 +3250,17 @@
     {
       "id": "a1-c1-t151",
       "tier": "hard",
-      "english": "Bye on the phone, Anna, take care—are you doing well?",
+      "english": "Hello Anna, I know Nina very well.",
       "acceptedAnswers": [
-        "Wiederhören, Anna, geht es dir gut?"
+        "Hallo Anna, ich kenne Nina sehr gut."
       ],
-      "grammarHint": "Phone farewell + dative question.",
-      "keyGrammarPoint": "Wiederhören",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-022",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -3287,16 +3290,17 @@
     {
       "id": "a1-c1-t153",
       "tier": "hard",
-      "english": "We know you well, Paul! (sg. inf.)",
+      "english": "Hello Paul, I know Anna very well.",
       "acceptedAnswers": [
-        "Wir kennen dich gut, Paul!"
+        "Hallo Paul, ich kenne Anna sehr gut."
       ],
-      "grammarHint": "1st plural 'wir kennen' + accusative 'dich'.",
-      "keyGrammarPoint": "kennen + dich",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-005",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-009",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -3345,16 +3349,18 @@
     {
       "id": "a1-c1-t156",
       "tier": "hard",
-      "english": "Hello Lisa, do you know Lukas?",
+      "english": "Paul asks me, I answer him gladly.",
       "acceptedAnswers": [
-        "Hallo Lisa, kennst du Lukas?"
+        "Paul fragt mich, ich antworte ihm gern."
       ],
-      "grammarHint": "Informal question after greeting.",
-      "keyGrammarPoint": "Greeting + Kennst du ...?",
+      "grammarHint": "\"fragen\" + accusative \"mich\", \"antworten\" + dative \"ihm\".",
+      "keyGrammarPoint": "Accusative vs. Dative Pronouns",
       "requiredVocabIds": [
-        "v-a1-c1-014",
-        "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-043",
+        "v-a1-c1-001",
+        "v-a1-c1-044",
+        "v-a1-c1-011",
+        "v-a1-c1-033"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3363,16 +3369,18 @@
     {
       "id": "a1-c1-t157",
       "tier": "hard",
-      "english": "Excuse me, Lisa, do you know Lukas? (formal)",
+      "english": "Excuse me Paul, we thank you (sg. inf.) very much.",
       "acceptedAnswers": [
-        "Entschuldigung, Lisa, kennen Sie Lukas?"
+        "Entschuldigung Paul, wir danken dir sehr."
       ],
-      "grammarHint": "Formal question with polite 'Entschuldigung'.",
-      "keyGrammarPoint": "Polite formal question",
+      "grammarHint": "\"danken\" takes dative \"dir\".",
+      "keyGrammarPoint": "Polite Dative Statement",
       "requiredVocabIds": [
         "v-a1-c1-023",
-        "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-005",
+        "v-a1-c1-025",
+        "v-a1-c1-009",
+        "v-a1-c1-030"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3441,18 +3449,17 @@
     {
       "id": "a1-c1-t161",
       "tier": "hard",
-      "english": "Please answer him warmly, Lisa! (formal)",
+      "english": "Thanks Paul, you know us well, everything is right.",
       "acceptedAnswers": [
-        "Bitte antworten Sie ihm herzlich, Lisa!"
+        "Danke Paul, du kennst uns gut."
       ],
-      "grammarHint": "Formal imperative + dative 'ihm'.",
-      "keyGrammarPoint": "Formal imperative + ihm",
+      "grammarHint": "\"kennen\" takes accusative \"uns\".",
+      "keyGrammarPoint": "Pronoun Statement",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-044",
-        "v-a1-c1-007",
-        "v-a1-c1-011",
-        "v-a1-c1-029"
+        "v-a1-c1-017",
+        "v-a1-c1-045",
+        "v-a1-c1-005",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3461,18 +3468,18 @@
     {
       "id": "a1-c1-t162",
       "tier": "hard",
-      "english": "Warm welcome, Lisa, are you doing well?",
+      "english": "Hello Paul, I know Lisa very well.",
       "acceptedAnswers": [
-        "Herzlich willkommen, Lisa, geht es dir gut?"
+        "Hallo Paul, ich kenne Lisa sehr gut."
       ],
-      "grammarHint": "Welcome + informal dative check-in.",
-      "keyGrammarPoint": "Willkommen + Geht es dir gut?",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-029",
-        "v-a1-c1-020",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009"
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3537,16 +3544,18 @@
     {
       "id": "a1-c1-t166",
       "tier": "hard",
-      "english": "Excuse me, are you Lisa? (formal)",
+      "english": "Hello Paul, I know Lukas very well.",
       "acceptedAnswers": [
-        "Entschuldigung, sind Sie Lisa?"
+        "Hallo Paul, ich kenne Lukas sehr gut."
       ],
-      "grammarHint": "Polite identity question.",
-      "keyGrammarPoint": "Entschuldigung + Sind Sie...?",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-023",
-        "v-a1-c1-037",
-        "v-a1-c1-007"
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3555,17 +3564,18 @@
     {
       "id": "a1-c1-t167",
       "tier": "hard",
-      "english": "Yes, I am Lisa, nice—no: Yes, I am Lisa, welcome!",
+      "english": "Hello Paul, I know Sara very well.",
       "acceptedAnswers": [
-        "Ja, ich bin Lisa, willkommen!"
+        "Hallo Paul, ich kenne Sara sehr gut."
       ],
-      "grammarHint": "Confirm identity and welcome.",
-      "keyGrammarPoint": "ich bin + willkommen",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-015",
+        "v-a1-c1-014",
         "v-a1-c1-001",
-        "v-a1-c1-037",
-        "v-a1-c1-020"
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3574,18 +3584,18 @@
     {
       "id": "a1-c1-t168",
       "tier": "hard",
-      "english": "Goodbye, Lukas, I thank you warmly! (formal)",
+      "english": "Hello Paul, I know Tom very well.",
       "acceptedAnswers": [
-        "Wiedersehen, Lukas, ich danke Ihnen herzlich!"
+        "Hallo Paul, ich kenne Tom sehr gut."
       ],
-      "grammarHint": "Farewell + formal dative 'Ihnen'.",
-      "keyGrammarPoint": "Wiedersehen + Ihnen",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-021",
+        "v-a1-c1-014",
         "v-a1-c1-001",
-        "v-a1-c1-025",
-        "v-a1-c1-007",
-        "v-a1-c1-029"
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3594,17 +3604,17 @@
     {
       "id": "a1-c1-t169",
       "tier": "hard",
-      "english": "Bye on the phone, Lisa, take care—are you doing well?",
+      "english": "Hello Paul, I know Eva very well.",
       "acceptedAnswers": [
-        "Wiederhören, Lisa, geht es dir gut?"
+        "Hallo Paul, ich kenne Eva sehr gut."
       ],
-      "grammarHint": "Phone farewell + dative question.",
-      "keyGrammarPoint": "Wiederhören",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-022",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -3614,16 +3624,17 @@
     {
       "id": "a1-c1-t170",
       "tier": "hard",
-      "english": "We know you well, Lukas! (sg. inf.)",
+      "english": "Hello Paul, I know Max very well.",
       "acceptedAnswers": [
-        "Wir kennen dich gut, Lukas!"
+        "Hallo Paul, ich kenne Max sehr gut."
       ],
-      "grammarHint": "1st plural 'wir kennen' + accusative 'dich'.",
-      "keyGrammarPoint": "kennen + dich",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-005",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-009",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -3633,16 +3644,18 @@
     {
       "id": "a1-c1-t171",
       "tier": "hard",
-      "english": "Hello Sara, do you know Peter?",
+      "english": "Hello Paul, I know Nina very well.",
       "acceptedAnswers": [
-        "Hallo Sara, kennst du Peter?"
+        "Hallo Paul, ich kenne Nina sehr gut."
       ],
-      "grammarHint": "Informal question after greeting.",
-      "keyGrammarPoint": "Greeting + Kennst du ...?",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
         "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3651,16 +3664,18 @@
     {
       "id": "a1-c1-t172",
       "tier": "hard",
-      "english": "Excuse me, Sara, do you know Peter? (formal)",
+      "english": "Hello Lisa, I know Anna very well.",
       "acceptedAnswers": [
-        "Entschuldigung, Sara, kennen Sie Peter?"
+        "Hallo Lisa, ich kenne Anna sehr gut."
       ],
-      "grammarHint": "Formal question with polite 'Entschuldigung'.",
-      "keyGrammarPoint": "Polite formal question",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-023",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3729,18 +3744,18 @@
     {
       "id": "a1-c1-t176",
       "tier": "hard",
-      "english": "Please answer him warmly, Sara! (formal)",
+      "english": "Lisa asks me, I answer him gladly.",
       "acceptedAnswers": [
-        "Bitte antworten Sie ihm herzlich, Sara!"
+        "Lisa fragt mich, ich antworte ihm gern."
       ],
-      "grammarHint": "Formal imperative + dative 'ihm'.",
-      "keyGrammarPoint": "Formal imperative + ihm",
+      "grammarHint": "\"fragen\" + accusative \"mich\", \"antworten\" + dative \"ihm\".",
+      "keyGrammarPoint": "Accusative vs. Dative Pronouns",
       "requiredVocabIds": [
-        "v-a1-c1-027",
+        "v-a1-c1-043",
+        "v-a1-c1-001",
         "v-a1-c1-044",
-        "v-a1-c1-007",
         "v-a1-c1-011",
-        "v-a1-c1-029"
+        "v-a1-c1-033"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3749,18 +3764,18 @@
     {
       "id": "a1-c1-t177",
       "tier": "hard",
-      "english": "Warm welcome, Sara, are you doing well?",
+      "english": "Excuse me Lisa, we thank you (sg. inf.) very much.",
       "acceptedAnswers": [
-        "Herzlich willkommen, Sara, geht es dir gut?"
+        "Entschuldigung Lisa, wir danken dir sehr."
       ],
-      "grammarHint": "Welcome + informal dative check-in.",
-      "keyGrammarPoint": "Willkommen + Geht es dir gut?",
+      "grammarHint": "\"danken\" takes dative \"dir\".",
+      "keyGrammarPoint": "Polite Dative Statement",
       "requiredVocabIds": [
-        "v-a1-c1-029",
-        "v-a1-c1-020",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009"
+        "v-a1-c1-023",
+        "v-a1-c1-005",
+        "v-a1-c1-025",
+        "v-a1-c1-009",
+        "v-a1-c1-030"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3825,16 +3840,17 @@
     {
       "id": "a1-c1-t181",
       "tier": "hard",
-      "english": "Excuse me, are you Sara? (formal)",
+      "english": "Thanks Lisa, you know us well, everything is right.",
       "acceptedAnswers": [
-        "Entschuldigung, sind Sie Sara?"
+        "Danke Lisa, du kennst uns gut."
       ],
-      "grammarHint": "Polite identity question.",
-      "keyGrammarPoint": "Entschuldigung + Sind Sie...?",
+      "grammarHint": "\"kennen\" takes accusative \"uns\".",
+      "keyGrammarPoint": "Pronoun Statement",
       "requiredVocabIds": [
-        "v-a1-c1-023",
-        "v-a1-c1-037",
-        "v-a1-c1-007"
+        "v-a1-c1-017",
+        "v-a1-c1-045",
+        "v-a1-c1-005",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3843,17 +3859,18 @@
     {
       "id": "a1-c1-t182",
       "tier": "hard",
-      "english": "Yes, I am Sara, nice—no: Yes, I am Sara, welcome!",
+      "english": "Hello Lisa, I know Paul very well.",
       "acceptedAnswers": [
-        "Ja, ich bin Sara, willkommen!"
+        "Hallo Lisa, ich kenne Paul sehr gut."
       ],
-      "grammarHint": "Confirm identity and welcome.",
-      "keyGrammarPoint": "ich bin + willkommen",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-015",
+        "v-a1-c1-014",
         "v-a1-c1-001",
-        "v-a1-c1-037",
-        "v-a1-c1-020"
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3862,18 +3879,18 @@
     {
       "id": "a1-c1-t183",
       "tier": "hard",
-      "english": "Goodbye, Peter, I thank you warmly! (formal)",
+      "english": "Hello Lisa, I know Lukas very well.",
       "acceptedAnswers": [
-        "Wiedersehen, Peter, ich danke Ihnen herzlich!"
+        "Hallo Lisa, ich kenne Lukas sehr gut."
       ],
-      "grammarHint": "Farewell + formal dative 'Ihnen'.",
-      "keyGrammarPoint": "Wiedersehen + Ihnen",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-021",
+        "v-a1-c1-014",
         "v-a1-c1-001",
-        "v-a1-c1-025",
-        "v-a1-c1-007",
-        "v-a1-c1-029"
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3882,17 +3899,17 @@
     {
       "id": "a1-c1-t184",
       "tier": "hard",
-      "english": "Bye on the phone, Sara, take care—are you doing well?",
+      "english": "Hello Lisa, I know Sara very well.",
       "acceptedAnswers": [
-        "Wiederhören, Sara, geht es dir gut?"
+        "Hallo Lisa, ich kenne Sara sehr gut."
       ],
-      "grammarHint": "Phone farewell + dative question.",
-      "keyGrammarPoint": "Wiederhören",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-022",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -3902,16 +3919,17 @@
     {
       "id": "a1-c1-t185",
       "tier": "hard",
-      "english": "We know you well, Peter! (sg. inf.)",
+      "english": "Hello Lisa, I know Tom very well.",
       "acceptedAnswers": [
-        "Wir kennen dich gut, Peter!"
+        "Hallo Lisa, ich kenne Tom sehr gut."
       ],
-      "grammarHint": "1st plural 'wir kennen' + accusative 'dich'.",
-      "keyGrammarPoint": "kennen + dich",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-005",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-009",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -3921,16 +3939,18 @@
     {
       "id": "a1-c1-t186",
       "tier": "hard",
-      "english": "Hello Maria, do you know Tom?",
+      "english": "Hello Lisa, I know Eva very well.",
       "acceptedAnswers": [
-        "Hallo Maria, kennst du Tom?"
+        "Hallo Lisa, ich kenne Eva sehr gut."
       ],
-      "grammarHint": "Informal question after greeting.",
-      "keyGrammarPoint": "Greeting + Kennst du ...?",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
         "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-009"
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -3939,16 +3959,18 @@
     {
       "id": "a1-c1-t187",
       "tier": "hard",
-      "english": "Excuse me, Maria, do you know Tom? (formal)",
+      "english": "Hello Lisa, I know Max very well.",
       "acceptedAnswers": [
-        "Entschuldigung, Maria, kennen Sie Tom?"
+        "Hallo Lisa, ich kenne Max sehr gut."
       ],
-      "grammarHint": "Formal question with polite 'Entschuldigung'.",
-      "keyGrammarPoint": "Polite formal question",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-023",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-007"
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -4017,18 +4039,18 @@
     {
       "id": "a1-c1-t191",
       "tier": "hard",
-      "english": "Please answer him warmly, Maria! (formal)",
+      "english": "Hello Lisa, I know Nina very well.",
       "acceptedAnswers": [
-        "Bitte antworten Sie ihm herzlich, Maria!"
+        "Hallo Lisa, ich kenne Nina sehr gut."
       ],
-      "grammarHint": "Formal imperative + dative 'ihm'.",
-      "keyGrammarPoint": "Formal imperative + ihm",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-027",
-        "v-a1-c1-044",
-        "v-a1-c1-007",
-        "v-a1-c1-011",
-        "v-a1-c1-029"
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -4037,18 +4059,18 @@
     {
       "id": "a1-c1-t192",
       "tier": "hard",
-      "english": "Warm welcome, Maria, are you doing well?",
+      "english": "Hello Lukas, I know Anna very well.",
       "acceptedAnswers": [
-        "Herzlich willkommen, Maria, geht es dir gut?"
+        "Hallo Lukas, ich kenne Anna sehr gut."
       ],
-      "grammarHint": "Welcome + informal dative check-in.",
-      "keyGrammarPoint": "Willkommen + Geht es dir gut?",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-029",
-        "v-a1-c1-020",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009"
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -4113,16 +4135,18 @@
     {
       "id": "a1-c1-t196",
       "tier": "hard",
-      "english": "Excuse me, are you Maria? (formal)",
+      "english": "Lukas asks me, I answer him gladly.",
       "acceptedAnswers": [
-        "Entschuldigung, sind Sie Maria?"
+        "Lukas fragt mich, ich antworte ihm gern."
       ],
-      "grammarHint": "Polite identity question.",
-      "keyGrammarPoint": "Entschuldigung + Sind Sie...?",
+      "grammarHint": "\"fragen\" + accusative \"mich\", \"antworten\" + dative \"ihm\".",
+      "keyGrammarPoint": "Accusative vs. Dative Pronouns",
       "requiredVocabIds": [
-        "v-a1-c1-023",
-        "v-a1-c1-037",
-        "v-a1-c1-007"
+        "v-a1-c1-043",
+        "v-a1-c1-001",
+        "v-a1-c1-044",
+        "v-a1-c1-011",
+        "v-a1-c1-033"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -4131,17 +4155,18 @@
     {
       "id": "a1-c1-t197",
       "tier": "hard",
-      "english": "Yes, I am Maria, nice—no: Yes, I am Maria, welcome!",
+      "english": "Excuse me Lukas, we thank you (sg. inf.) very much.",
       "acceptedAnswers": [
-        "Ja, ich bin Maria, willkommen!"
+        "Entschuldigung Lukas, wir danken dir sehr."
       ],
-      "grammarHint": "Confirm identity and welcome.",
-      "keyGrammarPoint": "ich bin + willkommen",
+      "grammarHint": "\"danken\" takes dative \"dir\".",
+      "keyGrammarPoint": "Polite Dative Statement",
       "requiredVocabIds": [
-        "v-a1-c1-015",
-        "v-a1-c1-001",
-        "v-a1-c1-037",
-        "v-a1-c1-020"
+        "v-a1-c1-023",
+        "v-a1-c1-005",
+        "v-a1-c1-025",
+        "v-a1-c1-009",
+        "v-a1-c1-030"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -4150,18 +4175,17 @@
     {
       "id": "a1-c1-t198",
       "tier": "hard",
-      "english": "Goodbye, Tom, I thank you warmly! (formal)",
+      "english": "Thanks Lukas, you know us well, everything is right.",
       "acceptedAnswers": [
-        "Wiedersehen, Tom, ich danke Ihnen herzlich!"
+        "Danke Lukas, du kennst uns gut."
       ],
-      "grammarHint": "Farewell + formal dative 'Ihnen'.",
-      "keyGrammarPoint": "Wiedersehen + Ihnen",
+      "grammarHint": "\"kennen\" takes accusative \"uns\".",
+      "keyGrammarPoint": "Pronoun Statement",
       "requiredVocabIds": [
-        "v-a1-c1-021",
-        "v-a1-c1-001",
-        "v-a1-c1-025",
-        "v-a1-c1-007",
-        "v-a1-c1-029"
+        "v-a1-c1-017",
+        "v-a1-c1-045",
+        "v-a1-c1-005",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -4170,17 +4194,17 @@
     {
       "id": "a1-c1-t199",
       "tier": "hard",
-      "english": "Bye on the phone, Maria, take care—are you doing well?",
+      "english": "Hello Lukas, I know Paul very well.",
       "acceptedAnswers": [
-        "Wiederhören, Maria, geht es dir gut?"
+        "Hallo Lukas, ich kenne Paul sehr gut."
       ],
-      "grammarHint": "Phone farewell + dative question.",
-      "keyGrammarPoint": "Wiederhören",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-022",
-        "v-a1-c1-041",
-        "v-a1-c1-004",
-        "v-a1-c1-009",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
+        "v-a1-c1-045",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
@@ -4190,16 +4214,17 @@
     {
       "id": "a1-c1-t200",
       "tier": "hard",
-      "english": "We know you well, Tom! (sg. inf.)",
+      "english": "Hello Lukas, I know Lisa very well.",
       "acceptedAnswers": [
-        "Wir kennen dich gut, Tom!"
+        "Hallo Lukas, ich kenne Lisa sehr gut."
       ],
-      "grammarHint": "1st plural 'wir kennen' + accusative 'dich'.",
-      "keyGrammarPoint": "kennen + dich",
+      "grammarHint": "Combine greeting, \"ich kenne\" + object.",
+      "keyGrammarPoint": "Pronoun Statement + Greeting",
       "requiredVocabIds": [
-        "v-a1-c1-005",
+        "v-a1-c1-014",
+        "v-a1-c1-001",
         "v-a1-c1-045",
-        "v-a1-c1-009",
+        "v-a1-c1-030",
         "v-a1-c1-031"
       ],
       "requiredConcepts": [
