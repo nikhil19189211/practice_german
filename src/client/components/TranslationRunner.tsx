@@ -7,6 +7,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { evaluateTranslation, type TranslationEvaluation } from "../../shared/grading.ts";
+import { shuffleArray } from "../../shared/progression.ts";
 import type {
   DifficultyTier,
   MissedItemInput,
@@ -82,7 +83,9 @@ export function TranslationRunner({
   const [masteredIds, setMasteredIds] = useState<string[]>(initialMastered);
   const [queue, setQueue] = useState<string[]>(() => {
     const masteredSet = new Set(initialMastered);
-    return activeItems.filter((it) => !masteredSet.has(it.id)).map((it) => it.id);
+    return shuffleArray(
+      activeItems.filter((it) => !masteredSet.has(it.id)).map((it) => it.id)
+    );
   });
 
   // Re-sync queue if activeItems expands (e.g. user toggles Practice All Sentences)
@@ -93,7 +96,7 @@ export function TranslationRunner({
       const missing = activeItems
         .filter((it) => !masteredSet.has(it.id) && !currentSet.has(it.id))
         .map((it) => it.id);
-      return missing.length > 0 ? [...prev, ...missing] : prev;
+      return missing.length > 0 ? [...prev, ...shuffleArray(missing)] : prev;
     });
   }, [activeItems, masteredIds]);
 

@@ -17,6 +17,7 @@ import {
   isModuleUnlocked,
   isTierUnlocked,
   isTopicUnlocked,
+  shuffleArray,
 } from "../progression.ts";
 import {
   CEFR_LEVELS,
@@ -375,5 +376,13 @@ describe("German Grading & Rubric Engine", () => {
         wasAlreadyPassed: false,
       })
     ).toBe(20);
+  });
+
+  it("shuffles queue items without mutating or losing elements", () => {
+    const source = ["a", "b", "c", "d", "e", "f"];
+    const shuffled = shuffleArray(source);
+    expect(source).toEqual(["a", "b", "c", "d", "e", "f"]);
+    expect(shuffled).toHaveLength(source.length);
+    expect([...shuffled].sort()).toEqual([...source].sort());
   });
 });

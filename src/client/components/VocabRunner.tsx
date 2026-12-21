@@ -9,6 +9,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { evaluateActiveVocab } from "../../shared/grading.ts";
+import { shuffleArray } from "../../shared/progression.ts";
 import type {
   MissedItemInput,
   TopicContent,
@@ -127,7 +128,9 @@ export function VocabRunner({
   const [learnedIds, setLearnedIds] = useState<string[]>(initialMastered);
   const [queue, setQueue] = useState<string[]>(() => {
     const masteredSet = new Set(initialMastered);
-    return allEntries.filter((e) => !masteredSet.has(e.id)).map((e) => e.id);
+    return shuffleArray(
+      allEntries.filter((e) => !masteredSet.has(e.id)).map((e) => e.id)
+    );
   });
   const [firstTryWrongIds, setFirstTryWrongIds] = useState<Set<string>>(() => new Set());
   const [firstTryCorrectCount, setFirstTryCorrectCount] = useState<number>(
@@ -156,8 +159,12 @@ export function VocabRunner({
 
   const passiveQ = useMemo(() => {
     if (!currentEntry || mode !== "passive") return null;
-    return buildPassiveQuestion(currentEntry, allEntries, currentMeta?.index ?? 0);
-  }, [allEntries, currentEntry, currentMeta?.index, mode]);
+    return buildPassiveQuestion(
+      currentEntry,
+      allEntries,
+      (currentMeta?.index ?? 0) + roundIdx
+    );
+  }, [allEntries, currentEntry, currentMeta?.index, mode, roundIdx]);
 
   const handleCheck = useCallback(() => {
     if (!currentEntry || feedback) return;
