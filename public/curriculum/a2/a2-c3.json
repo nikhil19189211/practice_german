@@ -729,13 +729,14 @@
       "tier": "easy",
       "english": "I feel well.",
       "acceptedAnswers": [
-        "Ich fühle mich."
+        "Ich fühle mich gut."
       ],
       "grammarHint": "1st singular reflexive pronoun is 'mich'.",
       "keyGrammarPoint": "Reflexive: ich ... mich",
       "requiredVocabIds": [
         "v-a1-c1-001",
-        "v-a2-c3-008"
+        "v-a2-c3-008",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -748,13 +749,14 @@
       "tier": "easy",
       "english": "You feel well. (sg. inf.)",
       "acceptedAnswers": [
-        "Du fühlst dich."
+        "Du fühlst dich gut."
       ],
       "grammarHint": "2nd singular reflexive pronoun is 'dich'.",
       "keyGrammarPoint": "Reflexive: du ... dich",
       "requiredVocabIds": [
         "v-a1-c1-008",
-        "v-a2-c3-008"
+        "v-a2-c3-008",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -765,16 +767,17 @@
     {
       "id": "a2-c3-t15",
       "tier": "easy",
-      "english": "He feel (happys.",
+      "english": "He feels well.",
       "acceptedAnswers": [
-        "Er fühlt sich."
+        "Er fühlt sich gut."
       ],
       "grammarHint": "3rd singular reflexive is always 'sich'.",
       "keyGrammarPoint": "Reflexive: er ... sich",
       "requiredVocabIds": [
         "v-a1-c1-002",
         "v-a2-c3-008",
-        "v-a2-c3-013"
+        "v-a2-c3-013",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -787,13 +790,14 @@
       "tier": "easy",
       "english": "We feel well.",
       "acceptedAnswers": [
-        "Wir fühlen uns."
+        "Wir fühlen uns gut."
       ],
       "grammarHint": "1st plural reflexive is 'uns'.",
       "keyGrammarPoint": "Reflexive: wir ... uns",
       "requiredVocabIds": [
         "v-a1-c1-005",
-        "v-a2-c3-008"
+        "v-a2-c3-008",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -806,14 +810,15 @@
       "tier": "easy",
       "english": "You all feel well.",
       "acceptedAnswers": [
-        "Ihr fühlt euch."
+        "Ihr fühlt euch gut."
       ],
       "grammarHint": "2nd plural reflexive is 'euch'.",
       "keyGrammarPoint": "Reflexive: ihr ... euch",
       "requiredVocabIds": [
         "v-a1-c1-003",
         "v-a2-c3-008",
-        "v-a1-c1-006"
+        "v-a1-c1-006",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -826,14 +831,15 @@
       "tier": "easy",
       "english": "You feel well. (formal)",
       "acceptedAnswers": [
-        "Sie fühlen sich."
+        "Sie fühlen sich gut."
       ],
       "grammarHint": "Formal 'Sie' always uses 'sich'.",
       "keyGrammarPoint": "Reflexive: Sie ... sich",
       "requiredVocabIds": [
         "v-a1-c1-003",
         "v-a2-c3-008",
-        "v-a2-c3-013"
+        "v-a2-c3-013",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -1584,7 +1590,7 @@
     {
       "id": "a2-c3-t57",
       "tier": "easy",
-      "english": "He am interesteds.",
+      "english": "He is interested.",
       "acceptedAnswers": [
         "Er interessiert sich."
       ],
@@ -2055,16 +2061,17 @@
     {
       "id": "a2-c3-t80",
       "tier": "intermediate",
-      "english": "Why do you feel (happy? (sg. inf.)",
+      "english": "Why do you feel well? (sg. inf.)",
       "acceptedAnswers": [
-        "Warum fühlst du dich?"
+        "Warum fühlst du dich gut?"
       ],
       "grammarHint": "Reflexive pronoun follows the subject in W-questions.",
       "keyGrammarPoint": "Question + Reflexive",
       "requiredVocabIds": [
         "v-a1-c7-014",
         "v-a2-c3-008",
-        "v-a1-c1-008"
+        "v-a1-c1-008",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -2075,9 +2082,9 @@
     {
       "id": "a2-c3-t81",
       "tier": "intermediate",
-      "english": "Can we feel (happy here?",
+      "english": "Can we feel well here?",
       "acceptedAnswers": [
-        "Können wir uns hier fühlen?"
+        "Können wir uns hier gut fühlen?"
       ],
       "grammarHint": "In modal questions, reflexive stays after the subject.",
       "keyGrammarPoint": "Modal + Reflexive",
@@ -2085,7 +2092,8 @@
         "v-a1-c3-001",
         "v-a1-c1-005",
         "v-a1-c6-023",
-        "v-a2-c3-008"
+        "v-a2-c3-008",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -2096,9 +2104,9 @@
     {
       "id": "a2-c3-t82",
       "tier": "intermediate",
-      "english": "Do you feel (happy every day? (formal)",
+      "english": "Do you feel well every day? (formal)",
       "acceptedAnswers": [
-        "Fühlen Sie sich jeden Tag?"
+        "Fühlen Sie sich jeden Tag gut?"
       ],
       "grammarHint": "Formal yes/no question puts 'sich' after 'Sie'.",
       "keyGrammarPoint": "Question (Sie) + sich",
@@ -2107,7 +2115,8 @@
         "v-a1-c1-003",
         "v-a2-c3-013",
         "v-a1-c5-012",
-        "v-a1-05-040"
+        "v-a1-05-040",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",
@@ -3043,9 +3052,9 @@
     {
       "id": "a2-c3-t127",
       "tier": "intermediate",
-      "english": "Did you feel (happy yesterday? (formal)",
+      "english": "Did you feel well yesterday? (formal)",
       "acceptedAnswers": [
-        "Haben Sie sich gestern gefühlt?"
+        "Haben Sie sich gestern gut gefühlt?"
       ],
       "grammarHint": "Reflexive verbs always take 'haben' in Perfekt.",
       "keyGrammarPoint": "Perfekt with sich",
@@ -3054,7 +3063,8 @@
         "v-a1-c1-003",
         "v-a2-c3-013",
         "v-a1-c8-001",
-        "v-a2-c3-008"
+        "v-a2-c3-008",
+        "v-a1-c1-031"
       ],
       "requiredConcepts": [
         "a1-c1",

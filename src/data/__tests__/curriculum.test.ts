@@ -252,11 +252,22 @@ describe("Complete Goethe Curriculum JSON Integrity & Learned-Vocab Validator", 
           }
 
           if (unit.kind === "concept") {
+            expect(
+              /(—wait|no 'fast'|no train yet|no 'Deutsch'|newspamits|\bruhig\b|\bam allowed tos|\bam supposed tos|\bam interesteds)/i.test(tr.english),
+              `${unit.id}/${tr.id} leftover EN note/template: "${tr.english}"`
+            ).toBe(false);
+            expect(/\bWait:/i.test(tr.grammarHint), `${unit.id}/${tr.id} leftover hint note`).toBe(false);
+            expect(/\([^)]*$/.test(tr.english), `${unit.id}/${tr.id} unclosed paren in EN`).toBe(false);
+            expect(
+              /\b(einen|keinen|diesen|den)\s+(Junge|Mensch|Herr|Name|Buchstabe|Kollege|Student|Nachbar)\b/.test(ans),
+              `${unit.id}/${tr.id} weak N-declension missing -n: "${ans}"`
+            ).toBe(false);
+
             if (ui < a1C7Idx) {
               expect(ans.endsWith("?"), `${unit.id}/${tr.id} premature question: "${ans}"`).toBe(false);
             }
             if (ui < a1C4Idx) {
-              const isGreetingExcl = /^(Hallo|Guten|Danke|Herzlichen|Herzlich|Entschuldigung|Tschüss|Willkommen|Auf|Ja, bitte)/i.test(ans);
+              const isGreetingExcl = /^(Hallo|Guten|Danke[, !.]|Herzlichen|Herzlich|Entschuldigung|Tschüss|Willkommen|Auf|Ja, bitte)/i.test(ans);
               expect(
                 ans.includes("!") && !isGreetingExcl,
                 `${unit.id}/${tr.id} premature imperative: "${ans}"`

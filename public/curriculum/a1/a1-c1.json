@@ -1044,7 +1044,7 @@
     {
       "id": "a1-c1-t28",
       "tier": "easy",
-      "english": "It is not bad? No—It is very bad.",
+      "english": "It is very bad.",
       "acceptedAnswers": [
         "Es ist sehr schlecht."
       ],
@@ -1184,11 +1184,11 @@
     {
       "id": "a1-c1-t36",
       "tier": "easy",
-      "english": "They are coming.",
+      "english": "They come gladly.",
       "acceptedAnswers": [
         "Sie kommen gern."
       ],
-      "grammarHint": "Wait: distinguish from Sie kommen using gern.",
+      "grammarHint": "Use 'Sie' (plural) + 'kommen' + 'gern'.",
       "keyGrammarPoint": "sie (plural) + gern",
       "requiredVocabIds": [
         "v-a1-c1-007",
@@ -2223,15 +2223,16 @@
     {
       "id": "a1-c1-t95",
       "tier": "intermediate",
-      "english": "Thank her! (sg. inf.)",
+      "english": "We thank her gladly.",
       "acceptedAnswers": [
-        "Danke ihr!"
+        "Wir danken ihr gern."
       ],
-      "grammarHint": "Wait: keep 'Danke' distinct from greeting if clear -> use 'Dankt ihr!'",
-      "keyGrammarPoint": "",
+      "grammarHint": "'danken' takes dative ('ihr').",
+      "keyGrammarPoint": "Dative Pronoun: ihr",
       "requiredVocabIds": [
+        "v-a1-c1-005",
         "v-a1-c1-025",
-        "v-a1-c1-007"
+        "v-a1-c1-033"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2258,16 +2259,17 @@
     {
       "id": "a1-c1-t97",
       "tier": "intermediate",
-      "english": "Thank him! (formal)",
+      "english": "We thank him very much.",
       "acceptedAnswers": [
-        "Danken Sie ihm!"
+        "Wir danken ihm sehr."
       ],
-      "grammarHint": "Formal imperative + masculine dative 'ihm'.",
-      "keyGrammarPoint": "danken + ihm",
+      "grammarHint": "'danken' takes dative ('ihm').",
+      "keyGrammarPoint": "Dative Pronoun: ihm",
       "requiredVocabIds": [
+        "v-a1-c1-005",
         "v-a1-c1-025",
-        "v-a1-c1-007",
-        "v-a1-c1-011"
+        "v-a1-c1-011",
+        "v-a1-c1-030"
       ],
       "requiredConcepts": [
         "a1-c1"
@@ -2716,7 +2718,7 @@
     {
       "id": "a1-c1-t123",
       "tier": "intermediate",
-      "english": "He know you (sg. inf.).",
+      "english": "He knows you (sg. inf.).",
       "acceptedAnswers": [
         "Er kennt dich."
       ],
@@ -2753,7 +2755,7 @@
     {
       "id": "a1-c1-t125",
       "tier": "intermediate",
-      "english": "He ask you (sg. inf.).",
+      "english": "He asks you (sg. inf.).",
       "acceptedAnswers": [
         "Er fragt dich."
       ],
@@ -2771,7 +2773,7 @@
     {
       "id": "a1-c1-t126",
       "tier": "intermediate",
-      "english": "He know her.",
+      "english": "He knows her.",
       "acceptedAnswers": [
         "Er kennt sie."
       ],
@@ -2789,7 +2791,7 @@
     {
       "id": "a1-c1-t127",
       "tier": "intermediate",
-      "english": "He ask her.",
+      "english": "He asks her.",
       "acceptedAnswers": [
         "Er fragt sie."
       ],
@@ -2826,7 +2828,7 @@
     {
       "id": "a1-c1-t129",
       "tier": "intermediate",
-      "english": "He answer me.",
+      "english": "He answers me.",
       "acceptedAnswers": [
         "Er antwortet mir."
       ],
@@ -2844,7 +2846,7 @@
     {
       "id": "a1-c1-t130",
       "tier": "intermediate",
-      "english": "He thank me.",
+      "english": "He thanks me.",
       "acceptedAnswers": [
         "Er dankt mir."
       ],
@@ -2862,7 +2864,7 @@
     {
       "id": "a1-c1-t131",
       "tier": "intermediate",
-      "english": "He answer you (sg. inf.).",
+      "english": "He answers you (sg. inf.).",
       "acceptedAnswers": [
         "Er antwortet dir."
       ],
@@ -2899,7 +2901,7 @@
     {
       "id": "a1-c1-t133",
       "tier": "intermediate",
-      "english": "He thank you (sg. inf.).",
+      "english": "He thanks you (sg. inf.).",
       "acceptedAnswers": [
         "Er dankt dir."
       ],
@@ -2917,7 +2919,7 @@
     {
       "id": "a1-c1-t134",
       "tier": "intermediate",
-      "english": "He answer her.",
+      "english": "He answers her.",
       "acceptedAnswers": [
         "Er antwortet ihr."
       ],
@@ -2995,7 +2997,7 @@
     {
       "id": "a1-c1-t138",
       "tier": "hard",
-      "english": "Thanks Anna, you know us well, everything is right.",
+      "english": "Thanks Anna, you know us well.",
       "acceptedAnswers": [
         "Danke Anna, du kennst uns gut."
       ],
@@ -3449,7 +3451,7 @@
     {
       "id": "a1-c1-t161",
       "tier": "hard",
-      "english": "Thanks Paul, you know us well, everything is right.",
+      "english": "Thanks Paul, you know us well.",
       "acceptedAnswers": [
         "Danke Paul, du kennst uns gut."
       ],
@@ -3840,7 +3842,7 @@
     {
       "id": "a1-c1-t181",
       "tier": "hard",
-      "english": "Thanks Lisa, you know us well, everything is right.",
+      "english": "Thanks Lisa, you know us well.",
       "acceptedAnswers": [
         "Danke Lisa, du kennst uns gut."
       ],
@@ -4175,7 +4177,7 @@
     {
       "id": "a1-c1-t198",
       "tier": "hard",
-      "english": "Thanks Lukas, you know us well, everything is right.",
+      "english": "Thanks Lukas, you know us well.",
       "acceptedAnswers": [
         "Danke Lukas, du kennst uns gut."
       ],
