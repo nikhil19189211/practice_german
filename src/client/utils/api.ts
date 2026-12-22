@@ -71,6 +71,34 @@ export async function logoutUser(): Promise<void> {
   await apiJson("/api/auth/logout", { method: "POST" });
 }
 
+export async function changePasswordApi(payload: {
+  currentPassword: string;
+  newPassword: string;
+}): Promise<{ ok: true }> {
+  return apiJson("/api/auth/change-password", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function forgotPasswordApi(email: string): Promise<{ ok: true; message: string }> {
+  return apiJson("/api/auth/forgot-password", {
+    method: "POST",
+    body: JSON.stringify({ email }),
+  });
+}
+
+export async function resetPasswordApi(payload: {
+  email: string;
+  code: string;
+  newPassword: string;
+}): Promise<{ ok: true }> {
+  return apiJson("/api/auth/reset-password", {
+    method: "POST",
+    body: JSON.stringify(payload),
+  });
+}
+
 export async function submitModuleScore(payload: {
   level: CefrLevel;
   topicId: string;

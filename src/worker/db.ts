@@ -183,6 +183,116 @@ export async function findUserByEmail(
     .first<UserRow>();
 }
 
+export async function findUserById(
+  db: D1Database,
+  userId: string
+): Promise<UserRow | null> {
+  return db
+    .prepare(
+      `SELECT id, email, display_name, username, password_hash, salt, token_version, xp, streak_count, longest_streak, daily_goal_xp, daily_xp_earned, last_active_date
+       FROM users WHERE id = ?`
+    )
+    .bind(userId)
+    .first<UserRow>();
+}
+
+export async function updateUserPassword(
+  db: D1Database,
+  userId: string,
+  passwordHash: string,
+  salt: string
+): Promise<number> {
+  const row = await db
+    .prepare(
+      `UPDATE users
+       SET password_hash = ?, salt = ?, token_version = token_version + 1
+       WHERE id = ?
+       RETURNING token_version`
+    )
+    .bind(passwordHash, salt, userId)
+    .first<{ token_version: number }>();
+  return row?.token_version ?? 0;
+}
+
+export async function createPasswordReset(
+  db: D1Database,
+  params: { id: string; userId: string; codeHash: string; expiresAt: number }
+): Promise<void> {
+  const nowSec = Math.floor(Date.now() / 1000);
+  await db.batch([
+    db
+      .prepare(`UPDATE password_resets SET used_at = ? WHERE user_id = ? AND used_at IS NULL`)
+      .bind(nowSec, params.userId),
+    db
+      .prepare(
+        `INSERT INTO password_resets (id, user_id, code_hash, expires_at)
+         VALUES (?, ?, ?, ?)`
+      )
+      .bind(params.id, params.userId, params.codeHash, params.expiresAt),
+  ]);
+}
+
+export interface PasswordResetRow {
+  id: string;
+  user_id: string;
+  code_hash: string;
+  expires_at: number;
+  attempts: number;
+}
+
+export async function getActivePasswordReset(
+  db: D1Database,
+  userId: string
+): Promise<PasswordResetRow | null> {
+  const nowSec = Math.floor(Date.now() / 1000);
+  return db
+    .prepare(
+      `SELECT id, user_id, code_hash, expires_at, attempts
+       FROM password_resets
+       WHERE user_id = ? AND used_at IS NULL AND expires_at > ?
+       ORDER BY created_at DESC
+       LIMIT 1`
+    )
+    .bind(userId, nowSec)
+    .first<PasswordResetRow>();
+}
+
+export async function recordPasswordResetFailure(
+  db: D1Database,
+  resetId: string,
+  maxAttempts = 5
+): Promise<void> {
+  const nowSec = Math.floor(Date.now() / 1000);
+  await db
+    .prepare(
+      `UPDATE password_resets
+       SET attempts = attempts + 1,
+           used_at = CASE WHEN attempts + 1 >= ? THEN ? ELSE used_at END
+       WHERE id = ?`
+    )
+    .bind(maxAttempts, nowSec, resetId)
+    .run();
+}
+
+export async function consumePasswordResetAndUpdatePassword(
+  db: D1Database,
+  params: { resetId: string; userId: string; passwordHash: string; salt: string }
+): Promise<void> {
+  const nowSec = Math.floor(Date.now() / 1000);
+  await db.batch([
+    db
+      .prepare(`UPDATE password_resets SET used_at = ? WHERE id = ?`)
+      .bind(nowSec, params.resetId),
+    db
+      .prepare(
+        `UPDATE users
+         SET password_hash = ?, salt = ?, token_version = token_version + 1
+         WHERE id = ?`
+      )
+      .bind(params.passwordHash, params.salt, params.userId),
+  ]);
+}
+
 export async function getUserTokenVersion(
   db: D1Database,
   userId: string

@@ -69,16 +69,11 @@ export async function hashPassword(
   };
 }
 
-export async function verifyPassword(
-  password: string,
-  storedHashHex: string,
-  saltHex: string
-): Promise<boolean> {
-  const { hashHex } = await hashPassword(password, saltHex);
+async function timingSafeEqualStrings(left: string, right: string): Promise<boolean> {
   const encoder = new TextEncoder();
   const [a, b] = await Promise.all([
-    crypto.subtle.digest("SHA-256", encoder.encode(hashHex)),
-    crypto.subtle.digest("SHA-256", encoder.encode(storedHashHex)),
+    crypto.subtle.digest("SHA-256", encoder.encode(left)),
+    crypto.subtle.digest("SHA-256", encoder.encode(right)),
   ]);
   const subtleWithTiming = crypto.subtle as SubtleCrypto & {
     timingSafeEqual?: (a: ArrayBuffer | ArrayBufferView, b: ArrayBuffer | ArrayBufferView) => boolean;
@@ -96,11 +91,46 @@ export async function verifyPassword(
   return diff === 0;
 }
 
+export async function verifyPassword(
+  password: string,
+  storedHashHex: string,
+  saltHex: string
+): Promise<boolean> {
+  const { hashHex } = await hashPassword(password, saltHex);
+  return timingSafeEqualStrings(hashHex, storedHashHex);
+}
+
 const DUMMY_SALT_HEX = "0123456789abcdef0123456789abcdef";
 const DUMMY_HASH_HEX = "0000000000000000000000000000000000000000000000000000000000000000";
 
 export async function burnDummyPasswordVerify(password: string): Promise<void> {
   await verifyPassword(password, DUMMY_HASH_HEX, DUMMY_SALT_HEX);
+}
+
+export function generateResetCode(): string {
+  const buf = new Uint32Array(1);
+  crypto.getRandomValues(buf);
+  return String(buf[0] % 1_000_000).padStart(6, "0");
+}
+
+export async function hashResetCode(userId: string, code: string, secret: string): Promise<string> {
+  const key = await importHmacKey(secret);
+  const sig = await crypto.subtle.sign(
+    "HMAC",
+    key,
+    new TextEncoder().encode(`reset:${userId}:${code}`)
+  );
+  return bytesToHex(new Uint8Array(sig));
+}
+
+export async function verifyResetCodeHash(
+  userId: string,
+  code: string,
+  storedHashHex: string,
+  secret: string
+): Promise<boolean> {
+  const candidateHex = await hashResetCode(userId, code, secret);
+  return timingSafeEqualStrings(candidateHex, storedHashHex);
 }
 
 async function importHmacKey(secret: string): Promise<CryptoKey> {

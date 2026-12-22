@@ -1,4 +1,4 @@
-import { BookMarked, Flame, LogIn, LogOut, Medal, Moon, Sun, Target, Trophy } from "lucide-react";
+import { BookMarked, Flame, KeyRound, LogIn, LogOut, Medal, Moon, Sun, Target, Trophy } from "lucide-react";
 import type { UserProfile } from "../../shared/types.ts";
 
 interface TopNavProps {
@@ -10,6 +10,7 @@ interface TopNavProps {
   onOpenLeaderboard: () => void;
   onOpenVault: () => void;
   onOpenAuth: () => void;
+  onOpenChangePassword: () => void;
   onLogout: () => void;
   onGoHome: () => void;
 }
@@ -33,6 +34,7 @@ export function TopNav({
   onOpenLeaderboard,
   onOpenVault,
   onOpenAuth,
+  onOpenChangePassword,
   onLogout,
   onGoHome,
 }: TopNavProps) {
@@ -146,6 +148,15 @@ export function TopNav({
                   </span>
                 )}
               </div>
+              <button
+                type="button"
+                onClick={onOpenChangePassword}
+                aria-label="Change password"
+                title="Change password"
+                className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-8 sm:min-w-0"
+              >
+                <KeyRound className="h-3.5 w-3.5" aria-hidden="true" />
+              </button>
               <button
                 type="button"
                 onClick={onLogout}

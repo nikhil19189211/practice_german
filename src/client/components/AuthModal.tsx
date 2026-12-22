@@ -1,29 +1,45 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
-import { ShieldCheck, X } from "lucide-react";
-import { loginUser, registerUser } from "../utils/api.ts";
+import { KeyRound, ShieldCheck, X } from "lucide-react";
+import {
+  changePasswordApi,
+  forgotPasswordApi,
+  loginUser,
+  registerUser,
+  resetPasswordApi,
+} from "../utils/api.ts";
 import { clearGuestSnapshot } from "../utils/guestStore.ts";
 import type { ProgressRecord, UserProgressSnapshot } from "../../shared/types.ts";
 
+export type AuthModalMode = "register" | "login" | "change";
+
 interface AuthModalProps {
   isOpen: boolean;
+  initialMode?: AuthModalMode;
   guestProgress: ProgressRecord[];
   initialReason?: string | null;
   onClose: () => void;
   onAuthenticated: (snapshot: UserProgressSnapshot) => void;
 }
 
+type InternalMode = AuthModalMode | "forgot" | "reset";
+
 export function AuthModal({
   isOpen,
+  initialMode = "register",
   guestProgress,
   initialReason,
   onClose,
   onAuthenticated,
 }: AuthModalProps) {
-  const [mode, setMode] = useState<"register" | "login">("register");
+  const [mode, setMode] = useState<InternalMode>(initialMode);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [currentPassword, setCurrentPassword] = useState("");
+  const [newPassword, setNewPassword] = useState("");
+  const [resetCode, setResetCode] = useState("");
   const [displayName, setDisplayName] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
 
   const dialogRef = useRef<HTMLDivElement | null>(null);
@@ -32,9 +48,16 @@ export function AuthModal({
   useEffect(() => {
     if (!isOpen) {
       setPassword("");
+      setCurrentPassword("");
+      setNewPassword("");
+      setResetCode("");
       setError(null);
+      setNotice(null);
       return;
     }
+    setMode(initialMode);
+    setError(null);
+    setNotice(null);
     previousFocusRef.current = document.activeElement as HTMLElement | null;
 
     const focusFirst = () => {
@@ -75,13 +98,20 @@ export function AuthModal({
       window.removeEventListener("keydown", onKeyDown);
       previousFocusRef.current?.focus();
     };
-  }, [isOpen, onClose]);
+  }, [isOpen, initialMode, onClose]);
 
   if (!isOpen) return null;
+
+  const switchMode = (next: InternalMode, keepNotice = false) => {
+    setMode(next);
+    setError(null);
+    if (!keepNotice) setNotice(null);
+  };
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setError(null);
+    setNotice(null);
     setSubmitting(true);
     try {
       if (mode === "register") {
@@ -93,17 +123,64 @@ export function AuthModal({
         });
         clearGuestSnapshot();
         onAuthenticated(res.snapshot);
-      } else {
+        onClose();
+      } else if (mode === "login") {
         const res = await loginUser({ email, password });
         onAuthenticated(res.snapshot);
+        onClose();
+      } else if (mode === "forgot") {
+        const res = await forgotPasswordApi(email);
+        setNotice(res.message);
+        switchMode("reset", true);
+      } else if (mode === "reset") {
+        await resetPasswordApi({ email, code: resetCode.trim(), newPassword });
+        setPassword("");
+        setNewPassword("");
+        setResetCode("");
+        setNotice("Password reset. Sign in with your new password.");
+        switchMode("login", true);
+      } else if (mode === "change") {
+        await changePasswordApi({ currentPassword, newPassword });
+        setCurrentPassword("");
+        setNewPassword("");
+        setNotice("Password updated. Other sessions signed out.");
       }
-      onClose();
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Authentication failed.");
+      setError(err instanceof Error ? err.message : "Request failed.");
     } finally {
       setSubmitting(false);
     }
   };
+
+  const title =
+    mode === "register"
+      ? "Create Sprachwerk Account"
+      : mode === "login"
+        ? "Sign In"
+        : mode === "forgot"
+          ? "Reset Password"
+          : mode === "reset"
+            ? "Enter Reset Code"
+            : "Change Password";
+
+  const subtitle =
+    mode === "change"
+      ? "Update your account password"
+      : mode === "forgot" || mode === "reset"
+        ? "6-digit code via email (expires in 15 min)"
+        : "Synced to Cloudflare D1 (A1–C2)";
+
+  const submitLabel = submitting
+    ? "Please wait..."
+    : mode === "register"
+      ? "Create Account & Unlock Path"
+      : mode === "login"
+        ? "Sign In & Restore Progress"
+        : mode === "forgot"
+          ? "Send Reset Code"
+          : mode === "reset"
+            ? "Set New Password"
+            : "Update Password";
 
   return (
     <div
@@ -119,15 +196,17 @@ export function AuthModal({
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-2">
             <div className="flex h-8 w-8 items-center justify-center rounded-md bg-muted text-foreground">
-              <ShieldCheck className="h-4 w-4 text-accent-bar" aria-hidden="true" />
+              {mode === "change" || mode === "forgot" || mode === "reset" ? (
+                <KeyRound className="h-4 w-4 text-accent-bar" aria-hidden="true" />
+              ) : (
+                <ShieldCheck className="h-4 w-4 text-accent-bar" aria-hidden="true" />
+              )}
             </div>
             <div>
               <h2 id="auth-modal-title" className="font-heading text-sm font-semibold text-foreground">
-                {mode === "register" ? "Create Sprachwerk Account" : "Sign In"}
+                {title}
               </h2>
-              <p className="text-[11px] text-muted-foreground">
-                Synced to Cloudflare D1 (A1–C2)
-              </p>
+              <p className="text-[11px] text-muted-foreground">{subtitle}</p>
             </div>
           </div>
           <button
@@ -140,7 +219,7 @@ export function AuthModal({
           </button>
         </div>
 
-        {initialReason && (
+        {initialReason && (mode === "register" || mode === "login") && (
           <div className="mt-3 rounded-md border border-border bg-muted px-3 py-2 text-xs text-foreground">
             {initialReason}
           </div>
@@ -152,36 +231,32 @@ export function AuthModal({
           </div>
         )}
 
-        <div className="mt-3 grid grid-cols-2 gap-1 rounded-md border border-border bg-muted p-0.5">
-          <button
-            type="button"
-            onClick={() => {
-              setMode("register");
-              setError(null);
-            }}
-            className={`min-h-9 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
-              mode === "register"
-                ? "bg-card text-foreground shadow-2xs"
-                : "text-muted-foreground hover:text-foreground"
-            }`}
-          >
-            Create Account
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              setMode("login");
-              setError(null);
-            }}
-            className={`min-h-9 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
-              mode === "login"
-                ? "bg-card text-foreground shadow-2xs"
-                : "text-muted-foreground hover:text-foreground"
-            }`}
-          >
-            Sign In
-          </button>
-        </div>
+        {(mode === "register" || mode === "login") && (
+          <div className="mt-3 grid grid-cols-2 gap-1 rounded-md border border-border bg-muted p-0.5">
+            <button
+              type="button"
+              onClick={() => switchMode("register")}
+              className={`min-h-9 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
+                mode === "register"
+                  ? "bg-card text-foreground shadow-2xs"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              Create Account
+            </button>
+            <button
+              type="button"
+              onClick={() => switchMode("login")}
+              className={`min-h-9 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
+                mode === "login"
+                  ? "bg-card text-foreground shadow-2xs"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              Sign In
+            </button>
+          </div>
+        )}
 
         <form onSubmit={handleSubmit} className="mt-3 space-y-2.5">
           {mode === "register" && (
@@ -203,36 +278,135 @@ export function AuthModal({
             </div>
           )}
 
-          <div>
-            <label htmlFor="auth-email" className="mb-1 block text-[11px] font-medium text-foreground">
-              Email Address
-            </label>
-            <input
-              id="auth-email"
-              type="email"
-              required
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="you@example.com"
-              className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
-            />
-          </div>
+          {mode !== "change" && (
+            <div>
+              <label htmlFor="auth-email" className="mb-1 block text-[11px] font-medium text-foreground">
+                Email Address
+              </label>
+              <input
+                id="auth-email"
+                type="email"
+                required
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="you@example.com"
+                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
+              />
+            </div>
+          )}
 
-          <div>
-            <label htmlFor="auth-password" className="mb-1 block text-[11px] font-medium text-foreground">
-              Password (min. 8 characters)
-            </label>
-            <input
-              id="auth-password"
-              type="password"
-              required
-              minLength={8}
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              placeholder="••••••••"
-              className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
-            />
-          </div>
+          {(mode === "register" || mode === "login") && (
+            <div>
+              <div className="mb-1 flex items-center justify-between">
+                <label htmlFor="auth-password" className="block text-[11px] font-medium text-foreground">
+                  Password (min. 8 characters)
+                </label>
+                {mode === "login" && (
+                  <button
+                    type="button"
+                    onClick={() => switchMode("forgot")}
+                    className="text-[11px] font-medium text-accent-bar hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                  >
+                    Forgot password?
+                  </button>
+                )}
+              </div>
+              <input
+                id="auth-password"
+                type="password"
+                required
+                minLength={8}
+                maxLength={128}
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                placeholder="••••••••"
+                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
+              />
+            </div>
+          )}
+
+          {mode === "reset" && (
+            <>
+              <div>
+                <label htmlFor="auth-reset-code" className="mb-1 block text-[11px] font-medium text-foreground">
+                  6-Digit Reset Code
+                </label>
+                <input
+                  id="auth-reset-code"
+                  type="text"
+                  inputMode="numeric"
+                  pattern="\d{6}"
+                  required
+                  maxLength={6}
+                  value={resetCode}
+                  onChange={(e) => setResetCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
+                  placeholder="123456"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 font-mono text-xs tracking-widest text-foreground placeholder:tracking-normal placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
+                />
+              </div>
+              <div>
+                <label htmlFor="auth-reset-new-password" className="mb-1 block text-[11px] font-medium text-foreground">
+                  New Password (min. 8 characters)
+                </label>
+                <input
+                  id="auth-reset-new-password"
+                  type="password"
+                  required
+                  minLength={8}
+                  maxLength={128}
+                  value={newPassword}
+                  onChange={(e) => setNewPassword(e.target.value)}
+                  placeholder="••••••••"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
+                />
+              </div>
+            </>
+          )}
+
+          {mode === "change" && (
+            <>
+              <div>
+                <label htmlFor="auth-current-password" className="mb-1 block text-[11px] font-medium text-foreground">
+                  Current Password
+                </label>
+                <input
+                  id="auth-current-password"
+                  type="password"
+                  required
+                  maxLength={128}
+                  value={currentPassword}
+                  onChange={(e) => setCurrentPassword(e.target.value)}
+                  placeholder="••••••••"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
+                />
+              </div>
+              <div>
+                <label htmlFor="auth-change-new-password" className="mb-1 block text-[11px] font-medium text-foreground">
+                  New Password (min. 8 characters)
+                </label>
+                <input
+                  id="auth-change-new-password"
+                  type="password"
+                  required
+                  minLength={8}
+                  maxLength={128}
+                  value={newPassword}
+                  onChange={(e) => setNewPassword(e.target.value)}
+                  placeholder="••••••••"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring"
+                />
+              </div>
+            </>
+          )}
+
+          {notice && (
+            <div
+              role="status"
+              className="rounded-md border border-accent/30 bg-accent-soft px-2.5 py-1.5 text-xs font-medium text-on-accent-soft"
+            >
+              {notice}
+            </div>
+          )}
 
           {error && (
             <div
@@ -248,12 +422,37 @@ export function AuthModal({
             disabled={submitting}
             className="min-h-10 w-full rounded-md bg-primary px-3 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:h-9 sm:min-h-0"
           >
-            {submitting
-              ? "Saving..."
-              : mode === "register"
-                ? "Create Account & Unlock Path"
-                : "Sign In & Restore Progress"}
+            {submitLabel}
           </button>
+
+          {(mode === "forgot" || mode === "reset") && (
+            <div className="flex items-center justify-between pt-0.5 text-[11px]">
+              <button
+                type="button"
+                onClick={() => switchMode("login")}
+                className="font-medium text-muted-foreground hover:text-foreground hover:underline"
+              >
+                Back to Sign In
+              </button>
+              {mode === "forgot" ? (
+                <button
+                  type="button"
+                  onClick={() => switchMode("reset")}
+                  className="font-medium text-accent-bar hover:underline"
+                >
+                  Already have a code?
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => switchMode("forgot")}
+                  className="font-medium text-accent-bar hover:underline"
+                >
+                  Resend code
+                </button>
+              )}
+            </div>
+          )}
         </form>
       </div>
     </div>

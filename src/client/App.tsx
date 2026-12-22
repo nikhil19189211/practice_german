@@ -21,7 +21,7 @@ import type {
   UserProgressSnapshot,
   VocabMode,
 } from "../shared/types.ts";
-import { AuthModal } from "./components/AuthModal.tsx";
+import { AuthModal, type AuthModalMode } from "./components/AuthModal.tsx";
 import { CefrPathMap } from "./components/CefrPathMap.tsx";
 import { LeaderboardView } from "./components/LeaderboardView.tsx";
 import { ListeningRunner } from "./components/ListeningRunner.tsx";
@@ -89,6 +89,7 @@ export function App() {
   const [loadingTopic, setLoadingTopic] = useState(false);
 
   const [authModalOpen, setAuthModalOpen] = useState(false);
+  const [authModalMode, setAuthModalMode] = useState<AuthModalMode>("register");
   const [authReason, setAuthReason] = useState<string | null>(null);
 
   const [darkMode, setDarkMode] = useState<boolean>(() => {
@@ -199,6 +200,7 @@ export function App() {
     if (blocker) return;
 
     if (isGuestBlocked(level, topicId)) {
+      setAuthModalMode("register");
       setAuthReason("Sign in or create a free account to unlock Concept 2 and all Topics across A1–C2.");
       setAuthModalOpen(true);
       return;
@@ -226,6 +228,7 @@ export function App() {
     if (blocker) return;
 
     if (isGuestBlocked(level, topicId)) {
+      setAuthModalMode("register");
       setAuthReason("Sign in or create a free account to continue beyond A1 Concept 1.");
       setAuthModalOpen(true);
       return;
@@ -438,6 +441,7 @@ export function App() {
       return {
         hasNext: true,
         action: () => {
+          setAuthModalMode("register");
           setAuthReason(
             "You completed A1 Concept 1! Create a free account to unlock the rest of A1 through C2."
           );
@@ -485,6 +489,12 @@ export function App() {
         onOpenLeaderboard={() => navigate({ kind: "leaderboard" })}
         onOpenVault={() => navigate({ kind: "vault" })}
         onOpenAuth={() => {
+          setAuthModalMode("register");
+          setAuthReason(null);
+          setAuthModalOpen(true);
+        }}
+        onOpenChangePassword={() => {
+          setAuthModalMode("change");
           setAuthReason(null);
           setAuthModalOpen(true);
         }}
@@ -508,6 +518,7 @@ export function App() {
             onOpenTopic={(lvl, tid) => void openTopic(lvl, tid)}
             onContinueNext={() => void handleContinueNext()}
             onOpenAuth={(reason) => {
+              setAuthModalMode("register");
               setAuthReason(reason);
               setAuthModalOpen(true);
             }}
@@ -527,6 +538,7 @@ export function App() {
             user={snapshot.user}
             onBack={() => navigate({ kind: "path" })}
             onOpenAuth={(reason) => {
+              setAuthModalMode("register");
               setAuthReason(reason);
               setAuthModalOpen(true);
             }}
@@ -732,6 +744,7 @@ export function App() {
 
       <AuthModal
         isOpen={authModalOpen}
+        initialMode={authModalMode}
         guestProgress={snapshot.user.isGuest ? snapshot.progress : []}
         initialReason={authReason}
         onClose={() => setAuthModalOpen(false)}

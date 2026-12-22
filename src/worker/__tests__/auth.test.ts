@@ -1,5 +1,14 @@
-import { describe, expect, it } from "vitest";
-import { hashPassword, signSessionJwt, verifyPassword, verifySessionJwt } from "../auth.ts";
+import { describe, expect, it, vi } from "vitest";
+import {
+  generateResetCode,
+  hashPassword,
+  hashResetCode,
+  signSessionJwt,
+  verifyPassword,
+  verifyResetCodeHash,
+  verifySessionJwt,
+} from "../auth.ts";
+import { sendPasswordResetEmailViaBrevo } from "../email.ts";
 import worker from "../index.ts";
 
 describe("Worker Auth Crypto (PBKDF2 + HS256 JWT)", () => {
@@ -65,5 +74,78 @@ describe("Worker Auth Crypto (PBKDF2 + HS256 JWT)", () => {
       mockEnv
     );
     expect(ctRes.status).toBe(415);
+  });
+
+  it("hashes and verifies 6-digit reset codes and sends Brevo transactional email", async () => {
+    const code = generateResetCode();
+    expect(code).toMatch(/^\d{6}$/);
+
+    const hash = await hashResetCode("user-99", code, "secret-123");
+    expect(await verifyResetCodeHash("user-99", code, hash, "secret-123")).toBe(true);
+    expect(await verifyResetCodeHash("user-99", "000001", hash, "secret-123")).toBe(false);
+    expect(await verifyResetCodeHash("user-other", code, hash, "secret-123")).toBe(false);
+
+    const missingCfg = await sendPasswordResetEmailViaBrevo(
+      {},
+      { toEmail: "a@b.de", displayName: "Anna", resetCode: code, ttlMinutes: 15 }
+    );
+    expect(missingCfg).toEqual({
+      ok: false,
+      status: 503,
+      error: "Password reset email is not configured on the server.",
+    });
+
+    const fetchMock = vi.fn(async () => new Response(JSON.stringify({ messageId: "1" }), { status: 201 }));
+    vi.stubGlobal("fetch", fetchMock);
+    try {
+      const sent = await sendPasswordResetEmailViaBrevo(
+        { apiKey: "xkeysib-test", senderEmail: "noreply@sprachwerk.de", senderName: "Sprachwerk" },
+        { toEmail: "learner@example.com", displayName: "Nikhil <script>", resetCode: code, ttlMinutes: 15 }
+      );
+      expect(sent).toEqual({ ok: true });
+      expect(fetchMock).toHaveBeenCalledTimes(1);
+      const [url, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
+      expect(url).toBe("https://api.brevo.com/v3/smtp/email");
+      expect((init.headers as Record<string, string>)["api-key"]).toBe("xkeysib-test");
+      expect(String(init.body)).toContain("&lt;script&gt;");
+      expect(String(init.body)).toContain(code);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
+  it("gates forgot-password on Brevo config and change-password on authentication", async () => {
+    const mockDb = {
+      prepare: () => ({
+        bind: () => ({
+          first: async () => ({ count: 1, reset_at: 9999999999 }),
+          all: async () => ({ results: [] }),
+          run: async () => ({}),
+        }),
+        first: async () => ({ ok: 1 }),
+      }),
+      batch: async () => [],
+    };
+
+    const unconfiguredEnv = { JWT_SECRET: "test-secret", DB: mockDb } as unknown as Env;
+    const forgotNoBrevo = await worker.fetch(
+      new Request("https://example.com/api/auth/forgot-password", {
+        method: "POST",
+        headers: { Origin: "https://example.com", "Content-Type": "application/json" },
+        body: JSON.stringify({ email: "user@example.com" }),
+      }),
+      unconfiguredEnv
+    );
+    expect(forgotNoBrevo.status).toBe(503);
+
+    const changeUnauth = await worker.fetch(
+      new Request("https://example.com/api/auth/change-password", {
+        method: "POST",
+        headers: { Origin: "https://example.com", "Content-Type": "application/json" },
+        body: JSON.stringify({ currentPassword: "OldPass123!", newPassword: "NewPass123!" }),
+      }),
+      unconfiguredEnv
+    );
+    expect(changeUnauth.status).toBe(401);
   });
 });

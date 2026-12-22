@@ -2,18 +2,25 @@ import { Hono } from "hono";
 import {
   buildSessionCookieHeader,
   burnDummyPasswordVerify,
+  generateResetCode,
   hashPassword,
+  hashResetCode,
   parseCookieValue,
   SESSION_COOKIE_NAME,
   signSessionJwt,
   verifyPassword,
+  verifyResetCodeHash,
   verifySessionJwt,
 } from "./auth.ts";
 import {
   cancelFriendRequest,
   checkRateLimit,
+  consumePasswordResetAndUpdatePassword,
+  createPasswordReset,
   createUser,
   findUserByEmail,
+  findUserById,
+  getActivePasswordReset,
   getFriendRequests,
   getLeaderboard,
   getUserSnapshot,
@@ -21,6 +28,7 @@ import {
   importGuestTopicOneProgress,
   incrementUserTokenVersion,
   recordModuleSubmission,
+  recordPasswordResetFailure,
   recordVocabWordMastery,
   removeFriend,
   resolveWeakItem,
@@ -29,7 +37,9 @@ import {
   searchUsersByUsername,
   sendFriendRequestByUsername,
   updateDailyGoal,
+  updateUserPassword,
 } from "./db.ts";
+import { isBrevoConfigured, sendPasswordResetEmailViaBrevo } from "./email.ts";
 import { getTopicById } from "../shared/curriculumManifest.ts";
 import { getStagesForModule } from "../shared/progression.ts";
 import {
@@ -46,7 +56,13 @@ import {
   type VocabMode,
 } from "../shared/types.ts";
 
-const app = new Hono<{ Bindings: Env }>();
+type WorkerEnv = Env & {
+  BREVO_API_KEY?: string;
+  BREVO_SENDER_EMAIL?: string;
+  BREVO_SENDER_NAME?: string;
+};
+
+const app = new Hono<{ Bindings: WorkerEnv }>();
 
 interface UnitIdSets {
   vocabIds: Set<string>;
@@ -323,6 +339,195 @@ app.post("/api/auth/logout", async (c) => {
     await incrementUserTokenVersion(c.env.DB, userId);
   }
   c.header("Set-Cookie", buildSessionCookieHeader("", c.req.url, 0));
+  return c.json({ ok: true });
+});
+
+app.post("/api/auth/change-password", async (c) => {
+  const secret = getJwtSecret(c.env);
+  if (!secret) {
+    return c.json({ error: "Server configuration missing JWT_SECRET." }, 500);
+  }
+
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) {
+    return c.json({ error: "Sign in to change your password." }, 401);
+  }
+
+  const rl = await checkRateLimit(c.env.DB, `changepw:user:${userId}`, 8, 900);
+  if (!rl.allowed) {
+    c.header("Retry-After", String(rl.retryAfterSeconds));
+    return c.json({ error: "Too many password change attempts. Try again later." }, 429);
+  }
+
+  const parsed = await parseJsonBody<{ currentPassword?: string; newPassword?: string }>(c.req.raw);
+  if (!parsed.ok) {
+    return c.json({ error: "Invalid JSON payload." }, 400);
+  }
+  const currentPassword = typeof parsed.data.currentPassword === "string" ? parsed.data.currentPassword : "";
+  const newPassword = typeof parsed.data.newPassword === "string" ? parsed.data.newPassword : "";
+
+  if (currentPassword.length === 0 || currentPassword.length > 128) {
+    return c.json({ error: "Enter your current password." }, 400);
+  }
+  if (newPassword.length < 8 || newPassword.length > 128) {
+    return c.json({ error: "New password must be between 8 and 128 characters." }, 400);
+  }
+  if (newPassword === currentPassword) {
+    return c.json({ error: "New password must be different from current password." }, 400);
+  }
+
+  const user = await findUserById(c.env.DB, userId);
+  if (!user) {
+    return c.json({ error: "Account not found." }, 404);
+  }
+
+  const valid = await verifyPassword(currentPassword, user.password_hash, user.salt);
+  if (!valid) {
+    return c.json({ error: "Current password is incorrect." }, 401);
+  }
+
+  const { hashHex, saltHex } = await hashPassword(newPassword);
+  const nextTv = await updateUserPassword(c.env.DB, user.id, hashHex, saltHex);
+  const jwt = await signSessionJwt({ sub: user.id, email: user.email, tv: nextTv }, secret);
+  c.header("Set-Cookie", buildSessionCookieHeader(jwt, c.req.url));
+  return c.json({ ok: true });
+});
+
+const RESET_CODE_TTL_MINUTES = 15;
+
+app.post("/api/auth/forgot-password", async (c) => {
+  const secret = getJwtSecret(c.env);
+  if (!secret) {
+    return c.json({ error: "Server configuration missing JWT_SECRET." }, 500);
+  }
+
+  const brevoCfg = {
+    apiKey: c.env.BREVO_API_KEY,
+    senderEmail: c.env.BREVO_SENDER_EMAIL,
+    senderName: c.env.BREVO_SENDER_NAME,
+  };
+  if (!isBrevoConfigured(brevoCfg)) {
+    return c.json({ error: "Password reset email is not configured on the server." }, 503);
+  }
+
+  const ipRl = await checkRateLimit(c.env.DB, `forgot:ip:${getClientIp(c.req.raw)}`, 6, 900);
+  if (!ipRl.allowed) {
+    c.header("Retry-After", String(ipRl.retryAfterSeconds));
+    return c.json({ error: "Too many reset requests. Please try again later." }, 429);
+  }
+
+  const parsed = await parseJsonBody<{ email?: string }>(c.req.raw);
+  if (!parsed.ok) {
+    return c.json({ error: "Invalid JSON payload." }, 400);
+  }
+  const email = (typeof parsed.data.email === "string" ? parsed.data.email : "").trim().toLowerCase();
+  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return c.json({ error: "Please enter a valid email address." }, 400);
+  }
+
+  const emailRl = await checkRateLimit(c.env.DB, `forgot:email:${email}`, 3, 900);
+  if (!emailRl.allowed) {
+    c.header("Retry-After", String(emailRl.retryAfterSeconds));
+    return c.json({ error: "Too many reset requests for this email. Try again in 15 minutes." }, 429);
+  }
+
+  const genericMsg = "If an account exists for that email, a 6-digit reset code has been sent.";
+  const user = await findUserByEmail(c.env.DB, email);
+  if (!user) {
+    await hashResetCode("00000000-0000-0000-0000-000000000000", "000000", secret);
+    return c.json({ ok: true, message: genericMsg });
+  }
+
+  const resetCode = generateResetCode();
+  const codeHash = await hashResetCode(user.id, resetCode, secret);
+  const expiresAt = Math.floor(Date.now() / 1000) + RESET_CODE_TTL_MINUTES * 60;
+
+  await createPasswordReset(c.env.DB, {
+    id: crypto.randomUUID(),
+    userId: user.id,
+    codeHash,
+    expiresAt,
+  });
+
+  const sent = await sendPasswordResetEmailViaBrevo(brevoCfg, {
+    toEmail: user.email,
+    displayName: user.display_name,
+    resetCode,
+    ttlMinutes: RESET_CODE_TTL_MINUTES,
+  });
+  if (!sent.ok) {
+    return c.json({ error: sent.error }, sent.status);
+  }
+
+  return c.json({ ok: true, message: genericMsg });
+});
+
+app.post("/api/auth/reset-password", async (c) => {
+  const secret = getJwtSecret(c.env);
+  if (!secret) {
+    return c.json({ error: "Server configuration missing JWT_SECRET." }, 500);
+  }
+
+  const ipRl = await checkRateLimit(c.env.DB, `reset:ip:${getClientIp(c.req.raw)}`, 12, 900);
+  if (!ipRl.allowed) {
+    c.header("Retry-After", String(ipRl.retryAfterSeconds));
+    return c.json({ error: "Too many attempts. Please try again later." }, 429);
+  }
+
+  const parsed = await parseJsonBody<{
+    email?: string;
+    code?: string;
+    newPassword?: string;
+  }>(c.req.raw);
+  if (!parsed.ok) {
+    return c.json({ error: "Invalid JSON payload." }, 400);
+  }
+
+  const email = (typeof parsed.data.email === "string" ? parsed.data.email : "").trim().toLowerCase();
+  const code = (typeof parsed.data.code === "string" ? parsed.data.code : "").trim();
+  const newPassword = typeof parsed.data.newPassword === "string" ? parsed.data.newPassword : "";
+
+  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return c.json({ error: "Please enter a valid email address." }, 400);
+  }
+  if (!/^\d{6}$/.test(code)) {
+    return c.json({ error: "Enter the 6-digit reset code from your email." }, 400);
+  }
+  if (newPassword.length < 8 || newPassword.length > 128) {
+    return c.json({ error: "New password must be between 8 and 128 characters." }, 400);
+  }
+
+  const emailRl = await checkRateLimit(c.env.DB, `reset:email:${email}`, 8, 900);
+  if (!emailRl.allowed) {
+    c.header("Retry-After", String(emailRl.retryAfterSeconds));
+    return c.json({ error: "Too many reset attempts. Request a new code later." }, 429);
+  }
+
+  const user = await findUserByEmail(c.env.DB, email);
+  if (!user) {
+    await burnDummyPasswordVerify(newPassword);
+    return c.json({ error: "Invalid or expired reset code." }, 400);
+  }
+
+  const activeReset = await getActivePasswordReset(c.env.DB, user.id);
+  if (!activeReset || activeReset.attempts >= 5) {
+    return c.json({ error: "Invalid or expired reset code. Request a new code." }, 400);
+  }
+
+  const codeValid = await verifyResetCodeHash(user.id, code, activeReset.code_hash, secret);
+  if (!codeValid) {
+    await recordPasswordResetFailure(c.env.DB, activeReset.id, 5);
+    return c.json({ error: "Invalid or expired reset code." }, 400);
+  }
+
+  const { hashHex, saltHex } = await hashPassword(newPassword);
+  await consumePasswordResetAndUpdatePassword(c.env.DB, {
+    resetId: activeReset.id,
+    userId: user.id,
+    passwordHash: hashHex,
+    salt: saltHex,
+  });
+
   return c.json({ ok: true });
 });
 
