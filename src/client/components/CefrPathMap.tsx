@@ -3,12 +3,12 @@ import {
   Award,
   BookOpenCheck,
   CheckCircle2,
-  Download,
   Lock,
   Play,
   ShieldAlert,
-  Target,
 } from "lucide-react";
+import { exportBackupSnapshot } from "../utils/backup.ts";
+import { DailyGoalCard } from "./DailyGoalCard.tsx";
 import { getTopicsForLevel, LEVEL_INFO, TOPIC_MANIFEST } from "../../shared/curriculumManifest.ts";
 
 const TOTAL_CURRICULUM_VOCAB = TOPIC_MANIFEST.reduce((sum, t) => sum + t.vocabCount, 0);
@@ -94,15 +94,7 @@ export function CefrPathMap({
     onOpenTopic(selectedLevel, topicId);
   };
 
-  const handleExportBackup = () => {
-    const blob = new Blob([JSON.stringify(snapshot, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `sprachwerk-progress-${new Date().toISOString().slice(0, 10)}.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-  };
+  const handleExportBackup = () => exportBackupSnapshot(snapshot);
 
   const earnedBadges = snapshot.achievements.filter((a) => Boolean(a.unlockedAt));
 
@@ -388,46 +380,15 @@ export function CefrPathMap({
             </div>
           </div>
 
-          <div className="rounded-lg border border-border bg-card p-3.5">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-1.5">
-                <Target className="h-3.5 w-3.5 text-accent-bar" aria-hidden="true" />
-                <h3 className="font-heading text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                  Daily XP Goal
-                </h3>
-              </div>
-              <span className="font-mono text-[11px] font-semibold text-on-accent-soft">
-                {snapshot.user.dailyXpEarned}/{snapshot.user.dailyGoalXp}
-              </span>
-            </div>
-            <div className="mt-2.5 flex gap-1.5">
-              {[100, 150, 250].map((goal) => (
-                <button
-                  key={goal}
-                  type="button"
-                  disabled={snapshot.user.isGuest}
-                  onClick={() => void onUpdateGoal(goal)}
-                  className={`min-h-10 flex-1 rounded-md border font-mono text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 ${
-                    snapshot.user.dailyGoalXp === goal
-                      ? "border-accent bg-accent-soft text-on-accent-soft"
-                      : "border-border text-muted-foreground hover:bg-muted disabled:opacity-50"
-                  }`}
-                >
-                  {goal}
-                </button>
-              ))}
-            </div>
-            <button
-              type="button"
-              onClick={handleExportBackup}
-              className="mt-2.5 inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md border border-border bg-muted/50 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
-            >
-              <Download className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Export JSON Backup</span>
-            </button>
+          <div className="hidden sm:block">
+            <DailyGoalCard
+              user={snapshot.user}
+              onUpdateGoal={onUpdateGoal}
+              onExportBackup={handleExportBackup}
+            />
           </div>
 
-          <div className="rounded-lg border border-border bg-card p-3.5">
+          <div className="hidden rounded-lg border border-border bg-card p-3.5 sm:block">
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-1.5">
                 <Award className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />

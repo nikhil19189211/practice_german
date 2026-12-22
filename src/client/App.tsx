@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type TouchEvent } from "react";
 import { getTopicById } from "../shared/curriculumManifest.ts";
 import {
   buildProgressMap,
@@ -22,10 +22,12 @@ import type {
   VocabMode,
 } from "../shared/types.ts";
 import { AuthModal, type AuthModalMode } from "./components/AuthModal.tsx";
+import { BadgesView } from "./components/BadgesView.tsx";
 import { CefrPathMap } from "./components/CefrPathMap.tsx";
 import { LeaderboardView } from "./components/LeaderboardView.tsx";
 import { ListeningRunner } from "./components/ListeningRunner.tsx";
 import { MistakesVault } from "./components/MistakesVault.tsx";
+import { MobileBottomNav, type MobileNavTab } from "./components/MobileBottomNav.tsx";
 import { ReadingRunner } from "./components/ReadingRunner.tsx";
 import { ScoreResultCard } from "./components/ScoreResultCard.tsx";
 import { SpeakingRunner } from "./components/SpeakingRunner.tsx";
@@ -56,6 +58,7 @@ type ViewState =
   | { kind: "path" }
   | { kind: "vault" }
   | { kind: "leaderboard" }
+  | { kind: "badges" }
   | { kind: "topic"; level: CefrLevel; topicId: string }
   | {
       kind: "runner";
@@ -65,6 +68,8 @@ type ViewState =
       tier: ModuleStage;
     };
 
+const MOBILE_SWIPE_TABS = ["path", "leaderboard", "badges", "vault"] as const;
+
 function viewToHash(view: ViewState, level: CefrLevel): string {
   switch (view.kind) {
     case "path":
@@ -73,6 +78,8 @@ function viewToHash(view: ViewState, level: CefrLevel): string {
       return "#/vault";
     case "leaderboard":
       return "#/leaderboard";
+    case "badges":
+      return "#/badges";
     case "topic":
       return `#/${view.level}/${view.topicId}`;
     case "runner":
@@ -478,6 +485,62 @@ export function App() {
         )
       : undefined;
 
+  const touchStartRef = useRef<{ x: number; y: number; time: number } | null>(null);
+  const showMobileBottomNav = view.kind !== "runner";
+  const earnedBadgesCount = snapshot.achievements.filter((a) => Boolean(a.unlockedAt)).length;
+  const activeMobileTab: MobileNavTab =
+    view.kind === "leaderboard"
+      ? "leaderboard"
+      : view.kind === "badges"
+        ? "badges"
+        : view.kind === "vault"
+          ? "vault"
+          : "path";
+
+  const handleMobileTabSelect = (tab: MobileNavTab) => {
+    setLastOutcome(null);
+    if (tab === "password") {
+      setAuthModalMode(snapshot.user.isGuest ? "register" : "change");
+      setAuthReason(null);
+      setAuthModalOpen(true);
+      return;
+    }
+    navigate({ kind: tab });
+  };
+
+  const handleTouchStart = (e: TouchEvent<HTMLElement>) => {
+    if (typeof window === "undefined" || window.innerWidth >= 640 || authModalOpen) return;
+    if (!(MOBILE_SWIPE_TABS as readonly string[]).includes(view.kind)) return;
+    if (e.touches.length !== 1) return;
+    const target = e.target as HTMLElement | null;
+    if (target?.closest("input, textarea, select, [data-no-swipe='true']")) return;
+    const scroller = target?.closest(".overflow-x-auto") as HTMLElement | null;
+    if (scroller && scroller.scrollWidth > scroller.clientWidth + 4) return;
+    touchStartRef.current = {
+      x: e.touches[0].clientX,
+      y: e.touches[0].clientY,
+      time: Date.now(),
+    };
+  };
+
+  const handleTouchEnd = (e: TouchEvent<HTMLElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start || typeof window === "undefined" || window.innerWidth >= 640 || authModalOpen) return;
+    const currentIdx = (MOBILE_SWIPE_TABS as readonly string[]).indexOf(view.kind);
+    if (currentIdx === -1 || e.changedTouches.length !== 1) return;
+
+    const dx = e.changedTouches[0].clientX - start.x;
+    const dy = e.changedTouches[0].clientY - start.y;
+    const dt = Date.now() - start.time;
+    if (dt > 600 || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+
+    const nextIdx = dx < 0 ? currentIdx + 1 : currentIdx - 1;
+    if (nextIdx >= 0 && nextIdx < MOBILE_SWIPE_TABS.length) {
+      navigate({ kind: MOBILE_SWIPE_TABS[nextIdx] });
+    }
+  };
+
   return (
     <div className="min-h-screen bg-canvas text-foreground">
       <TopNav
@@ -505,7 +568,11 @@ export function App() {
         }}
       />
 
-      <main className="px-3 py-4 sm:px-5 sm:py-5">
+      <main
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        className={`px-3 py-4 sm:px-5 sm:py-5 ${showMobileBottomNav ? "pb-20 sm:pb-5" : ""}`}
+      >
         {loadingSession || loadingTopic ? (
           <div className="mx-auto max-w-6xl rounded-lg border border-border bg-card p-6 text-center text-xs font-medium text-muted-foreground">
             Loading Sprachwerk curriculum...
@@ -533,6 +600,11 @@ export function App() {
             onResolve={handleResolveWeakItem}
             onBack={() => navigate({ kind: "path" })}
           />
+        ) : view.kind === "badges" ? (
+          <BadgesView
+            snapshot={snapshot}
+            onBack={() => navigate({ kind: "path" })}
+          />
         ) : view.kind === "leaderboard" ? (
           <LeaderboardView
             user={snapshot.user}
@@ -548,6 +620,10 @@ export function App() {
                   setSnapshot(res.snapshot);
                 }
               });
+            }}
+            onUpdateGoal={async (goal) => {
+              const res = await updateDailyGoalApi(goal);
+              setSnapshot(res.snapshot);
             }}
           />
         ) : view.kind === "topic" && loadedTopic ? (
@@ -753,6 +829,17 @@ export function App() {
           setLastOutcome(null);
         }}
       />
+
+      {showMobileBottomNav && (
+        <MobileBottomNav
+          activeTab={activeMobileTab}
+          isGuest={Boolean(snapshot.user.isGuest)}
+          weakCount={snapshot.weakItems.length}
+          pendingFriendRequests={snapshot.pendingFriendRequests ?? 0}
+          earnedBadgesCount={earnedBadgesCount}
+          onSelectTab={handleMobileTabSelect}
+        />
+      )}
     </div>
   );
 }

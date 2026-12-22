@@ -184,14 +184,14 @@ export function AuthModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center overflow-y-auto bg-slate-950/60 p-0 sm:items-center sm:p-3"
+      className="fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-slate-950/60 p-4 sm:p-3"
       role="dialog"
       aria-modal="true"
       aria-labelledby="auth-modal-title"
     >
       <div
         ref={dialogRef}
-        className="max-h-[92dvh] w-full max-w-sm overflow-y-auto rounded-t-xl border border-border bg-card p-4 pb-6 shadow-sm sm:rounded-lg sm:pb-4"
+        className="my-auto max-h-[88dvh] w-full max-w-[310px] overflow-y-auto rounded-lg border border-border bg-card p-3.5 shadow-sm sm:max-w-sm sm:p-4"
       >
         <div className="flex items-start justify-between gap-3">
           <div className="flex items-center gap-2">
@@ -213,7 +213,7 @@ export function AuthModal({
             type="button"
             onClick={onClose}
             aria-label="Close modal"
-            className="inline-flex min-h-10 min-w-10 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 sm:w-7 sm:min-w-0"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-md text-muted-foreground hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:w-7"
           >
             <X className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -232,11 +232,11 @@ export function AuthModal({
         )}
 
         {(mode === "register" || mode === "login") && (
-          <div className="mt-3 grid grid-cols-2 gap-1 rounded-md border border-border bg-muted p-0.5">
+          <div className="mt-2.5 grid grid-cols-2 gap-1.5 rounded-md border border-border bg-muted p-0.5 sm:mt-3 sm:gap-1">
             <button
               type="button"
               onClick={() => switchMode("register")}
-              className={`min-h-10 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
+              className={`h-8 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 ${
                 mode === "register"
                   ? "bg-card text-foreground shadow-2xs"
                   : "text-muted-foreground hover:text-foreground"
@@ -247,7 +247,7 @@ export function AuthModal({
             <button
               type="button"
               onClick={() => switchMode("login")}
-              className={`min-h-10 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
+              className={`h-8 rounded text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 ${
                 mode === "login"
                   ? "bg-card text-foreground shadow-2xs"
                   : "text-muted-foreground hover:text-foreground"
@@ -258,7 +258,7 @@ export function AuthModal({
           </div>
         )}
 
-        <form onSubmit={handleSubmit} className="mt-3 space-y-2.5">
+        <form onSubmit={handleSubmit} className="mt-2.5 space-y-2 sm:mt-3 sm:space-y-2.5">
           {mode === "register" && (
             <div>
               <label htmlFor="auth-display-name" className="mb-1 block text-[11px] font-medium text-foreground">
@@ -273,7 +273,7 @@ export function AuthModal({
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
                 placeholder="e.g. Nikhil"
-                className="min-h-11 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
+                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
               />
             </div>
           )}
@@ -290,7 +290,7 @@ export function AuthModal({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
-                className="min-h-11 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
+                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
               />
             </div>
           )}
@@ -305,7 +305,7 @@ export function AuthModal({
                   <button
                     type="button"
                     onClick={() => switchMode("forgot")}
-                    className="inline-flex min-h-8 items-center text-[11px] font-medium text-accent-bar hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring sm:min-h-0"
+                    className="inline-flex min-h-7 items-center text-[11px] font-medium text-accent-bar hover:underline focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring sm:min-h-0"
                   >
                     Forgot password?
                   </button>
@@ -320,7 +320,7 @@ export function AuthModal({
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="min-h-11 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
+                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
               />
             </div>
           )}
@@ -341,7 +341,7 @@ export function AuthModal({
                   value={resetCode}
                   onChange={(e) => setResetCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
                   placeholder="123456"
-                  className="min-h-11 w-full rounded-md border border-border bg-card px-2.5 font-mono text-base tracking-widest text-foreground placeholder:tracking-normal placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 font-mono text-sm tracking-widest text-foreground placeholder:tracking-normal placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
                 />
               </div>
               <div>
@@ -357,7 +357,7 @@ export function AuthModal({
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="min-h-11 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
                 />
               </div>
             </>
@@ -377,7 +377,7 @@ export function AuthModal({
                   value={currentPassword}
                   onChange={(e) => setCurrentPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="min-h-11 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
                 />
               </div>
               <div>
@@ -393,7 +393,7 @@ export function AuthModal({
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="min-h-11 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
+                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
                 />
               </div>
             </>
@@ -420,17 +420,17 @@ export function AuthModal({
           <button
             type="submit"
             disabled={submitting}
-            className="min-h-11 w-full rounded-md bg-primary px-3 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:h-9 sm:min-h-0"
+            className="h-9 w-full rounded-md bg-primary px-3 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1"
           >
             {submitLabel}
           </button>
 
           {(mode === "forgot" || mode === "reset") && (
-            <div className="flex items-center justify-between pt-0.5 text-[11px]">
+            <div className="flex items-center justify-between gap-2 pt-0.5 text-[11px]">
               <button
                 type="button"
                 onClick={() => switchMode("login")}
-                className="inline-flex min-h-9 items-center font-medium text-muted-foreground hover:text-foreground hover:underline sm:min-h-0"
+                className="inline-flex min-h-8 items-center font-medium text-muted-foreground hover:text-foreground hover:underline sm:min-h-0"
               >
                 Back to Sign In
               </button>
@@ -438,7 +438,7 @@ export function AuthModal({
                 <button
                   type="button"
                   onClick={() => switchMode("reset")}
-                  className="inline-flex min-h-9 items-center font-medium text-accent-bar hover:underline sm:min-h-0"
+                  className="inline-flex min-h-8 items-center font-medium text-accent-bar hover:underline sm:min-h-0"
                 >
                   Already have a code?
                 </button>
@@ -446,7 +446,7 @@ export function AuthModal({
                 <button
                   type="button"
                   onClick={() => switchMode("forgot")}
-                  className="inline-flex min-h-9 items-center font-medium text-accent-bar hover:underline sm:min-h-0"
+                  className="inline-flex min-h-8 items-center font-medium text-accent-bar hover:underline sm:min-h-0"
                 >
                   Resend code
                 </button>

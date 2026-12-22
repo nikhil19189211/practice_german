@@ -28,12 +28,14 @@ import {
   searchFriendsApi,
   sendFriendRequestApi,
 } from "../utils/api.ts";
+import { DailyGoalCard } from "./DailyGoalCard.tsx";
 
 interface LeaderboardViewProps {
   user: UserProfile;
   onBack: () => void;
   onOpenAuth: (reason: string) => void;
   onSyncSnapshot?: () => void;
+  onUpdateGoal?: (goal: number) => Promise<void>;
 }
 
 const PERIOD_LABELS: Record<LeaderboardPeriod, string> = {
@@ -47,6 +49,7 @@ export function LeaderboardView({
   onBack,
   onOpenAuth,
   onSyncSnapshot,
+  onUpdateGoal,
 }: LeaderboardViewProps) {
   const [scope, setScope] = useState<LeaderboardScope>("global");
   const [period, setPeriod] = useState<LeaderboardPeriod>("weekly");
@@ -302,6 +305,13 @@ export function LeaderboardView({
           </div>
         )}
       </div>
+
+      {/* Mobile Daily XP Goal Card */}
+      {onUpdateGoal && (
+        <div className="sm:hidden">
+          <DailyGoalCard user={user} onUpdateGoal={onUpdateGoal} showStreak />
+        </div>
+      )}
 
       {/* Main Leaderboard Card */}
       <div className="rounded-lg border border-border bg-card p-3.5 sm:p-4">

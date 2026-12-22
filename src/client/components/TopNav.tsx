@@ -61,7 +61,7 @@ export function TopNav({
           </div>
         </button>
 
-        <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
+        <div className="flex shrink-0 items-center gap-2 sm:gap-1.5">
           <div
             className="hidden h-7 shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-border bg-muted px-2 font-mono text-[11px] font-medium text-foreground sm:flex"
             title={`Streak: ${user.streakCount}d (Longest: ${user.longestStreak}d)`}
@@ -93,12 +93,12 @@ export function TopNav({
             onClick={onOpenLeaderboard}
             aria-label={`Leaderboard${pendingFriendRequests > 0 ? `, ${pendingFriendRequests} friend requests` : ""}`}
             title="Global & Friends Leaderboard"
-            className="relative inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-2.5"
+            className="relative hidden h-8 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:inline-flex"
           >
             <Medal className="h-3.5 w-3.5 shrink-0 text-accent-bar" aria-hidden="true" />
-            <span className="hidden sm:inline">Ranks</span>
+            <span>Ranks</span>
             {pendingFriendRequests > 0 && (
-              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-accent px-1 font-mono text-[9px] font-semibold text-on-accent sm:static sm:h-auto sm:min-w-0 sm:rounded sm:py-0.2 sm:text-[10px]">
+              <span className="rounded bg-accent px-1 py-0.2 font-mono text-[10px] font-semibold text-on-accent">
                 {pendingFriendRequests}
               </span>
             )}
@@ -108,13 +108,13 @@ export function TopNav({
             type="button"
             onClick={onOpenVault}
             aria-label={`Mistakes Vault${weakCount > 0 ? `, ${weakCount} items` : ""}`}
-            className="relative inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-2.5"
+            className="relative hidden h-8 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:inline-flex"
             title="Practice missed vocabulary & translations"
           >
             <BookMarked className="h-3.5 w-3.5 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
-            <span className="hidden sm:inline">Mistakes</span>
+            <span>Mistakes</span>
             {weakCount > 0 && (
-              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-destructive px-1 font-mono text-[9px] font-semibold text-on-destructive sm:static sm:h-auto sm:min-w-0 sm:rounded sm:py-0.2 sm:text-[10px]">
+              <span className="rounded bg-destructive px-1 py-0.2 font-mono text-[10px] font-semibold text-on-destructive">
                 {weakCount}
               </span>
             )}
@@ -124,7 +124,7 @@ export function TopNav({
             type="button"
             onClick={onToggleDark}
             aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}
-            className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-8 sm:min-w-0"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:w-8"
           >
             {darkMode ? <Sun className="h-3.5 w-3.5" aria-hidden="true" /> : <Moon className="h-3.5 w-3.5" aria-hidden="true" />}
           </button>
@@ -134,7 +134,7 @@ export function TopNav({
               type="button"
               onClick={onOpenAuth}
               aria-label="Sign In"
-              className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center gap-1.5 rounded-md bg-primary px-2 text-xs font-medium text-on-primary transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:h-8 sm:min-h-0 sm:min-w-0 sm:px-3"
+              className="inline-flex h-9 w-9 shrink-0 items-center justify-center gap-1.5 rounded-md bg-primary px-2 text-xs font-medium text-on-primary transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:h-8 sm:w-auto sm:px-3"
             >
               <LogIn className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span className="hidden sm:inline">Sign In</span>
@@ -156,7 +156,7 @@ export function TopNav({
                 onClick={onOpenChangePassword}
                 aria-label="Change password"
                 title="Change password"
-                className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-8 sm:min-w-0"
+                className="hidden h-8 w-8 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:inline-flex"
               >
                 <KeyRound className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
@@ -165,7 +165,7 @@ export function TopNav({
                 onClick={onLogout}
                 aria-label="Sign out"
                 title="Sign out"
-                className="inline-flex min-h-9 min-w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-8 sm:min-w-0"
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md border border-border bg-card text-muted-foreground transition hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:w-8"
               >
                 <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
