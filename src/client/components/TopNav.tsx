@@ -1,4 +1,4 @@
-import { BookMarked, Flame, KeyRound, LogIn, LogOut, Medal, Moon, Sun, Target, Trophy } from "lucide-react";
+import { BookMarked, Flame, KeyRound, Lock, LogIn, LogOut, Medal, Moon, Sun, Target, Trophy } from "lucide-react";
 import type { UserProfile } from "../../shared/types.ts";
 
 interface TopNavProps {
@@ -97,6 +97,7 @@ export function TopNav({
           >
             <Medal className="h-3.5 w-3.5 shrink-0 text-accent-bar" aria-hidden="true" />
             <span>Ranks</span>
+            {user.isGuest && <Lock className="h-3 w-3 text-muted-foreground" aria-hidden="true" />}
             {pendingFriendRequests > 0 && (
               <span className="rounded bg-accent px-1 py-0.2 font-mono text-[10px] font-semibold text-on-accent">
                 {pendingFriendRequests}
@@ -113,6 +114,7 @@ export function TopNav({
           >
             <BookMarked className="h-3.5 w-3.5 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
             <span>Mistakes</span>
+            {user.isGuest && <Lock className="h-3 w-3 text-muted-foreground" aria-hidden="true" />}
             {weakCount > 0 && (
               <span className="rounded bg-destructive px-1 py-0.2 font-mono text-[10px] font-semibold text-on-destructive">
                 {weakCount}

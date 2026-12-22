@@ -41,6 +41,8 @@ async function apiJson<T>(url: string, init?: RequestInit): Promise<T> {
 export async function fetchSession(): Promise<{
   authenticated: boolean;
   snapshot: UserProgressSnapshot | null;
+  registrationEnabled?: boolean;
+  isAdmin?: boolean;
 }> {
   return apiJson("/api/me", { method: "GET" });
 }
@@ -50,7 +52,12 @@ export async function registerUser(payload: {
   password: string;
   displayName: string;
   guestProgress?: ProgressRecord[];
-}): Promise<{ authenticated: boolean; snapshot: UserProgressSnapshot }> {
+}): Promise<{
+  authenticated: boolean;
+  snapshot: UserProgressSnapshot;
+  registrationEnabled?: boolean;
+  isAdmin?: boolean;
+}> {
   return apiJson("/api/auth/register", {
     method: "POST",
     body: JSON.stringify(payload),
@@ -60,10 +67,24 @@ export async function registerUser(payload: {
 export async function loginUser(payload: {
   email: string;
   password: string;
-}): Promise<{ authenticated: boolean; snapshot: UserProgressSnapshot }> {
+}): Promise<{
+  authenticated: boolean;
+  snapshot: UserProgressSnapshot;
+  registrationEnabled?: boolean;
+  isAdmin?: boolean;
+}> {
   return apiJson("/api/auth/login", {
     method: "POST",
     body: JSON.stringify(payload),
+  });
+}
+
+export async function setRegistrationEnabledApi(
+  enabled: boolean
+): Promise<{ ok: true; registrationEnabled: boolean }> {
+  return apiJson("/api/admin/registration", {
+    method: "POST",
+    body: JSON.stringify({ enabled }),
   });
 }
 

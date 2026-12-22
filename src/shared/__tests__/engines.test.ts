@@ -13,6 +13,7 @@ import {
   getNextRecommendedStep,
   getStagesForModule,
   getUnlockBlockerMessage,
+  isGuestAllowedTopic,
   isLevelUnlocked,
   isModuleUnlocked,
   isTierUnlocked,
@@ -384,5 +385,13 @@ describe("German Grading & Rubric Engine", () => {
     expect(source).toEqual(["a", "b", "c", "d", "e", "f"]);
     expect(shuffled).toHaveLength(source.length);
     expect([...shuffled].sort()).toEqual([...source].sort());
+  });
+
+  it("restricts unauthenticated guest access strictly to A1 Concept 1", () => {
+    expect(isGuestAllowedTopic("A1", "a1-c1")).toBe(true);
+    expect(isGuestAllowedTopic("A1", "a1-c2")).toBe(false);
+    expect(isGuestAllowedTopic("A1", "a1-01")).toBe(false);
+    expect(isGuestAllowedTopic("A2", "a2-c1")).toBe(false);
+    expect(isGuestAllowedTopic("C2", "c2-c1")).toBe(false);
   });
 });

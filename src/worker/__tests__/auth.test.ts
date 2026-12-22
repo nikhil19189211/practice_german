@@ -148,4 +148,102 @@ describe("Worker Auth Crypto (PBKDF2 + HS256 JWT)", () => {
     );
     expect(changeUnauth.status).toBe(401);
   });
+
+  it("blocks new signups when disabled and limits /api/admin/registration to ADMIN_EMAIL", async () => {
+    let allowRegistrations = "false";
+    const mockDb = {
+      prepare: (sql: string) => ({
+        bind: (...args: unknown[]) => ({
+          first: async () => {
+            if (sql.includes("FROM users WHERE id")) {
+              const id = String(args[0] ?? "");
+              if (id === "admin-1") {
+                return { id: "admin-1", email: "owner@example.com", token_version: 0 };
+              }
+              return { id: "user-1", email: "learner@example.com", token_version: 0 };
+            }
+            if (sql.includes("SELECT token_version FROM users")) {
+              return { token_version: 0 };
+            }
+            if (sql.includes("FROM rate_limits")) {
+              return { count: 1, reset_at: 9999999999 };
+            }
+            return null;
+          },
+          all: async () => ({ results: [] }),
+          run: async () => {
+            if (sql.includes("INSERT INTO app_settings")) {
+              allowRegistrations = String(args[0] ?? "true");
+            }
+            return {};
+          },
+        }),
+        first: async () => {
+          if (sql.includes("FROM app_settings")) {
+            return { value: allowRegistrations };
+          }
+          return { ok: 1 };
+        },
+      }),
+      batch: async () => [],
+    };
+
+    const env = {
+      JWT_SECRET: "test-secret",
+      ADMIN_EMAIL: "owner@example.com",
+      DB: mockDb,
+    } as unknown as Env;
+
+    const regBlocked = await worker.fetch(
+      new Request("https://example.com/api/auth/register", {
+        method: "POST",
+        headers: { Origin: "https://example.com", "Content-Type": "application/json" },
+        body: JSON.stringify({ email: "new@example.com", password: "Password123!", displayName: "New" }),
+      }),
+      env
+    );
+    expect(regBlocked.status).toBe(403);
+
+    const adminUnauth = await worker.fetch(
+      new Request("https://example.com/api/admin/registration", {
+        method: "POST",
+        headers: { Origin: "https://example.com", "Content-Type": "application/json" },
+        body: JSON.stringify({ enabled: true }),
+      }),
+      env
+    );
+    expect(adminUnauth.status).toBe(401);
+
+    const userJwt = await signSessionJwt({ sub: "user-1", email: "learner@example.com", tv: 0 }, "test-secret");
+    const nonAdminRes = await worker.fetch(
+      new Request("https://example.com/api/admin/registration", {
+        method: "POST",
+        headers: {
+          Origin: "https://example.com",
+          "Content-Type": "application/json",
+          Cookie: `gm_session=${userJwt}`,
+        },
+        body: JSON.stringify({ enabled: true }),
+      }),
+      env
+    );
+    expect(nonAdminRes.status).toBe(403);
+
+    const adminJwt = await signSessionJwt({ sub: "admin-1", email: "owner@example.com", tv: 0 }, "test-secret");
+    const adminRes = await worker.fetch(
+      new Request("https://example.com/api/admin/registration", {
+        method: "POST",
+        headers: {
+          Origin: "https://example.com",
+          "Content-Type": "application/json",
+          Cookie: `gm_session=${adminJwt}`,
+        },
+        body: JSON.stringify({ enabled: true }),
+      }),
+      env
+    );
+    expect(adminRes.status).toBe(200);
+    expect(await adminRes.json()).toEqual({ ok: true, registrationEnabled: true });
+    expect(allowRegistrations).toBe("true");
+  });
 });

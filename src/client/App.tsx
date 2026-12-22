@@ -5,7 +5,7 @@ import {
   getNextRecommendedStep,
   getStagesForModule,
   getUnlockBlockerMessage,
-  isFirstConceptOfAnyLevel,
+  isGuestAllowedTopic,
   isMasteryQueueModule,
   MODULE_LABELS,
   STAGE_LABELS,
@@ -42,6 +42,7 @@ import {
   recordVocabMasteryApi,
   resolveWeakItemApi,
   saveQueueStateApi,
+  setRegistrationEnabledApi,
   submitModuleScore,
   updateDailyGoalApi,
 } from "./utils/api.ts";
@@ -98,6 +99,8 @@ export function App() {
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [authModalMode, setAuthModalMode] = useState<AuthModalMode>("register");
   const [authReason, setAuthReason] = useState<string | null>(null);
+  const [registrationEnabled, setRegistrationEnabled] = useState(true);
+  const [isAdmin, setIsAdmin] = useState(false);
 
   const [darkMode, setDarkMode] = useState<boolean>(() => {
     if (typeof window === "undefined") return false;
@@ -173,14 +176,20 @@ export function App() {
     void fetchSession()
       .then((res) => {
         if (!active) return;
+        setRegistrationEnabled(res.registrationEnabled ?? true);
         if (res.authenticated && res.snapshot) {
           setSnapshot(res.snapshot);
+          setIsAdmin(Boolean(res.isAdmin));
         } else {
           setSnapshot(loadGuestSnapshot());
+          setIsAdmin(false);
         }
       })
       .catch(() => {
-        if (active) setSnapshot(loadGuestSnapshot());
+        if (active) {
+          setSnapshot(loadGuestSnapshot());
+          setIsAdmin(false);
+        }
       })
       .finally(() => {
         if (active) setLoadingSession(false);
@@ -198,8 +207,24 @@ export function App() {
     );
   }, [snapshot.learnedVocab]);
 
-  const isGuestBlocked = (_level: CefrLevel, topicId: string) =>
-    snapshot.user.isGuest && !isFirstConceptOfAnyLevel(topicId);
+  const openAuthPrompt = (reason: string | null = null, preferredMode: AuthModalMode = "register") => {
+    setAuthModalMode(!registrationEnabled && preferredMode === "register" ? "login" : preferredMode);
+    setAuthReason(reason);
+    setAuthModalOpen(true);
+  };
+
+  const isGuestBlocked = (level: CefrLevel, topicId: string) =>
+    Boolean(snapshot.user.isGuest) && !isGuestAllowedTopic(level, topicId);
+
+  const openProtectedView = (target: "leaderboard" | "badges" | "vault") => {
+    if (snapshot.user.isGuest) {
+      openAuthPrompt(
+        "Sign in to unlock Leaderboard, Badges, Mistakes Vault, and A1 Concept 2 through C2."
+      );
+      return;
+    }
+    navigate({ kind: target });
+  };
 
   const openTopic = async (level: CefrLevel, topicId: string) => {
     const map = buildProgressMap(snapshot.progress);
@@ -207,9 +232,9 @@ export function App() {
     if (blocker) return;
 
     if (isGuestBlocked(level, topicId)) {
-      setAuthModalMode("register");
-      setAuthReason("Sign in or create a free account to unlock Concept 2 and all Topics across A1–C2.");
-      setAuthModalOpen(true);
+      openAuthPrompt(
+        "Sign in to unlock Concept 2, Topics across A1–C2, Leaderboard, Badges, and Mistakes Vault."
+      );
       return;
     }
 
@@ -427,6 +452,7 @@ export function App() {
 
   const handleLogout = async () => {
     await logoutUser();
+    setIsAdmin(false);
     setSnapshot(loadGuestSnapshot());
     navigate({ kind: "path" }, "A1");
   };
@@ -500,12 +526,14 @@ export function App() {
   const handleMobileTabSelect = (tab: MobileNavTab) => {
     setLastOutcome(null);
     if (tab === "password") {
-      setAuthModalMode(snapshot.user.isGuest ? "register" : "change");
-      setAuthReason(null);
-      setAuthModalOpen(true);
+      openAuthPrompt(null, snapshot.user.isGuest ? "register" : "change");
       return;
     }
-    navigate({ kind: tab });
+    if (tab === "path") {
+      navigate({ kind: "path" });
+      return;
+    }
+    openProtectedView(tab);
   };
 
   const handleTouchStart = (e: TouchEvent<HTMLElement>) => {
@@ -537,7 +565,12 @@ export function App() {
 
     const nextIdx = dx < 0 ? currentIdx + 1 : currentIdx - 1;
     if (nextIdx >= 0 && nextIdx < MOBILE_SWIPE_TABS.length) {
-      navigate({ kind: MOBILE_SWIPE_TABS[nextIdx] });
+      const targetTab = MOBILE_SWIPE_TABS[nextIdx];
+      if (targetTab === "path") {
+        navigate({ kind: "path" });
+      } else {
+        openProtectedView(targetTab);
+      }
     }
   };
 
@@ -549,18 +582,10 @@ export function App() {
         pendingFriendRequests={snapshot.pendingFriendRequests ?? 0}
         darkMode={darkMode}
         onToggleDark={() => setDarkMode((d) => !d)}
-        onOpenLeaderboard={() => navigate({ kind: "leaderboard" })}
-        onOpenVault={() => navigate({ kind: "vault" })}
-        onOpenAuth={() => {
-          setAuthModalMode("register");
-          setAuthReason(null);
-          setAuthModalOpen(true);
-        }}
-        onOpenChangePassword={() => {
-          setAuthModalMode("change");
-          setAuthReason(null);
-          setAuthModalOpen(true);
-        }}
+        onOpenLeaderboard={() => openProtectedView("leaderboard")}
+        onOpenVault={() => openProtectedView("vault")}
+        onOpenAuth={() => openAuthPrompt(null, "register")}
+        onOpenChangePassword={() => openAuthPrompt(null, "change")}
         onLogout={() => void handleLogout()}
         onGoHome={() => {
           setLastOutcome(null);
@@ -577,21 +602,31 @@ export function App() {
           <div className="mx-auto max-w-6xl rounded-lg border border-border bg-card p-6 text-center text-xs font-medium text-muted-foreground">
             Loading Sprachwerk curriculum...
           </div>
-        ) : view.kind === "path" ? (
+        ) : view.kind === "path" ||
+          (Boolean(snapshot.user.isGuest) &&
+            (view.kind === "vault" || view.kind === "badges" || view.kind === "leaderboard")) ? (
           <CefrPathMap
             snapshot={snapshot}
-            selectedLevel={selectedLevel}
-            onSelectLevel={(lvl) => navigate({ kind: "path" }, lvl)}
+            selectedLevel={snapshot.user.isGuest ? "A1" : selectedLevel}
+            registrationEnabled={registrationEnabled}
+            isAdmin={isAdmin}
+            onSelectLevel={(lvl) => {
+              if (snapshot.user.isGuest && lvl !== "A1") {
+                openAuthPrompt("Sign in to unlock A2–C2 levels, Leaderboard, Badges, and Mistakes Vault.");
+                return;
+              }
+              navigate({ kind: "path" }, lvl);
+            }}
             onOpenTopic={(lvl, tid) => void openTopic(lvl, tid)}
             onContinueNext={() => void handleContinueNext()}
-            onOpenAuth={(reason) => {
-              setAuthModalMode("register");
-              setAuthReason(reason);
-              setAuthModalOpen(true);
-            }}
+            onOpenAuth={(reason) => openAuthPrompt(reason, "register")}
             onUpdateGoal={async (goal) => {
               const res = await updateDailyGoalApi(goal);
               setSnapshot(res.snapshot);
+            }}
+            onToggleRegistration={async (enabled) => {
+              const res = await setRegistrationEnabledApi(enabled);
+              setRegistrationEnabled(res.registrationEnabled);
             }}
           />
         ) : view.kind === "vault" ? (
@@ -821,11 +856,16 @@ export function App() {
       <AuthModal
         isOpen={authModalOpen}
         initialMode={authModalMode}
+        registrationEnabled={registrationEnabled}
         guestProgress={snapshot.user.isGuest ? snapshot.progress : []}
         initialReason={authReason}
         onClose={() => setAuthModalOpen(false)}
-        onAuthenticated={(nextSnap) => {
+        onAuthenticated={(nextSnap, meta) => {
           setSnapshot(nextSnap);
+          if (typeof meta?.registrationEnabled === "boolean") {
+            setRegistrationEnabled(meta.registrationEnabled);
+          }
+          setIsAdmin(Boolean(meta?.isAdmin));
           setLastOutcome(null);
         }}
       />

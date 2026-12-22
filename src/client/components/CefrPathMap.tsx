@@ -18,7 +18,7 @@ import {
   getNextRecommendedStep,
   getStagesForModule,
   getUnlockBlockerMessage,
-  isFirstConceptOfAnyLevel,
+  isGuestAllowedTopic,
   isLevelCompleted,
   isLevelUnlocked,
   isTierPassed,
@@ -38,23 +38,30 @@ import {
 interface CefrPathMapProps {
   snapshot: UserProgressSnapshot;
   selectedLevel: CefrLevel;
+  registrationEnabled?: boolean;
+  isAdmin?: boolean;
   onSelectLevel: (level: CefrLevel) => void;
   onOpenTopic: (level: CefrLevel, topicId: string) => void;
   onContinueNext: () => void;
   onOpenAuth: (reason: string) => void;
   onUpdateGoal: (goalXp: number) => Promise<void>;
+  onToggleRegistration?: (enabled: boolean) => Promise<void>;
 }
 
 export function CefrPathMap({
   snapshot,
   selectedLevel,
+  registrationEnabled = true,
+  isAdmin = false,
   onSelectLevel,
   onOpenTopic,
   onContinueNext,
   onOpenAuth,
   onUpdateGoal,
+  onToggleRegistration,
 }: CefrPathMapProps) {
   const [blockerAlert, setBlockerAlert] = useState<string | null>(null);
+  const [adminBusy, setAdminBusy] = useState(false);
   const progressMap = buildProgressMap(snapshot.progress);
   const nextStep = getNextRecommendedStep(progressMap, selectedLevel);
   const levelInfo = LEVEL_INFO[selectedLevel];
@@ -69,6 +76,10 @@ export function CefrPathMap({
   ).length;
 
   const handleLevelClick = (level: CefrLevel) => {
+    if (snapshot.user.isGuest && level !== "A1") {
+      onOpenAuth("Sign in to unlock A2–C2 levels, Leaderboard, Badges, and Mistakes Vault.");
+      return;
+    }
     const blocker = getUnlockBlockerMessage(progressMap, level);
     if (blocker) {
       setBlockerAlert(blocker);
@@ -79,9 +90,9 @@ export function CefrPathMap({
   };
 
   const handleTopicClick = (topicId: string) => {
-    if (snapshot.user.isGuest && !isFirstConceptOfAnyLevel(topicId)) {
+    if (snapshot.user.isGuest && !isGuestAllowedTopic(selectedLevel, topicId)) {
       onOpenAuth(
-        "Sign in or create a free account to unlock Concept 2 and all Topics across A1–C2 in Cloudflare D1."
+        "Sign in to unlock Concept 2, Topics across A1–C2, Leaderboard, Badges, and Mistakes Vault."
       );
       return;
     }
@@ -98,8 +109,52 @@ export function CefrPathMap({
 
   const earnedBadges = snapshot.achievements.filter((a) => Boolean(a.unlockedAt));
 
+  const handleAdminToggle = async () => {
+    if (!onToggleRegistration || adminBusy) return;
+    setAdminBusy(true);
+    try {
+      await onToggleRegistration(!registrationEnabled);
+    } finally {
+      setAdminBusy(false);
+    }
+  };
+
   return (
     <div className="mx-auto max-w-6xl space-y-3.5">
+      {isAdmin && onToggleRegistration && (
+        <section className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-border bg-card px-3.5 py-2 text-xs">
+          <div className="flex items-center gap-2">
+            <ShieldAlert className="h-3.5 w-3.5 text-accent-bar" aria-hidden="true" />
+            <span className="font-semibold text-foreground">Owner Control</span>
+            <span
+              className={`rounded px-1.5 py-0.5 font-mono text-[10px] font-semibold ${
+                registrationEnabled
+                  ? "bg-accent-soft text-on-accent-soft"
+                  : "bg-warning-soft text-on-warning-soft"
+              }`}
+            >
+              {registrationEnabled ? "New Signups: ON" : "New Signups: OFF"}
+            </span>
+          </div>
+          <button
+            type="button"
+            disabled={adminBusy}
+            onClick={() => void handleAdminToggle()}
+            className={`min-h-8 rounded-md border px-2.5 text-[11px] font-medium transition disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring ${
+              registrationEnabled
+                ? "border-destructive/40 bg-destructive-soft text-on-destructive-soft hover:opacity-90"
+                : "border-accent/40 bg-accent-soft text-on-accent-soft hover:opacity-90"
+            }`}
+          >
+            {adminBusy
+              ? "Saving..."
+              : registrationEnabled
+                ? "Disable New Signups"
+                : "Enable New Signups"}
+          </button>
+        </section>
+      )}
+
       {/* Slim 1-Row Next Step Toolbar */}
       <section className="flex flex-col justify-between gap-2.5 rounded-lg border border-border bg-card px-3.5 py-2.5 sm:flex-row sm:items-center">
         <div className="min-w-0">
@@ -133,12 +188,14 @@ export function CefrPathMap({
               type="button"
               onClick={() =>
                 onOpenAuth(
-                  "Save your Concept 1 streak & unlock all A1–C2 concepts and exam topics."
+                  registrationEnabled
+                    ? "Sign in or create an account to save Concept 1 progress and unlock A1–C2."
+                    : "Sign in with your account to unlock A1 Concept 2 through C2, Ranks, Badges, and Mistakes Vault."
                 )
               }
               className="min-h-10 w-full rounded-md border border-border bg-card px-3 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto"
             >
-              Create Account
+              {registrationEnabled ? "Create Account" : "Sign In"}
             </button>
           )}
         </div>
@@ -148,7 +205,7 @@ export function CefrPathMap({
       <section aria-label="CEFR Level Progression">
         <div className="grid grid-cols-3 gap-2 lg:grid-cols-6">
           {CEFR_LEVELS.map((level) => {
-            const unlocked = isLevelUnlocked(progressMap, level);
+            const unlocked = isLevelUnlocked(progressMap, level) && !(snapshot.user.isGuest && level !== "A1");
             const completed = isLevelCompleted(progressMap, level);
             const isSelected = selectedLevel === level;
             const lvlReadiness = computeLevelReadiness(progressMap, level);
@@ -250,7 +307,7 @@ export function CefrPathMap({
                 const unlocked = isTopicUnlocked(progressMap, selectedLevel, topic.id);
                 const completed = isTopicCompleted(progressMap, selectedLevel, topic.id);
                 const requiresAccount =
-                  snapshot.user.isGuest && !isFirstConceptOfAnyLevel(topic.id);
+                  Boolean(snapshot.user.isGuest) && !isGuestAllowedTopic(selectedLevel, topic.id);
                 const isNext = nextStep.topicId === topic.id;
 
                 let totalStages = 0;

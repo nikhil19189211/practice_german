@@ -23,6 +23,7 @@ import {
   getActivePasswordReset,
   getFriendRequests,
   getLeaderboard,
+  getRegistrationEnabled,
   getUserSnapshot,
   getUserTokenVersion,
   importGuestTopicOneProgress,
@@ -36,6 +37,7 @@ import {
   saveUnitQueueState,
   searchUsersByUsername,
   sendFriendRequestByUsername,
+  setRegistrationEnabled,
   updateDailyGoal,
   updateUserPassword,
 } from "./db.ts";
@@ -60,7 +62,14 @@ type WorkerEnv = Env & {
   BREVO_API_KEY?: string;
   BREVO_SENDER_EMAIL?: string;
   BREVO_SENDER_NAME?: string;
+  ADMIN_EMAIL?: string;
 };
+
+function isAdminEmail(email: string | null | undefined, env: WorkerEnv): boolean {
+  const adminEmail = env.ADMIN_EMAIL?.trim().toLowerCase();
+  if (!adminEmail || !email) return false;
+  return email.trim().toLowerCase() === adminEmail;
+}
 
 const app = new Hono<{ Bindings: WorkerEnv }>();
 
@@ -212,15 +221,23 @@ app.get("/api/health", async (c) => {
 });
 
 app.get("/api/me", async (c) => {
-  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  const [userId, registrationEnabled] = await Promise.all([
+    getAuthenticatedUserId(c.req.raw, c.env),
+    getRegistrationEnabled(c.env.DB),
+  ]);
   if (!userId) {
-    return c.json({ authenticated: false, snapshot: null });
+    return c.json({ authenticated: false, snapshot: null, registrationEnabled, isAdmin: false });
   }
   const snapshot = await getUserSnapshot(c.env.DB, userId);
   if (!snapshot) {
-    return c.json({ authenticated: false, snapshot: null });
+    return c.json({ authenticated: false, snapshot: null, registrationEnabled, isAdmin: false });
   }
-  return c.json({ authenticated: true, snapshot });
+  return c.json({
+    authenticated: true,
+    snapshot,
+    registrationEnabled,
+    isAdmin: isAdminEmail(snapshot.user.email, c.env),
+  });
 });
 
 app.post("/api/auth/register", async (c) => {
@@ -233,6 +250,14 @@ app.post("/api/auth/register", async (c) => {
   if (!rl.allowed) {
     c.header("Retry-After", String(rl.retryAfterSeconds));
     return c.json({ error: "Too many registration attempts. Please try again later." }, 429);
+  }
+
+  const registrationEnabled = await getRegistrationEnabled(c.env.DB);
+  if (!registrationEnabled) {
+    return c.json(
+      { error: "New account registrations are currently paused by the administrator." },
+      403
+    );
   }
 
   const parsed = await parseJsonBody<{
@@ -282,7 +307,15 @@ app.post("/api/auth/register", async (c) => {
   const snapshot = await getUserSnapshot(c.env.DB, userId);
   const jwt = await signSessionJwt({ sub: userId, email, tv: 0 }, secret);
   c.header("Set-Cookie", buildSessionCookieHeader(jwt, c.req.url));
-  return c.json({ authenticated: true, snapshot }, 201);
+  return c.json(
+    {
+      authenticated: true,
+      snapshot,
+      registrationEnabled: true,
+      isAdmin: isAdminEmail(email, c.env),
+    },
+    201
+  );
 });
 
 app.post("/api/auth/login", async (c) => {
@@ -327,10 +360,18 @@ app.post("/api/auth/login", async (c) => {
     return c.json({ error: "Invalid email or password." }, 401);
   }
 
-  const snapshot = await getUserSnapshot(c.env.DB, user.id);
+  const [snapshot, registrationEnabled] = await Promise.all([
+    getUserSnapshot(c.env.DB, user.id),
+    getRegistrationEnabled(c.env.DB),
+  ]);
   const jwt = await signSessionJwt({ sub: user.id, email: user.email, tv: user.token_version ?? 0 }, secret);
   c.header("Set-Cookie", buildSessionCookieHeader(jwt, c.req.url));
-  return c.json({ authenticated: true, snapshot });
+  return c.json({
+    authenticated: true,
+    snapshot,
+    registrationEnabled,
+    isAdmin: isAdminEmail(user.email, c.env),
+  });
 });
 
 app.post("/api/auth/logout", async (c) => {
@@ -894,6 +935,24 @@ app.post("/api/friends/remove", async (c) => {
 
   await removeFriend(c.env.DB, userId, parsed.data.friendUserId);
   return c.json({ ok: true });
+});
+
+app.post("/api/admin/registration", async (c) => {
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) return c.json({ error: "Sign in required." }, 401);
+
+  const user = await findUserById(c.env.DB, userId);
+  if (!user || !isAdminEmail(user.email, c.env)) {
+    return c.json({ error: "Administrator access required." }, 403);
+  }
+
+  const parsed = await parseJsonBody<{ enabled?: boolean }>(c.req.raw);
+  if (!parsed.ok || typeof parsed.data.enabled !== "boolean") {
+    return c.json({ error: "Invalid payload: boolean 'enabled' required." }, 400);
+  }
+
+  await setRegistrationEnabled(c.env.DB, parsed.data.enabled);
+  return c.json({ ok: true, registrationEnabled: parsed.data.enabled });
 });
 
 app.all("/api/*", (c) => {

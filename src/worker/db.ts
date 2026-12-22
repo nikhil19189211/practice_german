@@ -1408,3 +1408,29 @@ export async function removeFriend(
     .bind(userId, friendUserId, friendUserId, userId)
     .run();
 }
+
+export async function getRegistrationEnabled(db: D1Database): Promise<boolean> {
+  try {
+    const row = await db
+      .prepare(`SELECT value FROM app_settings WHERE key = 'allow_registrations'`)
+      .first<{ value?: string }>();
+    return row?.value !== "false";
+  } catch (err) {
+    if (err instanceof Error && err.message.toLowerCase().includes("no such table")) {
+      return true;
+    }
+    throw err;
+  }
+}
+
+export async function setRegistrationEnabled(db: D1Database, enabled: boolean): Promise<void> {
+  const val = enabled ? "true" : "false";
+  await db
+    .prepare(
+      `INSERT INTO app_settings (key, value, updated_at)
+       VALUES ('allow_registrations', ?, datetime('now'))
+       ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`
+    )
+    .bind(val)
+    .run();
+}

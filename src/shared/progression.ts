@@ -403,4 +403,9 @@ export function isFirstConceptOfAnyLevel(topicId: string): boolean {
   return CEFR_LEVELS.some((lvl) => `${lvl.toLowerCase()}-c1` === topicId);
 }
 
+/** Only A1 Concept 1 (`a1-c1`) is unlocked for unauthenticated guests. */
+export function isGuestAllowedTopic(level: CefrLevel, topicId: string): boolean {
+  return level === "A1" && topicId === "a1-c1";
+}
+
 export { LEVEL_INFO };

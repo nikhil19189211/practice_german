@@ -1,4 +1,4 @@
-import { Award, BookMarked, Home, KeyRound, LogIn, Medal } from "lucide-react";
+import { Award, BookMarked, Home, KeyRound, Lock, LogIn, Medal } from "lucide-react";
 
 export type MobileNavTab = "path" | "leaderboard" | "badges" | "vault" | "password";
 
@@ -23,6 +23,7 @@ export function MobileBottomNav({
   const tabs: Array<{
     id: MobileNavTab;
     label: string;
+    locked?: boolean;
     badgeCount?: number;
     badgeTone?: "accent" | "destructive" | "amber";
     icon: typeof Home;
@@ -32,21 +33,24 @@ export function MobileBottomNav({
       id: "leaderboard",
       label: "Ranks",
       icon: Medal,
-      badgeCount: pendingFriendRequests > 0 ? pendingFriendRequests : undefined,
+      locked: isGuest,
+      badgeCount: !isGuest && pendingFriendRequests > 0 ? pendingFriendRequests : undefined,
       badgeTone: "accent",
     },
     {
       id: "badges",
       label: "Badges",
       icon: Award,
-      badgeCount: earnedBadgesCount > 0 ? earnedBadgesCount : undefined,
+      locked: isGuest,
+      badgeCount: !isGuest && earnedBadgesCount > 0 ? earnedBadgesCount : undefined,
       badgeTone: "amber",
     },
     {
       id: "vault",
       label: "Mistakes",
       icon: BookMarked,
-      badgeCount: weakCount > 0 ? weakCount : undefined,
+      locked: isGuest,
+      badgeCount: !isGuest && weakCount > 0 ? weakCount : undefined,
       badgeTone: "destructive",
     },
     {
@@ -87,6 +91,12 @@ export function MobileBottomNav({
             >
               <div className="relative flex items-center justify-center">
                 <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                {tab.locked && (
+                  <Lock
+                    className="absolute -right-2 -top-1 h-2.5 w-2.5 text-muted-foreground"
+                    aria-hidden="true"
+                  />
+                )}
                 {tab.badgeCount !== undefined && (
                   <span
                     className={`absolute -right-2 -top-1 flex h-3.5 min-w-3.5 items-center justify-center rounded-full px-1 font-mono text-[9px] font-semibold ${badgeClass}`}

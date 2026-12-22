@@ -15,10 +15,14 @@ export type AuthModalMode = "register" | "login" | "change";
 interface AuthModalProps {
   isOpen: boolean;
   initialMode?: AuthModalMode;
+  registrationEnabled?: boolean;
   guestProgress: ProgressRecord[];
   initialReason?: string | null;
   onClose: () => void;
-  onAuthenticated: (snapshot: UserProgressSnapshot) => void;
+  onAuthenticated: (
+    snapshot: UserProgressSnapshot,
+    meta?: { registrationEnabled?: boolean; isAdmin?: boolean }
+  ) => void;
 }
 
 type InternalMode = AuthModalMode | "forgot" | "reset";
@@ -26,6 +30,7 @@ type InternalMode = AuthModalMode | "forgot" | "reset";
 export function AuthModal({
   isOpen,
   initialMode = "register",
+  registrationEnabled = true,
   guestProgress,
   initialReason,
   onClose,
@@ -55,7 +60,9 @@ export function AuthModal({
       setNotice(null);
       return;
     }
-    setMode(initialMode);
+    const resolvedMode: InternalMode =
+      !registrationEnabled && initialMode === "register" ? "login" : initialMode;
+    setMode(resolvedMode);
     setError(null);
     setNotice(null);
     previousFocusRef.current = document.activeElement as HTMLElement | null;
@@ -98,7 +105,7 @@ export function AuthModal({
       window.removeEventListener("keydown", onKeyDown);
       previousFocusRef.current?.focus();
     };
-  }, [isOpen, initialMode, onClose]);
+  }, [isOpen, initialMode, registrationEnabled, onClose]);
 
   if (!isOpen) return null;
 
@@ -122,11 +129,17 @@ export function AuthModal({
           guestProgress,
         });
         clearGuestSnapshot();
-        onAuthenticated(res.snapshot);
+        onAuthenticated(res.snapshot, {
+          registrationEnabled: res.registrationEnabled,
+          isAdmin: res.isAdmin,
+        });
         onClose();
       } else if (mode === "login") {
         const res = await loginUser({ email, password });
-        onAuthenticated(res.snapshot);
+        onAuthenticated(res.snapshot, {
+          registrationEnabled: res.registrationEnabled,
+          isAdmin: res.isAdmin,
+        });
         onClose();
       } else if (mode === "forgot") {
         const res = await forgotPasswordApi(email);
@@ -231,7 +244,7 @@ export function AuthModal({
           </div>
         )}
 
-        {(mode === "register" || mode === "login") && (
+        {(mode === "register" || mode === "login") && registrationEnabled && (
           <div className="mt-2.5 grid grid-cols-2 gap-1.5 rounded-md border border-border bg-muted p-0.5 sm:mt-3 sm:gap-1">
             <button
               type="button"
@@ -255,6 +268,12 @@ export function AuthModal({
             >
               Sign In
             </button>
+          </div>
+        )}
+
+        {(mode === "register" || mode === "login") && !registrationEnabled && (
+          <div className="mt-2.5 rounded-md border border-amber-400/50 bg-warning-soft px-3 py-2 text-[11px] font-medium text-on-warning-soft sm:mt-3">
+            New signups are currently paused by the administrator. Existing learners can still sign in.
           </div>
         )}
 
