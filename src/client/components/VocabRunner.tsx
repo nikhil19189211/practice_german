@@ -485,7 +485,7 @@ export function VocabRunner({
               <button
                 type="button"
                 onClick={() => speakGermanText(passiveQ.speakText)}
-                className="inline-flex min-h-9 items-center gap-1 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
+                className="inline-flex min-h-10 items-center gap-1 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
               >
                 <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Listen</span>

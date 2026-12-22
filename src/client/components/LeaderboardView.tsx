@@ -403,13 +403,13 @@ export function LeaderboardView({
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Search username (e.g. Anna or Anna#4829)"
-                  className="min-h-10 w-full rounded-md border border-border bg-card pr-3 pl-8 font-mono text-xs text-foreground placeholder:font-sans placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0"
+                  className="min-h-11 w-full rounded-md border border-border bg-card pr-3 pl-8 font-mono text-base text-foreground placeholder:font-sans placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
                 />
               </div>
               <button
                 type="submit"
                 disabled={searching || searchQuery.trim().length < 2}
-                className="inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md bg-primary px-3.5 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0"
+                className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-md bg-primary px-3.5 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0"
               >
                 <Search className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>{searching ? "Searching..." : "Search"}</span>
@@ -456,7 +456,7 @@ export function LeaderboardView({
                               type="button"
                               disabled={friendBusy}
                               onClick={() => void handleSendRequest(r.username)}
-                              className="inline-flex h-7 items-center gap-1 rounded bg-primary px-2.5 text-[11px] font-medium text-on-primary transition hover:opacity-90 disabled:opacity-50"
+                              className="inline-flex min-h-10 items-center gap-1 rounded bg-primary px-3 text-[11px] font-medium text-on-primary transition hover:opacity-90 disabled:opacity-50 sm:h-7 sm:min-h-0 sm:px-2.5"
                             >
                               <UserPlus className="h-3 w-3" aria-hidden="true" />
                               <span>Send Request</span>
@@ -471,7 +471,7 @@ export function LeaderboardView({
                                 type="button"
                                 disabled={friendBusy}
                                 onClick={() => void handleCancelRequest(r.userId, r.displayName)}
-                                className="h-7 rounded border border-border bg-card px-2 text-[11px] font-medium text-foreground hover:bg-muted"
+                                className="min-h-10 rounded border border-border bg-card px-2.5 text-[11px] font-medium text-foreground hover:bg-muted sm:h-7 sm:min-h-0 sm:px-2"
                               >
                                 Cancel
                               </button>
@@ -485,7 +485,7 @@ export function LeaderboardView({
                                 onClick={() =>
                                   void handleRespond(r.userId, r.displayName, "accept")
                                 }
-                                className="h-7 rounded bg-accent px-2.5 text-[11px] font-medium text-on-accent hover:opacity-90"
+                                className="min-h-10 rounded bg-accent px-3 text-[11px] font-medium text-on-accent hover:opacity-90 sm:h-7 sm:min-h-0 sm:px-2.5"
                               >
                                 Accept
                               </button>
@@ -495,7 +495,7 @@ export function LeaderboardView({
                                 onClick={() =>
                                   void handleRespond(r.userId, r.displayName, "decline")
                                 }
-                                className="h-7 rounded border border-border bg-card px-2 text-[11px] font-medium text-foreground hover:bg-muted"
+                                className="min-h-10 rounded border border-border bg-card px-2.5 text-[11px] font-medium text-foreground hover:bg-muted sm:h-7 sm:min-h-0 sm:px-2"
                               >
                                 Decline
                               </button>
@@ -541,7 +541,7 @@ export function LeaderboardView({
                               onClick={() =>
                                 void handleRespond(req.userId, req.displayName, "accept")
                               }
-                              className="inline-flex h-7 items-center gap-1 rounded bg-accent px-2.5 text-[11px] font-medium text-on-accent hover:opacity-90 disabled:opacity-50"
+                              className="inline-flex min-h-10 items-center gap-1 rounded bg-accent px-3 text-[11px] font-medium text-on-accent hover:opacity-90 disabled:opacity-50 sm:h-7 sm:min-h-0 sm:px-2.5"
                             >
                               <Check className="h-3 w-3" aria-hidden="true" />
                               <span>Accept</span>
@@ -552,7 +552,7 @@ export function LeaderboardView({
                               onClick={() =>
                                 void handleRespond(req.userId, req.displayName, "decline")
                               }
-                              className="inline-flex h-7 items-center gap-1 rounded border border-border bg-card px-2 text-[11px] font-medium text-foreground hover:bg-muted disabled:opacity-50"
+                              className="inline-flex min-h-10 items-center gap-1 rounded border border-border bg-card px-2.5 text-[11px] font-medium text-foreground hover:bg-muted disabled:opacity-50 sm:h-7 sm:min-h-0 sm:px-2"
                             >
                               <X className="h-3 w-3" aria-hidden="true" />
                               <span>Decline</span>
@@ -585,7 +585,7 @@ export function LeaderboardView({
                             type="button"
                             disabled={friendBusy}
                             onClick={() => void handleCancelRequest(req.userId, req.displayName)}
-                            className="h-6 rounded border border-border bg-card px-2 text-[11px] text-muted-foreground hover:text-foreground"
+                            className="min-h-10 rounded border border-border bg-card px-2.5 text-[11px] text-muted-foreground hover:text-foreground sm:h-6 sm:min-h-0 sm:px-2"
                           >
                             Cancel
                           </button>
@@ -737,7 +737,7 @@ export function LeaderboardView({
                             onClick={() => void handleRemoveFriend(entry.userId, entry.displayName)}
                             aria-label={`Remove ${entry.displayName}`}
                             title="Remove friend"
-                            className="inline-flex h-7 w-7 items-center justify-center rounded border border-border bg-card text-muted-foreground transition hover:border-destructive hover:text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                            className="inline-flex min-h-10 min-w-10 items-center justify-center rounded border border-border bg-card text-muted-foreground transition hover:border-destructive hover:text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 sm:w-7 sm:min-w-0"
                           >
                             <X className="h-3.5 w-3.5" aria-hidden="true" />
                           </button>

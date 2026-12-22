@@ -243,7 +243,7 @@ export function TopicHub({
                   </div>
 
                   <div
-                    className={`grid gap-1.5 sm:w-auto ${
+                    className={`grid gap-1 sm:w-auto sm:gap-1.5 ${
                       stages.length === 2 ? "grid-cols-2" : "grid-cols-3"
                     }`}
                   >
@@ -274,7 +274,7 @@ export function TopicHub({
                           key={stage}
                           type="button"
                           onClick={() => handleStageClick(mod, stage)}
-                          className={`flex min-h-10 flex-col items-center justify-center rounded-md border px-2.5 py-1 text-center transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-0 sm:py-1.5 ${
+                          className={`flex min-h-11 min-w-0 flex-col items-center justify-center rounded-md border px-1.5 py-1 text-center transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-0 sm:px-2.5 sm:py-1.5 ${
                             passed
                               ? "border-accent/40 bg-accent-soft text-on-accent-soft hover:opacity-90"
                               : unlocked
@@ -282,15 +282,15 @@ export function TopicHub({
                                 : "border-border/70 bg-muted text-muted-foreground hover:border-amber-400"
                           }`}
                         >
-                          <div className="flex items-center gap-1 text-[11px] font-semibold">
+                          <div className="flex max-w-full items-center gap-1 text-[11px] font-semibold">
                             {passed ? (
-                              <CheckCircle2 className="h-3 w-3 text-accent-bar" aria-hidden="true" />
+                              <CheckCircle2 className="h-3 w-3 shrink-0 text-accent-bar" aria-hidden="true" />
                             ) : unlocked ? (
-                              <Play className="h-2.5 w-2.5 fill-current text-accent-bar" aria-hidden="true" />
+                              <Play className="h-2.5 w-2.5 shrink-0 fill-current text-accent-bar" aria-hidden="true" />
                             ) : (
-                              <Lock className="h-2.5 w-2.5" aria-hidden="true" />
+                              <Lock className="h-2.5 w-2.5 shrink-0" aria-hidden="true" />
                             )}
-                            <span>{STAGE_LABELS[stage].en}</span>
+                            <span className="truncate">{STAGE_LABELS[stage].en}</span>
                           </div>
                           <span className="font-mono text-[10px] text-muted-foreground">
                             {rec ? `${rec.bestScore}%` : STAGE_LABELS[stage].de}
@@ -318,14 +318,14 @@ export function TopicHub({
               </p>
             </div>
 
-            <div className="flex flex-wrap items-center gap-1" role="group" aria-label="Filter vocabulary">
+            <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter vocabulary">
               {(["all", "der", "die", "das", "unlearned"] as const).map((f) => (
                 <button
                   key={f}
                   type="button"
                   aria-pressed={deckFilter === f}
                   onClick={() => setDeckFilter(f)}
-                  className={`min-h-9 rounded-md border px-2 text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 ${
+                  className={`min-h-10 rounded-md border px-2.5 text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 sm:px-2 ${
                     deckFilter === f
                       ? "border-primary bg-primary text-on-primary"
                       : "border-border bg-muted/50 text-foreground hover:bg-muted"
@@ -344,9 +344,9 @@ export function TopicHub({
               return (
                 <div
                   key={entry.id}
-                  className="flex flex-col justify-between gap-2 px-3.5 py-2.5 sm:flex-row sm:items-center"
+                  className="flex items-start justify-between gap-2.5 px-3.5 py-2.5 sm:items-center"
                 >
-                  <div className="space-y-0.5">
+                  <div className="min-w-0 flex-1 space-y-0.5">
                     <div className="flex flex-wrap items-center gap-1.5">
                       {entry.article && (
                         <span
@@ -396,10 +396,10 @@ export function TopicHub({
                           : `${entry.word}. ${entry.exampleDe}`
                       )
                     }
-                    className="inline-flex min-h-9 shrink-0 items-center gap-1.5 self-start rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:self-center"
+                    className="inline-flex min-h-10 min-w-10 shrink-0 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-0"
                   >
                     <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Listen</span>
+                    <span className="hidden sm:inline">Listen</span>
                   </button>
                 </div>
               );

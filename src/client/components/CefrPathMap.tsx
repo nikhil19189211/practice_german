@@ -309,8 +309,8 @@ export function CefrPathMap({
 
                     <div className="min-w-0 flex-1">
                       <div className="flex items-center justify-between gap-2">
-                        <div className="flex min-w-0 items-center gap-1.5">
-                          <h3 className="truncate font-heading text-xs font-semibold text-foreground sm:text-sm">
+                        <div className="flex min-w-0 flex-wrap items-center gap-1.5">
+                          <h3 className="line-clamp-2 font-heading text-xs font-semibold text-foreground sm:truncate sm:text-sm">
                             {topic.titleDe}
                           </h3>
                           {isNext && (
@@ -407,7 +407,7 @@ export function CefrPathMap({
                   type="button"
                   disabled={snapshot.user.isGuest}
                   onClick={() => void onUpdateGoal(goal)}
-                  className={`min-h-9 flex-1 rounded-md border font-mono text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 ${
+                  className={`min-h-10 flex-1 rounded-md border font-mono text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 ${
                     snapshot.user.dailyGoalXp === goal
                       ? "border-accent bg-accent-soft text-on-accent-soft"
                       : "border-border text-muted-foreground hover:bg-muted disabled:opacity-50"
@@ -420,7 +420,7 @@ export function CefrPathMap({
             <button
               type="button"
               onClick={handleExportBackup}
-              className="mt-2.5 inline-flex min-h-9 w-full items-center justify-center gap-1.5 rounded-md border border-border bg-muted/50 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
+              className="mt-2.5 inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md border border-border bg-muted/50 text-xs font-medium text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
             >
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Export JSON Backup</span>

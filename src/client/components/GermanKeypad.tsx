@@ -57,7 +57,7 @@ export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeyp
       role="group"
       aria-label="German special characters"
     >
-      <div className="flex flex-wrap items-center gap-1">
+      <div className="grid w-full grid-cols-7 gap-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
         <span className="mr-1 hidden text-[11px] font-medium text-muted-foreground sm:inline">
           Umlaute:
         </span>
@@ -69,7 +69,7 @@ export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeyp
             title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
             onMouseDown={(e) => e.preventDefault()}
             onClick={() => handleInsert(char)}
-            className="inline-flex min-h-10 min-w-9 items-center justify-center gap-1 rounded-md border border-border bg-card px-2 font-mono text-xs font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-8"
+            className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
           >
             <span>{char}</span>
             {numberShortcuts && (

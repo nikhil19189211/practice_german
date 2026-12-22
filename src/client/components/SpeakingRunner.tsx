@@ -217,7 +217,7 @@ export function SpeakingRunner({
         <button
           type="button"
           onClick={() => setMobilePane("prompt")}
-          className={`min-h-9 rounded text-xs font-medium transition ${
+          className={`min-h-10 rounded text-xs font-medium transition ${
             mobilePane === "prompt" ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
           }`}
         >
@@ -226,7 +226,7 @@ export function SpeakingRunner({
         <button
           type="button"
           onClick={() => setMobilePane("recorder")}
-          className={`min-h-9 rounded text-xs font-medium transition ${
+          className={`min-h-10 rounded text-xs font-medium transition ${
             mobilePane === "recorder" ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
           }`}
         >
@@ -402,7 +402,7 @@ export function SpeakingRunner({
                   setTranscripts((prev) => ({ ...prev, [task.id]: e.target.value }));
                 }}
                 placeholder="Sprechen Sie auf Deutsch (oder geben Sie Ihren Text ein)..."
-                className="min-h-24 w-full rounded-md border border-border bg-card p-3 text-xs leading-relaxed text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring disabled:opacity-80 sm:min-h-36 sm:text-sm"
+                className="min-h-24 w-full rounded-md border border-border bg-card p-3 text-base leading-relaxed text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring disabled:opacity-80 sm:min-h-36 sm:text-sm"
               />
               <div className="mt-2.5 rounded-md border border-border bg-muted/50 px-2.5 py-2">
                 <GermanKeypad

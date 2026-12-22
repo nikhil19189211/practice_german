@@ -80,9 +80,12 @@ export function TopNav({
             </span>
           </div>
 
-          <div className="flex h-7 shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-border bg-muted px-1.5 font-mono text-[11px] font-medium text-foreground sm:px-2">
+          <div className="flex h-7 shrink-0 items-center gap-1 whitespace-nowrap rounded-md border border-border bg-muted px-1.5 font-mono text-[10px] font-medium text-foreground sm:px-2 sm:text-[11px]">
             <Trophy className="h-3 w-3 shrink-0 text-muted-foreground sm:h-3.5 sm:w-3.5" aria-hidden="true" />
-            <span>{user.xp} XP</span>
+            <span>
+              {user.xp}
+              <span className="hidden min-[380px]:inline"> XP</span>
+            </span>
           </div>
 
           <button
@@ -95,7 +98,7 @@ export function TopNav({
             <Medal className="h-3.5 w-3.5 shrink-0 text-accent-bar" aria-hidden="true" />
             <span className="hidden sm:inline">Ranks</span>
             {pendingFriendRequests > 0 && (
-              <span className="rounded bg-accent px-1 py-0.2 font-mono text-[10px] font-semibold text-on-accent">
+              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-accent px-1 font-mono text-[9px] font-semibold text-on-accent sm:static sm:h-auto sm:min-w-0 sm:rounded sm:py-0.2 sm:text-[10px]">
                 {pendingFriendRequests}
               </span>
             )}
@@ -111,7 +114,7 @@ export function TopNav({
             <BookMarked className="h-3.5 w-3.5 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
             <span className="hidden sm:inline">Mistakes</span>
             {weakCount > 0 && (
-              <span className="rounded bg-destructive px-1 py-0.2 font-mono text-[10px] font-semibold text-on-destructive">
+              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-destructive px-1 font-mono text-[9px] font-semibold text-on-destructive sm:static sm:h-auto sm:min-w-0 sm:rounded sm:py-0.2 sm:text-[10px]">
                 {weakCount}
               </span>
             )}
@@ -170,6 +173,28 @@ export function TopNav({
           )}
         </div>
       </div>
+
+      {!user.isGuest && (
+        <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 border-t border-border/60 px-2.5 py-1 text-[11px] sm:hidden">
+          <div className="flex min-w-0 items-center gap-1.5 truncate">
+            <span className="truncate font-semibold text-foreground">{user.displayName}</span>
+            {user.username && (
+              <span className="shrink-0 font-mono text-[10px] text-muted-foreground">
+                {user.username}
+              </span>
+            )}
+          </div>
+          <div className="flex shrink-0 items-center gap-2 font-mono text-[10px] text-muted-foreground">
+            <span className="inline-flex items-center gap-0.5 text-foreground">
+              <Flame className="h-3 w-3 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+              {user.streakCount}d
+            </span>
+            <span>
+              {user.dailyXpEarned}/{user.dailyGoalXp} ({goalPct}%)
+            </span>
+          </div>
+        </div>
+      )}
     </header>
   );
 }

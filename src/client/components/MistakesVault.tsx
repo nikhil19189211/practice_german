@@ -125,8 +125,8 @@ export function MistakesVault({ weakItems, onResolve, onBack }: MistakesVaultPro
                     key={item.itemKey}
                     className={`rounded-lg border p-3 transition ${
                       isSelected
-                        ? "border-accent-bar bg-card"
-                        : "border-border bg-muted/30"
+                        ? "block border-accent-bar bg-card"
+                        : "hidden border-border bg-muted/30 lg:block"
                     }`}
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
@@ -136,7 +136,7 @@ export function MistakesVault({ weakItems, onResolve, onBack }: MistakesVaultPro
                       <button
                         type="button"
                         onClick={() => void speakGermanText(item.expectedAnswer)}
-                        className="inline-flex min-h-9 items-center gap-1 rounded-md border border-border bg-card px-2 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
+                        className="inline-flex min-h-10 items-center gap-1 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0 sm:px-2"
                       >
                         <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Hear</span>
@@ -167,12 +167,12 @@ export function MistakesVault({ weakItems, onResolve, onBack }: MistakesVaultPro
                           }
                         }}
                         placeholder="Type exact German answer..."
-                        className="min-h-10 flex-1 rounded-md border border-border bg-card px-3 text-xs text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0"
+                        className="min-h-11 flex-1 rounded-md border border-border bg-card px-3 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:min-h-0 sm:text-xs"
                       />
                       <button
                         type="button"
                         onClick={() => void handleCheck(item)}
-                        className="min-h-10 rounded-md bg-primary px-3.5 text-xs font-medium text-on-primary transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0"
+                        className="min-h-11 rounded-md bg-primary px-3.5 text-xs font-medium text-on-primary transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0"
                       >
                         Check & Resolve
                       </button>

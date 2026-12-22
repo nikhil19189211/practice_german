@@ -354,7 +354,9 @@ export function GermanLetterSlots({
                   }}
                   onKeyDown={(e) => handleKeyDown(slotIndex, e)}
                   className={`${
-                    isDash ? "h-9 w-6 sm:h-8 sm:w-6 text-sm" : "h-10 w-8 sm:h-9 sm:w-8 text-base"
+                    isDash
+                      ? "h-10 w-7 text-base sm:h-8 sm:w-6 sm:text-sm"
+                      : "h-11 w-8 text-base sm:h-9 sm:w-8"
                   } text-center font-mono font-semibold outline-none transition ${colorCls}`}
                 />
               );
@@ -370,7 +372,7 @@ export function GermanLetterSlots({
             type="button"
             onMouseDown={(e) => e.preventDefault()}
             onClick={handleRevealLetter}
-            className="inline-flex min-h-9 items-center gap-1 rounded-md border border-amber-400/50 bg-warning-soft px-2.5 text-xs font-medium text-on-warning-soft transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
+            className="inline-flex min-h-10 items-center gap-1 rounded-md border border-amber-400/50 bg-warning-soft px-2.5 text-xs font-medium text-on-warning-soft transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
           >
             <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
             <span>Reveal Letter{revealedCount > 0 ? ` (${revealedCount})` : ""}</span>
@@ -387,7 +389,7 @@ export function GermanLetterSlots({
         role="group"
         aria-label="German special characters"
       >
-        <div className="flex flex-wrap items-center gap-1">
+        <div className="grid w-full grid-cols-7 gap-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
           <span className="mr-1 hidden text-[11px] font-medium text-muted-foreground sm:inline">
             Umlaute:
           </span>
@@ -399,7 +401,7 @@ export function GermanLetterSlots({
               title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
               onMouseDown={(e) => e.preventDefault()}
               onClick={() => insertCharAt(activeSlot, char)}
-              className="inline-flex min-h-10 min-w-9 items-center justify-center gap-1 rounded-md border border-border bg-card px-2 font-mono text-xs font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:min-w-8"
+              className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
             >
               <span>{char}</span>
               {numberShortcuts && (

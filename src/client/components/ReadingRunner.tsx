@@ -134,7 +134,7 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
         <button
           type="button"
           onClick={() => setMobilePane("passage")}
-          className={`min-h-9 rounded text-xs font-medium transition ${
+          className={`min-h-10 rounded text-xs font-medium transition ${
             mobilePane === "passage" ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
           }`}
         >
@@ -143,7 +143,7 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
         <button
           type="button"
           onClick={() => setMobilePane("questions")}
-          className={`min-h-9 rounded text-xs font-medium transition ${
+          className={`min-h-10 rounded text-xs font-medium transition ${
             mobilePane === "questions" ? "bg-card text-foreground shadow-2xs" : "text-muted-foreground"
           }`}
         >

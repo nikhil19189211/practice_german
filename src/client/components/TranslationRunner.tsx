@@ -325,7 +325,7 @@ export function TranslationRunner({
             <button
               type="button"
               onClick={() => setAllowUnlearnedPractice((v) => !v)}
-              className="font-medium text-on-warning-soft underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="inline-flex min-h-9 items-center font-medium text-on-warning-soft underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-0"
             >
               {allowUnlearnedPractice
                 ? `Filter to learned vocab (${unlockedItems.length})`
