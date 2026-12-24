@@ -246,4 +246,87 @@ describe("Worker Auth Crypto (PBKDF2 + HS256 JWT)", () => {
     expect(await adminRes.json()).toEqual({ ok: true, registrationEnabled: true });
     expect(allowRegistrations).toBe("true");
   });
+
+  it("blocks direct /curriculum/* fetches, gates /api/curriculum by auth, and rejects spoofed score submissions", async () => {
+    const sampleUnit = {
+      id: "a1-c1",
+      level: "A1",
+      kind: "concept",
+      order: 1,
+      titleDe: "Konzept 1",
+      titleEn: "Concept 1",
+      description: "Test",
+      goetheFocus: "Test",
+      vocab: [
+        {
+          id: "v1",
+          article: "der",
+          word: "Mann",
+          plural: "Männer",
+          partOfSpeech: "Nomen",
+          english: "man",
+          exampleDe: "Der Mann.",
+          exampleEn: "The man.",
+        },
+      ],
+      translations: [],
+    };
+
+    const mockEnv = {
+      JWT_SECRET: "test-secret",
+      ASSETS: {
+        fetch: async () => new Response(JSON.stringify(sampleUnit), { status: 200 }),
+      },
+      DB: {
+        prepare: () => ({
+          bind: () => ({
+            first: async () => ({ token_version: 0 }),
+            all: async () => ({ results: [] }),
+            run: async () => ({}),
+          }),
+          first: async () => ({ ok: 1 }),
+        }),
+        batch: async () => [],
+      },
+    } as unknown as Env;
+
+    const directCurriculumRes = await worker.fetch(
+      new Request("https://example.com/curriculum/a1/a1-c1.json"),
+      mockEnv
+    );
+    expect(directCurriculumRes.status).toBe(403);
+
+    const guestAllowedRes = await worker.fetch(
+      new Request("https://example.com/api/curriculum/A1/a1-c1"),
+      mockEnv
+    );
+    expect(guestAllowedRes.status).toBe(200);
+
+    const guestBlockedRes = await worker.fetch(
+      new Request("https://example.com/api/curriculum/A1/a1-c2"),
+      mockEnv
+    );
+    expect(guestBlockedRes.status).toBe(403);
+
+    const userJwt = await signSessionJwt({ sub: "user-1", email: "learner@example.com", tv: 0 }, "test-secret");
+    const spoofScoreRes = await worker.fetch(
+      new Request("https://example.com/api/progress/submit", {
+        method: "POST",
+        headers: {
+          Origin: "https://example.com",
+          "Content-Type": "application/json",
+          Cookie: `gm_session=${userJwt}`,
+        },
+        body: JSON.stringify({
+          level: "A1",
+          topicId: "a1-c1",
+          moduleType: "vocab",
+          tier: "passive",
+          score: 100,
+        }),
+      }),
+      mockEnv
+    );
+    expect(spoofScoreRes.status).toBe(400);
+  });
 });

@@ -11,7 +11,7 @@ import {
 import {
   PASS_THRESHOLD,
   type DifficultyTier,
-  type MissedItemInput,
+  type ModuleSubmissionInput,
   type TopicContent,
 } from "../../shared/types.ts";
 import {
@@ -27,7 +27,7 @@ interface ListeningRunnerProps {
   topic: TopicContent;
   tier: DifficultyTier;
   onBack: () => void;
-  onComplete: (score: number, missedItems: MissedItemInput[]) => Promise<void>;
+  onComplete: (submission: ModuleSubmissionInput) => Promise<void>;
 }
 
 export function ListeningRunner({
@@ -108,27 +108,9 @@ export function ListeningRunner({
     setIsPlaying(false);
     setActiveLineIdx(-1);
     setShowTranscript(true);
-
-    let correct = 0;
-    const missed: MissedItemInput[] = [];
-    for (const t of tasks) {
-      for (const q of t.questions) {
-        if (selected[q.id] === q.correctIndex) {
-          correct += 1;
-        } else {
-          missed.push({
-            itemKey: `${topic.id}:listening:${tier}:${q.id}`,
-            promptText: q.prompt,
-            expectedAnswer: q.options[q.correctIndex] ?? "",
-          });
-        }
-      }
-    }
-
     setSubmitted(true);
-    const score = Math.round((correct / Math.max(1, allQuestions.length)) * 100);
-    await onComplete(score, missed);
-  }, [allQuestions.length, onComplete, selected, tasks, tier, topic.id]);
+    await onComplete({ kind: "mcq", answers: selected });
+  }, [onComplete, selected]);
 
   useEffect(() => {
     if (!task) return;

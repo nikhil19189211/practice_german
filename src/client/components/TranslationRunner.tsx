@@ -10,7 +10,7 @@ import { evaluateTranslation, type TranslationEvaluation } from "../../shared/gr
 import { shuffleArray } from "../../shared/progression.ts";
 import type {
   DifficultyTier,
-  MissedItemInput,
+  ModuleSubmissionInput,
   TopicContent,
   UnitQueueState,
 } from "../../shared/types.ts";
@@ -31,8 +31,9 @@ interface TranslationRunnerProps {
     totalCount: number;
     firstTryCorrectCount: number;
     attemptsCount: number;
+    verifiedTranslation?: { itemId: string; answer: string };
   }) => Promise<void>;
-  onComplete: (score: number, missedItems: MissedItemInput[]) => Promise<void>;
+  onComplete: (submission: ModuleSubmissionInput) => Promise<void>;
 }
 
 export function TranslationRunner({
@@ -111,6 +112,9 @@ export function TranslationRunner({
   );
 
   const [input, setInput] = useState("");
+  const [firstAttemptAnswers, setFirstAttemptAnswers] = useState<Record<string, string>>({});
+  const [finalAnswers, setFinalAnswers] = useState<Record<string, string>>({});
+  const [lastPassingAnswer, setLastPassingAnswer] = useState<string | null>(null);
   const [roundIdx, setRoundIdx] = useState(0);
   const [hintShown, setHintShown] = useState(false);
   const [evaluation, setEvaluation] = useState<TranslationEvaluation | null>(null);
@@ -122,6 +126,15 @@ export function TranslationRunner({
   const handleCheck = useCallback(() => {
     if (!currentItem || evaluation || !input.trim()) return;
     const res = evaluateTranslation(input, currentItem);
+    setFirstAttemptAnswers((prev) =>
+      prev[currentItem.id] !== undefined ? prev : { ...prev, [currentItem.id]: input }
+    );
+    if (res.isCorrect) {
+      setFinalAnswers((prev) => ({ ...prev, [currentItem.id]: input }));
+      setLastPassingAnswer(input);
+    } else {
+      setLastPassingAnswer(null);
+    }
     setAttemptsCount((a) => a + 1);
     if (!res.isCorrect) {
       setFirstTryWrongIds((prev) => new Set(prev).add(currentItem.id));
@@ -152,29 +165,21 @@ export function TranslationRunner({
     setInput("");
     setHintShown(false);
     setEvaluation(null);
+    const verifiedTranslation =
+      evaluation.isCorrect && lastPassingAnswer !== null
+        ? { itemId: currentItem.id, answer: lastPassingAnswer }
+        : undefined;
+    setLastPassingAnswer(null);
     setRoundIdx((r) => r + 1);
 
     if (nextQueue.length === 0) {
-      const missed: MissedItemInput[] = Array.from(firstTryWrongIds).map((id) => {
-        const it = itemMap.get(id);
-        return {
-          itemKey: `${topic.id}:translation:${tier}:${id}`,
-          promptText: it ? `Translate: "${it.english}"` : id,
-          expectedAnswer: it?.acceptedAnswers[0] ?? "",
-        };
+      await onComplete({
+        kind: "translation",
+        itemIds: activeItems.map((it) => it.id),
+        allowUnlearnedPractice,
+        firstAttemptAnswers,
+        finalAnswers,
       });
-      const accuracy = Math.round(
-        (firstTryCorrectCount / Math.max(1, activeItems.length)) * 100
-      );
-      if (onSaveProgress) {
-        await onSaveProgress({
-          masteredIds: nextMastered,
-          totalCount: activeItems.length,
-          firstTryCorrectCount,
-          attemptsCount,
-        });
-      }
-      await onComplete(accuracy, missed);
       return;
     }
 
@@ -184,22 +189,23 @@ export function TranslationRunner({
         totalCount: activeItems.length,
         firstTryCorrectCount,
         attemptsCount,
+        verifiedTranslation,
       });
     }
   }, [
-    activeItems.length,
+    activeItems,
+    allowUnlearnedPractice,
     attemptsCount,
     currentItem,
     evaluation,
+    finalAnswers,
+    firstAttemptAnswers,
     firstTryCorrectCount,
-    firstTryWrongIds,
-    itemMap,
+    lastPassingAnswer,
     masteredIds,
     onComplete,
     onSaveProgress,
     queue,
-    tier,
-    topic.id,
   ]);
 
   useEffect(() => {

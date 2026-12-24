@@ -5,12 +5,13 @@ import type {
   LeaderboardPeriod,
   LeaderboardResponse,
   LeaderboardScope,
-  MissedItemInput,
   ModuleStage,
+  ModuleSubmissionInput,
   ModuleType,
   ProgressRecord,
   SubmitOutcome,
   UserProgressSnapshot,
+  VocabAnswerVariant,
   VocabMode,
 } from "../../shared/types.ts";
 
@@ -125,9 +126,7 @@ export async function submitModuleScore(payload: {
   topicId: string;
   moduleType: ModuleType;
   tier: ModuleStage;
-  score: number;
-  missedItems: MissedItemInput[];
-  masteredVocabIds?: string[];
+  submission: ModuleSubmissionInput;
 }): Promise<SubmitOutcome> {
   return apiJson("/api/progress/submit", {
     method: "POST",
@@ -136,7 +135,7 @@ export async function submitModuleScore(payload: {
 }
 
 export async function recordVocabMasteryApi(payload: {
-  vocabIds: string[];
+  items: Array<{ vocabId: string; answer: string; variant?: VocabAnswerVariant }>;
   unitId: string;
   level: CefrLevel;
   mode: VocabMode;
@@ -155,6 +154,7 @@ export async function saveQueueStateApi(payload: {
   totalCount: number;
   firstTryCorrectCount: number;
   attemptsCount: number;
+  verifiedTranslation?: { itemId: string; answer: string };
 }): Promise<{ snapshot: UserProgressSnapshot }> {
   return apiJson("/api/queue/save", {
     method: "POST",

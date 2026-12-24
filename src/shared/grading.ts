@@ -1,8 +1,17 @@
 import {
   PASS_THRESHOLD,
+  type DifficultyTier,
+  type MissedItemInput,
+  type ModuleStage,
+  type ModuleSubmissionInput,
+  type ModuleType,
+  type ObjectiveQuestion,
   type SpeakingTask,
+  type TopicContent,
   type TranslationItem,
+  type VocabAnswerVariant,
   type VocabEntry,
+  type VocabMode,
   type WritingTask,
 } from "./types.ts";
 
@@ -442,5 +451,334 @@ export function evaluateSpeaking(transcript: string, task: SpeakingTask): Rubric
     missingPoints,
     connectorsFound,
     feedback,
+  };
+}
+
+/** Formats a German vocab entry with its article when present. */
+export function formatVocabEntryDe(entry: VocabEntry): string {
+  return entry.article ? `${entry.article} ${entry.word}` : entry.word;
+}
+
+/** Grades one passive or active vocab answer against a curriculum VocabEntry. */
+export function evaluateVocabAnswer(
+  entry: VocabEntry,
+  mode: VocabMode,
+  answer: string,
+  variant?: VocabAnswerVariant
+): { isCorrect: boolean; expected: string } {
+  if (mode === "active") {
+    const res = evaluateActiveVocab(answer, entry);
+    return { isCorrect: res.isCorrect, expected: res.expected };
+  }
+
+  const trimmed = answer.trim();
+  const formatDe = formatVocabEntryDe(entry);
+  if (variant === "article") {
+    return {
+      isCorrect: Boolean(entry.article) && trimmed === entry.article,
+      expected: entry.article || formatDe,
+    };
+  }
+  if (variant === "en") {
+    return {
+      isCorrect: trimmed === entry.english,
+      expected: entry.english,
+    };
+  }
+  if (variant === "de") {
+    return {
+      isCorrect: trimmed === formatDe,
+      expected: formatDe,
+    };
+  }
+  return {
+    isCorrect:
+      trimmed === entry.english ||
+      trimmed === formatDe ||
+      (Boolean(entry.article) && trimmed === entry.article),
+    expected: formatDe,
+  };
+}
+
+/** Strips pre-submit exam answers from a TopicContent payload sent to browsers. */
+export function sanitizeTopicForClient(topic: TopicContent): TopicContent {
+  const stripQuestions = <T extends { questions: ObjectiveQuestion[] }>(tasks: T[]): T[] =>
+    tasks.map((task) => ({
+      ...task,
+      questions: task.questions.map((q) => ({
+        ...q,
+        correctIndex: -1,
+        evidenceQuote: undefined,
+        explanation: "",
+      })),
+    }));
+
+  return {
+    ...topic,
+    reading: topic.reading
+      ? {
+          easy: stripQuestions(topic.reading.easy ?? []),
+          intermediate: stripQuestions(topic.reading.intermediate ?? []),
+          hard: stripQuestions(topic.reading.hard ?? []),
+        }
+      : undefined,
+    listening: topic.listening
+      ? {
+          easy: stripQuestions(topic.listening.easy ?? []),
+          intermediate: stripQuestions(topic.listening.intermediate ?? []),
+          hard: stripQuestions(topic.listening.hard ?? []),
+        }
+      : undefined,
+    writing: topic.writing
+      ? {
+          easy: (topic.writing.easy ?? []).map((t) => ({ ...t, modelAnswerDe: "" })),
+          intermediate: (topic.writing.intermediate ?? []).map((t) => ({ ...t, modelAnswerDe: "" })),
+          hard: (topic.writing.hard ?? []).map((t) => ({ ...t, modelAnswerDe: "" })),
+        }
+      : undefined,
+    speaking: topic.speaking
+      ? {
+          easy: (topic.speaking.easy ?? []).map((t) => ({ ...t, modelTranscriptDe: "" })),
+          intermediate: (topic.speaking.intermediate ?? []).map((t) => ({ ...t, modelTranscriptDe: "" })),
+          hard: (topic.speaking.hard ?? []).map((t) => ({ ...t, modelTranscriptDe: "" })),
+        }
+      : undefined,
+  };
+}
+
+export interface ServerGradedOutcome {
+  ok: true;
+  score: number;
+  missedItems: MissedItemInput[];
+  masteredVocabIds?: string[];
+  verifiedTranslationIds?: string[];
+}
+
+/**
+ * Computes score, missed items, and verified item IDs from user responses on the server
+ * (also reused locally by guest preview so grading rules never diverge).
+ */
+export function gradeModuleSubmission(params: {
+  topic: TopicContent;
+  moduleType: ModuleType;
+  tier: ModuleStage;
+  submission: ModuleSubmissionInput;
+  existingQueueMasteredIds?: string[];
+  existingQueueFirstTryCount?: number;
+  learnedVocabIds?: Set<string>;
+}): ServerGradedOutcome | { ok: false; error: string } {
+  const { topic, moduleType, tier, submission } = params;
+
+  if (moduleType === "reading" || moduleType === "listening") {
+    if (submission.kind !== "mcq") {
+      return { ok: false, error: "Invalid MCQ submission payload." };
+    }
+    const tasks = topic[moduleType]?.[tier as DifficultyTier] ?? [];
+    if (tasks.length === 0) {
+      return { ok: false, error: "No tasks found for this tier." };
+    }
+    let correct = 0;
+    let total = 0;
+    const missedItems: MissedItemInput[] = [];
+    for (const task of tasks) {
+      for (const q of task.questions) {
+        total += 1;
+        if (submission.answers[q.id] === q.correctIndex) {
+          correct += 1;
+        } else {
+          missedItems.push({
+            itemKey: `${topic.id}:${moduleType}:${tier}:${q.id}`,
+            promptText: q.prompt,
+            expectedAnswer: q.options[q.correctIndex] ?? "",
+          });
+        }
+      }
+    }
+    return {
+      ok: true,
+      score: Math.round((correct / Math.max(1, total)) * 100),
+      missedItems,
+    };
+  }
+
+  if (moduleType === "writing") {
+    if (submission.kind !== "rubric") {
+      return { ok: false, error: "Invalid writing submission payload." };
+    }
+    const tasks = topic.writing?.[tier as DifficultyTier] ?? [];
+    if (tasks.length === 0) {
+      return { ok: false, error: "No writing tasks found for this tier." };
+    }
+    let scoreSum = 0;
+    const missedItems: MissedItemInput[] = [];
+    for (const t of tasks) {
+      const res = evaluateWriting(submission.responses[t.id] ?? "", t);
+      scoreSum += res.score;
+      if (res.score < PASS_THRESHOLD) {
+        missedItems.push({
+          itemKey: `${topic.id}:writing:${tier}:${t.id}`,
+          promptText: `${t.formatLabel}: ${t.scenarioEn}`,
+          expectedAnswer: t.modelAnswerDe,
+        });
+      }
+    }
+    return {
+      ok: true,
+      score: Math.round(scoreSum / tasks.length),
+      missedItems,
+    };
+  }
+
+  if (moduleType === "speaking") {
+    if (submission.kind !== "rubric") {
+      return { ok: false, error: "Invalid speaking submission payload." };
+    }
+    const tasks = topic.speaking?.[tier as DifficultyTier] ?? [];
+    if (tasks.length === 0) {
+      return { ok: false, error: "No speaking tasks found for this tier." };
+    }
+    let scoreSum = 0;
+    const missedItems: MissedItemInput[] = [];
+    for (const t of tasks) {
+      const res = evaluateSpeaking(submission.responses[t.id] ?? "", t);
+      scoreSum += res.score;
+      if (res.score < PASS_THRESHOLD) {
+        missedItems.push({
+          itemKey: `${topic.id}:speaking:${tier}:${t.id}`,
+          promptText: `${t.formatLabel}: ${t.scenarioEn}`,
+          expectedAnswer: t.modelTranscriptDe,
+        });
+      }
+    }
+    return {
+      ok: true,
+      score: Math.round(scoreSum / tasks.length),
+      missedItems,
+    };
+  }
+
+  if (moduleType === "vocab") {
+    if (submission.kind !== "vocab" || (tier !== "passive" && tier !== "active")) {
+      return { ok: false, error: "Invalid vocabulary submission payload." };
+    }
+    const validEntryIds = new Set(topic.vocab.map((v) => v.id));
+    const prevMastered = new Set(
+      (params.existingQueueMasteredIds ?? []).filter((id) => validEntryIds.has(id))
+    );
+    if (prevMastered.size >= topic.vocab.length) {
+      prevMastered.clear();
+    }
+
+    let firstTryCorrect = Math.max(
+      0,
+      Math.min(prevMastered.size, params.existingQueueFirstTryCount ?? 0)
+    );
+    const missedItems: MissedItemInput[] = [];
+
+    for (const entry of topic.vocab) {
+      if (prevMastered.has(entry.id)) continue;
+      const finalAns = submission.finalAnswers[entry.id];
+      if (
+        !finalAns ||
+        typeof finalAns.answer !== "string" ||
+        !evaluateVocabAnswer(entry, tier, finalAns.answer, finalAns.variant).isCorrect
+      ) {
+        return {
+          ok: false,
+          error: "Complete every vocabulary item with a verified answer before submitting.",
+        };
+      }
+      const firstAns = submission.firstAttemptAnswers[entry.id] ?? finalAns;
+      if (
+        firstAns &&
+        typeof firstAns.answer === "string" &&
+        evaluateVocabAnswer(entry, tier, firstAns.answer, firstAns.variant).isCorrect
+      ) {
+        firstTryCorrect += 1;
+      } else {
+        missedItems.push({
+          itemKey: `${topic.id}:vocab:${tier}:${entry.id}`,
+          promptText: `${entry.english} (${tier})`,
+          expectedAnswer: formatVocabEntryDe(entry),
+        });
+      }
+    }
+
+    return {
+      ok: true,
+      score: Math.round((firstTryCorrect / Math.max(1, topic.vocab.length)) * 100),
+      missedItems,
+      masteredVocabIds: topic.vocab.map((v) => v.id),
+    };
+  }
+
+  // Translation module
+  if (submission.kind !== "translation") {
+    return { ok: false, error: "Invalid translation submission payload." };
+  }
+  const tierItems = topic.translations.filter((t) => t.tier === tier);
+  if (tierItems.length === 0) {
+    return { ok: false, error: "No translation items found for this tier." };
+  }
+
+  const tierItemMap = new Map(tierItems.map((it) => [it.id, it]));
+  const uniqueIds = Array.from(new Set(submission.itemIds)).filter((id) => tierItemMap.has(id));
+  if (uniqueIds.length === 0 || uniqueIds.length !== submission.itemIds.length) {
+    return { ok: false, error: "Invalid translation item IDs." };
+  }
+
+  const learnedSet = params.learnedVocabIds ?? new Set<string>();
+  const unlockedItems = tierItems.filter(
+    (it) => !it.requiredVocabIds?.length || it.requiredVocabIds.every((id) => learnedSet.has(id))
+  );
+  const expectedMinCount =
+    submission.allowUnlearnedPractice || unlockedItems.length === 0
+      ? tierItems.length
+      : unlockedItems.length;
+  if (uniqueIds.length < expectedMinCount) {
+    return { ok: false, error: "All active translation items must be completed before submitting." };
+  }
+
+  const uniqueIdSet = new Set(uniqueIds);
+  const prevMastered = new Set(
+    (params.existingQueueMasteredIds ?? []).filter((id) => uniqueIdSet.has(id))
+  );
+  if (prevMastered.size >= uniqueIds.length) {
+    prevMastered.clear();
+  }
+
+  let firstTryCorrect = Math.max(
+    0,
+    Math.min(prevMastered.size, params.existingQueueFirstTryCount ?? 0)
+  );
+  const missedItems: MissedItemInput[] = [];
+
+  for (const id of uniqueIds) {
+    if (prevMastered.has(id)) continue;
+    const item = tierItemMap.get(id)!;
+    const finalAns = submission.finalAnswers[id] ?? "";
+    if (!evaluateTranslation(finalAns, item).isCorrect) {
+      return {
+        ok: false,
+        error: "Complete every translation sentence accurately before submitting.",
+      };
+    }
+    const firstAns = submission.firstAttemptAnswers[id] ?? finalAns;
+    if (evaluateTranslation(firstAns, item).isCorrect) {
+      firstTryCorrect += 1;
+    } else {
+      missedItems.push({
+        itemKey: `${topic.id}:translation:${tier}:${item.id}`,
+        promptText: `Translate: "${item.english}"`,
+        expectedAnswer: item.acceptedAnswers[0] ?? "",
+      });
+    }
+  }
+
+  return {
+    ok: true,
+    score: Math.round((firstTryCorrect / Math.max(1, uniqueIds.length)) * 100),
+    missedItems,
+    verifiedTranslationIds: uniqueIds,
   };
 }

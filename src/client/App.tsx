@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type TouchEvent } from "react";
 import { getTopicById } from "../shared/curriculumManifest.ts";
+import { gradeModuleSubmission } from "../shared/grading.ts";
 import {
   buildProgressMap,
   getNextRecommendedStep,
@@ -13,12 +14,13 @@ import {
 import type {
   CefrLevel,
   DifficultyTier,
-  MissedItemInput,
   ModuleStage,
+  ModuleSubmissionInput,
   ModuleType,
   SubmitOutcome,
   TopicContent,
   UserProgressSnapshot,
+  VocabAnswerVariant,
   VocabMode,
 } from "../shared/types.ts";
 import { AuthModal, type AuthModalMode } from "./components/AuthModal.tsx";
@@ -46,7 +48,7 @@ import {
   submitModuleScore,
   updateDailyGoalApi,
 } from "./utils/api.ts";
-import { loadUnitContent } from "./utils/curriculumLoader.ts";
+import { clearUnitCache, loadUnitContent } from "./utils/curriculumLoader.ts";
 import {
   loadGuestSnapshot,
   saveGuestQueueState,
@@ -101,6 +103,7 @@ export function App() {
   const [authReason, setAuthReason] = useState<string | null>(null);
   const [registrationEnabled, setRegistrationEnabled] = useState(true);
   const [isAdmin, setIsAdmin] = useState(false);
+  const [submittingReward, setSubmittingReward] = useState(false);
 
   const [darkMode, setDarkMode] = useState<boolean>(() => {
     if (typeof window === "undefined") return false;
@@ -303,7 +306,8 @@ export function App() {
     totalCount: number;
     firstTryCorrectCount: number;
     attemptsCount: number;
-    newlyMasteredVocabId?: string;
+    newlyMasteredVocab?: { vocabId: string; answer: string; variant?: VocabAnswerVariant };
+    verifiedTranslation?: { itemId: string; answer: string };
   }) => {
     if (snapshot.user.isGuest) {
       let nextSnap = saveGuestQueueState({
@@ -316,12 +320,12 @@ export function App() {
         attemptsCount: params.attemptsCount,
       });
       if (
-        params.newlyMasteredVocabId &&
+        params.newlyMasteredVocab &&
         params.moduleType === "vocab" &&
         (params.stage === "passive" || params.stage === "active")
       ) {
         nextSnap = saveGuestVocabMastery({
-          vocabIds: [params.newlyMasteredVocabId],
+          vocabIds: [params.newlyMasteredVocab.vocabId],
           unitId: params.unitId,
           level: params.level,
           mode: params.stage,
@@ -340,15 +344,16 @@ export function App() {
         totalCount: params.totalCount,
         firstTryCorrectCount: params.firstTryCorrectCount,
         attemptsCount: params.attemptsCount,
+        verifiedTranslation: params.verifiedTranslation,
       });
       let latest = res.snapshot;
       if (
-        params.newlyMasteredVocabId &&
+        params.newlyMasteredVocab &&
         params.moduleType === "vocab" &&
         (params.stage === "passive" || params.stage === "active")
       ) {
         const vocRes = await recordVocabMasteryApi({
-          vocabIds: [params.newlyMasteredVocabId],
+          items: [params.newlyMasteredVocab],
           unitId: params.unitId,
           level: params.level,
           mode: params.stage,
@@ -366,19 +371,41 @@ export function App() {
     topicId: string,
     moduleType: ModuleType,
     tier: ModuleStage,
-    score: number,
-    missedItems: MissedItemInput[],
-    masteredVocabIds?: string[]
+    submission: ModuleSubmissionInput
   ) => {
     if (snapshot.user.isGuest) {
+      if (!loadedTopic || loadedTopic.id !== topicId) return;
+      const graded = gradeModuleSubmission({
+        topic: loadedTopic,
+        moduleType,
+        tier,
+        submission,
+        existingQueueMasteredIds: activeQueueState?.masteredIds,
+        existingQueueFirstTryCount: activeQueueState?.firstTryCorrectCount,
+        learnedVocabIds,
+      });
+      if (!graded.ok) {
+        setLastOutcome((prev) => ({
+          outcome: prev?.outcome ?? {
+            snapshot,
+            passed: false,
+            xpEarned: 0,
+            newlyEarnedBadges: [],
+          },
+          score: 0,
+          error: graded.error,
+          runKey: prev?.runKey ?? 1,
+        }));
+        return;
+      }
       const res = submitGuestModuleScore({
         level,
         topicId,
         moduleType,
         tier,
-        score,
-        missedItems,
-        masteredVocabIds,
+        score: graded.score,
+        missedItems: graded.missedItems,
+        masteredVocabIds: graded.masteredVocabIds,
       });
       if (!res.ok) {
         setLastOutcome((prev) => ({
@@ -388,7 +415,7 @@ export function App() {
             xpEarned: 0,
             newlyEarnedBadges: [],
           },
-          score,
+          score: graded.score,
           error: res.error,
           runKey: prev?.runKey ?? 1,
         }));
@@ -397,27 +424,27 @@ export function App() {
       setSnapshot(res.data.snapshot);
       setLastOutcome({
         outcome: res.data,
-        score,
+        score: graded.score,
         error: null,
         runKey: Date.now(),
       });
       return;
     }
 
+    setSubmittingReward(true);
     try {
       const outcome = await submitModuleScore({
         level,
         topicId,
         moduleType,
         tier,
-        score,
-        missedItems,
-        masteredVocabIds,
+        submission,
       });
+      const finalScore = outcome.score ?? (outcome.passed ? 100 : 0);
       setSnapshot(outcome.snapshot);
       setLastOutcome({
         outcome,
-        score,
+        score: finalScore,
         error: null,
         runKey: Date.now(),
       });
@@ -425,14 +452,16 @@ export function App() {
       setLastOutcome({
         outcome: {
           snapshot,
-          passed: isMasteryQueueModule(moduleType) ? true : score >= 85,
+          passed: false,
           xpEarned: 0,
           newlyEarnedBadges: [],
         },
-        score,
+        score: 0,
         error: err instanceof Error ? err.message : "Failed to save score.",
         runKey: Date.now(),
       });
+    } finally {
+      setSubmittingReward(false);
     }
   };
 
@@ -452,6 +481,7 @@ export function App() {
 
   const handleLogout = async () => {
     await logoutUser();
+    clearUnitCache();
     setIsAdmin(false);
     setSnapshot(loadGuestSnapshot());
     navigate({ kind: "path" }, "A1");
@@ -673,6 +703,24 @@ export function App() {
           />
         ) : view.kind === "runner" && loadedTopic ? (
           <div className="space-y-6">
+            {submittingReward && !lastOutcome && (
+              <div className="mx-auto max-w-4xl">
+                <ScoreResultCard
+                  loading
+                  score={0}
+                  passed={false}
+                  xpEarned={0}
+                  newlyEarnedBadges={[]}
+                  title={`${MODULE_LABELS[view.moduleType].de} (${STAGE_LABELS[view.tier].en})`}
+                  canContinueNext={false}
+                  onRetry={handleRetryRunner}
+                  onContinueNext={() => {}}
+                  onBackToTopic={() =>
+                    navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                  }
+                />
+              </div>
+            )}
             {lastOutcome && (
               <div className="mx-auto max-w-4xl">
                 <ScoreResultCard
@@ -697,7 +745,7 @@ export function App() {
               </div>
             )}
 
-            {view.moduleType === "vocab" && !lastOutcome && (
+            {view.moduleType === "vocab" && !lastOutcome && !submittingReward && (
               <VocabRunner
                 key={`${view.topicId}-vocab-${view.tier}`}
                 topic={loadedTopic}
@@ -716,23 +764,15 @@ export function App() {
                     totalCount: state.totalCount,
                     firstTryCorrectCount: state.firstTryCorrectCount,
                     attemptsCount: state.attemptsCount,
-                    newlyMasteredVocabId: state.newlyMasteredId,
+                    newlyMasteredVocab: state.newlyMasteredVocab,
                   })
                 }
-                onComplete={(score, missed, masteredVocabIds) =>
-                  handleModuleComplete(
-                    view.level,
-                    view.topicId,
-                    "vocab",
-                    view.tier,
-                    score,
-                    missed,
-                    masteredVocabIds
-                  )
+                onComplete={(submission) =>
+                  handleModuleComplete(view.level, view.topicId, "vocab", view.tier, submission)
                 }
               />
             )}
-            {view.moduleType === "translation" && !lastOutcome && (
+            {view.moduleType === "translation" && !lastOutcome && !submittingReward && (
               <TranslationRunner
                 key={`${view.topicId}-trans-${view.tier}`}
                 topic={loadedTopic}
@@ -755,96 +795,80 @@ export function App() {
                     totalCount: state.totalCount,
                     firstTryCorrectCount: state.firstTryCorrectCount,
                     attemptsCount: state.attemptsCount,
+                    verifiedTranslation: state.verifiedTranslation,
                   })
                 }
-                onComplete={(score, missed) =>
+                onComplete={(submission) =>
                   handleModuleComplete(
                     view.level,
                     view.topicId,
                     "translation",
                     view.tier,
-                    score,
-                    missed
+                    submission
                   )
                 }
               />
             )}
-            {view.moduleType === "reading" && (
+            {view.moduleType === "reading" && !lastOutcome && !submittingReward && (
               <ReadingRunner
-                key={`${view.topicId}-read-${view.tier}-${lastOutcome ? "done" : "active"}`}
+                key={`${view.topicId}-read-${view.tier}`}
                 topic={loadedTopic}
                 tier={view.tier as DifficultyTier}
                 onBack={() =>
                   navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
                 }
-                onComplete={(score, missed) =>
-                  handleModuleComplete(
-                    view.level,
-                    view.topicId,
-                    "reading",
-                    view.tier,
-                    score,
-                    missed
-                  )
+                onComplete={(submission) =>
+                  handleModuleComplete(view.level, view.topicId, "reading", view.tier, submission)
                 }
               />
             )}
-            {view.moduleType === "listening" && (
+            {view.moduleType === "listening" && !lastOutcome && !submittingReward && (
               <ListeningRunner
-                key={`${view.topicId}-listen-${view.tier}-${lastOutcome ? "done" : "active"}`}
+                key={`${view.topicId}-listen-${view.tier}`}
                 topic={loadedTopic}
                 tier={view.tier as DifficultyTier}
                 onBack={() =>
                   navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
                 }
-                onComplete={(score, missed) =>
+                onComplete={(submission) =>
                   handleModuleComplete(
                     view.level,
                     view.topicId,
                     "listening",
                     view.tier,
-                    score,
-                    missed
+                    submission
                   )
                 }
               />
             )}
-            {view.moduleType === "writing" && (
+            {view.moduleType === "writing" && !lastOutcome && !submittingReward && (
               <WritingRunner
-                key={`${view.topicId}-write-${view.tier}-${lastOutcome ? "done" : "active"}`}
+                key={`${view.topicId}-write-${view.tier}`}
                 topic={loadedTopic}
                 tier={view.tier as DifficultyTier}
                 onBack={() =>
                   navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
                 }
-                onComplete={(score, missed) =>
-                  handleModuleComplete(
-                    view.level,
-                    view.topicId,
-                    "writing",
-                    view.tier,
-                    score,
-                    missed
-                  )
+                onComplete={(submission) =>
+                  handleModuleComplete(view.level, view.topicId, "writing", view.tier, submission)
                 }
               />
             )}
-            {view.moduleType === "speaking" && (
+            {view.moduleType === "speaking" && !lastOutcome && !submittingReward && (
               <SpeakingRunner
-                key={`${view.topicId}-speak-${view.tier}-${lastOutcome ? "done" : "active"}`}
+                key={`${view.topicId}-speak-${view.tier}`}
                 topic={loadedTopic}
                 tier={view.tier as DifficultyTier}
                 onBack={() =>
                   navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
                 }
-                onComplete={(score, missed) =>
+                onComplete={(submission) =>
                   handleModuleComplete(
                     view.level,
                     view.topicId,
                     "speaking",
                     view.tier,
-                    score,
-                    missed
+                    submission
                   )
                 }
               />
@@ -861,6 +885,7 @@ export function App() {
         initialReason={authReason}
         onClose={() => setAuthModalOpen(false)}
         onAuthenticated={(nextSnap, meta) => {
+          clearUnitCache();
           setSnapshot(nextSnap);
           if (typeof meta?.registrationEnabled === "boolean") {
             setRegistrationEnabled(meta.registrationEnabled);

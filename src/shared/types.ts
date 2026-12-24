@@ -316,8 +316,46 @@ export interface MissedItemInput {
   expectedAnswer: string;
 }
 
+export type VocabAnswerVariant = "en" | "de" | "article";
+
+export interface VocabAnswerInput {
+  answer: string;
+  variant?: VocabAnswerVariant;
+}
+
+export interface McqSubmissionInput {
+  kind: "mcq";
+  answers: Record<string, number>;
+}
+
+export interface RubricSubmissionInput {
+  kind: "rubric";
+  responses: Record<string, string>;
+}
+
+export interface VocabSubmissionInput {
+  kind: "vocab";
+  firstAttemptAnswers: Record<string, VocabAnswerInput>;
+  finalAnswers: Record<string, VocabAnswerInput>;
+}
+
+export interface TranslationSubmissionInput {
+  kind: "translation";
+  itemIds: string[];
+  allowUnlearnedPractice?: boolean;
+  firstAttemptAnswers: Record<string, string>;
+  finalAnswers: Record<string, string>;
+}
+
+export type ModuleSubmissionInput =
+  | McqSubmissionInput
+  | RubricSubmissionInput
+  | VocabSubmissionInput
+  | TranslationSubmissionInput;
+
 export interface SubmitOutcome {
   snapshot: UserProgressSnapshot;
+  score?: number;
   passed: boolean;
   xpEarned: number;
   newlyEarnedBadges: AchievementBadge[];

@@ -43,18 +43,30 @@ import {
 } from "./db.ts";
 import { isBrevoConfigured, sendPasswordResetEmailViaBrevo } from "./email.ts";
 import { getTopicById } from "../shared/curriculumManifest.ts";
-import { getStagesForModule } from "../shared/progression.ts";
+import {
+  evaluateTranslation,
+  evaluateVocabAnswer,
+  gradeModuleSubmission,
+  sanitizeTopicForClient,
+} from "../shared/grading.ts";
+import {
+  buildProgressMap,
+  getStagesForModule,
+  getUnlockBlockerMessage,
+  isGuestAllowedTopic,
+} from "../shared/progression.ts";
 import {
   CEFR_LEVELS,
   MODULE_ORDER,
   type CefrLevel,
   type LeaderboardPeriod,
   type LeaderboardScope,
-  type MissedItemInput,
   type ModuleStage,
+  type ModuleSubmissionInput,
   type ModuleType,
   type ProgressRecord,
   type TopicContent,
+  type VocabAnswerVariant,
   type VocabMode,
 } from "../shared/types.ts";
 
@@ -73,20 +85,15 @@ function isAdminEmail(email: string | null | undefined, env: WorkerEnv): boolean
 
 const app = new Hono<{ Bindings: WorkerEnv }>();
 
-interface UnitIdSets {
-  vocabIds: Set<string>;
-  translationIdsByTier: Map<ModuleStage, Set<string>>;
-}
+const unitCache = new Map<string, TopicContent>();
 
-const unitIdCache = new Map<string, UnitIdSets>();
-
-async function getUnitIdSets(
+async function fetchUnitContent(
   env: Env,
   requestUrl: string,
   level: CefrLevel,
   unitId: string
-): Promise<UnitIdSets | null> {
-  const cached = unitIdCache.get(unitId);
+): Promise<TopicContent | null> {
+  const cached = unitCache.get(unitId);
   if (cached) return cached;
   if (!env.ASSETS) return null;
 
@@ -95,19 +102,8 @@ async function getUnitIdSets(
     const res = await env.ASSETS.fetch(new Request(assetUrl.toString()));
     if (!res.ok) return null;
     const data = (await res.json()) as TopicContent;
-    const vocabIds = new Set((data.vocab ?? []).map((v) => v.id));
-    const translationIdsByTier = new Map<ModuleStage, Set<string>>();
-    for (const tr of data.translations ?? []) {
-      let set = translationIdsByTier.get(tr.tier);
-      if (!set) {
-        set = new Set<string>();
-        translationIdsByTier.set(tr.tier, set);
-      }
-      set.add(tr.id);
-    }
-    const sets: UnitIdSets = { vocabIds, translationIdsByTier };
-    unitIdCache.set(unitId, sets);
-    return sets;
+    unitCache.set(unitId, data);
+    return data;
   } catch {
     return null;
   }
@@ -572,6 +568,43 @@ app.post("/api/auth/reset-password", async (c) => {
   return c.json({ ok: true });
 });
 
+app.all("/curriculum/*", (c) => {
+  return c.json({ error: "Direct curriculum access is disabled." }, 403);
+});
+
+app.get("/api/curriculum/:level/:unitId", async (c) => {
+  const level = c.req.param("level").toUpperCase() as CefrLevel;
+  const unitId = c.req.param("unitId");
+  const topicMeta = getTopicById(unitId);
+
+  if (!CEFR_LEVELS.includes(level) || !topicMeta || topicMeta.level !== level) {
+    return c.json({ error: "Curriculum unit not found." }, 404);
+  }
+
+  const userId = await getAuthenticatedUserId(c.req.raw, c.env);
+  if (!userId) {
+    if (!isGuestAllowedTopic(level, unitId)) {
+      return c.json({ error: "Sign in to access this unit." }, 403);
+    }
+  } else {
+    const snapshot = await getUserSnapshot(c.env.DB, userId);
+    if (!snapshot) {
+      return c.json({ error: "Account not found." }, 401);
+    }
+    const blocker = getUnlockBlockerMessage(buildProgressMap(snapshot.progress), level, unitId);
+    if (blocker) {
+      return c.json({ error: blocker }, 403);
+    }
+  }
+
+  const content = await fetchUnitContent(c.env, c.req.url, level, unitId);
+  if (!content) {
+    return c.json({ error: "Failed to load curriculum unit." }, 404);
+  }
+
+  return c.json(sanitizeTopicForClient(content));
+});
+
 app.post("/api/progress/submit", async (c) => {
   const userId = await getAuthenticatedUserId(c.req.raw, c.env);
   if (!userId) {
@@ -583,69 +616,77 @@ app.post("/api/progress/submit", async (c) => {
     topicId?: string;
     moduleType?: string;
     tier?: string;
-    score?: number;
-    missedItems?: MissedItemInput[];
-    masteredVocabIds?: string[];
+    submission?: ModuleSubmissionInput;
   }>(c.req.raw);
   if (!parsed.ok) {
     return c.json({ error: "Invalid JSON payload." }, 400);
   }
   const body = parsed.data;
 
-  const topic = typeof body.topicId === "string" ? getTopicById(body.topicId) : undefined;
+  const topicMeta = typeof body.topicId === "string" ? getTopicById(body.topicId) : undefined;
   if (
     !body.level ||
     !CEFR_LEVELS.includes(body.level as CefrLevel) ||
-    !topic ||
-    topic.level !== body.level ||
+    !topicMeta ||
+    topicMeta.level !== body.level ||
     !body.moduleType ||
     !MODULE_ORDER.includes(body.moduleType as ModuleType) ||
-    !topic.modules.includes(body.moduleType as ModuleType) ||
+    !topicMeta.modules.includes(body.moduleType as ModuleType) ||
     !body.tier ||
     !getStagesForModule(body.moduleType as ModuleType).includes(body.tier as ModuleStage) ||
-    typeof body.score !== "number" ||
-    !Number.isFinite(body.score) ||
-    body.score < 0 ||
-    body.score > 100
+    !body.submission ||
+    typeof body.submission !== "object"
   ) {
     return c.json({ error: "Invalid submission payload." }, 400);
   }
 
-  let validatedVocabIds: string[] | undefined;
-  if (Array.isArray(body.masteredVocabIds)) {
-    const cleanIds = body.masteredVocabIds.filter(
-      (id): id is string => typeof id === "string" && id.trim().length > 0 && id.length <= 80
-    );
-    const idSets = await getUnitIdSets(c.env, c.req.url, body.level as CefrLevel, topic.id);
-    if (idSets && cleanIds.some((id) => !idSets.vocabIds.has(id))) {
-      return c.json({ error: "Invalid vocabulary ID for this unit." }, 400);
-    }
-    validatedVocabIds = cleanIds.slice(0, topic.vocabCount);
+  const content = await fetchUnitContent(c.env, c.req.url, body.level as CefrLevel, topicMeta.id);
+  if (!content) {
+    return c.json({ error: "Curriculum content unavailable on server." }, 500);
   }
 
-  const safeMissedItems: MissedItemInput[] = Array.isArray(body.missedItems)
-    ? body.missedItems
-        .filter(
-          (m): m is MissedItemInput =>
-            Boolean(m) &&
-            typeof m.itemKey === "string" &&
-            m.itemKey.length > 0 &&
-            m.itemKey.length <= 120 &&
-            typeof m.promptText === "string" &&
-            typeof m.expectedAnswer === "string"
-        )
-        .slice(0, 40)
-    : [];
+  const existingSnapshot = await getUserSnapshot(c.env.DB, userId);
+  if (!existingSnapshot) {
+    return c.json({ error: "User account not found." }, 404);
+  }
+
+  const existingQueue = existingSnapshot.queueStates.find(
+    (q) =>
+      q.unitId === topicMeta.id &&
+      q.moduleType === body.moduleType &&
+      q.stage === body.tier
+  );
+  const learnedVocabIds = new Set(
+    existingSnapshot.learnedVocab
+      .filter((v) => v.passiveLearned || v.activeLearned)
+      .map((v) => v.vocabId)
+  );
+
+  const graded = gradeModuleSubmission({
+    topic: content,
+    moduleType: body.moduleType as ModuleType,
+    tier: body.tier as ModuleStage,
+    submission: body.submission,
+    existingQueueMasteredIds: existingQueue?.masteredIds,
+    existingQueueFirstTryCount: existingQueue?.firstTryCorrectCount,
+    learnedVocabIds,
+  });
+
+  if (!graded.ok) {
+    return c.json({ error: graded.error }, 400);
+  }
 
   const outcome = await recordModuleSubmission(c.env.DB, {
     userId,
     level: body.level as CefrLevel,
-    topicId: topic.id,
+    topicId: topicMeta.id,
     moduleType: body.moduleType as ModuleType,
     tier: body.tier as ModuleStage,
-    score: body.score,
-    missedItems: safeMissedItems,
-    masteredVocabIds: validatedVocabIds,
+    score: graded.score,
+    missedItems: graded.missedItems,
+    masteredVocabIds: graded.masteredVocabIds,
+    verifiedTranslationIds: graded.verifiedTranslationIds,
+    existingSnapshot,
   });
 
   if (!outcome.ok) {
@@ -660,7 +701,7 @@ app.post("/api/vocab/master", async (c) => {
   if (!userId) return c.json({ error: "Authentication required." }, 401);
 
   const parsed = await parseJsonBody<{
-    vocabIds?: string[];
+    items?: Array<{ vocabId?: string; answer?: string; variant?: VocabAnswerVariant }>;
     unitId?: string;
     level?: string;
     mode?: string;
@@ -670,7 +711,9 @@ app.post("/api/vocab/master", async (c) => {
 
   const topic = typeof body.unitId === "string" ? getTopicById(body.unitId) : undefined;
   if (
-    !Array.isArray(body.vocabIds) ||
+    !Array.isArray(body.items) ||
+    body.items.length === 0 ||
+    body.items.length > 200 ||
     !topic ||
     !body.level ||
     !CEFR_LEVELS.includes(body.level as CefrLevel) ||
@@ -681,21 +724,30 @@ app.post("/api/vocab/master", async (c) => {
     return c.json({ error: "Invalid vocab mastery payload." }, 400);
   }
 
-  const cleanVocabIds = body.vocabIds.filter(
-    (id): id is string => typeof id === "string" && id.trim().length > 0 && id.length <= 80
-  );
-  if (cleanVocabIds.length !== body.vocabIds.length || cleanVocabIds.length > topic.vocabCount) {
-    return c.json({ error: "Invalid vocabIds list." }, 400);
+  const content = await fetchUnitContent(c.env, c.req.url, body.level as CefrLevel, topic.id);
+  if (!content) {
+    return c.json({ error: "Curriculum content unavailable on server." }, 500);
   }
 
-  const idSets = await getUnitIdSets(c.env, c.req.url, body.level as CefrLevel, topic.id);
-  if (idSets && cleanVocabIds.some((id) => !idSets.vocabIds.has(id))) {
-    return c.json({ error: "Vocab ID does not belong to this unit." }, 400);
+  const entryMap = new Map(content.vocab.map((v) => [v.id, v]));
+  const verifiedIds: string[] = [];
+  for (const item of body.items) {
+    if (!item || typeof item.vocabId !== "string" || typeof item.answer !== "string") {
+      return c.json({ error: "Invalid vocab answer item." }, 400);
+    }
+    const entry = entryMap.get(item.vocabId);
+    if (!entry) {
+      return c.json({ error: "Vocab ID does not belong to this unit." }, 400);
+    }
+    if (!evaluateVocabAnswer(entry, body.mode as VocabMode, item.answer, item.variant).isCorrect) {
+      return c.json({ error: "Vocab answer verification failed." }, 400);
+    }
+    verifiedIds.push(entry.id);
   }
 
   await recordVocabWordMastery(c.env.DB, {
     userId,
-    vocabIds: cleanVocabIds,
+    vocabIds: verifiedIds,
     unitId: topic.id,
     level: body.level as CefrLevel,
     mode: body.mode as VocabMode,
@@ -717,6 +769,7 @@ app.post("/api/queue/save", async (c) => {
     totalCount?: number;
     firstTryCorrectCount?: number;
     attemptsCount?: number;
+    verifiedTranslation?: { itemId?: string; answer?: string };
   }>(c.req.raw);
   if (!parsed.ok) return c.json({ error: "Invalid JSON payload." }, 400);
   const body = parsed.data;
@@ -734,6 +787,11 @@ app.post("/api/queue/save", async (c) => {
     return c.json({ error: "Invalid queue state payload." }, 400);
   }
 
+  const content = await fetchUnitContent(c.env, c.req.url, topic.level, topic.id);
+  if (!content) {
+    return c.json({ error: "Curriculum content unavailable on server." }, 500);
+  }
+
   const cleanMasteredIds = body.masteredIds.filter(
     (id): id is string => typeof id === "string" && id.trim().length > 0 && id.length <= 80
   );
@@ -741,16 +799,32 @@ app.post("/api/queue/save", async (c) => {
     return c.json({ error: "Invalid masteredIds list." }, 400);
   }
 
-  const idSets = await getUnitIdSets(c.env, c.req.url, topic.level, topic.id);
-  if (idSets) {
-    if (body.moduleType === "vocab" && cleanMasteredIds.some((id) => !idSets.vocabIds.has(id))) {
+  if (body.moduleType === "vocab") {
+    const validVocabIds = new Set(content.vocab.map((v) => v.id));
+    if (cleanMasteredIds.some((id) => !validVocabIds.has(id))) {
       return c.json({ error: "Invalid vocab ID in queue state." }, 400);
     }
-    if (body.moduleType === "translation") {
-      const validTr = idSets.translationIdsByTier.get(body.stage as ModuleStage);
-      if (!validTr || cleanMasteredIds.some((id) => !validTr.has(id))) {
-        return c.json({ error: "Invalid translation ID in queue state." }, 400);
-      }
+  } else if (body.moduleType === "translation") {
+    const validTr = new Map(
+      content.translations.filter((t) => t.tier === body.stage).map((t) => [t.id, t])
+    );
+    if (cleanMasteredIds.some((id) => !validTr.has(id))) {
+      return c.json({ error: "Invalid translation ID in queue state." }, 400);
+    }
+  }
+
+  let verifiedTranslationIds: string[] | undefined;
+  if (
+    body.moduleType === "translation" &&
+    body.verifiedTranslation &&
+    typeof body.verifiedTranslation.itemId === "string" &&
+    typeof body.verifiedTranslation.answer === "string"
+  ) {
+    const trItem = content.translations.find(
+      (t) => t.id === body.verifiedTranslation?.itemId && t.tier === body.stage
+    );
+    if (trItem && evaluateTranslation(body.verifiedTranslation.answer, trItem).isCorrect) {
+      verifiedTranslationIds = [trItem.id];
     }
   }
 
@@ -763,6 +837,7 @@ app.post("/api/queue/save", async (c) => {
     totalCount: typeof body.totalCount === "number" ? body.totalCount : cleanMasteredIds.length,
     firstTryCorrectCount: typeof body.firstTryCorrectCount === "number" ? body.firstTryCorrectCount : 0,
     attemptsCount: typeof body.attemptsCount === "number" ? body.attemptsCount : 0,
+    verifiedTranslationIds,
   });
 
   const snapshot = await getUserSnapshot(c.env.DB, userId);

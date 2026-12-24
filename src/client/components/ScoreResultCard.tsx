@@ -15,6 +15,7 @@ interface ScoreResultCardProps {
   onContinueNext: () => void;
   onBackToTopic: () => void;
   submitError?: string | null;
+  loading?: boolean;
 }
 
 export function ScoreResultCard({
@@ -29,9 +30,10 @@ export function ScoreResultCard({
   onContinueNext,
   onBackToTopic,
   submitError,
+  loading = false,
 }: ScoreResultCardProps) {
   useEffect(() => {
-    if (!passed) return;
+    if (loading || !passed) return;
     const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     if (reduced) return;
     confetti({
@@ -39,7 +41,33 @@ export function ScoreResultCard({
       spread: 60,
       origin: { y: 0.65 },
     });
-  }, [passed]);
+  }, [loading, passed]);
+
+  if (loading) {
+    return (
+      <div
+        aria-live="polite"
+        className="rounded-lg border border-border bg-card p-4 transition"
+      >
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex items-start gap-3">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-muted text-accent-bar">
+              <Sparkles className="h-5 w-5 animate-pulse" aria-hidden="true" />
+            </div>
+            <div>
+              <h3 className="font-heading text-base font-semibold text-foreground">{title}</h3>
+              <p className="mt-0.5 text-xs text-muted-foreground">
+                Grading answers & claiming XP reward...
+              </p>
+            </div>
+          </div>
+          <div className="flex items-center gap-2 self-start rounded-md border border-border bg-muted px-3 py-1.5 sm:self-auto">
+            <span className="font-mono text-xs font-medium text-muted-foreground">Saving...</span>
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div

@@ -5,7 +5,7 @@ import {
   computeUnlockedBadgeIds,
   getStagesForModule,
   getUnlockBlockerMessage,
-  isFirstConceptOfAnyLevel,
+  isGuestAllowedTopic,
   isMasteryQueueModule,
   XP_PER_TRANSLATION,
   XP_PER_VOCAB,
@@ -686,6 +686,7 @@ export async function saveUnitQueueState(
     totalCount: number;
     firstTryCorrectCount: number;
     attemptsCount: number;
+    verifiedTranslationIds?: string[];
   }
 ): Promise<void> {
   const safeMasteredIds = Array.from(
@@ -720,10 +721,14 @@ export async function saveUnitQueueState(
     )
     .run();
 
-  if (params.moduleType === "translation" && safeMasteredIds.length > 0) {
+  if (
+    params.moduleType === "translation" &&
+    Array.isArray(params.verifiedTranslationIds) &&
+    params.verifiedTranslationIds.length > 0
+  ) {
     await recordTranslationMastery(db, {
       userId: params.userId,
-      sentenceIds: safeMasteredIds,
+      sentenceIds: params.verifiedTranslationIds,
       unitId: params.unitId,
       tier: params.stage,
     });
@@ -741,6 +746,8 @@ export async function recordModuleSubmission(
     score: number;
     missedItems: MissedItemInput[];
     masteredVocabIds?: string[];
+    verifiedTranslationIds?: string[];
+    existingSnapshot?: UserProgressSnapshot;
   }
 ): Promise<{ ok: true; data: SubmitOutcome } | { ok: false; status: number; error: string }> {
   const topic = getTopicById(params.topicId);
@@ -751,7 +758,7 @@ export async function recordModuleSubmission(
     return { ok: false, status: 400, error: "Invalid score." };
   }
 
-  const existing = await getUserSnapshot(db, params.userId);
+  const existing = params.existingSnapshot ?? (await getUserSnapshot(db, params.userId));
   if (!existing) {
     return { ok: false, status: 404, error: "User account not found." };
   }
@@ -834,51 +841,152 @@ export async function recordModuleSubmission(
     );
   }
 
-  await db.batch(statements);
-
-  if (xpEarned > 0) {
-    await awardUserXp(db, params.userId, xpEarned);
-  }
-
+  // Inline vocab mastery + queue reset into the same batch
   if (
     params.moduleType === "vocab" &&
     (params.tier === "passive" || params.tier === "active") &&
     Array.isArray(params.masteredVocabIds) &&
     params.masteredVocabIds.length > 0
   ) {
-    const vocabXp = await recordVocabWordMastery(db, {
-      userId: params.userId,
-      vocabIds: params.masteredVocabIds,
-      unitId: params.topicId,
-      level: params.level,
-      mode: params.tier,
-    });
-    xpEarned += vocabXp;
+    const uniqueVocab = Array.from(new Set(params.masteredVocabIds)).slice(0, topic.vocabCount);
+    const existingLearnedMap = new Map(existing.learnedVocab.map((v) => [v.vocabId, v]));
+    const isPassive = params.tier === "passive" ? 1 : 0;
+    const isActive = params.tier === "active" ? 1 : 0;
+
+    let newVocabCount = 0;
+    for (const vocabId of uniqueVocab) {
+      const prev = existingLearnedMap.get(vocabId);
+      const alreadyEarnedWord = Boolean(prev?.passiveLearned || prev?.activeLearned);
+      if (!alreadyEarnedWord) {
+        newVocabCount += 1;
+      }
+      const needsModeUpdate =
+        !prev ||
+        (params.tier === "passive" && !prev.passiveLearned) ||
+        (params.tier === "active" && !prev.activeLearned);
+      if (needsModeUpdate) {
+        statements.push(
+          db
+            .prepare(
+              `INSERT INTO learned_vocab (user_id, vocab_id, unit_id, level, passive_learned, active_learned, updated_at)
+               VALUES (?, ?, ?, ?, ?, ?, strftime('%Y-%m-%dT%H:%M:%fZ', 'now'))
+               ON CONFLICT (user_id, vocab_id) DO UPDATE SET
+                 passive_learned = MAX(learned_vocab.passive_learned, excluded.passive_learned),
+                 active_learned = MAX(learned_vocab.active_learned, excluded.active_learned),
+                 updated_at = strftime('%Y-%m-%dT%H:%M:%fZ', 'now')`
+            )
+            .bind(params.userId, vocabId, params.topicId, params.level, isPassive, isActive)
+        );
+      }
+    }
+    xpEarned += newVocabCount * XP_PER_VOCAB;
   }
 
-  const updated = await getUserSnapshot(db, params.userId);
-  if (!updated) {
-    return { ok: false, status: 500, error: "Failed to load updated progress." };
-  }
-
-  const alreadyEarned = new Set(
-    updated.achievements.filter((a) => a.unlockedAt).map((a) => a.id)
-  );
-  const computedBadges = computeUnlockedBadgeIds(updated.user, updated.progress);
-  const newBadgeIds = computedBadges.filter((id) => !alreadyEarned.has(id));
-
-  if (newBadgeIds.length > 0) {
-    await db.batch(
-      newBadgeIds.map((badgeId) =>
+  // Inline translation mastery into the same batch
+  if (
+    params.moduleType === "translation" &&
+    Array.isArray(params.verifiedTranslationIds) &&
+    params.verifiedTranslationIds.length > 0
+  ) {
+    const uniqueTr = Array.from(new Set(params.verifiedTranslationIds)).slice(0, 250);
+    const existingTrSet = await getExistingIdSet(
+      db,
+      `SELECT sentence_id AS id_val FROM mastered_translations WHERE user_id = ? AND sentence_id IN`,
+      params.userId,
+      uniqueTr
+    );
+    const newTr = uniqueTr.filter((id) => !existingTrSet.has(id));
+    for (const sentenceId of newTr) {
+      statements.push(
         db
-          .prepare(`INSERT OR IGNORE INTO achievements (user_id, badge_id) VALUES (?, ?)`)
-          .bind(params.userId, badgeId)
-      )
+          .prepare(
+            `INSERT OR IGNORE INTO mastered_translations (user_id, sentence_id, unit_id, tier)
+             VALUES (?, ?, ?, ?)`
+          )
+          .bind(params.userId, sentenceId, params.topicId, params.tier)
+      );
+    }
+    xpEarned += newTr.length * XP_PER_TRANSLATION;
+  }
+
+  // Reset queue checkpoint on completion so the next practice run starts fresh
+  if (isMasteryQueueModule(params.moduleType)) {
+    statements.push(
+      db
+        .prepare(
+          `DELETE FROM unit_queue_state
+           WHERE user_id = ? AND unit_id = ? AND module_type = ? AND stage = ?`
+        )
+        .bind(params.userId, params.topicId, params.moduleType, params.tier)
     );
   }
 
-  const finalSnapshot =
-    newBadgeIds.length > 0 ? (await getUserSnapshot(db, params.userId)) ?? updated : updated;
+  // Compute newly earned badges in-memory before final snapshot read
+  const today = getUtcDateString();
+  const yesterday = getPreviousUtcDateString();
+  let projectedStreak = existing.user.streakCount;
+  if (xpEarned > 0) {
+    if (existing.user.lastActiveDate === today) {
+      projectedStreak = Math.max(1, projectedStreak);
+    } else if (existing.user.lastActiveDate === yesterday) {
+      projectedStreak += 1;
+    } else {
+      projectedStreak = 1;
+    }
+  }
+  const projectedUser: UserProfile = {
+    ...existing.user,
+    xp: existing.user.xp + xpEarned,
+    streakCount: projectedStreak,
+    longestStreak: Math.max(existing.user.longestStreak, projectedStreak),
+    dailyXpEarned:
+      (existing.user.lastActiveDate === today ? existing.user.dailyXpEarned : 0) + xpEarned,
+  };
+  const updatedRec: ProgressRecord = {
+    level: params.level,
+    topicId: params.topicId,
+    moduleType: params.moduleType,
+    tier: params.tier,
+    bestScore: Math.max(existingRec?.bestScore ?? 0, clampedScore),
+    passed: Boolean(existingRec?.passed || passed),
+    attempts: (existingRec?.attempts ?? 0) + 1,
+    updatedAt: new Date().toISOString(),
+  };
+  const projectedProgress = existingRec
+    ? existing.progress.map((p) =>
+        p.level === params.level &&
+        p.topicId === params.topicId &&
+        p.moduleType === params.moduleType &&
+        p.tier === params.tier
+          ? updatedRec
+          : p
+      )
+    : [...existing.progress, updatedRec];
+
+  const alreadyEarned = new Set(
+    existing.achievements.filter((a) => a.unlockedAt).map((a) => a.id)
+  );
+  const newBadgeIds = computeUnlockedBadgeIds(projectedUser, projectedProgress).filter(
+    (id) => !alreadyEarned.has(id)
+  );
+  for (const badgeId of newBadgeIds) {
+    statements.push(
+      db
+        .prepare(`INSERT OR IGNORE INTO achievements (user_id, badge_id) VALUES (?, ?)`)
+        .bind(params.userId, badgeId)
+    );
+  }
+
+  await db.batch(statements);
+
+  if (xpEarned > 0) {
+    await awardUserXp(db, params.userId, xpEarned);
+  }
+
+  const finalSnapshot = await getUserSnapshot(db, params.userId);
+  if (!finalSnapshot) {
+    return { ok: false, status: 500, error: "Failed to load updated progress." };
+  }
 
   const newlyEarnedBadges = finalSnapshot.achievements.filter((a) => newBadgeIds.includes(a.id));
 
@@ -886,6 +994,7 @@ export async function recordModuleSubmission(
     ok: true,
     data: {
       snapshot: finalSnapshot,
+      score: clampedScore,
       passed,
       xpEarned,
       newlyEarnedBadges,
@@ -923,7 +1032,7 @@ export async function importGuestTopicOneProgress(
   for (const r of guestRecords.slice(0, 20)) {
     if (
       !r ||
-      !isFirstConceptOfAnyLevel(r.topicId) ||
+      !isGuestAllowedTopic(r.level, r.topicId) ||
       typeof r.bestScore !== "number" ||
       !Number.isFinite(r.bestScore) ||
       r.bestScore < 0 ||

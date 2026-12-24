@@ -3,7 +3,7 @@ import { BookOpen, CheckCircle2, XCircle } from "lucide-react";
 import {
   PASS_THRESHOLD,
   type DifficultyTier,
-  type MissedItemInput,
+  type ModuleSubmissionInput,
   type TopicContent,
 } from "../../shared/types.ts";
 import { ExplanationToggle } from "./ExplanationToggle.tsx";
@@ -13,7 +13,7 @@ interface ReadingRunnerProps {
   topic: TopicContent;
   tier: DifficultyTier;
   onBack: () => void;
-  onComplete: (score: number, missedItems: MissedItemInput[]) => Promise<void>;
+  onComplete: (submission: ModuleSubmissionInput) => Promise<void>;
 }
 
 export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunnerProps) {
@@ -35,25 +35,9 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
   }, [activeIdx]);
 
   const handleSubmit = useCallback(async () => {
-    let correct = 0;
-    const missed: MissedItemInput[] = [];
-    for (const t of tasks) {
-      for (const q of t.questions) {
-        if (selected[q.id] === q.correctIndex) {
-          correct += 1;
-        } else {
-          missed.push({
-            itemKey: `${topic.id}:reading:${tier}:${q.id}`,
-            promptText: q.prompt,
-            expectedAnswer: q.options[q.correctIndex] ?? "",
-          });
-        }
-      }
-    }
     setSubmitted(true);
-    const score = Math.round((correct / Math.max(1, allQuestions.length)) * 100);
-    await onComplete(score, missed);
-  }, [allQuestions.length, onComplete, selected, tasks, tier, topic.id]);
+    await onComplete({ kind: "mcq", answers: selected });
+  }, [onComplete, selected]);
 
   useEffect(() => {
     if (!activeTask) return;

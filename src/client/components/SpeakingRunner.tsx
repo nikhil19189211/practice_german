@@ -11,7 +11,7 @@ import { evaluateSpeaking, type RubricEvaluation } from "../../shared/grading.ts
 import {
   PASS_THRESHOLD,
   type DifficultyTier,
-  type MissedItemInput,
+  type ModuleSubmissionInput,
   type TopicContent,
 } from "../../shared/types.ts";
 import {
@@ -28,7 +28,7 @@ interface SpeakingRunnerProps {
   topic: TopicContent;
   tier: DifficultyTier;
   onBack: () => void;
-  onComplete: (score: number, missedItems: MissedItemInput[]) => Promise<void>;
+  onComplete: (submission: ModuleSubmissionInput) => Promise<void>;
 }
 
 export function SpeakingRunner({
@@ -170,27 +170,17 @@ export function SpeakingRunner({
   const handleEvaluate = async () => {
     if (isRecording) stopSpeaking();
     const evalMap: Record<string, RubricEvaluation> = {};
-    const missed: MissedItemInput[] = [];
-    let scoreSum = 0;
+    const responses: Record<string, string> = {};
 
     for (const t of tasks) {
       const textForTask =
         t.id === task.id ? combinedText : (transcripts[t.id] ?? "").trim();
-      const res = evaluateSpeaking(textForTask, t);
-      evalMap[t.id] = res;
-      scoreSum += res.score;
-      if (res.score < PASS_THRESHOLD) {
-        missed.push({
-          itemKey: `${topic.id}:speaking:${tier}:${t.id}`,
-          promptText: `${t.formatLabel}: ${t.scenarioEn}`,
-          expectedAnswer: t.modelTranscriptDe,
-        });
-      }
+      responses[t.id] = textForTask;
+      evalMap[t.id] = evaluateSpeaking(textForTask, t);
     }
 
     setResults(evalMap);
-    const avgScore = Math.round(scoreSum / Math.max(1, tasks.length));
-    await onComplete(avgScore, missed);
+    await onComplete({ kind: "rubric", responses });
   };
 
   const activeResult = results?.[task.id] ?? null;

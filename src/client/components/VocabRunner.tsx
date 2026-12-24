@@ -11,9 +11,11 @@ import {
 import { evaluateActiveVocab } from "../../shared/grading.ts";
 import { shuffleArray } from "../../shared/progression.ts";
 import type {
-  MissedItemInput,
+  ModuleSubmissionInput,
   TopicContent,
   UnitQueueState,
+  VocabAnswerInput,
+  VocabAnswerVariant,
   VocabEntry,
   VocabMode,
 } from "../../shared/types.ts";
@@ -32,13 +34,9 @@ interface VocabRunnerProps {
     totalCount: number;
     firstTryCorrectCount: number;
     attemptsCount: number;
-    newlyMasteredId?: string;
+    newlyMasteredVocab?: { vocabId: string; answer: string; variant?: VocabAnswerVariant };
   }) => Promise<void>;
-  onComplete: (
-    score: number,
-    missedItems: MissedItemInput[],
-    masteredVocabIds: string[]
-  ) => Promise<void>;
+  onComplete: (submission: ModuleSubmissionInput) => Promise<void>;
 }
 
 interface PassiveQuestion {
@@ -46,6 +44,7 @@ interface PassiveQuestion {
   hint?: string;
   options: string[];
   correctOption: string;
+  variant: VocabAnswerVariant;
   speakText: string;
 }
 
@@ -82,6 +81,7 @@ function buildPassiveQuestion(
       hint: entry.plural ? `Plural: ${entry.plural}` : "Nomen",
       options: ["der", "die", "das"],
       correctOption: entry.article,
+      variant: "article",
       speakText: formatDe(entry),
     };
   }
@@ -100,6 +100,7 @@ function buildPassiveQuestion(
     hint: entry.partOfSpeech,
     options,
     correctOption: deToEn ? entry.english : formatDe(entry),
+    variant: deToEn ? "en" : "de",
     speakText: formatDe(entry),
   };
 }
@@ -144,6 +145,11 @@ export function VocabRunner({
 
   const [selectedOption, setSelectedOption] = useState<string>("");
   const [typedInput, setTypedInput] = useState<string>("");
+  const [firstAttemptAnswers, setFirstAttemptAnswers] = useState<Record<string, VocabAnswerInput>>(
+    {}
+  );
+  const [finalAnswers, setFinalAnswers] = useState<Record<string, VocabAnswerInput>>({});
+  const [lastSubmittedAnswer, setLastSubmittedAnswer] = useState<VocabAnswerInput | null>(null);
   const [roundIdx, setRoundIdx] = useState<number>(0);
   const [feedback, setFeedback] = useState<{
     isCorrect: boolean;
@@ -172,6 +178,12 @@ export function VocabRunner({
     if (mode === "passive" && passiveQ) {
       if (!selectedOption) return;
       const isCorrect = selectedOption === passiveQ.correctOption;
+      const answerRec: VocabAnswerInput = { answer: selectedOption, variant: passiveQ.variant };
+      setFirstAttemptAnswers((prev) => (prev[currentEntry.id] ? prev : { ...prev, [currentEntry.id]: answerRec }));
+      if (isCorrect) {
+        setFinalAnswers((prev) => ({ ...prev, [currentEntry.id]: answerRec }));
+      }
+      setLastSubmittedAnswer(answerRec);
       const formatDe = currentEntry.article
         ? `${currentEntry.article} ${currentEntry.word}`
         : currentEntry.word;
@@ -193,6 +205,12 @@ export function VocabRunner({
 
     if (!typedInput.trim()) return;
     const evalRes = evaluateActiveVocab(typedInput, currentEntry);
+    const activeRec: VocabAnswerInput = { answer: typedInput };
+    setFirstAttemptAnswers((prev) => (prev[currentEntry.id] ? prev : { ...prev, [currentEntry.id]: activeRec }));
+    if (evalRes.isCorrect) {
+      setFinalAnswers((prev) => ({ ...prev, [currentEntry.id]: activeRec }));
+    }
+    setLastSubmittedAnswer(activeRec);
     setAttemptsCount((a) => a + 1);
     if (!evalRes.isCorrect) {
       setFirstTryWrongIds((prev) => new Set(prev).add(currentEntry.id));
@@ -230,35 +248,19 @@ export function VocabRunner({
     setSelectedOption("");
     setTypedInput("");
     setFeedback(null);
+    const masteredVocab =
+      feedback.isCorrect && lastSubmittedAnswer
+        ? { vocabId: currentEntry.id, answer: lastSubmittedAnswer.answer, variant: lastSubmittedAnswer.variant }
+        : undefined;
+    setLastSubmittedAnswer(null);
     setRoundIdx((r) => r + 1);
 
     if (nextQueue.length === 0) {
-      const missed: MissedItemInput[] = Array.from(firstTryWrongIds).map((id) => {
-        const item = entryMap.get(id)?.entry;
-        const expected = item
-          ? item.article
-            ? `${item.article} ${item.word}`
-            : item.word
-          : id;
-        return {
-          itemKey: `${topic.id}:vocab:${mode}:${id}`,
-          promptText: item ? `${item.english} (${mode})` : id,
-          expectedAnswer: expected,
-        };
+      await onComplete({
+        kind: "vocab",
+        firstAttemptAnswers,
+        finalAnswers,
       });
-      const accuracy = Math.round(
-        (firstTryCorrectCount / Math.max(1, allEntries.length)) * 100
-      );
-      if (onSaveProgress) {
-        await onSaveProgress({
-          masteredIds: nextLearned,
-          totalCount: allEntries.length,
-          firstTryCorrectCount,
-          attemptsCount,
-          newlyMasteredId: feedback.isCorrect ? currentEntry.id : undefined,
-        });
-      }
-      await onComplete(accuracy, missed, nextLearned);
       return;
     }
 
@@ -268,23 +270,22 @@ export function VocabRunner({
         totalCount: allEntries.length,
         firstTryCorrectCount,
         attemptsCount,
-        newlyMasteredId: feedback.isCorrect ? currentEntry.id : undefined,
+        newlyMasteredVocab: masteredVocab,
       });
     }
   }, [
     allEntries.length,
     attemptsCount,
     currentEntry,
-    entryMap,
     feedback,
+    finalAnswers,
+    firstAttemptAnswers,
     firstTryCorrectCount,
-    firstTryWrongIds,
+    lastSubmittedAnswer,
     learnedIds,
-    mode,
     onComplete,
     onSaveProgress,
     queue,
-    topic.id,
   ]);
 
   useEffect(() => {

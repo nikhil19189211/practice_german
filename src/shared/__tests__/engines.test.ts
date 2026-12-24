@@ -5,6 +5,8 @@ import {
   evaluateSpeaking,
   evaluateTranslation,
   evaluateWriting,
+  gradeModuleSubmission,
+  sanitizeTopicForClient,
 } from "../grading.ts";
 import {
   buildProgressMap,
@@ -25,6 +27,7 @@ import {
   PASS_THRESHOLD,
   type ProgressRecord,
   type SpeakingTask,
+  type TopicContent,
   type TranslationItem,
   type WritingTask,
 } from "../types.ts";
@@ -393,5 +396,123 @@ describe("German Grading & Rubric Engine", () => {
     expect(isGuestAllowedTopic("A1", "a1-01")).toBe(false);
     expect(isGuestAllowedTopic("A2", "a2-c1")).toBe(false);
     expect(isGuestAllowedTopic("C2", "c2-c1")).toBe(false);
+  });
+
+  it("redacts exam answers for client and grades submissions server-side", () => {
+    const sampleUnit: TopicContent = {
+      id: "a1-01",
+      level: "A1",
+      kind: "topic",
+      order: 9,
+      titleDe: "Test",
+      titleEn: "Test",
+      description: "Test",
+      goetheFocus: "Test",
+      vocab: [
+        {
+          id: "v1",
+          article: "der",
+          word: "Tisch",
+          plural: "Tische",
+          partOfSpeech: "Nomen",
+          english: "table",
+          exampleDe: "Der Tisch ist groß.",
+          exampleEn: "The table is big.",
+        },
+      ],
+      translations: [
+        {
+          id: "tr1",
+          tier: "easy",
+          english: "The table.",
+          acceptedAnswers: ["Der Tisch"],
+          grammarHint: "der",
+          keyGrammarPoint: "Article",
+        },
+      ],
+      reading: {
+        easy: [
+          {
+            id: "r1",
+            tier: "easy",
+            formatLabel: "Teil 1",
+            title: "Kurztext",
+            passage: "Der Tisch ist neu.",
+            questions: [
+              {
+                id: "rq1",
+                prompt: "Was ist neu?",
+                options: ["Der Stuhl", "Der Tisch"],
+                correctIndex: 1,
+                evidenceQuote: "Der Tisch ist neu.",
+                explanation: "Line 1.",
+              },
+            ],
+          },
+        ],
+        intermediate: [],
+        hard: [],
+      },
+      writing: {
+        easy: [
+          {
+            id: "w1",
+            tier: "easy",
+            formatLabel: "E-Mail",
+            scenarioEn: "Write note",
+            promptDe: "Schreiben Sie kurz.",
+            requiredPoints: [{ id: "p1", labelEn: "Table", keywordsDe: ["Tisch"] }],
+            minWords: 5,
+            maxWords: 20,
+            targetConnectors: ["und"],
+            modelAnswerDe: "Der Tisch ist gut und neu.",
+          },
+        ],
+        intermediate: [],
+        hard: [],
+      },
+    };
+
+    const sanitized = sanitizeTopicForClient(sampleUnit);
+    expect(sanitized.reading?.easy[0].questions[0].correctIndex).toBe(-1);
+    expect(sanitized.reading?.easy[0].questions[0].explanation).toBe("");
+    expect(sanitized.writing?.easy[0].modelAnswerDe).toBe("");
+
+    const mcqOk = gradeModuleSubmission({
+      topic: sampleUnit,
+      moduleType: "reading",
+      tier: "easy",
+      submission: { kind: "mcq", answers: { rq1: 1 } },
+    });
+    expect(mcqOk).toEqual({ ok: true, score: 100, missedItems: [] });
+
+    const vocabFail = gradeModuleSubmission({
+      topic: sampleUnit,
+      moduleType: "vocab",
+      tier: "active",
+      submission: {
+        kind: "vocab",
+        firstAttemptAnswers: { v1: { answer: "falsch" } },
+        finalAnswers: { v1: { answer: "falsch" } },
+      },
+    });
+    expect(vocabFail.ok).toBe(false);
+
+    const trPartialMiss = gradeModuleSubmission({
+      topic: sampleUnit,
+      moduleType: "translation",
+      tier: "easy",
+      submission: {
+        kind: "translation",
+        itemIds: ["tr1"],
+        firstAttemptAnswers: { tr1: "Das Tisch" },
+        finalAnswers: { tr1: "Der Tisch" },
+      },
+    });
+    expect(trPartialMiss.ok).toBe(true);
+    if (trPartialMiss.ok) {
+      expect(trPartialMiss.score).toBe(0);
+      expect(trPartialMiss.missedItems).toHaveLength(1);
+    }
   });
 });
