@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  computeGermanWordDiff,
   evaluateActiveVocab,
   evaluateClozeWord,
   evaluateSpeaking,
@@ -514,5 +515,23 @@ describe("German Grading & Rubric Engine", () => {
       expect(trPartialMiss.score).toBe(0);
       expect(trPartialMiss.missedItems).toHaveLength(1);
     }
+  });
+
+  it("computes word-level diff highlighting capitalization, umlaut near-misses, wrong, and missing words", () => {
+    const nearDiff = computeGermanWordDiff("ich heisse anna", "Ich heiße Anna.");
+    expect(nearDiff).toEqual([
+      { kind: "near", userText: "ich", expectedText: "Ich", reason: "capitalization" },
+      { kind: "near", userText: "heisse", expectedText: "heiße", reason: "umlaut" },
+      { kind: "near", userText: "anna", expectedText: "Anna", reason: "capitalization" },
+    ]);
+
+    const mixedDiff = computeGermanWordDiff("Ich bin heute müde", "Ich bin sehr müde.");
+    expect(mixedDiff).toEqual([
+      { kind: "match", text: "Ich" },
+      { kind: "match", text: "bin" },
+      { kind: "wrong", text: "heute" },
+      { kind: "missing", text: "sehr" },
+      { kind: "match", text: "müde" },
+    ]);
   });
 });

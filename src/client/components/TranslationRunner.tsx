@@ -6,7 +6,11 @@ import {
   Volume2,
   XCircle,
 } from "lucide-react";
-import { evaluateTranslation, type TranslationEvaluation } from "../../shared/grading.ts";
+import {
+  computeGermanWordDiff,
+  evaluateTranslation,
+  type TranslationEvaluation,
+} from "../../shared/grading.ts";
 import { shuffleArray } from "../../shared/progression.ts";
 import type {
   DifficultyTier,
@@ -124,6 +128,16 @@ export function TranslationRunner({
   const currentId = queue[0];
   const currentItem = currentId ? itemMap.get(currentId) : undefined;
 
+  const wordDiff = useMemo(
+    () => (evaluation ? computeGermanWordDiff(input, evaluation.matchedAnswer) : []),
+    [evaluation, input]
+  );
+
+  const otherAcceptedAnswers = useMemo(() => {
+    if (!evaluation?.isCorrect || !currentItem) return [];
+    return currentItem.acceptedAnswers.filter((ans) => ans !== evaluation.matchedAnswer);
+  }, [currentItem, evaluation]);
+
   const handleCheck = useCallback(() => {
     if (!currentItem || evaluation || !input.trim()) return;
     const res = evaluateTranslation(input, currentItem);
@@ -218,6 +232,7 @@ export function TranslationRunner({
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.isComposing || e.keyCode === 229) return;
       if (e.ctrlKey || e.metaKey) return;
       const target = e.target as HTMLElement | null;
       const isTyping =
@@ -376,6 +391,7 @@ export function TranslationRunner({
             <GermanSentenceInput
               resetKey={`${currentItem.id}-${roundIdx}`}
               textareaRef={sentenceInputRef}
+              describedById="translation-verdict"
               target={currentItem.acceptedAnswers[0] ?? ""}
               value={input}
               readOnly={Boolean(evaluation)}
@@ -391,14 +407,138 @@ export function TranslationRunner({
             />
           </div>
 
-          {hintShown && (
+          {hintShown && !evaluation && (
             <p className="mt-2.5 rounded-md border border-amber-400/40 bg-warning-soft px-2.5 py-1.5 text-xs text-on-warning-soft">
               <strong>Hint:</strong> {currentItem.grammarHint}
             </p>
           )}
 
-          {/* Action bar placed above feedback so primary button stays stationary */}
-          <div className="mt-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+          {evaluation && (
+            <div
+              id="translation-verdict"
+              aria-live="polite"
+              className={`mt-3 rounded-md border p-3 ${
+                evaluation.isCorrect
+                  ? "border-accent/50 bg-accent-soft text-on-accent-soft"
+                  : "border-destructive/50 bg-destructive-soft text-on-destructive-soft"
+              }`}
+            >
+              <div className="flex items-start justify-between gap-2.5">
+                <div className="flex min-w-0 items-start gap-2">
+                  {evaluation.isCorrect ? (
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-bar" aria-hidden="true" />
+                  ) : (
+                    <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
+                  )}
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      <span className="text-xs font-bold sm:text-sm">
+                        {evaluation.isCorrect ? "Right!" : "Wrong"}
+                      </span>
+                      {!evaluation.isCorrect && (
+                        <span className="rounded border border-current/25 bg-card px-1.5 py-0.5 font-mono text-[10px] font-semibold">
+                          {evaluation.issueType === "capitalization"
+                            ? "Capitalization"
+                            : evaluation.issueType === "umlaut"
+                              ? "Umlaut / ß"
+                              : "Check Wording"}
+                        </span>
+                      )}
+                    </div>
+                    <p className="mt-0.5 text-xs font-medium text-foreground sm:text-sm">
+                      {evaluation.matchedAnswer}
+                    </p>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => speakGermanText(evaluation.matchedAnswer)}
+                  className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
+                >
+                  <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Hear</span>
+                  <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
+                    L
+                  </kbd>
+                </button>
+              </div>
+
+              {!evaluation.isCorrect && wordDiff.length > 0 && (
+                <div className="mt-2.5 rounded border border-border bg-card p-2">
+                  <div className="mb-1 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">
+                    Word Comparison
+                  </div>
+                  <div className="flex flex-wrap items-center gap-1 font-sans text-xs">
+                    {wordDiff.map((part, idx) => {
+                      if (part.kind === "match") {
+                        return (
+                          <span
+                            key={idx}
+                            className="rounded border border-accent/30 bg-accent-soft px-1.5 py-0.5 font-medium text-on-accent-soft"
+                          >
+                            {part.text}
+                          </span>
+                        );
+                      }
+                      if (part.kind === "near") {
+                        return (
+                          <span
+                            key={idx}
+                            className="rounded border border-amber-400/60 bg-warning-soft px-1.5 py-0.5 font-medium text-on-warning-soft"
+                          >
+                            <span className="line-through opacity-75">{part.userText}</span>
+                            {" → "}
+                            <span className="font-semibold">{part.expectedText}</span>
+                          </span>
+                        );
+                      }
+                      if (part.kind === "wrong") {
+                        return (
+                          <del
+                            key={idx}
+                            className="rounded border border-destructive/40 bg-destructive-soft px-1.5 py-0.5 text-on-destructive-soft"
+                          >
+                            {part.text}
+                          </del>
+                        );
+                      }
+                      return (
+                        <span
+                          key={idx}
+                          className="rounded border border-dashed border-border bg-muted px-1.5 py-0.5 font-medium text-foreground"
+                        >
+                          + {part.text}
+                        </span>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
+              {otherAcceptedAnswers.length > 0 && (
+                <p className="mt-2 text-[11px] opacity-90">
+                  <strong>Also accepted:</strong> {otherAcceptedAnswers.join(" • ")}
+                </p>
+              )}
+
+              <ExplanationToggle
+                key={`${currentItem.id}-${attemptsCount}`}
+                defaultOpen={!evaluation.isCorrect}
+                className="mt-2"
+              >
+                <p>
+                  {evaluation.isCorrect
+                    ? evaluation.diagnostic
+                    : `${evaluation.diagnostic} This sentence will return later in your queue.`}
+                </p>
+              </ExplanationToggle>
+            </div>
+          )}
+
+          {/* Action bar placed directly beneath verdict so Check/Next stay accessible */}
+          <div className="mt-3.5 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
             <span className="hidden text-[11px] text-muted-foreground md:inline">
               Shortcuts: 1–7 ä/ö/ü/ß/Ä/Ö/Ü • Enter Check/Next • Alt+H Hint • E Explanation
             </span>
@@ -433,54 +573,6 @@ export function TranslationRunner({
               </button>
             )}
           </div>
-
-          {evaluation && (
-            <div
-              aria-live="polite"
-              className={`mt-3.5 rounded-md border p-3 ${
-                evaluation.isCorrect
-                  ? "border-accent/40 bg-accent-soft text-on-accent-soft"
-                  : "border-destructive/40 bg-destructive-soft text-on-destructive-soft"
-              }`}
-            >
-              <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start sm:justify-between">
-                <div className="flex items-start gap-2">
-                  {evaluation.isCorrect ? (
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-bar" aria-hidden="true" />
-                  ) : (
-                    <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
-                  )}
-                  <div>
-                    <p className="text-xs font-semibold sm:text-sm">
-                      {evaluation.isCorrect ? "Right!" : "Wrong"} — {evaluation.matchedAnswer}
-                    </p>
-                    <ExplanationToggle
-                      key={`${currentItem.id}-${attemptsCount}`}
-                      className="mt-2"
-                    >
-                      <p>
-                        {evaluation.isCorrect
-                          ? evaluation.diagnostic
-                          : `${evaluation.diagnostic} This sentence will return later in your queue.`}
-                      </p>
-                    </ExplanationToggle>
-                  </div>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => speakGermanText(evaluation.matchedAnswer)}
-                  className="inline-flex min-h-9 shrink-0 items-center gap-1 self-start rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
-                >
-                  <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Hear</span>
-                  <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
-                    L
-                  </kbd>
-                </button>
-              </div>
-            </div>
-          )}
         </div>
       )}
     </RunnerShell>

@@ -316,6 +316,7 @@ export function VocabRunner({
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.isComposing || e.keyCode === 229) return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       const target = e.target as HTMLElement | null;
       const isTyping =
@@ -600,8 +601,64 @@ export function VocabRunner({
             </div>
           )}
 
-          {/* Action bar placed above feedback so primary button never jumps away from thumb */}
-          <div className="mt-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+          {feedback && (
+            <div
+              aria-live="polite"
+              className={`mt-3 rounded-md border p-3 ${
+                feedback.isCorrect
+                  ? "border-accent/50 bg-accent-soft text-on-accent-soft"
+                  : "border-destructive/50 bg-destructive-soft text-on-destructive-soft"
+              }`}
+            >
+              <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start sm:justify-between">
+                <div className="flex items-start gap-2">
+                  {feedback.isCorrect ? (
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-bar" aria-hidden="true" />
+                  ) : (
+                    <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
+                  )}
+                  <div>
+                    <p className="text-xs font-semibold sm:text-sm">
+                      {feedback.isCorrect ? "Right!" : "Wrong"} — {feedback.expected}
+                    </p>
+                    <ExplanationToggle
+                      key={`${currentEntry.id}-${attemptsCount}`}
+                      defaultOpen={!feedback.isCorrect}
+                      className="mt-2"
+                    >
+                      <p>{feedback.diagnostic}</p>
+                      <p className="mt-1 opacity-90">
+                        <strong>Example:</strong> {currentEntry.exampleDe}{" "}
+                        <span className="opacity-75">({currentEntry.exampleEn})</span>
+                      </p>
+                    </ExplanationToggle>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() =>
+                    speakGermanText(
+                      currentEntry.article
+                        ? `${currentEntry.article} ${currentEntry.word}`
+                        : currentEntry.word
+                    )
+                  }
+                  className="inline-flex min-h-9 shrink-0 items-center gap-1 self-start rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
+                >
+                  <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>Hear</span>
+                  <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
+                    L
+                  </kbd>
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Action bar placed directly beneath feedback so verdict & CTA stay visible */}
+          <div className="mt-3.5 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
             <span className="hidden text-[11px] text-muted-foreground md:inline">
               {mode === "passive"
                 ? "Shortcuts: 1–4 Select • Enter Check/Next • L Listen • E Explanation"
@@ -643,60 +700,6 @@ export function VocabRunner({
               </button>
             )}
           </div>
-
-          {feedback && (
-            <div
-              aria-live="polite"
-              className={`mt-3.5 rounded-md border p-3 ${
-                feedback.isCorrect
-                  ? "border-accent/40 bg-accent-soft text-on-accent-soft"
-                  : "border-destructive/40 bg-destructive-soft text-on-destructive-soft"
-              }`}
-            >
-              <div className="flex flex-col gap-2.5 sm:flex-row sm:items-start sm:justify-between">
-                <div className="flex items-start gap-2">
-                  {feedback.isCorrect ? (
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-bar" aria-hidden="true" />
-                  ) : (
-                    <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-destructive dark:text-rose-400" aria-hidden="true" />
-                  )}
-                  <div>
-                    <p className="text-xs font-semibold sm:text-sm">
-                      {feedback.isCorrect ? "Right!" : "Wrong"} — {feedback.expected}
-                    </p>
-                    <ExplanationToggle
-                      key={`${currentEntry.id}-${attemptsCount}`}
-                      className="mt-2"
-                    >
-                      <p>{feedback.diagnostic}</p>
-                      <p className="mt-1 opacity-90">
-                        <strong>Example:</strong> {currentEntry.exampleDe}{" "}
-                        <span className="opacity-75">({currentEntry.exampleEn})</span>
-                      </p>
-                    </ExplanationToggle>
-                  </div>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() =>
-                    speakGermanText(
-                      currentEntry.article
-                        ? `${currentEntry.article} ${currentEntry.word}`
-                        : currentEntry.word
-                    )
-                  }
-                  className="inline-flex min-h-9 shrink-0 items-center gap-1 self-start rounded-md border border-border bg-card px-2.5 text-xs font-medium text-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-7 sm:min-h-0"
-                >
-                  <Volume2 className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Hear</span>
-                  <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
-                    L
-                  </kbd>
-                </button>
-              </div>
-            </div>
-          )}
         </div>
       )}
     </RunnerShell>

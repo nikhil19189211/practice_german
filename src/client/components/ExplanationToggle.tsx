@@ -7,6 +7,7 @@ interface ExplanationToggleProps {
   children: ReactNode;
   className?: string;
   enableShortcutKey?: boolean;
+  defaultOpen?: boolean;
 }
 
 export function ExplanationToggle({
@@ -15,12 +16,18 @@ export function ExplanationToggle({
   children,
   className = "",
   enableShortcutKey = true,
+  defaultOpen = false,
 }: ExplanationToggleProps) {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(defaultOpen);
+
+  useEffect(() => {
+    if (defaultOpen) setOpen(true);
+  }, [defaultOpen]);
 
   useEffect(() => {
     if (!enableShortcutKey) return;
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.isComposing || e.keyCode === 229) return;
       const target = e.target as HTMLElement | null;
       const isTyping =
         target &&

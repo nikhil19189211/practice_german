@@ -10,6 +10,7 @@ interface GermanSentenceInputProps {
   readOnly?: boolean;
   disabled?: boolean;
   checkedCorrect?: boolean | null;
+  describedById?: string;
   textareaRef?: RefObject<HTMLTextAreaElement | null>;
   value: string;
   onChange: (next: string) => void;
@@ -19,8 +20,8 @@ interface GermanSentenceInputProps {
 
 /**
  * Single auto-resizing German sentence editor for TranslationRunner.
- * Avoids 150+ per-character DOM <input>s, mid-word breaks, and rigid length locks
- * when multiple accepted German phrasings exist.
+ * Handles mobile IME composition safely, turns soft-keyboard Enter newlines into
+ * submissions, and collapses hint/keypad rows during evaluation so feedback stays visible.
  */
 export function GermanSentenceInput({
   target,
@@ -28,6 +29,7 @@ export function GermanSentenceInput({
   readOnly = false,
   disabled = false,
   checkedCorrect = null,
+  describedById,
   textareaRef: externalRef,
   value,
   onChange,
@@ -36,6 +38,7 @@ export function GermanSentenceInput({
 }: GermanSentenceInputProps) {
   const internalRef = useRef<HTMLTextAreaElement | null>(null);
   const activeRef = externalRef ?? internalRef;
+  const composingRef = useRef(false);
   const [revealedChars, setRevealedChars] = useState(0);
 
   const targetWords = useMemo(
@@ -49,6 +52,7 @@ export function GermanSentenceInput({
   );
 
   useEffect(() => {
+    composingRef.current = false;
     setRevealedChars(0);
   }, [target, resetKey]);
 
@@ -87,11 +91,12 @@ export function GermanSentenceInput({
   };
 
   const isEvaluated = checkedCorrect !== null;
-  let borderCls = "border-border bg-card text-foreground focus:border-ring focus:ring-1 focus:ring-ring";
+  let borderCls =
+    "border-border bg-card text-foreground focus:border-ring focus:ring-1 focus:ring-ring";
   if (isEvaluated) {
     borderCls = checkedCorrect
-      ? "border-accent bg-accent-soft/50 text-foreground"
-      : "border-destructive bg-destructive-soft/40 text-foreground";
+      ? "border-2 border-accent bg-accent-soft/50 text-foreground"
+      : "border-2 border-destructive bg-destructive-soft/50 text-foreground";
   }
 
   return (
@@ -107,55 +112,85 @@ export function GermanSentenceInput({
         disabled={disabled}
         readOnly={readOnly}
         aria-label="Type your German translation"
+        aria-invalid={checkedCorrect === false ? true : undefined}
+        aria-describedby={isEvaluated && describedById ? describedById : undefined}
         placeholder="Type your German translation..."
         value={value}
+        onCompositionStart={() => {
+          composingRef.current = true;
+        }}
+        onCompositionEnd={(e) => {
+          composingRef.current = false;
+          if (disabled || readOnly) return;
+          const cleaned = e.currentTarget.value.replace(/[\r\n]+/g, " ");
+          if (cleaned !== value) {
+            onChange(cleaned);
+          }
+        }}
         onChange={(e) => {
           if (disabled || readOnly) return;
-          onChange(e.target.value);
+          const nextVal = e.target.value;
+
+          if (!composingRef.current && nextVal.includes("\n")) {
+            const isSingleTrailingEnter =
+              nextVal.length - value.length === 1 && nextVal.endsWith("\n");
+            const cleaned = nextVal.replace(/[\r\n]+/g, isSingleTrailingEnter ? "" : " ");
+            onChange(cleaned);
+            if (isSingleTrailingEnter && cleaned.trim()) {
+              onSubmit?.();
+            }
+            return;
+          }
+
+          onChange(nextVal);
         }}
         onKeyDown={(e) => {
           if (e.key === "Enter" && !e.shiftKey) {
             e.preventDefault();
+            if (composingRef.current || e.nativeEvent.isComposing || e.keyCode === 229) {
+              return;
+            }
+            e.stopPropagation();
             onSubmit?.();
           }
         }}
         className={`w-full resize-none rounded-md border px-3 py-2.5 font-sans text-base leading-relaxed outline-none transition-colors placeholder:text-muted-foreground sm:text-sm ${borderCls}`}
       />
 
-      {/* Tip / Scaffold Strip */}
+      {/* Tip / Scaffold Strip + Docked Keypad (collapsed during evaluation so feedback stays above keyboard) */}
       {!disabled && !readOnly && (
-        <div className="flex flex-wrap items-center gap-2.5">
-          <button
-            type="button"
-            onMouseDown={(e) => e.preventDefault()}
-            onClick={handleRevealHint}
-            className="inline-flex min-h-10 items-center gap-1 rounded-md border border-amber-400/50 bg-warning-soft px-2.5 text-xs font-medium text-on-warning-soft transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
-          >
-            <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
-            <span>Reveal Letter{revealedChars > 0 ? ` (${revealedChars})` : ""}</span>
-          </button>
+        <>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <button
+              type="button"
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={handleRevealHint}
+              className="inline-flex min-h-10 items-center gap-1 rounded-md border border-amber-400/50 bg-warning-soft px-2.5 text-xs font-medium text-on-warning-soft transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
+            >
+              <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
+              <span>Reveal Letter{revealedChars > 0 ? ` (${revealedChars})` : ""}</span>
+            </button>
 
-          <span className="font-mono text-[11px] text-muted-foreground">
-            {typedWords.length}/{targetWords.length} words
-          </span>
-
-          {revealedChars > 0 && (
-            <span className="rounded bg-muted px-2 py-0.5 font-mono text-[11px] font-medium text-foreground">
-              Starts: &ldquo;{target.slice(0, revealedChars)}&rdquo;
+            <span className="font-mono text-[11px] text-muted-foreground">
+              {typedWords.length}/{targetWords.length} words
             </span>
-          )}
-        </div>
-      )}
 
-      {/* Docked German Umlaut Keypad */}
-      <div className="rounded-md border border-border bg-muted/50 px-2.5 py-2">
-        <GermanKeypad
-          inputRef={activeRef}
-          disabled={disabled || readOnly}
-          value={value}
-          onChange={onChange}
-        />
-      </div>
+            {revealedChars > 0 && (
+              <span className="rounded bg-muted px-2 py-0.5 font-mono text-[11px] font-medium text-foreground">
+                Starts: &ldquo;{target.slice(0, revealedChars)}&rdquo;
+              </span>
+            )}
+          </div>
+
+          <div className="rounded-md border border-border bg-muted/50 px-2.5 py-2">
+            <GermanKeypad
+              inputRef={activeRef}
+              value={value}
+              onChange={onChange}
+            />
+          </div>
+        </>
+      )}
     </div>
   );
 }

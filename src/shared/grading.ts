@@ -22,6 +22,115 @@ export interface TranslationEvaluation {
   issueType: "exact" | "umlaut" | "capitalization" | "wording";
 }
 
+export type WordDiffPart =
+  | { kind: "match"; text: string }
+  | {
+      kind: "near";
+      userText: string;
+      expectedText: string;
+      reason: "capitalization" | "umlaut";
+    }
+  | { kind: "wrong"; text: string }
+  | { kind: "missing"; text: string };
+
+function stripEdgePunctuation(token: string): string {
+  return token.replace(/^[.,!?;:„“"()–—\-]+|[.,!?;:„“"()–—\-]+$/g, "");
+}
+
+function classifyWordPair(
+  userTok: string,
+  expTok: string
+): "exact" | "capitalization" | "umlaut" | null {
+  const uCore = foldNonGermanAccents(stripEdgePunctuation(userTok));
+  const eCore = foldNonGermanAccents(stripEdgePunctuation(expTok));
+  if (!uCore || !eCore) return null;
+  if (uCore === eCore) return "exact";
+  if (uCore.toLowerCase() === eCore.toLowerCase()) return "capitalization";
+  if (
+    foldGermanDiacritics(uCore).toLowerCase() === foldGermanDiacritics(eCore).toLowerCase() ||
+    foldAsciiDigraphs(uCore).toLowerCase() === foldAsciiDigraphs(eCore).toLowerCase()
+  ) {
+    return "umlaut";
+  }
+  return null;
+}
+
+/**
+ * Aligns a learner's German sentence against an expected sentence by word,
+ * surfacing exact matches, capitalization/umlaut near-misses, extra wrong words,
+ * and missing words without breaking on word insertions or omissions.
+ */
+export function computeGermanWordDiff(
+  userInput: string,
+  expected: string
+): WordDiffPart[] {
+  const cleanUser = normalizeGermanWhitespaceAndPunctuation(userInput);
+  const cleanExp = normalizeGermanWhitespaceAndPunctuation(expected);
+  const uTokens = cleanUser ? cleanUser.split(" ") : [];
+  const eTokens = cleanExp ? cleanExp.split(" ") : [];
+
+  if (uTokens.length === 0) {
+    return eTokens.map((t) => ({ kind: "missing", text: t }));
+  }
+  if (eTokens.length === 0) {
+    return uTokens.map((t) => ({ kind: "wrong", text: t }));
+  }
+
+  const m = uTokens.length;
+  const n = eTokens.length;
+  const dp: number[][] = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+
+  for (let i = m - 1; i >= 0; i--) {
+    for (let j = n - 1; j >= 0; j--) {
+      const rel = classifyWordPair(uTokens[i], eTokens[j]);
+      const pairScore = rel === "exact" ? 3 : rel !== null ? 2 : -1;
+      const takeBoth = pairScore >= 0 ? pairScore + dp[i + 1][j + 1] : -1;
+      const skipUser = dp[i + 1][j];
+      const skipExp = dp[i][j + 1];
+      dp[i][j] = Math.max(takeBoth, skipUser, skipExp);
+    }
+  }
+
+  const parts: WordDiffPart[] = [];
+  let i = 0;
+  let j = 0;
+  while (i < m && j < n) {
+    const rel = classifyWordPair(uTokens[i], eTokens[j]);
+    const pairScore = rel === "exact" ? 3 : rel !== null ? 2 : -1;
+    if (pairScore >= 0 && dp[i][j] === pairScore + dp[i + 1][j + 1]) {
+      if (rel === "exact") {
+        parts.push({ kind: "match", text: eTokens[j] });
+      } else if (rel === "capitalization" || rel === "umlaut") {
+        parts.push({
+          kind: "near",
+          userText: stripEdgePunctuation(uTokens[i]),
+          expectedText: stripEdgePunctuation(eTokens[j]),
+          reason: rel,
+        });
+      }
+      i += 1;
+      j += 1;
+    } else if (dp[i][j] === dp[i + 1][j]) {
+      parts.push({ kind: "wrong", text: uTokens[i] });
+      i += 1;
+    } else {
+      parts.push({ kind: "missing", text: eTokens[j] });
+      j += 1;
+    }
+  }
+
+  while (i < m) {
+    parts.push({ kind: "wrong", text: uTokens[i] });
+    i += 1;
+  }
+  while (j < n) {
+    parts.push({ kind: "missing", text: eTokens[j] });
+    j += 1;
+  }
+
+  return parts;
+}
+
 /**
  * Strips trailing sentence punctuation and collapses whitespace while preserving
  * German diacritics (ä, ö, ü, ß) and letter casing.

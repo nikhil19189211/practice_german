@@ -269,10 +269,14 @@ export function GermanLetterSlots({
   const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
       e.preventDefault();
+      if (composingRef.current || e.nativeEvent.isComposing || e.keyCode === 229) return;
+      e.stopPropagation();
       onSubmit?.();
       return;
     }
-    if (disabled || readOnly) return;
+    if (disabled || readOnly || composingRef.current || e.nativeEvent.isComposing || e.keyCode === 229) {
+      return;
+    }
 
     if (numberShortcuts && !e.ctrlKey && !e.metaKey && !e.altKey) {
       const idx = ["1", "2", "3", "4", "5", "6", "7"].indexOf(e.key);
@@ -441,53 +445,53 @@ export function GermanLetterSlots({
         </div>
       )}
 
-      {/* Docked Umlaut Keypad & 1-7 Toggle */}
-      <div
-        className="flex flex-wrap items-center justify-between gap-1.5 rounded-md border border-border bg-muted/50 px-2.5 py-2"
-        role="group"
-        aria-label="German special characters"
-      >
-        <div className="grid w-full grid-cols-7 gap-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
-          <span className="mr-1 hidden text-[11px] font-medium text-muted-foreground sm:inline">
-            Umlaute:
-          </span>
-          {GERMAN_CHARS.map((char, idx) => (
-            <button
-              key={char}
-              type="button"
-              disabled={disabled || readOnly}
-              title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
-              onMouseDown={(e) => e.preventDefault()}
-              onClick={() => insertCharAtCursor(char)}
-              className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition-colors hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
-            >
-              <span>{char}</span>
-              {numberShortcuts && (
-                <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
-                  {idx + 1}
-                </kbd>
-              )}
-            </button>
-          ))}
-        </div>
-
-        <button
-          type="button"
-          aria-pressed={numberShortcuts}
-          disabled={disabled || readOnly}
-          onMouseDown={(e) => e.preventDefault()}
-          onClick={() => setNumberShortcuts((v) => !v)}
-          className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
-            numberShortcuts
-              ? "border-accent/40 bg-accent-soft text-on-accent-soft"
-              : "border-border bg-card text-muted-foreground"
-          }`}
-          title="Toggle 1-7 number keys inserting ä, ö, ü, ß, Ä, Ö, Ü while typing"
+      {/* Docked Umlaut Keypad & 1-7 Toggle (hidden during readOnly feedback so verdict + CTA stay above mobile keyboard) */}
+      {!disabled && !readOnly && (
+        <div
+          className="flex flex-wrap items-center justify-between gap-1.5 rounded-md border border-border bg-muted/50 px-2.5 py-2"
+          role="group"
+          aria-label="German special characters"
         >
-          <Keyboard className="h-3 w-3" aria-hidden="true" />
-          <span>1–7: {numberShortcuts ? "ON" : "OFF"}</span>
-        </button>
-      </div>
+          <div className="grid w-full grid-cols-7 gap-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center">
+            <span className="mr-1 hidden text-[11px] font-medium text-muted-foreground sm:inline">
+              Umlaute:
+            </span>
+            {GERMAN_CHARS.map((char, idx) => (
+              <button
+                key={char}
+                type="button"
+                title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={() => insertCharAtCursor(char)}
+                className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition-colors hover:border-accent-bar hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
+              >
+                <span>{char}</span>
+                {numberShortcuts && (
+                  <kbd className="hidden rounded bg-muted px-1 text-[10px] font-semibold text-muted-foreground md:inline-block">
+                    {idx + 1}
+                  </kbd>
+                )}
+              </button>
+            ))}
+          </div>
+
+          <button
+            type="button"
+            aria-pressed={numberShortcuts}
+            onMouseDown={(e) => e.preventDefault()}
+            onClick={() => setNumberShortcuts((v) => !v)}
+            className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
+              numberShortcuts
+                ? "border-accent/40 bg-accent-soft text-on-accent-soft"
+                : "border-border bg-card text-muted-foreground"
+            }`}
+            title="Toggle 1-7 number keys inserting ä, ö, ü, ß, Ä, Ö, Ü while typing"
+          >
+            <Keyboard className="h-3 w-3" aria-hidden="true" />
+            <span>1–7: {numberShortcuts ? "ON" : "OFF"}</span>
+          </button>
+        </div>
+      )}
     </div>
   );
 }
