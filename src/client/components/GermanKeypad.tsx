@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type RefObject } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type RefObject } from "react";
 import { Keyboard } from "lucide-react";
 
 export const GERMAN_CHARS = ["ä", "ö", "ü", "ß", "Ä", "Ö", "Ü"] as const;
@@ -12,25 +12,39 @@ interface GermanKeypadProps {
 
 export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeypadProps) {
   const [numberShortcuts, setNumberShortcuts] = useState(true);
+  const pendingSelectionRef = useRef<number | null>(null);
+  const latestRef = useRef({ value, onChange, disabled, numberShortcuts });
+  latestRef.current = { value, onChange, disabled, numberShortcuts };
+
+  useLayoutEffect(() => {
+    const nextPos = pendingSelectionRef.current;
+    if (nextPos === null) return;
+    pendingSelectionRef.current = null;
+    const el = inputRef.current;
+    if (!el) return;
+    el.focus();
+    const clamped = Math.min(nextPos, el.value.length);
+    el.setSelectionRange(clamped, clamped);
+  }, [inputRef, value]);
 
   const handleInsert = useCallback(
     (char: string) => {
-      if (disabled) return;
+      const { value: curVal, onChange: emitChange, disabled: isDisabled } = latestRef.current;
+      if (isDisabled) return;
       const el = inputRef.current;
       if (!el) {
-        onChange(value + char);
+        emitChange(curVal + char);
         return;
       }
-      const start = el.selectionStart ?? value.length;
-      const end = el.selectionEnd ?? value.length;
-      const next = value.slice(0, start) + char + value.slice(end);
-      onChange(next);
-      requestAnimationFrame(() => {
-        el.focus();
-        el.setSelectionRange(start + 1, start + 1);
-      });
+      const start = el.selectionStart ?? curVal.length;
+      const end = el.selectionEnd ?? curVal.length;
+      const next = curVal.slice(0, start) + char + curVal.slice(end);
+      pendingSelectionRef.current = start + char.length;
+      emitChange(next);
+      // Also refocus synchronously in case React already matches or input was blurred
+      el.focus();
     },
-    [disabled, inputRef, onChange, value]
+    [inputRef]
   );
 
   useEffect(() => {
@@ -69,7 +83,7 @@ export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeyp
             title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
             onMouseDown={(e) => e.preventDefault()}
             onClick={() => handleInsert(char)}
-            className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
+            className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition-colors hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
           >
             <span>{char}</span>
             {numberShortcuts && (
@@ -87,7 +101,7 @@ export function GermanKeypad({ inputRef, value, onChange, disabled }: GermanKeyp
         disabled={disabled}
         onMouseDown={(e) => e.preventDefault()}
         onClick={() => setNumberShortcuts((v) => !v)}
-        className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
+        className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
           numberShortcuts
             ? "border-accent/40 bg-accent-soft text-on-accent-soft"
             : "border-border bg-card text-muted-foreground"

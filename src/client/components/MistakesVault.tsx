@@ -87,7 +87,7 @@ export function MistakesVault({ weakItems, onResolve, onBack }: MistakesVaultPro
                       key={item.itemKey}
                       type="button"
                       onClick={() => setActiveKey(item.itemKey)}
-                      className={`min-h-10 shrink-0 rounded-md border px-2.5 py-1.5 text-left text-xs transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:min-h-0 lg:w-full ${
+                      className={`min-h-10 max-w-[75vw] shrink-0 rounded-md border px-2.5 py-1.5 text-left text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring lg:min-h-0 lg:w-full lg:max-w-none ${
                         isSelected
                           ? "border-accent-bar bg-accent-soft font-medium text-on-accent-soft"
                           : "border-border bg-muted/40 text-foreground hover:bg-muted"

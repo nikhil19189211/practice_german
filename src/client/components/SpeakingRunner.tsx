@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import {
   CheckCircle2,
   Circle,
@@ -53,9 +53,14 @@ export function SpeakingRunner({
   const mediaRecorderRef = useRef<MediaRecorder | null>(null);
   const streamRef = useRef<MediaStream | null>(null);
   const chunksRef = useRef<Blob[]>([]);
+  const audioUrlsRef = useRef<Record<string, string>>({});
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
 
   const task = tasks[activeIdx];
+
+  useEffect(() => {
+    audioUrlsRef.current = audioUrls;
+  }, [audioUrls]);
 
   useEffect(() => {
     return () => {
@@ -64,15 +69,17 @@ export function SpeakingRunner({
         mediaRecorderRef.current.stop();
       }
       streamRef.current?.getTracks().forEach((t) => t.stop());
+      Object.values(audioUrlsRef.current).forEach((url) => URL.revokeObjectURL(url));
       stopGermanSpeech();
     };
   }, []);
 
   const currentTranscript = task ? transcripts[task.id] ?? "" : "";
   const combinedText = `${currentTranscript} ${interim}`.trim();
+  const deferredText = useDeferredValue(combinedText);
   const liveEval = useMemo(
-    () => (task ? evaluateSpeaking(combinedText, task) : null),
-    [combinedText, task]
+    () => (task ? evaluateSpeaking(deferredText, task) : null),
+    [deferredText, task]
   );
 
   useEffect(() => {
@@ -113,12 +120,14 @@ export function SpeakingRunner({
     if (isRecording) stopSpeaking();
     setInterim("");
     setActiveIdx(idx);
+    setMobilePane("prompt");
+    window.scrollTo({ top: 0, behavior: "instant" });
   };
 
   const startSpeaking = async () => {
     const taskId = task.id;
     setMicError(null);
-    setIsRecording(true);
+    let startedAny = false;
 
     if (caps.hasMediaRecorder) {
       try {
@@ -132,11 +141,15 @@ export function SpeakingRunner({
         recorder.onstop = () => {
           const blob = new Blob(chunksRef.current, { type: "audio/webm" });
           const url = URL.createObjectURL(blob);
-          setAudioUrls((prev) => ({ ...prev, [taskId]: url }));
+          setAudioUrls((prev) => {
+            if (prev[taskId]) URL.revokeObjectURL(prev[taskId]);
+            return { ...prev, [taskId]: url };
+          });
           stream.getTracks().forEach((t) => t.stop());
         };
         recorder.start();
         mediaRecorderRef.current = recorder;
+        startedAny = true;
       } catch {
         setMicError(
           "Microphone permission unavailable; type or dictate your German response below."
@@ -158,14 +171,21 @@ export function SpeakingRunner({
       recognizerRef.current = rec;
       try {
         rec.start();
+        startedAny = true;
       } catch {
         setMicError("Speech recognition could not start; use manual transcript input below.");
       }
     }
+
+    setIsRecording(startedAny);
   };
 
   const allCompleted =
-    tasks.length > 0 && tasks.every((t) => (transcripts[t.id] ?? "").trim().length > 0);
+    tasks.length > 0 &&
+    tasks.every((t) => {
+      const text = t.id === task.id ? combinedText : (transcripts[t.id] ?? "").trim();
+      return text.length > 0;
+    });
 
   const handleEvaluate = async () => {
     if (isRecording) stopSpeaking();
@@ -398,10 +418,11 @@ export function SpeakingRunner({
                 <GermanKeypad
                   inputRef={textareaRef}
                   disabled={Boolean(results)}
-                  value={currentTranscript}
-                  onChange={(val) =>
-                    setTranscripts((prev) => ({ ...prev, [task.id]: val }))
-                  }
+                  value={combinedText}
+                  onChange={(val) => {
+                    setInterim("");
+                    setTranscripts((prev) => ({ ...prev, [task.id]: val }));
+                  }}
                 />
               </div>
             </div>

@@ -1,4 +1,12 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type RefObject,
+} from "react";
 import { Keyboard, Sparkles } from "lucide-react";
 import { GERMAN_CHARS } from "./GermanKeypad.tsx";
 
@@ -11,10 +19,10 @@ interface SlotToken {
 interface StaticToken {
   kind: "static";
   text: string;
-  isSpace: boolean;
 }
 
 type WordGroup = {
+  charCount: number;
   items: Array<SlotToken | StaticToken>;
 };
 
@@ -26,35 +34,46 @@ function parseTargetIntoWordGroups(target: string): {
 } {
   const groups: WordGroup[] = [];
   const expectedChars: string[] = [];
-  let currentGroup: WordGroup = { items: [] };
+  let currentItems: Array<SlotToken | StaticToken> = [];
+  let currentChars = 0;
 
   for (const ch of target) {
     if (ch === " ") {
-      if (currentGroup.items.length > 0) {
-        groups.push(currentGroup);
-        currentGroup = { items: [] };
+      if (currentItems.length > 0) {
+        groups.push({ charCount: currentChars, items: currentItems });
+        currentItems = [];
+        currentChars = 0;
       }
       continue;
     }
     if (STATIC_PUNCT_REGEX.test(ch)) {
-      currentGroup.items.push({ kind: "static", text: ch, isSpace: false });
+      currentItems.push({ kind: "static", text: ch });
       continue;
     }
     const slotIndex = expectedChars.length;
     expectedChars.push(ch);
-    currentGroup.items.push({ kind: "char", slotIndex, expected: ch });
+    currentItems.push({ kind: "char", slotIndex, expected: ch });
+    currentChars += 1;
   }
-  if (currentGroup.items.length > 0) {
-    groups.push(currentGroup);
+  if (currentItems.length > 0) {
+    groups.push({ charCount: currentChars, items: currentItems });
   }
 
   return { groups, expectedChars };
 }
 
-function assembleAnswer(
-  groups: WordGroup[],
-  chars: string[]
-): string {
+function extractSlotChars(raw: string, maxLen: number): string[] {
+  const result: string[] = [];
+  for (const ch of raw) {
+    if (ch === " " || STATIC_PUNCT_REGEX.test(ch)) continue;
+    result.push(ch);
+    if (result.length >= maxLen) break;
+  }
+  return result;
+}
+
+function assembleAnswer(groups: WordGroup[], chars: string[]): string {
+  if (chars.length === 0 || chars.every((c) => !c)) return "";
   return groups
     .map((group) =>
       group.items
@@ -72,9 +91,15 @@ function assembleAnswer(
 interface GermanLetterSlotsProps {
   /** Exact target German string (e.g. "der Tisch" or "Ich wohne in München.") */
   target: string;
-  /** "box" for Vocab Active tiles, "dash" for Sentence Translation underscore slots */
+  /** "box" for Vocab Active tiles, "dash" for underscore slots */
   variant: "box" | "dash";
+  /** Resets slot state when question changes without unmounting the underlying input */
+  resetKey?: string;
+  /** Keeps input mounted & keyboard open on mobile after checking an answer */
+  readOnly?: boolean;
   disabled?: boolean;
+  /** Optional ref to the underlying single native input */
+  inputRef?: RefObject<HTMLInputElement | null>;
   /** Optional evaluation result to color-code letters */
   checkedCorrect?: boolean | null;
   onChange: (assembledValue: string) => void;
@@ -82,10 +107,18 @@ interface GermanLetterSlotsProps {
   onHintUsed?: () => void;
 }
 
+/**
+ * Renders visual German letter boxes backed by a single continuous native <input>.
+ * Keeping one DOM input eliminates mobile IME restart delays, async rAF focus races,
+ * and dropped characters during fast mobile typing.
+ */
 export function GermanLetterSlots({
   target,
   variant,
+  resetKey,
+  readOnly = false,
   disabled = false,
+  inputRef: externalInputRef,
   checkedCorrect = null,
   onChange,
   onSubmit,
@@ -96,289 +129,314 @@ export function GermanLetterSlots({
     [target]
   );
 
-  const [chars, setChars] = useState<string[]>(() =>
-    Array(expectedChars.length).fill("")
-  );
-  const [activeSlot, setActiveSlot] = useState<number>(0);
+  const [rawValue, setRawValue] = useState("");
+  const [cursorPos, setCursorPos] = useState(0);
+  const [isFocused, setIsFocused] = useState(false);
   const [numberShortcuts, setNumberShortcuts] = useState(true);
   const [revealedCount, setRevealedCount] = useState(0);
-  const inputRefs = useRef<Array<HTMLInputElement | null>>([]);
 
-  // Reset slots whenever target changes
-  useEffect(() => {
-    const empty = Array(expectedChars.length).fill("");
-    setChars(empty);
-    setActiveSlot(0);
-    setRevealedCount(0);
-    onChange("");
-    if (!disabled) {
-      requestAnimationFrame(() => inputRefs.current[0]?.focus());
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [target]);
+  const internalInputRef = useRef<HTMLInputElement | null>(null);
+  const activeInputRef = externalInputRef ?? internalInputRef;
+  const composingRef = useRef(false);
+  const pendingSelectionRef = useRef<number | null>(null);
 
-  const focusSlot = useCallback((idx: number) => {
-    const clamped = Math.max(0, Math.min(expectedChars.length - 1, idx));
-    setActiveSlot(clamped);
-    requestAnimationFrame(() => {
-      const el = inputRefs.current[clamped];
-      el?.focus();
-      el?.select();
-    });
-  }, [expectedChars.length]);
-
-  const updateSlots = useCallback(
-    (nextChars: string[]) => {
-      setChars(nextChars);
-      onChange(assembleAnswer(groups, nextChars));
-    },
-    [groups, onChange]
+  const chars = useMemo(
+    () => extractSlotChars(rawValue, expectedChars.length),
+    [rawValue, expectedChars.length]
   );
 
-  const insertCharAt = useCallback(
-    (slotIdx: number, ch: string) => {
-      if (disabled) return;
-      const next = [...chars];
-      next[slotIdx] = ch;
-      updateSlots(next);
-      if (slotIdx < expectedChars.length - 1) {
-        focusSlot(slotIdx + 1);
+  const syncCursorFromDom = useCallback(() => {
+    const el = activeInputRef.current;
+    if (!el) return;
+    setCursorPos(el.selectionStart ?? el.value.length);
+  }, [activeInputRef]);
+
+  // Reset cleanly on new item/round without unmounting <input>
+  useEffect(() => {
+    composingRef.current = false;
+    pendingSelectionRef.current = null;
+    setRawValue("");
+    setCursorPos(0);
+    setRevealedCount(0);
+    onChange("");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [target, resetKey]);
+
+  // Focus input on initial mount (desktop/hardware convenience)
+  useEffect(() => {
+    if (!disabled && !readOnly) {
+      activeInputRef.current?.focus();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useLayoutEffect(() => {
+    const nextPos = pendingSelectionRef.current;
+    if (nextPos === null) return;
+    pendingSelectionRef.current = null;
+    const el = activeInputRef.current;
+    if (!el) return;
+    const clamped = Math.min(nextPos, el.value.length);
+    el.setSelectionRange(clamped, clamped);
+    setCursorPos(clamped);
+  }, [activeInputRef, rawValue]);
+
+  const applyRawValue = useCallback(
+    (nextRaw: string, nextCursor?: number) => {
+      const cleaned = extractSlotChars(nextRaw, expectedChars.length);
+      const normalized = cleaned.join("");
+      if (nextCursor !== undefined) {
+        pendingSelectionRef.current = Math.min(nextCursor, normalized.length);
+        setCursorPos(Math.min(nextCursor, normalized.length));
+      } else {
+        setCursorPos(normalized.length);
       }
+      setRawValue(normalized);
+      onChange(assembleAnswer(groups, cleaned));
     },
-    [chars, disabled, expectedChars.length, focusSlot, updateSlots]
+    [expectedChars.length, groups, onChange]
+  );
+
+  const insertCharAtCursor = useCallback(
+    (ch: string) => {
+      if (disabled || readOnly) return;
+      const el = activeInputRef.current;
+      const current = rawValue;
+      const start = el ? (el.selectionStart ?? current.length) : current.length;
+      const end = el ? (el.selectionEnd ?? current.length) : current.length;
+
+      let next: string;
+      let nextPos: number;
+      if (start === end && current.length >= expectedChars.length) {
+        // Replace at current slot when full
+        const replaceAt = Math.min(start, expectedChars.length - 1);
+        next = current.slice(0, replaceAt) + ch + current.slice(replaceAt + 1);
+        nextPos = Math.min(expectedChars.length, replaceAt + 1);
+      } else {
+        next = current.slice(0, start) + ch + current.slice(end);
+        nextPos = start + ch.length;
+      }
+
+      applyRawValue(next, nextPos);
+      el?.focus();
+    },
+    [activeInputRef, applyRawValue, disabled, expectedChars.length, rawValue, readOnly]
   );
 
   const handleRevealLetter = () => {
-    if (disabled) return;
-    // Find first empty or mismatched slot
-    let idx = chars.findIndex((c) => !c);
-    if (idx === -1) {
-      idx = chars.findIndex((c, i) => c !== expectedChars[i]);
-    }
-    if (idx === -1) return;
+    if (disabled || readOnly) return;
+    const currentChars = extractSlotChars(rawValue, expectedChars.length);
+    let nextChars: string[];
+    let revealIdx: number;
 
-    const next = [...chars];
-    next[idx] = expectedChars[idx];
-    updateSlots(next);
+    if (currentChars.length < expectedChars.length) {
+      revealIdx = currentChars.length;
+      nextChars = [...currentChars, expectedChars[revealIdx]];
+    } else {
+      revealIdx = currentChars.findIndex((c, i) => c !== expectedChars[i]);
+      if (revealIdx === -1) return;
+      nextChars = [...currentChars];
+      nextChars[revealIdx] = expectedChars[revealIdx];
+    }
+
+    const normalized = nextChars.join("");
+    pendingSelectionRef.current = Math.min(revealIdx + 1, normalized.length);
+    setRawValue(normalized);
+    setCursorPos(Math.min(revealIdx + 1, normalized.length));
     setRevealedCount((n) => n + 1);
+    onChange(assembleAnswer(groups, nextChars));
     onHintUsed?.();
-
-    const nextEmpty = next.findIndex((c, i) => i > idx && !c);
-    if (nextEmpty !== -1) {
-      focusSlot(nextEmpty);
-    } else if (idx < expectedChars.length - 1) {
-      focusSlot(idx + 1);
-    }
+    activeInputRef.current?.focus();
   };
 
-  const handleSlotChange = (slotIdx: number, raw: string) => {
-    if (disabled) return;
-    if (!raw) {
-      const next = [...chars];
-      next[slotIdx] = "";
-      updateSlots(next);
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    if (disabled || readOnly) return;
+    const raw = e.target.value;
+
+    // Never strip or truncate while mobile IME composition is active
+    if (composingRef.current || (e.nativeEvent as InputEvent).isComposing) {
+      setRawValue(raw);
+      setCursorPos(e.target.selectionStart ?? raw.length);
+      onChange(assembleAnswer(groups, extractSlotChars(raw, expectedChars.length)));
       return;
     }
 
-    // Extract typed/pasted characters excluding spaces & static punctuation
-    const prevVal = chars[slotIdx] ?? "";
-    let incoming = raw;
-    if (prevVal && raw.length > 1 && raw.startsWith(prevVal)) {
-      incoming = raw.slice(prevVal.length);
-    } else if (prevVal && raw.length > 1 && raw.endsWith(prevVal)) {
-      incoming = raw.slice(0, raw.length - prevVal.length);
-    }
-
-    const filtered = Array.from(incoming).filter(
-      (c) => c !== " " && !STATIC_PUNCT_REGEX.test(c)
-    );
-    if (filtered.length === 0) return;
-
-    const next = [...chars];
-    let cursor = slotIdx;
-    for (const c of filtered) {
-      if (cursor >= expectedChars.length) break;
-      next[cursor] = c;
-      cursor += 1;
-    }
-    updateSlots(next);
-    focusSlot(Math.min(expectedChars.length - 1, cursor));
+    const rawCursor = e.target.selectionStart ?? raw.length;
+    const beforeCursorFiltered = extractSlotChars(raw.slice(0, rawCursor), expectedChars.length);
+    applyRawValue(raw, beforeCursorFiltered.length);
   };
 
-  const handlePaste = (slotIdx: number, pasted: string) => {
-    if (disabled) return;
-    const cleaned = Array.from(pasted).filter(
-      (c) => c !== " " && !STATIC_PUNCT_REGEX.test(c)
-    );
-    if (cleaned.length === 0) return;
-
-    const next = [...chars];
-    let cursor = slotIdx;
-    for (const c of cleaned) {
-      if (cursor >= expectedChars.length) break;
-      next[cursor] = c;
-      cursor += 1;
-    }
-    updateSlots(next);
-    focusSlot(Math.min(expectedChars.length - 1, cursor));
-  };
-
-  const handleKeyDown = (slotIdx: number, e: React.KeyboardEvent<HTMLInputElement>) => {
-    if (disabled) return;
-
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "Enter") {
       e.preventDefault();
       onSubmit?.();
       return;
     }
-
-    if (e.key === "ArrowLeft") {
-      e.preventDefault();
-      if (slotIdx > 0) focusSlot(slotIdx - 1);
-      return;
-    }
-
-    if (e.key === "ArrowRight") {
-      e.preventDefault();
-      if (slotIdx < expectedChars.length - 1) focusSlot(slotIdx + 1);
-      return;
-    }
-
-    if (e.key === "Backspace") {
-      e.preventDefault();
-      const next = [...chars];
-      if (next[slotIdx]) {
-        next[slotIdx] = "";
-        updateSlots(next);
-      } else if (slotIdx > 0) {
-        next[slotIdx - 1] = "";
-        updateSlots(next);
-        focusSlot(slotIdx - 1);
-      }
-      return;
-    }
-
-    if (e.key === "Delete") {
-      e.preventDefault();
-      const next = [...chars];
-      next[slotIdx] = "";
-      updateSlots(next);
-      return;
-    }
+    if (disabled || readOnly) return;
 
     if (numberShortcuts && !e.ctrlKey && !e.metaKey && !e.altKey) {
       const idx = ["1", "2", "3", "4", "5", "6", "7"].indexOf(e.key);
       if (idx !== -1) {
         e.preventDefault();
-        insertCharAt(slotIdx, GERMAN_CHARS[idx]);
+        insertCharAtCursor(GERMAN_CHARS[idx]);
       }
     }
   };
 
+  const handleOverlayClick = (e: React.MouseEvent<HTMLInputElement>) => {
+    const el = activeInputRef.current;
+    if (!el || disabled || readOnly) return;
+    if (typeof document.elementsFromPoint === "function") {
+      const stack = document.elementsFromPoint(e.clientX, e.clientY);
+      const slotEl = stack.find((node) => node instanceof HTMLElement && node.dataset.slotIdx !== undefined);
+      if (slotEl instanceof HTMLElement && slotEl.dataset.slotIdx !== undefined) {
+        const tappedIdx = Number(slotEl.dataset.slotIdx);
+        if (!Number.isNaN(tappedIdx)) {
+          const clamped = Math.min(tappedIdx, el.value.length);
+          el.setSelectionRange(clamped, clamped);
+          setCursorPos(clamped);
+          return;
+        }
+      }
+    }
+    syncCursorFromDom();
+  };
+
   const isDash = variant === "dash";
   const isEvaluated = checkedCorrect !== null;
+  const activeSlotIdx =
+    cursorPos >= expectedChars.length ? expectedChars.length - 1 : Math.max(0, cursorPos);
 
   return (
     <div className="space-y-3">
-      {/* Letter Boxes / Dash Slots */}
-      <div
-        className={`flex max-w-full flex-wrap items-center gap-y-2 ${
-          isDash ? "gap-x-2.5 sm:gap-x-3" : "gap-x-3 sm:gap-x-4"
-        }`}
-      >
-        {groups.map((group, gIdx) => (
-          <div
-            key={gIdx}
-            className={`inline-flex max-w-full flex-wrap items-center ${
-              isDash ? "gap-0.5" : "gap-1"
-            }`}
-          >
-            {group.items.map((item, iIdx) => {
-              if (item.kind === "static") {
+      {/* Visual Letter Boxes / Dash Slots backed by ONE single native <input> */}
+      <div className="relative">
+        <input
+          ref={activeInputRef}
+          type="text"
+          inputMode="text"
+          enterKeyHint={isEvaluated ? "next" : "done"}
+          autoComplete="off"
+          autoCorrect="off"
+          autoCapitalize="off"
+          spellCheck={false}
+          disabled={disabled}
+          readOnly={readOnly}
+          aria-label={`Type German answer (${expectedChars.length} letters)`}
+          value={rawValue}
+          onFocus={() => {
+            setIsFocused(true);
+            syncCursorFromDom();
+          }}
+          onBlur={() => setIsFocused(false)}
+          onSelect={syncCursorFromDom}
+          onKeyUp={syncCursorFromDom}
+          onClick={handleOverlayClick}
+          onCompositionStart={() => {
+            composingRef.current = true;
+          }}
+          onCompositionEnd={(e) => {
+            composingRef.current = false;
+            const raw = e.currentTarget.value;
+            const rawCursor = e.currentTarget.selectionStart ?? raw.length;
+            const beforeLen = extractSlotChars(raw.slice(0, rawCursor), expectedChars.length).length;
+            applyRawValue(raw, beforeLen);
+          }}
+          onChange={handleInputChange}
+          onKeyDown={handleKeyDown}
+          className="absolute inset-0 z-10 h-full w-full cursor-text border-0 bg-transparent text-base text-transparent caret-transparent opacity-0 outline-none select-none"
+        />
+
+        <div
+          aria-hidden="true"
+          className={`flex max-w-full flex-wrap items-center gap-y-2 ${
+            isDash ? "gap-x-2.5 sm:gap-x-3" : "gap-x-3 sm:gap-x-4"
+          }`}
+        >
+          {groups.map((group, gIdx) => (
+            <div
+              key={gIdx}
+              className={`inline-flex max-w-full items-center ${
+                group.charCount <= 10 ? "flex-nowrap" : "flex-wrap gap-y-1.5"
+              } ${isDash ? "gap-0.5" : "gap-1"}`}
+            >
+              {group.items.map((item, iIdx) => {
+                if (item.kind === "static") {
+                  return (
+                    <span
+                      key={`st-${gIdx}-${iIdx}`}
+                      className="px-0.5 font-mono text-sm font-semibold text-muted-foreground select-none sm:text-base"
+                    >
+                      {item.text}
+                    </span>
+                  );
+                }
+
+                const { slotIndex, expected } = item;
+                const val = chars[slotIndex] ?? "";
+                const isSlotActive = !disabled && !readOnly && isFocused && activeSlotIdx === slotIndex;
+
+                let colorCls = isDash
+                  ? "border-b-2 border-t-0 border-x-0 rounded-none bg-transparent text-foreground border-border"
+                  : "rounded-md border bg-card text-foreground border-border";
+
+                if (isEvaluated) {
+                  if (checkedCorrect || val === expected) {
+                    colorCls = isDash
+                      ? "border-b-2 border-t-0 border-x-0 rounded-none bg-accent-soft text-on-accent-soft border-accent"
+                      : "rounded-md border bg-accent-soft text-on-accent-soft border-accent";
+                  } else if (val && val.toLowerCase() === expected.toLowerCase()) {
+                    colorCls = isDash
+                      ? "border-b-2 border-t-0 border-x-0 rounded-none bg-warning-soft text-on-warning-soft border-amber-500"
+                      : "rounded-md border bg-warning-soft text-on-warning-soft border-amber-500";
+                  } else {
+                    colorCls = isDash
+                      ? "border-b-2 border-t-0 border-x-0 rounded-none bg-destructive-soft text-on-destructive-soft border-destructive"
+                      : "rounded-md border bg-destructive-soft text-on-destructive-soft border-destructive";
+                  }
+                } else if (isSlotActive) {
+                  colorCls = isDash
+                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-muted/60 text-foreground border-accent-bar"
+                    : "rounded-md border bg-card text-foreground border-accent-bar ring-1 ring-ring";
+                }
+
                 return (
                   <span
-                    key={`st-${gIdx}-${iIdx}`}
-                    className="px-0.5 font-mono text-sm font-semibold text-muted-foreground select-none sm:text-base"
+                    key={`ch-${slotIndex}`}
+                    data-slot-idx={slotIndex}
+                    className={`inline-flex items-center justify-center px-0 font-mono font-semibold select-none ${
+                      isDash
+                        ? "h-10 w-7 text-base sm:h-8 sm:w-6 sm:text-sm"
+                        : "h-11 w-8 text-base sm:h-9 sm:w-8"
+                    } ${colorCls}`}
                   >
-                    {item.text}
+                    {val || (isSlotActive && !isEvaluated ? (
+                      <span className="h-4 w-0.5 bg-accent-bar motion-safe:animate-pulse" />
+                    ) : (
+                      ""
+                    ))}
                   </span>
                 );
-              }
-
-              const { slotIndex, expected } = item;
-              const val = chars[slotIndex] ?? "";
-              const isFocused = !disabled && activeSlot === slotIndex;
-
-              let colorCls = isDash
-                ? "border-b-2 border-t-0 border-x-0 rounded-none bg-transparent text-foreground border-border focus:border-accent-bar"
-                : "rounded-md border bg-card text-foreground border-border focus:border-accent-bar focus:ring-1 focus:ring-ring";
-
-              if (isEvaluated) {
-                if (checkedCorrect || val === expected) {
-                  colorCls = isDash
-                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-accent-soft text-on-accent-soft border-accent"
-                    : "rounded-md border bg-accent-soft text-on-accent-soft border-accent";
-                } else if (val && val.toLowerCase() === expected.toLowerCase()) {
-                  colorCls = isDash
-                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-warning-soft text-on-warning-soft border-amber-500"
-                    : "rounded-md border bg-warning-soft text-on-warning-soft border-amber-500";
-                } else {
-                  colorCls = isDash
-                    ? "border-b-2 border-t-0 border-x-0 rounded-none bg-destructive-soft text-on-destructive-soft border-destructive"
-                    : "rounded-md border bg-destructive-soft text-on-destructive-soft border-destructive";
-                }
-              } else if (isFocused && isDash) {
-                colorCls += " bg-muted/60";
-              }
-
-              return (
-                <input
-                  key={`ch-${slotIndex}`}
-                  ref={(el) => {
-                    inputRefs.current[slotIndex] = el;
-                  }}
-                  type="text"
-                  inputMode="text"
-                  autoComplete="off"
-                  autoCorrect="off"
-                  autoCapitalize="off"
-                  spellCheck={false}
-                  disabled={disabled}
-                  aria-label={`Letter ${slotIndex + 1} of ${expectedChars.length}`}
-                  value={val}
-                  onFocus={() => setActiveSlot(slotIndex)}
-                  onChange={(e) => handleSlotChange(slotIndex, e.target.value)}
-                  onPaste={(e) => {
-                    e.preventDefault();
-                    handlePaste(slotIndex, e.clipboardData.getData("text"));
-                  }}
-                  onKeyDown={(e) => handleKeyDown(slotIndex, e)}
-                  className={`${
-                    isDash
-                      ? "h-10 w-7 text-base sm:h-8 sm:w-6 sm:text-sm"
-                      : "h-11 w-8 text-base sm:h-9 sm:w-8"
-                  } text-center font-mono font-semibold outline-none transition ${colorCls}`}
-                />
-              );
-            })}
-          </div>
-        ))}
+              })}
+            </div>
+          ))}
+        </div>
       </div>
 
       {/* Tipp (Reveal Letter) Helper */}
-      {!disabled && (
+      {!disabled && !readOnly && (
         <div className="flex flex-wrap items-center gap-2.5">
           <button
             type="button"
             onMouseDown={(e) => e.preventDefault()}
             onClick={handleRevealLetter}
-            className="inline-flex min-h-10 items-center gap-1 rounded-md border border-amber-400/50 bg-warning-soft px-2.5 text-xs font-medium text-on-warning-soft transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
+            className="inline-flex min-h-10 items-center gap-1 rounded-md border border-amber-400/50 bg-warning-soft px-2.5 text-xs font-medium text-on-warning-soft transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0"
           >
             <Sparkles className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" aria-hidden="true" />
             <span>Reveal Letter{revealedCount > 0 ? ` (${revealedCount})` : ""}</span>
           </button>
           <span className="font-mono text-[11px] text-muted-foreground">
-            {expectedChars.length} letters
+            {chars.length}/{expectedChars.length} letters
           </span>
         </div>
       )}
@@ -397,11 +455,11 @@ export function GermanLetterSlots({
             <button
               key={char}
               type="button"
-              disabled={disabled}
+              disabled={disabled || readOnly}
               title={`Insert ${char}${numberShortcuts ? ` (Key ${idx + 1})` : ""}`}
               onMouseDown={(e) => e.preventDefault()}
-              onClick={() => insertCharAt(activeSlot, char)}
-              className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
+              onClick={() => insertCharAtCursor(char)}
+              className="inline-flex min-h-10 w-full items-center justify-center gap-1 rounded-md border border-border bg-card px-1.5 font-mono text-sm font-semibold text-foreground transition-colors hover:border-accent-bar hover:bg-muted disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-8 sm:min-h-0 sm:w-auto sm:min-w-8 sm:px-2 sm:text-xs"
             >
               <span>{char}</span>
               {numberShortcuts && (
@@ -416,10 +474,10 @@ export function GermanLetterSlots({
         <button
           type="button"
           aria-pressed={numberShortcuts}
-          disabled={disabled}
+          disabled={disabled || readOnly}
           onMouseDown={(e) => e.preventDefault()}
           onClick={() => setNumberShortcuts((v) => !v)}
-          className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
+          className={`hidden h-8 items-center gap-1 rounded-md border px-2 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring md:inline-flex ${
             numberShortcuts
               ? "border-accent/40 bg-accent-soft text-on-accent-soft"
               : "border-border bg-card text-muted-foreground"

@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, Circle, PenTool, Volume2 } from "lucide-react";
 import { evaluateWriting, type RubricEvaluation } from "../../shared/grading.ts";
 import {
@@ -36,10 +36,17 @@ export function WritingRunner({
 
   const task = tasks[activeIdx];
   const currentText = task ? texts[task.id] ?? "" : "";
+  const deferredText = useDeferredValue(currentText);
   const liveEval = useMemo(
-    () => (task ? evaluateWriting(currentText, task) : null),
-    [currentText, task]
+    () => (task ? evaluateWriting(deferredText, task) : null),
+    [deferredText, task]
   );
+
+  const selectTask = (idx: number) => {
+    setActiveIdx(idx);
+    setMobilePane("prompt");
+    window.scrollTo({ top: 0, behavior: "instant" });
+  };
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -94,7 +101,7 @@ export function WritingRunner({
           done: (texts[t.id] ?? "").trim().length > 0,
         }))}
         activeIdx={activeIdx}
-        onSelect={setActiveIdx}
+        onSelect={selectTask}
       />
 
       {/* Mobile <1024px Prompt / Editor Toggle */}
@@ -248,7 +255,7 @@ export function WritingRunner({
               {activeIdx < tasks.length - 1 && (
                 <button
                   type="button"
-                  onClick={() => setActiveIdx((i) => Math.min(tasks.length - 1, i + 1))}
+                  onClick={() => selectTask(Math.min(tasks.length - 1, activeIdx + 1))}
                   className="min-h-10 w-full rounded-md border border-border bg-muted px-3 text-xs font-medium text-foreground hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto"
                 >
                   Next ({activeIdx + 2}/{tasks.length}) →

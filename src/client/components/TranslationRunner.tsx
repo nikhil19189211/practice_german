@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   CheckCircle2,
   Lightbulb,
@@ -16,7 +16,7 @@ import type {
 } from "../../shared/types.ts";
 import { speakGermanText } from "../utils/speech.ts";
 import { ExplanationToggle } from "./ExplanationToggle.tsx";
-import { GermanLetterSlots } from "./GermanLetterSlots.tsx";
+import { GermanSentenceInput } from "./GermanSentenceInput.tsx";
 import { RunnerShell } from "./RunnerShell.tsx";
 
 interface TranslationRunnerProps {
@@ -119,6 +119,7 @@ export function TranslationRunner({
   const [hintShown, setHintShown] = useState(false);
   const [evaluation, setEvaluation] = useState<TranslationEvaluation | null>(null);
   const [savingExit, setSavingExit] = useState(false);
+  const sentenceInputRef = useRef<HTMLTextAreaElement | null>(null);
 
   const currentId = queue[0];
   const currentItem = currentId ? itemMap.get(currentId) : undefined;
@@ -158,6 +159,13 @@ export function TranslationRunner({
     } else {
       const insertAt = Math.min(4, rest.length);
       nextQueue = [...rest.slice(0, insertAt), currentItem.id, ...rest.slice(insertAt)];
+    }
+
+    // Keep mobile keyboard open synchronously inside the tap gesture
+    if (nextQueue.length > 0 && sentenceInputRef.current) {
+      sentenceInputRef.current.readOnly = false;
+      sentenceInputRef.current.value = "";
+      sentenceInputRef.current.focus();
     }
 
     setMasteredIds(nextMastered);
@@ -214,8 +222,8 @@ export function TranslationRunner({
       const target = e.target as HTMLElement | null;
       const isTyping =
         target &&
-        (target.tagName === "INPUT" ||
-          target.tagName === "TEXTAREA" ||
+        ((target.tagName === "INPUT" && !(target as HTMLInputElement).readOnly) ||
+          (target.tagName === "TEXTAREA" && !(target as HTMLTextAreaElement).readOnly) ||
           target.isContentEditable);
 
       if (e.altKey && e.key.toLowerCase() === "h") {
@@ -316,8 +324,8 @@ export function TranslationRunner({
           className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-muted"
         >
           <div
-            className="h-full rounded-full bg-accent-bar transition-all"
-            style={{ width: `${progressPct}%` }}
+            className="h-full w-full origin-left rounded-full bg-accent-bar transition-transform duration-300 ease-out"
+            style={{ transform: `scaleX(${progressPct / 100})` }}
           />
         </div>
         <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-muted-foreground">
@@ -365,11 +373,12 @@ export function TranslationRunner({
           </h2>
 
           <div className="mt-3.5">
-            <GermanLetterSlots
-              key={`${currentItem.id}-${roundIdx}`}
-              variant="dash"
+            <GermanSentenceInput
+              resetKey={`${currentItem.id}-${roundIdx}`}
+              textareaRef={sentenceInputRef}
               target={currentItem.acceptedAnswers[0] ?? ""}
-              disabled={Boolean(evaluation)}
+              value={input}
+              readOnly={Boolean(evaluation)}
               checkedCorrect={evaluation ? evaluation.isCorrect : null}
               onChange={setInput}
               onSubmit={() => {
@@ -387,6 +396,43 @@ export function TranslationRunner({
               <strong>Hint:</strong> {currentItem.grammarHint}
             </p>
           )}
+
+          {/* Action bar placed above feedback so primary button stays stationary */}
+          <div className="mt-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+            <span className="hidden text-[11px] text-muted-foreground md:inline">
+              Shortcuts: 1–7 ä/ö/ü/ß/Ä/Ö/Ü • Enter Check/Next • Alt+H Hint • E Explanation
+            </span>
+
+            {!evaluation ? (
+              <button
+                type="button"
+                disabled={!input.trim()}
+                onMouseDown={(e) => e.preventDefault()}
+                onClick={handleCheck}
+                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-primary px-4 text-xs font-medium text-on-primary transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
+              >
+                <span>Check Translation</span>
+                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
+                  ↵
+                </kbd>
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => void handleNext()}
+                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-accent px-4 text-xs font-medium text-on-accent transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
+              >
+                <span>
+                  {queue.length === 1 && evaluation.isCorrect
+                    ? "Finish Translation Tier"
+                    : "Next Sentence →"}
+                </span>
+                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
+                  ↵
+                </kbd>
+              </button>
+            )}
+          </div>
 
           {evaluation && (
             <div
@@ -435,41 +481,6 @@ export function TranslationRunner({
               </div>
             </div>
           )}
-
-          <div className="mt-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
-            <span className="hidden text-[11px] text-muted-foreground md:inline">
-              Shortcuts: 1–7 ä/ö/ü/ß/Ä/Ö/Ü • Enter Check/Next • Alt+H Hint • E Explanation
-            </span>
-
-            {!evaluation ? (
-              <button
-                type="button"
-                disabled={!input.trim()}
-                onClick={handleCheck}
-                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-primary px-4 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
-              >
-                <span>Check Translation</span>
-                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
-                  ↵
-                </kbd>
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={() => void handleNext()}
-                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-accent px-4 text-xs font-medium text-on-accent transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
-              >
-                <span>
-                  {queue.length === 1 && evaluation.isCorrect
-                    ? "Finish Translation Tier"
-                    : "Next Sentence →"}
-                </span>
-                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
-                  ↵
-                </kbd>
-              </button>
-            )}
-          </div>
         </div>
       )}
     </RunnerShell>

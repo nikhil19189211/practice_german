@@ -64,7 +64,7 @@ export function MobileBottomNav({
     <nav
       aria-label="Mobile navigation"
       data-no-swipe="true"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card/95 backdrop-blur sm:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-card shadow-[0_-1px_0_var(--border-default)] sm:hidden"
     >
       <div className="grid w-full grid-cols-5 gap-0.5 px-1.5 py-1.5 pb-[calc(0.375rem+env(safe-area-inset-bottom))]">
         {tabs.map((tab) => {

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   CheckCircle2,
   Eye,
@@ -158,6 +158,7 @@ export function VocabRunner({
   } | null>(null);
   const [showWordLists, setShowWordLists] = useState(false);
   const [savingExit, setSavingExit] = useState(false);
+  const slotInputRef = useRef<HTMLInputElement | null>(null);
 
   const currentId = queue[0];
   const currentMeta = currentId ? entryMap.get(currentId) : undefined;
@@ -243,6 +244,13 @@ export function VocabRunner({
       nextQueue = [...rest.slice(0, insertAt), currentEntry.id, ...rest.slice(insertAt)];
     }
 
+    // Keep mobile keyboard open synchronously inside the tap gesture before React re-renders
+    if (mode === "active" && nextQueue.length > 0 && slotInputRef.current) {
+      slotInputRef.current.readOnly = false;
+      slotInputRef.current.value = "";
+      slotInputRef.current.focus();
+    }
+
     setLearnedIds(nextLearned);
     setQueue(nextQueue);
     setSelectedOption("");
@@ -283,10 +291,28 @@ export function VocabRunner({
     firstTryCorrectCount,
     lastSubmittedAnswer,
     learnedIds,
+    mode,
     onComplete,
     onSaveProgress,
     queue,
   ]);
+
+  useEffect(() => {
+    if (!showWordLists) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        setShowWordLists(false);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [showWordLists]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -294,8 +320,8 @@ export function VocabRunner({
       const target = e.target as HTMLElement | null;
       const isTyping =
         target &&
-        (target.tagName === "INPUT" ||
-          target.tagName === "TEXTAREA" ||
+        ((target.tagName === "INPUT" && !(target as HTMLInputElement).readOnly) ||
+          (target.tagName === "TEXTAREA" && !(target as HTMLTextAreaElement).readOnly) ||
           target.isContentEditable);
 
       if (mode === "passive" && passiveQ && !feedback && !isTyping) {
@@ -396,8 +422,8 @@ export function VocabRunner({
           className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-muted"
         >
           <div
-            className="h-full rounded-full bg-accent-bar transition-all"
-            style={{ width: `${progressPct}%` }}
+            className="h-full w-full origin-left rounded-full bg-accent-bar transition-transform duration-300 ease-out"
+            style={{ transform: `scaleX(${progressPct / 100})` }}
           />
         </div>
       </div>
@@ -408,9 +434,13 @@ export function VocabRunner({
           role="dialog"
           aria-modal="true"
           aria-label="Session Vocabulary Lists"
+          onClick={() => setShowWordLists(false)}
           className="fixed inset-0 z-50 flex items-end justify-center bg-slate-950/60 p-0 sm:items-center sm:p-4"
         >
-          <div className="max-h-[85vh] w-full max-w-2xl overflow-y-auto rounded-t-lg border border-border bg-card p-4 shadow-sm sm:rounded-lg">
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="max-h-[85dvh] w-full max-w-2xl overflow-y-auto rounded-t-lg border border-border bg-card p-4 pb-[calc(1rem+env(safe-area-inset-bottom))] shadow-sm sm:rounded-lg sm:pb-4"
+          >
             <div className="flex items-center justify-between border-b border-border pb-2.5">
               <h3 className="font-heading text-sm font-semibold text-foreground">
                 Session Word Status
@@ -532,7 +562,7 @@ export function VocabRunner({
                       onClick={() => setSelectedOption(opt)}
                       className={`flex min-h-10 items-center gap-2 rounded-md border px-3 py-2 text-left text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-9 sm:text-sm ${cls}`}
                     >
-                      <kbd className="hidden rounded bg-muted px-1.5 py-0.2 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
+                      <kbd className="hidden rounded bg-muted px-1.5 py-0.5 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
                         {idx + 1}
                       </kbd>
                       <span>{opt}</span>
@@ -548,14 +578,15 @@ export function VocabRunner({
               </h2>
 
               <GermanLetterSlots
-                key={`${currentEntry.id}-${roundIdx}`}
+                resetKey={`${currentEntry.id}-${roundIdx}`}
                 variant="box"
+                inputRef={slotInputRef}
                 target={
                   currentEntry.article
                     ? `${currentEntry.article} ${currentEntry.word}`
                     : currentEntry.word
                 }
-                disabled={Boolean(feedback)}
+                readOnly={Boolean(feedback)}
                 checkedCorrect={feedback ? feedback.isCorrect : null}
                 onChange={setTypedInput}
                 onSubmit={() => {
@@ -568,6 +599,50 @@ export function VocabRunner({
               />
             </div>
           )}
+
+          {/* Action bar placed above feedback so primary button never jumps away from thumb */}
+          <div className="mt-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
+            <span className="hidden text-[11px] text-muted-foreground md:inline">
+              {mode === "passive"
+                ? "Shortcuts: 1–4 Select • Enter Check/Next • L Listen • E Explanation"
+                : "Shortcuts: 1–7 ä/ö/ü/ß/Ä/Ö/Ü • Enter Check/Next • E Explanation"}
+            </span>
+
+            {!feedback ? (
+              <button
+                type="button"
+                disabled={
+                  mode === "passive" ? !selectedOption : typedInput.trim().length === 0
+                }
+                onMouseDown={(e) => {
+                  if (mode === "active") e.preventDefault();
+                }}
+                onClick={handleCheck}
+                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-primary px-4 text-xs font-medium text-on-primary transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
+              >
+                <Eye className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Check Answer</span>
+                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
+                  ↵
+                </kbd>
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => void handleNext()}
+                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-accent px-4 text-xs font-medium text-on-accent transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
+              >
+                <span>
+                  {queue.length === 1 && feedback.isCorrect
+                    ? "Finish Vocab Section"
+                    : "Next Question →"}
+                </span>
+                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
+                  ↵
+                </kbd>
+              </button>
+            )}
+          </div>
 
           {feedback && (
             <div
@@ -622,46 +697,6 @@ export function VocabRunner({
               </div>
             </div>
           )}
-
-          <div className="mt-4 flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
-            <span className="hidden text-[11px] text-muted-foreground md:inline">
-              {mode === "passive"
-                ? "Shortcuts: 1–4 Select • Enter Check/Next • L Listen • E Explanation"
-                : "Shortcuts: 1–7 ä/ö/ü/ß/Ä/Ö/Ü • Enter Check/Next • E Explanation"}
-            </span>
-
-            {!feedback ? (
-              <button
-                type="button"
-                disabled={
-                  mode === "passive" ? !selectedOption : typedInput.trim().length === 0
-                }
-                onClick={handleCheck}
-                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-primary px-4 text-xs font-medium text-on-primary transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
-              >
-                <Eye className="h-3.5 w-3.5" aria-hidden="true" />
-                <span>Check Answer</span>
-                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
-                  ↵
-                </kbd>
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={() => void handleNext()}
-                className="inline-flex min-h-10 w-full items-center justify-center gap-1.5 rounded-md bg-accent px-4 text-xs font-medium text-on-accent transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 sm:ml-auto sm:h-9 sm:min-h-0 sm:w-auto"
-              >
-                <span>
-                  {queue.length === 1 && feedback.isCorrect
-                    ? "Finish Vocab Section"
-                    : "Next Question →"}
-                </span>
-                <kbd className="hidden rounded bg-white/15 px-1 font-mono text-[10px] md:inline-block">
-                  ↵
-                </kbd>
-              </button>
-            )}
-          </div>
         </div>
       )}
     </RunnerShell>

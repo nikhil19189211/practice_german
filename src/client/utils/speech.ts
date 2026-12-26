@@ -18,10 +18,22 @@ export function getSpeechCapabilities(): SpeechCapabilities {
   };
 }
 
+let cachedDeVoices: SpeechSynthesisVoice[] = [];
+let voicesListenerAttached = false;
+
 export function getGermanVoices(): SpeechSynthesisVoice[] {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return [];
-  const voices = window.speechSynthesis.getVoices();
-  return voices.filter((v) => v.lang.toLowerCase().startsWith("de"));
+  const refresh = () => {
+    cachedDeVoices = window.speechSynthesis
+      .getVoices()
+      .filter((v) => v.lang.toLowerCase().startsWith("de"));
+  };
+  if (!voicesListenerAttached && "addEventListener" in window.speechSynthesis) {
+    voicesListenerAttached = true;
+    window.speechSynthesis.addEventListener("voiceschanged", refresh);
+  }
+  refresh();
+  return cachedDeVoices;
 }
 
 function pickBestGermanVoice(gender?: "female" | "male"): SpeechSynthesisVoice | null {
@@ -85,6 +97,7 @@ export function playGermanDialogue(
   }
 ): DialoguePlaybackController {
   let cancelled = false;
+  let activeTimer: ReturnType<typeof setTimeout> | null = null;
 
   const run = async () => {
     for (let i = 0; i < lines.length; i++) {
@@ -93,17 +106,31 @@ export function playGermanDialogue(
       const line = lines[i];
       await new Promise<void>((resolve) => {
         if (typeof window === "undefined" || !("speechSynthesis" in window)) {
-          setTimeout(resolve, 1200);
+          activeTimer = setTimeout(resolve, 1200);
           return;
         }
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          if (activeTimer) {
+            clearTimeout(activeTimer);
+            activeTimer = null;
+          }
+          resolve();
+        };
+
         const utterance = new SpeechSynthesisUtterance(line.lineDe);
         utterance.lang = "de-DE";
         utterance.rate = options.rate;
         utterance.pitch = line.gender === "male" ? 0.88 : 1.08;
         const voice = pickBestGermanVoice(line.gender);
         if (voice) utterance.voice = voice;
-        utterance.onend = () => resolve();
-        utterance.onerror = () => resolve();
+        utterance.onend = finish;
+        utterance.onerror = finish;
+        // Guard against mobile Web Speech hangs where onend never fires
+        const maxMs = Math.max(5000, Math.round((line.lineDe.length * 160) / Math.max(0.5, options.rate)));
+        activeTimer = setTimeout(finish, maxMs);
         window.speechSynthesis.speak(utterance);
       });
     }
@@ -118,6 +145,10 @@ export function playGermanDialogue(
   return {
     stop: () => {
       cancelled = true;
+      if (activeTimer) {
+        clearTimeout(activeTimer);
+        activeTimer = null;
+      }
       stopGermanSpeech();
     },
   };

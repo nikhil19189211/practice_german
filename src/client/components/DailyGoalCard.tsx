@@ -44,8 +44,8 @@ export function DailyGoalCard({
 
       <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-muted">
         <div
-          className="h-full rounded-full bg-accent-bar transition-all"
-          style={{ width: `${pct}%` }}
+          className="h-full w-full origin-left rounded-full bg-accent-bar transition-transform duration-300 ease-out"
+          style={{ transform: `scaleX(${pct / 100})` }}
         />
       </div>
 

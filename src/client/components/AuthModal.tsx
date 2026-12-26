@@ -49,6 +49,8 @@ export function AuthModal({
 
   const dialogRef = useRef<HTMLDivElement | null>(null);
   const previousFocusRef = useRef<HTMLElement | null>(null);
+  const onCloseRef = useRef(onClose);
+  onCloseRef.current = onClose;
 
   useEffect(() => {
     if (!isOpen) {
@@ -60,6 +62,10 @@ export function AuthModal({
       setNotice(null);
       return;
     }
+
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+
     const resolvedMode: InternalMode =
       !registrationEnabled && initialMode === "register" ? "login" : initialMode;
     setMode(resolvedMode);
@@ -78,7 +84,7 @@ export function AuthModal({
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         e.preventDefault();
-        onClose();
+        onCloseRef.current();
         return;
       }
       if (e.key === "Tab" && dialogRef.current) {
@@ -102,10 +108,11 @@ export function AuthModal({
 
     window.addEventListener("keydown", onKeyDown);
     return () => {
+      document.body.style.overflow = prevOverflow;
       window.removeEventListener("keydown", onKeyDown);
       previousFocusRef.current?.focus();
     };
-  }, [isOpen, initialMode, registrationEnabled, onClose]);
+  }, [isOpen, initialMode, registrationEnabled]);
 
   if (!isOpen) return null;
 
@@ -292,7 +299,7 @@ export function AuthModal({
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
                 placeholder="e.g. Nikhil"
-                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
+                className="h-10 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:text-xs"
               />
             </div>
           )}
@@ -309,7 +316,7 @@ export function AuthModal({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
-                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
+                className="h-10 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:text-xs"
               />
             </div>
           )}
@@ -339,7 +346,7 @@ export function AuthModal({
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
+                className="h-10 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:text-xs"
               />
             </div>
           )}
@@ -360,7 +367,7 @@ export function AuthModal({
                   value={resetCode}
                   onChange={(e) => setResetCode(e.target.value.replace(/\D/g, "").slice(0, 6))}
                   placeholder="123456"
-                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 font-mono text-sm tracking-widest text-foreground placeholder:tracking-normal placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
+                  className="h-10 w-full rounded-md border border-border bg-card px-2.5 font-mono text-base tracking-widest text-foreground placeholder:tracking-normal placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:text-xs"
                 />
               </div>
               <div>
@@ -376,7 +383,7 @@ export function AuthModal({
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
+                  className="h-10 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:text-xs"
                 />
               </div>
             </>
@@ -396,7 +403,7 @@ export function AuthModal({
                   value={currentPassword}
                   onChange={(e) => setCurrentPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
+                  className="h-10 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:text-xs"
                 />
               </div>
               <div>
@@ -412,7 +419,7 @@ export function AuthModal({
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="h-9 w-full rounded-md border border-border bg-card px-2.5 text-sm text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:text-xs"
+                  className="h-10 w-full rounded-md border border-border bg-card px-2.5 text-base text-foreground placeholder:text-muted-foreground focus:border-ring focus:outline-none focus:ring-1 focus:ring-ring sm:h-9 sm:text-xs"
                 />
               </div>
             </>

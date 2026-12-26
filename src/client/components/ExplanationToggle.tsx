@@ -24,8 +24,8 @@ export function ExplanationToggle({
       const target = e.target as HTMLElement | null;
       const isTyping =
         target &&
-        (target.tagName === "INPUT" ||
-          target.tagName === "TEXTAREA" ||
+        ((target.tagName === "INPUT" && !(target as HTMLInputElement).readOnly) ||
+          (target.tagName === "TEXTAREA" && !(target as HTMLTextAreaElement).readOnly) ||
           target.isContentEditable);
       if (isTyping) return;
       if (e.key.toLowerCase() === "e" && !e.ctrlKey && !e.metaKey && !e.altKey) {
@@ -48,7 +48,7 @@ export function ExplanationToggle({
         <Info className="h-3.5 w-3.5 text-accent-bar" aria-hidden="true" />
         <span>{open ? hideLabel : label}</span>
         {enableShortcutKey && (
-          <kbd className="hidden rounded bg-muted px-1 py-0.2 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
+          <kbd className="hidden rounded bg-muted px-1 py-0.5 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
             E
           </kbd>
         )}

@@ -274,7 +274,7 @@ export function TopicHub({
                           key={stage}
                           type="button"
                           onClick={() => handleStageClick(mod, stage)}
-                          className={`flex min-h-11 min-w-0 flex-col items-center justify-center rounded-md border px-1.5 py-1 text-center transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-0 sm:px-2.5 sm:py-1.5 ${
+                          className={`flex min-h-11 min-w-0 flex-col items-center justify-center rounded-md border px-1 py-1 text-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-0 sm:px-2.5 sm:py-1.5 ${
                             passed
                               ? "border-accent/40 bg-accent-soft text-on-accent-soft hover:opacity-90"
                               : unlocked
@@ -350,7 +350,7 @@ export function TopicHub({
                     <div className="flex flex-wrap items-center gap-1.5">
                       {entry.article && (
                         <span
-                          className={`rounded border px-1.5 py-0.2 font-mono text-[11px] font-semibold ${getArticleBadgeClass(
+                          className={`rounded border px-1.5 py-0.5 font-mono text-[11px] font-semibold ${getArticleBadgeClass(
                             entry.article
                           )}`}
                         >
@@ -365,11 +365,11 @@ export function TopicHub({
                           (Pl: {entry.plural})
                         </span>
                       )}
-                      <span className="rounded bg-muted px-1.5 py-0.2 text-[10px] text-muted-foreground">
+                      <span className="rounded bg-muted px-1.5 py-0.5 text-[10px] text-muted-foreground">
                         {entry.partOfSpeech}
                       </span>
                       <span
-                        className={`rounded px-1.5 py-0.2 font-mono text-[10px] font-semibold ${
+                        className={`rounded px-1.5 py-0.5 font-mono text-[10px] font-semibold ${
                           isLearned
                             ? "bg-accent-soft text-on-accent-soft"
                             : "bg-warning-soft text-on-warning-soft"

@@ -47,8 +47,8 @@ export function BadgesView({ snapshot, onBack }: BadgesViewProps) {
 
         <div className="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-muted">
           <div
-            className="h-full rounded-full bg-amber-500 transition-all"
-            style={{ width: `${pct}%` }}
+            className="h-full w-full origin-left rounded-full bg-amber-500 transition-transform duration-300 ease-out"
+            style={{ transform: `scaleX(${pct / 100})` }}
           />
         </div>
       </div>

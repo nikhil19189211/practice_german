@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useRef, useState, type FormEvent } from "react";
 import {
   ArrowLeft,
   Check,
@@ -68,6 +68,7 @@ export function LeaderboardView({
   const [friendBusy, setFriendBusy] = useState(false);
   const [friendMsg, setFriendMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [copied, setCopied] = useState(false);
+  const searchSeqRef = useRef(0);
 
   const loadBoard = useCallback(async () => {
     if (scope === "friends" && user.isGuest) {
@@ -113,21 +114,29 @@ export function LeaderboardView({
     async (query: string) => {
       if (user.isGuest) return;
       const trimmed = query.trim();
+      const seq = ++searchSeqRef.current;
       if (trimmed.length < 2) {
         setSearchResults(null);
+        setSearching(false);
         return;
       }
       setSearching(true);
       try {
         const res = await searchFriendsApi(trimmed);
-        setSearchResults(res.results);
+        if (seq === searchSeqRef.current) {
+          setSearchResults(res.results);
+        }
       } catch (err) {
-        setFriendMsg({
-          ok: false,
-          text: err instanceof Error ? err.message : "Search failed.",
-        });
+        if (seq === searchSeqRef.current) {
+          setFriendMsg({
+            ok: false,
+            text: err instanceof Error ? err.message : "Search failed.",
+          });
+        }
       } finally {
-        setSearching(false);
+        if (seq === searchSeqRef.current) {
+          setSearching(false);
+        }
       }
     },
     [user.isGuest]
@@ -363,7 +372,7 @@ export function LeaderboardView({
                 <Users className="h-3.5 w-3.5" aria-hidden="true" />
                 <span>Friends</span>
                 {requests.incoming.length > 0 && (
-                  <span className="rounded bg-accent px-1 py-0.2 font-mono text-[10px] font-semibold text-on-accent">
+                  <span className="rounded bg-accent px-1 py-0.5 font-mono text-[10px] font-semibold text-on-accent">
                     {requests.incoming.length}
                   </span>
                 )}
@@ -708,12 +717,12 @@ export function LeaderboardView({
                               {entry.displayName}
                             </span>
                             {entry.isCurrentUser && (
-                              <span className="shrink-0 rounded bg-accent-soft px-1.5 py-0.2 font-mono text-[10px] font-semibold text-on-accent-soft">
+                              <span className="shrink-0 rounded bg-accent-soft px-1.5 py-0.5 font-mono text-[10px] font-semibold text-on-accent-soft">
                                 YOU
                               </span>
                             )}
                             {scope === "global" && entry.isFriend && !entry.isCurrentUser && (
-                              <span className="shrink-0 rounded bg-muted px-1.5 py-0.2 font-mono text-[10px] text-muted-foreground">
+                              <span className="shrink-0 rounded bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground">
                                 FRIEND
                               </span>
                             )}

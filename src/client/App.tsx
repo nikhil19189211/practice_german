@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type TouchEvent } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { getTopicById } from "../shared/curriculumManifest.ts";
 import { gradeModuleSubmission } from "../shared/grading.ts";
 import {
@@ -11,33 +11,26 @@ import {
   MODULE_LABELS,
   STAGE_LABELS,
 } from "../shared/progression.ts";
-import type {
-  CefrLevel,
-  DifficultyTier,
-  ModuleStage,
-  ModuleSubmissionInput,
-  ModuleType,
-  SubmitOutcome,
-  TopicContent,
-  UserProgressSnapshot,
-  VocabAnswerVariant,
-  VocabMode,
+import {
+  CEFR_LEVELS,
+  MODULE_ORDER,
+  type CefrLevel,
+  type DifficultyTier,
+  type ModuleStage,
+  type ModuleSubmissionInput,
+  type ModuleType,
+  type SubmitOutcome,
+  type TopicContent,
+  type UserProgressSnapshot,
+  type VocabAnswerVariant,
+  type VocabMode,
 } from "../shared/types.ts";
-import { AuthModal, type AuthModalMode } from "./components/AuthModal.tsx";
-import { BadgesView } from "./components/BadgesView.tsx";
+import type { AuthModalMode } from "./components/AuthModal.tsx";
 import { CefrPathMap } from "./components/CefrPathMap.tsx";
-import { LeaderboardView } from "./components/LeaderboardView.tsx";
-import { ListeningRunner } from "./components/ListeningRunner.tsx";
-import { MistakesVault } from "./components/MistakesVault.tsx";
 import { MobileBottomNav, type MobileNavTab } from "./components/MobileBottomNav.tsx";
-import { ReadingRunner } from "./components/ReadingRunner.tsx";
 import { ScoreResultCard } from "./components/ScoreResultCard.tsx";
-import { SpeakingRunner } from "./components/SpeakingRunner.tsx";
 import { TopNav } from "./components/TopNav.tsx";
 import { TopicHub } from "./components/TopicHub.tsx";
-import { TranslationRunner } from "./components/TranslationRunner.tsx";
-import { VocabRunner } from "./components/VocabRunner.tsx";
-import { WritingRunner } from "./components/WritingRunner.tsx";
 import {
   fetchSession,
   logoutUser,
@@ -48,7 +41,7 @@ import {
   submitModuleScore,
   updateDailyGoalApi,
 } from "./utils/api.ts";
-import { clearUnitCache, loadUnitContent } from "./utils/curriculumLoader.ts";
+import { clearUnitCache, loadUnitContent, prefetchUnitContent } from "./utils/curriculumLoader.ts";
 import {
   loadGuestSnapshot,
   saveGuestQueueState,
@@ -56,6 +49,37 @@ import {
   saveGuestVocabMastery,
   submitGuestModuleScore,
 } from "./utils/guestStore.ts";
+
+const AuthModal = lazy(() =>
+  import("./components/AuthModal.tsx").then((m) => ({ default: m.AuthModal }))
+);
+const BadgesView = lazy(() =>
+  import("./components/BadgesView.tsx").then((m) => ({ default: m.BadgesView }))
+);
+const LeaderboardView = lazy(() =>
+  import("./components/LeaderboardView.tsx").then((m) => ({ default: m.LeaderboardView }))
+);
+const MistakesVault = lazy(() =>
+  import("./components/MistakesVault.tsx").then((m) => ({ default: m.MistakesVault }))
+);
+const VocabRunner = lazy(() =>
+  import("./components/VocabRunner.tsx").then((m) => ({ default: m.VocabRunner }))
+);
+const TranslationRunner = lazy(() =>
+  import("./components/TranslationRunner.tsx").then((m) => ({ default: m.TranslationRunner }))
+);
+const ReadingRunner = lazy(() =>
+  import("./components/ReadingRunner.tsx").then((m) => ({ default: m.ReadingRunner }))
+);
+const ListeningRunner = lazy(() =>
+  import("./components/ListeningRunner.tsx").then((m) => ({ default: m.ListeningRunner }))
+);
+const WritingRunner = lazy(() =>
+  import("./components/WritingRunner.tsx").then((m) => ({ default: m.WritingRunner }))
+);
+const SpeakingRunner = lazy(() =>
+  import("./components/SpeakingRunner.tsx").then((m) => ({ default: m.SpeakingRunner }))
+);
 
 type ViewState =
   | { kind: "path" }
@@ -70,8 +94,6 @@ type ViewState =
       moduleType: ModuleType;
       tier: ModuleStage;
     };
-
-const MOBILE_SWIPE_TABS = ["path", "leaderboard", "badges", "vault"] as const;
 
 function viewToHash(view: ViewState, level: CefrLevel): string {
   switch (view.kind) {
@@ -90,6 +112,51 @@ function viewToHash(view: ViewState, level: CefrLevel): string {
   }
 }
 
+function parseHashRoute(hash: string): { view: ViewState; level: CefrLevel } | null {
+  const cleaned = hash.replace(/^#\/?/, "").trim();
+  if (!cleaned) return null;
+  const parts = cleaned.split("/").filter(Boolean);
+  if (parts.length === 0) return null;
+
+  if (parts[0] === "vault") return { view: { kind: "vault" }, level: "A1" };
+  if (parts[0] === "leaderboard") return { view: { kind: "leaderboard" }, level: "A1" };
+  if (parts[0] === "badges") return { view: { kind: "badges" }, level: "A1" };
+
+  const lvlUpper = parts[0].toUpperCase() as CefrLevel;
+  if (!CEFR_LEVELS.includes(lvlUpper)) return null;
+  if (parts.length === 1) return { view: { kind: "path" }, level: lvlUpper };
+
+  const topicId = parts[1];
+  const unit = getTopicById(topicId);
+  if (!unit || unit.level !== lvlUpper) return { view: { kind: "path" }, level: lvlUpper };
+  if (parts.length === 2) {
+    return { view: { kind: "topic", level: lvlUpper, topicId }, level: lvlUpper };
+  }
+
+  const mod = parts[2] as ModuleType;
+  const tier = parts[3] as ModuleStage | undefined;
+  if (!MODULE_ORDER.includes(mod) || !unit.modules.includes(mod) || !tier) {
+    return { view: { kind: "topic", level: lvlUpper, topicId }, level: lvlUpper };
+  }
+  const validStages = getStagesForModule(mod);
+  if (!validStages.includes(tier)) {
+    return { view: { kind: "topic", level: lvlUpper, topicId }, level: lvlUpper };
+  }
+
+  return {
+    view: { kind: "runner", level: lvlUpper, topicId, moduleType: mod, tier },
+    level: lvlUpper,
+  };
+}
+
+function ViewFallback() {
+  return (
+    <div className="mx-auto max-w-4xl rounded-lg border border-border bg-card p-6 text-center text-xs font-medium text-muted-foreground">
+      Loading view...
+    </div>
+  );
+}
+
 export function App() {
   const [snapshot, setSnapshot] = useState<UserProgressSnapshot>(() => loadGuestSnapshot());
   const [loadingSession, setLoadingSession] = useState(true);
@@ -97,6 +164,7 @@ export function App() {
   const [view, setView] = useState<ViewState>({ kind: "path" });
   const [loadedTopic, setLoadedTopic] = useState<TopicContent | null>(null);
   const [loadingTopic, setLoadingTopic] = useState(false);
+  const [topicLoadError, setTopicLoadError] = useState<string | null>(null);
 
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [authModalMode, setAuthModalMode] = useState<AuthModalMode>("register");
@@ -117,23 +185,31 @@ export function App() {
     runKey: number;
   } | null>(null);
 
+  const userNavigatedRef = useRef(false);
+
   useEffect(() => {
     document.documentElement.classList.toggle("dark", darkMode);
     window.localStorage.setItem("gm_theme", darkMode ? "dark" : "light");
   }, [darkMode]);
 
-  const navigate = (nextView: ViewState, nextLevel?: CefrLevel) => {
-    const lvl = nextLevel ?? selectedLevel;
-    if (nextLevel) setSelectedLevel(nextLevel);
-    setView(nextView);
-    if (typeof window !== "undefined") {
-      window.history.pushState(
-        { view: nextView, selectedLevel: lvl },
-        "",
-        viewToHash(nextView, lvl)
-      );
-    }
-  };
+  const navigate = useCallback(
+    (nextView: ViewState, nextLevel?: CefrLevel) => {
+      userNavigatedRef.current = true;
+      const lvl = nextLevel ?? selectedLevel;
+      if (nextLevel) setSelectedLevel(nextLevel);
+      setTopicLoadError(null);
+      setView(nextView);
+      if (typeof window !== "undefined") {
+        window.history.pushState(
+          { view: nextView, selectedLevel: lvl },
+          "",
+          viewToHash(nextView, lvl)
+        );
+        window.scrollTo({ top: 0, behavior: "instant" });
+      }
+    },
+    [selectedLevel]
+  );
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -141,15 +217,17 @@ export function App() {
       window.history.replaceState(
         { view: { kind: "path" } satisfies ViewState, selectedLevel: "A1" as CefrLevel },
         "",
-        viewToHash({ kind: "path" }, "A1")
+        window.location.hash || viewToHash({ kind: "path" }, "A1")
       );
     }
 
     const onPopState = (e: PopStateEvent) => {
+      userNavigatedRef.current = true;
       const state = e.state as { view?: ViewState; selectedLevel?: CefrLevel } | null;
       const nextView: ViewState = state?.view ?? { kind: "path" };
       const nextLvl: CefrLevel = state?.selectedLevel ?? "A1";
       setLastOutcome(null);
+      setTopicLoadError(null);
       setSelectedLevel(nextLvl);
 
       if (nextView.kind === "topic" || nextView.kind === "runner") {
@@ -158,8 +236,10 @@ export function App() {
           .then((unit) => {
             setLoadedTopic(unit);
             setView(nextView);
+            window.scrollTo({ top: 0, behavior: "instant" });
           })
-          .catch(() => {
+          .catch((err) => {
+            setTopicLoadError(err instanceof Error ? err.message : "Failed to load unit.");
             setView({ kind: "path" });
           })
           .finally(() => {
@@ -167,6 +247,7 @@ export function App() {
           });
       } else {
         setView(nextView);
+        window.scrollTo({ top: 0, behavior: "instant" });
       }
     };
 
@@ -176,16 +257,72 @@ export function App() {
 
   useEffect(() => {
     let active = true;
+    const initialHash = typeof window !== "undefined" ? window.location.hash : "";
+
     void fetchSession()
-      .then((res) => {
+      .then(async (res) => {
         if (!active) return;
         setRegistrationEnabled(res.registrationEnabled ?? true);
-        if (res.authenticated && res.snapshot) {
-          setSnapshot(res.snapshot);
-          setIsAdmin(Boolean(res.isAdmin));
+        const activeSnap =
+          res.authenticated && res.snapshot ? res.snapshot : loadGuestSnapshot();
+        setSnapshot(activeSnap);
+        setIsAdmin(Boolean(res.authenticated && res.isAdmin));
+
+        // Restore deep-linked hash route cleanly if unlocked and user hasn't navigated yet
+        const parsed = parseHashRoute(initialHash);
+        if (!parsed || userNavigatedRef.current || parsed.view.kind === "path") {
+          if (parsed?.view.kind === "path" && !activeSnap.user.isGuest) {
+            setSelectedLevel(parsed.level);
+          }
+          return;
+        }
+
+        const isGuest = Boolean(activeSnap.user.isGuest);
+        if (
+          isGuest &&
+          (parsed.view.kind === "vault" ||
+            parsed.view.kind === "badges" ||
+            parsed.view.kind === "leaderboard")
+        ) {
+          return;
+        }
+
+        if (parsed.view.kind === "topic" || parsed.view.kind === "runner") {
+          const map = buildProgressMap(activeSnap.progress);
+          const blocker =
+            parsed.view.kind === "topic"
+              ? getUnlockBlockerMessage(map, parsed.view.level, parsed.view.topicId)
+              : getUnlockBlockerMessage(
+                  map,
+                  parsed.view.level,
+                  parsed.view.topicId,
+                  parsed.view.moduleType,
+                  parsed.view.tier
+                );
+          if (blocker || (isGuest && !isGuestAllowedTopic(parsed.view.level, parsed.view.topicId))) {
+            return;
+          }
+          try {
+            const unit = await loadUnitContent(parsed.view.level, parsed.view.topicId);
+            if (!active || userNavigatedRef.current) return;
+            setLoadedTopic(unit);
+            setSelectedLevel(parsed.level);
+            setView(parsed.view);
+            window.history.replaceState(
+              { view: parsed.view, selectedLevel: parsed.level },
+              "",
+              viewToHash(parsed.view, parsed.level)
+            );
+          } catch {
+            // Stay on home path if unit load fails on initial boot
+          }
         } else {
-          setSnapshot(loadGuestSnapshot());
-          setIsAdmin(false);
+          setView(parsed.view);
+          window.history.replaceState(
+            { view: parsed.view, selectedLevel: parsed.level },
+            "",
+            viewToHash(parsed.view, parsed.level)
+          );
         }
       })
       .catch(() => {
@@ -202,19 +339,43 @@ export function App() {
     };
   }, []);
 
+  // Idle-prefetch next recommended unit when browsing path
+  useEffect(() => {
+    if (loadingSession || view.kind !== "path") return;
+    const map = buildProgressMap(snapshot.progress);
+    const next = getNextRecommendedStep(map, selectedLevel);
+    if (snapshot.user.isGuest && !isGuestAllowedTopic(next.level, next.topicId)) return;
+
+    const timer = window.setTimeout(() => {
+      prefetchUnitContent(next.level, next.topicId);
+    }, 600);
+    return () => window.clearTimeout(timer);
+  }, [loadingSession, selectedLevel, snapshot.progress, snapshot.user.isGuest, view.kind]);
+
+  const learnedVocabIdsRef = useRef<Set<string>>(new Set());
   const learnedVocabIds = useMemo(() => {
-    return new Set(
-      snapshot.learnedVocab
-        .filter((v) => v.passiveLearned || v.activeLearned)
-        .map((v) => v.vocabId)
-    );
+    const nextIds = snapshot.learnedVocab
+      .filter((v) => v.passiveLearned || v.activeLearned)
+      .map((v) => v.vocabId);
+    const prev = learnedVocabIdsRef.current;
+    if (nextIds.length === prev.size && nextIds.every((id) => prev.has(id))) {
+      return prev;
+    }
+    const created = new Set(nextIds);
+    learnedVocabIdsRef.current = created;
+    return created;
   }, [snapshot.learnedVocab]);
 
-  const openAuthPrompt = (reason: string | null = null, preferredMode: AuthModalMode = "register") => {
-    setAuthModalMode(!registrationEnabled && preferredMode === "register" ? "login" : preferredMode);
-    setAuthReason(reason);
-    setAuthModalOpen(true);
-  };
+  const openAuthPrompt = useCallback(
+    (reason: string | null = null, preferredMode: AuthModalMode = "register") => {
+      setAuthModalMode(!registrationEnabled && preferredMode === "register" ? "login" : preferredMode);
+      setAuthReason(reason);
+      setAuthModalOpen(true);
+    },
+    [registrationEnabled]
+  );
+
+  const closeAuthModal = useCallback(() => setAuthModalOpen(false), []);
 
   const isGuestBlocked = (level: CefrLevel, topicId: string) =>
     Boolean(snapshot.user.isGuest) && !isGuestAllowedTopic(level, topicId);
@@ -230,6 +391,7 @@ export function App() {
   };
 
   const openTopic = async (level: CefrLevel, topicId: string) => {
+    if (loadingTopic) return;
     const map = buildProgressMap(snapshot.progress);
     const blocker = getUnlockBlockerMessage(map, level, topicId);
     if (blocker) return;
@@ -242,11 +404,14 @@ export function App() {
     }
 
     setLoadingTopic(true);
+    setTopicLoadError(null);
     try {
       const unit = await loadUnitContent(level, topicId);
       setLoadedTopic(unit);
       setLastOutcome(null);
       navigate({ kind: "topic", level, topicId }, level);
+    } catch (err) {
+      setTopicLoadError(err instanceof Error ? err.message : "Failed to load unit content.");
     } finally {
       setLoadingTopic(false);
     }
@@ -258,6 +423,7 @@ export function App() {
     moduleType: ModuleType,
     tier: ModuleStage
   ) => {
+    if (loadingTopic) return;
     const map = buildProgressMap(snapshot.progress);
     const blocker = getUnlockBlockerMessage(map, level, topicId, moduleType, tier);
     if (blocker) return;
@@ -269,11 +435,16 @@ export function App() {
       return;
     }
 
+    setTopicLoadError(null);
     if (!loadedTopic || loadedTopic.id !== topicId) {
       setLoadingTopic(true);
       try {
         const unit = await loadUnitContent(level, topicId);
         setLoadedTopic(unit);
+      } catch (err) {
+        setTopicLoadError(err instanceof Error ? err.message : "Failed to load unit content.");
+        setLoadingTopic(false);
+        return;
       } finally {
         setLoadingTopic(false);
       }
@@ -336,7 +507,7 @@ export function App() {
     }
 
     try {
-      const res = await saveQueueStateApi({
+      const queueReq = saveQueueStateApi({
         unitId: params.unitId,
         moduleType: params.moduleType,
         stage: params.stage,
@@ -346,21 +517,28 @@ export function App() {
         attemptsCount: params.attemptsCount,
         verifiedTranslation: params.verifiedTranslation,
       });
-      let latest = res.snapshot;
-      if (
-        params.newlyMasteredVocab &&
+
+      const needsVocabSync =
+        Boolean(params.newlyMasteredVocab) &&
         params.moduleType === "vocab" &&
-        (params.stage === "passive" || params.stage === "active")
-      ) {
-        const vocRes = await recordVocabMasteryApi({
+        (params.stage === "passive" || params.stage === "active");
+
+      if (needsVocabSync && params.newlyMasteredVocab) {
+        const vocabReq = recordVocabMasteryApi({
           items: [params.newlyMasteredVocab],
           unitId: params.unitId,
           level: params.level,
-          mode: params.stage,
+          mode: params.stage as VocabMode,
         });
-        latest = vocRes.snapshot;
+        const [queueRes, vocRes] = await Promise.all([queueReq, vocabReq]);
+        setSnapshot({
+          ...vocRes.snapshot,
+          queueStates: queueRes.snapshot.queueStates,
+        });
+      } else {
+        const res = await queueReq;
+        setSnapshot(res.snapshot);
       }
-      setSnapshot(latest);
     } catch {
       // Background checkpoint failure does not block current session
     }
@@ -541,7 +719,6 @@ export function App() {
         )
       : undefined;
 
-  const touchStartRef = useRef<{ x: number; y: number; time: number } | null>(null);
   const showMobileBottomNav = view.kind !== "runner";
   const earnedBadgesCount = snapshot.achievements.filter((a) => Boolean(a.unlockedAt)).length;
   const activeMobileTab: MobileNavTab =
@@ -566,44 +743,6 @@ export function App() {
     openProtectedView(tab);
   };
 
-  const handleTouchStart = (e: TouchEvent<HTMLElement>) => {
-    if (typeof window === "undefined" || window.innerWidth >= 640 || authModalOpen) return;
-    if (!(MOBILE_SWIPE_TABS as readonly string[]).includes(view.kind)) return;
-    if (e.touches.length !== 1) return;
-    const target = e.target as HTMLElement | null;
-    if (target?.closest("input, textarea, select, [data-no-swipe='true']")) return;
-    const scroller = target?.closest(".overflow-x-auto") as HTMLElement | null;
-    if (scroller && scroller.scrollWidth > scroller.clientWidth + 4) return;
-    touchStartRef.current = {
-      x: e.touches[0].clientX,
-      y: e.touches[0].clientY,
-      time: Date.now(),
-    };
-  };
-
-  const handleTouchEnd = (e: TouchEvent<HTMLElement>) => {
-    const start = touchStartRef.current;
-    touchStartRef.current = null;
-    if (!start || typeof window === "undefined" || window.innerWidth >= 640 || authModalOpen) return;
-    const currentIdx = (MOBILE_SWIPE_TABS as readonly string[]).indexOf(view.kind);
-    if (currentIdx === -1 || e.changedTouches.length !== 1) return;
-
-    const dx = e.changedTouches[0].clientX - start.x;
-    const dy = e.changedTouches[0].clientY - start.y;
-    const dt = Date.now() - start.time;
-    if (dt > 600 || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
-
-    const nextIdx = dx < 0 ? currentIdx + 1 : currentIdx - 1;
-    if (nextIdx >= 0 && nextIdx < MOBILE_SWIPE_TABS.length) {
-      const targetTab = MOBILE_SWIPE_TABS[nextIdx];
-      if (targetTab === "path") {
-        navigate({ kind: "path" });
-      } else {
-        openProtectedView(targetTab);
-      }
-    }
-  };
-
   return (
     <div className="min-h-screen bg-canvas text-foreground">
       <TopNav
@@ -624,276 +763,309 @@ export function App() {
       />
 
       <main
-        onTouchStart={handleTouchStart}
-        onTouchEnd={handleTouchEnd}
         className={`px-3 py-4 sm:px-5 sm:py-5 ${showMobileBottomNav ? "pb-20 sm:pb-5" : ""}`}
       >
-        {loadingSession || loadingTopic ? (
+        {loadingTopic && !loadingSession && (
+          <div
+            role="status"
+            className="mx-auto mb-3 max-w-6xl rounded-md border border-accent/40 bg-accent-soft px-3 py-2 text-xs font-medium text-on-accent-soft"
+          >
+            Opening unit...
+          </div>
+        )}
+
+        {topicLoadError && (
+          <div
+            role="alert"
+            className="mx-auto mb-3 flex max-w-6xl items-center justify-between gap-3 rounded-md border border-destructive/40 bg-destructive-soft px-3 py-2 text-xs text-on-destructive-soft"
+          >
+            <span>{topicLoadError}</span>
+            <button
+              type="button"
+              onClick={() => setTopicLoadError(null)}
+              className="shrink-0 font-semibold underline"
+            >
+              Dismiss
+            </button>
+          </div>
+        )}
+
+        {loadingSession ? (
           <div className="mx-auto max-w-6xl rounded-lg border border-border bg-card p-6 text-center text-xs font-medium text-muted-foreground">
             Loading Sprachwerk curriculum...
           </div>
-        ) : view.kind === "path" ||
-          (Boolean(snapshot.user.isGuest) &&
-            (view.kind === "vault" || view.kind === "badges" || view.kind === "leaderboard")) ? (
-          <CefrPathMap
-            snapshot={snapshot}
-            selectedLevel={snapshot.user.isGuest ? "A1" : selectedLevel}
-            registrationEnabled={registrationEnabled}
-            isAdmin={isAdmin}
-            onSelectLevel={(lvl) => {
-              if (snapshot.user.isGuest && lvl !== "A1") {
-                openAuthPrompt("Sign in to unlock A2–C2 levels, Leaderboard, Badges, and Mistakes Vault.");
-                return;
-              }
-              navigate({ kind: "path" }, lvl);
-            }}
-            onOpenTopic={(lvl, tid) => void openTopic(lvl, tid)}
-            onContinueNext={() => void handleContinueNext()}
-            onOpenAuth={(reason) => openAuthPrompt(reason, "register")}
-            onUpdateGoal={async (goal) => {
-              const res = await updateDailyGoalApi(goal);
-              setSnapshot(res.snapshot);
-            }}
-            onToggleRegistration={async (enabled) => {
-              const res = await setRegistrationEnabledApi(enabled);
-              setRegistrationEnabled(res.registrationEnabled);
-            }}
-          />
-        ) : view.kind === "vault" ? (
-          <MistakesVault
-            weakItems={snapshot.weakItems}
-            onResolve={handleResolveWeakItem}
-            onBack={() => navigate({ kind: "path" })}
-          />
-        ) : view.kind === "badges" ? (
-          <BadgesView
-            snapshot={snapshot}
-            onBack={() => navigate({ kind: "path" })}
-          />
-        ) : view.kind === "leaderboard" ? (
-          <LeaderboardView
-            user={snapshot.user}
-            onBack={() => navigate({ kind: "path" })}
-            onOpenAuth={(reason) => {
-              setAuthModalMode("register");
-              setAuthReason(reason);
-              setAuthModalOpen(true);
-            }}
-            onSyncSnapshot={() => {
-              void fetchSession().then((res) => {
-                if (res.authenticated && res.snapshot) {
+        ) : (
+          <Suspense fallback={<ViewFallback />}>
+            {view.kind === "path" ||
+            (Boolean(snapshot.user.isGuest) &&
+              (view.kind === "vault" || view.kind === "badges" || view.kind === "leaderboard")) ? (
+              <CefrPathMap
+                snapshot={snapshot}
+                selectedLevel={snapshot.user.isGuest ? "A1" : selectedLevel}
+                registrationEnabled={registrationEnabled}
+                isAdmin={isAdmin}
+                onSelectLevel={(lvl) => {
+                  if (snapshot.user.isGuest && lvl !== "A1") {
+                    openAuthPrompt(
+                      "Sign in to unlock A2–C2 levels, Leaderboard, Badges, and Mistakes Vault."
+                    );
+                    return;
+                  }
+                  navigate({ kind: "path" }, lvl);
+                }}
+                onOpenTopic={(lvl, tid) => void openTopic(lvl, tid)}
+                onContinueNext={() => void handleContinueNext()}
+                onOpenAuth={(reason) => openAuthPrompt(reason, "register")}
+                onUpdateGoal={async (goal) => {
+                  const res = await updateDailyGoalApi(goal);
                   setSnapshot(res.snapshot);
+                }}
+                onToggleRegistration={async (enabled) => {
+                  const res = await setRegistrationEnabledApi(enabled);
+                  setRegistrationEnabled(res.registrationEnabled);
+                }}
+              />
+            ) : view.kind === "vault" ? (
+              <MistakesVault
+                weakItems={snapshot.weakItems}
+                onResolve={handleResolveWeakItem}
+                onBack={() => navigate({ kind: "path" })}
+              />
+            ) : view.kind === "badges" ? (
+              <BadgesView
+                snapshot={snapshot}
+                onBack={() => navigate({ kind: "path" })}
+              />
+            ) : view.kind === "leaderboard" ? (
+              <LeaderboardView
+                user={snapshot.user}
+                onBack={() => navigate({ kind: "path" })}
+                onOpenAuth={(reason) => {
+                  setAuthModalMode("register");
+                  setAuthReason(reason);
+                  setAuthModalOpen(true);
+                }}
+                onSyncSnapshot={() => {
+                  void fetchSession().then((res) => {
+                    if (res.authenticated && res.snapshot) {
+                      setSnapshot(res.snapshot);
+                    }
+                  });
+                }}
+                onUpdateGoal={async (goal) => {
+                  const res = await updateDailyGoalApi(goal);
+                  setSnapshot(res.snapshot);
+                }}
+              />
+            ) : view.kind === "topic" && loadedTopic ? (
+              <TopicHub
+                topic={loadedTopic}
+                progress={snapshot.progress}
+                learnedVocab={snapshot.learnedVocab}
+                onBack={() => navigate({ kind: "path" }, view.level)}
+                onStartModule={(mod, tier) =>
+                  void startRunner(view.level, view.topicId, mod, tier)
                 }
-              });
-            }}
-            onUpdateGoal={async (goal) => {
-              const res = await updateDailyGoalApi(goal);
-              setSnapshot(res.snapshot);
-            }}
-          />
-        ) : view.kind === "topic" && loadedTopic ? (
-          <TopicHub
-            topic={loadedTopic}
-            progress={snapshot.progress}
-            learnedVocab={snapshot.learnedVocab}
-            onBack={() => navigate({ kind: "path" }, view.level)}
-            onStartModule={(mod, tier) =>
-              void startRunner(view.level, view.topicId, mod, tier)
-            }
-          />
-        ) : view.kind === "runner" && loadedTopic ? (
-          <div className="space-y-6">
-            {submittingReward && !lastOutcome && (
-              <div className="mx-auto max-w-4xl">
-                <ScoreResultCard
-                  loading
-                  score={0}
-                  passed={false}
-                  xpEarned={0}
-                  newlyEarnedBadges={[]}
-                  title={`${MODULE_LABELS[view.moduleType].de} (${STAGE_LABELS[view.tier].en})`}
-                  canContinueNext={false}
-                  onRetry={handleRetryRunner}
-                  onContinueNext={() => {}}
-                  onBackToTopic={() =>
-                    navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                  }
-                />
-              </div>
-            )}
-            {lastOutcome && (
-              <div className="mx-auto max-w-4xl">
-                <ScoreResultCard
-                  score={lastOutcome.score}
-                  passed={lastOutcome.outcome.passed}
-                  xpEarned={lastOutcome.outcome.xpEarned}
-                  newlyEarnedBadges={lastOutcome.outcome.newlyEarnedBadges}
-                  title={`${MODULE_LABELS[view.moduleType].de} (${STAGE_LABELS[view.tier].en})`}
-                  subtitle={
-                    isMasteryQueueModule(view.moduleType)
-                      ? `Queue complete! First-attempt accuracy: ${lastOutcome.score}%. All items in this section are now mastered.`
-                      : undefined
-                  }
-                  canContinueNext={getNextStepInTopicOrBeyond().hasNext}
-                  submitError={lastOutcome.error}
-                  onRetry={handleRetryRunner}
-                  onContinueNext={getNextStepInTopicOrBeyond().action}
-                  onBackToTopic={() =>
-                    navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                  }
-                />
-              </div>
-            )}
+              />
+            ) : view.kind === "runner" && loadedTopic ? (
+              <div className="space-y-6">
+                {submittingReward && !lastOutcome && (
+                  <div className="mx-auto max-w-4xl">
+                    <ScoreResultCard
+                      loading
+                      score={0}
+                      passed={false}
+                      xpEarned={0}
+                      newlyEarnedBadges={[]}
+                      title={`${MODULE_LABELS[view.moduleType].de} (${STAGE_LABELS[view.tier].en})`}
+                      canContinueNext={false}
+                      onRetry={handleRetryRunner}
+                      onContinueNext={() => {}}
+                      onBackToTopic={() =>
+                        navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                      }
+                    />
+                  </div>
+                )}
+                {lastOutcome && (
+                  <div className="mx-auto max-w-4xl">
+                    <ScoreResultCard
+                      score={lastOutcome.score}
+                      passed={lastOutcome.outcome.passed}
+                      xpEarned={lastOutcome.outcome.xpEarned}
+                      newlyEarnedBadges={lastOutcome.outcome.newlyEarnedBadges}
+                      title={`${MODULE_LABELS[view.moduleType].de} (${STAGE_LABELS[view.tier].en})`}
+                      subtitle={
+                        isMasteryQueueModule(view.moduleType)
+                          ? `Queue complete! First-attempt accuracy: ${lastOutcome.score}%. All items in this section are now mastered.`
+                          : undefined
+                      }
+                      canContinueNext={getNextStepInTopicOrBeyond().hasNext}
+                      submitError={lastOutcome.error}
+                      onRetry={handleRetryRunner}
+                      onContinueNext={getNextStepInTopicOrBeyond().action}
+                      onBackToTopic={() =>
+                        navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                      }
+                    />
+                  </div>
+                )}
 
-            {view.moduleType === "vocab" && !lastOutcome && !submittingReward && (
-              <VocabRunner
-                key={`${view.topicId}-vocab-${view.tier}`}
-                topic={loadedTopic}
-                mode={view.tier as VocabMode}
-                initialQueueState={activeQueueState}
-                onBack={() =>
-                  navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                }
-                onSaveProgress={(state) =>
-                  handleSaveQueueProgress({
-                    level: view.level,
-                    unitId: view.topicId,
-                    moduleType: "vocab",
-                    stage: view.tier,
-                    masteredIds: state.masteredIds,
-                    totalCount: state.totalCount,
-                    firstTryCorrectCount: state.firstTryCorrectCount,
-                    attemptsCount: state.attemptsCount,
-                    newlyMasteredVocab: state.newlyMasteredVocab,
-                  })
-                }
-                onComplete={(submission) =>
-                  handleModuleComplete(view.level, view.topicId, "vocab", view.tier, submission)
-                }
-              />
-            )}
-            {view.moduleType === "translation" && !lastOutcome && !submittingReward && (
-              <TranslationRunner
-                key={`${view.topicId}-trans-${view.tier}`}
-                topic={loadedTopic}
-                tier={view.tier as DifficultyTier}
-                learnedVocabIds={learnedVocabIds}
-                initialQueueState={activeQueueState}
-                onBack={() =>
-                  navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                }
-                onGoToVocab={() =>
-                  void startRunner(view.level, view.topicId, "vocab", "passive")
-                }
-                onSaveProgress={(state) =>
-                  handleSaveQueueProgress({
-                    level: view.level,
-                    unitId: view.topicId,
-                    moduleType: "translation",
-                    stage: view.tier,
-                    masteredIds: state.masteredIds,
-                    totalCount: state.totalCount,
-                    firstTryCorrectCount: state.firstTryCorrectCount,
-                    attemptsCount: state.attemptsCount,
-                    verifiedTranslation: state.verifiedTranslation,
-                  })
-                }
-                onComplete={(submission) =>
-                  handleModuleComplete(
-                    view.level,
-                    view.topicId,
-                    "translation",
-                    view.tier,
-                    submission
-                  )
-                }
-              />
-            )}
-            {view.moduleType === "reading" && !lastOutcome && !submittingReward && (
-              <ReadingRunner
-                key={`${view.topicId}-read-${view.tier}`}
-                topic={loadedTopic}
-                tier={view.tier as DifficultyTier}
-                onBack={() =>
-                  navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                }
-                onComplete={(submission) =>
-                  handleModuleComplete(view.level, view.topicId, "reading", view.tier, submission)
-                }
-              />
-            )}
-            {view.moduleType === "listening" && !lastOutcome && !submittingReward && (
-              <ListeningRunner
-                key={`${view.topicId}-listen-${view.tier}`}
-                topic={loadedTopic}
-                tier={view.tier as DifficultyTier}
-                onBack={() =>
-                  navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                }
-                onComplete={(submission) =>
-                  handleModuleComplete(
-                    view.level,
-                    view.topicId,
-                    "listening",
-                    view.tier,
-                    submission
-                  )
-                }
-              />
-            )}
-            {view.moduleType === "writing" && !lastOutcome && !submittingReward && (
-              <WritingRunner
-                key={`${view.topicId}-write-${view.tier}`}
-                topic={loadedTopic}
-                tier={view.tier as DifficultyTier}
-                onBack={() =>
-                  navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                }
-                onComplete={(submission) =>
-                  handleModuleComplete(view.level, view.topicId, "writing", view.tier, submission)
-                }
-              />
-            )}
-            {view.moduleType === "speaking" && !lastOutcome && !submittingReward && (
-              <SpeakingRunner
-                key={`${view.topicId}-speak-${view.tier}`}
-                topic={loadedTopic}
-                tier={view.tier as DifficultyTier}
-                onBack={() =>
-                  navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
-                }
-                onComplete={(submission) =>
-                  handleModuleComplete(
-                    view.level,
-                    view.topicId,
-                    "speaking",
-                    view.tier,
-                    submission
-                  )
-                }
-              />
-            )}
-          </div>
-        ) : null}
+                {view.moduleType === "vocab" && !lastOutcome && !submittingReward && (
+                  <VocabRunner
+                    key={`${view.topicId}-vocab-${view.tier}`}
+                    topic={loadedTopic}
+                    mode={view.tier as VocabMode}
+                    initialQueueState={activeQueueState}
+                    onBack={() =>
+                      navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                    }
+                    onSaveProgress={(state) =>
+                      handleSaveQueueProgress({
+                        level: view.level,
+                        unitId: view.topicId,
+                        moduleType: "vocab",
+                        stage: view.tier,
+                        masteredIds: state.masteredIds,
+                        totalCount: state.totalCount,
+                        firstTryCorrectCount: state.firstTryCorrectCount,
+                        attemptsCount: state.attemptsCount,
+                        newlyMasteredVocab: state.newlyMasteredVocab,
+                      })
+                    }
+                    onComplete={(submission) =>
+                      handleModuleComplete(view.level, view.topicId, "vocab", view.tier, submission)
+                    }
+                  />
+                )}
+                {view.moduleType === "translation" && !lastOutcome && !submittingReward && (
+                  <TranslationRunner
+                    key={`${view.topicId}-trans-${view.tier}`}
+                    topic={loadedTopic}
+                    tier={view.tier as DifficultyTier}
+                    learnedVocabIds={learnedVocabIds}
+                    initialQueueState={activeQueueState}
+                    onBack={() =>
+                      navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                    }
+                    onGoToVocab={() =>
+                      void startRunner(view.level, view.topicId, "vocab", "passive")
+                    }
+                    onSaveProgress={(state) =>
+                      handleSaveQueueProgress({
+                        level: view.level,
+                        unitId: view.topicId,
+                        moduleType: "translation",
+                        stage: view.tier,
+                        masteredIds: state.masteredIds,
+                        totalCount: state.totalCount,
+                        firstTryCorrectCount: state.firstTryCorrectCount,
+                        attemptsCount: state.attemptsCount,
+                        verifiedTranslation: state.verifiedTranslation,
+                      })
+                    }
+                    onComplete={(submission) =>
+                      handleModuleComplete(
+                        view.level,
+                        view.topicId,
+                        "translation",
+                        view.tier,
+                        submission
+                      )
+                    }
+                  />
+                )}
+                {view.moduleType === "reading" && !lastOutcome && !submittingReward && (
+                  <ReadingRunner
+                    key={`${view.topicId}-read-${view.tier}`}
+                    topic={loadedTopic}
+                    tier={view.tier as DifficultyTier}
+                    onBack={() =>
+                      navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                    }
+                    onComplete={(submission) =>
+                      handleModuleComplete(view.level, view.topicId, "reading", view.tier, submission)
+                    }
+                  />
+                )}
+                {view.moduleType === "listening" && !lastOutcome && !submittingReward && (
+                  <ListeningRunner
+                    key={`${view.topicId}-listen-${view.tier}`}
+                    topic={loadedTopic}
+                    tier={view.tier as DifficultyTier}
+                    onBack={() =>
+                      navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                    }
+                    onComplete={(submission) =>
+                      handleModuleComplete(
+                        view.level,
+                        view.topicId,
+                        "listening",
+                        view.tier,
+                        submission
+                      )
+                    }
+                  />
+                )}
+                {view.moduleType === "writing" && !lastOutcome && !submittingReward && (
+                  <WritingRunner
+                    key={`${view.topicId}-write-${view.tier}`}
+                    topic={loadedTopic}
+                    tier={view.tier as DifficultyTier}
+                    onBack={() =>
+                      navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                    }
+                    onComplete={(submission) =>
+                      handleModuleComplete(view.level, view.topicId, "writing", view.tier, submission)
+                    }
+                  />
+                )}
+                {view.moduleType === "speaking" && !lastOutcome && !submittingReward && (
+                  <SpeakingRunner
+                    key={`${view.topicId}-speak-${view.tier}`}
+                    topic={loadedTopic}
+                    tier={view.tier as DifficultyTier}
+                    onBack={() =>
+                      navigate({ kind: "topic", level: view.level, topicId: view.topicId }, view.level)
+                    }
+                    onComplete={(submission) =>
+                      handleModuleComplete(
+                        view.level,
+                        view.topicId,
+                        "speaking",
+                        view.tier,
+                        submission
+                      )
+                    }
+                  />
+                )}
+              </div>
+            ) : null}
+          </Suspense>
+        )}
       </main>
 
-      <AuthModal
-        isOpen={authModalOpen}
-        initialMode={authModalMode}
-        registrationEnabled={registrationEnabled}
-        guestProgress={snapshot.user.isGuest ? snapshot.progress : []}
-        initialReason={authReason}
-        onClose={() => setAuthModalOpen(false)}
-        onAuthenticated={(nextSnap, meta) => {
-          clearUnitCache();
-          setSnapshot(nextSnap);
-          if (typeof meta?.registrationEnabled === "boolean") {
-            setRegistrationEnabled(meta.registrationEnabled);
-          }
-          setIsAdmin(Boolean(meta?.isAdmin));
-          setLastOutcome(null);
-        }}
-      />
+      {authModalOpen && (
+        <Suspense fallback={null}>
+          <AuthModal
+            isOpen={authModalOpen}
+            initialMode={authModalMode}
+            registrationEnabled={registrationEnabled}
+            guestProgress={snapshot.user.isGuest ? snapshot.progress : []}
+            initialReason={authReason}
+            onClose={closeAuthModal}
+            onAuthenticated={(nextSnap, meta) => {
+              clearUnitCache();
+              setSnapshot(nextSnap);
+              if (typeof meta?.registrationEnabled === "boolean") {
+                setRegistrationEnabled(meta.registrationEnabled);
+              }
+              setIsAdmin(Boolean(meta?.isAdmin));
+              setLastOutcome(null);
+            }}
+          />
+        </Suspense>
+      )}
 
       {showMobileBottomNav && (
         <MobileBottomNav

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
   Award,
   BookOpenCheck,
@@ -62,18 +62,40 @@ export function CefrPathMap({
 }: CefrPathMapProps) {
   const [blockerAlert, setBlockerAlert] = useState<string | null>(null);
   const [adminBusy, setAdminBusy] = useState(false);
-  const progressMap = buildProgressMap(snapshot.progress);
-  const nextStep = getNextRecommendedStep(progressMap, selectedLevel);
-  const levelInfo = LEVEL_INFO[selectedLevel];
-  const topics = getTopicsForLevel(selectedLevel);
-  const readiness = computeLevelReadiness(progressMap, selectedLevel);
 
-  const learnedInLevel = snapshot.learnedVocab.filter(
-    (v) => v.level === selectedLevel && (v.passiveLearned || v.activeLearned)
-  ).length;
-  const totalLearned = snapshot.learnedVocab.filter(
-    (v) => v.passiveLearned || v.activeLearned
-  ).length;
+  const progressMap = useMemo(() => buildProgressMap(snapshot.progress), [snapshot.progress]);
+  const nextStep = useMemo(
+    () => getNextRecommendedStep(progressMap, selectedLevel),
+    [progressMap, selectedLevel]
+  );
+  const levelInfo = LEVEL_INFO[selectedLevel];
+  const topics = useMemo(() => getTopicsForLevel(selectedLevel), [selectedLevel]);
+  const readiness = useMemo(
+    () => computeLevelReadiness(progressMap, selectedLevel),
+    [progressMap, selectedLevel]
+  );
+  const levelSummaries = useMemo(
+    () =>
+      CEFR_LEVELS.map((level) => ({
+        level,
+        unlocked: isLevelUnlocked(progressMap, level) && !(snapshot.user.isGuest && level !== "A1"),
+        completed: isLevelCompleted(progressMap, level),
+        readiness: computeLevelReadiness(progressMap, level),
+      })),
+    [progressMap, snapshot.user.isGuest]
+  );
+
+  const learnedInLevel = useMemo(
+    () =>
+      snapshot.learnedVocab.filter(
+        (v) => v.level === selectedLevel && (v.passiveLearned || v.activeLearned)
+      ).length,
+    [selectedLevel, snapshot.learnedVocab]
+  );
+  const totalLearned = useMemo(
+    () => snapshot.learnedVocab.filter((v) => v.passiveLearned || v.activeLearned).length,
+    [snapshot.learnedVocab]
+  );
 
   const handleLevelClick = (level: CefrLevel) => {
     if (snapshot.user.isGuest && level !== "A1") {
@@ -204,11 +226,8 @@ export function CefrPathMap({
       {/* Compact CEFR A1 -> C2 Ribbon */}
       <section aria-label="CEFR Level Progression">
         <div className="grid grid-cols-3 gap-2 lg:grid-cols-6">
-          {CEFR_LEVELS.map((level) => {
-            const unlocked = isLevelUnlocked(progressMap, level) && !(snapshot.user.isGuest && level !== "A1");
-            const completed = isLevelCompleted(progressMap, level);
+          {levelSummaries.map(({ level, unlocked, completed, readiness: lvlReadiness }) => {
             const isSelected = selectedLevel === level;
-            const lvlReadiness = computeLevelReadiness(progressMap, level);
 
             return (
               <button
@@ -243,10 +262,10 @@ export function CefrPathMap({
                 </div>
                 <div className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-muted">
                   <div
-                    className={`h-full rounded-full transition-all ${
+                    className={`h-full w-full origin-left rounded-full transition-transform duration-300 ease-out ${
                       completed || lvlReadiness.overallPct > 0 ? "bg-accent-bar" : "bg-muted"
                     }`}
-                    style={{ width: `${lvlReadiness.overallPct}%` }}
+                    style={{ transform: `scaleX(${lvlReadiness.overallPct / 100})` }}
                   />
                 </div>
               </button>
@@ -427,8 +446,8 @@ export function CefrPathMap({
                     </div>
                     <div className="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-muted">
                       <div
-                        className="h-full rounded-full bg-accent-bar transition-all"
-                        style={{ width: `${pct}%` }}
+                        className="h-full w-full origin-left rounded-full bg-accent-bar transition-transform duration-300 ease-out"
+                        style={{ transform: `scaleX(${pct / 100})` }}
                       />
                     </div>
                   </div>

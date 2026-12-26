@@ -99,7 +99,7 @@ export function TopNav({
             <span>Ranks</span>
             {user.isGuest && <Lock className="h-3 w-3 text-muted-foreground" aria-hidden="true" />}
             {pendingFriendRequests > 0 && (
-              <span className="rounded bg-accent px-1 py-0.2 font-mono text-[10px] font-semibold text-on-accent">
+              <span className="rounded bg-accent px-1 py-0.5 font-mono text-[10px] font-semibold text-on-accent">
                 {pendingFriendRequests}
               </span>
             )}
@@ -116,7 +116,7 @@ export function TopNav({
             <span>Mistakes</span>
             {user.isGuest && <Lock className="h-3 w-3 text-muted-foreground" aria-hidden="true" />}
             {weakCount > 0 && (
-              <span className="rounded bg-destructive px-1 py-0.2 font-mono text-[10px] font-semibold text-on-destructive">
+              <span className="rounded bg-destructive px-1 py-0.5 font-mono text-[10px] font-semibold text-on-destructive">
                 {weakCount}
               </span>
             )}

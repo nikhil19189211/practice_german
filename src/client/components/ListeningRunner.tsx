@@ -75,6 +75,7 @@ export function ListeningRunner({
     setIsPlaying(false);
     setActiveLineIdx(-1);
     setActiveIdx(idx);
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
 
   const playsUsed = task ? playsByTask[task.id] ?? 0 : 0;
@@ -391,7 +392,7 @@ export function ListeningRunner({
                         className={`flex min-h-10 items-center gap-2 rounded-md border px-2.5 py-1.5 text-left text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-9 ${style}`}
                       >
                         {isFocused && (
-                          <kbd className="hidden rounded bg-muted px-1 py-0.2 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
+                          <kbd className="hidden rounded bg-muted px-1 py-0.5 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
                             {optIdx + 1}
                           </kbd>
                         )}

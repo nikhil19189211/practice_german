@@ -83,16 +83,22 @@
   }
 
   html {
-    scroll-padding-top: 3.5rem;
+    scroll-padding-top: 5.25rem;
     overscroll-behavior-y: contain;
-    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  @media (min-width: 640px) {
+    html {
+      scroll-padding-top: 3.5rem;
+    }
   }
 
   body {
     font-family: var(--font-sans);
     background-color: var(--bg-canvas);
     color: var(--fg-primary);
-    overflow-x: hidden;
+    overflow-x: clip;
     -webkit-tap-highlight-color: transparent;
   }
 

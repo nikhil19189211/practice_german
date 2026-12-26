@@ -34,6 +34,12 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
     setFocusedQIdx(0);
   }, [activeIdx]);
 
+  const selectTask = (idx: number) => {
+    setActiveIdx(idx);
+    setMobilePane("passage");
+    window.scrollTo({ top: 0, behavior: "instant" });
+  };
+
   const handleSubmit = useCallback(async () => {
     setSubmitted(true);
     await onComplete({ kind: "mcq", answers: selected });
@@ -48,12 +54,12 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
 
       if (e.key === "ArrowLeft") {
         e.preventDefault();
-        setActiveIdx((i) => Math.max(0, i - 1));
+        selectTask(Math.max(0, activeIdx - 1));
         return;
       }
       if (e.key === "ArrowRight") {
         e.preventDefault();
-        setActiveIdx((i) => Math.min(tasks.length - 1, i + 1));
+        selectTask(Math.min(tasks.length - 1, activeIdx + 1));
         return;
       }
 
@@ -73,7 +79,7 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
         if (e.key === "Enter") {
           e.preventDefault();
           if (activeIdx < tasks.length - 1 && qList.every((q) => typeof selected[q.id] === "number")) {
-            setActiveIdx((i) => i + 1);
+            selectTask(activeIdx + 1);
           } else if (allAnswered) {
             void handleSubmit();
           }
@@ -109,7 +115,7 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
           done: t.questions.every((q) => typeof selected[q.id] === "number"),
         }))}
         activeIdx={activeIdx}
-        onSelect={setActiveIdx}
+        onSelect={selectTask}
         shortcutHint="Shortcuts: 1–4 Answer • ←/→ Switch Task • Enter Next/Submit"
       />
 
@@ -236,7 +242,7 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
                             className={`flex min-h-10 w-full items-center gap-2 rounded-md border px-2.5 py-1.5 text-left text-xs font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:min-h-9 ${style}`}
                           >
                             {isFocused && (
-                              <kbd className="hidden rounded bg-muted px-1 py-0.2 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
+                              <kbd className="hidden rounded bg-muted px-1 py-0.5 font-mono text-[10px] font-semibold text-muted-foreground md:inline-block">
                                 {optIdx + 1}
                               </kbd>
                             )}
@@ -282,7 +288,7 @@ export function ReadingRunner({ topic, tier, onBack, onComplete }: ReadingRunner
               {activeIdx < tasks.length - 1 && (
                 <button
                   type="button"
-                  onClick={() => setActiveIdx((i) => Math.min(tasks.length - 1, i + 1))}
+                  onClick={() => selectTask(Math.min(tasks.length - 1, activeIdx + 1))}
                   className="min-h-10 w-full rounded-md border border-border bg-muted px-3 text-xs font-medium text-foreground hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring sm:h-9 sm:min-h-0 sm:w-auto"
                 >
                   Next ({activeIdx + 2}/{tasks.length}) →

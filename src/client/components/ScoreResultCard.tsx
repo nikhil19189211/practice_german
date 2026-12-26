@@ -1,5 +1,4 @@
 import { useEffect } from "react";
-import confetti from "canvas-confetti";
 import { ArrowRight, Award, CheckCircle2, RotateCcw, Sparkles, XCircle } from "lucide-react";
 import { PASS_THRESHOLD, type AchievementBadge } from "../../shared/types.ts";
 
@@ -36,11 +35,24 @@ export function ScoreResultCard({
     if (loading || !passed) return;
     const reduced = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     if (reduced) return;
-    confetti({
-      particleCount: 55,
-      spread: 60,
-      origin: { y: 0.65 },
+
+    let cancelled = false;
+    let resetFn: (() => void) | undefined;
+    void import("canvas-confetti").then(({ default: confetti }) => {
+      if (cancelled) return;
+      resetFn = () => confetti.reset();
+      confetti({
+        particleCount: 45,
+        spread: 60,
+        origin: { y: 0.65 },
+        disableForReducedMotion: true,
+      });
     });
+
+    return () => {
+      cancelled = true;
+      resetFn?.();
+    };
   }, [loading, passed]);
 
   if (loading) {
